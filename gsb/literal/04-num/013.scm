@@ -325,7 +325,7 @@
     ("the land" 4 (5 land))
     ("from" 6)
     ("the wilderness" 7 8)
-    ("Sin" (9 name "Σείν"))
+    ("Zin" (9 zin "Σείν"))
     ("until" 10)
     ("Rehob," 11)
     ("of entering" 12)

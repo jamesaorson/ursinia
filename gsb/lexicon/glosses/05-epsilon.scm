@@ -351,7 +351,8 @@
     (gloss "go out" "goes out" "going out" "went out" "gone out")
     (why "To go out, come out. Genesis 2:10 (a river going out of Eden) is echoed in Revelation 22:1 (a river ἐκπορευόμενον from the throne); one gloss keeps the echo. John 15:26 (the Spirit who ἐκπορεύεται from the Father) will read \"goes out\", not the traditional \"proceeds\".")))
 
-(lemma "ἐκπορνεύω" (sense commit-fornication (verb "commit fornication" "committed fornication" "committed fornication") (gloss "commit fornication" "committed fornication" "commits fornication" "committing fornication") (why "(LXX form supplied.) To commit fornication, give oneself to prostitution (Genesis 38:24, Ἐκπεπόρνευκεν Θαμάρ, \"Tamar has committed fornication\"; Jude 7). Kept with πορνεία \"fornication\"; πόρνη is \"harlot\".")))
+(lemma "ἐκπορνεύω" (sense commit-fornication (verb "commit fornication" "committed fornication" "committed fornication") (gloss "commit fornication" "committed fornication" "commits fornication" "committing fornication") (why "(LXX form supplied.) To commit fornication, give oneself to prostitution (Genesis 38:24, Ἐκπεπόρνευκεν Θαμάρ, \"Tamar has committed fornication\"; Jude 7). Kept with πορνεία \"fornication\"; πόρνη is \"harlot\"."))
+  (sense prostitute (gloss "prostitute" "prostituted" "prostitutes" "prostituting") (why "(LXX.) The causative, with a person as object: to make another commit fornication, prostitute (Leviticus 19:29 οὐ βεβηλώσεις τὴν θυγατέρα σου ἐκπορνεῦσαι αὐτήν, the father who would make his daughter a harlot). \"Commit fornication her\" is not English; \"prostitute\" keeps the object. Chosen by word override.")))
 
 (lemma "ἐκρέω" (sense drop-off (intransitive) (verb "drop off" "dropped off" "dropped off") (gloss "drop off" "dropped off" "drops off" "dropping off") (why "(LXX, supplied.) To flow out, run off, and so of fruit or leaves, to fall away: ὅτι ἐκρυήσεται ἡ ἐλαία σου, the olive shedding its fruit (Deuteronomy 28:40; the future ἐκρυήσομαι is passive in form). \"Drop off\" says what the olive does; \"flow out\" would not read of a tree. Hebrews 2:1 παραρυῶμεν is a compound of the same verb.")))
 
@@ -661,7 +662,8 @@
 (lemma "ἐνδύω"
   (sense clothe
     (gloss "clothe" "clothed" "clothes" "clothing")
-    (why "(Supplied in Genesis 3:21.) Active: to clothe someone; middle: to put on, clothe oneself (Romans 13:14; Galatians 3:27). \"Clothe\" for both so the image of being clothed carries across.")))
+    (why "(Supplied in Genesis 3:21.) Active: to clothe someone; middle: to put on, clothe oneself (Romans 13:14; Galatians 3:27). \"Clothe\" for both so the image of being clothed carries across."))
+  (sense put-on (verb "put on" "put on" "put on") (gloss "put on" "puts on" "putting on") (why "The middle (and the intransitive perfect ἐνδέδυκα) with the garment as its object: to put on (Leviticus 16:4 χιτῶνα λινοῦν ἡγιασμένον ἐνδύσεται; 16:23-24, 32). \"Will clothe the robe\" makes the robe the one clothed; \"put on\" keeps the garment the object. περιτίθημι keeps \"put around\". Chosen by word override.")))
 
 (lemma "ἐνεδρεύω" (sense ambush (gloss "ambush" "ambushed" "ambushes" "ambushing") (why "To lie in wait for, set an ambush (ἐνέδρα): a man hating his neighbor καὶ ἐνεδρεύσῃ αὐτόν (Deuteronomy 19:11), the intent that excludes him from refuge; Luke 11:54; Acts 23:21. \"Ambush\" keeps it apart from ἐγκάθημαι \"lurk\".")))
 
@@ -961,7 +963,8 @@
     (gloss "look upon" "looked upon" "looks upon" "looking upon")
     (why "With a direct object and no ἐπί: to look upon (Genesis 16:13 ὁ θεὸς ὁ ἐφιδών με, \"the God the [one] having looked upon me\"; Luke 1:25).")))
 
-(lemma "ἔπειμι" (sense be-on (intransitive) (verb "be on" "was on" "been on") (gloss "be on" "is on" "are on" "was on" "were on" "been on" "being on" "will be on") (why "(LXX, supplied.) To be on, upon (ἐπί + εἰμί): Exodus 8:22, the land Goshen ἐφ’ ἧς ὁ λαός μου ἔπεστιν ἐπ’ αὐτῆς, \"upon which my people is on upon it\", the Greek's resumptive pronoun kept; \"on\" so the English does not say \"upon upon\". (Not ἔπειμι \"come after\" of Acts 7:26, from εἶμι, which will be its own lemma sense if it comes.)")))
+(lemma "ἔπειμι" (sense be-on (intransitive) (verb "be on" "was on" "been on") (gloss "be on" "is on" "are on" "was on" "were on" "been on" "being on" "will be on") (why "(LXX, supplied.) To be on, upon (ἐπί + εἰμί): Exodus 8:22, the land Goshen ἐφ’ ἧς ὁ λαός μου ἔπεστιν ἐπ’ αὐτῆς, \"upon which my people is on upon it\", the Greek's resumptive pronoun kept; \"on\" so the English does not say \"upon upon\". (Not ἔπειμι \"come after\" of Acts 7:26, from εἶμι, which will be its own lemma sense if it comes.)"))
+  (sense come-on (intransitive) (verb "come on" "came on" "come on") (gloss "come on" "came on" "comes on" "coming on") (why "ἔπειμι from εἶμι \"go\": to come on, approach; the participle of time coming next, εἰς τὸν ἐπιόντα χρόνον, \"into the coming on time\" (Deuteronomy 32:29); Acts 7:26 τῇ ἐπιούσῃ ἡμέρᾳ, \"on the coming on day\". A homograph of ἔπειμι \"be on\", kept under one lemma as its why foresaw; the form decides (ἐπι- + ἰ- for εἶμι).")))
 
 (lemma "ἐπέκεινα" (sense beyond (genitive "") (gloss "beyond") (why "Beyond, on the far side of, with the genitive (Genesis 35:21 ἐπέκεινα τοῦ πύργου Γάδερ; Acts 7:43 ἐπέκεινα Βαβυλῶνος).")))
 

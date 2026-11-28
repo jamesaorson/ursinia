@@ -120,7 +120,8 @@
 
 (lemma "φιμόω" (sense muzzle (gloss "muzzle" "muzzled" "muzzles" "muzzling") (why "To muzzle; passive, to be silenced: Οὐ φιμώσεις βοῦν ἀλοῶντα (Deuteronomy 25:4), quoted in 1 Corinthians 9:9 and 1 Timothy 5:18; Matthew 22:12, 34; Mark 1:25 φιμώθητι. One English verb for the literal and the figurative use, as the Greek has one.")))
 
-(lemma "φλέγω" (sense flare (intransitive) (gloss "flare" "flared" "flares" "flaring") (why "(LXX, supplied.) To burn with a flame, blaze: the glory of the Lord ὡσεὶ πῦρ φλέγον, \"as fire flaring\", on the top of the mountain (Exodus 24:17). \"Flare\" because φλογίζω has \"blaze\", φλόξ \"flame\" and καίω \"burn\".")))
+(lemma "φλέγω" (sense flare (intransitive) (gloss "flare" "flared" "flares" "flaring") (why "(LXX, supplied.) To burn with a flame, blaze: the glory of the Lord ὡσεὶ πῦρ φλέγον, \"as fire flaring\", on the top of the mountain (Exodus 24:17). \"Flare\" because φλογίζω has \"blaze\", φλόξ \"flame\" and καίω \"burn\"."))
+  (sense set-aflame (verb "set aflame" "set aflame" "set aflame") (gloss "set aflame" "sets aflame" "setting aflame") (why "Transitive, to set on fire, make blaze: φλέξει θεμέλια ὀρέων, the fire of God's fury that \"will set aflame foundations of mountains\" (Deuteronomy 32:22). Kept apart from ἐμπίμπρημι \"set ablaze\". Chosen by override.")))
 
 (lemma "φλιά" (sense lintel (gloss "lintel" "lintels") (why "(LXX, supplied.) The lintel, the beam over a door (Exodus 12:7, 22-23, the Passover blood put on the lintel and the two doorposts, σταθμοί).")))
 

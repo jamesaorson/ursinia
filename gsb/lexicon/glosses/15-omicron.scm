@@ -339,7 +339,10 @@
     (why "The relative pronoun. The English form follows the referent: \"who/whom\" for persons, \"which\" for things."))
   (sense whatever
     (gloss "whatever")
-    (why "ὅ τι printed as two words, the indefinite relative ὅστις in the neuter: \"whatever\" (Exodus 22:9 ὅ τι οὖν ἂν ᾖ, \"whatever ... it be\"). The τι is aligned with it (τὶς, sense with-relative). Chosen by word override.")))
+    (why "ὅ τι printed as two words, the indefinite relative ὅστις in the neuter: \"whatever\" (Exodus 22:9 ὅ τι οὖν ἂν ᾖ, \"whatever ... it be\"). The τι is aligned with it (τὶς, sense with-relative). Chosen by word override."))
+  (sense anth-phrase
+    (gloss "")
+    (why "The ὧν of ἀνθ’ ὧν \"because\" (Deuteronomy 8:20): the phrase's English is carried by ἀντί (sense because), and ὧν is aligned with it and left unrendered, as ἀνά in ἀνὰ μέσον. Chosen by override.")))
 
 (lemma "ὅσιος" (sense devout (gloss "devout") (why "Devout, hallowed, right before God (Acts 2:27, 13:34-35 τὰ ὅσια Δαυίδ; Titus 1:8; Hebrews 7:26). The neuter plural in the apostate's self-blessing, Ὅσιά μοι γένοιτο, \"May devout [things] come to be to me\", that is, may it go well with me (Deuteronomy 29:19). \"Devout\" pairs with ὁσιότης \"devoutness\" and keeps it apart from ἅγιος \"holy\". (LXX form supplied.)")))
 
@@ -391,7 +394,10 @@
 (lemma "οὐ"
   (sense not
     (gloss "not")
-    (why "The plain negative of fact, always \"not\". English needs \"do\" to negate a simple past (\"did not overtake\"); that \"did\" is part of the verb's tense, aligned with the verb, not a supplied word.")))
+    (why "The plain negative of fact, always \"not\". English needs \"do\" to negate a simple past (\"did not overtake\"); that \"did\" is part of the verb's tense, aligned with the verb, not a supplied word."))
+  (sense unrendered
+    (gloss "")
+    (why "Only the middle negative of οὐδ’ οὐ μή (Deuteronomy 10:17; 13:8; 15:7): Greek piles up negatives for emphasis, but English \"nor not at all will you shelter him\" cancels into a positive. οὐδέ gives \"nor\" and μή \"at all\", as for οὐδὲ μή (\"nor at all will you serve\"), and this οὐ is aligned with the verb and left unrendered. Set by override or pin only.")))
 
 (lemma "οὗ"
   (sense where

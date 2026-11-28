@@ -6,7 +6,7 @@
 (verse 1
   (status draft)
   (literal
-    ("Not" 1)
+    ("Do not," 1 16)
     ("having seen" 2)
     ("the calf" 3 4)
     ("of your" 7)
@@ -17,7 +17,7 @@
     ("wandering" 12)
     ("in" 13)
     ("the way," 14 15)
-    ("do not overlook" 16 (17 overlook "ὑπεροράω"))
+    ("overlook" (17 overlook "ὑπεροράω"))
     ("them;" 18)
     ("with turning" (19 turning "ἀποστροφή"))
     ("you will turn" (20 turn-back "ἀποστρέφω"))

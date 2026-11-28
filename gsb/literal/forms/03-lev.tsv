@@ -387,8 +387,8 @@ form	lemma	tag	sense	note
 ἐξήνθησεν	ἐξανθέω	V-AAI-3S
 ἐξανθήσει	ἐξανθέω	V-FAI-3S
 ὀφθῇ	ὁράω	V-APS-3S	appear	passive of ὁράω, "appear"
-χρὼς	χρώς	N-NSM
-χρῶτα	χρώς	N-ASM
+χρὼς	χρώς	N-NSM	body	the living or healthy flesh showing (Leviticus 13:14-16)
+χρῶτα	χρώς	N-ASM	body	as χρώς
 ἀποκαταστῇ	ἀποκαθίστημι	V-2AAS-3S	be-restored	intransitive second aorist
 ὑγιασθῇ	ὑγιάζω	V-APS-3S
 ὑγιασθὲν	ὑγιάζω	V-APP-NSN
@@ -952,7 +952,7 @@ form	lemma	tag	sense	note
 ἀφωρισμένοι	ἀφορίζω	V-RPP-NPM
 πραθήσονται	πιπράσκω	V-FPI-3P
 ἀντιλήμψῃ	ἀντιλαμβάνω	V-FDI-2S
-παροίκου	πάροικος	A-GSM
+παροίκου	πάροικος	N-GSM
 πλεονασμὸν	πλεονασμός	N-ASM
 ταπεινωθῇ	ταπεινόω	V-APS-3S
 ἐργᾶται	ἐργάζομαι	V-FDI-3S		Attic future of ἐργάζομαι, not the noun ἐργάτης
@@ -962,7 +962,7 @@ form	lemma	tag	sense	note
 δοῦλον	δοῦλος	N-ASM
 δούλων	δοῦλος	N-GPM
 δούλην	δούλη	N-ASF
-παροίκων	πάροικος	A-GPM
+παροίκων	πάροικος	N-GPM
 καταμεριεῖτε	καταμερίζω	V-FAI-2P		Attic future
 κατόχιμοι	κατόχιμος	A-NPM
 μόχθοις	μόχθος	N-DPM

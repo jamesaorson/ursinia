@@ -257,7 +257,7 @@
 
 (lemma "γύψ" (sense vulture (gloss "vulture" "vultures") (why "(LXX, supplied.) The vulture, among the unclean birds (Deuteronomy 14:13; Leviticus 11:14).")))
 
-(lemma "Γώγ" (sense name (gloss "Og") (why "(LXX, supplied.) Swete (Vaticanus) prints Γώγ for Og king of Bashan at Deuteronomy 3:1, 3:13 and 4:47, beside Ὤγ elsewhere (3:3-11): the Hebrew Og begins with ayin, here heard as γ (as Γωλά for Alvah), the same name, so traditional English Og. The Gog of Revelation 20:8 (Ezekiel 38-39) is another bearer of the spelling and will want its own sense.")))
+(lemma "Γώγ" (sense name (gloss "Og") (why "(LXX, supplied.) Swete (Vaticanus) prints Γώγ for Og king of Bashan at Deuteronomy 3:1, 3:13 and 4:47, beside Ὤγ elsewhere (3:3-11): the Hebrew Og begins with ayin, here heard as γ (as Γωλά for Alvah), the same name, so traditional English Og. The Gog of Revelation 20:8 (Ezekiel 38-39) is another bearer of the spelling and will want its own sense.")) (sense gog (gloss "Gog") (why "(LXX, supplied.) Gog, the name in Balaam's oracle (Numbers 24:7 ὑψωθήσεται ἢ Γὼγ βασιλεία, where the Hebrew has Agag) and of Ezekiel 38-39 and Revelation 20:8 (Γὼγ καὶ Μαγώγ). Not Og of Bashan: the Greek gives a different name here, so the English follows the Greek.")))
 
 (lemma "Γωλά" (sense name (gloss "Alvah") (why "(LXX, supplied.) A chief of Esau (Genesis 36:40), Greek Γωλά for the Hebrew Alvah (the Hebrew ayin heard as γ), the same name: traditional English Alvah.")))
 

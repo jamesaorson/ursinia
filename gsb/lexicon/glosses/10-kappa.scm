@@ -721,9 +721,13 @@
     (gloss "make lie down" "made lie down" "makes lie down" "making lie down")
     (why "The active κοιμάω, causative: to put to bed, make lie down (Genesis 24:11, ἐκοίμησεν τὰς καμήλους, of camels made to kneel and rest). Listed under κοιμάομαι, the table's lemma for the verb."))
   (sense fall-asleep (voice active) (intransitive) (verb "fall asleep" "fell asleep" "fallen asleep") (gloss "fall asleep" "fell asleep" "fallen asleep" "falls asleep" "falling asleep")
-    (why "Of death: to fall asleep, die (Genesis 47:30 κοιμηθήσομαι μετὰ τῶν πατέρων μου, \"I will fall asleep with my fathers\"; John 11:11; Acts 7:60; 1 Thessalonians 4:13-15). The sense the first entry foresaw; chosen by word override.")))
+    (why "Of death: to fall asleep, die (Genesis 47:30 κοιμηθήσομαι μετὰ τῶν πατέρων μου, \"I will fall asleep with my fathers\"; John 11:11; Acts 7:60; 1 Thessalonians 4:13-15). The sense the first entry foresaw; chosen by word override."))
+  (sense lodge (voice active) (intransitive) (verb "lodge" "lodged" "lodged") (gloss "lodge" "lodged" "lodges" "lodging")
+    (why "Of things left overnight: to remain through the night, lodge (Deuteronomy 16:4 οὐ κοιμηθήσεται ἀπὸ τῶν κρεῶν ... εἰς τὸ πρωί, of the Passover meat not kept till morning). Shares \"lodge\" with καταλύω, which is a person's halting for the night. Chosen by word override.")))
 
-(lemma "κοίτη" (sense couch (gloss "couch" "couches") (why "(LXX form supplied.) A place to lie, a bed, the marriage bed (Genesis 49:4, Reuben went up ἐπὶ τὴν κοίτην τοῦ πατρός; Luke 11:7; Hebrews 13:4). \"Couch\" because κλίνη has \"bed\".")))
+(lemma "κοίτη" (sense couch (gloss "couch" "couches") (why "(LXX form supplied.) A place to lie, a bed, the marriage bed (Genesis 49:4, Reuben went up ἐπὶ τὴν κοίτην τοῦ πατρός; Luke 11:7; Hebrews 13:4). \"Couch\" because κλίνη has \"bed\"."))
+  (sense emission (gloss "emission" "emissions") (why "In κοίτη σπέρματος, the lying of seed, a discharge of semen: ἄνθρωπος ᾧ ἐὰν ἐξέλθῃ ἐξ αὐτοῦ κοίτη σπέρματος (Leviticus 15:16-18, 32; 18:20 οὐ δώσεις κοίτην σπέρματός σου; the same phrase in Numbers 5:13, 20). A couch does not go forth from a man. Chosen by word override."))
+  (sense lying (gloss "lying") (why "The act of lying with someone, without σπέρματος: οὐ δώσεις τὴν κοίτην σου εἰς σπερματισμόν (Leviticus 18:23), \"you will not give your lying into insemination\"; a couch is not given. \"Lying\" is also the -ing form of ψεύδομαι \"lie\" (speak falsely), unavoidably; the alignment shows which. Chosen by word override.")))
 
 (lemma "κόκκινος" (sense scarlet (gloss "scarlet") (why "Scarlet, dyed with the kermes grain (κόκκος); as a noun, a scarlet thread (Genesis 38:28, 30, the midwife ties τὸ κόκκινον on Zerah's hand; Matthew 27:28; Hebrews 9:19).")))
 

@@ -155,7 +155,7 @@
     ("your" 29)
     ("heart," (27 absorbed) 28)
     ("nor" (30 nor))
-    ("not at all will you bind tight" 31 32 (33 bind-tight "συσφίγγω"))
+    ("at all will you bind tight" (31 unrendered) (32 at-all) (33 bind-tight "συσφίγγω"))
     ("your" 36)
     ("hand" (34 absorbed) 35)
     ("from" 37)

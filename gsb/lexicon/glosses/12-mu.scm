@@ -173,7 +173,8 @@
 
 (lemma "μεθίστημι" (sense stand-aside (intransitive) (verb "stand aside" "stood aside" "stood aside") (gloss "stand aside" "stood aside" "stands aside" "standing aside") (why "(LXX, supplied.) To set in another place, change; the middle and the intransitive tenses, to stand aside, move away: of the king, οὐδὲ μεταστήσεται αὐτοῦ ἡ καρδία, \"nor will his heart stand aside\" (Deuteronomy 17:17). \"Stand aside\" keeps ἵστημι \"stand\" and keeps it apart from μεταπίπτω \"shift\", μετατίθημι \"transfer\" and ἐξαίρω \"remove\". The transitive \"remove\" of Luke 16:4, Acts 13:22 will need its own sense.")))
 
-(lemma "μεθύσκω"(sense get-drunk (voice active) (gloss "get drunk" "got drunk" "gotten drunk" "gets drunk" "getting drunk") (why "To make drunk; the passive, to get drunk (Genesis 9:21, Noah ἐμεθύσθη; Luke 12:45; Ephesians 5:18). The passive is rendered as the intransitive \"get drunk\".")))
+(lemma "μεθύσκω"(sense get-drunk (voice active) (gloss "get drunk" "got drunk" "gotten drunk" "gets drunk" "getting drunk") (why "To make drunk; the passive, to get drunk (Genesis 9:21, Noah ἐμεθύσθη; Luke 12:45; Ephesians 5:18). The passive is rendered as the intransitive \"get drunk\"."))
+  (sense make-drunk (verb "make drunk" "made drunk" "made drunk") (gloss "make drunk" "made drunk" "makes drunk" "making drunk") (why "The active, transitive: to make drunk, drench: μεθύσω τὰ βέλη μου ἀφ’ αἵματος, \"I will make drunk my shafts from blood\" (Deuteronomy 32:42). Chosen by form row for the active forms.")))
 
 (lemma "μέλας" (sense black (gloss "black") (why "(LXX, supplied.) Black, dark: θρὶξ μέλαινα \"black hair\" (Leviticus 13:37; Matthew 5:36; Revelation 6:5, 12).")))
 

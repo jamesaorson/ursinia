@@ -625,7 +625,7 @@
     ("many" 15)
     ("and" 16)
     ("mightier" (17 mighty "δυνατός"))
-    ("of you," 18)
+    ("than you," 18)
     ("and" 19)
     ("cities" 20)
     ("great" 21)
@@ -819,9 +819,9 @@
     ("because of" (5 because-of))
     ("you" 6)
     ("saying," 7)
-    ("Not even" 8)
+    ("Nor" (8 nor))
     ("you" 9)
-    ("will not go in at all" 10 11 12)
+    ("will go in at all" (10 unrendered) (11 at-all) 12)
     ("there." 13)))
 
 (verse 38

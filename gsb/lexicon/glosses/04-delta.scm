@@ -211,7 +211,8 @@
 
 (lemma "διαμαρτυρία" (sense warning (dative "with") (gloss "warning" "warnings") (why "(LXX, supplied.) A solemn protest, warning (Genesis 43:3 Διαμαρτυρίᾳ διαμεμαρτύρηται ἡμῖν, \"With warning he has warned us\", the Greek echoing the Hebrew doubled verb). The noun of διαμαρτύρομαι \"warn\".")))
 
-(lemma "διαμαρτύρομαι" (sense warn (dative "") (gloss "warn" "warned" "warns" "warning") (why "(LXX form supplied.) To call to witness, protest, warn solemnly (Genesis 43:3, Joseph's warning to the brothers; Luke 16:28 ὅπως διαμαρτύρηται αὐτοῖς; Acts 20:24 \"testify solemnly\"). \"Warn\" for the Genesis use; the dative is the one warned. The New Testament's \"testify solemnly\" may become its own sense.")))
+(lemma "διαμαρτύρομαι" (sense warn (dative "") (gloss "warn" "warned" "warns" "warning") (why "(LXX form supplied.) To call to witness, protest, warn solemnly (Genesis 43:3, Joseph's warning to the brothers; Luke 16:28 ὅπως διαμαρτύρηται αὐτοῖς; Acts 20:24 \"testify solemnly\"). \"Warn\" for the Genesis use; the dative is the one warned. The New Testament's \"testify solemnly\" may become its own sense."))
+  (sense call-to-witness (verb "call to witness" "called to witness" "called to witness") (gloss "call to witness" "called to witness" "calls to witness" "calling to witness") (why "(LXX.) With an accusative of the witnesses: to call them to witness, the dative being the ones they witness to (Deuteronomy 30:19 διαμαρτύρομαι ὑμῖν σήμερον τόν τε οὐρανὸν καὶ τὴν γῆν, \"I call to witness to you today both the heaven and the earth\"; also 4:26). \"Warn\" there would make heaven and earth the ones warned. Chosen by word override where the accusative names the witnesses.")))
 
 (lemma "διαμερίζω" (sense divide-up (gloss "divide up" "divided up" "divides up" "dividing up") (why "To divide up, distribute in parts (Genesis 10:25, in Peleg's days ἡ γῆ διεμερίσθη; Luke 11:17; 23:34; Acts 2:3). \"Divide up\" so as not to share bare \"divide\" with διαιρέω.")))
 
@@ -269,7 +270,8 @@
 (lemma "διαστέλλω" (sense part (gloss "part" "parted" "parts" "parting") (why "To set apart, divide, separate (Genesis 25:23, the two peoples \"will be parted\" from Rebekah's womb). \"Part\" keeps it apart from διαχωρίζω \"separate\" and διαιρέω. The New Testament's middle \"give orders, charge\" (Mark 7:36) will be its own sense."))
   (sense specify (gloss "specify" "specified" "specifies" "specifying") (why "To set out distinctly, define (Genesis 30:28 διάστειλον τὸν μισθόν σου πρὸς μέ, Laban to Jacob: name the wage). \"Part your wage\" would read as sharing it.")))
 
-(lemma "διαστρέφω" (sense divert (gloss "divert" "diverted" "diverts" "diverting") (why "To turn aside, twist away (Exodus 5:4 διαστρέφετε τὸν λαόν μου ἀπὸ τῶν ἔργων, \"you divert my people from the works\"). The New Testament's \"pervert\" (Luke 9:41; Acts 13:10; 20:30) becomes a second sense when first needed.")))
+(lemma "διαστρέφω" (sense divert (gloss "divert" "diverted" "diverts" "diverting") (why "To turn aside, twist away (Exodus 5:4 διαστρέφετε τὸν λαόν μου ἀπὸ τῶν ἔργων, \"you divert my people from the works\"). The New Testament's \"pervert\" (Luke 9:41; Acts 13:10; 20:30) becomes a second sense when first needed."))
+  (sense pervert (gloss "pervert" "perverted" "perverts" "perverting") (why "To twist out of the right way, pervert; the perfect passive participle, perverted: γενεὰ σκολιὰ καὶ διεστραμμένη (Deuteronomy 32:5), the phrase of Philippians 2:15 and of Luke 9:41 ὦ γενεὰ ἄπιστος καὶ διεστραμμένη. Chosen by override or form row.")))
 
 (lemma "διασῴζω" (sense rescue (gloss "rescue" "rescued" "rescues" "rescuing") (why "To bring safely through, rescue; passive, escape to safety (Genesis 19:19 οὐ δυνήσομαι διασωθῆναι εἰς τὸ ὄρος; Acts 27:44; 28:1; 1 Peter 3:20). \"Rescue\" keeps it apart from σῴζω \"save\".")))
 

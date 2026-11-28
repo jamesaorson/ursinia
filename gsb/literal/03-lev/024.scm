@@ -32,7 +32,7 @@
     ("to burn" (14 burn "καίω"))
     ("lamp" 15)
     ("through" 16)
-    ("every" (17 every))))
+    ("all" 17)))
 
 (verse 3
   (status draft)
@@ -144,7 +144,7 @@
     ("[the]")
     ("Lord" 7)
     ("through" 8)
-    ("every," (9 every))
+    ("all," 9)
     ("in sight of" 10)
     ("the sons" 11 12)
     ("of Israel" 13)

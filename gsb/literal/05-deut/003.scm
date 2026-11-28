@@ -237,7 +237,7 @@
   (status draft)
   (literal
     ("because" (1 because))
-    ("except" 2)
+    ("only" (2 only))
     ("Og" (3 name "Ὤγ"))
     ("king" 4)
     ("of Bashan" (5 name "Βασάν"))

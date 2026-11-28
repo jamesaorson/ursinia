@@ -320,5 +320,5 @@
     ("of Moab" (18 name "Μωάβ"))
     ("upon" 19)
     ("Jordan" (20 unrendered) 21)
-    ("by" (22 by))
+    ("toward" (22 toward))
     ("Jericho." 23)))

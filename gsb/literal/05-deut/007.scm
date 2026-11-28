@@ -20,7 +20,7 @@
     ("there" 15)
     ("to inherit," 16)
     ("and" 17)
-    ("he/she/it will uplift" (18 uplift "ἐξαίρω"))
+    ("he/she/it will remove" (18 remove "ἐξαίρω"))
     ("great" 20)
     ("nations" 19)
     ("from" 21)
@@ -44,7 +44,7 @@
     ("nations" 39)
     ("and" 41)
     ("stronger" (42 strong "ἰσχυρός"))
-    ("of you," 43)))
+    ("than you," 43)))
 
 (verse 2
   (status draft)

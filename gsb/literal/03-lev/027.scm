@@ -49,7 +49,7 @@
     ("fifty" 14)
     ("didrachms" 15)
     ("of silver" 16)
-    ("to the holy" 17 (19 attributive) 20)
+    ("by the holy" 17 (19 attributive) 20)
     ("balance;" (18 balance "σταθμός"))))
 
 (verse 4
@@ -484,7 +484,7 @@
     ("every" (2 every))
     ("price" (3 price))
     ("will be" 4)
-    ("to holy" 6)
+    ("by holy" 6)
     ("weight-stones;" (5 weight-stone "στάθμιον"))
     ("twenty" 7)
     ("obols" (8 obol "ὀβολός"))

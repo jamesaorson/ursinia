@@ -149,7 +149,8 @@
 
 (lemma "ἁδρύνω" (sense grow-up (voice active) (intransitive) (verb "grow up" "grew up" "grown up") (gloss "grow up" "grew up" "grown up" "grows up" "growing up") (why "(LXX, supplied.) To ripen, bring to maturity; passive, to grow up, come of age (Exodus 2:10 ἁδρυνθέντος δὲ τοῦ παιδίου, the child having grown up). The passive is rendered active, \"grow up\"; kept apart from αὐξάνω \"grow\".")))
 
-(lemma "ἀδυνατέω" (sense be-impossible (intransitive) (verb "be impossible" "was impossible" "been impossible") (gloss "be impossible" "is impossible" "was impossible" "been impossible" "being impossible" "is not impossible") (why "(LXX, supplied.) To be impossible, unable (Genesis 18:14 μὴ ἀδυνατεῖ παρὰ τῷ θεῷ ῥῆμα; Luke 1:37 echoes it, οὐκ ἀδυνατήσει παρὰ τοῦ θεοῦ πᾶν ῥῆμα; Matthew 17:20). \"Be impossible\" keeps the δυνατός root (\"possible\") visible.")))
+(lemma "ἀδυνατέω" (sense be-impossible (intransitive) (verb "be impossible" "was impossible" "been impossible") (gloss "be impossible" "is impossible" "was impossible" "been impossible" "being impossible" "is not impossible") (why "(LXX, supplied.) To be impossible, unable (Genesis 18:14 μὴ ἀδυνατεῖ παρὰ τῷ θεῷ ῥῆμα; Luke 1:37 echoes it, οὐκ ἀδυνατήσει παρὰ τοῦ θεοῦ πᾶν ῥῆμα; Matthew 17:20). \"Be impossible\" keeps the δυνατός root (\"possible\") visible."))
+  (sense be-unable (intransitive) (verb "be unable" "was unable" "been unable") (gloss "be unable" "is unable" "was unable" "been unable" "being unable") (why "Of a person: to be without strength or means, be unable (Leviticus 25:35 ἀδυνατήσει ταῖς χερσίν, your brother becomes unable with the hands, that is, cannot support himself). \"Be impossible\" said of a man would say something else; the same root, ἀ-δυνατός. Chosen by word override.")))
 
 (lemma "ᾄδω" (sense sing (dative "to") (verb "sing" "sang" "sung") (gloss "sing" "sang" "sung" "sings" "singing") (why "To sing (Exodus 15:1, 21, the song of the sea; Ephesians 5:19; Revelation 5:9; 15:3, the song of Moses). Its noun is ᾠδή \"song\".")))
 
@@ -656,7 +657,8 @@
 (lemma "ἀνίατος" (sense incurable (gloss "incurable") (why "(LXX, supplied.) Not to be healed (ἰάομαι): ὀπισθότονος ἀνίατος, θυμὸς ἀσπίδων ἀνίατος (Deuteronomy 32:24, 33).")))
 
 (lemma "ἀνίημι" (sense spare(gloss "spare" "spared" "spares" "sparing") (why "(LXX, supplied.) To let go, let up on, and so spare (Genesis 18:24 οὐκ ἀνήσεις τὸν τόπον \"will you not spare the place\"; Hebrews 13:5, \"let go\"; Acts 16:26). \"Spare\" for the sense of Genesis 18; \"let go, loosen\" (Acts 16:26; 27:40) will be its own sense, kept apart from ἀφίημι \"forgive\"."))
-  (sense let-loose (verb "let loose" "let loose" "let loose") (gloss "let loose" "lets loose" "letting loose") (why "(LXX form supplied.) To let go free, let loose, of a plant spreading unchecked (Genesis 49:21 στέλεχος ἀνειμένον, \"let loose stem\"); also Acts 16:26; 27:40, unfastened. \"Let loose\" keeps it apart from λύω \"loose\".")))
+  (sense let-loose (verb "let loose" "let loose" "let loose") (gloss "let loose" "lets loose" "letting loose") (why "(LXX form supplied.) To let go free, let loose, of a plant spreading unchecked (Genesis 49:21 στέλεχος ἀνειμένον, \"let loose stem\"); also Acts 16:26; 27:40, unfastened. \"Let loose\" keeps it apart from λύω \"loose\"."))
+  (sense abandon (gloss "abandon" "abandoned" "abandons" "abandoning") (why "(LXX sense, supplied.) To let go of a person, give up, abandon, said of God's promise beside ἐγκαταλείπω \"forsake\" (Deuteronomy 31:6 οὔτε μή σε ἀνῇ οὔτε μή σε ἐνκαταλίπῃ; 31:8; Hebrews 13:5 Οὐ μή σε ἀνῶ). \"Spare\" there would reverse the promise. Chosen by word override.")))
 
 (lemma "ἀνίστημι" (sense stand-up (gloss "stand up" "stood up" "stands up" "standing up") (why "Intransitive: to stand up, rise up (Genesis 4:8; the resurrection verb of the New Testament). \"Stand up\" so as not to share \"rise\" with ἀνατέλλω."))
   (sense set-up
@@ -688,7 +690,10 @@
 (lemma "ἀντί"
   (sense in-place-of
     (gloss "in place of")
-    (why "(Supplied in Genesis 2:21, where it is elided ἀντ’.) Substitution: \"in place of\" (Matthew 2:22; 20:28, a ransom in place of many). \"Instead of\" would serve equally; one phrase is chosen and kept.")))
+    (why "(Supplied in Genesis 2:21, where it is elided ἀντ’.) Substitution: \"in place of\" (Matthew 2:22; 20:28, a ransom in place of many). \"Instead of\" would serve equally; one phrase is chosen and kept."))
+  (sense because
+    (gloss "because")
+    (why "ἀνθ’ ὧν, \"in return for which [things]\", the Septuagint's idiom for \"because\" (Deuteronomy 8:20; also Genesis 22:18, Leviticus 26:43): word for word \"in place of which you did not hear\" does not read. ἀντί carries the English; ὧν is aligned with it (ὅς, sense anth-phrase). Shares \"because\" with ὅτι. Chosen by override.")))
 
 (lemma "ἀντίζηλος" (sense rival (person) (gloss "rival" "rivals") (why "(LXX, supplied.) Jealous against another, a rival: of a second wife taken beside her sister (Leviticus 18:18 γυναῖκα ἐπὶ ἀδελφῇ αὐτῆς οὐ λήμψῃ ἀντίζηλον, \"you will not take woman upon her sister [as] rival\"). From ἀντί + ζῆλος \"jealousy\".")))
 

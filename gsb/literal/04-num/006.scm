@@ -33,6 +33,7 @@
     ("vow" (15 vow "εὔχομαι"))
     ("vow" 16)
     ("to purge" (17 purge "ἀφαγνίζω"))
+    ("[oneself in]")
     ("purity" (18 purity "ἁγνεία"))
     ("to [the] Lord" 19)))
 

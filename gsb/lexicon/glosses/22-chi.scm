@@ -230,7 +230,8 @@
 
 (lemma "χρῶμα" (sense hue (gloss "hue" "hues") (why "(LXX, supplied.) Color, the coloring of a surface: ἡ ὄψις τοῦ χρώματος τοῦ προσώπου αὐτοῦ (Exodus 34:29-30), the look of the skin of Moses' face, glorified. \"Hue\" because χρόα has \"color\" and χρώς \"skin\".")))
 
-(lemma "χρώς" (sense skin (gloss "skin" "skins") (why "(LXX, supplied.) The skin, the surface of the body: καλύψαι ἀσχημοσύνην χρωτὸς αὐτῶν \"to cover shame of their skin\" (Exodus 28:42). It shares \"skin\" with δέρμα, unavoidably: \"flesh\" is σάρξ's and \"body\" σῶμα's; χρόα is \"color\".")))
+(lemma "χρώς" (sense skin (gloss "skin" "skins") (why "(LXX, supplied.) The skin, the surface of the body: καλύψαι ἀσχημοσύνην χρωτὸς αὐτῶν \"to cover shame of their skin\" (Exodus 28:42). It shares \"skin\" with δέρμα, unavoidably: \"flesh\" is σάρξ's and \"body\" σῶμα's; χρόα is \"color\"."))
+  (sense body (gloss "body" "bodies") (why "The body as a surface, the person's flesh under the skin, where δέρμα beside it is the skin itself: ἐν δέρματι χρωτὸς αὐτοῦ, \"in skin of his body\" (Leviticus 13:2-21), and χρὼς ζῶν/ὑγιής, the living or healthy flesh showing (13:14-16); \"skin of his skin\" said nothing. It shares \"body\" with σῶμα, unavoidably (\"flesh\" is σάρξ's, which stands beside δέρμα in 13:39, 43); the alignment shows which. Chosen by word override and form row in Leviticus.")))
 
 (lemma "Χωβάλ" (sense name (gloss "Hobah") (why "(LXX, supplied.) Genesis 14:15, the place on the left of Damascus, Greek Χωβάλ for the Hebrew Hobah; traditional English Hobah, the same place in a Greek spelling.")))
 

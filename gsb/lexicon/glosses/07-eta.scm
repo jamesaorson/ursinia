@@ -4,7 +4,8 @@
 
 (lemma "ἤ" (sense or (gloss "or") (why "Or (Genesis 27:21 εἰ σὺ εἶ ὁ υἱός μου Ἠσαὺ ἢ οὔ; Matthew 5:17). After a comparative, \"than\", and in ἀλλ’ ἤ, \"except\", it will take its own senses."))
   (sense than (gloss "than") (why "After a comparative or μᾶλλον: than (Genesis 19:9 σὲ κακώσομεν μᾶλλον ἢ ἐκείνους; John 3:19; Acts 5:29). Chosen by word override."))
-  (sense alla-phrase (gloss "") (why "In ἀλλ’ ἤ, \"but rather, except\" (Genesis 19:2 Οὐχί, ἀλλ’ ἢ ἐν τῇ πλατείᾳ καταλύσομεν; 2 Corinthians 1:13): the phrase (gsb/literal/phrases.scm) gives its English to ἀλλά, and ἤ is aligned with it and left unrendered.")))
+  (sense alla-phrase (gloss "") (why "In ἀλλ’ ἤ, \"but rather, except\" (Genesis 19:2 Οὐχί, ἀλλ’ ἢ ἐν τῇ πλατείᾳ καταλύσομεν; 2 Corinthians 1:13): the phrase (gsb/literal/phrases.scm) gives its English to ἀλλά, and ἤ is aligned with it and left unrendered."))
+  (sense prin-phrase (gloss "") (why "In πρὶν ἤ, \"before\" (Numbers 11:33 πρὶν ἢ ἐκλείπειν; Genesis 29:26; Matthew 1:18): one conjunction, so ἤ is aligned with πρίν's \"before\" and left unrendered; \"before or\" does not read. Chosen by word override or pin until the phrase is a rule.")))
 
 (lemma "ἦ" (sense verily (gloss "verily") (why "(LXX, supplied.) The affirming particle, in oaths with μήν: ἦ μήν, \"verily surely\" (Exodus 22:8, 11, the keeper swears ἦ μὴν μὴ αὐτὸν πεπονηρεῦσθαι). Not ἤ \"or\". \"Verily\" because ἀληθῶς has \"truly\" and μήν \"surely\".")))
 

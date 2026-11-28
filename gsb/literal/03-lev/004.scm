@@ -38,7 +38,7 @@
     ("and" 21)
     ("make" 22)
     ("one" 23)
-    ("one" 24)
+    ("certain" (24 certain))
     ("from" 25)
     ("them;" 26)))
 

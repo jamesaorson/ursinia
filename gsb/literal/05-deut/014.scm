@@ -46,7 +46,7 @@
   (status draft)
   (literal
     ("You will not eat" 1 (2 eat "ἐσθίω"))
-    ("every" (3 every))
+    ("any" (3 any))
     ("abomination." 4)))
 
 (verse 4

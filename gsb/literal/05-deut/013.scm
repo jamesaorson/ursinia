@@ -222,7 +222,7 @@
     ("upon" 18)
     ("him/it," 19)
     ("nor" (20 nor))
-    ("not at all will you shelter" 21 22 (23 shelter "σκεπάζω"))
+    ("at all will you shelter" (21 unrendered) (22 at-all) (23 shelter "σκεπάζω"))
     ("him/it." 24)))
 
 (verse 9

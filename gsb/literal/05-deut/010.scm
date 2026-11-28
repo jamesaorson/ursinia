@@ -418,8 +418,8 @@
     ("who" 24)
     ("does not marvel at" 25 (26 marvel-at "θαυμάζω"))
     ("face" 27)
-    ("not even" 28)
-    ("will not take at all" 29 30 31)
+    ("nor" (28 nor))
+    ("will take at all" (29 unrendered) (30 at-all) 31)
     ("gift;" 32)))
 
 (verse 18

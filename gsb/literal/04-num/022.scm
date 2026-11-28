@@ -16,7 +16,7 @@
     ("of Moab" (9 name "Μωάβ"))
     ("beside" 10)
     ("Jordan" (11 unrendered) 12)
-    ("according to" 13)
+    ("toward" (13 toward))
     ("Jericho." 14)))
 
 (verse 2

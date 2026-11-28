@@ -26,7 +26,7 @@
 
 (lemma "Βαλαάν" (sense name (gloss "Bilhan") (why "(LXX, supplied.) A son of Ezer, the Horite Σάαρ (Genesis 36:27), Greek Βαλαάν; traditional English Bilhan.")))
 
-(lemma "Βαλαεννών" (sense name (gloss "Baal-hanan") (why "(LXX, supplied.) A king of Edom, son of Achbor (Genesis 36:38-39), Greek Βαλαεννών; traditional English Baal-hanan.")))
+(lemma "Βαλαεννών" (sense name (gloss "Baal-hanan" "Baal") (why "(LXX, supplied.) A king of Edom, son of Achbor (Genesis 36:38-39), Greek Βαλαεννών; traditional English Baal-hanan.")))
 
 (lemma "Βαλάκ"(sense name (gloss "Balak") (why "The New Testament's Balak (Revelation 2:14). At Genesis 14:2, 8 Swete prints Βάλακ, the Greek name of the city the Hebrew calls Bela (Zoar); the English follows the Greek name, as Θόβελ is \"Tubal\".")))
 

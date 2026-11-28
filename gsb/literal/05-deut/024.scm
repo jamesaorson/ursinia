@@ -340,7 +340,7 @@
     ("needy" (13 needy "πένης"))
     ("and" 15)
     ("in" 16)
-    ("him" 17)
+    ("him/it" 17)
     ("he/she/it has" 18)
     ("the hope," 19 20)
     ("and" 21)

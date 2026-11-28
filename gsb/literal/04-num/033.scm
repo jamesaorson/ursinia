@@ -545,12 +545,12 @@
     ("pitched camp" (7 pitch-camp "παρεμβάλλω"))
     ("in" 8)
     ("the wilderness" 9 10)
-    ("Sin;" (11 name "Σείν"))
+    ("Zin;" (11 zin "Σείν"))
     ("and" 12)
     ("they departed" (13 depart "ἀπαίρω"))
     ("out of" 14)
     ("the wilderness" 15 16)
-    ("Sin" (17 name "Σείν"))
+    ("Zin" (17 zin "Σείν"))
     ("and" 18)
     ("pitched camp" (19 pitch-camp "παρεμβάλλω"))
     ("into" 20)
@@ -753,7 +753,7 @@
     ("of Moab," (10 name "Μωάβ"))
     ("upon" 11)
     ("Jordan" (12 unrendered) 13)
-    ("by" (14 by))
+    ("toward" (14 toward))
     ("Jericho;" 15)))
 
 (verse 49
@@ -786,7 +786,7 @@
     ("of Moab" (9 name "Μωάβ"))
     ("beside" 10)
     ("Jordan" (11 unrendered) 12)
-    ("by" (13 by))
+    ("toward" (13 toward))
     ("Jericho" 14)))
 
 (verse 51

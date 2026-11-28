@@ -589,7 +589,7 @@
     ("battled" 13)
     ("king" 14)
     ("of Moab" (15 name "Μωάβ"))
-    ("the former," 16 17)
+    ("formerly," (16 unrendered) 17)
     ("and" 18)
     ("they took" 19)
     ("all" 20)

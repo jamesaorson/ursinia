@@ -151,7 +151,7 @@
     ("and" 10)
     ("Evi" (11 unrendered) (12 name "Εὐείν"))
     ("and" 13)
-    ("Shur" (14 unrendered) (15 name "Σούρ"))
+    ("Zur" (14 unrendered) (15 zur "Σούρ"))
     ("and" 16)
     ("Rekem" (17 unrendered) (18 name "Ῥόκομ"))
     ("and" 19)

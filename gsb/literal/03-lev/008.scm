@@ -94,7 +94,7 @@
   (literal
     ("And" 1)
     ("Moses" 3)
-    ("offered" 2)
+    ("brought forward" (2 bring-forward))
     ("Aaron" (4 unrendered) 5)
     ("and" 6)
     ("his" 9)
@@ -502,7 +502,7 @@
     ("Moses" 6)
     ("took" 5)
     ("from" 7)
-    ("his" 10)
+    ("his/its" 10)
     ("blood" (8 absorbed) 9)
     ("and" 11)
     ("laid on" 12)

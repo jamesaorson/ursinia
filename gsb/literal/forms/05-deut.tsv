@@ -1335,7 +1335,7 @@ form	lemma	tag	sense	note
 ἀπολωλεκὸς	ἀπόλλυμι	V-RAP-NSN
 ἐφρόνησαν	φρονέω	V-AAI-3P
 καταδεξάσθωσαν	καταδέχομαι	V-ADM-3P
-ἐπιόντα	ἔπειμι	V-PAP-ASM
+ἐπιόντα	ἔπειμι	V-PAP-ASM	come-on	from εἶμι "go" (ἐπι- + ἰ-), not ἔπειμι "be on"
 διώξεται	διώκω	V-FMI-3S
 μετακινήσουσιν	μετακινέω	V-FAI-3P
 κληματὶς	κληματίς	N-NSF
@@ -1359,7 +1359,7 @@ form	lemma	tag	sense	note
 βοηθησάτωσαν	βοηθέω	V-AAM-3P
 σκεπασταί	σκεπαστής	N-NPM
 παροξυνῶ	παροξύνω	V-FAI-1S
-μεθύσω	μεθύσκω	V-FAI-1S
+μεθύσω	μεθύσκω	V-FAI-1S	make-drunk	the active is transitive
 ἐνισχυσάτωσαν	ἐνισχύω	V-AAM-3P
 ἀνταποδώσει	ἀνταποδίδωμι	V-FAI-3S
 ἐκκαθαριεῖ	ἐκκαθαίρω	V-FAI-3S
@@ -1374,3 +1374,7 @@ form	lemma	tag	sense	note
 ἀσεβῶν	ἀσεβέω	V-PAP-NSM		participle after the article (ὁ ἀσεβῶν, Deut 25:2)
 ζῇς	ζάω	V-PAI-2S
 ζῇς	ζάω	V-PAS-2S		subjunctive after ἵνα (Deut 30:6, 30:19 ἵνα ζῇς σύ); the spelling is both
+ἔσχατον	ἔσχατος	A-ASN		adverbial "last" (Deut 31:27, 29 ἔσχατον τοῦ θανάτου μου), not the superlative "most last" of the New Testament tag
+ἔσχατον	ἔσχατος	A-ASM
+παραζηλώσω	παραζηλόω	V-FAI-1S		future (Deut 32:21 κἀγὼ παραζηλώσω, Romans 10:19)
+παραζηλώσω	παραζηλόω	V-AAS-1S

@@ -139,7 +139,8 @@
 
 (lemma "παρεπίδημος" (sense temporary-resident (person) (gloss "temporary resident" "temporary residents") (why "One staying for a time among a foreign people, a temporary resident (Genesis 23:4, Πάροικος καὶ παρεπίδημος, taken up in Hebrews 11:13 and 1 Peter 2:11, \"strangers and pilgrims\"). Kept apart from πάροικος \"sojourner\" and ξένος, which will take \"stranger\".")))
 
-(lemma "παρέρχομαι" (sense pass-by(gloss "pass by" "passed by" "passes by" "passing by") (why "To go past, pass by (Genesis 18:3 μὴ παρέλθῃς τὸν παῖδά σου; 18:5; Mark 6:48); \"pass away\" (Matthew 24:35) will be its own sense.")))
+(lemma "παρέρχομαι" (sense pass-by(gloss "pass by" "passed by" "passes by" "passing by") (why "To go past, pass by (Genesis 18:3 μὴ παρέλθῃς τὸν παῖδά σου; 18:5; Mark 6:48); \"pass away\" (Matthew 24:35) will be its own sense."))
+  (sense pass (gloss "pass" "passed" "passes" "passing") (why "(LXX sense, supplied.) To pass over into, enter, of entering a covenant (Deuteronomy 29:12 παρελθεῖν ἐν τῇ διαθήκῃ Κυρίου, \"to pass in the covenant of the Lord\"). \"Pass by\" there would mean bypassing the covenant, the opposite. Chosen by word override.")))
 
 (lemma "παρθένιον" (sense maidenhood (gloss "maidenhood") (plural "maidenhood") (why "(LXX, supplied.) The neuter of παρθένιος \"maidenly\" used as a noun, in the plural τὰ παρθένια: a girl's maidenhood and the token of it, the cloth the parents spread before the elders (Deuteronomy 22:14-20). \"Maidenhood\" keeps it apart from παρθένος \"virgin\" and leaves the New Testament's παρθενία (Luke 2:36) its own word; the Greek plural is one thing in English.")))
 
@@ -438,7 +439,8 @@
 
 (lemma "πίστις" (sense faith (gloss "faith") (why "Faith, trust, faithfulness: υἱοὶ οἷς οὐκ ἔστιν πίστις ἐν αὐτοῖς (Deuteronomy 32:20); Matthew 8:10; Romans 1:17; Hebrews 11:1. (LXX form supplied.)")))
 
-(lemma "πιστός" (sense faithful (gloss "faithful") (why "Faithful, trustworthy (Deuteronomy 7:9, θεὸς πιστός, ὁ φυλάσσων διαθήκην; 1 Corinthians 1:9; 10:13 πιστὸς ὁ θεός; Hebrews 10:23). The adjective of πίστις and πιστεύω; \"believing\" (John 20:27) may become its own sense.")))
+(lemma "πιστός" (sense faithful (gloss "faithful") (why "Faithful, trustworthy (Deuteronomy 7:9, θεὸς πιστός, ὁ φυλάσσων διαθήκην; 1 Corinthians 1:9; 10:13 πιστὸς ὁ θεός; Hebrews 10:23). The adjective of πίστις and πιστεύω; \"believing\" (John 20:27) may become its own sense."))
+  (sense sure (gloss "sure") (why "(LXX sense, supplied.) Of things: lasting, sure, that can be counted on to stay (Deuteronomy 28:59 νόσους πονηρὰς καὶ πιστάς, diseases that do not leave). \"Faithful\" there would praise the diseases. Chosen by word override.")))
 
 (lemma "πίων" (sense fat (gloss "fat") (why "(LXX, supplied.) Fat, rich, of bread and of land (Genesis 49:15, the land ὅτι πίων; 49:20 πίων αὐτοῦ ὁ ἄρτος). The adjective of πιότης \"fatness\"; the noun στέαρ also has \"fat\", the substance, and πλούσιος has \"rich\".")))
 
@@ -501,7 +503,8 @@
 
 (lemma "πλημμέλησις" (sense trespassing (gloss "trespassing" "trespassings") (why "(LXX, supplied.) The act of trespassing, the -σις noun of πλημμελέω \"trespass\": ἐπλημμέλησεν γὰρ πλημμέλησιν \"for he/she/it trespassed trespassing\" (Leviticus 5:19, the cognate accusative). \"Trespassing\" because πλημμέλεια has \"trespass\"; it shares the -ing form of the verb, unavoidably.")))
 
-(lemma "πλήν" (sense except (gloss "except") (why "Except, besides (with the genitive).")))
+(lemma "πλήν" (sense except (gloss "except") (why "Except, besides (with the genitive)."))
+  (sense only (gloss "only") (why "Adverbial πλήν, \"only\", restricting a whole statement rather than excepting a genitive (Deuteronomy 3:11 πλὴν Ὢγ ... κατελείφθη, \"only Og ... was left\"). Chosen by override.")))
 
 (lemma "πλήρης" (sense full (gloss "full") (why "Full (Genesis 27:27 ὡς ὀσμὴ ἀγροῦ πλήρους; John 1:14; Acts 6:3). Kept apart from πληρόω \"fill\". (LXX form supplied.)")))
 
@@ -861,7 +864,8 @@
 
 (lemma "προσφάτως" (sense recently (gloss "recently") (why "(LXX, supplied.) Lately, newly (πρόσφατος \"fresh\"): Ἐὰν δέ τις λάβῃ γυναῖκα προσφάτως, the newly married man is free of war for a year (Deuteronomy 24:5).")))
 
-(lemma "προσφέρω" (sense offer (gloss "offer" "offered" "offers" "offering") (why "To bring to, offer (a sacrifice): Genesis 4:7; Hebrews 11:4.")))
+(lemma "προσφέρω" (sense offer (gloss "offer" "offered" "offers" "offering") (why "To bring to, offer (a sacrifice): Genesis 4:7; Hebrews 11:4."))
+  (sense bring-forward (verb "bring forward" "brought forward" "brought forward") (gloss "bring forward" "brought forward" "brings forward" "bringing forward") (why "To bring to someone, of persons or things handed over rather than offered: Moses brought Aaron and his sons forward (Leviticus 8:6); the sons of Aaron brought the blood forward to him (Leviticus 9:9, 12, 18), the priest doing the offering. \"Offer\" there would make the blood or the men the sacrifice. Kept apart from προσάγω \"bring near\". Chosen by word override.")))
 
 (lemma "προσχέω" (sense pour (gloss "pour" "poured" "pours" "pouring") (why "(LXX, supplied.) To pour on or against: Moses poured the other half of the blood πρὸς τὸ θυσιαστήριον (Exodus 24:6; 29:16, 21; Leviticus 1:5, 11; 3:2). Plain \"pour\", the preposition after it giving the direction; ἐγχέω is \"pour in\", ἐπιχέω \"pour on\".")))
 
@@ -920,7 +924,8 @@
 
 (lemma "πτερόν" (sense feather (gloss "feather" "feathers") (why "(LXX, supplied.) A feather, plumage (Leviticus 1:16 σὺν τοῖς πτεροῖς, the crop removed with the feathers). \"Feather\" keeps it apart from πτέρυξ \"wing\" and πτερύγιον \"little wing\".")))
 
-(lemma "πτερύγιον" (sense little-wing (gloss "little wing" "little wings") (plural "little wings") (why "A little wing (diminutive of πτέρυξ \"wing\"), and so a wing-like edge or tip: τὰ δύο πτερύγια at the top of the oracle (Exodus 39:19). The πτερύγιον of the temple (Matthew 4:5; Luke 4:9) may need its own sense. (LXX form supplied.)")))
+(lemma "πτερύγιον" (sense little-wing (gloss "little wing" "little wings") (plural "little wings") (why "A little wing (diminutive of πτέρυξ \"wing\"), and so a wing-like edge or tip: τὰ δύο πτερύγια at the top of the oracle (Exodus 39:19). The πτερύγιον of the temple (Matthew 4:5; Luke 4:9) may need its own sense. (LXX form supplied.)"))
+  (sense fin (gloss "fin" "fins") (why "Of water creatures, the fin, the swimming \"little wing\" of a fish: πάντα ὅσα ἐστὶν αὐτοῖς πτερύγια καὶ λεπίδες, the clean creatures of the waters (Leviticus 11:9-12; the same law in Deuteronomy 14:9-10). \"Little wings\" there would give fish wings. Chosen by word override.")))
 
 (lemma "πτέρυξ" (sense wing (gloss "wing" "wings") (why "A wing (Exodus 19:4, ὡσεὶ ἐπὶ πτερύγων ἀετῶν; Matthew 23:37; Revelation 12:14, the two wings of the great eagle). (LXX form supplied.)")))
 

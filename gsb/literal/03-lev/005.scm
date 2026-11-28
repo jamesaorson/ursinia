@@ -259,7 +259,7 @@
     ("which" 16)
     ("he/she/it sinned," 17)
     ("and" 18)
-    ("will be forgiven" 19)
+    ("he/she/it will be forgiven" 19)
     ("to him." 20)))
 
 (verse 11
@@ -344,7 +344,7 @@
     ("one" 14)
     ("of these," 15)
     ("and" 16)
-    ("will be forgiven" 17)
+    ("he/she/it will be forgiven" 17)
     ("to him." 18)
     ("But" 20)
     ("the [thing] having been left" 19 (21 leave "καταλείπω"))
@@ -425,7 +425,7 @@
     ("the ram" 27 (28 ram "κριός"))
     ("of the trespass," 29 (30 trespass "πλημμέλεια"))
     ("and" 31)
-    ("will be forgiven" 32)
+    ("he/she/it will be forgiven" 32)
     ("to him/it." 33)))
 
 (verse 17
@@ -483,7 +483,7 @@
     ("he" 28)
     ("did not know," 29 30)
     ("and" 31)
-    ("will be forgiven" 32)
+    ("he/she/it will be forgiven" 32)
     ("to him;" 33)))
 
 (verse 19

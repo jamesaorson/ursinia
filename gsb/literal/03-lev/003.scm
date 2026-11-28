@@ -20,10 +20,10 @@
     ("his" 15)
     ("oxen" (13 absorbed) 14)
     ("he/she/it bring near," 16)
-    ("and" (18 and))
+    ("both" (18 both))
     ("if" (17 if))
-    ("and" (21 and))
     ("male" 19)
+    ("and" (21 and))
     ("if" (20 if))
     ("female," 22)
     ("unblemished" (23 unblemished "ἄμωμος"))
@@ -37,7 +37,7 @@
 (verse 2
   (status draft)
   (literal
-    ("and" 1)
+    ("And" 1)
     ("he/she/it will lay on" 2)
     ("the hands" 3 4)
     ("upon" 5)

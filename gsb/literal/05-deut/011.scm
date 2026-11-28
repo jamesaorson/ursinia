@@ -255,7 +255,7 @@
     ("the seedtime" 21 22)
     ("and" 23)
     ("water" (24 water "ποτίζω"))
-    ("to their" 27)
+    ("with their" 27)
     ("feet" (25 absorbed) 26)
     ("as it were" (28 as-it-were))
     ("garden" 29)

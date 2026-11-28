@@ -187,10 +187,9 @@
 (verse 9
   (status draft)
   (literal
-    ("Not" 1)
-    ("small" 2)
+    ("Is" (1 question) 3)
     ("this" 4)
-    ("is" 3)
+    ("small" 2)
     ("to you" 5)
     ("that" 6)
     ("God" (8 unrendered) 9)
@@ -220,7 +219,7 @@
 (verse 10
   (status draft)
   (literal
-    ("and" 1)
+    ("And" 1)
     ("he/she/it brought" (2 bring-near "προσάγω"))
     ("you" 3)
     ("near" (cont 2))
@@ -277,9 +276,9 @@
 (verse 13
   (status draft)
   (literal
-    ("not" 1)
-    ("small" 2)
+    ("[Is]")
     ("this" 3)
+    ("small" (1 question) 2)
     ("that" 4)
     ("you led" (5 lead-up "ἀνάγω"))
     ("us" 6)
@@ -1032,6 +1031,7 @@
     ("incense," (21 incense "θυμίαμα"))
     ("and" 22)
     ("carry off" (23 carry-off "ἀποφέρω"))
+    ("[with]")
     ("the speed" 24 (25 speed "τάχος"))
     ("into" 26)
     ("the encampment," 27 28)

@@ -364,7 +364,7 @@
     ("them" 12)
     ("into" 13)
     ("the place" 14 16)
-    ("of ourselves;" 15)
+    ("themselves;" 15)
     ("and" 17)
     ("our" 21)
     ("baggage" (19 absorbed) (20 baggage "ἀποσκευή"))
