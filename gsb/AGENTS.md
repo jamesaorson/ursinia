@@ -204,9 +204,10 @@ ursinia-vff`). Use `bd` for all task tracking, as the root `AGENTS.md` says.
 | `scripts/gsb-*.{sh,scm}`, `scripts/lib/gsb*.scm` | All tooling |
 | `assets/bible/gsb/` | Page CSS and JS |
 | `gsb/schema.sql` | The database schema and data dictionary |
-| `scripts/gsb-db.{sh,scm}`, `scripts/lib/gsb-db.scm` | Loader: `gsb/` text files to SQLite. A new input needs a `CREATE TABLE` in `schema.sql`, an insert in `write-sql`, and its path in `GSB_DB_INPUTS` in the Makefile |
-| `scripts/gsb-site.scm` | Renderer: SQLite to pages. Reads nothing under `gsb/` |
-| `wwwroot/bible/versions/gsb/` | Generated, gitignored: `index.html` (landing), `text/` (reading text), `study/` (Greek beside English), `data/` (`gsb.sqlite`, `.gz`, `schema.sql`, the study page's data files) |
+| `scripts/gsb-db.{sh,scm}`, `scripts/lib/gsb-db.scm` | Loader: `gsb/` text files to SQLite at `build/gsb/gsb.sqlite` (gitignored); `make gsb/db` publishes it to `data/`. A new input needs a `CREATE TABLE` in `schema.sql`, an insert in `write-sql`, and its path in `GSB_DB_INPUTS` in the Makefile |
+| `scripts/gsb-site.scm` | Renderer: SQLite to pages. Reads nothing under `gsb/`; skips a book page whose rows and renderer are unchanged (hash on the page's second line) |
+| `gsb/literal/` | The scripted hyper-literal layer: form analyses, overrides, phrases and the generated chapters; rules in `gsb/literal/README.md` |
+| `wwwroot/bible/versions/gsb/` | Generated, gitignored: `index.html` (landing), `text/` (reading text), `study/` (index: books, progress, intro; forwards old `#verse` links), `study/<slug>/` (one book, Greek beside English), `study/concordance/`, `data/` (`gsb.sqlite` while it is at most 90 MiB, `gsb.sqlite.gz` always, `schema.sql`, the study pages' data files) |
 
 ## Commands
 
@@ -216,9 +217,14 @@ make gsb         # rebuild gsb/greek, reports, lexicon (about 1-2 minutes)
 make gsb/check   # fail if committed generated data is stale
 make gsb/lint    # check translation files and concordance (also run by make test)
 make gsb/uses LEMMA=ἀρχή  # every use of a lemma with sense and English (after adding a sense)
-make gsb/db      # build the SQLite database (needs sqlite3 3.38+; ./scripts/gsb-db.sh doctor)
-make gsb/site    # render every GSB page from the database; make render depends on it
-make serve       # http://127.0.0.1:8081/bible/versions/gsb/ (study page under study/)
+make gsb/literal # regenerate the literal English from its data (several minutes for everything)
+make gsb/literal/check  # check the literal data and generated text
+make gsb/db      # build build/gsb/gsb.sqlite when an input changed and publish it to data/ (.gz always, plain while at most 90 MiB); needs sqlite3 3.38+ (./scripts/gsb-db.sh doctor)
+make gsb/site    # render the GSB pages from the database; unchanged books are skipped; make render depends on it
+# The owner runs the server (http://127.0.0.1:8081/bible/versions/gsb/): do not start one.
+# Study edition is one page per book: study/genesis/ and so on.
+# Merges and db/site builds by concurrent agents take the lock: /bin/mkdir ~/.cache/gsb-swete/merge.lock
+# (never plain mkdir, which the owner's shell aliases to mkdir -p).
 ```
 
 ## Translating a chapter
