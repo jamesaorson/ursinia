@@ -66,7 +66,7 @@
     ("Lord" 4)
     ("[is]")
     ("name" 5)
-    ("to him/it." 6)))
+    ("to him." 6)))
 
 (verse 4
   (status draft)

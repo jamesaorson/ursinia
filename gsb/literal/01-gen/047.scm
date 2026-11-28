@@ -496,7 +496,7 @@
     ("body" 52)
     ("and" 53)
     ("our" 56)
-    ("earth." (54 absorbed) 55)))
+    ("land." (54 absorbed) (55 land))))
 
 (verse 19
   (status draft)
@@ -512,14 +512,14 @@
     ("us" 11)
     ("and" 12)
     ("our" 15)
-    ("earth" (13 absorbed) 14)
+    ("land" (13 absorbed) (14 land))
     ("in place of" 16)
     ("breads," 17)
     ("and" 18)
     ("we" 20)
     ("and" 21)
     ("our" 24)
-    ("earth" (22 absorbed) 23)
+    ("land" (22 absorbed) (23 land))
     ("will be" 19)
     ("servants" (25 servant "παῖς"))
     ("of Pharaoh;" 26)
@@ -561,7 +561,7 @@
 (verse 21
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("the people" 2 3)
     ("he/she/it subjugated" (4 subjugate "καταδουλόω"))
     ("to him/it" 5)
@@ -617,7 +617,7 @@
     ("you" 9)
     ("and" 10)
     ("your" 13)
-    ("earth" (11 absorbed) 12)
+    ("land" (11 absorbed) (12 land))
     ("today" 14)
     ("to Pharaoh," (15 unrendered) 16)
     ("take" 17)
@@ -631,7 +631,7 @@
   (status draft)
   (literal
     ("and" 1)
-    ("her" 5)
+    ("her/its" 5)
     ("products" (3 absorbed) (4 product "γένημα"))
     ("will be," 2)
     ("you will give" (6 give "δίδωμι"))
@@ -691,7 +691,7 @@
     ("to Pharaoh" (14 unrendered) 15)
     ("to pay fifth," (16 pay-fifth "ἀποπεμπτόω"))
     ("apart from" 17)
-    ("the earth" 18 19)
+    ("the land" 18 (19 land))
     ("of the priests" 20 21)
     ("only;" (22 only))
     ("he/she/it was not" 23 24)
@@ -783,7 +783,7 @@
 (verse 30
   (status draft)
   (literal
-    ("Rather" 1)
+    ("rather" 1)
     ("I will fall asleep" (2 fall-asleep "κοιμάομαι"))
     ("with" 3)
     ("my" 6)

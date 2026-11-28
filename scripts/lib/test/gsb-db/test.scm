@@ -69,6 +69,11 @@
 (check "notes" (q "SELECT ifnull(chapter,''), ifnull(ref,''), ifnull(n,''), markdown FROM notes ORDER BY id")
        '(("1" "" "" "Chapter note.") ("1" "gen.1.1" "2" "Word note.")))
 (check "decisions" (q "SELECT leaf, chosen FROM transcription_decisions") '(("33" "ΕΝ")))
+;; Stored compactly (a reading equal to the chosen one as NULL, the basis as a
+;; number); the view spells every value out again.
+(check "decision rows" (q "SELECT ifnull(reading_c, 'NULL'), basis FROM transcription_decision_rows") '(("NULL" "1")))
+(check "decision view" (q "SELECT scan, reading_a, reading_b, reading_c, chosen, basis FROM transcription_decisions")
+       '(("scan" "EN" "ἘΝ" "ΕΝ" "ΕΝ" "image")))
 
 ;; Same inputs, same bytes.
 (build-database! "again.sqlite")

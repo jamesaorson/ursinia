@@ -139,8 +139,7 @@
     ("your" 6)
     ("brothers" (4 absorbed) 5)
     ("the Levites" 7 8)
-    ("out of" 9)
-    ("midst" (10 midst))
+    ("out of [the] midst" 9 (10 midst))
     ("of sons" 11)
     ("of Israel," 12)
     ("present" 13)
@@ -734,7 +733,7 @@
     ("of the firstfruits" 12 (13 firstfruit "ἀπαρχή"))
     ("the [thing] sanctified" 14 15)
     ("from" 16)
-    ("him/it." 17)))
+    ("him." 17)))
 
 (verse 30
   (status draft)
@@ -747,7 +746,7 @@
     ("you remove" (6 remove "ἀφαιρέω"))
     ("the firstfruit" 7 8)
     ("from" 9)
-    ("him/it," 10)
+    ("him," 10)
     ("and" 11)
     ("he/she/it will be reckoned" 12)
     ("to the Levites" 13 (14 name "Λευίτης"))
@@ -789,7 +788,7 @@
 (verse 32
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will not take" 2 3)
     ("because of" (4 because-of))
     ("it" 5)

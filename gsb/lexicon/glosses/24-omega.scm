@@ -23,7 +23,7 @@
 
 (lemma "Ὠμάρ" (sense name (gloss "Omar") (why "(LXX, supplied.) The chief Omar, son of Eliphaz (Genesis 36:15), Greek Ὠμάρ; the same man as Ὠμάν of 36:11. Traditional English Omar.")))
 
-(lemma "ὦμος"(sense shoulder (gloss "shoulder" "shoulders") (why "The shoulder (Genesis 21:14; Matthew 23:4; Luke 15:5).")))
+(lemma "ὦμος"(sense shoulder (owner body) (gloss "shoulder" "shoulders") (why "The shoulder (Genesis 21:14; Matthew 23:4; Luke 15:5).")))
 
 (lemma "ὠμός" (sense raw (gloss "raw") (why "(LXX, supplied.) Raw, uncooked (Exodus 12:9 οὐκ ἔδεσθε ἀπ’ αὐτῶν ὠμόν, the Passover meat not eaten raw).")))
 

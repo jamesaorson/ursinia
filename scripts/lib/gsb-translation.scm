@@ -366,12 +366,17 @@ capitalized gloss of a sense named `name`, plus \"God\" and \"Lord\"."
                            senses)
                           acc))
                 '() glosses)))
-    (map (lambda (g) (cons g (sort (map cdr (filter (lambda (p) (string=? (car p) g)) pairs)) string<?)))
-         (sort (delete-duplicates (map car pairs)) string<?))))
+    (let ((by-name (make-hash-table)))
+      (for-each (lambda (p) (hash-set! by-name (car p) (cons (cdr p) (hash-ref by-name (car p) '())))) pairs)
+      (map (lambda (g) (cons g (sort (hash-ref by-name g) string<?)))
+           (sort (hash-map->list (lambda (k v) k) by-name) string<?)))))
 
 (define (count-name text name)
   "How often NAME occurs in TEXT as a whole word, case-sensitive."
-  (count (lambda (t) (string=? t name)) (string-tokenize text char-set:letter)))
+  (count (lambda (t) (string=? t name)) (string-tokenize text %name-chars)))
+
+;; A hyphenated name is one word ("Baal-peor" is not "Baal").
+(define %name-chars (char-set-adjoin char-set:letter #\-))
 
 ;;; ---------------------------------------------------------------------------
 ;;; Words the readable layer avoids: gsb/lexicon/readable-avoid.scm
@@ -404,30 +409,40 @@ capitalized gloss of a sense named `name`, plus \"God\" and \"Lord\"."
 ;;; The chapter checker
 ;;; ---------------------------------------------------------------------------
 
+(define (common-gloss-words glosses)
+  "Every word of a gloss that is not a name: a name spelled like one (Ὤν
+\"On\") at the start of a segment is that word capitalized."
+  (let ((h (make-hash-table)))
+    (hash-for-each
+     (lambda (lemma senses)
+       (for-each (match-lambda
+                   ((name gs . _)
+                    (unless (eq? name 'name)
+                      (for-each (lambda (g)
+                                  (for-each (lambda (w) (hash-set! h w #t))
+                                            (string-tokenize g char-set:letter)))
+                                gs))))
+                 senses))
+     glosses)
+    h))
+
+(define %gloss-tables (cons #f #f))
+
 (define* (check-chapter file book-id chapter forms verses glosses #:key (avoid '()) (warn (const #f)))
   "Problems in one chapter file, as strings naming FILE and the verse. FORMS is
 the file's top-level forms, VERSES the book's Greek table (see
 read-greek-table), GLOSSES the parsed concordance, AVOID the parsed
 readable-avoid list. WARN is called with each warning (same form, does not
 fail the check)."
-  (let ((table (make-hash-table))
-        (seen (make-hash-table))
-        (names (name-table glosses))
-        ;; Every word of a gloss that is not a name: a name spelled like one
-        ;; (Ὤν "On") at the start of a segment is that word capitalized.
-        (common-words (let ((h (make-hash-table)))
-                        (hash-for-each
-                         (lambda (lemma senses)
-                           (for-each (match-lambda
-                                       ((name gs . _)
-                                        (unless (eq? name 'name)
-                                          (for-each (lambda (g)
-                                                      (for-each (lambda (w) (hash-set! h w #t))
-                                                                (string-tokenize g char-set:letter)))
-                                                    gs))))
-                                     senses))
-                         glosses)
-                        h)))
+  (let* ((table (make-hash-table))
+         (seen (make-hash-table))
+         ;; (built once per GLOSSES table: `check` lints hundreds of chapters)
+         (cached (if (eq? (car %gloss-tables) glosses) (cdr %gloss-tables)
+                     (let ((v (cons (name-table glosses) (common-gloss-words glosses))))
+                       (set! %gloss-tables (cons glosses v))
+                       v)))
+         (names (car cached))
+         (common-words (cdr cached)))
     (for-each (lambda (v) (hash-set! table (car v) (cdr v))) verses)
     (define (err where fmt . args)
       (string-append file ": " where ": " (apply format #f fmt args)))
@@ -560,13 +575,19 @@ fail the check)."
                          ;; nor an ordinary word opening the segment: "On which" is
                          ;; ᾗ with its case helper, not Ὤν)
                          (own-glosses (append-map (lambda (l) (append-map cadr (or (hash-ref glosses l) '()))) lemmas))
-                         (first-word (let ((ws (string-tokenize text char-set:letter))) (and (pair? ws) (car ws))))
+                         (tokens (string-tokenize text %name-chars))
+                         (first-word (and (pair? tokens) (car tokens)))
+                         ;; (the segment's words counted once, not per name: the
+                         ;; name list has thousands of entries)
+                         (token-count (let ((h (make-hash-table)))
+                                        (for-each (lambda (t) (hash-set! h t (+ 1 (hash-ref h t 0)))) tokens)
+                                        (lambda (name) (hash-ref h name 0))))
                          (seg-names (filter (lambda (p)
                                               (let ((low (string-downcase (car p))))
-                                                (and (positive? (count-name text (car p)))
+                                                (and (positive? (token-count (car p)))
                                                      (not (member low own-glosses))
                                                      (not (and (equal? first-word (car p))
-                                                               (= 1 (count-name text (car p)))
+                                                               (= 1 (token-count (car p)))
                                                                (hash-ref common-words low #f))))))
                                             names)))
                     (append
@@ -603,9 +624,16 @@ fail the check)."
                   (let ((r (find (lambda (r) (member (ref-lemma* r) %demonstratives)) (segment-refs pointer))))
                     (warn (e "warning: the literal layer points with ~s (~a, word ~a) but the readable layer has no this/that/these/those; check that it kept the demonstrative rather than a pronoun or name"
                              (segment-text pointer) (greek (ref-n r)) (ref-n r)))))
+                (define (counter s)
+                  ;; (tokenized once, not once per name)
+                  (let ((h (make-hash-table)))
+                    (for-each (lambda (t) (hash-set! h t (+ 1 (hash-ref h t 0)))) (string-tokenize s %name-chars))
+                    (lambda (name) (hash-ref h name 0))))
+                (define r-count (counter text))
+                (define l-count (counter lit))
                 (filter-map (match-lambda
                               ((name . _)
-                               (let ((r (count-name text name)) (l (count-name lit name)))
+                               (let ((r (r-count name)) (l (l-count name)))
                                  (and (> r l)
                                       (e "readable layer says ~s ~a time~:p, the literal layer ~a; a name the Greek does not say resolves an open referent: use the pronoun or demonstrative the Greek has (gsb/AGENTS.md rule 9)"
                                          name r l)))))

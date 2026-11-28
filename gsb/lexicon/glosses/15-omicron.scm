@@ -79,7 +79,7 @@
 
 (lemma "οἰκητός" (sense inhabited (gloss "inhabited") (why "(LXX, supplied.) Inhabited, fit for dwelling: οἰκίαν οἰκητὴν ἐν πόλει τετειχισμένῃ (Leviticus 25:29), an inhabited house in a walled city. The verbal adjective of οἰκέω \"dwell\".")))
 
-(lemma "οἰκία" (sense house (gloss "house" "houses") (why "House, household. Shares \"house\" with οἶκος; the alignment shows which.")))
+(lemma "οἰκία" (sense house (owner person) (gloss "house" "houses") (why "House, household. Shares \"house\" with οἶκος; the alignment shows which.")))
 
 (lemma "οἰκοδομέω"
   (sense build
@@ -88,7 +88,7 @@
 
 (lemma "οἰκογενής" (sense home-born (gloss "home-born") (why "(LXX, supplied.) Born in the house, of a slave born in the household (Genesis 17:12-27, beside the ἀργυρώνητος \"bought with silver\"). \"Home-born\" renders οἶκος + γίνομαι.")))
 
-(lemma "οἶκος" (sense house (gloss "house" "houses") (why "House, household (\"house of slavery\", \"house of Jacob\").")))
+(lemma "οἶκος" (sense house (owner person) (gloss "house" "houses") (why "House, household (\"house of slavery\", \"house of Jacob\").")))
 
 (lemma "οἰκουμένη" (sense inhabited-earth (gloss "inhabited earth") (why "The inhabited earth, the settled land (Exodus 16:35, until they came into the inhabited earth; Luke 2:1; Acts 17:31). The participle of οἰκέω used as a noun; \"inhabited earth\" keeps it apart from κόσμος and γῆ.")))
 
@@ -205,6 +205,8 @@
 
 (lemma "Ὀμουσεί" (sense name (gloss "Mushi") (why "(LXX, supplied.) A son of Merari (Exodus 6:19), Greek Ὀμουσεί; traditional English Mushi.")))
 
+(lemma "ὀνειδίζω" (sense taunt (gloss "taunt" "taunted" "taunts" "taunting") (why "To reproach, insult, taunt (1 Kingdoms 17:10 ὠνείδισα τὴν παράταξιν Ἰσραήλ, Goliath's defiance; 17:26, 36, 45; Matthew 5:11; 27:44; Romans 15:3). \"Taunt\" keeps it apart from the noun ὄνειδος \"reproach\" and λοιδορέω \"revile\". (LXX form supplied.)")))
+
 (lemma "ὄνειδος" (sense reproach (gloss "reproach" "reproaches") (why "Reproach, disgrace (Genesis 30:23, Rachel: Ἀφεῖλεν ὁ θεός μου τὸ ὄνειδος; 34:14; Luke 1:25, Elizabeth's same words).")))
 
 (lemma "ὄνομα"
@@ -216,7 +218,7 @@
 
 (lemma "ὀνομαστός" (sense renowned (gloss "renowned") (why "(LXX, supplied.) Named, famous, renowned (Genesis 6:4, οἱ ἄνθρωποι οἱ ὀνομαστοί).")))
 
-(lemma "ὄνος" (sense donkey (gloss "donkey" "donkeys") (why "A donkey, ass, male or female (Genesis 12:16; Matthew 21:2-7; John 12:15).")))
+(lemma "ὄνος" (sense donkey (owner person) (gloss "donkey" "donkeys") (why "A donkey, ass, male or female (Genesis 12:16; Matthew 21:2-7; John 12:15).")))
 
 (lemma "ὄντως" (sense really (gloss "really") (why "Really, truly, in fact (Numbers 22:37 οὐ δυνήσομαι ὄντως τιμῆσαί σε; Luke 24:34 ἠγέρθη ὁ κύριος ὄντως). Kept apart from ἀληθῶς \"truly\".")))
 
@@ -247,6 +249,8 @@
 (lemma "ὀπίσω" (sense behind (gloss "behind") (why "Behind, after (Genesis 8:8, he sent the dove behind it, after the raven; Matthew 4:19, come behind me). \"Behind\" keeps it apart from μετά \"after\".")))
 
 (lemma "ὁπλή" (sense hoof (gloss "hoof" "hoofs") (why "(LXX, supplied.) A hoof (Exodus 10:26 οὐχ ὑπολειφθησόμεθα ὁπλήν, \"not a hoof\" of the livestock left behind).")))
+
+(lemma "ὅπλον" (sense weapon (owner person) (gloss "weapon" "weapons") (why "A tool, and in the plural arms, weapons (1 Kingdoms 17:7 ὁ αἴρων τὰ ὅπλα αὐτοῦ, Goliath's armor-bearer; John 18:3; Romans 6:13; 13:12 τὰ ὅπλα τοῦ φωτός; 2 Corinthians 10:4). (LXX form supplied.)")))
 
 (lemma "ὀπτάζομαι" (sense be-seen (intransitive) (verb "be seen" "was seen" "been seen") (gloss "be seen" "was seen" "were seen" "is seen" "are seen" "been seen" "being seen") (why "(LXX, supplied.) To be seen, let oneself be seen, appear (Numbers 14:14 ὀφθαλμοῖς κατ’ ὀφθαλμοὺς ὀπτάζῃ, Κύριε). A deponent of the root of ὄψομαι; \"be seen\" keeps it apart from ὁράω's \"appear\".")))
 
@@ -299,7 +303,7 @@
 
 (lemma "ὁρίζω" (sense define (gloss "define" "defined" "defines" "defining") (why "To mark out a boundary (ὅρος), fix, define (Luke 22:22 κατὰ τὸ ὡρισμένον; Acts 17:26 ὁρίσας; Romans 1:4). In the vows law the middle with its cognate noun, ὁρίσηται ὁρισμόν, a woman \"defines [a] determination\" binding herself (Numbers 30:3-15). \"Define\" keeps the boundary sense and is apart from συγκρίνω \"determine\" and διορίζω \"mark off\".")))
 
-(lemma "ὁρισμός" (sense determination (gloss "determination" "determinations") (why "(LXX, supplied.) A marking off, a fixing of a term or limit (ὁρίζω \"mark out, determine\"): Exodus 8:12, Moses cried out περὶ τοῦ ὁρισμοῦ τῶν βατράχων, about the determination of the frogs, the time Pharaoh had fixed (ὡς ἐτάξατο Φαραώ).")))
+(lemma "ὁρισμός" (sense determination (owner person) (gloss "determination" "determinations") (why "(LXX, supplied.) A marking off, a fixing of a term or limit (ὁρίζω \"mark out, determine\"): Exodus 8:12, Moses cried out περὶ τοῦ ὁρισμοῦ τῶν βατράχων, about the determination of the frogs, the time Pharaoh had fixed (ὡς ἐτάξατο Φαραώ).")))
 
 (lemma "ὅρκος" (sense oath (gloss "oath" "oaths") (why "An oath (Genesis 21:14, 31-33 τὸ φρέαρ τοῦ ὅρκου, the Greek for Beersheba; 26:3; Luke 1:73; Hebrews 6:16-17).")))
 
@@ -481,7 +485,7 @@
 (lemma "ὄφελον" (sense would-that (gloss "would that") (why "A particle of a wish that cannot now be had, would that, if only (Exodus 16:3 Ὄφελον ἀπεθάνομεν, \"Would that we died\"; 1 Corinthians 4:8; Galatians 5:12).")))
 
 (lemma "ὀφθαλμός"
-  (sense eye
+  (sense eye (owner body)
     (gloss "eye" "eyes")
     (why "Eye.")))
 

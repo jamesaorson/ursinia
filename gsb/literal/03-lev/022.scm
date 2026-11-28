@@ -154,7 +154,7 @@
     ("the holy," 13 14)
     ("if" (15 if))
     ("he/she/it do not bathe" 16 (17 bathe "λούω"))
-    ("his/its" 20)
+    ("his" 20)
     ("body" (18 absorbed) 19)
     ("with water" 21)))
 
@@ -172,8 +172,8 @@
     ("he/she/it will eat" 10)
     ("of the holy," 11 12)
     ("because" (13 because))
+    ("he/she/it is" 15)
     ("bread" 14)
-    ("is" 15)
     ("of him/it." 16)))
 
 (verse 8
@@ -555,7 +555,7 @@
     ("and" 13)
     ("upon" 14)
     ("your" 17)
-    ("earth" (15 absorbed) 16)
+    ("land" (15 absorbed) (16 land))
     ("you will not make." 18 19)))
 
 (verse 25
@@ -629,9 +629,9 @@
     ("calf" 2)
     ("or" 3)
     ("sheep," 4)
-    ("her" 5)
+    ("her/it" 5)
     ("and" 6)
-    ("her" 9)
+    ("her/its" 9)
     ("little children," (7 absorbed) 8)
     ("you will not slaughter" 10 (11 slaughter "σφάζω"))
     ("in" 12)

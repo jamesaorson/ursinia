@@ -49,13 +49,13 @@
   (literal
     ("You will not eat" 1 2)
     ("upon" 3)
-    ("him/it" 4)
+    ("him" 4)
     ("leaven;" 5)
     ("seven" 6)
     ("days" 7)
     ("you will eat" 8)
     ("upon" 9)
-    ("him/it" 10)
+    ("him" 10)
     ("unleavened," 11)
     ("bread" 12)
     ("of mistreatment," (13 mistreatment "κάκωσις"))
@@ -148,7 +148,7 @@
 (verse 7
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will boil" (2 boil "ἕψω"))
     ("and" 3)
     ("you will bake" (4 bake "ὀπτάω"))
@@ -160,7 +160,7 @@
     ("ever" 11)
     ("the Lord your God" 13 14 15 16)
     ("choose" (12 choose "ἐκλέγω"))
-    ("him/it;" 17)
+    ("him;" 17)
     ("and" 18)
     ("you will turn back" (19 turn-back "ἀποστρέφω"))
     ("the morning" 20 21)
@@ -272,7 +272,7 @@
 (verse 12
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will remember" (2 remember "μιμνῄσκω"))
     ("that" 3)
     ("you came to be" 5)

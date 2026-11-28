@@ -132,8 +132,8 @@
     ("mother" 6)
     ("you will not uncover;" 8 (9 uncover "ἀποκαλύπτω"))
     ("for" 11)
+    ("your" 12)
     ("mother" 10)
-    ("of you" 12)
     ("she is" 13)
     ("and" 14)
     ("you will not uncover" 15 (16 uncover "ἀποκαλύπτω"))
@@ -411,7 +411,7 @@
     ("woman" 16)
     ("will not stand" 17 (18 stand "ἵστημι"))
     ("to" (19 to))
-    ("every" (20 every))
+    ("any" (20 any))
     ("four-footed" (21 four-footed "τετράπους"))
     ("to be mated;" (22 mate "βιβάζω"))
     ("for" 24)
@@ -503,7 +503,7 @@
 (verse 28
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("so that" 2)
     ("the earth" 6 7)
     ("may not be vexed" 3 (4 be-vexed "προσοχθίζω"))

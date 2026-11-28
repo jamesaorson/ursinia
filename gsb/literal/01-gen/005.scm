@@ -102,7 +102,7 @@
     ("thirty" 11)
     ("years," 12)
     ("and" 13)
-    ("died." 14)))
+    ("he/she/it died." 14)))
 
 (verse 6
   (status draft)
@@ -462,7 +462,7 @@
     ("nine" 12)
     ("years," 13)
     ("and" 14)
-    ("died." 15)))
+    ("he/she/it died." 15)))
 
 (verse 28
   (status draft)
@@ -483,7 +483,7 @@
   (literal
     ("And" 1)
     ("he named" (2 name "ἐπονομάζω"))
-    ("his/its" 5)
+    ("his" 5)
     ("name" (3 absorbed) 4)
     ("Noah" 6)
     ("saying," 7)
@@ -500,7 +500,7 @@
     ("hands" (19 absorbed) 20)
     ("and" 22)
     ("from" 23)
-    ("the earth" 24 25)
+    ("the land" 24 (25 land))
     ("which" 26)
     ("the Lord God" 28 29 30)
     ("cursed." (27 curse "καταράομαι"))))

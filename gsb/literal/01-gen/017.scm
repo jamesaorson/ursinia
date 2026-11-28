@@ -361,7 +361,7 @@
     ("kings" 18)
     ("of nations" 19)
     ("out of" 20)
-    ("him/it" 21)
+    ("him" 21)
     ("will be." 22)))
 
 (verse 17
@@ -377,7 +377,7 @@
     ("and" 8)
     ("said" 9)
     ("in" 10)
-    ("his/its" 13)
+    ("his" 13)
     ("mind" (11 absorbed) 12)
     ("saying," 14)
     ("If" 15)
@@ -594,7 +594,7 @@
     ("and" 1)
     ("all" 2)
     ("the men" 3 4)
-    ("of his/its" 7)
+    ("of his" 7)
     ("house" (5 absorbed) 6)
     ("and" 8)
     ("the home-born" 9 (10 home-born "οἰκογενής"))

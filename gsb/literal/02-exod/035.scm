@@ -54,7 +54,7 @@
     ("You will not burn" 1 (2 burn "καίω"))
     ("fire" 3)
     ("in" 4)
-    ("every" (5 every))
+    ("any" (5 any))
     ("your" 7)
     ("habitation" (6 habitation "κατοικία"))
     ("on the day" 8 9)
@@ -530,7 +530,7 @@
 (verse 32
   (status draft)
   (literal
-    ("To architect" (1 architect "ἀρχιτεκτονέω"))
+    ("to architect" (1 architect "ἀρχιτεκτονέω"))
     ("according to" 2)
     ("all" 3)
     ("the works" 4 5)

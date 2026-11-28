@@ -22,7 +22,7 @@
     ("and" 15)
     ("having gone in" 16)
     ("you inherit" 17)
-    ("the earth" 18 19)
+    ("the land" 18 (19 land))
     ("which" 20)
     ("the Lord your God" 21 22 23 24)
     ("swore" 25)
@@ -143,7 +143,7 @@
 (verse 6
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will guard" 2)
     ("the commandments" 3 4)
     ("of the Lord your God," 5 6 7 8)
@@ -198,7 +198,7 @@
 (verse 9
   (status draft)
   (literal
-    ("earth" 1)
+    ("land" (1 land))
     ("upon" 2)
     ("which" 3)
     ("not" 4)
@@ -212,7 +212,7 @@
     ("upon" 14)
     ("it" 15)
     ("anything;" (16 anything))
-    ("earth" 17)
+    ("land" (17 land))
     ("of which" 18)
     ("the stones" 19 20)
     ("[are]")
@@ -307,7 +307,7 @@
 (verse 14
   (status draft)
   (literal
-    ("You be raised high" (1 raise-high "ὑψόω"))
+    ("you be raised high" (1 raise-high "ὑψόω"))
     ("to the heart" 2 3)
     ("and" 4)
     ("you forget" (5 forget "ἐπιλανθάνομαι"))
@@ -382,7 +382,7 @@
 (verse 17
   (status draft)
   (literal
-    ("Do not say" 1 2)
+    ("do not say" 1 2)
     ("in" 3)
     ("your" 6)
     ("heart," (4 absorbed) 5)
@@ -464,7 +464,7 @@
     ("face," 10)
     ("so" 12)
     ("you will perish" (13 perish))
-    ("because" (14 because))
-    ("you did not hear" (15 anth-phrase) 16 17)
+    ("because" (14 because) (15 anth-phrase))
+    ("you did not hear" 16 17)
     ("the voice" 18 19)
     ("of the Lord your God." 20 21 22 23)))

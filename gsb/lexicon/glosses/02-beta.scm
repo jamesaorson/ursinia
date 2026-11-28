@@ -26,7 +26,7 @@
 
 (lemma "Βαλαάν" (sense name (gloss "Bilhan") (why "(LXX, supplied.) A son of Ezer, the Horite Σάαρ (Genesis 36:27), Greek Βαλαάν; traditional English Bilhan.")))
 
-(lemma "Βαλαεννών" (sense name (gloss "Baal-hanan" "Baal") (why "(LXX, supplied.) A king of Edom, son of Achbor (Genesis 36:38-39), Greek Βαλαεννών; traditional English Baal-hanan.")))
+(lemma "Βαλαεννών" (sense name (gloss "Baal-hanan") (why "(LXX, supplied.) A king of Edom, son of Achbor (Genesis 36:38-39), Greek Βαλαεννών; traditional English Baal-hanan.")))
 
 (lemma "Βαλάκ"(sense name (gloss "Balak") (why "The New Testament's Balak (Revelation 2:14). At Genesis 14:2, 8 Swete prints Βάλακ, the Greek name of the city the Hebrew calls Bela (Zoar); the English follows the Greek name, as Θόβελ is \"Tubal\".")))
 
@@ -115,11 +115,11 @@
 
 (lemma "βεβήλωσις" (sense profanation (gloss "profanation") (why "(LXX, supplied.) A profaning, the action noun of βεβηλόω \"profane\": the priest is not to defile himself εἰς βεβήλωσιν αὐτοῦ, \"for his profanation\" (Leviticus 21:4).")))
 
-(lemma "Βεελμεών" (sense name (gloss "Baal-meon" "Baal") (why "(LXX, supplied.) A town built by the sons of Reuben (Numbers 32:38 καὶ τὴν Βεελμεὼν περικεκυκλωμένας); traditional English Baal-meon. Indeclinable. \"Baal\" is listed so the name check accepts the hyphenated English, as for Βεελφεγώρ.")))
+(lemma "Βεελμεών" (sense name (gloss "Baal-meon") (why "(LXX, supplied.) A town built by the sons of Reuben (Numbers 32:38 καὶ τὴν Βεελμεὼν περικεκυκλωμένας); traditional English Baal-meon. Indeclinable.")))
 
-(lemma "Βεελφεγώρ" (sense name (gloss "Baal-peor" "Baal") (why "(LXX, supplied.) Baal of Peor, the god of the mountain Peor (Φογώρ) whom Israel followed (Deuteronomy 4:3 ὅσα ἐποίησεν Κύριος ... τῷ Βεελφεγώρ, ὅτι πᾶς ἄνθρωπος ὅστις ἐπορεύθη ὀπίσω Βεελφεγώρ). Greek Βεελφεγώρ, indeclinable; traditional English Baal-peor.")))
+(lemma "Βεελφεγώρ" (sense name (gloss "Baal-peor") (why "(LXX, supplied.) Baal of Peor, the god of the mountain Peor (Φογώρ) whom Israel followed (Deuteronomy 4:3 ὅσα ἐποίησεν Κύριος ... τῷ Βεελφεγώρ, ὅτι πᾶς ἄνθρωπος ὅστις ἐπορεύθη ὀπίσω Βεελφεγώρ). Greek Βεελφεγώρ, indeclinable; traditional English Baal-peor.")))
 
-(lemma "Βεελσεπφών" (sense name (gloss "Baal-zephon" "Baal") (why "(LXX, supplied.) A place by the sea where Israel camped (Exodus 14:2, 9, ἐξ ἐναντίας Βεελσεπφών), indeclinable; traditional English Baal-zephon.")))
+(lemma "Βεελσεπφών" (sense name (gloss "Baal-zephon") (why "(LXX, supplied.) A place by the sea where Israel camped (Exodus 14:2, 9, ἐξ ἐναντίας Βεελσεπφών), indeclinable; traditional English Baal-zephon.")))
 
 (lemma "Βεήρ" (sense name (gloss "Beeri") (why "(LXX, supplied.) Father of Esau's wife Judith (Genesis 26:34), Greek Βεήρ for the Hebrew Beeri; traditional English Beeri.")))
 

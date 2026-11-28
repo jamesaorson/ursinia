@@ -360,6 +360,27 @@ layer from there and its readable layer and notes from gsb/translation/."
 ;;; Building
 ;;; ---------------------------------------------------------------------------
 
+(define (decision-rows tsv leaves)
+  "decisions.tsv's rows TSV, compacted as transcription_decision_rows stores
+them (gsb/schema.sql), and the transcription_bases rows: (rows bases)."
+  (let ((bases (make-hash-table)) (order '()))
+    (define (basis-id s)
+      (and (not (string-null? s))
+           (or (hash-ref bases s)
+               (let ((i (+ 1 (length order))))
+                 (hash-set! bases s i)
+                 (set! order (cons (list i s) order))
+                 i))))
+    (let ((rows (map (lambda (r i)
+                       (match (pad r 9)
+                         ((book scan leaf line a b c chosen basis)
+                          (let ((reading (lambda (x) (cond ((string-null? x) 'empty) ((string=? x chosen) #f) (else x))))
+                                (own (and=> (assoc book leaves) third)))
+                            (list book leaf line i (and (not (equal? scan own)) scan)
+                                  (reading a) (reading b) (reading c) chosen (basis-id basis))))))
+                     tsv (iota (length tsv) 1))))
+      (values rows (reverse order)))))
+
 (define %cc0
   "To the extent possible under law, the authors have dedicated all copyright and related rights in the Greek Source Bible (the translation, the transcription, the notes and all of its data) to the public domain worldwide under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). No permission or attribution is needed.")
 
@@ -450,10 +471,12 @@ layer from there and its readable layer and notes from gsb/translation/."
                               (loc (hash-ref where cv '(#f #f #f #f #f))))
                          (set! verse-id (+ verse-id 1))
                          ;; A lettered chapter (Esther's additions, esth.A.1) is stored as text.
-                         (append (list verse-id ref id (or (string->number (second parts)) (second parts)) (third parts))
-                                 loc
-                                 (list (hash-ref printed cv)
-                                       (string-join (map (lambda (w) (string-append (word-pre* w) (word-text* w) (word-post* w))) (cdr v)) " ")))))
+                         (let ((text (string-join (map (lambda (w) (string-append (word-pre* w) (word-text* w) (word-post* w))) (cdr v)) " "))
+                               (as-printed (hash-ref printed cv)))
+                           ;; printed only where it differs from the published text
+                           (append (list verse-id ref id (or (string->number (second parts)) (second parts)) (third parts))
+                                   loc
+                                   (list (and (not (equal? as-printed text)) as-printed) text)))))
                      verses)))
            (insert port "verses" '("id" "ref" "book" "chapter" "verse" "swete_ref" "leaf_first" "line_first" "leaf_last" "line_last" "printed" "greek") rows))
          (insert port "words" '("ref" "n" "book" "pre" "word" "post" "lemma" "strong" "morph" "flags")
@@ -552,8 +575,10 @@ layer from there and its readable layer and notes from gsb/translation/."
                                 (slurp path)))))
                      ps)))
              pages))
-    (insert-tsv port "transcription_decisions" '("book" "scan" "leaf" "line" "reading_a" "reading_b" "reading_c" "chosen" "basis")
-                (string-append %swete "/decisions.tsv"))
+    (call-with-values (lambda () (decision-rows (tsv-rows (string-append %swete "/decisions.tsv")) leaves))
+      (lambda (rows bases)
+        (insert port "transcription_decision_rows" '("book" "leaf" "line" "id" "scan" "reading_a" "reading_b" "reading_c" "chosen" "basis") rows)
+        (insert port "transcription_bases" '("id" "basis") bases)))
     (insert-tsv port "transcription_provenance" '("book" "chapter" "scan" "leaves" "printed_pages" "date" "method")
                 (string-append %swete "/provenance.tsv"))
     (insert port "transcription_leaves" '("book" "volume" "scan" "first_leaf" "last_leaf" "step" "note") leaves)

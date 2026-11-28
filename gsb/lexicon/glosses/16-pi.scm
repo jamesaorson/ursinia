@@ -19,7 +19,7 @@
 
 (lemma "παίζω" (sense play (gloss "play" "played" "plays" "playing") (why "To play as a child does, to sport (Genesis 21:9; 1 Corinthians 10:7 ἀνέστησαν παίζειν).")))
 
-(lemma "παῖς" (sense servant (person) (gloss "servant" "servants") (why "Servant (Exodus 20:10, 17); \"child\" becomes its own sense where needed."))
+(lemma "παῖς" (sense servant (person) (owner person) (gloss "servant" "servants") (why "Servant (Exodus 20:10, 17); \"child\" becomes its own sense where needed."))
   (sense girl (person) (gloss "girl" "girls") (why "Feminine ἡ παῖς: a girl, a young woman (Genesis 24:28, 57, Rebekah; Luke 8:51, 54, Jairus's daughter). Chosen by override where the article or context is feminine."))
   (sense boy (person) (gloss "boy" "boys") (why "A boy, a child, and so ἐκ παιδός \"out of boy\", from boyhood (Genesis 46:34; Mark 9:21 has ἐκ παιδιόθεν). \"Boy\" keeps it apart from τέκνον \"child\" and παιδίον \"little child\". Chosen by override.")))
 
@@ -195,7 +195,7 @@
 
 (lemma "πατήρ"
   (sense father
-    (person)
+    (person) (owner person)
     (gloss "father" "fathers")
     (why "Father.")))
 
@@ -236,6 +236,8 @@
 (lemma "πειρατεύω" (sense raid (genitive "") (gloss "raid" "raided" "raids" "raiding") (why "(LXX, supplied.) To attack as a raider, raid (Genesis 49:19, a troop will raid Gad, and he will raid them at the heels). The verb of πειρατήριον.")))
 
 (lemma "πειρατήριον" (sense troop (gloss "troop" "troops") (why "(LXX, supplied.) A band of raiders, a troop (Genesis 49:19 Γάδ, πειρατήριον πειρατεύσει αὐτόν). Not πειράζω \"test\".")))
+
+(lemma "πειράω" (sense try (verb "try" "tried" "tried") (gloss "try" "tried" "tries" "trying") (why "To make trial, attempt; middle and perfect, to have had experience of: ὅτι οὐ πεπείραμαι, David not having tried Saul's armor (1 Kingdoms 17:39); Acts 26:21 ἐπειρῶντο. \"Try\" keeps it apart from πειράζω \"test\".")))
 
 (lemma "πελεκάν" (sense pelican (gloss "pelican" "pelicans") (why "(LXX, supplied.) The pelican, among the birds not to be eaten (Leviticus 11:18; Deuteronomy 14:17).")))
 
@@ -306,7 +308,7 @@
 
 (lemma "περιβόλαιον" (sense wrap (gloss "wrap" "wraps") (why "What is thrown around one, a wrap, mantle (Exodus 22:27 ἔστιν γὰρ τοῦτο περιβόλαιον αὐτοῦ; 1 Corinthians 11:15; Hebrews 1:12 quoting Psalm 101:27). \"Wrap\" because περιβολή has \"covering\" and ἱμάτιον \"garment\".")))
 
-(lemma "περιβολή" (sense covering (gloss "covering" "coverings") (why "(LXX form supplied.) That which is thrown around, a wrap, garment, covering (Genesis 49:11, in blood of grape his covering; 1 Corinthians 11:15; Hebrews 1:12). The noun of περιβάλλω.")))
+(lemma "περιβολή" (sense covering (owner person) (gloss "covering" "coverings") (why "(LXX form supplied.) That which is thrown around, a wrap, garment, covering (Genesis 49:11, in blood of grape his covering; 1 Corinthians 11:15; Hebrews 1:12). The noun of περιβάλλω.")))
 
 (lemma "περίζωμα"
   (sense apron
@@ -330,6 +332,8 @@
 (lemma "περικαθίζω" (sense sit-around (verb "sit around" "sat around" "sat around") (gloss "sit around" "sat around" "sits around" "sitting around") (why "(LXX, supplied.) To sit down around a city, besiege it: περικαθιεῖς αὐτήν (Deuteronomy 20:12, the Attic future); 20:19 ἐὰν δὲ περικαθίσῃς περὶ πόλιν. \"Sit around\" renders περί + καθίζω \"sit\".")))
 
 (lemma "περικαλύπτω" (sense cover-around (gloss "cover around" "covered around" "covers around" "covering around") (why "To cover all around (Mark 14:64-65; Luke 22:64; Hebrews 9:4, the ark περικεκαλυμμένην πάντοθεν χρυσίῳ): the oracle's stones περικεκαλυμμένα χρυσίῳ \"covered around with gold\" (Exodus 28:20). \"Cover around\" keeps it apart from καλύπτω \"cover\".")))
+
+(lemma "περικεφαλαία" (sense helmet (owner person) (gloss "helmet" "helmets") (why "A helmet, the armor around the head (περί + κεφαλή): Goliath's (1 Kingdoms 17:5, 49) and the bronze one Saul puts on David (17:38); Ephesians 6:17 τὴν περικεφαλαίαν τοῦ σωτηρίου. (LXX form supplied.)")))
 
 (lemma "περικυκλόω" (sense surround (gloss "surround" "surrounded" "surrounds" "surrounding") (why "To encircle completely, surround (Genesis 19:4, the men of Sodom surrounded the house; Luke 19:43). \"Surround\" keeps it apart from κυκλόω \"encircle\".")))
 
@@ -427,7 +431,7 @@
 
 (lemma "πίμπρημι" (sense swell (verb "swell" "swelled" "swollen") (gloss "swell" "swelled" "swollen" "swells" "swelling") (why "To swell, of a belly inflamed (Numbers 5:21-22, 27, the water of the jealousy law entering the guilty woman πρῆσαι γαστέρα, \"to swell belly\"; Acts 28:6 πίμπρασθαι, of Paul expected to swell up). The verb also means \"burn\", the sense of its compound προσεμπίμπρημι \"set fire to\"; \"swell\" is the sense these verses need.")))
 
-(lemma "πίνω" (sense drink (gloss "drink" "drank" "drunk" "drinks" "drinking") (why "To drink (Genesis 9:21, Noah drank of the wine; Matthew 26:27-29; John 4:13-14).")))
+(lemma "πίνω" (sense drink (actor person) (gloss "drink" "drank" "drunk" "drinks" "drinking") (why "To drink (Genesis 9:21, Noah drank of the wine; Matthew 26:27-29; John 4:13-14).")))
 
 (lemma "πιότης" (sense fatness (gloss "fatness") (why "Fatness, richness (Genesis 27:28, 39 ἀπὸ τῆς πιότητος τῆς γῆς; Romans 11:17, the fatness of the olive tree). (LXX form supplied.)")))
 
@@ -495,7 +499,7 @@
     (gloss "multiply" "multiplied" "multiplies" "multiplying")
     (why "To multiply; middle/passive, to be multiplied, increase in number (Genesis 1:22, 28; Acts 6:7). The passive forms are rendered with intransitive English \"multiply\". Genesis 3:16 πληθύνων πληθυνῶ is \"multiplying I will multiply\".")))
 
-(lemma "πλημμέλεια" (sense trespass (with-preposition "εἰς" for) (gloss "trespass" "trespasses") (why "(LXX, supplied.) A false note, an offense (πλημμελέω \"trespass\"), and in Leviticus the offering for it: ὁ νόμος τοῦ κριοῦ τοῦ περὶ τῆς πλημμελίας, \"the law of the ram concerning the trespass\" (Leviticus 7:1; 5:15). Swete spells it πλημμελία. It shares \"trespass\" with its verb on purpose, as ἐπιθυμία and ἐπιθυμέω share \"desire\".")))
+(lemma "πλημμέλεια" (sense trespass (owner person) (with-preposition "εἰς" for) (gloss "trespass" "trespasses") (why "(LXX, supplied.) A false note, an offense (πλημμελέω \"trespass\"), and in Leviticus the offering for it: ὁ νόμος τοῦ κριοῦ τοῦ περὶ τῆς πλημμελίας, \"the law of the ram concerning the trespass\" (Leviticus 7:1; 5:15). Swete spells it πλημμελία. It shares \"trespass\" with its verb on purpose, as ἐπιθυμία and ἐπιθυμέω share \"desire\".")))
 
 (lemma "πλημμελέω" (sense trespass (intransitive) (gloss "trespass" "trespassed" "trespasses" "trespassing") (why "(LXX, supplied.) To strike a false note (πλημμελής \"out of tune\"), and so to offend, do wrong: καὶ ἁμάρτῃ καὶ πλημμελήσῃ \"and sin and trespass\" (Leviticus 4:13, 22, 27; 5:17-19). \"Trespass\" keeps it apart from ἁμαρτάνω \"sin\" and παραβαίνω \"transgress\"; the noun πλημμέλεια will need its own word or a noun sense of this one.")))
 
@@ -580,6 +584,8 @@
 
 (lemma "ποιμαίνω" (sense tend (gloss "tend" "tended" "tends" "tending") (why "To be shepherd of, tend a flock (Genesis 30:31, 36, Jacob tending Laban's sheep; Luke 17:7; John 21:16; 1 Peter 5:2). \"Tend\" keeps it apart from the noun ποιμήν \"shepherd\" and βόσκω \"pasture\".")))
 
+(lemma "ποιμενικός" (sense shepherds (gloss "shepherd's") (why "(LXX, supplied.) Belonging to a shepherd, the adjective of ποιμήν \"shepherd\": ἐν τῷ καδίῳ τῷ ποιμενικῷ \"in the pouch the shepherd's\" (1 Kingdoms 17:40). English has no plain adjective, so the possessive of the noun's gloss.")))
+
 (lemma "ποιμήν" (sense shepherd (person) (gloss "shepherd" "shepherds") (why "Shepherd (Genesis 4:2; John 10:11).")))
 
 (lemma "ποίμνη" (sense drove (gloss "drove" "droves") (why "A flock (John 10:16 μία ποίμνη; Luke 2:8; 1 Corinthians 9:7). Genesis 32:16 ἀνὰ μέσον ποίμνης καὶ ποίμνης, between Jacob's droves of gifts. \"Drove\" because \"flock\" is ποίμνιον's; for the owner, the New Testament's ποίμνη may want its own word there.")))
@@ -653,7 +659,7 @@
 
 (lemma "πορνεύω" (sense fornicate (intransitive) (gloss "fornicate" "fornicated" "fornicates" "fornicating") (why "To prostitute oneself, commit sexual immorality (Deuteronomy 23:17 οὐκ ἔσται πορνεύων ἀπὸ υἱῶν Ἰσραήλ; 1 Corinthians 6:18; 10:8; Revelation 2:14). \"Fornicate\" keeps it apart from ἐκπορνεύω \"commit fornication\" and the noun πορνεία \"fornication\", whose root it shares. (LXX form supplied.)")))
 
-(lemma "πόρνη" (sense harlot (gloss "harlot" "harlots") (why "A prostitute, harlot (Genesis 34:31, ὡσεὶ πόρνῃ, as with a harlot; 38:15; Matthew 21:31; Hebrews 11:31, Rahab). The literal layer keeps the traditional \"harlot\".")))
+(lemma "πόρνη" (sense harlot (person) (gloss "harlot" "harlots") (why "A prostitute, harlot (Genesis 34:31, ὡσεὶ πόρνῃ, as with a harlot; 38:15; Matthew 21:31; Hebrews 11:31, Rahab). The literal layer keeps the traditional \"harlot\".")))
 
 (lemma "πορφύρα" (sense purple (gloss "purple") (why "Purple, the dye of the murex shellfish, and yarn or cloth dyed with it (Luke 16:19; Mark 15:17, 20). In the tabernacle and priestly chapters it is named with ὑάκινθος \"blue\", κόκκινος \"scarlet\" and βύσσος \"fine linen\" (Exodus 25:4; 26:1; 28:5, 8, 15, 33), used as a noun: \"the purple\", \"of purple\". Use this English in every tabernacle chapter.")))
 
@@ -690,7 +696,7 @@
     (gloss "where")
     (why "The interrogative \"where?\" (Genesis 3:9).")))
 
-(lemma "πούς" (sense foot (plural "feet") (gloss "foot" "feet") (why "Foot (Genesis 8:9, rest for her feet; Matthew 22:44).")))
+(lemma "πούς" (sense foot (owner body) (plural "feet") (gloss "foot" "feet") (why "Foot (Genesis 8:9, rest for her feet; Matthew 22:44).")))
 
 (lemma "πρᾶγμα" (sense matter (gloss "matter" "matters") (why "A thing done, a deed, a matter (Genesis 21:26 τὸ πρᾶγμα τοῦτο; Luke 1:1; 2 Corinthians 7:11).")))
 
@@ -705,7 +711,7 @@
 
 (lemma "πραΰς" (sense meek (gloss "meek") (why "Gentle, mild, meek: καὶ ὁ ἄνθρωπος Μωυσῆς πραὺς σφόδρα (Numbers 12:3); Matthew 5:5; 11:29; 21:5. The traditional \"meek\". (LXX form supplied.)")))
 
-(lemma "πρᾶσις" (sense sale (gloss "sale" "sales") (why "(LXX, supplied.) Selling, a sale (Genesis 42:1 ἐστὶν πρᾶσις ἐν Αἰγύπτῳ, grain on sale in Egypt). From πιπράσκω.")))
+(lemma "πρᾶσις" (sense sale (owner person) (gloss "sale" "sales") (why "(LXX, supplied.) Selling, a sale (Genesis 42:1 ἐστὶν πρᾶσις ἐν Αἰγύπτῳ, grain on sale in Egypt). From πιπράσκω.")))
 
 (lemma "πρεσβεῖον" (sense seniority (gloss "seniority" "seniorities") (why "(LXX, supplied.) The right or rank of the elder, seniority; plural τὰ πρεσβεῖα (Genesis 43:33, the firstborn seated κατὰ τὰ πρεσβεῖα αὐτοῦ, beside the youngest κατὰ τὴν νεότητα αὐτοῦ). Kept apart from πρωτοτόκια \"birthright\".")))
 
@@ -864,13 +870,13 @@
 
 (lemma "προσφάτως" (sense recently (gloss "recently") (why "(LXX, supplied.) Lately, newly (πρόσφατος \"fresh\"): Ἐὰν δέ τις λάβῃ γυναῖκα προσφάτως, the newly married man is free of war for a year (Deuteronomy 24:5).")))
 
-(lemma "προσφέρω" (sense offer (gloss "offer" "offered" "offers" "offering") (why "To bring to, offer (a sacrifice): Genesis 4:7; Hebrews 11:4."))
+(lemma "προσφέρω" (sense offer (actor person) (gloss "offer" "offered" "offers" "offering") (why "To bring to, offer (a sacrifice): Genesis 4:7; Hebrews 11:4."))
   (sense bring-forward (verb "bring forward" "brought forward" "brought forward") (gloss "bring forward" "brought forward" "brings forward" "bringing forward") (why "To bring to someone, of persons or things handed over rather than offered: Moses brought Aaron and his sons forward (Leviticus 8:6); the sons of Aaron brought the blood forward to him (Leviticus 9:9, 12, 18), the priest doing the offering. \"Offer\" there would make the blood or the men the sacrifice. Kept apart from προσάγω \"bring near\". Chosen by word override.")))
 
 (lemma "προσχέω" (sense pour (gloss "pour" "poured" "pours" "pouring") (why "(LXX, supplied.) To pour on or against: Moses poured the other half of the blood πρὸς τὸ θυσιαστήριον (Exodus 24:6; 29:16, 21; Leviticus 1:5, 11; 3:2). Plain \"pour\", the preposition after it giving the direction; ἐγχέω is \"pour in\", ἐπιχέω \"pour on\".")))
 
 (lemma "πρόσωπον"
-  (sense face
+  (sense face (owner body)
     (dative "in")
     (gloss "face" "faces")
     (why "Face; ἀπὸ προσώπου, \"from [the] face of\", is kept in the literal layer (Genesis 3:8).")))

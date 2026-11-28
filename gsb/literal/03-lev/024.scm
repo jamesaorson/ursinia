@@ -47,7 +47,7 @@
     ("his" 15)
     ("sons" (13 absorbed) 14)
     ("will burn" (9 burn "καίω"))
-    ("him/it" 10)
+    ("him" 10)
     ("from" 16)
     ("evening" 17)
     ("until" 18)
@@ -208,7 +208,7 @@
 (verse 11
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("the son" 3 4)
     ("of the woman" 5 6)
     ("the Israelite" 7 (8 name "Ἰσραηλῖτις"))
@@ -272,7 +272,7 @@
     ("their" 14)
     ("hands" (12 absorbed) 13)
     ("upon" 15)
-    ("his/its" 18)
+    ("his" 18)
     ("head," (16 absorbed) 17)
     ("and" 19)
     ("all" 22)

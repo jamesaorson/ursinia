@@ -252,7 +252,7 @@
   (literal
     ("And" 1)
     ("he/she/it offered" 2)
-    ("his/its" 5)
+    ("his" 5)
     ("gift" (3 absorbed) 4)
     ("silver" (7 silver "ἀργυροῦς"))
     ("dish" 6)
@@ -330,7 +330,7 @@
     ("rams," (8 ram "κριός"))
     ("male goats" (10 male-goat "τράγος"))
     ("five," 11)
-    ("yearling" (13 yearling "ἐνιαύσιος"))
+    ("yearlings" (13 yearling "ἐνιαύσιος"))
     ("ewe lambs" (12 ewe-lamb "ἀμνάς"))
     ("five;" 14)
     ("this" 15)
@@ -357,7 +357,7 @@
   (literal
     ("And" 1)
     ("he/she/it offered" 2)
-    ("his/its" 5)
+    ("his" 5)
     ("gift" (3 absorbed) 4)
     ("silver" (7 silver "ἀργυροῦς"))
     ("dish" 6)
@@ -434,7 +434,7 @@
     ("rams," (7 ram "κριός"))
     ("male goats" (9 male-goat "τράγος"))
     ("five," 10)
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("ewe lambs" (11 ewe-lamb "ἀμνάς"))
     ("five;" 13)
     ("this" 14)
@@ -458,7 +458,7 @@
 (verse 25
   (status draft)
   (literal
-    ("His/its" 3)
+    ("His" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -533,7 +533,7 @@
     ("two," 6)
     ("rams" (7 ram "κριός"))
     ("five," 8)
-    ("yearling" (10 yearling "ἐνιαύσιος"))
+    ("yearlings" (10 yearling "ἐνιαύσιος"))
     ("ewe lambs" (9 ewe-lamb "ἀμνάς"))
     ("five;" 11)
     ("this" 12)
@@ -557,7 +557,7 @@
 (verse 31
   (status draft)
   (literal
-    ("His/its" 3)
+    ("His" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -634,7 +634,7 @@
     ("rams," (7 ram "κριός"))
     ("male goats" (9 male-goat "τράγος"))
     ("five," 10)
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("ewe lambs" (11 ewe-lamb "ἀμνάς"))
     ("five;" 13)
     ("this" 14)
@@ -658,7 +658,7 @@
 (verse 37
   (status draft)
   (literal
-    ("His/its" 3)
+    ("His" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -733,7 +733,7 @@
     ("two," 6)
     ("rams" (7 ram "κριός"))
     ("five," 8)
-    ("yearling" (10 yearling "ἐνιαύσιος"))
+    ("yearlings" (10 yearling "ἐνιαύσιος"))
     ("ewe lambs" (9 ewe-lamb "ἀμνάς"))
     ("five;" 11)
     ("this" 12)
@@ -757,7 +757,7 @@
 (verse 43
   (status draft)
   (literal
-    ("His/its" 3)
+    ("His" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -834,7 +834,7 @@
     ("rams," (7 ram "κριός"))
     ("male goats" (9 male-goat "τράγος"))
     ("five," 10)
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("ewe lambs" (11 ewe-lamb "ἀμνάς"))
     ("five;" 13)
     ("this" 14)
@@ -858,7 +858,7 @@
 (verse 49
   (status draft)
   (literal
-    ("His/its" 3)
+    ("His" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -935,7 +935,7 @@
     ("rams," (7 ram "κριός"))
     ("male goats" (9 male-goat "τράγος"))
     ("five," 10)
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("ewe lambs" (11 ewe-lamb "ἀμνάς"))
     ("five;" 13)
     ("this" 14)
@@ -959,7 +959,7 @@
 (verse 55
   (status draft)
   (literal
-    ("His/its" 3)
+    ("His" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -1036,7 +1036,7 @@
     ("rams," (7 ram "κριός"))
     ("male goats" (9 male-goat "τράγος"))
     ("five," 10)
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("ewe lambs" (11 ewe-lamb "ἀμνάς"))
     ("five;" 13)
     ("this" 14)
@@ -1060,7 +1060,7 @@
 (verse 61
   (status draft)
   (literal
-    ("His/its" 3)
+    ("His" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -1137,7 +1137,7 @@
     ("rams," (7 ram "κριός"))
     ("male goats" (9 male-goat "τράγος"))
     ("five," 10)
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("ewe lambs" (11 ewe-lamb "ἀμνάς"))
     ("five;" 13)
     ("this" 14)
@@ -1161,7 +1161,7 @@
 (verse 67
   (status draft)
   (literal
-    ("his/its" 3)
+    ("his" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -1238,7 +1238,7 @@
     ("rams," (7 ram "κριός"))
     ("male goats" (9 male-goat "τράγος"))
     ("five," 10)
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("ewe lambs" (11 ewe-lamb "ἀμνάς"))
     ("five;" 13)
     ("this" 14)
@@ -1262,7 +1262,7 @@
 (verse 73
   (status draft)
   (literal
-    ("His/its" 3)
+    ("His" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -1339,7 +1339,7 @@
     ("rams," (7 ram "κριός"))
     ("male goats" (9 male-goat "τράγος"))
     ("five," 10)
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("ewe lambs" (11 ewe-lamb "ἀμνάς"))
     ("five;" 13)
     ("this" 14)
@@ -1363,7 +1363,7 @@
 (verse 79
   (status draft)
   (literal
-    ("His/its" 3)
+    ("His" 3)
     ("gift" (1 absorbed) 2)
     ("silver" (5 silver "ἀργυροῦς"))
     ("dish" 4)
@@ -1440,7 +1440,7 @@
     ("rams," (7 ram "κριός"))
     ("male goats" (9 male-goat "τράγος"))
     ("five," 10)
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("ewe lambs" (11 ewe-lamb "ἀμνάς"))
     ("five;" 13)
     ("this" 14)
@@ -1525,7 +1525,7 @@
     ("calves;" (7 calf "μόσχος"))
     ("twelve" 10)
     ("rams," (9 ram "κριός"))
-    ("yearling" (12 yearling "ἐνιαύσιος"))
+    ("yearlings" (12 yearling "ἐνιαύσιος"))
     ("lambs" (11 lamb "ἀμνός"))
     ("twelve," (13 twelve "δώδεκα"))
     ("and" 14)
@@ -1558,7 +1558,7 @@
     ("sixty," 12)
     ("ewe lambs" (13 ewe-lamb "ἀμνάς"))
     ("sixty" 14)
-    ("yearling" (15 yearling "ἐνιαύσιος"))
+    ("yearlings" (15 yearling "ἐνιαύσιος"))
     ("unblemished," 16)
     ("male goats" (17 male-goat "τράγος"))
     ("sixty." 18)
@@ -1567,7 +1567,7 @@
     ("of the altar" 22 23)
     ("after" (24 after))
     ("filling" (25 infinitive) 26)
-    ("his/its" 29)
+    ("his" 29)
     ("hands" (27 absorbed) 28)
     ("and" 30)
     ("after" (31 after))

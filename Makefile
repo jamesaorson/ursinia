@@ -100,7 +100,12 @@ gsb/literal: ## Regenerates the scripted hyper-literal English (gsb/literal/) fr
 gsb/literal/check: ## Checks the data behind the scripted literal layer and lints its output
 	./scripts/gsb-literal.sh check
 
-GSB_DB := wwwroot/bible/versions/gsb/data/gsb.sqlite
+# The database is built under build/ (gitignored) and published into data/:
+# always gzipped, and as the plain file too while it is at most GSB_PLAIN_MAX
+# bytes (90 MiB; static hosting refuses files over 100 MB).
+GSB_DB := build/gsb/gsb.sqlite
+GSB_DATA := wwwroot/bible/versions/gsb/data
+GSB_PLAIN_MAX := 94371840
 GSB_DB_INPUTS := $(wildcard gsb/books.tsv gsb/README.md gsb/schema.sql gsb/greek/*.tsv gsb/lexicon/* \
 	gsb/translation/*.md gsb/translation/*/*.scm gsb/reports/*.tsv gsb/sources/*/README.md \
 	gsb/sources/swete/*.tsv gsb/sources/swete/pages/*/*.txt gsb/lexicon/glosses/*.scm \
@@ -109,13 +114,23 @@ GSB_DB_INPUTS := $(wildcard gsb/books.tsv gsb/README.md gsb/schema.sql gsb/greek
 	scripts/lib/gsb-literal.scm scripts/lib/swete.scm scripts/lib/bible.scm
 
 .PHONY: gsb/db
-gsb/db: $(GSB_DB) ## Builds the Greek Source Bible database (and its .gz) from gsb/ into wwwroot/bible/versions/gsb/data/
+gsb/db: $(GSB_DATA)/gsb.sqlite.gz ## Builds the Greek Source Bible database from gsb/ (only when an input changed) and publishes it into wwwroot/bible/versions/gsb/data/
 
 $(GSB_DB): $(GSB_DB_INPUTS)
 	./scripts/gsb-db.sh $@
-	gzip -9 -n -c $@ > $@.gz
 
-GSB_SITE_INPUTS := $(GSB_DB) scripts/gsb-site.scm scripts/gsb-site.sh scripts/lib/gsb-db.scm scripts/lib/gsb.scm \
+$(GSB_DATA)/gsb.sqlite.gz: $(GSB_DB)
+	mkdir -p $(@D)
+	gzip -6 -n -c $< > $@.tmp
+	mv -f $@.tmp $@
+	if [[ $$(wc -c < $<) -le $(GSB_PLAIN_MAX) ]]; then
+		cp -f $< $(GSB_DATA)/gsb.sqlite
+	else
+		echo "GSB: $< is over $(GSB_PLAIN_MAX) bytes: publishing only $@"
+		rm -f $(GSB_DATA)/gsb.sqlite
+	fi
+
+GSB_SITE_INPUTS := $(GSB_DB) $(GSB_DATA)/gsb.sqlite.gz scripts/gsb-site.scm scripts/gsb-site.sh scripts/lib/gsb-db.scm scripts/lib/gsb.scm \
 	scripts/lib/md.scm scripts/lib/dirs.scm assets/bible/gsb/gsb.css assets/bible/gsb/gsb.js assets/bible/gsb/copy.css assets/bible/gsb/copy.js \
 	$(wildcard templates/bible/versions/*/index.md)
 

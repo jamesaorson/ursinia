@@ -24,7 +24,7 @@
 
 (lemma "ἡδυσμός" (sense sweetening (gloss "sweetening") (why "(LXX, supplied.) A sweetening, seasoning, from ἡδύνω (Exodus 30:34 χαλβάνην ἡδυσμοῦ, \"galbanum of sweetening\"). Kept apart from ἥδυσμα \"spice\", of the same root.")))
 
-(lemma "ἥκω" (sense come (gloss "come" "came" "comes" "coming") (why "To have come, come (Exodus 20:24; John 8:42). Shares \"come\" with ἔρχομαι until the two are separated.")))
+(lemma "ἥκω" (sense come (actor person) (gloss "come" "came" "comes" "coming") (why "To have come, come (Exodus 20:24; John 8:42). Shares \"come\" with ἔρχομαι until the two are separated.")))
 
 (lemma "Ἠλᾶς" (sense name (gloss "Elah") (why "(LXX, supplied.) A chief of Esau (Genesis 36:41), Greek Ἠλᾶς; traditional English Elah.")))
 

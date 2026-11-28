@@ -12,6 +12,12 @@
 -- files always give the same database. Dedicated to the public domain (CC0
 -- 1.0); no attribution needed.
 --
+-- Size: the large tables are kept compact (WITHOUT ROWID keys, no index that
+-- repeats a key, values that repeat another column stored once: the
+-- transcription_decisions and verse_text views spell them out), so the file
+-- stays within static hosting's 100 MB per file as long as it can. When it
+-- is larger than 90 MB only gsb.sqlite.gz is published (gunzip unpacks it).
+--
 -- Conventions:
 --   * A verse is addressed by `ref`, '<book id>.<chapter>.<verse>':
 --     'gen.1.1', 'john.3.16'. Verse labels can be lettered or combined as
@@ -67,7 +73,8 @@ CREATE TABLE verses (
   line_first INTEGER,
   leaf_last  INTEGER,              -- ... and where it ends (see transcription_pages)
   line_last  INTEGER,
-  printed    TEXT,                 -- LXX: the verse exactly as Swete prints it (capitals, brackets)
+  printed    TEXT,                 -- LXX: the verse exactly as Swete prints it (capitals, brackets), stored only
+                                   -- where that differs from `greek` (NULL: as `greek`; verse_text.printed fills it in)
   greek      TEXT NOT NULL         -- the words as published, with punctuation (words.pre || word || post)
 );
 CREATE INDEX verses_book ON verses(book, chapter);
@@ -139,7 +146,7 @@ CREATE TABLE translation (
   text   TEXT NOT NULL,
   source TEXT,           -- 'generated' (gsb/literal/: the scripted literal layer, rule 16a) or 'hand' (gsb/translation/)
   PRIMARY KEY (ref, layer)
-);
+) WITHOUT ROWID;
 
 -- The English of a layer cut into segments, each aligned to the Greek words
 -- it translates (translation_words). Joining a verse's segments with single
@@ -153,7 +160,7 @@ CREATE TABLE translation_segments (
   text     TEXT NOT NULL,     -- English, [supplied] words in brackets
   supplied INTEGER NOT NULL,  -- 1 when no Greek word stands behind the segment
   PRIMARY KEY (ref, layer, seg)
-);
+) WITHOUT ROWID;
 
 -- Which Greek words each segment translates. A word has one own segment
 -- (cont = 0); where English needs other words inside one Greek word's
@@ -169,8 +176,8 @@ CREATE TABLE translation_words (
   sense         TEXT,              -- literal own word: the concordance sense used (glosses.sense)
   default_sense INTEGER,           -- literal own word: 1 when the file left the sense to the lemma's default
   PRIMARY KEY (ref, layer, seg, pos)
-);
-CREATE INDEX translation_words_word ON translation_words(ref, n);
+) WITHOUT ROWID;
+-- (No index on (ref, n): the key's leading ref finds a verse's few dozen rows.)
 
 -- The data behind the scripted literal layer (gsb/literal/README.md). The
 -- English in `translation` with source 'generated' is made from these, the
@@ -259,22 +266,48 @@ CREATE TABLE transcription_pages (
   PRIMARY KEY (book, leaf)
 );
 
+-- The transcription decisions, stored compactly (over 100,000 rows): read them
+-- through the transcription_decisions view, which spells every value out.
+-- A reading equal to the chosen one is stored as NULL ('' is a reading that
+-- was empty), the scan only where it is not the book's own
+-- (transcription_leaves.scan), and the basis as a number into
+-- transcription_bases.
+CREATE TABLE transcription_decision_rows (
+  book      TEXT NOT NULL,
+  leaf      INTEGER NOT NULL,
+  line      INTEGER NOT NULL,
+  id        INTEGER NOT NULL,  -- file order
+  scan      TEXT,
+  reading_a TEXT,
+  reading_b TEXT,
+  reading_c TEXT,
+  chosen    TEXT,
+  basis     INTEGER,           -- transcription_bases.id
+  PRIMARY KEY (book, leaf, line, id)
+) WITHOUT ROWID;
+
+-- Each distinct reason given for a transcription decision, numbered in order
+-- of first use.
+CREATE TABLE transcription_bases (
+  id    INTEGER PRIMARY KEY,
+  basis TEXT NOT NULL
+);
+
 -- Every decision made while transcribing: each token where the three readings
 -- of a page disagreed or a mandatory check applied. Reading A is
 -- archive.org's OCR, B a fresh Tesseract pass, C our own reading of the image.
-CREATE TABLE transcription_decisions (
-  id        INTEGER PRIMARY KEY,  -- file order
-  book      TEXT NOT NULL,
-  scan      TEXT NOT NULL,
-  leaf      INTEGER NOT NULL,
-  line      INTEGER NOT NULL,     -- printed line on the leaf, from 1
-  reading_a TEXT,
-  reading_b TEXT,
-  reading_c TEXT,               -- our first reading
-  chosen    TEXT,
-  basis     TEXT                -- why: an OCR error class (R0-R7) or what the image shows
-);
-CREATE INDEX transcription_decisions_leaf ON transcription_decisions(book, leaf, line);
+-- Columns: id (file order), book, scan, leaf, line (printed line on the leaf,
+-- from 1), reading_a, reading_b, reading_c (our first reading), chosen, basis
+-- (why: an OCR error class R0-R7, or what the image shows).
+CREATE VIEW transcription_decisions AS
+SELECT d.id, d.book, coalesce(d.scan, l.scan) AS scan, d.leaf, d.line,
+       nullif(coalesce(d.reading_a, d.chosen), '') AS reading_a,
+       nullif(coalesce(d.reading_b, d.chosen), '') AS reading_b,
+       nullif(coalesce(d.reading_c, d.chosen), '') AS reading_c,
+       d.chosen, b.basis
+FROM transcription_decision_rows d
+LEFT JOIN transcription_leaves l ON l.book = d.book
+LEFT JOIN transcription_bases b ON b.id = d.basis;
 
 -- Per book and Swete chapter: scan, leaves, printed pages, dates, methods.
 CREATE TABLE transcription_provenance (
@@ -345,9 +378,11 @@ CREATE VIRTUAL TABLE search USING fts5(
 );
 
 -- A verse with its Greek and English side by side.
+-- `printed` is the verse as Swete prints it (Old Testament only).
 CREATE VIEW verse_text AS
 SELECT v.ref, v.book, v.chapter, v.verse, v.greek,
-       l.text AS literal, r.text AS readable, l.status
+       l.text AS literal, r.text AS readable, l.status,
+       CASE WHEN (SELECT testament FROM books b WHERE b.id = v.book) = 'OT' THEN coalesce(v.printed, v.greek) END AS printed
 FROM verses v
 LEFT JOIN translation l ON l.ref = v.ref AND l.layer = 'literal'
 LEFT JOIN translation r ON r.ref = v.ref AND r.layer = 'readable';

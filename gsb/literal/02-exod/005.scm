@@ -58,7 +58,7 @@
   (literal
     ("And" 1)
     ("they say" 2)
-    ("to him/it," 3)
+    ("to him," 3)
     ("God" (4 unrendered) 5)
     ("of the Hebrews" 6 7)
     ("has summoned" 8)
@@ -322,7 +322,7 @@
     ("Why" (12 why-phrase) (13 why))
     ("so" 14)
     ("you do" (15 do))
-    ("to your" (16 absorbed) (17 your "σός"))
+    ("to yours" (16 absorbed) (17 your "σός"))
     ("house servants?" (18 house-servant "οἰκέτης"))))
 
 (verse 16

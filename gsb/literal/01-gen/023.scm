@@ -431,7 +431,7 @@
     ("the cave" 6 7)
     ("which" 8)
     ("was" 9)
-    ("to it" 10)
+    ("to him/it" 10)
     ("to Abraham" (11 unrendered) 12)
     ("for" (13 for))
     ("property" (14 property "κτῆσις"))

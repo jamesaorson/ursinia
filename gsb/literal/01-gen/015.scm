@@ -141,7 +141,7 @@
   (literal
     ("But" 2)
     ("he/she/it said" 1)
-    ("to him/it," 3)
+    ("to him," 3)
     ("I" 4)
     ("[am]")
     ("God" (5 unrendered) 6)
@@ -155,7 +155,7 @@
     ("to give" 14)
     ("to you" 15)
     ("this" 18)
-    ("earth" (16 absorbed) 17)
+    ("land" (16 absorbed) (17 land))
     ("to inherit." 19)))
 
 (verse 8
@@ -170,14 +170,14 @@
     ("will I know" 7)
     ("that" 8)
     ("I will inherit" 9)
-    ("her?" 10)))
+    ("her/it?" 10)))
 
 (verse 9
   (status draft)
   (literal
     ("But" 2)
     ("he/she/it said" 1)
-    ("to him/it," 3)
+    ("to him," 3)
     ("Take" 4)
     ("to me" 5)
     ("being three years old" (7 be-three-years-old "τριετίζω"))
@@ -365,7 +365,7 @@
     ("seed" (9 absorbed) 10)
     ("I will give" 12)
     ("this" 15)
-    ("earth," (13 absorbed) 14)
+    ("land," (13 absorbed) (14 land))
     ("from" 16)
     ("the river" 17 18)
     ("of Egypt" 19)

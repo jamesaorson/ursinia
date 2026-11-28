@@ -219,7 +219,7 @@
 (verse 10
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("he/she/it brought" (2 bring-near "προσάγω"))
     ("you" 3)
     ("near" (cont 2))
@@ -381,7 +381,7 @@
     ("and" 1)
     ("take" 2)
     ("each" 3)
-    ("his/its" 6)
+    ("his" 6)
     ("firepan" (4 absorbed) (5 firepan "πυρεῖον"))
     ("and" 7)
     ("you will lay on" (8 lay-on "ἐπιτίθημι"))
@@ -414,7 +414,7 @@
     ("And" 1)
     ("each" 3)
     ("took" 2)
-    ("his/its" 6)
+    ("his" 6)
     ("firepan," (4 absorbed) (5 firepan "πυρεῖον"))
     ("and" 7)
     ("they laid on" 8)
@@ -475,8 +475,7 @@
   (status draft)
   (literal
     ("Be split off" (1 split-off "ἀποσχίζω"))
-    ("out of" 2)
-    ("midst" (3 midst))
+    ("out of [the] midst" 2 (3 midst))
     ("of this" 6)
     ("gathering," (4 absorbed) 5)
     ("and" 7)
@@ -755,8 +754,7 @@
     ("them," 13)
     ("and" 16)
     ("they perished" (17 perish))
-    ("out of" 18)
-    ("midst" (19 midst))
+    ("out of [the] midst" 18 (19 midst))
     ("of the gathering." 20 21)))
 
 (verse 34
@@ -819,8 +817,7 @@
     ("Take up" (9 take-up "ἀναιρέω"))
     ("the bronze" 10 (12 attributive) 13)
     ("firepans" (11 firepan "πυρεῖον"))
-    ("out of" 14)
-    ("midst" (15 midst))
+    ("out of [the] midst" 14 (15 midst))
     ("of the [ones] burned up," 16 (17 burn-up "κατακαίω"))
     ("and" 18)
     ("the foreign" 19 (21 attributive) 22)
@@ -992,8 +989,7 @@
   (status draft)
   (literal
     ("Move out" (1 move-out "ἐκχωρέω"))
-    ("out of" 2)
-    ("midst" (3 midst))
+    ("out of [the] midst" 2 (3 midst))
     ("of this" 6)
     ("gathering," (4 absorbed) 5)
     ("and" 7)

@@ -82,6 +82,8 @@
 (lemma "Μανασσῆ" (sense name (gloss "Manasseh") (why "Joseph's firstborn (Genesis 41:51; 46:20; 48:1-20), indeclinable; Swete spells Μανασσή and Μαννασσή. The same name as King Manasseh (Matthew 1:10) and the tribe (Revelation 7:6); traditional English Manasseh.")))
 (lemma "μανδραγόρας" (sense mandrake (gloss "mandrake" "mandrakes") (why "(LXX, supplied.) The mandrake, a plant whose fruit was thought to help conception (Genesis 30:14-16, μῆλα μανδραγόρου, Reuben's find).")))
 
+(lemma "μανδύας" (sense cloak (gloss "cloak" "cloaks") (why "(LXX, supplied.) A woolen cloak, worn by soldiers: Saul puts his μανδύαν on David and girds the sword over it (1 Kingdoms 17:38-39). \"Cloak\" keeps it apart from ἱμάτιον \"garment\" and περίβλημα \"mantle\".")))
+
 (lemma "Μανθαναείν" (sense name (gloss "Mattanah") (why "(LXX, supplied.) A station after the well, ἀπὸ φρέατος εἰς Μανθαναείν (Numbers 21:18-19). The Greek spelling differs a little from the Hebrew Mattanah; traditional English Mattanah. Indeclinable.")))
 
 (lemma "μανθάνω" (sense learn (gloss "learn" "learned" "learns" "learning") (why "To learn, find out (Exodus 2:4 μαθεῖν τί τὸ ἀποβησόμενον αὐτῷ, to learn what would turn out for him; Matthew 9:13; Galatians 3:2). The verb of μαθητής \"disciple\".")))
@@ -98,7 +100,7 @@
 
 (lemma "Μαριάμ" (sense name (gloss "Miriam") (why "Aaron and Moses' sister (Exodus 6:20; 15:20), Greek Μαριάμ; traditional English Miriam. The New Testament's Mary has the same Greek (Matthew 1:20; Luke 1:27): whether the two share one English (rule 8) is for the owner; the Old Testament keeps the traditional Miriam.")))
 
-(lemma "μάρσιππος"(sense sack (gloss "sack" "sacks") (why "(LXX, supplied.) A bag, sack (Genesis 43:12-44:12, the brothers' grain sacks with the silver and the goblet in them). Kept apart from σάκκος \"sackcloth\" and βαλλάντιον \"purse\" (Luke 10:4).")))
+(lemma "μάρσιππος"(sense sack (owner person) (gloss "sack" "sacks") (why "(LXX, supplied.) A bag, sack (Genesis 43:12-44:12, the brothers' grain sacks with the silver and the goblet in them). Kept apart from σάκκος \"sackcloth\" and βαλλάντιον \"purse\" (Luke 10:4).")))
 
 (lemma "μαρτυρέω" (sense testify (gloss "testify" "testified" "testifies" "testifying") (why "To bear witness, testify (Genesis 31:48, 52 Ὁ βουνὸς οὗτος μαρτυρεῖ; John 1:7-8, 15). \"Testify\" keeps it apart from μαρτύριον \"witness\".")))
 
@@ -138,7 +140,7 @@
 
 (lemma "Ματραείθ" (sense name (gloss "Matred") (why "(LXX, supplied.) Mother (in the Greek, father: θυγάτηρ Ματραεὶθ υἱοῦ Μεζοόβ) of Mehetabel, the wife of Hadar (Genesis 36:39), Greek Ματραείθ; traditional English Matred.")))
 
-(lemma "μάχαιρα"(sense knife (gloss "knife" "knives") (why "A large knife, a short sword. Here the knife of sacrifice (Genesis 22:6, 10). The weapon of the New Testament (Matthew 26:47-52) will need its own sense, apart from ῥομφαία \"sword\"."))
+(lemma "μάχαιρα"(sense knife (owner person) (gloss "knife" "knives") (why "A large knife, a short sword. Here the knife of sacrifice (Genesis 22:6, 10). The weapon of the New Testament (Matthew 26:47-52) will need its own sense, apart from ῥομφαία \"sword\"."))
   (sense short-sword (dative "with") (gloss "short sword" "short swords") (why "The blade as a weapon (Genesis 27:40 ἐπὶ τῇ μαχαίρῃ σου ζήσῃ, Esau living by it; Matthew 26:51-52; Ephesians 6:17). \"Short sword\", as the note at ῥομφαία proposes, keeps it apart from ῥομφαία \"sword\"; for the owner: whether the two should share \"sword\". Chosen by word override.")))
 
 (lemma "Μαχαναρέθ" (sense name (gloss "Chinnereth") (why "(LXX, supplied.) Deuteronomy 3:17 ὅριον Μαχανάρεθ, the northern limit of the Arabah, where the Hebrew has \"from Chinnereth\" (the sea of Galilee): the Greek takes the Hebrew \"from\" into the name. Taken as a spelling of the same name: traditional English Chinnereth. Question for the owner, who may prefer the Greek form Machanareth.")))
@@ -178,6 +180,8 @@
 
 (lemma "μέλας" (sense black (gloss "black") (why "(LXX, supplied.) Black, dark: θρὶξ μέλαινα \"black hair\" (Leviticus 13:37; Matthew 5:36; Revelation 6:5, 12).")))
 
+(lemma "μελετάω" (sense meditate (gloss "meditate" "meditated" "meditates" "meditating") (why "To give thought to, ponder, practice, murmur over (Joshua 1:8 μελετήσεις ἐν αὐτῇ ἡμέρας καὶ νυκτός, the book of the law; Acts 4:25 quoting Psalm 2:1; 1 Timothy 4:15). \"Meditate\", the traditional word for the law pondered day and night. (LXX form supplied.)")))
+
 (lemma "μέλι" (sense honey (gloss "honey") (why "Honey (Genesis 43:11, among the gifts; Matthew 3:4; Revelation 10:9). (LXX form supplied.)")))
 
 (lemma "μελίζω" (sense dismember (gloss "dismember" "dismembered" "dismembers" "dismembering") (why "(LXX, supplied.) To cut limb from limb (μέλος \"limb\"): μελιοῦσιν αὐτὸ κατὰ μέλη, \"they will dismember it according to limbs\" (Leviticus 1:6; 8:20). \"Dismember\" keeps it apart from διαιρέω \"divide\" and κατακόπτω. Cultic term.")))
@@ -215,6 +219,8 @@
 (lemma "μέρος" (sense part (gloss "part" "parts") (why "A part, share (Genesis 47:24 τὸ πέμπτον μέρος, the fifth part to Pharaoh, τὰ τέσσερα μέρη the four parts; Luke 15:12; John 13:8; 1 Corinthians 13:9-12). \"Part\" keeps it apart from μερίς \"portion\"; the verb διαστέλλω's \"part\" is the same English spelling as another part of speech. (LXX form supplied.)")))
 
 (lemma "Μερρά" (sense name (gloss "Marah") (why "(LXX, supplied.) The place of bitter water (Exodus 15:23), Greek Μερρά, declined ἐκ Μέρρας; traditional English Marah.")))
+
+(lemma "μέσακλον" (sense loom-beam (gloss "loom-beam" "loom-beams") (why "(LXX, supplied.) A weaver's beam, a bar of the loom: Goliath's spear-haft was ὡσεὶ μέσακλον ὑφαινόντων \"like loom-beam of weaving [ones]\" (1 Kingdoms 17:7). \"Loom-beam\" because \"beam\" is δοκός's.")))
 
 (lemma "μεσημβρία" (sense midday (genitive "at") (dative "at") (gloss "midday") (why "Midday, noon; also the south (Acts 8:26). The genitive of Genesis 18:1 is the time when, \"at midday\" (Acts 22:6 περὶ μεσημβρίαν).")))
 
@@ -273,7 +279,7 @@
 
 (lemma "μέτρον"(sense measure (gloss "measure" "measures") (why "A measure (Genesis 18:6 τρία μέτρα σεμιδάλεως \"three measures of fine flour\", as Matthew 13:33 has σάτα τρία; Matthew 7:2).")))
 
-(lemma "μέτωπον" (sense forehead (gloss "forehead" "foreheads") (why "The forehead (Revelation 7:3; 13:16; 22:4): the gold plate ἐπὶ τοῦ μετώπου Ἀαρών \"on the forehead of Aaron\" (Exodus 28:38).")))
+(lemma "μέτωπον" (sense forehead (owner body) (gloss "forehead" "foreheads") (why "The forehead (Revelation 7:3; 13:16; 22:4): the gold plate ἐπὶ τοῦ μετώπου Ἀαρών \"on the forehead of Aaron\" (Exodus 28:38).")))
 
 (lemma "μή"
   (sense not
@@ -386,6 +392,8 @@
 (lemma "μόνιμος" (sense lasting (gloss "lasting") (why "(LXX, supplied.) Staying, steadfast, lasting (Genesis 49:26 ὀρέων μονίμων, \"of lasting mountains\").")))
 
 (lemma "μονόκερως" (sense unicorn (gloss "unicorn" "unicorns") (why "(LXX, supplied.) \"One-horn\", a beast with a single horn (Numbers 23:22; 24:8 ὡς δόξα μονοκέρωτος αὐτῷ, \"as glory of unicorn to him\"). \"Unicorn\" is the English word built the same way (Latin unicornis); which animal is meant is a question for a note.")))
+
+(lemma "μονομαχέω" (sense duel (intransitive) (verb "duel" "dueled" "dueled") (gloss "duel" "dueled" "duels" "dueling") (why "(LXX, supplied.) To fight in single combat, man against man (μόνος + μάχομαι): δότε μοι ἄνδρα καὶ μονομαχήσομεν ἀμφότεροι (1 Kingdoms 17:10), Goliath's challenge. \"Duel\" says single combat in one word.")))
 
 (lemma "μόνορχις" (sense one-testicled (gloss "one-testicled") (why "(LXX, supplied.) Having one testicle (μόνος \"alone\" + ὄρχις \"testicle\"), a blemish barring a priest from the altar (Leviticus 21:20).")))
 

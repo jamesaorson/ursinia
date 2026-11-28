@@ -43,7 +43,7 @@
 (verse 2
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will turn again" (2 turn-again "ἐπιστρέφω"))
     ("upon" 3)
     ("the Lord your God," 4 5 6 7)

@@ -38,6 +38,8 @@
 
 (lemma "Δάσεμ" (sense name (gloss "Resen") (why "(LXX, supplied.) A city built by Asshur, between Nineveh and Calah (Genesis 10:12). Swete's Δάσεμ has Δ where the Hebrew has Resen; taken as the same city and given its traditional English name. The owner may prefer the Greek \"Dasem\".")))
 
+(lemma "Δαυίδ" (sense name (person) (gloss "David") (why "(LXX form supplied.) David son of Jesse, the king (1 Kingdoms 17:32 Καὶ εἶπεν Δαυεὶδ πρὸς Σαούλ; Matthew 1:1). Swete and Nestle 1904 spell Δαυείδ; the concordance keeps the New Testament table's lemma Δαυίδ. Indeclinable; traditional English David.")))
+
 (lemma "δασύπους" (sense hare (gloss "hare" "hares") (why "(LXX, supplied.) The hare, literally \"shaggy-foot\" (δασύς + πούς): it brings up cud but does not cleave the hoof (Leviticus 11:5; Deuteronomy 14:7).")))
 
 (lemma "δασύς" (sense hairy (gloss "hairy") (why "(LXX, supplied.) Shaggy, hairy (Genesis 27:11 Ἠσαὺ ... ἀνὴρ δασύς, against Jacob ἀνὴρ λεῖος; 27:23 the hands χεῖρες δασεῖαι).")) (sense thick (gloss "thick") (why "(LXX, supplied.) Of a tree, thick with leaves, bushy (Deuteronomy 12:2, ὑποκάτω δένδρου δασέος, the nations' places of worship). \"Thick\": \"hairy\" would say what a tree is not.")))
@@ -54,7 +56,7 @@
 (lemma "δεῖ"(sense be-needful (subject "it") (verb "be needful" "was needful" "been needful") (gloss "be needful" "is needful" "was needful" "been needful" "being needful" "needful") (why "It is needful, it is necessary; the neuter participle τὰ δέοντα, \"the [things] being needful\", what is due (Exodus 21:10, a wife's due). The usual New Testament \"must\" (Matthew 16:21; John 3:7) will be its own sense when met. (LXX form supplied.)")))
 ;; (subject "it"): δεῖ is a true impersonal, never with a subject of its own (Leviticus 4:2 ὧν οὐ δεῖ ποιεῖν "which it is not needful to make").
 
-(lemma "δείκνυμι"(sense show (gloss "show" "showed" "shown" "shows" "showing") (why "To show, point out (Genesis 12:1, \"the land which I will show you\", quoted in Acts 7:3; Matthew 4:8). It shares \"show\" with καταδείκνυμι (Genesis 4:21), the compound; the alignment shows which.")))
+(lemma "δείκνυμι"(sense show (actor person) (gloss "show" "showed" "shown" "shows" "showing") (why "To show, point out (Genesis 12:1, \"the land which I will show you\", quoted in Acts 7:3; Matthew 4:8). It shares \"show\" with καταδείκνυμι (Genesis 4:21), the compound; the alignment shows which.")))
 
 (lemma "δείλη" (sense afternoon (gloss "afternoon") (why "(LXX, supplied.) The afternoon, the later part of the day (Genesis 24:63, πρὸς δείλης, \"toward afternoon\"). It shares \"afternoon\" with its adjective δειλινός (Genesis 3:8), the same root; ἑσπέρα keeps \"evening\".")))
 
@@ -183,9 +185,11 @@
 
 (lemma "διάδηλος" (sense evident (gloss "evident") (why "(LXX, supplied.) Clearly seen, plain to see (Genesis 41:21 οὐ διάδηλοι ἐγένοντο, the lean cows showing no sign of what they had eaten).")))
 
+(lemma "διαδύω" (sense penetrate (intransitive) (gloss "penetrate" "penetrated" "penetrates" "penetrating") (why "(LXX, supplied.) To slip through, sink right through (διά + δύω \"sink, enter\"): καὶ διέδυ ὁ λίθος διὰ τῆς περικεφαλαίας εἰς τὸ μέτωπον αὐτοῦ (1 Kingdoms 17:49), the stone going through the helmet into Goliath's forehead. \"Penetrate\" keeps it apart from δύνω \"go down\" and διέρχομαι.")))
+
 (lemma "διαθερμαίνω" (sense heat-up (intransitive) (verb "heat up" "heated up" "heated up") (gloss "heat up" "heated up" "heats up" "heating up") (why "(LXX, supplied.) To heat through; of the sun, to grow hot (Exodus 16:21 ἡνίκα δὲ διεθέρμαινεν ὁ ἥλιος, \"but when the sun was heating up\"). The noun καῦμα is \"heat\".")))
 
-(lemma "διαθήκη" (sense covenant (gloss "covenant" "covenants") (why "Covenant, the arrangement God sets up (Genesis 6:18; 9:9-17; Luke 1:72; Hebrews 8). \"Covenant\" in both testaments; Hebrews 9:16-17 (a will) will be discussed there.")))
+(lemma "διαθήκη" (sense covenant (owner person) (gloss "covenant" "covenants") (why "Covenant, the arrangement God sets up (Genesis 6:18; 9:9-17; Luke 1:72; Hebrews 8). \"Covenant\" in both testaments; Hebrews 9:16-17 (a will) will be discussed there.")))
 
 (lemma "διαθρύπτω" (sense crumble (gloss "crumble" "crumbled" "crumbles" "crumbling") (why "(LXX, supplied.) To break in small pieces, crumble (Leviticus 2:6 διαθρύψεις αὐτὰ κλάσματα, the baked offering crumbled into fragments). \"Crumble\" keeps it apart from κλάω and συντρίβω.")))
 
@@ -228,7 +232,7 @@
 
 (lemma "διανοέομαι"(sense think-through (gloss "think through" "thought through" "thinks through" "thinking through") (why "(LXX, supplied.) To think over, have in mind, consider (Genesis 6:5-6). \"Think through\" renders the δια- and keeps it apart from ἐνθυμέομαι \"ponder\"; the noun διάνοια will take \"mind\" or \"understanding\".")))
 
-(lemma "διάνοια" (sense mind (gloss "mind" "minds") (why "The faculty of thinking, the mind, and what it devises (Genesis 8:21, the mind of the human is intent on evil things; Matthew 22:37, with all your mind; Ephesians 4:18). \"Mind\", as διανοέομαι's entry foresaw; νοῦς will need its own English or a note when it comes.")))
+(lemma "διάνοια" (sense mind (owner person) (gloss "mind" "minds") (why "The faculty of thinking, the mind, and what it devises (Genesis 8:21, the mind of the human is intent on evil things; Matthew 22:37, with all your mind; Ephesians 4:18). \"Mind\", as διανοέομαι's entry foresaw; νοῦς will need its own English or a note when it comes.")))
 
 (lemma "διανοίγω"
   (sense open
@@ -443,6 +447,8 @@
 
 (lemma "δορκάς" (sense gazelle (gloss "gazelle" "gazelles") (why "(LXX, supplied.) The gazelle, a clean wild animal eaten anywhere without sacrifice (Deuteronomy 12:15, 22 ὡς δορκάδα ἢ ἔλαφον; 14:5). Lower case, the animal; the woman's name Δορκάς of Acts 9:36 (\"Dorcas\", the Greek for Tabitha) is a separate name entry when the New Testament is done.")))
 
+(lemma "δόρυ" (sense spear (gloss "spear" "spears") (why "(LXX, supplied.) A spear, the long thrusting weapon (1 Kingdoms 17:7 ὁ κοντὸς τοῦ δόρατος αὐτοῦ, Goliath's spear; 17:45, 47 ἐν δόρατι). Genitive δόρατος. \"Spear\" keeps it apart from λόγχη \"spearhead\", its iron head, and σειρομάστης \"lance\".")))
+
 (lemma "δόσις" (sense allowance (gloss "allowance" "allowances") (why "A giving, and the thing given as a regular portion, an allowance (Genesis 47:22, the priests ate the allowance Pharaoh gave them; Philippians 4:15; James 1:17, \"giving\"). \"Allowance\" keeps it apart from δόμα \"present\" (in the same verse) and δῶρον \"gift\".")))
 
 (lemma "δουλεία" (sense slavery (gloss "slavery") (why "Slavery, bondage (Exodus 20:2 \"house of slavery\"; Romans 8:15). Swete spells δουλία.")))
@@ -509,4 +515,4 @@
 
 (lemma "δωρέομαι" (sense bestow (gloss "bestow" "bestowed" "bestows" "bestowing") (why "To give as a gift, bestow (Genesis 30:20 Δεδώρηται ὁ θεός μοι δῶρον καλόν; Mark 15:45; 2 Peter 1:3-4). \"Bestow\" keeps it apart from δίδωμι \"give\"; its noun δῶρον is \"gift\".")))
 
-(lemma "δῶρον" (sense gift (gloss "gift" "gifts") (why "Gift, offering (Matthew 5:23; Hebrews 11:4, Abel's gifts).")))
+(lemma "δῶρον" (sense gift (owner person) (gloss "gift" "gifts") (why "Gift, offering (Matthew 5:23; Hebrews 11:4, Abel's gifts).")))

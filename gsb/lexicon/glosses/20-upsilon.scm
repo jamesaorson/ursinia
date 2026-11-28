@@ -32,7 +32,7 @@
 
 (lemma "ὑετός" (sense rain (gloss "rain" "rains") (why "Rain (Genesis 7:4, 12; 8:2; Acts 14:17; James 5:7, 18). The noun shares \"rain\" with the verb βρέχω (Genesis 2:5); English has one word for both.")))
 
-(lemma "υἱός" (sense son (person) (gloss "son" "sons") (why "Son.")))
+(lemma "υἱός" (sense son (person) (owner person) (gloss "son" "sons") (why "Son.")))
 
 (lemma "ὑμέτερος" (sense your (gloss "your") (why "The possessive adjective of ὑμεῖς, \"your\" (Genesis 9:5, τὸ ὑμέτερον αἷμα; John 7:6; 15:20). It shares \"your\" with the genitive ὑμῶν, as English has one word for both.")))
 
@@ -85,11 +85,11 @@
 (lemma "ὑπό" (sense under (gloss "under") (why "With the accusative: under, beneath (Genesis 18:4, 8 ὑπὸ τὸ δένδρον; John 1:48, under the fig tree). With the genitive of the agent (\"by\") it will take its own sense."))
   (sense by (object-case "G") (gloss "by") (why "With the genitive: the agent, \"by\" (Genesis 26:29 εὐλογητὸς ὑπὸ Κυρίου, \"blessed by [the] Lord\"; Matthew 1:22; 4:1). The generator picks it for a genitive object. It shares \"by\" with κατά of place (Genesis 21:14); English has no other word for the agent.")))
 
-(lemma "ὑπόδημα" (sense sandal (gloss "sandal" "sandals") (why "A sandal, shoe (Genesis 14:23, a sandal's thong; Mark 1:7, the strap of whose sandals).")))
+(lemma "ὑπόδημα" (sense sandal (owner person) (gloss "sandal" "sandals") (why "A sandal, shoe (Genesis 14:23, a sandal's thong; Mark 1:7, the strap of whose sandals).")))
 
 (lemma "ὑποδύτης" (sense undergarment (gloss "undergarment" "undergarments") (why "(LXX, supplied.) A garment one slips into, worn under (ὑπό + δύω): the high priest's ὑποδύτης ποδήρης ὅλος ὑακίνθινος \"foot-length undergarment all blue\" (Exodus 28:31-34), the robe of the Hebrew. \"Undergarment\" keeps it apart from στολή \"robe\", χιτών \"tunic\" and ἱμάτιον. Use this English in every tabernacle chapter.")))
 
-(lemma "ὑποζύγιον" (sense beast-of-burden (plural "beasts of burden") (gloss "beast of burden" "beasts of burden") (why "A beast under the yoke, a pack animal (2 Peter 2:16).")))
+(lemma "ὑποζύγιον" (sense beast-of-burden (owner person) (plural "beasts of burden") (gloss "beast of burden" "beasts of burden") (why "A beast under the yoke, a pack animal (2 Peter 2:16).")))
 
 (lemma "ὑποκαλύπτω" (sense cover-under (verb "cover under" "covered under" "covered under") (gloss "cover under" "covered under" "covers under" "covering under") (why "(LXX, supplied.) To cover from beneath, cover under: the surplus of the skin-cloths ὑποκαλύψεις ὀπίσω τῆς σκηνῆς (Exodus 26:12). Kept beside καλύπτω \"cover\" and συγκαλύπτω \"cover up\".")))
 
@@ -118,6 +118,8 @@
 (lemma "ὑποστρέφω" (sense return (intransitive) (gloss "return" "returned" "returns" "returning") (why "To turn back, return (Genesis 8:7, the raven did not return; Luke 2:20; 24:52). \"Return\" keeps it apart from ἀποστρέφω \"turn back\", ἀναστρέφω \"come back\" and ἐπιστρέφω \"turn again\".")))
 
 (lemma "ὑποτίθημι" (sense put-under (verb "put under" "put under" "put under") (gloss "put under" "puts under" "putting under") (why "To place under (Genesis 47:29 ὑπόθες τὴν χεῖρά σου ὑπὸ τὸν μηρόν μου, the oath-gesture of 24:2; 49:15; Romans 16:4, \"laid down their necks\"). \"Put under\" keeps it apart from τίθημι \"put\"; the middle \"suggest, point out\" (1 Timothy 4:6) will be its own sense.")))
+
+(lemma "ὑπουργός" (sense assistant (person) (gloss "assistant" "assistants") (why "(LXX, supplied.) One who works under another, an assistant, aide (ὑπό + ἔργον): Joshua τῷ ὑπουργῷ Μωυσῆ (Joshua 1:1). \"Assistant\" keeps it apart from θεράπων \"attendant\", παῖς \"servant\" and λειτουργέω \"minister\".")))
 
 (lemma "ὑποχείριος" (sense subject (gloss "subject") (why "(LXX, supplied.) Under the hand, subject (Genesis 14:20, handed over your enemies subject to you), from ὑπό + χείρ.")))
 

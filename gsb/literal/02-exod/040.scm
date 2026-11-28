@@ -226,7 +226,7 @@
   (status draft)
   (literal
     ("and" 1)
-    ("his/its" 4)
+    ("his" 4)
     ("sons" (2 absorbed) 3)
     ("you will bring near," (5 bring-near "προσάγω"))
     ("and" 6)

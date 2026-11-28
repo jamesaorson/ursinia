@@ -135,8 +135,8 @@
     (lambda (e problems)
       (make-env (env-forms e) (env-nt e) (env-senses e) (env-phrases e) (make-hash-table) (make-hash-table)))))
 (define gen-verses (append (read-greek-table "gsb/greek/01-gen.tsv") (read-greek-table "gsb/greek/02-exod.tsv")
-                           (filter (lambda (v) (or (string-prefix? "lev.1." (car v)) (string-prefix? "deut.6." (car v))))
-                                   (append (read-greek-table "gsb/greek/03-lev.tsv") (read-greek-table "gsb/greek/05-deut.tsv")))))
+                           (read-greek-table "gsb/greek/03-lev.tsv") (read-greek-table "gsb/greek/04-num.tsv")
+                           (read-greek-table "gsb/greek/05-deut.tsv")))
 (define (prev-verse-words ref)
   ;; the verse before in the same chapter, as the generator passes it
   (let* ((chap (let ((p (string-split ref #\.))) (string-append (car p) "." (cadr p) ".")))
@@ -183,7 +183,7 @@
 (has "gen.9.22" "And Ham the father of Canaan saw the nakedness of his father")
 (has "gen.9.23" "And Shem and Japheth having taken the garment")
 (has "gen.7.21" "And every flesh moving upon the earth of the birds and the livestock and the beasts died")
-(has "gen.10.10" "beginning of his/its kingdom came to be Babylon")
+(has "gen.10.10" "beginning of his kingdom came to be Babylon")   ; Nimrod, named in 10:9
 (has "gen.25.11" "God blessed Isaac his son")
 (has "gen.26.5" "Abraham your father obeyed")
 (has "gen.12.7" "Abram built there altar")
@@ -255,7 +255,7 @@
 ;; 4. The subject phrase moves whole.
 (has "gen.32.4" "So your servant Jacob says")                      ; ὁ παῖς σου Ἰακώβ
 (has "gen.43.8" "and both we and you and our baggage may not die")
-(has "gen.47.19" "and we and our earth will be servants of Pharaoh") ; the predicate stays
+(has "gen.47.19" "and we and our land will be servants of Pharaoh") ; the predicate stays
 (has "gen.38.25" "these are")                                       ; ἐγώ is not ἐστιν's subject
 (has "gen.43.27" "If your older father is healthy")                ; ὁ πατὴρ ὑμῶν ὁ πρεσβύτερος
 ;; 5. A negation stays with its verb when δέ/γάρ moves; ἄν with a past
@@ -371,6 +371,60 @@
 (has "deut.6.5" "out of your whole mind")
 (has "exod.26.25" "And eight columns will be")
 (lacks "exod.40.38" "he/she/it was fire")
+;;; Fourth fix round (2026-11-28, ursinia-vff.56-.59). Expected English decided
+;;; from the Greek of each verse.
+;; 1. Pronoun antecedents: a possessive on a noun a person owns ((owner
+;; person)) is the person; a person's slot (bare dative, μετά/περί, an (object
+;; person) verb) with a thing nearest stays open; a feminine with no noun in a
+;; thing's slot is open; the verse before gives a person; kin of an animal stay "its".
+(has "lev.3.7" "If lamb he/she/it bring near his gift")
+(has "num.30.5" "all her vows" "against her soul" "will cleanse her")
+(has "lev.8.7" "clothed him/it the undergarment")
+(has "lev.1.4" "acceptable to him/it to appease concerning him/it")
+(has "deut.14.21" "in milk of its mother")
+(has "lev.20.24" "I will give to you her/it in property")
+(has "lev.26.43" "in its being laid waste")
+;; 2. A καί-joined verb gets its pronoun after another subject: a passive with
+;; a dative pronoun of the earlier subject's number and gender; εἰμί + dative
+;; pronoun; an (actor person) verb after a thing subject; the main verb, not a
+;; relative clause's, gives the subject.
+(has "lev.5.10" "and he/she/it will be forgiven to him")
+(has "lev.16.13" "and he/she/it will not die")
+(has "lev.4.23" "and he/she/it will offer his gift")
+(has "gen.5.5" "and he/she/it died")
+(lacks "gen.35.19" "he/she/it was buried")                 ; Rachel died and was buried
+;; 3. Subject and predicate.
+(has "lev.2.1" "he/she/it is sacrifice.")
+(has "lev.18.8" "he/she/it is shame of your father.")
+(has "lev.18.7" "for she is your mother")
+(has "lev.8.27" "brought them up removed portion")        ; a predicate after the object pronoun
+(has "num.19.7" "And the priest will launder his garments")
+(has "num.32.23" "whenever the bad overtake you")
+(has "deut.19.12" "And the senate of his city will send")
+(has "deut.4.20" "But God took you")
+;; 4. Negation.
+(has "deut.31.6" "nor at all will he/she/it spare you nor at all will he/she/it forsake you")
+(has "deut.13.8" "nor at all will you shelter")
+(has "deut.14.3" "You will not eat any abomination.")
+(has "deut.4.26" "you will not spend long days")
+(has "lev.27.20" "will no longer redeem at all")
+(has "num.32.8" "Did your fathers not make so")
+(has "num.32.18" "We will not turn back at all")
+(lacks "gen.9.11" "any flesh")                             ; a subject keeps "every"
+;; 5. Infinitives with an accusative subject.
+(has "deut.14.23" "choose his name to be called upon there")
+(has "num.35.11" "the murderer to flee there")
+(has "deut.4.14" "you to make them")
+;; 6-7. Speech, comparatives, phrases, land, διὰ παντός, middle senses.
+(has "num.30.1" "to the rulers of the tribes of Israel saying, This")
+(has "deut.1.28" "mightier than you")
+(has "gen.22.18" "because you obeyed my voice")
+(has "num.16.33" "they perished out of [the] midst of the gathering")
+(has "num.28.10" "through all")
+(has "gen.12.1" "out of your land" "into the land which")
+(has "lev.20.24" "You inherit their land")
+(lacks "gen.1.1" "land")
+(has "num.11.29" "And who may give")
 ;; Lettered chapters (Esther's additions).
 (check "chapter-arg" (map chapter-arg '("12" "A" "0" "a" "AB")) '(12 "A" #f #f #f))
 (check "literal-chapter-key" (map literal-chapter-key '("001.scm" "A.scm" "book.scm")) '(1 "A" #f))

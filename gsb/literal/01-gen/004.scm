@@ -30,7 +30,7 @@
     ("And" 1)
     ("he/she/it added" 2)
     ("to bear" 3)
-    ("his/its" 6)
+    ("his" 6)
     ("brother" (4 absorbed) 5)
     ("Abel." (7 unrendered) 8)
     ("And" 9)
@@ -427,7 +427,7 @@
   (literal
     ("And" 1)
     ("name" 2)
-    ("to his/its" 5)
+    ("to his" 5)
     ("brother" (3 absorbed) 4)
     ("Jubal;" (6 name "Ἰουβάλ"))
     ("this" 7)

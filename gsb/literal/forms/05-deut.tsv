@@ -236,7 +236,6 @@ form	lemma	tag	sense	note
 τρωθήσῃ	τιτρώσκω	V-FPI-2S
 κραταιός	κραταιός	A-NSM
 καταναλώσει	καταναλίσκω	V-FAI-3S
-ἐξολεθρεύσῃ	ἐξολεθρεύω	V-AAS-3S
 πταίσῃς	πταίω	V-AAS-2S
 ἀνάθημα	ἀνάθεμα	N-NSN		Swete prints ἀνάθημα, the η spelling; the sense is the devoted thing (ἀνάθεμα), not a votive gift
 ἀνάθημα	ἀνάθεμα	N-ASN		Swete prints ἀνάθημα, the η spelling; the sense is the devoted thing (ἀνάθεμα), not a votive gift
@@ -244,7 +243,6 @@ form	lemma	tag	sense	note
 προσοχθιεῖς	προσοχθίζω	V-FAI-2S
 βδελύγματι	βδέλυγμα	N-DSN
 βδελύξῃ	βδελύσσομαι	V-FDI-2S
-πολυπλασιασθῆτε	πολυπλασιάζω	V-APS-2P
 κακώσῃ	κακόω	V-AAS-3S
 ἐκπειράσῃ	ἐκπειράζω	V-AAS-3S
 διαγνωσθῇ	διαγινώσκω	V-APS-3S
@@ -458,14 +456,11 @@ form	lemma	tag	sense	note
 Καταχρύσεα	Καταχρύσεα	N-PRI
 τεσσερακοστῷ	τεσσερακοστός	A-DSN
 κατοικήσαντα	κατοικέω	V-AAP-ASM
-Ἑσεβὼν	Ἑσεβών	N-PRI
-Βασὰν	Βασάν	N-PRI
 Ἐδράειν	Ἐδράειν	N-PRI
 διασαφῆσαι	διασαφέω	V-AAN
 ἐπιστράφητε	ἐπιστρέφω	V-2AOM-2P		passive form, intransitive (rendered active), imperative
 ἀπάρατε	ἀπαίρω	V-AAM-2P
 περιοίκους	περίοικος	A-APM
-Ἀραβά	Ἀραβά	N-PRI
 παραλίαν	παράλιος	A-ASF
 παραδέδωκεν	παραδίδωμι	V-RAI-3S
 εἰσπορευθέντες	εἰσπορεύομαι	V-AOP-NPM
@@ -577,7 +572,6 @@ form	lemma	tag	sense	note
 Καππάδοκες	Καππάδοξ	N-NPM
 Καππαδοκίας	Καππαδοκία	N-GSF
 παρέλθατε	παρέρχομαι	V-2AAM-2P
-Ἀρνών	Ἀρνών	N-PRI
 ἐνάρχου	ἐνάρχομαι	V-PNM-2S
 σύναπτε	συνάπτω	V-PAM-2S
 ταραχθήσονται	ταράσσω	V-FPI-3P
@@ -593,7 +587,6 @@ form	lemma	tag	sense	note
 κατελίπομεν	καταλείπω	V-2AAI-1P
 ζωγρείαν	ζωγρεία	N-ASF
 διέφυγεν	διαφεύγω	V-2AAI-3S
-Ἀμμὼν	Ἀμμών	N-PRI
 προσήλθομεν	προσέρχομαι	V-2AAI-1P
 ἀντιλογίας	ἀντιλογία	N-GSF
 ἀντιλογίας	ἀντιλογία	N-APF		τὰς ἀντιλογίας ὑμῶν (Deut 1:12)
@@ -936,8 +929,6 @@ form	lemma	tag	sense	note
 ἐμπλησθῆναι	ἐμπίπλημι	V-APN
 ἄγγος	ἄγγος	N-ASN
 ἄγγος	ἄγγος	N-NSN
-συνοικήσῃ	συνοικέω	V-AAS-3S
-μισήσῃ	μισέω	V-AAS-3S
 ἐξαποστείλας	ἐξαποστέλλω	V-AAP-NSM
 ἐπαναστρέψας	ἐπαναστρέφω	V-AAP-NSM
 ἐπιβληθήσεται	ἐπιβάλλω	V-FPI-3S	impose
@@ -1137,7 +1128,6 @@ form	lemma	tag	sense	note
 θαυμαστάς	θαυμαστός	A-APF
 διευλαβοῦ	διευλαβέομαι	V-IDI-2S
 κολληθήσονται	κολλάω	V-FPI-3P
-βραχεῖ	βραχύς	A-DSM
 ἐξαρθήσεσθε	ἐξαίρω	V-FPI-2P
 ἠπίστω	ἐπίσταμαι	V-IDI-2S
 ἀναπαύσει	ἀναπαύω	V-FAI-3S
@@ -1303,7 +1293,6 @@ form	lemma	tag	sense	note
 στέατος	στέαρ	N-GSN
 νεφρῶν	νεφρός	N-GPM
 ἀπελάκτισεν	ἀπολακτίζω	V-AAI-3S
-ἠγαπημένος	ἀγαπάω	V-RPP-NSM
 ἐλιπάνθη	λιπαίνω	V-API-3S
 ἐπλατύνθη	πλατύνω	V-API-3S
 ἐνκατέλιπεν	ἐγκαταλείπω	V-2AAI-3S
@@ -1311,7 +1300,6 @@ form	lemma	tag	sense	note
 βδελύγμασιν	βδέλυγμα	N-DPN
 καινοὶ	καινός	A-NPM
 πρόσφατοι	πρόσφατος	A-NPM
-ἐνκατέλιπες	ἐγκαταλείπω	V-2AAI-2S
 ἐπελάθου	ἐπιλανθάνομαι	V-2ADI-2S
 τρέφοντός	τρέφω	V-PAP-GSM
 ἐξεστραμμένη	ἐκστρέφω	V-RPP-NSF

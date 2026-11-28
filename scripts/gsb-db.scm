@@ -10,7 +10,7 @@
 
 (fluid-set! %default-port-encoding "UTF-8")
 
-(define %default-out "wwwroot/bible/versions/gsb/data/gsb.sqlite")
+(define %default-out "build/gsb/gsb.sqlite")
 
 (define (usage port)
   (format port "Usage: ./scripts/gsb-db.sh [OUT]       build the database (default ~a)~%" %default-out)

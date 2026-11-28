@@ -24,7 +24,7 @@
 (verse 2
   (status draft)
   (literal
-    ("Human" 1)
+    ("human" 1)
     ("human" 2)
     ("who" 3)
     ("ever" 4)
@@ -38,7 +38,7 @@
     ("or" 12)
     ("he/she/it define" (13 define "ὁρίζω"))
     ("concerning" 14)
-    ("his/its" 17)
+    ("his" 17)
     ("soul," (15 absorbed) 16)
     ("he/she/it will not profane" 18 (19 profane "βεβηλόω"))
     ("his/its" 22)
@@ -399,14 +399,14 @@
     ("if" (1 if))
     ("having taken off" (3 take-off "περιαιρέω"))
     ("he take off" (4 take-off "περιαιρέω"))
-    ("of her" 5)
+    ("of her/it" 5)
     ("after" (6 after))
     ("the day" 7 8)
     ("which" 9)
     ("he/she/it heard," 10)
     ("and" 11)
     ("will take" 12)
-    ("his/its" 15)
+    ("his" 15)
     ("sin." (13 absorbed) 14)))
 
 (verse 16

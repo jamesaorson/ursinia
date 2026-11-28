@@ -36,7 +36,9 @@
   (format port "  compare BOOK CHAPTER         verse-by-verse against the hand draft in gsb/translation/~%")
   (format port "  stats BOOK ...               distinct forms and lemmas still unanalyzed per book~%")
   (format port "  explain REF                  each word of one verse (gen.1.1): reading, sense, role~%")
-  (format port "  show BOOK CHAPTER [--greek]  the generated chapter as plain text (with the Greek)~%~%")
+  (format port "  show BOOK CHAPTER [--greek]  the generated chapter as plain text (with the Greek)~%")
+  (format port "  form-senses                  every form row that carries a sense (file, form, lemma, tag,~%")
+  (format port "                               sense), to audit: the sense applies in every book~%~%")
   (format port "Data: gsb/literal/forms/NN-<id>.tsv (form analyses), gsb/literal/overrides/NN-<id>.scm,~%")
   (format port "gsb/literal/phrases.scm, gsb/lexicon/glosses/*.scm. Formats: gsb/literal/README.md.~%"))
 
@@ -101,7 +103,10 @@
       (((ref . words) . rest)
        (let ((pin (hash-ref (env-pins* env) ref)))
          (if pin
-             (loop rest #t words (cons (cons (verse-number ref) pin) acc))
+             ;; (the verse after a pin starts a sentence only if the pin's Greek
+             ;; ends one: a pin ending in a comma leaves the next verse lower case)
+             (loop rest (and (pair? words) (sentence-end? (word-post* (last words)))) words
+                   (cons (cons (verse-number ref) pin) acc))
              ;; ponytail: the verse before (prev) gives a pronoun only a thing
              ;; antecedent, and only when neither verse names a person
              ;; (resolve-pronouns): in dialogue it picked wrong ones (Gen 3:11
@@ -175,15 +180,16 @@
                  (format #t "~a\t~a\t~a\t~a\t~a\t~a~%" (car k) greek (hash-ref seen k) detail at ctx)))
               (reverse order))))
 
-(define (lint-generated env book chapter)
-  "check-chapter errors for a generated chapter (readable layer not required)."
+(define (lint-generated glosses verses book chapter)
+  "check-chapter errors for a generated chapter (readable layer not required);
+GLOSSES (parse-glosses) and VERSES (the book's Greek table) are read once by
+the caller."
   (let* ((path (out-path book chapter))
          (forms (map (match-lambda
                        (('verse n items ...) `(verse ,n ,@items (readable "generated")))
                        (x x))
-                     (read-forms path)))
-         (glosses (parse-glosses (read-gloss-forms))))
-    (check-chapter path (book-field book 'id) chapter forms (book-verses book) glosses)))
+                     (read-forms path))))
+    (check-chapter path (book-field book 'id) chapter forms verses glosses)))
 
 (define (english-problems heads book chapter)
   "(error|warning kind ref text detail) for the English of a generated
@@ -220,7 +226,7 @@ warning (`doubles?` in scripts/lib/gsb-literal.scm)."
 article that does not agree, any lint error in the output, a chapter not
 generated) fail; warnings (ambiguous New Testament reading, pinned verse,
 verse mostly overrides) are listed."
-  (let ((problems 0) (warnings 0) (heads (verb-heads env)))
+  (let ((problems 0) (warnings 0) (heads (verb-heads env)) (glosses (parse-glosses (read-gloss-forms))))
     (define (problem! fmt . args) (set! problems (+ problems 1)) (apply format #t (string-append "error\t" fmt "~%") args))
     (define (warning! fmt . args) (set! warnings (+ warnings 1)) (apply format #t (string-append "warning\t" fmt "~%") args))
     (for-each
@@ -229,19 +235,22 @@ verse mostly overrides) are listed."
         (let ((verses (book-verses book)))
           (for-each
            (lambda (c)
-             (for-each (match-lambda
-                         ((ref . words)
-                          (if (hash-ref (env-pins* env) ref)
-                              (warning! "pinned-verse\t~a\t\tcheck it still matches the rules (gsb/literal/overrides)" ref)
-                              (begin
-                                (for-each (match-lambda ((kind at greek detail) (problem! "~a\t~a\t~a\t~a" kind at greek detail)))
-                                          (verse-problems env ref words))
-                                (for-each (match-lambda ((kind at greek detail) (warning! "~a\t~a\t~a\t~a" kind at greek detail)))
-                                          (verse-warnings env ref words))))))
-                       (chapter-verses verses (book-field book 'id) c))
+             (fold (lambda (v prev)
+                     (match v
+                       ((ref . words)
+                        (if (hash-ref (env-pins* env) ref)
+                            (warning! "pinned-verse\t~a\t\tcheck it still matches the rules (gsb/literal/overrides)" ref)
+                            (begin
+                              (for-each (match-lambda ((kind at greek detail) (problem! "~a\t~a\t~a\t~a" kind at greek detail)))
+                                        (verse-problems env ref words))
+                              (for-each (match-lambda ((kind at greek detail) (warning! "~a\t~a\t~a\t~a" kind at greek detail)))
+                                        (verse-warnings env ref words prev))))
+                        words)))
+                   '()
+                   (chapter-verses verses (book-field book 'id) c))
              (if (file-exists? (out-path book c))
                  (begin
-                   (for-each (lambda (e) (problem! "lint\t~a" e)) (lint-generated env book c))
+                   (for-each (lambda (e) (problem! "lint\t~a" e)) (lint-generated glosses verses book c))
                    (for-each (match-lambda
                                (('error kind ref text detail) (problem! "~a\t~a\t~s\t~a" kind ref text detail))
                                (('warning kind ref text detail) (warning! "~a\t~a\t~s\t~a" kind ref text detail)))
@@ -316,6 +325,14 @@ verse mostly overrides) are listed."
     (("compare" id c) (compare (load-env) (find-book id) (car (parse-chapters #f (list c)))))
     (("compare" . _) (die "compare needs a book and one chapter: ./scripts/gsb-literal.sh compare gen 1"))
     (("stats" . (? pair? ids)) (stats (load-env) ids))
+    (("form-senses")
+     (call-with-values literal-form-rows
+       (lambda (rows problems)
+         (format #t "file\tform\tlemma\ttag\tsense~%")
+         (for-each (match-lambda
+                     ((path form lemma tag sense note)
+                      (unless (string-null? sense) (format #t "~a\t~a\t~a\t~a\t~a~%" (basename path) form lemma tag sense))))
+                   rows))))
     (("explain" ref)
      (let* ((id (car (string-split ref #\.)))
             (words (or (assoc-ref (book-verses (find-book id)) ref) (die "no verse ~a in the Greek table" ref))))

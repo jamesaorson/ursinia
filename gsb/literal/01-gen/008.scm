@@ -88,7 +88,7 @@
     ("of the month," 12 (13 month "μήν"))
     ("upon" 14)
     ("the mountains" 15 16)
-    ("the Ararat." 17 (18 name "Ἀραράτ"))))
+    ("the [things] Ararat." 17 (18 name "Ἀραράτ"))))
 
 (verse 5
   (status draft)
@@ -184,7 +184,7 @@
     ("the earth;" 23 24)
     ("and" 25)
     ("having stretched out" 26)
-    ("his/its" 29)
+    ("his" 29)
     ("hand" (27 absorbed) 28)
     ("he took" 30)
     ("it" 31)
@@ -470,7 +470,7 @@
     ("I will not add" 38 (39 add "προστίθημι"))
     ("further" 41)
     ("to strike" 42)
-    ("every" (43 every))
+    ("any" (43 any))
     ("flesh" 44)
     ("living" 45)
     ("just as" 46)

@@ -479,7 +479,7 @@
     ("this" 15)
     ("will be raised high;" 16)
     ("rather" 17)
-    ("his/its" 20)
+    ("his" 20)
     ("younger" (18 absorbed) (21 attributive) 22)
     ("brother" 19)
     ("greater" 23)
@@ -543,7 +543,7 @@
     ("you" 17)
     ("back" (cont 16))
     ("into" 18)
-    ("the earth" 19 20)
+    ("the land" 19 (20 land))
     ("of your" 23)
     ("fathers;" (21 absorbed) 22)))
 

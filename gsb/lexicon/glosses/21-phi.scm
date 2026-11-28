@@ -53,6 +53,8 @@
 
 (lemma "φαρέτρα" (sense quiver (gloss "quiver") (why "(LXX, supplied.) A quiver for arrows (Genesis 27:3, Esau's hunting gear).")))
 
+(lemma "φάρυγξ" (sense throat (gloss "throat" "throats") (why "(LXX, supplied.) The throat, gullet: David seizes the lion τοῦ φάρυγγος αὐτοῦ (1 Kingdoms 17:35). \"Throat\" for the part of the neck an attacker grips.")))
+
 (lemma "φαρμακεία" (sense sorcery (dative "with") (gloss "sorcery" "sorceries") (why "The use of drugs and spells, sorcery (Exodus 7:11, 22; 8:7, 18, the enchanters did likewise ταῖς φαρμακίαις αὐτῶν, Swete's spelling, \"with their sorceries\"; Galatians 5:20; Revelation 18:23). The instrumental dative takes \"with\".")))
 
 (lemma "φαρμακός" (sense sorcerer (person) (gloss "sorcerer" "sorcerers") (why "One who uses drugs and spells, a sorcerer (Exodus 7:11, Pharaoh's φαρμακοί beside the sages; Revelation 21:8; 22:15). Kept apart from ἐπαοιδός \"enchanter\". (LXX form supplied.)")))
@@ -88,9 +90,9 @@
 
 (lemma "φερνίζω" (sense endow (gloss "endow" "endowed" "endows" "endowing") (why "(LXX, supplied.) To give a bride-price for, endow (Exodus 22:16 φερνῇ φερνιεῖ αὐτὴν αὐτῷ γυναῖκα, \"with dowry he/she/it will endow her\"). The verb of φερνή \"dowry\".")))
 
-(lemma "φέρω" (sense carry (gloss "carry" "carried" "carries" "carrying") (why "To carry, bear. \"Carry\" because \"bring\" is ἄγω's and \"bear\" τίκτω's; Genesis 4:3-4, Cain and Abel carried [offerings].")))
+(lemma "φέρω" (sense carry (actor person) (gloss "carry" "carried" "carries" "carrying") (why "To carry, bear. \"Carry\" because \"bring\" is ἄγω's and \"bear\" τίκτω's; Genesis 4:3-4, Cain and Abel carried [offerings].")))
 
-(lemma "φεύγω" (sense flee (verb "flee" "fled" "fled") (gloss "flee" "fled" "flees" "fleeing") (why "To flee, run away (Genesis 14:10, the king of Sodom fled; Matthew 2:13).")))
+(lemma "φεύγω" (sense flee (intransitive) (verb "flee" "fled" "fled") (gloss "flee" "fled" "flees" "fleeing") (why "To flee, run away (Genesis 14:10, the king of Sodom fled; Matthew 2:13).")))
 
 (lemma "φημί" (sense affirm (gloss "affirm" "affirmed" "affirms" "affirming") (why "To declare, say (Genesis 24:47, ἡ δὲ ἔφη; Matthew 4:7; Acts 26:24). \"Affirm\" keeps it apart from λέγω \"say\", λαλέω \"speak\" and ἀναγγέλλω \"declare\"; the readable layer may say \"said\".")))
 

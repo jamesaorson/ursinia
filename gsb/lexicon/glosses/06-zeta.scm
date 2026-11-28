@@ -21,7 +21,7 @@
 (lemma "Ζαφωεί" (sense name (gloss "Zaphoi") (why "(LXX, supplied.) The last chief of Edom in the list (Genesis 36:43), where the Hebrew has Iram. The Greek gives a different name, so the English transcribes the Greek (rule 8).")))
 
 (lemma "ζάω"
-  (sense live
+  (sense live (actor person)
     (intransitive)
     (gloss "live" "lives" "lived" "living")
     (why "To live. The participle is \"living\": ψυχὴ ζῶσα \"living soul\" (Genesis 1:24; 2:7; 1 Corinthians 15:45), οἱ ζῶντες \"the living\" (Genesis 3:20).")))
@@ -83,7 +83,7 @@
 
 (lemma "ζώνη" (sense belt (dative "with") (gloss "belt" "belts") (why "A belt, girdle worn around the waist (Matthew 3:4 ζώνην δερματίνην; Acts 21:11; Revelation 1:13): of the priests' woven belts (Exodus 28:4, 39-40; 29:9 ζώσεις αὐτοὺς ταῖς ζώναις \"you will gird them with the belts\"). \"Belt\" in both testaments; its verb ζώννυμι is \"gird\". Use this English in every tabernacle chapter.")))
 
-(lemma "ζώννυμι" (sense gird (gloss "gird" "girded" "girds" "girding") (why "To put a belt on, gird (John 21:18 ἐζώννυες σεαυτόν; Acts 12:8): ζώσεις αὐτοὺς ταῖς ζώναις \"you will gird them with the belts\" (Exodus 29:9). The verb of ζώνη \"belt\".")))
+(lemma "ζώννυμι" (sense gird (object person) (gloss "gird" "girded" "girds" "girding") (why "To put a belt on, gird (John 21:18 ἐζώννυες σεαυτόν; Acts 12:8): ζώσεις αὐτοὺς ταῖς ζώναις \"you will gird them with the belts\" (Exodus 29:9). The verb of ζώνη \"belt\".")))
 
 (lemma "Ζωόβ" (sense name (gloss "Zoob") (why "(LXX, supplied.) Τὴν Ζωὸβ ἐφλόγισεν (Numbers 21:14), in the words quoted from the book of the War of the Lord, where the Hebrew has Waheb. The Greek gives a different name, so the English transcribes the Greek (rule 8). Indeclinable.")))
 

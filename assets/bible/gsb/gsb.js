@@ -1,10 +1,12 @@
-// Greek Source Bible study edition (/bible/versions/gsb/study/): page options,
+// Greek Source Bible study edition (/bible/versions/gsb/study/ and its
+// per-book pages /bible/versions/gsb/study/<book>/): page options,
 // per-word lookup and color modes. The page is complete without this file; it
 // only adds markup to a verse when the reader points at, taps or tabs to it.
 // Data comes from /bible/versions/gsb/data/ (written by scripts/gsb-site.scm from the GSB database).
 (function () {
   "use strict";
   var DATA = "/bible/versions/gsb/data/";
+  var STUDY = "/bible/versions/gsb/study/";
   var KEY = "gsb-options";
   var body = document.body;
   var cache = {};
@@ -95,19 +97,19 @@
       }
       apply();
     });
-    // Book and chapter pickers. Choosing a book jumps to it and fills the
-    // chapter list from that book's own chapter links.
+    // Book and chapter pickers. Each book has its own page: choosing a book
+    // opens it; the chapter list is this page's book's own chapter links.
+    var here = document.querySelector("#text .book");
+    var links = here ? here.querySelectorAll(".chs a") : [];
+    links.forEach(function (a) {
+      form.chapter.add(new Option(a.textContent, a.hash.slice(1)));
+    });
+    form.chapter.disabled = !links.length;
+    if (here) form.book.value = here.id;
     form.book.addEventListener("change", function () {
-      var id = form.book.value;
-      var links = id
-        ? document.getElementById(id).querySelectorAll(".chs a")
-        : [];
-      form.chapter.length = 1;
-      links.forEach(function (a) {
-        form.chapter.add(new Option(a.textContent, a.hash.slice(1)));
-      });
-      form.chapter.disabled = !links.length;
-      if (id) location.hash = id;
+      var slug = form.book.value;
+      if (slug && !(here && here.id === slug))
+        location.href = STUDY + encodeURIComponent(slug) + "/";
     });
     form.chapter.addEventListener("change", function () {
       if (form.chapter.value) location.hash = form.chapter.value;
@@ -333,7 +335,7 @@
       });
       if (senses.length) {
         var c = el("a", null, "Concordance entry");
-        c.href = "#lemma-" + lemma;
+        c.href = STUDY + "concordance/#lemma-" + lemma;
         line(pop, null, "").append(c);
       }
       var flags = r[8].split(",").filter(Boolean);

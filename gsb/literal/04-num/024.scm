@@ -70,7 +70,7 @@
 (verse 4
   (status draft)
   (literal
-    ("He affirms" 1)
+    ("he affirms" 1)
     ("hearing" 2)
     ("oracles" 3)
     ("of God," 4)
@@ -262,9 +262,9 @@
   (status draft)
   (literal
     ("If" (1 if))
-    ("to me" 2)
     ("Balak" 4)
     ("give" 3)
+    ("to me" 2)
     ("full" 5)
     ("his" 8)
     ("house" (6 absorbed) 7)
@@ -332,7 +332,7 @@
 (verse 16
   (status draft)
   (literal
-    ("Hearing" 1)
+    ("hearing" 1)
     ("oracles" 2)
     ("of God," 3)
     ("understanding" 4)

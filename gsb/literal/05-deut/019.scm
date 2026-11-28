@@ -111,7 +111,7 @@
     ("to gather" 11)
     ("timbers," (12 timber))
     ("and" 13)
-    ("his/its" 17)
+    ("his" 17)
     ("hand" (15 absorbed) 16)
     ("be knocked out" (14 knock-out "ἐκκρούω"))
     ("with the axe" 18 19)
@@ -329,7 +329,7 @@
 (verse 13
   (status draft)
   (literal
-    ("Your" 5)
+    ("your" 5)
     ("eye" (3 absorbed) 4)
     ("will not spare" 1 2)
     ("upon" 6)
@@ -468,13 +468,13 @@
   (literal
     ("and" 1)
     ("you will do" (2 do))
-    ("to him/it" 3)
+    ("to him" 3)
     ("which" 4)
     ("manner" 5)
     ("he/she/it did evil" (6 do-evil "πονηρεύομαι"))
     ("to do" (7 do))
     ("against" (8 against))
-    ("his/its" 11)
+    ("his" 11)
     ("brother," (9 absorbed) 10)
     ("and" 12)
     ("you will remove" (13 remove "ἐξαίρω"))

@@ -444,7 +444,7 @@
     ("and" 8)
     ("was made naked" (9 make-naked "γυμνόω"))
     ("in" 10)
-    ("his/its" 13)
+    ("his" 13)
     ("house." (11 absorbed) 12)))
 
 (verse 22
@@ -510,7 +510,7 @@
     ("and" 7)
     ("knew" 8)
     ("as many as" 9)
-    ("his/its" 14)
+    ("his" 14)
     ("younger" (12 absorbed) (15 attributive) 16)
     ("son" 13)
     ("made" 10)

@@ -69,6 +69,8 @@
 
 (lemma "Γεδσωνεί" (sense name (gloss "Gershonite") (why "(LXX, supplied.) The clan of Gershon (Swete's Γεδσών), δῆμος ὁ Γεδσωνεί (Numbers 26:57); traditional English Gershonites.")))
 
+(lemma "Γέθ" (sense name (gloss "Gath") (why "(LXX, supplied.) The Philistine city, Goliath's home (1 Kingdoms 17:4 ἐκ Γέθ; 17:52), indeclinable; traditional English Gath.")))
+
 (lemma "Γεθθάιμ" (sense name (gloss "Gittaim") (why "(LXX, supplied.) The city of the Edomite king Hadad (Genesis 36:35), where the Hebrew has Avith. The Greek gives a different name, the Gittaim of 2 Kingdoms 4:3, so the English follows the Greek (as Αἰθιοπία for Cush).")))
 
 (lemma "γείτων" (sense neighbor (person) (gloss "neighbor" "neighbors") (why "(LXX, supplied.) One living near, a neighbor (Exodus 3:22 παρὰ γείτονος, the Hebrew women asking of their Egyptian neighbors; Luke 14:12; 15:6, 9; John 9:8). Shares \"neighbor\" with πλησίον (Exodus 20:16-17): English has no second plain word for the one living next door; the alignment shows which Greek word stands behind it.")))
@@ -208,6 +210,8 @@
 
 (lemma "Γολγόλ" (sense name (gloss "Gilgal") (why "(LXX, supplied.) Gilgal, by which the mountains of blessing and curse lie (Deuteronomy 11:30, ἐχόμενον τοῦ Γολγόλ). Swete's Γολγόλ is the Hebrew Gilgal; traditional English Gilgal.")))
 
+(lemma "Γολιάθ" (sense name (person) (gloss "Goliath") (why "(LXX, supplied.) The champion of the Philistines from Gath (1 Kingdoms 17:4 Γολιὰθ ὄνομα αὐτῷ; Swete prints Γολιάδ at 17:42), indeclinable; traditional English Goliath for both spellings.")))
+
 (lemma "γόμορ" (sense omer (gloss "omer" "omers") (why "(LXX, supplied.) Indeclinable, the Hebrew dry measure omer (Exodus 16:16-36; 16:36, the tenth of three measures); traditional English omer.")))
 
 (lemma "γόμος" (sense burden (gloss "burden" "burdens") (why "A load, a beast's burden, a ship's cargo (Exodus 23:5 πεπτωκὸς ὑπὸ τὸν γόμον αὐτοῦ; Acts 21:3; Revelation 18:11-12). \"Burden\" because the verb γεμίζω has \"load\".")))
@@ -251,7 +255,7 @@
 
 (lemma "γυνή"
   (sense woman
-    (person)
+    (person) (owner person)
     (gloss "woman" "women")
     (why "A woman, and so also a wife. One gloss, \"woman\", in the literal layer (\"his woman\", Genesis 2:24) because the Greek has one word; the readable layer says \"wife\" where English needs it. This also keeps Genesis 2:22-23 (\"built ... into [a] woman\", \"this [one] will be called Woman\") continuous with \"his woman\" in 2:24-25.")))
 

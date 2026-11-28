@@ -74,7 +74,7 @@
     ("seven times" 11)
     ("until" 12)
     ("drawing near" (13 infinitive) 14)
-    ("of his/its" 17)
+    ("of his" 17)
     ("brother." (15 absorbed) 16)))
 
 (verse 4
@@ -194,7 +194,7 @@
     ("many," 6)
     ("brother;" 7)
     ("let" 8)
-    ("your" (10 absorbed) 11)
+    ("yours" (10 absorbed) 11)
     ("[things]")
     ("be" (cont 8))
     ("to you." 9)))

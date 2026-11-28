@@ -47,7 +47,7 @@
     ("Lord" 7)
     ("commanded" 6)
     ("to repay" 8)
-    ("the earth" 9 10)
+    ("the land" 9 (10 land))
     ("of the inheritance" 11 12)
     ("in" 13)
     ("lot" (14 lot "κλῆρος"))
@@ -178,9 +178,8 @@
   (status draft)
   (literal
     ("And" 1)
-    ("no" 2)
     ("inheritance" 4)
-    ("will turn around" (3 turn-around "περιστρέφω"))
+    ("will not turn around" (2 not) (3 turn-around "περιστρέφω"))
     ("to the sons" 5 6)
     ("of Israel" 7)
     ("from" 8)
@@ -229,7 +228,7 @@
 (verse 9
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("lot" 4)
     ("will not turn around" 2 (3 turn-around "περιστρέφω"))
     ("out of" 5)
@@ -240,7 +239,7 @@
     ("rather" 10)
     ("each" 11)
     ("in" 12)
-    ("his/its" 15)
+    ("his" 15)
     ("inheritance" (13 absorbed) 14)
     ("will be joined" (16 be-joined "προσκολλάω"))
     ("the sons" 17 18)

@@ -34,10 +34,46 @@ files here; the database is generated from them, the same files always giving
 the same database.
 
 ```sh
-make gsb/db      # wwwroot/bible/versions/gsb/data/gsb.sqlite (+ .gz); needs sqlite3 3.38+
+make gsb/db      # build/gsb/gsb.sqlite, published to wwwroot/bible/versions/gsb/data/; needs sqlite3 3.38+
 make gsb/site    # every GSB page and the page data, read from the database only
 ./scripts/gsb-db.sh doctor   # check sqlite3
 ```
+
+Both are incremental: `make gsb/db` rebuilds only when a file it reads has
+changed (`GSB_DB_INPUTS` in the `Makefile`; a full build takes about 80
+seconds), and `make gsb/site` re-renders a book's page and data files only
+when that book's rows or the renderer changed (each book page records a hash
+of what it was made from on its second line; about 12 seconds when nothing
+changed, under two minutes for everything).
+
+**Size and publishing.** The working database is `build/gsb/gsb.sqlite`
+(gitignored). Static hosting refuses files over 100 MB, so `make gsb/db`
+always publishes `data/gsb.sqlite.gz` (gzip -6, about 29% of the size) and
+publishes the plain `data/gsb.sqlite` only while it is at most 90 MiB
+(`GSB_PLAIN_MAX`); above that the pages offer the compressed file alone and
+say how to unpack it. It stays one database: the large tables are stored
+compactly instead (no rowid where the key is the table, no index that
+repeats a key, `verses.printed` only where it differs from `verses.greek`,
+the transcription decisions as `transcription_decision_rows` with each reading
+equal to the chosen one stored once and the bases numbered in
+`transcription_bases`; the `transcription_decisions` and `verse_text` views
+spell everything out again). As of 2026-11-28 (39 Old Testament books
+transcribed, Genesis-Deuteronomy translated) it is 88 MB, 25 MB compressed;
+the words table is 34 MB of it, the verses 11 MB, full-text search 10 MB,
+page transcriptions 8 MB, the translation tables 10 MB, the decisions 6 MB.
+Projected with the whole Old Testament transcribed (deuterocanon included)
+and its literal layer generated: about 150 MB, 40-45 MB compressed (the
+literal layer's tables grow about fivefold); so from roughly the next few
+translated books on, only the `.gz` is published, with ample room under the
+limit.
+
+**Deploying.** Whatever builds the site for deployment (`make render`, which
+runs `make gsb/db` and `make gsb/site`) needs Guile 3, GNU make, `gzip`, and
+the `sqlite3` command-line program 3.38 or newer with JSON and FTS5 (Ubuntu's
+`sqlite3` package has them; `./scripts/gsb-db.sh doctor` checks). The
+renderer also uses that program's `sha3_query()` to skip unchanged books;
+without it every page is rendered, which is slower but correct. The build
+writes `build/` (gitignored) besides `wwwroot/`.
 
 The schema and data dictionary is `schema.sql` (also stored in the database as
 `meta.schema`). Code: `scripts/gsb-db.sh` -> `scripts/gsb-db.scm` and
@@ -52,8 +88,10 @@ Published at `/bible/versions/gsb/`:
 | ---------- | ----------------------------------------------------------------------- |
 | `/`        | landing page: links, download, why, limits, sources                     |
 | `text/`    | the readable translation as a plain reading text, `#genesis-1-1` anchors |
-| `study/`   | Greek and English side by side, word lookup, notes, concordance         |
-| `data/`    | the dataset page; `gsb.sqlite`, `gsb.sqlite.gz`, `schema.sql`, and the per-book files the study page loads |
+| `study/`   | the study edition's index: every book with its progress, why, limits, the legend; forwards old `study/#genesis-1-1` links to the book page |
+| `study/<slug>/` | one book: Greek and English side by side, word lookup, notes (`study/genesis/#genesis-1-1`; slug as in the anchors: `psalm`, `1-samuel`, `esther`) |
+| `study/concordance/` | every gloss with its reasoning (`#lemma-ἀρχή`)                    |
+| `data/`    | the dataset page; `gsb.sqlite` (while under 90 MiB), `gsb.sqlite.gz`, `schema.sql`, and the per-book files the study pages load |
 
 ## Known gaps in open resources
 

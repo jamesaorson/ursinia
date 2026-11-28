@@ -102,8 +102,7 @@
     ("you" 18)
     ("in" 19)
     ("the mountain" 20 21)
-    ("out of" 22)
-    ("midst" (23 midst))
+    ("out of [the] midst" 22 (23 midst))
     ("of the fire," 24 25)
     ("and" 26)
     ("[the]")
@@ -277,7 +276,7 @@
     ("let them enter" (13 enter "εἰσπορεύομαι"))
     ("and" 14)
     ("let them inherit" (15 inherit "κληρονομέω"))
-    ("the earth" 16 17)
+    ("the land" 16 (17 land))
     ("which" 18)
     ("I swore" 19)
     ("to their" 22)
@@ -425,7 +424,7 @@
 (verse 18
   (status draft)
   (literal
-    ("Making" 1)
+    ("making" 1)
     ("judgment" 2)
     ("to proselyte" (3 proselyte "προσήλυτος"))
     ("and" 4)

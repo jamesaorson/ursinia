@@ -29,7 +29,7 @@
 (lemma "ψυγμός" (sense drying-place (gloss "drying-place" "drying-places") (why "(LXX, supplied.) A cooling, a drying, and so a place where things are spread to dry (ψύχω \"cool\"): of the quail, ἔσφαξαν ἑαυτοῖς ψυγμοὺς κύκλῳ τῆς παρεμβολῆς (Numbers 11:32). Unsure: the Greek may mean they spread the birds out to dry; \"drying-places\" keeps the plural noun the Greek has.")))
 
 (lemma "ψυχή"
-  (sense soul
+  (sense soul (owner person)
     (gloss "soul" "souls")
     (why "Soul, the life of a living being, a living being itself. \"Soul\" everywhere in both layers, including the animals of Genesis 1 (ψυχὴ ζῶσα \"living soul\", 1:20-24, 30): the Greek uses the same phrase for animals and for the human in 2:7, and Paul quotes 2:7 in 1 Corinthians 15:45 (\"the first human, Adam, came to be into a living soul\"). \"Creature\" or \"being\" would hide that. \"Life\" (Matthew 16:25) is the owner's call when the New Testament is translated.")))
 

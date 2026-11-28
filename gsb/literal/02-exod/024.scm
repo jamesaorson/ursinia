@@ -296,7 +296,7 @@
 (verse 14
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("to the elders" 2 (3 elder))
     ("they said," 4)
     ("Be still" (5 be-still "ἡσυχάζω"))
@@ -357,8 +357,7 @@
     ("Moses" (22 unrendered) 23)
     ("on the seventh" 24 (26 attributive) 27)
     ("day" 25)
-    ("out of" 28)
-    ("midst" (29 midst))
+    ("out of [the] midst" 28 (29 midst))
     ("of the cloud." 30 31)))
 
 (verse 17

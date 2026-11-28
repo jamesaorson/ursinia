@@ -61,7 +61,7 @@
 (lemma "θεμέλιος" (sense foundation (gloss "foundation" "foundations") (why "A foundation; the Septuagint's neuter plural θεμέλια for the foundations of the mountains (Deuteronomy 32:22); Luke 6:48; 1 Corinthians 3:11; Hebrews 11:10. (LXX form supplied.)")))
 
 (lemma "θεός"
-  (sense god
+  (sense god (owner person)
     (gloss "God" "god" "gods" "God's")
     (why "Capitalized for the God of Israel, lowercase for others. Whether the Greek has the article is shown by the alignment, not by the English (see ὁ, sense unrendered). The plural ὡς θεοί (Genesis 3:5) is \"as gods\".")))
 
@@ -73,7 +73,7 @@
 
 (lemma "θεραπεία" (sense retinue (gloss "retinue") (why "Service, and so the body of servants in attendance, a household (Genesis 45:16, Pharaoh and his retinue; Luke 12:42 τῆς θεραπείας αὐτοῦ). \"Healing\" (Luke 9:11; Revelation 22:2) will be its own sense. \"Retinue\" keeps it apart from οἶκος \"house\".")))
 
-(lemma "θεράπων" (sense attendant (person) (gloss "attendant" "attendants") (why "An attendant, one who serves willingly (Genesis 24:44, Isaac τῷ ἑαυτοῦ θεράποντι; Hebrews 3:5, Moses faithful as a θεράπων). \"Attendant\" keeps it apart from παῖς \"servant\" and δοῦλος.")))
+(lemma "θεράπων" (sense attendant (person) (owner person) (gloss "attendant" "attendants") (why "An attendant, one who serves willingly (Genesis 24:44, Isaac τῷ ἑαυτοῦ θεράποντι; Hebrews 3:5, Moses faithful as a θεράπων). \"Attendant\" keeps it apart from παῖς \"servant\" and δοῦλος.")))
 
 (lemma "Θελαμείν" (sense name (gloss "Talmai") (why "(LXX, supplied.) Talmai, one of the three of the race of Anak at Hebron (Numbers 13:22). Greek Θελαμείν, indeclinable; the Greek spelling differs a little, the same man, so traditional English Talmai.")))
 
@@ -151,7 +151,7 @@
 
 (lemma "θρόνος" (sense throne (gloss "throne" "thrones") (why "A seat of state, a throne (Genesis 41:40 πλὴν τὸν θρόνον ὑπερέξω σου ἐγώ, Pharaoh above Joseph only in the throne; Matthew 5:34; Revelation 4:2).")))
 
-(lemma "θυγάτηρ" (sense daughter (person) (gloss "daughter" "daughters") (why "Daughter.")))
+(lemma "θυγάτηρ" (sense daughter (person) (owner person) (gloss "daughter" "daughters") (why "Daughter.")))
 
 (lemma "θύελλα" (sense tempest (gloss "tempest" "tempests") (why "A storm, whirlwind, tempest (Exodus 10:22 σκότος γνόφος θύελλα, the darkness of the ninth plague; Hebrews 12:18, the same three words at Sinai). \"Tempest\" keeps it apart from the other words for wind and storm.")))
 
@@ -186,3 +186,5 @@
 (lemma "Θωλά" (sense name (gloss "Tola") (why "(LXX, supplied.) Issachar's firstborn (Genesis 46:13), Greek Θωλά; traditional English Tola.")))
 
 (lemma "Θωλαεί" (sense name (gloss "Tolaite") (why "(LXX, supplied.) The clan of Tola (Θωλά), δῆμος ὁ Θωλαεί (Numbers 26:23); traditional English Tolaites.")))
+
+(lemma "θώραξ" (sense breastplate (owner person) (gloss "breastplate" "breastplates") (why "A breastplate, armor for the chest (1 Kingdoms 17:5 θώρακα ἁλυσιδωτόν, Goliath's chain armor, weighing five thousand shekels; Ephesians 6:14 τὸν θώρακα τῆς δικαιοσύνης; Revelation 9:9). (LXX form supplied.)")))

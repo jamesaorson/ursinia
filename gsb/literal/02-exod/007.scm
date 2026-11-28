@@ -32,7 +32,7 @@
     ("but" 2)
     ("you" 1)
     ("will speak" (3 speak "λαλέω"))
-    ("to him/it" 4)
+    ("to him" 4)
     ("all" 5)
     ("as many as" 6)
     ("to you" 7)
@@ -50,7 +50,7 @@
     ("of Israel" 22)
     ("out of" 23)
     ("his" 26)
-    ("earth." (24 absorbed) 25)))
+    ("land." (24 absorbed) (25 land))))
 
 (verse 3
   (status draft)
@@ -119,8 +119,7 @@
     ("I will bring out" (16 bring-out "ἐξάγω"))
     ("the sons" 17 18)
     ("of Israel" 19)
-    ("out of" 20)
-    ("midst" (21 midst))
+    ("out of [the] midst" 20 (21 midst))
     ("of them." 22)))
 
 (verse 6

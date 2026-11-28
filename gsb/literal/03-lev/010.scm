@@ -468,7 +468,7 @@
   (literal
     ("For" 2)
     ("he/she/it was not brought in" 1 (3 bring-in "εἰσάγω"))
-    ("of his/its" 6)
+    ("of his" 6)
     ("blood" (4 absorbed) 5)
     ("into" 7)
     ("the holy;" 8 9)
@@ -482,10 +482,10 @@
     ("place," 16)
     ("which" 18)
     ("manner" 19)
-    ("to me" 20)
     ("[the]")
     ("Lord" 22)
-    ("directed." 21)))
+    ("directed" 21)
+    ("to me." 20)))
 
 (verse 19
   (status draft)

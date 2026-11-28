@@ -244,7 +244,7 @@
 
 (lemma "ἐκδιώκω" (sense pursue-out (verb "pursue out" "pursued out" "pursued out") (gloss "pursue out" "pursued out" "pursues out" "pursuing out") (why "(LXX, supplied.) To chase out, drive away (ἐκ + διώκω \"pursue\"): ἐκδιῶξαι πάντας τοὺς ἐχθρούς σου (Deuteronomy 6:19); 1 Thessalonians 2:15 ἡμᾶς ἐκδιωξάντων. \"Pursue out\" renders the ἐκ- and keeps it apart from διώκω \"pursue\", καταδιώκω \"chase\" and ἐκβάλλω \"cast out\".")))
 
-(lemma "ἐκδύω" (sense strip (gloss "strip" "stripped" "strips" "stripping") (why "To take off clothing, strip, with an accusative of the person and of the garment (Genesis 37:23 ἐξέδυσαν τὸν Ἰωσὴφ τὸν χιτῶνα, \"they stripped Joseph the tunic\"; Matthew 27:28, 31). \"Strip\" keeps it apart from περισύρω \"strip off\" (bark) and ἐνδύω \"put on\".")))
+(lemma "ἐκδύω" (sense strip (object person) (gloss "strip" "stripped" "strips" "stripping") (why "To take off clothing, strip, with an accusative of the person and of the garment (Genesis 37:23 ἐξέδυσαν τὸν Ἰωσὴφ τὸν χιτῶνα, \"they stripped Joseph the tunic\"; Matthew 27:28, 31). \"Strip\" keeps it apart from περισύρω \"strip off\" (bark) and ἐνδύω \"put on\".")))
 
 (lemma "ἐκεῖ"
   (sense there
@@ -355,6 +355,8 @@
   (sense prostitute (gloss "prostitute" "prostituted" "prostitutes" "prostituting") (why "(LXX.) The causative, with a person as object: to make another commit fornication, prostitute (Leviticus 19:29 οὐ βεβηλώσεις τὴν θυγατέρα σου ἐκπορνεῦσαι αὐτήν, the father who would make his daughter a harlot). \"Commit fornication her\" is not English; \"prostitute\" keeps the object. Chosen by word override.")))
 
 (lemma "ἐκρέω" (sense drop-off (intransitive) (verb "drop off" "dropped off" "dropped off") (gloss "drop off" "dropped off" "drops off" "dropping off") (why "(LXX, supplied.) To flow out, run off, and so of fruit or leaves, to fall away: ὅτι ἐκρυήσεται ἡ ἐλαία σου, the olive shedding its fruit (Deuteronomy 28:40; the future ἐκρυήσομαι is passive in form). \"Drop off\" says what the olive does; \"flow out\" would not read of a tree. Hebrews 2:1 παραρυῶμεν is a compound of the same verb.")))
+
+(lemma "ἐκσπάω" (sense pull-out (verb "pull out" "pulled out" "pulled out") (gloss "pull out" "pulled out" "pulls out" "pulling out") (why "(LXX, supplied.) To draw out, wrench out (ἐκ + σπάω \"draw\"): David pulls the lamb out of the lion's mouth, καὶ ἐξέσπασα ἐκ τοῦ στόματος αὐτοῦ (1 Kingdoms 17:35). \"Pull out\" keeps it apart from ἐξάγω \"bring out\" and ἀποσπάω.")))
 
 (lemma "ἐκσπερματίζω" (sense seed-out (verb "seed out" "seeded out" "seeded out") (gloss "seed out" "seeded out" "seeds out" "seeding out") (why "(LXX, supplied.) To put forth seed, conceive: καὶ ἐκσπερματιεῖ σπέρμα \"and she/he/it will seed out seed\", the wife proved innocent made fruitful (Numbers 5:28). The literal compound (ἐκ + σπέρμα), kept apart from σπερματίζω \"form seed\" and συλλαμβάνω \"conceive\".")))
 
@@ -660,7 +662,7 @@
 (lemma "ἐνδόσθια" (sense entrails (plural "entrails") (gloss "entrails") (why "(LXX, supplied.) The inner parts, entrails (ἔνδοσθεν \"within\"), always plural (Exodus 12:9, the Passover lamb roasted whole, head with the feet and the entrails).")))
 
 (lemma "ἐνδύω"
-  (sense clothe
+  (sense clothe (object person)
     (gloss "clothe" "clothed" "clothes" "clothing")
     (why "(Supplied in Genesis 3:21.) Active: to clothe someone; middle: to put on, clothe oneself (Romans 13:14; Galatians 3:27). \"Clothe\" for both so the image of being clothed carries across."))
   (sense put-on (verb "put on" "put on" "put on") (gloss "put on" "puts on" "putting on") (why "The middle (and the intransitive perfect ἐνδέδυκα) with the garment as its object: to put on (Leviticus 16:4 χιτῶνα λινοῦν ἡγιασμένον ἐνδύσεται; 16:23-24, 32). \"Will clothe the robe\" makes the robe the one clothed; \"put on\" keeps the garment the object. περιτίθημι keeps \"put around\". Chosen by word override.")))
@@ -684,7 +686,7 @@
 
 (lemma "ἐνεχύρασμα" (sense security (gloss "security" "securities") (why "(LXX, supplied.) A thing taken in pledge, security for a loan (Exodus 22:26 ἐνεχύρασμα ἐνεχυράσῃς, the cognate object of ἐνεχυράζω \"take as security\"). \"Security\" because ἀρραβών has \"pledge\".")))
 
-(lemma "ἐνέχυρον" (sense pawn (gloss "pawn" "pawns") (why "(LXX, supplied.) A thing given as security for a loan, a pawn (Deuteronomy 24:10-13, the lender waits outside while the borrower brings the ἐνέχυρον out, and gives it back by sunset). \"Pawn\" because ἐνεχύρασμα has \"security\" and ἀρραβών \"pledge\".")))
+(lemma "ἐνέχυρον" (sense pawn (owner person) (gloss "pawn" "pawns") (why "(LXX, supplied.) A thing given as security for a loan, a pawn (Deuteronomy 24:10-13, the lender waits outside while the borrower brings the ἐνέχυρον out, and gives it back by sunset). \"Pawn\" because ἐνεχύρασμα has \"security\" and ἀρραβών \"pledge\".")))
 
 (lemma "ἐνέχω" (sense press-hard (dative "upon") (verb "press hard" "pressed hard" "pressed hard") (gloss "press hard" "pressed hard" "presses hard" "pressing hard") (why "(LXX form supplied.) With the dative, to set oneself against, press hard upon, hold a grudge (Genesis 49:23 ἐνεῖχον αὐτῷ κύριοι τοξευμάτων; Mark 6:19; Luke 11:53 δεινῶς ἐνέχειν). The passive \"be held in\" (Galatians 5:1) will be its own sense.")))
 
@@ -743,7 +745,7 @@
 
 (lemma "ἔνυστρον" (sense maw (gloss "maw" "maws") (why "(LXX, supplied.) The fourth stomach of a ruminant, the maw: with the shoulder and the jaws, the priests' due from the one sacrificing (Deuteronomy 18:3 τὸν βραχίονα καὶ τὰ σιαγόνια καὶ τὸ ἔνυστρον). \"Maw\" is the old English word for an animal's stomach and keeps it apart from κοιλία \"belly\".")))
 
-(lemma "ἐνύπνιον" (sense dream (gloss "dream" "dreams") (why "A dream (Genesis 37:5-10; 40:5-16; 41; Acts 2:17 quoting Joel 2:28). The noun of ἐνυπνιάζομαι, which shares \"dream\" as its verb: one English word for the noun and its verb.")))
+(lemma "ἐνύπνιον" (sense dream (owner person) (gloss "dream" "dreams") (why "A dream (Genesis 37:5-10; 40:5-16; 41; Acts 2:17 quoting Joel 2:28). The noun of ἐνυπνιάζομαι, which shares \"dream\" as its verb: one English word for the noun and its verb.")))
 
 (lemma "ἔντερον" (sense bowel (gloss "bowel" "bowels") (why "(LXX, supplied.) The intestines, bowels, as the seat of feeling (Genesis 43:30 συνεστρέφετο γὰρ τὰ ἔντερα αὐτοῦ ἐπὶ τῷ ἀδελφῷ αὐτοῦ). Kept apart from σπλάγχνα (Philippians 1:8) and κοιλία \"belly\".")))
 
@@ -753,7 +755,7 @@
 
 (lemma "ἐντίμως" (sense with-esteem (gloss "with esteem") (why "(LXX, supplied.) The adverb of ἔντιμος \"esteemed\": ἐντίμως γὰρ τιμήσω σε (Numbers 22:17), Balak's promise to Balaam.")))
 
-(lemma "ἐντολή" (sense commandment (gloss "commandment" "commandments") (why "A command, commandment (Genesis 26:5; Matthew 22:36-40). \"Commandment\" beside the verb ἐντέλλομαι \"command\".")))
+(lemma "ἐντολή" (sense commandment (owner person) (gloss "commandment" "commandments") (why "A command, commandment (Genesis 26:5; Matthew 22:36-40). \"Commandment\" beside the verb ἐντέλλομαι \"command\".")))
 
 (lemma "ἐντομίς" (sense incision (gloss "incision" "incisions") (why "(LXX, supplied.) A cut made in the flesh (ἐν + τέμνω \"cut\"), the mourners' gashes forbidden to the priests: οὐ κατατεμοῦσιν ἐντομίδας \"they will not gash incisions\" (Leviticus 21:5).")))
 
@@ -817,7 +819,7 @@
 (lemma "ἐξάπινα" (sense suddenly (gloss "suddenly") (why "Suddenly, all at once (Numbers 4:20, the Kohathites may not go in to see the holy things suddenly; Mark 9:8 ἐξάπινα περιβλεψάμενοι).")))
 
 (lemma "ἐξαποστέλλω"
-  (sense send-out
+  (sense send-out (actor person)
     (gloss "send out" "sent out" "sends out" "sending out")
     (why "To send out, send away (Genesis 3:23; Luke 1:53; Galatians 4:4-6, God sent out his Son). Against ἀποστέλλω, which will take \"send\".")))
 
@@ -1266,7 +1268,7 @@
 (lemma "ἐρυθρός" (sense red (gloss "red") (why "Red; ἡ ἐρυθρὰ θάλασσα is the Red Sea (Exodus 13:18; Acts 7:36; Hebrews 11:29). Shares \"red\" with πυρρός (fiery red, Genesis 25:30): the traditional name Red Sea needs the plain word.")))
 
 (lemma "ἐρυσίβη" (sense rust (gloss "rust") (why "(LXX, supplied.) Rust, the red mildew of grain and plants: πάντα τὰ ξύλινά σου ... ἐξαναλώσει ἡ ἐρυσίβη (Deuteronomy 28:42). \"Rust\" is the plant disease's own English name and keeps it apart from ἀνεμοφθορία \"wind-blight\"; ἰός, the rust of metal (James 5:3), will need another word.")))
-(lemma "ἔρχομαι" (sense come (intransitive) (gloss "come" "came" "come" "comes" "coming") (why "To come, go (Genesis 18:21 τὴν ἐρχομένην πρὸς μέ \"the [cry] coming to me\"; 18:22 ἦλθον εἰς Σόδομα; very common in the New Testament). It shares \"come\" with ἥκω, as that entry says, until the two are separated; the alignment shows which Greek verb stands behind it.")))
+(lemma "ἔρχομαι" (sense come (intransitive) (actor person) (gloss "come" "came" "come" "comes" "coming") (why "To come, go (Genesis 18:21 τὴν ἐρχομένην πρὸς μέ \"the [cry] coming to me\"; 18:22 ἦλθον εἰς Σόδομα; very common in the New Testament). It shares \"come\" with ἥκω, as that entry says, until the two are separated; the alignment shows which Greek verb stands behind it.")))
 (lemma "ἐρωδιός" (sense heron (gloss "heron" "herons") (why "(LXX, supplied.) The heron, among the birds not to be eaten (Leviticus 11:19; Deuteronomy 14:16); Swete spells it ἀρωδιός.")))
 
 (lemma "ἐρωτάω" (sense ask (gloss "ask" "asked" "asks" "asking") (why "To ask, question, request (Genesis 24:47, ἠρώτησα αὐτήν; John 1:19, 21). Kept apart from ἐπερωτάω \"question\" and αἰτέω, which may take \"request\".")))
@@ -1274,7 +1276,7 @@
 (lemma "Ἑσεβών" (sense name (gloss "Heshbon") (why "(LXX, supplied.) Heshbon, the city of Sihon king of the Amorites (Deuteronomy 1:4 τὸν κατοικήσαντα ἐν Ἑσεβών; 2:24 Σηὼν βασιλέα Ἑσεβών); traditional English Heshbon. Indeclinable.")))
 
 (lemma "ἐσθίω"
-  (sense eat
+  (sense eat (actor person)
     (gloss "eat" "ate" "eaten" "eats" "eating")
     (why "To eat. The Greek of Genesis 2-3 uses the future (φάγῃ, φάγεσθε) both for commands and for permission; the literal layer keeps \"you will eat\".")))
 
@@ -1342,6 +1344,8 @@
     (gloss "Havilah")
     (why "(LXX, supplied.) The land of Genesis 2:11, given its traditional English name; the Greek spells it Εὑειλάτ (Heuilat).")))
 
+(lemma "εὔζωνος" (sense well-girded (gloss "well-girded") (why "(LXX, supplied.) Well girded, with the belt drawn up for action, lightly equipped for battle (εὖ + ζώνη \"belt\"): ὑμεῖς δὲ διαβήσεσθε εὔζωνοι (Joshua 1:14), the eastern tribes crossing armed before their brothers. The literal compound, kept apart from περιζώννυμι \"gird\".")))
+
 (lemma "εὐθηνία" (sense plenty (gloss "plenty") (why "(LXX, supplied.) Prosperity, abundance of food, plenty (Genesis 41:29-53, the seven years of plenty).")))
 
 (lemma "εὐθύνω" (sense straighten (gloss "straighten" "straightened" "straightens" "straightening") (why "To make straight, guide straight (Numbers 22:23 τοῦ εὐθῦναι αὐτὴν ἐν τῇ ὁδῷ, Balaam beating the donkey back into the road; John 1:23 εὐθύνατε τὴν ὁδὸν κυρίου). (LXX form supplied.)")))
@@ -1402,7 +1406,7 @@
 
 (lemma "εὐφροσύνη" (sense gladness (gloss "gladness") (why "Good cheer, gladness (Genesis 31:27 μετ’ εὐφροσύνης; Acts 2:28; 14:17). \"Gladness\" leaves \"joy\" for χαρά.")))
 
-(lemma "εὐχή" (sense vow (gloss "vow" "vows") (why "A vow (Genesis 28:20 ηὔξατο Ἰακὼβ εὐχήν, \"Jacob vowed [a] vow\"; Acts 18:18; 21:23); a prayer (James 5:15) will be its own sense. Shares \"vow\" with its verb εὔχομαι in the cognate phrase.")))
+(lemma "εὐχή" (sense vow (owner person) (gloss "vow" "vows") (why "A vow (Genesis 28:20 ηὔξατο Ἰακὼβ εὐχήν, \"Jacob vowed [a] vow\"; Acts 18:18; 21:23); a prayer (James 5:15) will be its own sense. Shares \"vow\" with its verb εὔχομαι in the cognate phrase.")))
 
 (lemma "εὔχομαι" (sense vow (gloss "vow" "vowed" "vows" "vowing") (why "To vow (Genesis 28:20 ηὔξατο Ἰακὼβ εὐχήν, the cognate accusative \"vowed [a] vow\", so the English shares \"vow\" with εὐχή as the Greek shares its root). \"Pray, wish\" (Acts 26:29; 2 Corinthians 13:7; 3 John 2) will be its own sense, kept apart from προσεύχομαι. (LXX form supplied.)")) (sense petition (gloss "petition" "petitioned" "petitions" "petitioning") (why "To pray, ask of God (Exodus 8:8 Εὔξασθε περὶ ἐμοῦ πρὸς Κύριον, Pharaoh asking Moses to pray for him; 8:29-30; Acts 26:29; 2 Corinthians 13:7; James 5:16). \"Petition\" because \"pray\" is προσεύχομαι's and \"entreat\" καταδέομαι's.")))
 
@@ -1430,6 +1434,8 @@
 (lemma "ἐφοδιάζω" (sense supply (gloss "supply" "supplied" "supplies" "supplying") (why "(LXX, supplied.) To furnish with provision for a journey (ἐφόδιον): Deuteronomy 15:14 ἐφόδιον ἐφοδιάσεις αὐτόν, the freed slave sent off with flock, grain and wine. \"Supply\" keeps it apart from its noun ἐφόδιον \"provision\".")))
 
 (lemma "ἐφόδιον" (sense provision (gloss "provision" "provisions") (why "(LXX, supplied.) Provision for a journey, the means to go on one's way (ἐπί + ὁδός): Deuteronomy 15:14 ἐφόδιον ἐφοδιάσεις αὐτόν.")))
+
+(lemma "Ἐφερμέμ" (sense name (gloss "Ephes-dammim") (why "(LXX, supplied.) The place where the Philistines camped, ἀνὰ μέσον Ἀζηκὰ Ἐφερμέμ (1 Kingdoms 17:1), indeclinable: the Greek's rendering of the Hebrew Ephes-dammim, taken as the same place, so the traditional English Ephes-dammim. The owner may prefer the Greek \"Ephermem\".")))
 
 (lemma "ἐφοράω" (sense watch-over (verb "watch over" "watched over" "watched over") (gloss "watch over" "watched over" "watches over" "watching over") (why "To look upon, watch over (Genesis 31:49 Ἐφίδοι ὁ θεός, at the place called Ἡ ὅρασις; Acts 4:29 ἔπιδε; Luke 1:25). \"Watch over\" because \"look upon\" is another verb's.")))
 

@@ -7,14 +7,19 @@
 ;;
 ;;   wwwroot/bible/versions/gsb/index.html        landing page
 ;;   wwwroot/bible/versions/gsb/text/index.html   the English as a reading text
-;;   wwwroot/bible/versions/gsb/study/index.html  Greek and English side by side
+;;   wwwroot/bible/versions/gsb/study/index.html  the study edition's index: books,
+;;     progress, introduction; forwards old /study/#<verse> links to the book page
+;;   wwwroot/bible/versions/gsb/study/<slug>/index.html  one book, Greek and English side by side
+;;   wwwroot/bible/versions/gsb/study/concordance/index.html  every gloss with its reasoning
 ;;   wwwroot/bible/versions/gsb/data/index.html   the dataset page; beside it
-;;     schema.sql, and the files the study page's script loads on demand
+;;     schema.sql, and the files the study pages' script loads on demand
 ;;     (NN-<id>.tsv, strongs.tsv, glosses.json, translation/NN-<id>.json)
 ;;
-;; The study page is plain text per verse; assets/bible/gsb/gsb.js adds
+;; A study page is plain text per verse; assets/bible/gsb/gsb.js adds
 ;; per-word markup on demand. Output is deterministic and unchanged files are
-;; left alone. Invoked through ./scripts/gsb-site.sh (make gsb/site).
+;; left alone. A book page records the hash of what it was made from (its
+;; rows in the database and this renderer) and is skipped, with its data
+;; files, while that is unchanged. Invoked through ./scripts/gsb-site.sh (make gsb/site).
 
 (use-modules (scripts lib gsb)
              (scripts lib gsb-db)
@@ -23,6 +28,7 @@
              (ice-9 format)
              (ice-9 ftw)
              (ice-9 match)
+             (ice-9 rdelim)
              (ice-9 regex)
              (ice-9 textual-ports)
              (srfi srfi-1)
@@ -31,16 +37,21 @@
 (fluid-set! %default-port-encoding "UTF-8")
 
 (define %out "wwwroot/bible/versions/gsb")
-(define %db (string-append %out "/data/gsb.sqlite"))
+(define %db "build/gsb/gsb.sqlite")                       ; built by make gsb/db
+(define %gz (string-append %out "/data/gsb.sqlite.gz"))   ; always published
+(define %plain (string-append %out "/data/gsb.sqlite"))   ; published while small enough (Makefile)
+(define %study "/bible/versions/gsb/study/")
 
 (define (usage port)
   (format port "Usage: ./scripts/gsb-site.sh [-h|--help]~%~%")
   (format port "Render the Greek Source Bible pages into ~a/ from the database~%" %out)
   (format port "~a (run `make gsb/db` first):~%" %db)
-  (format port "  index.html        landing page with the download~%")
-  (format port "  text/index.html   the English as a reading text~%")
-  (format port "  study/index.html  Greek and English side by side, word lookup, notes~%")
-  (format port "  data/             the dataset page, schema.sql and the study page's data~%~%")
+  (format port "  index.html                landing page with the download~%")
+  (format port "  text/index.html           the English as a reading text~%")
+  (format port "  study/index.html          the study edition's book list and introduction~%")
+  (format port "  study/<book>/index.html   one book: Greek and English side by side, word lookup, notes~%")
+  (format port "  study/concordance/        every gloss with its reasoning~%")
+  (format port "  data/                     the dataset page, schema.sql and the study pages' data~%~%")
   (format port "Normally run as `make gsb/site` (part of `make render`).~%"))
 
 ;;; ---------------------------------------------------------------------------
@@ -67,6 +78,8 @@
   (let ((r (write-if-changed path text #f)))
     (when (eq? r 'wrote) (format #t "GSB: ~a~%" path))))
 
+(define (slurp path) (call-with-input-file path get-string-all))
+
 (define (q sql) (sql-query %db sql))
 
 (define (num n)
@@ -89,30 +102,49 @@
 ;;; ---------------------------------------------------------------------------
 
 ;; A book: alist with the books columns as symbols, plus
-;;   verses: list of (ref chapter verse . words), printed order; a word is
-;;           (n pre word post lemma strong morph flags), flags a list
+;;   verses: list of (ref chapter verse swete . words), printed order; SWETE
+;;           is Swete's own "chapter:verse" or ""; a word is
+;;           (n pre word post lemma strong morph flags), flags a list. The
+;;           words are loaded only for a book being rendered (with-words).
 (define (load-books)
-  (let* ((words (group-by car (q "SELECT w.ref, w.n, ifnull(w.pre,''), w.word, ifnull(w.post,''), ifnull(w.lemma,''),
-                                         ifnull(w.strong,''), ifnull(w.morph,''),
-                                         ifnull((SELECT group_concat(value, ',') FROM json_each(w.flags)), '')
-                                  FROM words w JOIN verses v USING (ref) ORDER BY v.id, w.n")))
-         (verses (group-by car (q "SELECT book, ref, chapter, verse FROM verses ORDER BY id"))))
+  (let ((verses (group-by car (q "SELECT book, ref, chapter, verse, ifnull(swete_ref,'') FROM verses ORDER BY id"))))
     (map (match-lambda
            ((nn id english greek testament deutero role notes chapters slug)
             `((nn . ,nn) (id . ,id) (english . ,english) (greek . ,greek) (testament . ,testament)
               (deuterocanonical . ,(if (string=? deutero "1") "yes" "no")) (role . ,role) (notes . ,notes)
               (chapters . ,chapters) (slug . ,slug)
-              (verses . ,(map (match-lambda
-                                ((_ ref chapter verse)
-                                 (cons* ref chapter verse
-                                        (map (match-lambda
-                                               ((_ n pre word post lemma strong morph flags)
-                                                (list (string->number n) pre word post lemma strong morph
-                                                      (if (string-null? flags) '() (string-split flags #\,)))))
-                                             (hash-ref words ref '())))))
+              (verses . ,(map (match-lambda ((_ ref chapter verse swete) (list ref chapter verse swete)))
                               (hash-ref verses id '()))))))
          (q "SELECT nn, id, english, greek, testament, deuterocanonical, role, ifnull(notes,''), ifnull(chapters,''), slug
              FROM books ORDER BY ord"))))
+
+(define (sql-text s) (string-append "'" (regexp-substitute/global #f "'" s 'pre "''" 'post) "'"))
+
+;; The rows of the verses whose ref begins with "<id>." (the key's range).
+(define* (ref-range id #:optional (column "ref"))
+  (format #f "~a >= ~a AND ~a < ~a" column (sql-text (string-append id ".")) column (sql-text (string-append id "/"))))
+
+(define (with-words book)
+  "BOOK with every verse's words."
+  (let ((words (group-by car (q (string-append
+                                 "SELECT w.ref, w.n, ifnull(w.pre,''), w.word, ifnull(w.post,''), ifnull(w.lemma,''),
+                                         ifnull(w.strong,''), ifnull(w.morph,''),
+                                         ifnull((SELECT group_concat(value, ',') FROM json_each(w.flags)), '')
+                                  FROM words w WHERE " (ref-range (book-field book 'id) "w.ref")
+                                  " ORDER BY w.ref, w.n")))))
+    (map (lambda (p)
+           (if (eq? (car p) 'verses)
+               (cons 'verses
+                     (map (lambda (v)
+                            (append (list-head v 4)
+                                    (map (match-lambda
+                                           ((_ n pre word post lemma strong morph flags)
+                                            (list (string->number n) pre word post lemma strong morph
+                                                  (if (string-null? flags) '() (string-split flags #\,)))))
+                                         (hash-ref words (car v) '()))))
+                          (cdr p)))
+               p))
+         book)))
 
 (define (book-field book field) (or (assq-ref book field) ""))
 (define (book-stem book) (string-append (book-field book 'nn) "-" (book-field book 'id)))
@@ -120,17 +152,20 @@
 (define v-ref car)
 (define v-chapter cadr)
 (define v-verse caddr)
-(define v-words cdddr)
+(define (v-swete v) (cadddr v))
+(define (v-words v) (cddddr v))
 
-;; Translation: hash ref -> alist status literal readable segs (literal
-;; segments) rsegs (aligned readable segments or '()). A segment is
-;; (clause text refs) with REFS a list of (n cont? sense).
-(define (load-translation)
+;; Translation of one book (its id): hash ref -> alist status literal readable
+;; segs (literal segments) rsegs (aligned readable segments or '()). A
+;; segment is (clause text refs) with REFS a list of (n cont? sense).
+(define (load-translation id)
   (let ((table (make-hash-table))
         (words (group-by (lambda (r) (string-append (first r) " " (second r) " " (third r)))
-                         (q "SELECT ref, layer, seg, n, cont, ifnull(sense,'') FROM translation_words ORDER BY ref, layer, seg, pos")))
+                         (q (string-append "SELECT ref, layer, seg, n, cont, ifnull(sense,'') FROM translation_words WHERE "
+                                           (ref-range id) " ORDER BY ref, layer, seg, pos"))))
         (segs (group-by (lambda (r) (string-append (first r) " " (second r)))
-                        (q "SELECT ref, layer, seg, ifnull(clause,-1), text FROM translation_segments ORDER BY ref, layer, seg"))))
+                        (q (string-append "SELECT ref, layer, seg, ifnull(clause,-1), text FROM translation_segments WHERE "
+                                          (ref-range id) " ORDER BY ref, layer, seg")))))
     (define (segments ref layer)
       (map (match-lambda
              ((_ _ seg clause text)
@@ -142,14 +177,22 @@
                 ((ref status literal readable)
                  (hash-set! table ref `((status . ,status) (literal . ,literal) (readable . ,readable)
                                         (segs . ,(segments ref "literal")) (rsegs . ,(segments ref "readable"))))))
-              (q "SELECT l.ref, l.status, l.text, ifnull(r.text,'') FROM translation l
-                  LEFT JOIN translation r ON r.ref = l.ref AND r.layer = 'readable' WHERE l.layer = 'literal'"))
+              (q (string-append "SELECT l.ref, l.status, l.text, ifnull(r.text,'') FROM translation l
+                  LEFT JOIN translation r ON r.ref = l.ref AND r.layer = 'readable' WHERE l.layer = 'literal' AND " (ref-range id "l.ref"))))
     table))
 
-;; Notes: (book-notes chapter-notes verse-notes): hashes book -> markdown list,
-;; "book.chapter" -> markdown list, ref -> list of (n-or-#f . markdown).
-(define (load-notes)
-  (let ((rows (q "SELECT book, ifnull(chapter,''), ifnull(ref,''), ifnull(n,''), markdown FROM notes ORDER BY id"))
+;; Readable English: hash ref -> text, for the reading page.
+(define (load-readable)
+  (let ((table (make-hash-table)))
+    (for-each (match-lambda ((ref text) (hash-set! table ref text)))
+              (q "SELECT ref, text FROM translation WHERE layer = 'readable'"))
+    table))
+
+;; Notes of one book: (book-notes chapter-notes verse-notes): hashes book ->
+;; markdown list, "book.chapter" -> markdown list, ref -> list of (n-or-#f . markdown).
+(define (load-notes id)
+  (let ((rows (q (string-append "SELECT book, ifnull(chapter,''), ifnull(ref,''), ifnull(n,''), markdown FROM notes WHERE book = "
+                                (sql-text id) " ORDER BY id")))
         (b (make-hash-table)) (c (make-hash-table)) (v (make-hash-table)))
     (define (push! h k x) (hash-set! h k (append (hash-ref h k '()) (list x))))
     (for-each (match-lambda
@@ -209,43 +252,43 @@
      "</div>\n")))
 
 (define (chapters-of verses)
-  "VERSES grouped by chapter: a list of (chapter . verses), chapters in order of
-first appearance, verses in printed order. A verse printed out of order across
-a chapter boundary joins its own chapter rather than starting a second one,
-except after a lettered chapter (Esther's additions: 3:1-13, B, 3:14-15): the
-chapter it interrupted then continues as a second group of the same chapter."
-  ;; Groups are keyed (chapter . n): n is 0 for a chapter's first group, the
-  ;; group count for a continuation.
-  (let ((groups (make-hash-table)) (order '()) (prev #f))
-    (for-each (lambda (v)
-                (let* ((c (v-chapter v))
-                       (key (cond ((and prev (equal? (car prev) c)) prev)
-                                  ((and prev (not (string->number (car prev))) (hash-ref groups (cons c 0)))
-                                   (cons c (length order)))
-                                  (else (cons c 0)))))
-                  (unless (hash-ref groups key) (set! order (cons key order)))
-                  (hash-set! groups key (cons v (hash-ref groups key '())))
-                  (set! prev key)))
-              verses)
-    (map (lambda (k) (cons (car k) (reverse (hash-ref groups k)))) (reverse order))))
+  "VERSES (printed order) cut into sections, a new one wherever the chapter
+label changes: a list of (chapter . verses) in printed order. So the Greek
+order shows: Esther 3:1-13, addition B, 3:14-15; Jeremiah's chapters in the
+Septuagint's sequence; a verse Swete prints inside another chapter."
+  (fold-right (lambda (v acc)
+                (if (and (pair? acc) (equal? (caar acc) (v-chapter v)))
+                    (cons (cons* (caar acc) v (cdar acc)) (cdr acc))
+                    (cons (list (v-chapter v) v) acc)))
+              '() verses))
 
 (define (continuations groups)
-  "For each (chapter . verses) of GROUPS, #t when it continues a chapter already given."
+  "For each (chapter . verses) of GROUPS, how many earlier sections had the
+same chapter (0 for a chapter's first section)."
   (let seen ((cs (map car groups)) (before '()))
-    (if (null? cs) '() (cons (and (member (car cs) before) #t) (seen (cdr cs) (cons (car cs) before))))))
+    (if (null? cs) '()
+        (cons (count (lambda (c) (equal? c (car cs))) before) (seen (cdr cs) (cons (car cs) before))))))
 
-(define* (chapter-notes-html slug book chapter chapter-verses notes #:optional continued?)
-  "CONTINUED?: the second group of a chapter (after a lettered one): its verse
-notes only, under its own id."
+(define (section-id slug chapter earlier)
+  "The id of a section: the chapter's anchor for its first section, then
+<anchor>-part-2, -part-3 ... (never a verse anchor: verse labels are numbers)."
+  (if (zero? earlier) (chapter-anchor slug chapter) (format #f "~a-part-~a" (chapter-anchor slug chapter) (+ earlier 1))))
+
+(define (swete-chapter v)
+  "Swete's own chapter where V begins, or #f."
+  (let ((s (v-swete v))) (and (string-index s #\:) (substring s 0 (string-index s #\:)))))
+
+(define* (chapter-notes-html slug book chapter chapter-verses notes #:optional (earlier 0))
+  "EARLIER > 0: a later section of a chapter: its verse notes only, under its own id."
   (match notes
     ((_ chapter-notes verse-notes)
-     (let* ((cnotes (if continued? '() (hash-ref chapter-notes (string-append (book-field book 'id) "." chapter) '())))
+     (let* ((cnotes (if (> earlier 0) '() (hash-ref chapter-notes (string-append (book-field book 'id) "." chapter) '())))
             (vnotes (filter-map (lambda (v) (let ((ns (hash-ref verse-notes (v-ref v) '()))) (and (pair? ns) (cons v ns))))
                                 chapter-verses)))
        (if (and (null? cnotes) (null? vnotes))
            ""
            (string-append
-            "<details class=\"notes\" id=\"" (chapter-anchor slug chapter) (if continued? "-notes-2" "-notes") "\"><summary>Translation notes</summary>"
+            "<details class=\"notes\" id=\"" (section-id slug chapter earlier) "-notes\"><summary>Translation notes</summary>"
             (string-concatenate (map md cnotes))
             (if (null? vnotes)
                 ""
@@ -318,44 +361,66 @@ notes only, under its own id."
                         "</p>"))
      (string-concatenate
       (map (match-lambda*
-             (((chapter . chapter-verses) continued?)
-              ;; A chapter's second group (after a lettered one) has no id of
-              ;; its own; its heading links to its first verse. data-c is
-              ;; the chapter as in refs, for gsb.js.
-              (let ((target (if continued? (verse-anchor slug chapter (car chapter-verses)) (chapter-anchor slug chapter))))
+             (((chapter . chapter-verses) earlier)
+              ;; Sections in printed order; a chapter's later sections get
+              ;; ids of their own (section-id). data-c is the chapter as in
+              ;; refs, for gsb.js.
+              (let ((target (section-id slug chapter earlier))
+                    (swete (swete-chapter (car chapter-verses))))
                 (string-append
                  ;; ~6em per verse is a rough height until the browser has laid
                  ;; the chapter out once (content-visibility then remembers it).
-                 "<section class=\"ch\"" (if continued? "" (string-append " id=\"" target "\"")) " data-c=\"" chapter
+                 "<section class=\"ch\" id=\"" target "\" data-c=\"" chapter
                  "\" style=\"contain-intrinsic-size:auto "
                  (number->string (* 6 (length chapter-verses))) "em\">"
-                 "<h3><a href=\"#" target "\">" (esc (chapter-title book chapter)) (if continued? " (continued)" "") "</a></h3>"
-                 (chapter-notes-html slug book chapter chapter-verses notes continued?)
+                 "<h3><a href=\"#" target "\">" (esc (chapter-title book chapter)) (if (> earlier 0) " (continued)" "") "</a>"
+                 (if (and swete (not (string=? swete chapter)))
+                     (string-append " <small title=\"Swete's own chapter number\">Swete " (esc swete) "</small>")
+                     "")
+                 "</h3>"
+                 (chapter-notes-html slug book chapter chapter-verses notes earlier)
                  (string-concatenate (map (lambda (v) (verse-html slug v trans (third notes))) chapter-verses))
                  "</section>"))))
            chapters (continuations chapters)))
      "</section>\n")))
 
-(define (progress-html books trans)
-  (let* ((rows (filter-map (lambda (b)
-                             (let ((verses (book-verses b)))
-                               (and (pair? verses)
-                                    (list b (length verses) (count (lambda (v) (hash-ref trans (v-ref v))) verses)))))
-                           books))
-         (total (apply + (map second rows)))
-         (done (apply + (map third rows))))
+(define (book-url book) (string-append %study (book-field book 'slug) "/"))
+
+(define (book-list-html books)
+  "The study index's book list: every book in our order with its progress
+(the progress view); a book with Greek links to its page."
+  (define (rows testament)
+    (string-concatenate
+     (filter-map
+      (lambda (b)
+        (and (string=? (book-field b 'testament) testament)
+             (let* ((p (book-progress (book-field b 'id)))
+                    (transcribed (assq-ref p 'transcribed)))
+               (string-append
+                "<tr><td>"
+                (if (zero? transcribed)
+                    (string-append "<span class=\"missing\">" (esc (book-field b 'english)) "</span>")
+                    (format #f "<a href=\"~a\">~a</a>" (book-url b) (esc (book-field b 'english))))
+                "</td><td>"
+                (cond ((zero? transcribed) "<span class=\"missing\">not yet transcribed</span>")
+                      ((= 1 (assq-ref p 'complete)) (num transcribed))
+                      (else (format #f "~a <small>(~a~a chapter~a)</small>" (num transcribed) (assq-ref p 'chapters_transcribed)
+                                    (if (string-null? (assq-ref p 'chapters)) "" (string-append " of " (assq-ref p 'chapters)))
+                                    (if (and (= 1 (assq-ref p 'chapters_transcribed)) (string-null? (assq-ref p 'chapters))) "" "s"))))
+                "</td><td>" (if (zero? transcribed) "" (num (assq-ref p 'literal)))
+                "</td><td>" (if (zero? transcribed) "" (num (assq-ref p 'readable)))
+                "</td></tr>"))))
+      books)))
+  (define (table caption testament)
     (string-append
-     "<details id=\"progress\"><summary>Progress: " (num done) " of " (num total)
-     " verses translated (of the verses whose Greek is transcribed)</summary>"
-     "<div class=\"table-scroll\"><table><thead><tr><th>Book</th><th>Translated</th><th>Verses</th></tr></thead><tbody>"
-     (string-concatenate
-      (map (match-lambda
-             ((book total done)
-              (format #f "<tr><td><a href=\"#~a\">~a</a></td><td>~a</td><td>~a</td></tr>"
-                      (book-field book 'slug) (esc (book-field book 'english)) (num done) (num total))))
-           rows))
-     "</tbody></table></div>"
-     "<p>Books not listed have no Greek transcribed yet.</p></details>\n")))
+     "<div class=\"table-scroll\"><table class=\"progress\"><caption>" caption "</caption>"
+     "<thead><tr><th>Book</th><th>Greek (verses)</th><th>Literal</th><th>Readable</th></tr></thead><tbody>"
+     (rows testament) "</tbody></table></div>\n"))
+  (string-append
+   "<nav id=\"books\" aria-label=\"Books\">"
+   (table "Old Testament (Septuagint order)" "OT")
+   (table "New Testament" "NT")
+   "</nav>\n"))
 
 ;; Concordance rows: (lemma sense gloss forms-json readable why), file order.
 (define (load-glosses)
@@ -368,8 +433,8 @@ notes only, under its own id."
   (let ((by-lemma (group-by first glosses))
         (lemmas (lemmas-in-order glosses)))
     (string-append
-     "<details id=\"concordance\"><summary>Concordance decisions (" (number->string (length lemmas))
-     " lemmas)</summary><p>One English gloss per Greek lemma per sense, enforced by a script. Each entry gives the gloss and the reasoning.</p><dl>"
+     "<section id=\"concordance\"><p>" (num (length lemmas))
+     " lemmas. One English gloss per Greek lemma per sense, enforced by a script. Each entry gives the gloss and the reasoning.</p><dl>"
      (string-concatenate
       (map (lambda (lemma)
              (string-append
@@ -383,21 +448,7 @@ notes only, under its own id."
                                       (esc why) "</dd>")))
                     (hash-ref by-lemma lemma)))))
            lemmas))
-     "</dl></details>\n")))
-
-(define (nav-html books)
-  (define (links testament)
-    (string-join
-     (filter-map (lambda (b)
-                   (and (string=? (book-field b 'testament) testament)
-                        (format #f "<a href=\"#~a\"~a>~a</a>" (book-field b 'slug)
-                                (if (pair? (book-verses b)) "" " class=\"missing\"")
-                                (esc (book-field b 'english)))))
-                 books)
-     " · "))
-  (string-append
-   "<nav id=\"books\" aria-label=\"Books\"><p><b>Old Testament (Septuagint order):</b> " (links "OT")
-   "</p><p><b>New Testament:</b> " (links "NT") "</p></nav>\n"))
+     "</dl></section>\n")))
 
 (define %intro "
 <section id=\"why\">
@@ -438,15 +489,18 @@ notes only, under its own id."
 </section>
 ")
 
-(define (options-html books)
+(define* (options-html books #:optional current)
   "The sticky bar: book and chapter pickers and the display switches. Hidden
-until gsb.js runs; without JS the book links above do the navigating."
+until gsb.js runs; without JS the book list and links do the navigating.
+Choosing a book opens its page; CURRENT is the book of this page, if any."
   (define (options testament)
     (string-concatenate
      (filter-map (lambda (b)
                    (and (string=? (book-field b 'testament) testament)
                         (format #f "<option value=\"~a\"~a>~a</option>" (book-field b 'slug)
-                                (if (pair? (book-verses b)) "" " disabled")
+                                (cond ((null? (book-verses b)) " disabled")
+                                      ((and current (string=? (book-field b 'id) (book-field current 'id))) " selected")
+                                      (else ""))
                                 (esc (book-field b 'english)))))
                  books)))
   (string-append "
@@ -500,28 +554,79 @@ until gsb.js runs; without JS the book links above do the navigating."
 (define (heading tag id text)
   (format #f "<~a><a id=\"~a\" href=\"#~a\" class=\"list-item-internal-link\">~a</a></~a>" tag id id (esc text) tag))
 
-(define (study-html books trans notes glosses)
+(define (study-assets)
+  ;; ?v= changes whenever the file does, so browsers never show a stale copy.
   (string-append
-   (page-head "Greek Source Bible: study edition"
-              #:extra (string-append
-                       ;; ?v= changes whenever the file does, so browsers never show a stale copy.
-                       "<link rel=\"stylesheet\" href=\"/assets/bible/gsb/gsb.css?v=" (asset-version "assets/bible/gsb/gsb.css") "\">"
-                       "<script src=\"/assets/bible/gsb/gsb.js?v=" (asset-version "assets/bible/gsb/gsb.js") "\" defer></script>"))
+   "<link rel=\"stylesheet\" href=\"/assets/bible/gsb/gsb.css?v=" (asset-version "assets/bible/gsb/gsb.css") "\">"
+   "<script src=\"/assets/bible/gsb/gsb.js?v=" (asset-version "assets/bible/gsb/gsb.js") "\" defer></script>"))
+
+(define (forward-script books)
+  "A script that sends a link to an anchor this page lacks (#genesis-1-1,
+#lemma-ἀρχή) on to the study page that has it: the book whose slug is the
+longest prefix of the anchor, or the concordance. Keeps links from the time
+the study edition was one page, and from the reading text, working."
+  (string-append
+   "<script>(function(){var B=" (json (list->vector (map (lambda (b) (book-field b 'slug)) (filter (lambda (b) (pair? (book-verses b))) books))))
+   ";function go(){var h=decodeURIComponent(location.hash.slice(1)),s='';if(!h||document.getElementById(h))return;"
+   "B.forEach(function(b){if((h===b||h.indexOf(b+'-')===0)&&b.length>s.length)s=b});"
+   "if(s)location.replace('" %study "'+s+'/'+location.hash);"
+   "else if(h.indexOf('lemma-')===0)location.replace('" %study "concordance/'+location.hash)}"
+   "go();addEventListener('hashchange',go)})()</script>\n"))
+
+(define (study-index-html books)
+  (string-append
+   (page-head "Greek Source Bible: study edition" #:extra (study-assets))
    (options-html books)
    "<h1>Greek Source Bible: study edition</h1>\n"
    %links
-   "<p>The whole Bible translated from Greek: the Old Testament from the Septuagint, the New Testament from the Greek New Testament. Greek and English side by side; every verse can be linked (<code>#john-3-16</code>), with the same anchors as the other versions on this site. For the English alone, see <a href=\"/bible/versions/gsb/text/\">the reading text</a>.</p>\n"
-   (nav-html books)
-   (progress-html books trans)
+   "<p>The whole Bible translated from Greek: the Old Testament from the Septuagint, the New Testament from the Greek New Testament. Greek and English side by side, one page per book; every verse can be linked (<code>/bible/versions/gsb/study/john/#john-3-16</code>), with the same anchors as the other versions on this site. For the English alone, see <a href=\"/bible/versions/gsb/text/\">the reading text</a>; for every English gloss and the reason for it, <a href=\"" %study "concordance/\">the concordance</a>.</p>\n"
+   (book-list-html books)
    %intro
    %legend
+   (forward-script books)
+   "</body></html>\n"))
+
+(define (pager-html books book)
+  "Links to the previous and next books with Greek, and to the book list."
+  (let* ((with (filter (lambda (b) (pair? (book-verses b))) books))
+         (tail (find-tail (lambda (b) (string=? (book-field b 'id) (book-field book 'id))) with))
+         (before (list-head with (- (length with) (length tail))))
+         (link (lambda (b text) (format #f "<a href=\"~a\">~a</a>" (book-url b) text))))
+    (string-append
+     "<p class=\"pager\">"
+     (if (pair? before) (link (last before) (string-append "&larr; " (esc (book-field (last before) 'english)))) "")
+     (if (pair? before) " · " "")
+     "<a href=\"" %study "\">All books</a>"
+     (if (pair? (cdr tail)) (string-append " · " (link (cadr tail) (string-append (esc (book-field (cadr tail) 'english)) " &rarr;"))) "")
+     "</p>\n")))
+
+(define (book-page-html books book trans notes key)
+  "BOOK's study page. KEY (what the page was made from) is kept in a comment
+on its second line, for skipping unchanged books."
+  (let ((page (string-append
+               (page-head (string-append (book-field book 'english) " - Greek Source Bible study edition") #:back %study #:back-name "study"
+                          #:extra (study-assets))
+               (options-html books book)
+               "<h1>Greek Source Bible: study edition</h1>\n"
+               %links
+               (pager-html books book)
+               %legend
+               "<main id=\"text\">\n"
+               (book-html book trans notes)
+               "</main>\n"
+               (pager-html books book)
+               "</body></html>\n")))
+    ;; after "<!DOCTYPE html>\n"
+    (string-append (substring page 0 16) "<!-- gsb-source " key " -->\n" (substring page 16))))
+
+(define (concordance-page-html glosses)
+  (string-append
+   (page-head "Greek Source Bible: concordance" #:back %study #:back-name "study"
+              #:extra (string-append "<link rel=\"stylesheet\" href=\"/assets/bible/gsb/gsb.css?v=" (asset-version "assets/bible/gsb/gsb.css") "\">"))
+   "<h1>Greek Source Bible: concordance</h1>\n"
+   %links
    (concordance-html glosses)
-   ;; ponytail: one page for the whole Bible (3.5 MB at the New Testament plus
-   ;; Genesis, Exodus and Daniel); at ~750,000 Greek words (~15 MB of HTML)
-   ;; split it into one page per book.
-   "<main id=\"text\">\n"
-   (string-concatenate (map (lambda (b) (book-html b trans notes)) books))
-   "</main></body></html>\n"))
+   "</body></html>\n"))
 
 ;;; ---------------------------------------------------------------------------
 ;;; Reading page: the English alone, laid out like the KJV and BSB text pages
@@ -594,10 +699,9 @@ Testament total, the New Testament as one row, and the overall total."
      (format #f "<p>Verses. Literal, readable and accepted are percentages of the verses transcribed; accepted means the owner has accepted the readable verse. ~a of the ~a Old Testament books are not yet started.</p>\n"
              (- (second ot-total) (third ot-total)) (second ot-total)))))
 
-(define (readable trans v)
-  "V's readable English (plain or aligned, as prose), or #f when it has none."
-  (let ((t (hash-ref trans (v-ref v))))
-    (and t (not (string-null? (assq-ref t 'readable))) (assq-ref t 'readable))))
+(define (readable texts v)
+  "V's readable English (TEXTS: load-readable), or #f when it has none."
+  (hash-ref texts (v-ref v)))
 
 (define (readable? book trans) (any (lambda (v) (readable trans v)) (book-verses book)))
 
@@ -615,8 +719,8 @@ Testament total, the New Testament as one row, and the overall total."
             (transcribed (assq-ref p 'transcribed)) (literal (assq-ref p 'literal)) (readable (assq-ref p 'readable)))
        (cond ((zero? transcribed) "Not yet translated; the Greek is not yet transcribed.")
              ((and (zero? readable) (> literal 0))
-              (format #f "Readable translation not yet written (literal draft of ~a of ~a verses and the Greek in the <a href=\"/bible/versions/gsb/study/#~a\">study edition</a>)."
-                      (num literal) (num transcribed) slug))
+              (format #f "Readable translation not yet written (literal draft of ~a of ~a verses and the Greek in the <a href=\"~a\">study edition</a>)."
+                      (num literal) (num transcribed) (book-url book)))
              ((zero? readable) (format #f "Not yet translated (~a verses of Greek transcribed)." (num transcribed)))
              ((= readable transcribed) "Readable translation (draft).")
              (else (format #f "Readable translation so far: chapter~a ~a (~a of the ~a verses transcribed). Draft."
@@ -625,9 +729,9 @@ Testament total, the New Testament as one row, and the overall total."
      "</i></p>\n"
      (string-concatenate
       (map (match-lambda*
-             (((chapter . vs) continued?)
+             (((chapter . vs) earlier)
               (string-append
-               (if continued?
+               (if (> earlier 0)
                    (string-append "<h3>" (esc (chapter-title book chapter)) " (continued)</h3>")
                    (heading "h3" (chapter-anchor slug chapter) (chapter-title book chapter)))
                "\n"
@@ -641,10 +745,7 @@ Testament total, the New Testament as one row, and the overall total."
 
 (define (reading-html books trans)
   (string-append
-   (page-head "Greek Source Bible"
-              ;; This address used to be the study edition: a link to a verse
-              ;; not translated yet goes on to its Greek there.
-              #:extra "<script>function gsbOn(){var h=location.hash;if(h&&!document.getElementById(decodeURIComponent(h.slice(1))))location.replace('/bible/versions/gsb/study/'+h)}addEventListener('DOMContentLoaded',gsbOn);addEventListener('hashchange',gsbOn)</script>")
+   (page-head "Greek Source Bible")
    (heading "h1" "greek-source-bible" "Greek Source Bible") "\n"
    %links
    "<p>This is the readable translation. It is made after the literal, word-for-word translation, and so far covers only the chapters listed below. For the literal translation and the Greek beside it, word by word, see the <a href=\"/bible/versions/gsb/study/\">study edition</a>.</p>\n"
@@ -654,6 +755,9 @@ Testament total, the New Testament as one row, and the overall total."
          (filter (lambda (b) (or (and (string=? (book-field b 'testament) "OT") (string=? (book-field b 'role) "main"))
                                  (readable? b trans)))
                  books)))
+   ;; This address used to be the study edition: a link to a verse not
+   ;; translated yet goes on to its Greek on the book's study page.
+   (forward-script books)
    "</body></html>\n"))
 
 ;;; ---------------------------------------------------------------------------
@@ -684,9 +788,16 @@ Testament total, the New Testament as one row, and the overall total."
   (string-append
    "<section id=\"download\" style=\"border:1px solid currentColor;border-radius:6px;padding:0.2em 1em;margin:1em 0\">"
    (heading "h2" "download-the-data" "Download the data")
-   "<p><a href=\"/bible/versions/gsb/data/gsb.sqlite\" download><b>gsb.sqlite</b></a> (" (megabytes %db)
-   "; <a href=\"/bible/versions/gsb/data/gsb.sqlite.gz\" download>compressed</a>, " (megabytes (string-append %db ".gz"))
-   "). CC0: no permission or attribution needed.</p>"
+   (if (file-exists? %plain)
+       (string-append
+        "<p><a href=\"/bible/versions/gsb/data/gsb.sqlite\" download><b>gsb.sqlite</b></a> (" (megabytes %db)
+        "; <a href=\"/bible/versions/gsb/data/gsb.sqlite.gz\" download>compressed</a>, " (megabytes %gz)
+        "). CC0: no permission or attribution needed.</p>")
+       ;; Over the hosting limit (see the Makefile): the compressed file only.
+       (string-append
+        "<p><a href=\"/bible/versions/gsb/data/gsb.sqlite.gz\" download><b>gsb.sqlite.gz</b></a> (" (megabytes %gz)
+        ", unpacks to " (megabytes %db) "). CC0: no permission or attribution needed.</p>"
+        "<p>The database is too large to publish uncompressed. Unpack it with <code>gunzip gsb.sqlite.gz</code> (macOS and Linux; on macOS double-clicking it also works), or 7-Zip on Windows.</p>"))
    "<p>One SQLite file with the whole project: the Greek text with every word tagged, the translation and its word-by-word alignment, the concordance with the reason for each English gloss, the notes, and every decision made in transcribing the Septuagint. Every page of this translation is made from it. <a href=\"/bible/versions/gsb/data/\">What is in it, what it is for, and how to use it.</a></p>"
    "</section>\n"))
 
@@ -704,7 +815,8 @@ Testament total, the New Testament as one row, and the overall total."
    (heading "h2" "progress" "Progress") "\n"
    (progress-table)
    (heading "h2" "self-hosted-(downloads-a-file)" "Self-Hosted (downloads a file)")
-   "<ul><li><a href=\"/bible/versions/gsb/data/gsb.sqlite\">GSB - Database (SQLite)</a></li>"
+   "<ul>"
+   (if (file-exists? %plain) "<li><a href=\"/bible/versions/gsb/data/gsb.sqlite\">GSB - Database (SQLite)</a></li>" "")
    "<li><a href=\"/bible/versions/gsb/data/gsb.sqlite.gz\">GSB - Database (SQLite, gzip)</a></li>"
    "<li><a href=\"/bible/versions/gsb/data/schema.sql\">GSB - Schema and data dictionary</a></li></ul>\n"
    %intro
@@ -801,12 +913,11 @@ SELECT * FROM progress_totals;")
   \"SELECT verse, greek, literal FROM verse_text
    WHERE book = 'gen' AND chapter = 1\" > genesis-1.json")))
 
-(define (data-html books trans)
+(define (data-html books)
   (let* ((docs (schema-docs (meta "schema")))
          (tables (q "SELECT name, type FROM sqlite_master WHERE type IN ('table','view') AND name NOT LIKE 'sqlite_%' AND name NOT LIKE 'search_%' ORDER BY rowid"))
          (ot (filter (lambda (b) (string=? (book-field b 'testament) "OT")) books))
          (transcribed (filter (lambda (b) (pair? (book-verses b))) ot))
-         (translated (filter (lambda (b) (translated? b trans)) books))
          (pages (q "SELECT count(*), sum(status = 'done') FROM transcription_pages")))
     (string-append
      (page-head "Greek Source Bible: data"
@@ -832,7 +943,8 @@ SELECT * FROM progress_totals;")
      (code-block "command" "sqlite3 gsb.sqlite") (code-block "command" ".tables\n.schema words") "</li>"
      "<li><a href=\"https://sqlitebrowser.org/\">DB Browser for SQLite</a>, to browse and query it in a window.</li>"
      "<li><a href=\"https://datasette.io/\">Datasette</a> serves it as a website with search and JSON:" (code-block "command" "datasette gsb.sqlite") "</li>"
-     "<li>Any programming language's SQLite library. The compressed copy unpacks with:" (code-block "command" "gunzip gsb.sqlite.gz") "</li></ul>\n"
+     "<li>Any programming language's SQLite library.</li></ul>\n"
+     "<p>The compressed copy unpacks to the same file with:" (code-block "command" "gunzip gsb.sqlite.gz") "</p>\n"
 
      (heading "h2" "tables" "What is in it") "\n"
      "<div class=\"table-scroll\"><table><thead><tr><th>Table</th><th>Rows</th><th>What</th></tr></thead><tbody>"
@@ -846,6 +958,7 @@ SELECT * FROM progress_totals;")
            tables))
      "</tbody></table></div>\n"
      "<p>Verses are addressed as <code>gen.1.1</code>, words as a verse and a number from 1. Empty values are NULL; flags and lists are JSON arrays.</p>\n"
+     "<p>To keep the file small enough to publish, a few large tables store a value only once: <code>verses.printed</code> is set only where Swete's print differs from <code>verses.greek</code> (the <code>verse_text</code> view fills it in), and the transcription decisions are kept compactly in <code>transcription_decision_rows</code> and <code>transcription_bases</code>; query them through the <code>transcription_decisions</code> view, which has every value spelled out.</p>\n"
 
      (heading "h2" "done-so-far" "What is done and what is not") "\n"
      (progress-table)
@@ -938,6 +1051,52 @@ the concordance); [cont n...], present only when non-empty, lists the words of
 ;;; Main
 ;;; ---------------------------------------------------------------------------
 
+;; Skipping unchanged book pages. A page's key is the renderer's (this file
+;; and what it reads besides the database, plus the book list every page
+;; shows) and the SHA3 hash of the book's rows, computed by sqlite3's
+;; sha3_query(). Without that function every page is rendered.
+
+(define (book-hashes)
+  "Hash book id -> hex SHA3 of its rows in every table its page and data files use."
+  (let ((table (make-hash-table)))
+    (catch #t
+      (lambda ()
+        (for-each
+         (match-lambda ((id h) (hash-set! table id h)))
+         (q "SELECT id, hex(sha3_query(printf(
+               'SELECT * FROM books WHERE id = %Q;
+                SELECT id, ref, chapter, verse, swete_ref FROM verses WHERE book = %Q ORDER BY id;
+                SELECT * FROM words WHERE ref >= %Q AND ref < %Q;
+                SELECT * FROM translation WHERE ref >= %Q AND ref < %Q;
+                SELECT * FROM translation_segments WHERE ref >= %Q AND ref < %Q;
+                SELECT * FROM translation_words WHERE ref >= %Q AND ref < %Q;
+                SELECT * FROM notes WHERE book = %Q ORDER BY id',
+               id, id, id || '.', id || '/', id || '.', id || '/', id || '.', id || '/', id || '.', id || '/', id)))
+             FROM books")))
+      (lambda _ (format (current-error-port) "gsb-site: this sqlite3 has no sha3_query(); rendering every book~%")))
+    table))
+
+(define (renderer-key books)
+  (number->string
+   (string-hash
+    (string-append (slurp "scripts/gsb-site.scm") (slurp "scripts/lib/md.scm") (slurp "scripts/lib/gsb-db.scm")
+                   (asset-version "assets/bible/gsb/gsb.css") (asset-version "assets/bible/gsb/gsb.js")
+                   (string-join (map (lambda (b) (string-join (list (book-field b 'slug) (book-field b 'english) (book-field b 'testament)
+                                                                    (if (pair? (book-verses b)) "1" "0")) " "))
+                                     books)
+                                "\n"))
+    4294967296)
+   16))
+
+(define (page-key path)
+  "The key recorded on the second line of the page at PATH, or #f."
+  (and (file-exists? path)
+       (call-with-input-file path
+         (lambda (port)
+           (read-line port)
+           (let ((m (string-match "^<!-- gsb-source (.*) -->$" (let ((l (read-line port))) (if (eof-object? l) "" l)))))
+             (and m (match:substring m 1)))))))
+
 (define (main args)
   (when (or (member "-h" args) (member "--help" args))
     (usage (current-output-port))
@@ -949,25 +1108,39 @@ the concordance); [cont n...], present only when non-empty, lists the words of
     (when problem
       (format (current-error-port) "gsb-site: ~a~%" problem)
       (exit 1)))
-  (unless (and (file-exists? %db) (file-exists? (string-append %db ".gz")))
-    (format (current-error-port) "gsb-site: ~a (or its .gz) is missing; run `make gsb/db`~%" %db)
+  (unless (and (file-exists? %db) (file-exists? %gz))
+    (format (current-error-port) "gsb-site: ~a (or the published ~a) is missing; run `make gsb/db`~%" %db %gz)
     (exit 1))
   (let* ((books (load-books))
-         (trans (load-translation))
-         (notes (load-notes))
          (glosses (load-glosses))
-         (data (string-append %out "/data/")))
+         (data (string-append %out "/data/"))
+         (hashes (book-hashes))
+         (renderer (renderer-key books)))
     (emit (string-append %out "/index.html") (landing-html))
-    (emit (string-append %out "/text/index.html") (reading-html books trans))
-    (emit (string-append %out "/study/index.html") (study-html books trans notes glosses))
-    (emit (string-append data "index.html") (data-html books trans))
+    (emit (string-append %out "/text/index.html") (reading-html books (load-readable)))
+    (emit (string-append %out "/study/index.html") (study-index-html books))
+    (emit (string-append %out "/study/concordance/index.html") (concordance-page-html glosses))
+    (emit (string-append data "index.html") (data-html books))
     (emit (string-append data "schema.sql") (meta "schema"))
-    (for-each (lambda (b)
-                (when (pair? (book-verses b))
-                  (emit (string-append data (book-stem b) ".tsv") (greek-tsv b)))
-                (when (translated? b trans)
-                  (emit (string-append data "translation/" (book-stem b) ".json") (translation-json b trans))))
-              books)
+    ;; One page and two data files per book with Greek; skipped while the
+    ;; book's rows and the renderer are what the page was made from.
+    (for-each
+     (lambda (b)
+       (when (pair? (book-verses b))
+         (let* ((id (book-field b 'id))
+                (page (string-append %out "/study/" (book-field b 'slug) "/index.html"))
+                (tsv-path (string-append data (book-stem b) ".tsv"))
+                (json-path (string-append data "translation/" (book-stem b) ".json"))
+                (translated (> (assq-ref (book-progress id) 'literal) 0))
+                (key (and (hash-ref hashes id) (string-append renderer "-" (hash-ref hashes id)))))
+           (unless (and key (equal? (page-key page) key) (file-exists? tsv-path)
+                        (or (not translated) (file-exists? json-path)))
+             (let ((book (with-words b))
+                   (trans (load-translation id)))
+               (emit page (book-page-html books book trans (load-notes id) (or key "none")))
+               (emit tsv-path (greek-tsv book))
+               (when translated (emit json-path (translation-json book trans))))))))
+     books)
     (emit (string-append data "strongs.tsv")
           (tsv '("strong" "lemma" "strongs_headword" "gloss" "definition" "definition_source")
                (q "SELECT strong, ifnull(lemma,''), ifnull(strongs_headword,''), ifnull(gloss,''), ifnull(definition,''), ifnull(definition_source,'') FROM lexicon ORDER BY rowid")))

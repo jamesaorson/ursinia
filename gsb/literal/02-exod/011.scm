@@ -145,7 +145,7 @@
 (verse 6
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("[there]")
     ("will be" 2)
     ("great" 4)

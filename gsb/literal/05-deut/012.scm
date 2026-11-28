@@ -174,7 +174,7 @@
     ("each" 9)
     ("the pleasing" 10 11)
     ("in sight of" 12)
-    ("him/it;" 13)))
+    ("him;" 13)))
 
 (verse 9
   (status draft)
@@ -266,7 +266,7 @@
 (verse 12
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will be gladdened" (2 gladden "εὐφραίνω"))
     ("in front of" 3)
     ("the Lord your God," 4 5 6 7)
@@ -306,7 +306,7 @@
     ("your" 7)
     ("whole burnt offerings" (5 absorbed) 6)
     ("in" 8)
-    ("every" (9 every))
+    ("any" (9 any))
     ("place" 10)
     ("where" (11 where "οὗ"))
     ("ever" 12)
@@ -322,7 +322,7 @@
     ("ever" 7)
     ("the Lord your God" 9 10 11 12)
     ("choose" (8 choose "ἐκλέγω"))
-    ("him/it" 13)
+    ("him" 13)
     ("in" 14)
     ("one" 15)
     ("of your" 18)
@@ -563,7 +563,7 @@
 (verse 22
   (status draft)
   (literal
-    ("As" 1)
+    ("as" 1)
     ("the gazelle" 3 (4 gazelle "δορκάς"))
     ("and" 5)
     ("the deer" 6 (7 deer "ἔλαφος"))
@@ -660,7 +660,7 @@
 (verse 27
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will make" 2)
     ("your" 5)
     ("whole burnt offerings;" (3 absorbed) 4)

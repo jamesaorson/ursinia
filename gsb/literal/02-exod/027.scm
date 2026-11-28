@@ -416,8 +416,7 @@
     ("lamp" 21)
     ("may be burned" (20 burn "καίω"))
     ("through" 22)
-    ("every" (23 every))
-    ("[time]")))
+    ("all" 23)))
 
 (verse 21
   (status draft)

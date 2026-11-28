@@ -83,7 +83,7 @@
   (literal
     ("They sinned," (1 sin "ἁμαρτάνω"))
     ("not" 2)
-    ("to him/it" 3)
+    ("to him" 3)
     ("children," 4)
     ("blemished;" (5 blemished "μωμητός"))
     ("generation" 6)

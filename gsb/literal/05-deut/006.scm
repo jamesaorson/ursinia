@@ -124,7 +124,7 @@
 (verse 5
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will love" 2)
     ("the Lord your God" 3 4 5 6)
     ("out of" 7)
@@ -486,7 +486,7 @@
 (verse 23
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("us" 2)
     ("he/she/it brought out" 3)
     ("from there" 4)

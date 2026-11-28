@@ -95,15 +95,14 @@
     ("the name" 3 4)
     ("of our" 7)
     ("father" (5 absorbed) 6)
-    ("be blotted out" (cont 2))
-    ("out of" 8)
-    ("midst" (9 midst))
-    ("of his" 12)
-    ("clan," (10 absorbed) (11 clan "δῆμος"))
+    ("out of [the] midst" 8 (9 midst))
+    ("of its" 12)
+    ("clan" (10 absorbed) (11 clan "δῆμος"))
+    ("be blotted out," (cont 2))
     ("because" (13 because))
     ("son" 17)
     ("is not" 14 15)
-    ("to him;" 16)
+    ("to him/it;" 16)
     ("give" 18)
     ("to us" 19)
     ("possession" 20)
@@ -182,14 +181,14 @@
 (verse 9
   (status draft)
   (literal
-    ("But" 2)
+    ("but" 2)
     ("if" (1 if))
     ("daughter" 5)
     ("not be" 3 4)
-    ("to him/it," 6)
+    ("to him," 6)
     ("you will give" (7 give "δίδωμι"))
     ("the inheritance" 8 9)
-    ("to his/its" 12)
+    ("to his" 12)
     ("brother;" (10 absorbed) 11)))
 
 (verse 10
@@ -292,7 +291,7 @@
 (verse 14
   (status draft)
   (literal
-    ("Since" 1)
+    ("since" 1)
     ("you transgressed" (2 transgress "παραβαίνω"))
     ("my" 5)
     ("utterance" (3 absorbed) 4)
@@ -443,7 +442,7 @@
     ("the sons" (9 unrendered) 12 13)
     ("of Israel" 14)
     ("may hearken" (10 hearken "εἰσακούω"))
-    ("to him/it." 11)))
+    ("to him." 11)))
 
 (verse 21
   (status draft)
@@ -508,7 +507,7 @@
   (literal
     ("and" 1)
     ("he/she/it laid on" 2)
-    ("his/its" 5)
+    ("his" 5)
     ("hands" (3 absorbed) 4)
     ("upon" 6)
     ("him," 7)

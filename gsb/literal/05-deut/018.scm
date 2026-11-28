@@ -99,10 +99,10 @@
   (status draft)
   (literal
     ("because" (1 because))
-    ("him" 2)
     ("[the]")
     ("Lord" 4)
     ("chose" 3)
+    ("him" 2)
     ("out of" 5)
     ("all" 6)
     ("your" 9)
@@ -170,7 +170,7 @@
 (verse 8
   (status draft)
   (literal
-    ("Portion" 1)
+    ("portion" 1)
     ("apportioned" (2 apportion "μερίζω"))
     ("he/she/it will eat," 3)
     ("except" 4)
@@ -204,10 +204,10 @@
     ("in" 3)
     ("you" 4)
     ("purging around" (5 purge-around "περικαθαίρω"))
-    ("his/its" 8)
+    ("his" 8)
     ("son" (6 absorbed) 7)
     ("and" 9)
-    ("his/its" 12)
+    ("his" 12)
     ("daughter" (10 absorbed) 11)
     ("in" 13)
     ("fire," 14)

@@ -526,7 +526,7 @@
     ("rather" 12 (13 alla-phrase))
     ("their" 16)
     ("children" (14 absorbed) 15)
-    ("which" 17)
+    ("whom" 17)
     ("are" 18)
     ("with" 19)
     ("me" 20)
@@ -575,7 +575,7 @@
     ("he/she/it went in" 22)
     ("there," 23)
     ("and" 24)
-    ("his/its" 27)
+    ("his" 27)
     ("seed" (25 absorbed) 26)
     ("will inherit" 28)
     ("it." 29)))
@@ -855,7 +855,7 @@
 (verse 38
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("Joshua" 2)
     ("son" 3)
     ("of Nun" (4 name "Ναυή"))

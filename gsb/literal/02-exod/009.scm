@@ -805,7 +805,7 @@
     ("his/its" 19)
     ("heart" (20 absorbed) 21)
     ("and" 22)
-    ("of his/its" 25)
+    ("of his" 25)
     ("attendants." (23 absorbed) (24 attendant "θεράπων"))))
 
 (verse 35

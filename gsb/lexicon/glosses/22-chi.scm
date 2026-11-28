@@ -85,7 +85,7 @@
 (lemma "χείμαρρος" (sense torrent (gloss "torrent" "torrents") (why "A winter-flowing stream, torrent, wadi (Genesis 32:23 διέβη τὸν χειμάρρουν, the Jabbok; John 18:1 πέραν τοῦ χειμάρρου τῶν Κέδρων). Swete's accusative χειμάρρουν is the contracted form.")))
 
 (lemma "χείρ"
-  (sense hand
+  (sense hand (owner person)
     ;; the dative is mostly the instrument: Ἔκτεινον τῇ χειρί "stretch out
     ;; with the hand"
     (dative "with")
@@ -93,6 +93,8 @@
     (why "Hand. Greek often has the article where English has a possessive (τὴν χεῖρα, Genesis 3:22): the literal layer keeps \"the hand\".")))
 
 (lemma "χειροποίητος" (sense handmade (gloss "handmade") (why "Made by hands, of idols: οὐ ποιήσετε ὑμῖν αὐτοῖς χειροποίητα (Leviticus 26:1; 26:30 τὰ ξύλινα χειροποίητα ὑμῶν); Mark 14:58; Acts 7:48; 17:24. (LXX form supplied.)")))
+
+(lemma "χείρων" (sense worse (comparative "worse") (gloss "worse") (why "Worse, the comparative of κακός \"bad\": Οὐχί, ἀλλ’ ἢ χείρω κυνός \"No, but rather worse than dog\" (1 Kingdoms 17:43, David to Goliath); Matthew 9:16; 12:45; 1 Timothy 5:8. (LXX form supplied.)")))
 
 (lemma "Χενάρα" (sense name (gloss "Chinnereth") (why "(LXX, supplied.) The sea on the eastern border, ἐπὶ νώτου θαλάσσης Χενάρα (Numbers 34:11). Greek Χενάρα, the Hebrew Chinnereth as the Greek heard it; traditional English Chinnereth, the same place and English as Μαχαναρέθ (Deuteronomy 3:17). Indeclinable.")))
 

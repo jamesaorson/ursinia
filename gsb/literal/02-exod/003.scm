@@ -34,7 +34,7 @@
     ("angel" 4)
     ("of [the] Lord" 5)
     ("appeared" (1 appear))
-    ("to him/it" 3)
+    ("to him" 3)
     ("in" 6)
     ("fire" 7)
     ("of flame" 8)

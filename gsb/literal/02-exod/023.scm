@@ -54,7 +54,7 @@
     ("of your" 8)
     ("enemy" (6 absorbed) 7)
     ("or" 9)
-    ("to his/its" 12)
+    ("to his" 12)
     ("beast of burden" (10 absorbed) (11 beast-of-burden "ὑποζύγιον"))
     ("wandering," 13)
     ("having turned back" (14 turn-back "ἀποστρέφω"))
@@ -263,7 +263,7 @@
     ("of the new;" 19 (20 new "νέος"))
     ("for" 22)
     ("in" 21)
-    ("it" 23)
+    ("him/it" 23)
     ("you went forth" 24)
     ("out of" 25)
     ("Egypt." 26)
@@ -632,7 +632,7 @@
 (verse 30
   (status draft)
   (literal
-    ("According to" 1)
+    ("according to" 1)
     ("small" 2)
     ("I will cast" 3)
     ("them" 4)

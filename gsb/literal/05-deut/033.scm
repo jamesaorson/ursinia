@@ -57,7 +57,7 @@
   (literal
     ("And" 1)
     ("he/she/it spared" 2)
-    ("his/its" 5)
+    ("his" 5)
     ("people," (3 absorbed) 4)
     ("and" 6)
     ("all" 7)
@@ -73,7 +73,7 @@
     ("and" 19)
     ("he/she/it received" 20)
     ("from" 21)
-    ("his/its" 24)
+    ("his" 24)
     ("words," (22 absorbed) 23)))
 
 (verse 4
@@ -321,7 +321,7 @@
     ("and" 1)
     ("according to" 2)
     ("hour" 3)
-    ("of earth" 4)
+    ("of land" (4 land))
     ("of infilling;" (5 infilling "πλήρωσις"))
     ("and" 6)
     ("the acceptable" 7 (8 acceptable "δεκτός"))
@@ -432,7 +432,7 @@
   (literal
     ("And" 1)
     ("he/she/it saw" (2 see "ὁράω"))
-    ("his/its" 4)
+    ("his" 4)
     ("firstfruit," 3)
     ("because" (5 because))
     ("there" 6)
@@ -517,7 +517,7 @@
     ("iron" (1 iron "σίδηρος"))
     ("and" 2)
     ("bronze" 3)
-    ("his/its" 6)
+    ("his" 6)
     ("sandal" (4 absorbed) 5)
     ("will be," 7)
     ("as" 8)

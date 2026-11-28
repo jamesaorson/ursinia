@@ -64,7 +64,7 @@
 (lemma "τεῖχος" (sense wall (gloss "wall" "walls") (why "A wall, of a city or as here of water (Exodus 14:22, 29, τεῖχος ἐκ δεξιῶν καὶ τεῖχος ἐξ εὐωνύμων; Acts 9:25; Hebrews 11:30).")))
 
 (lemma "τέκνον"
-  (sense child
+  (sense child (person)
     (gloss "child" "children")
     (why "A child (Genesis 3:16; John 1:12).")))
 
@@ -223,7 +223,7 @@
 
 (lemma "τραυματίας" (sense wounded (person) (plural "wounded") (gloss "wounded") (why "(LXX, supplied.) One wounded, wounded or slain in battle (Genesis 34:27, the sons of Jacob went in upon the wounded). The noun of τραῦμα \"wound\".")))
 
-(lemma "τράχηλος" (sense neck (gloss "neck" "necks") (why "The neck (Genesis 27:16, 40, the skins on Jacob's neck, the yoke on Esau's; Luke 15:20; Acts 15:10). (LXX form supplied.)")))
+(lemma "τράχηλος" (sense neck (owner body) (gloss "neck" "necks") (why "The neck (Genesis 27:16, 40, the skins on Jacob's neck, the yoke on Esau's; Luke 15:20; Acts 15:10). (LXX form supplied.)")))
 
 (lemma "τραχύς" (sense rough (gloss "rough") (why "Rough, rugged: εἰς φάραγγα τραχεῖαν, into a rough ravine (Deuteronomy 21:4); Luke 3:5 (the rough ways made smooth, quoting Isaiah 40:4); Acts 27:29 (rocky places). (LXX form supplied.)")))
 

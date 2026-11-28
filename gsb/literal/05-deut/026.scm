@@ -59,7 +59,7 @@
 (verse 3
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will come" (2 come "ἔρχομαι"))
     ("to" (3 to))
     ("the priest" 4 5)
@@ -472,15 +472,15 @@
     ("even as" 11)
     ("he/she/it said," 12)
     ("to guard" 13)
-    ("his/its" 16)
+    ("his" 16)
     ("commandments;" (14 absorbed) 15)))
 
 (verse 19
   (status draft)
   (literal
     ("and" 1)
-    ("to be" 2)
     ("you" 3)
+    ("to be" 2)
     ("high above" 4)
     ("of all" 5)
     ("the nations," 6 7)

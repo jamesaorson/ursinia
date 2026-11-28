@@ -14,10 +14,10 @@
 
 (lemma "λάκκος" (sense pit (gloss "pit" "pits") (why "(LXX, supplied.) A pit, cistern; a dungeon (Genesis 37:20-29, the pit Joseph was thrown into; 40:15, the prison called \"this pit\").")))
 
-(lemma "λαλέω" (sense speak (gloss "speak" "spoke" "spoken" "speaks" "speaking") (why "To speak; kept apart from λέγω \"say\".")))
+(lemma "λαλέω" (sense speak (actor person) (gloss "speak" "spoke" "spoken" "speaks" "speaking") (why "To speak; kept apart from λέγω \"say\".")))
 
 (lemma "λαμβάνω"
-  (sense take
+  (sense take (actor person)
     (gloss "take" "took" "taken" "takes" "taking")
     (why "To take, receive. \"Take\" in Genesis 2-3; \"receive\" (John 1:12) will be its own sense.")))
 
@@ -56,7 +56,7 @@
 (lemma "λέβης" (sense cauldron (gloss "cauldron" "cauldrons") (why "(LXX, supplied.) A cooking pot, cauldron (Exodus 16:3, the cauldrons of meat in Egypt).")))
 
 (lemma "λέγω"
-  (sense say
+  (sense say (actor person)
     (gloss "say" "said" "says" "saying")
     (why "To say. The table lemmatizes εἶπον under λέγω; both are \"say\".")))
 
@@ -155,9 +155,11 @@
 (lemma "λόγιον" (sense oracle (gloss "oracle" "oracles") (why "An utterance, oracle (Acts 7:38 λόγια ζῶντα; Romans 3:2; Hebrews 5:12; 1 Peter 4:11). In Exodus the high priest's breast pouch, which the Hebrew calls the breastpiece: λόγιον τῶν κρίσεων \"oracle of the judgments\" (28:15), τὸ λόγιον τῆς κρίσεως (28:29-30), carrying the disclosure and the truth (δήλωσις, ἀλήθεια). The Greek names it for its use, giving God's decision, and the literal layer keeps the Greek word (some texts spell it λογεῖον; Swete prints λόγιον). περιστήθιον is \"breastpiece\". Use this English in every tabernacle chapter (25:7; 29:5; 35-39).")))
 
 (lemma "λόγος"
-  (sense word
+  (sense word (owner person)
     (gloss "word" "words")
     (why "The traditional rendering. It keeps the link to God's creating word in Genesis 1 and to every other λόγος in Scripture. Capitalized when it is the Son's title (John 1:1, 14).")))
+
+(lemma "λόγχη" (sense spearhead (gloss "spearhead" "spearheads") (why "The point or iron head of a spear, and so a spear (1 Kingdoms 17:7 ἡ λόγχη αὐτοῦ ἑξακοσίων σίκλων σιδήρου, weighed in iron; John 19:34 λόγχῃ αὐτοῦ τὴν πλευρὰν ἔνυξεν). \"Spearhead\" keeps it apart from δόρυ \"spear\" and σειρομάστης \"lance\"; John 19:34 may want its own sense later. (LXX form supplied.)")))
 
 (lemma "λοιδορέω" (sense revile (dative "") (gloss "revile" "reviled" "reviles" "reviling") (why "(LXX form supplied.) To abuse with words, revile (Genesis 49:23, the archers ἐλοιδόρουν Joseph; John 9:28; 1 Corinthians 4:12; 1 Peter 2:23).")))
 
@@ -194,7 +196,7 @@
 
 (lemma "λυπηρός" (sense grievous (gloss "grievous") (why "(LXX, supplied.) Painful, grievous (Genesis 34:7, λυπηρὸν ἦν αὐτοῖς σφόδρα, it was grievous to them exceedingly). The adjective of λύπη \"grief\".")))
 
-(lemma "λύτρον" (sense ransom (gloss "ransom" "ransoms") (why "The price of release, ransom, usually plural λύτρα (Exodus 21:30, λύτρα τῆς ψυχῆς αὐτοῦ, for the owner of the goring bull; Matthew 20:28; Mark 10:45). (LXX form supplied.)")))
+(lemma "λύτρον" (sense ransom (owner person) (gloss "ransom" "ransoms") (why "The price of release, ransom, usually plural λύτρα (Exodus 21:30, λύτρα τῆς ψυχῆς αὐτοῦ, for the owner of the goring bull; Matthew 20:28; Mark 10:45). (LXX form supplied.)")))
 
 (lemma "λυτρόω" (sense redeem (voice middle) (gloss "redeem" "redeemed" "redeems" "redeeming") (why "To set free for a ransom, redeem; mostly middle, in the active sense (Exodus 13:13, 15, λυτρώσῃ, λυτρώσομαι, of the firstborn; Luke 24:21; Titus 2:14).")))
 

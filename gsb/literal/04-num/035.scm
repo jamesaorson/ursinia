@@ -466,7 +466,7 @@
     ("he/she/it fling" (10 fling "ἐπιρίπτω"))
     ("upon" 11)
     ("him" 12)
-    ("every" (13 every))
+    ("any" (13 any))
     ("gear" 14)
     ("not" 15)
     ("out of" 16)
@@ -592,7 +592,7 @@
 (verse 28
   (status draft)
   (literal
-    ("For" 2)
+    ("for" 2)
     ("in" 1)
     ("the city" 3 4)
     ("of the refuge" 5 (6 refuge "καταφυγή"))
@@ -608,7 +608,7 @@
     ("dying" 17)
     ("the [one] having murdered" 23 (24 murder "φονεύω"))
     ("into" 25)
-    ("the earth" 26 27)
+    ("the land" 26 (27 land))
     ("of his" 30)
     ("possession" (28 absorbed) (29 possession "κατάσχεσις"))
     ("will come back again." (22 come-back-again "ἐπαναστρέφω"))))
@@ -691,7 +691,7 @@
   (literal
     ("And" 1)
     ("you will not pollute with killing at all" 2 3 (4 pollute-with-killing "φονοκτονέω"))
-    ("the earth" 5 6)
+    ("the land" 5 (6 land))
     ("into" 7)
     ("which" 8)
     ("you" 9)
@@ -719,7 +719,7 @@
   (literal
     ("And" 1)
     ("you will not defile" 2 (3 defile "μιαίνω"))
-    ("the earth" 4 5)
+    ("the land" 4 (5 land))
     ("upon" 6)
     ("which" 7)
     ("you reside" 8)

@@ -27,9 +27,9 @@
     ("people" 2)
     ("to the Lord your God," 5 6 7 8)
     ("and" 9)
-    ("you" 10)
     ("the Lord your God" 12 13 14 15)
     ("chose" 11)
+    ("you" 10)
     ("to come to be" 16)
     ("you" 17)
     ("to him" 18)
@@ -177,7 +177,7 @@
     ("are" 12)
     ("in" 13)
     ("them" 14)
-    ("little wings" (15 little-wing "πτερύγιον"))
+    ("fins" (15 fin "πτερύγιον"))
     ("and" 16)
     ("scales" 17)
     ("you will eat." (18 eat "ἐσθίω"))))
@@ -188,7 +188,7 @@
     ("And" 1)
     ("all" 2)
     ("as many as" 3)
-    ("little wings" (7 little-wing "πτερύγιον"))
+    ("fins" (7 fin "πτερύγιον"))
     ("are not" 4 5)
     ("to them" 6)
     ("and" 8)
@@ -422,7 +422,7 @@
 (verse 25
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("you will sell" (2 sell "ἀποδίδωμι"))
     ("them" 3)
     ("for silver," 4)
@@ -440,7 +440,7 @@
     ("ever" 19)
     ("the Lord your God" 21 22 23 24)
     ("choose" (20 choose "ἐκλέγω"))
-    ("him/it;" 25)))
+    ("him;" 25)))
 
 (verse 26
   (status draft)

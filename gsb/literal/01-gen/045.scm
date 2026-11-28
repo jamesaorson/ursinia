@@ -256,7 +256,7 @@
 (verse 11
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("I will rear" (2 rear "ἐκτρέφω"))
     ("you" 3)
     ("there," 4)
@@ -344,7 +344,7 @@
     ("And" 1)
     ("having kissed" (2 kiss "καταφιλέω"))
     ("all" 3)
-    ("his/its" 6)
+    ("his" 6)
     ("brothers" (4 absorbed) 5)
     ("he wept" 7)
     ("upon" 8)
@@ -352,7 +352,7 @@
     ("and" 10)
     ("after" (11 after))
     ("these" 12)
-    ("his/its" 16)
+    ("his" 16)
     ("brothers" (14 absorbed) 15)
     ("spoke" 13)
     ("to" (17 to))
@@ -510,7 +510,7 @@
   (status draft)
   (literal
     ("and" 1)
-    ("to his/its" 4)
+    ("to his" 4)
     ("father" (2 absorbed) 3)
     ("he/she/it sent" 5)
     ("according to" 6)
@@ -528,7 +528,7 @@
     ("mules" (20 mule "ἡμίονος"))
     ("lifting" (21 lift "αἴρω"))
     ("breads" 22)
-    ("to his/its" 25)
+    ("to his" 25)
     ("father" (23 absorbed) 24)
     ("into" 26)
     ("way." 27)))
@@ -538,7 +538,7 @@
   (literal
     ("But" 2)
     ("he/she/it sent out" 1)
-    ("his/its" 5)
+    ("his" 5)
     ("brothers" (3 absorbed) 4)
     ("and" 6)
     ("they went;" 7)
@@ -571,7 +571,7 @@
   (literal
     ("and" 1)
     ("they declared" 2)
-    ("to him/it" 3)
+    ("to him" 3)
     ("saying" 4)
     ("that," 5)
     ("Your" 8)
@@ -597,7 +597,7 @@
   (literal
     ("But" 2)
     ("they spoke" 1)
-    ("to him/it" 3)
+    ("to him" 3)
     ("all" 4)
     ("the [things] having been said" 5 (6 say "λέγω"))
     ("by" (7 by))

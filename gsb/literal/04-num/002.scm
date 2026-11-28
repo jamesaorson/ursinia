@@ -68,7 +68,7 @@
 (verse 4
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("four" 5)
@@ -97,7 +97,7 @@
 (verse 6
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("four" 5)
@@ -178,7 +178,7 @@
 (verse 11
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("six" 5)
@@ -208,7 +208,7 @@
 (verse 13
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("nine" 5)
@@ -238,7 +238,7 @@
 (verse 15
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("five" 5)
@@ -317,7 +317,7 @@
 (verse 19
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("forty" 5)
@@ -344,7 +344,7 @@
 (verse 21
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("two" 5)
@@ -373,7 +373,7 @@
 (verse 23
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("five" 5)
@@ -424,7 +424,7 @@
 (verse 26
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("two" 5)
@@ -454,7 +454,7 @@
 (verse 28
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("one" 5)
@@ -483,7 +483,7 @@
 (verse 30
   (status draft)
   (literal
-    ("his/its" 2)
+    ("his" 2)
     ("power" 1)
     ("the [ones] inspected" 3 (4 inspect "ἐπισκέπτομαι"))
     ("three" 5)

@@ -139,7 +139,7 @@
 
 (lemma "ἵλεως" (sense gracious (gloss "gracious") (why "Propitious, gracious, merciful (Genesis 43:23 Ἵλεως ὑμῖν, \"Gracious [be God] to you\", the steward's greeting; Matthew 16:22 Ἵλεώς σοι; Hebrews 8:12). Akin to ἱλάσκομαι.")))
 
-(lemma "ἱμάτιον" (sense garment (gloss "garment" "garments") (why "A garment, the outer cloak (Genesis 9:23, Shem and Japheth took τὸ ἱμάτιον; Matthew 5:40; John 19:23-24). \"Garment\" against χιτών \"tunic\".")))
+(lemma "ἱμάτιον" (sense garment (owner person) (gloss "garment" "garments") (why "A garment, the outer cloak (Genesis 9:23, Shem and Japheth took τὸ ἱμάτιον; Matthew 5:40; John 19:23-24). \"Garment\" against χιτών \"tunic\".")))
 
 (lemma "ἱματισμός" (sense clothing (gloss "clothing") (why "Clothing, apparel (Genesis 24:53, gold and silver articles and clothing for Rebekah; Luke 9:29; John 19:24). Kept apart from ἱμάτιον \"garment\".")))
 

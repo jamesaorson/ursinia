@@ -37,6 +37,7 @@
             index-nt-verses
             make-env
             render-verse
+            sentence-end?
             verse-problems
             verse-warnings
             analyze-verse
@@ -139,7 +140,10 @@ person, tense, voice, mood, degree (characters). #f for no tag."
     "hasten" "scatter" "utter" "wonder" "order" "water" "honor" "cover" "consider" "worship" "fashion" "question"
     "strengthen" "dishonor" "fetter" "prosper" "ponder" "anger" "uncover" "sober"
     "interpret" "hunger" "plunder" "slaughter" "overpower" "loosen"
-    "silver" "shelter" "clamor" "shatter" "sweeten" "embitter" "launder" "murder" "blossom" "minister" "border" "chisel"))
+    "silver" "shelter" "clamor" "shatter" "sweeten" "embitter" "launder" "murder" "blossom" "minister" "border" "chisel"
+    ;; fourth fix round (Leviticus-Deuteronomy beads)
+    "whiten" "plaster" "spatter" "gladden" "ransom" "frighten" "thicken" "cohabit" "profit" "unfasten" "widen"
+    "register" "weaken" "threaten" "master" "straighten"))
 
 (define (cvc-end? w)
   (let ((n (string-length w)))
@@ -295,7 +299,7 @@ back accent dropped (σπέρματός = σπέρματος)."
 (define (literal-form-rows)
   "(values rows problems): every data row of gsb/literal/forms/*.tsv as
 (path form lemma tag sense note), and problems (short rows, a form in two files)."
-  (let ((seen (make-hash-table)) (problems '()))
+  (let ((seen (make-hash-table)) (seen-readings (make-hash-table)) (problems '()))
     (let ((rows
            (append-map
             (lambda (path)
@@ -309,7 +313,12 @@ back accent dropped (σπέρματός = σπέρματος)."
                          ((> (length cols) 5)
                           (set! problems (cons (format #f "~a: row ~s has ~a columns; the columns are form, lemma, tag, sense, note (remove the extra tab)" path line (length cols)) problems)) #f)
                          (else
-                          (let* ((k (form-key (car cols))) (other (hash-ref seen k)))
+                          (let* ((k (form-key (car cols))) (other (hash-ref seen k))
+                                 ;; (one reading twice: form, lemma, tag and sense alike)
+                                 (reading (list k (string-normalize-nfc (cadr cols)) (caddr cols) (if (> (length cols) 3) (list-ref cols 3) ""))))
+                            (when (hash-ref seen-readings reading)
+                              (set! problems (cons (format #f "~a: row ~s repeats a reading of ~a already listed (~a); delete one" path line (car cols) (hash-ref seen-readings reading)) problems)))
+                            (hash-set! seen-readings reading path)
                             (if (and other (not (equal? other path)))
                                 (set! problems (cons (format #f "~a: form ~a is already analyzed in ~a; keep a form's readings in one file" path (car cols) other) problems))
                                 (hash-set! seen k path)))
@@ -895,7 +904,12 @@ Clauses):
                ((saying-verb? y)
                 (let ((before-x (at (- i 1))))
                   (cond
-                   ((and nom? dat? (not (and before-x (is? before-x "N") (case-of before-x) (not (eqv? (case-of before-x) #\G))
+                   ;; (a name right after a common noun is its genitive: τῶν
+                   ;; φυλῶν Ἰσραὴλ λέγων "of the tribes of Israel", Num 30:1; but
+                   ;; after Κυρίου it may open speech: ὁ ἄγγελος Κυρίου Ἁγάρ)
+                   ((and nom? dat? (not (and before-x (lemma-in? before-x "πᾶς") (case-of before-x)))   ; παντὶ Ἰσραήλ
+                         (not (and before-x (is? before-x "N") (case-of before-x)
+                                             (not (and (eqv? (case-of before-x) #\G) (lemma-in? before-x "κύριος" "θεός")))
                                              (not (name-like? env before-x)))))
                     (speech! i))
                    ((and only-objects? dat? (eqv? (case-of x) #\N)
@@ -942,6 +956,12 @@ Clauses):
                         noun))
                  => (lambda (noun)
                       (vector-set! v i (u+ x 'tp (append (filter (lambda (kv) (memq (car kv) '(case number gender))) (tp noun)) (tp x))))))
+                ;; τῶν Συμεών "of the [ones] of Simeon": a plural article before an
+                ;; indeclinable name of a person or tribe is "the [ones]", the name
+                ;; its genitive (one name is not plural)
+                ((and (is? p "T") (case-of p) (is? x "N") (eqv? (num-of p) #\P) (person-noun? env x)
+                      (not (let ((nn (at (+ i 1)))) (and nn (is? nn "N") (case-of nn) (eqv? (num-of nn) #\P)))))
+                 (vector-set! v i (u+ x 'tp (append '((case . #\G) (number . #\S)) (tp x)) 'plural-article-name #t)))
                 ((and (is? p "T") (case-of p))
                  (vector-set! v i (u+ x 'tp (append (filter (lambda (kv) (memq (car kv) '(case number gender))) (tp p)) (tp x)))))
                 ;; περὶ Ῥαχὴλ τῆς θυγατρός σου, ὑπὸ Φαραὼ τοῦ βασιλέως, Λαβὰν
@@ -1051,17 +1071,32 @@ Clauses):
               (let ((f (field (unit-sense env noun) 'with-adjective)))
                 (when (and (pair? f) (equal? (car f) (lemma x)) (pair? (cdr f)) (sense-of env (lemma x) (cadr f)))
                   (vector-set! v i (set-sense x (cadr f))))))))))
+    ;; ἀπώλοντο "they perished": a middle form of a verb whose default sense
+    ;; names its middle sense ((middle perish) on ἀπόλλυμι destroy) takes it
+    (do ((i 0 (+ i 1))) ((>= i n))
+      (let ((x (at i)))
+        (when (and (is? x "V") (not (u x 'sense)) (eqv? (tag-field (tp x) 'voice) #\M))
+          (let ((m (field1 (unit-sense env x) 'middle)))
+            (when (and m (sense-of env (lemma x) m)) (vector-set! v i (set-sense x m)))))))
     ;; οὗ before a verb (or ἐάν, ἄν) is the adverb "where": τὸν γνόφον οὗ ἦν ὁ θεός.
     (do ((i 0 (+ i 1))) ((>= i (- n 1)))
       (let ((x (at i)) (nx (at (+ i 1))))
         (when (and (lemma-in? x "ὅς") (equal? (form-key (u x 'greek)) "οὗ") (not (u x 'sense))
                    (or (finite? nx) (lemma-in? nx "ἐάν" "ἄν")) (sense-of env "οὗ" 'where)
                    ;; after a genitive noun it is the attracted relative (τοῦ ξύλου οὗ)
-                   (not (and (at (- i 1)) (is? (at (- i 1)) "N") (eqv? (case-of (at (- i 1))) #\G))))
+                   (not (and (at (- i 1)) (is? (at (- i 1)) "N") (eqv? (case-of (at (- i 1))) #\G)))
+                   ;; after a preposition the relative too: περὶ οὗ ἥμαρτεν "concerning
+                   ;; which he sinned", δι’ οὗ, ἐξ οὗ (not ἀφ’ οὗ, "from which [time]")
+                   (not (and (at (- i 1)) (is? (at (- i 1)) "PREP"))))
           (vector-set! v i (u+ x 'lemma "οὗ" 'tag "ADV" 'tp (parse-tag "ADV") 'sense 'where
                                'refs (list (list (u x 'n) 'where "οὗ")))))))
     (do ((i 0 (+ i 1))) ((= i n))
-      (let ((x (at i)) (p (at (- i 1))) (nx (at (skip-post (+ i 1) 1))))
+      (let* ((x (at i)) (nx (at (skip-post (+ i 1) 1)))
+             ;; μήτηρ γάρ σού ἐστιν: a genitive pronoun past a postpositive is
+             ;; still its noun's possessive ("for your mother")
+             (p (if (and (is? x "P") (eqv? (case-of x) #\G) (at (- i 1)) (apply lemma-in? (at (- i 1)) %postpositive))
+                    (at (skip-post (- i 1) -1))
+                    (at (- i 1)))))
         (cond
          ((or (u x 'phrase) (u x 'absorbed-by-pre)) #t)
          ((is? x "T")
@@ -1075,6 +1110,10 @@ Clauses):
                       ((and (lemma-in? (at (+ i 1)) "δέ" "μέν") (not (nominal? (at (+ i 2))))
                             (sense-of env "ὁ" 'pronoun))
                        'pronoun)
+                      ;; τῶν Συμεών "of the [ones] of Simeon" (a plural article)
+                      ((and nx (or (u nx 'plural-article-name)
+                                   (and (name-like? env nx) (eqv? (num-of x) #\P) (eqv? (num-of nx) #\S) (not (gentilic? env nx)))))
+                       'the-one)
                       ;; The article before a name is unrendered (τὸν Ἀβραάμ, Ἐφρὼν
                       ;; τοῦ Σάαρ "Ephron of Zohar"), but before the name of a people
                       ;; it is "the": ὁ Χαναναῖος "the Canaanite", Ἐφρὼν ὁ Χετταῖος
@@ -1192,7 +1231,59 @@ Clauses):
           (vector-set! v i (set-sense x 'unrendered)))
          ((and (lemma-in? x "πᾶς") (not (ref-sense* (car (u x 'refs)))))
           ;; (a named land is "all": ἐν πάσῃ γῇ Αἰγύπτου "in all land of Egypt")
-          (vector-set! v i (set-sense x (if (and (eqv? (num-of x) #\S) (not (is? nx "T")) (not (and nx (eq? (u nx 'sense) 'land)))) 'every 'all)))))))
+          (vector-set! v i (set-sense x (cond
+                                         ;; οὐ φάγεσθε πᾶν βδέλυγμα "you will not eat any
+                                         ;; abomination": a singular πᾶς after a negation
+                                         ;; in its stretch (English "not every" says some may)
+                                         ;; (not a subject, which moves before the verb:
+                                         ;; οὐκ ἀποθανεῖται πᾶσα σάρξ; not after its noun,
+                                         ;; τοῦ λαοῦ παντός; not a named land)
+                                         ((and (eqv? (num-of x) #\S) (not (is? nx "T")) (sense-of env "πᾶς" 'any)
+                                               (not (eqv? (case-of x) #\N)) (not (and p (is? p "N") (agree? p x)))
+                                               (not (and nx (eq? (u nx 'sense) 'land)))
+                                               (let back ((k (- i 1)))
+                                                 (let ((y (at k)))
+                                                   (cond ((or (not y) (not (string-null? (u y 'post)))) #f)
+                                                         ((lemma-in? y "οὐ" "μή" "οὐδέ" "μηδέ" "οὐχί") #t)
+                                                         ((is? y "R") #f)
+                                                         (else (back (- k 1)))))))
+                                          'any)
+                                         ;; διὰ παντός "through all" (continually), one
+                                         ;; English everywhere (Exod 30:8, Lev 6:13, Num 28:10)
+                                         ((and (lemma-in? p "διά") (eqv? (case-of x) #\G) (eqv? (num-of x) #\S)
+                                               (not (and nx (or (is? nx "T") (and (is? nx "N" "A") (agree? x nx))))))
+                                          'all)
+                                         ((and (eqv? (num-of x) #\S) (not (is? nx "T")) (not (and nx (eq? (u nx 'sense) 'land)))) 'every)
+                                         (else 'all))))))))
+    ;; γῆ is a land, not the earth, when the Greek narrows it to one: with a
+    ;; possessive (ἐκ τῆς γῆς σου "out of your land"), a demonstrative (τὴν γῆν
+    ;; ταύτην), a genitive after it (γῆ τῶν Χαναναίων, τῆς κατοικήσεως ὑμῶν), a
+    ;; relative clause (τὴν γῆν ἣν ὤμοσεν, εἰς ἣν εἰσπορεύῃ), or ῥέουσαν γάλα
+    ;; (sense land). ponytail: by the words after it, not by meaning; ἐπὶ τῆς
+    ;; γῆς alone stays "earth".
+    (do ((i 0 (+ i 1))) ((>= i n))
+      (let ((x (at i)))
+        (when (and (lemma-in? x "γῆ") (not (u x 'sense)) (sense-of env "γῆ" 'land) (string-null? (u x 'post)))
+          (let* ((k (skip-post (+ i 1) 1)) (y (at k)) (y2 (at (+ k 1)))
+                 (b (at (- i 1))) (b2 (at (- i 2))))
+            (when (or (and y (eq? (u y 'role) 'possessive))
+                      (and b (eq? (u b 'role) 'possessive) (u b 'moved))
+                      (and b2 (eq? (u b2 'role) 'possessive) (u b2 'moved) (is? b "T"))
+                      (and y (is? y "D"))
+                      ;; (a relative of its own gender and number: not ἃ ἐποίησεν
+                      ;; after τῶν θηρίων τῶν ἐπὶ τῆς γῆς)
+                      (and y (is? y "R") (not (eqv? (case-of y) #\N)) (eqv? (gen-of y) #\F) (eqv? (num-of y) #\S))
+                      (and y (is? y "PREP") y2 (is? y2 "R") (eqv? (gen-of y2) #\F) (eqv? (num-of y2) #\S))
+                      (and y (lemma-in? y "ῥέω"))
+                      ;; (a genitive naming a people, a person, or a dwelling:
+                      ;; not ἐπλήσθη ἡ γῆ ἀδικίας, the verb's genitive)
+                      (and y (eqv? (case-of y) #\G)
+                           (let ((noun (if (is? y "T") y2 y)))
+                             (and noun (is? noun "N") (or (not (is? y "T")) (agree? y noun))
+                                  (or (name-like? env noun) (person-noun? env noun) (gentilic? env noun)
+                                      (and (string? (lemma noun)) (string-suffix? "σις" (lemma noun)))
+                                      (lemma-in? noun "κληρονομία" "κατάσχεσις"))))))
+              (vector-set! v i (set-sense x 'land)))))))
     ;; τὰ σά, τῶν σῶν: a possessive adjective with no noun, "your [things]"
     (do ((i 1 (+ i 1))) ((>= i n))
       (let ((x (at i)) (nx (at (+ i 1))))
@@ -1236,7 +1327,9 @@ Clauses):
                                   ;; (after a subordinator it is iterative, "ever": ὡς ἂν
                                   ;; εἰσεπορεύοντο "as ever ... were entering")
                                   (let ((p (let back ((m (- i 1))) (let ((z (at m))) (if (and z (apply lemma-in? z %postpositive)) (back (- m 1)) z)))))
-                                    (not (and p (or (is? p "R") (apply lemma-in? p %mh-subordinators))))))))
+                                    ;; (also the adverb οὗ: οὗ ἂν ἔστη ἡ νεφέλη "where ever the
+                                    ;; cloud stood", Num 9:17)
+                                    (not (and p (or (is? p "R") (apply lemma-in? p %mh-subordinators) (lemma-in? p "οὗ" "ὅπου" "ὅθεν"))))))))
               (vector-set! v i (set-sense x 'unrendered))
               (vector-set! v k (u+ y 'would #t)))))))
     ;; αὐτός beside a first or second person pronoun of its case (ὑμῖν αὐτοῖς
@@ -1246,6 +1339,8 @@ Clauses):
     (do ((i 0 (+ i 1))) ((>= i n))
       (let ((x (at i)))
         (when (and (lemma-in? x "αὐτός") (eqv? (or (tag-field (tp x) 'person) #\3) #\3) (not (u x 'sense)) (case-of x)
+                   ;; (a neuter is no person's intensive: ποιεῖν αὐτὰ ὑμᾶς "you to do them")
+                   (not (eqv? (gen-of x) #\N))
                    (not (eq? (u x 'role) 'possessive)) (sense-of env "αὐτός" 'intensive))
           (let* ((pron (and (not (is? (at (- i 1)) "PREP"))   ; (τὸ ἐν αὐτῷ σοὶ δίδωμι)
                             (find (lambda (y) (and y (is? y "P") (memv (tag-field (tp y) 'person) '(#\1 #\2))
@@ -1258,12 +1353,18 @@ Clauses):
                                       ((finite? y) y)
                                       ((or (lemma-in? y "καί") (is? y "R") (apply lemma-in? y %clause-openers)) #f)
                                       (else (next (+ k 1))))))))
+                 ;; φυλάξουσιν οἱ Λευεῖται αὐτοί "the Levites themselves will guard":
+                 ;; a nominative right after a nominative noun of its number
+                 (noun-before (let ((p (at (- i 1))))
+                                (and p (eqv? (case-of x) #\N) (is? p "N") (eqv? (case-of p) #\N) (eqv? (num-of p) (num-of x))
+                                     (string-null? (u p 'post)) (or (not (gen-of p)) (eqv? (gen-of p) (gen-of x))))))
                  (person (cond (pron (tag-field (tp pron) 'person))
                                ((and verb (memv (tag-field (tp verb) 'person) '(#\1 #\2)) (eqv? (num-of verb) (num-of x)))
                                 (tag-field (tp verb) 'person))
+                               (noun-before #\3)
                                (else #f))))
             (when person
-              (vector-set! v i (u+ (set-sense x 'intensive) 'intensive-person person 'intensive-subject (not pron))))))
+              (vector-set! v i (u+ (set-sense x 'intensive) 'intensive-person person 'intensive-subject (and (not pron) (not noun-before) #t))))))
         ;; συλλέγετε ἑαυτοῖς "collect for yourselves": the plural reflexive of
         ;; the third person serves the first and second in the Septuagint; the
         ;; nearest finite verb of its stretch gives the person
@@ -1379,6 +1480,11 @@ Clauses):
                                ;; καί to one in the same case shares its helper.
                                ((and before-kai (eqv? (case-of before-kai) c) (assv c last-helper))
                                 => (lambda (p) (values (cdr p) #t)))
+                               ;; ἰσχυρότερα ὑμῶν "mightier than you": a genitive right
+                               ;; after a comparative is the thing compared (not "of")
+                               ((and p (is? p "A") (eqv? (tag-field (tp p) 'degree) #\C) (eqv? c #\G)
+                                     (not (is? x "T")) (or (is? x "P") (np-start? x p)))
+                                (values "than" #f))
                                (gov-field (values gov-field #t))
                                (own (values own #t))
                                ;; a relative in its antecedent's case is attracted
@@ -1420,10 +1526,59 @@ Clauses):
   "Mark a third person verb joined by καί to an earlier verb of the same
 sentence ('kai-joined: it gets no pronoun, as the Greek has none), and a
 relative pronoun whose nearest agreeing noun is a person ('person-ante)."
-  (let loop ((us units) (prev '()) (verb-before? #f) (acc '()))
+  ;; Each finite verb's expressed nominative subject words, by a first cut of
+  ;; the clauses (mark-clauses on the words as they are now).
+  (define relative-verbs (make-hash-table))
+  (define subjects
+    (let* ((cls (mark-clauses units)) (h (make-hash-table)) (v (list->vector cls)) (n (vector-length v)))
+      (do ((i 0 (+ i 1))) ((>= i n) h)
+        (let ((x (vector-ref v i)))
+          ;; a verb inside a relative clause (ἧς ἥμαρτεν) is not the one a
+          ;; later καί joins
+          (when (and (finite? x)
+                     (let ((k (list-index (lambda (y) (eqv? (u y 'cl) (u x 'cl))) (vector->list v))))
+                       (is? (vector-ref v k) "R")))
+            (hashv-set! relative-verbs (u x 'idx) #t))
+          (when (finite? x)
+            (hashv-set! h (u x 'idx)
+                        (filter-map (lambda (k)
+                                      (let ((y (vector-ref v k)) (p (and (> k 0) (vector-ref v (- k 1)))))
+                                        (and (eqv? (u y 'cl) (u x 'cl)) (is? y "N") (not (u y 'speech))
+                                             (or (eqv? (case-of y) #\N) (and (caseless-name? y) (not (u y 'prep-obj))))
+                                             (not (and p (is? p "PREP")))
+                                             y)))
+                                    (iota n))))))))
+  (define (subjects-of v) (hashv-ref subjects (u v 'idx) '()))
+  (define (passive? y) (and (eqv? (tag-field (tp y) 'voice) #\P) (not (active-voice? (unit-sense env y) (tag-field (tp y) 'tense)))))
+  (define (thing-subject? v)
+    ;; the earlier verb's expressed subject names only things (not a person,
+    ;; a name or a group: ὁ λαός acts)
+    (let ((s (subjects-of v)))
+      (and (pair? s) (every (lambda (y) (and (not (person-noun? env y)) (not (name-like? env y)) (not (apply lemma-in? y %collectives)))) s))))
+  (define (other-subject? x v rest)
+    ;; καὶ ἀφεθήσεται αὐτῷ after ἐξιλάσεται ὁ ἱερεύς: a true passive after an
+    ;; active verb with its subject stated; καὶ ἔσται αὐτῷ "and it will be to
+    ;; him"; καὶ οὐκ ἀποθανεῖται after ἡ ἀτμίς: a verb whose subject is a
+    ;; living being (its sense says (actor person)) after a thing subject.
+    ;; ponytail: three tests, not syntax; check warns kai-joined-after-thing
+    ;; for the rest.
+    ;; (the passive only with a dative pronoun of the earlier subject's number
+    ;; and gender, which it would be if the subject went on, where Greek
+    ;; writes ἑαυτῷ; ἐγνώσθη αὐτοῖς after ὁ θεός goes on)
+    (define (dative-pronoun) (let ((y (and (pair? rest) (car rest))))
+                               (and y (lemma-in? y "αὐτός") (eqv? (case-of y) #\D) (eqv? (or (tag-field (tp y) 'person) #\3) #\3) y)))
+    (or (and (passive? x) (not (passive? v))
+             (let ((y (dative-pronoun)))
+               (and y (any (lambda (s) (and (eqv? (num-of* s) (num-of y))
+                                            (memv (or (gen-of s) (and (person-noun? env s) #\M)) (if (mn-ambiguous? y) '(#\M #\N) (list (gen-of y))))))
+                           (subjects-of v)))))
+        (and (lemma-in? x "εἰμί") (dative-pronoun))
+        (and (thing-subject? v) (field (unit-sense env x) 'actor))))
+  (let loop ((us units) (prev '()) (verb-before? #f) (main-before #f) (acc '()))
     (if (null? us)
         (reverse acc)
         (let* ((x (car us))
+               (subject-verb (or main-before verb-before?))
                ;; καὶ οὐκ ἐτεκνοποίει: past a negation
                (kai (and (pair? prev)
                          (if (and (lemma-in? (car prev) "οὐ" "μή") (pair? (cdr prev))) (cadr prev) (car prev))))
@@ -1433,8 +1588,9 @@ relative pronoun whose nearest agreeing noun is a person ('person-ante)."
                          ;; joined only to a verb of the same person and number
                          ;; (ἠμβλύνθησαν ... καὶ ἐκάλεσεν is not)
                          (eqv? (tag-field (tp verb-before?) 'number) (tag-field (tp x) 'number))
-                         (eqv? (or (tag-field (tp verb-before?) 'person) #\3) #\3))
-                    (u+ x 'kai-joined #t))
+                         (eqv? (or (tag-field (tp verb-before?) 'person) #\3) #\3)
+                         (not (other-subject? x subject-verb (cdr us))))
+                    (u+ x 'kai-joined #t 'kai-after-thing (and (thing-subject? subject-verb) (not (passive? x)))))
                    ;; The relative's antecedent is the nearest noun; "who" only
                    ;; when that noun agrees and is a person.
                    ;; An indeclinable name (no case) agrees only through its
@@ -1480,6 +1636,11 @@ relative pronoun whose nearest agreeing noun is a person ('person-ante)."
           (loop (cdr us) (cons x prev)
                 ;; the last finite verb of the sentence
                 (and (not (strong-stop? (u x 'post))) (if (finite? x) x verb-before?))
+                ;; and the last one not in a relative clause, whose subject the
+                ;; tests of other-subject? read (ἐξιλάσεται ὁ ἱερεὺς ... ἧς ἥμαρτεν,
+                ;; καὶ ἀφεθήσεται αὐτῷ)
+                (and (not (strong-stop? (u x 'post)))
+                     (if (and (finite? x) (not (hashv-ref relative-verbs (u x 'idx)))) x main-before))
                 (cons x acc))))))
 
 (define (resolve-pronouns env units prev-units)
@@ -1513,6 +1674,40 @@ with the open form (english \"his/its\")."
           (loop (cdr us))))
       h))
   (define owned (possessed-set (append prev-units units)))
+  (define (person? y)
+    ;; a person noun, or a pronoun already resolved to one
+    (if (lemma-in? y "αὐτός") (eq? (u y 'ante) 'person) (person-noun? env y)))
+  (define (possessed-noun us prev x)
+    ;; the noun a possessive pronoun X belongs to: right before it (τὸ δῶρον
+    ;; αὐτοῦ), or, moved before article + noun, right after (αὐτοῦ τὴν χεῖρα)
+    (if (u x 'moved)
+        (find (lambda (y) (is? y "N")) (take (cdr us) (min 3 (length (cdr us)))))
+        (and (pair? prev) (or (is? (car prev) "N" "A") (u (car prev) 'phrase)) (car prev))))
+  (define (slot us prev x)
+    ;; 'owner: a possessive on a noun a person owns (its sense says (owner
+    ;; person), or it names a person: "his gift", "her vows", "his father");
+    ;; 'person: a bare dative (ἀφεθήσεται αὐτῷ "will be forgiven to him",
+    ;; δεκτὸν αὐτῷ) or μετά/περί + genitive ("with him", "concerning him");
+    ;; else 'thing (an object, a place: "burn it", "upon it", "its fat")
+    (let ((p (and (pair? prev) (car prev))))
+      (cond ((eq? (u x 'role) 'possessive)
+             ;; (not every person noun: μητρὸς αὐτοῦ of a lamb, ὁ κύριος αὐτοῦ
+             ;; of an ox; the sense says which are a person's)
+             (let* ((noun (possessed-noun us prev x)) (o (and noun (field1 (unit-sense env noun) 'owner))))
+               (case o ((person) 'owner) ((body) 'body) (else 'thing))))
+            ;; Γολιάθ ὄνομα αὐτῷ "name to him": a name is a person's
+            ;; (not a feminine: ὄνομα αὐτῇ may be a city's)
+            ((and (eqv? (case-of x) #\D) p (lemma-in? p "ὄνομα") (not (eqv? (gen-of x) #\F))) 'owner)
+            ;; an infinitive's subject: "in her bearing" with no noun before, "in
+            ;; its being laid waste" after ἡ γῆ
+            ((eq? (u x 'role) 'inf-subject) 'subject)
+            ;; (not after a preposition, nor ὅμοιος αὐτῷ "like it")
+            ((and (eqv? (case-of x) #\D) (not (and p (is? p "PREP"))) (not (and p (lemma-in? p "ὅμοιος" "ἴσος")))) 'person)
+            ((and (eqv? (case-of x) #\G) p (lemma-in? p "μετά" "περί") (is? p "PREP")) 'person)
+            ;; the object of a verb done to persons (its sense says (object
+            ;; person): ἐνέδυσεν αὐτόν "clothed him/it")
+            ((and (eqv? (case-of x) #\A) p (is? p "V") (field (unit-sense env p) 'object)) 'person)
+            (else 'thing))))
   (let loop ((us units) (prev '()) (acc '()))
     (if (null? us)
         (reverse acc)
@@ -1520,6 +1715,7 @@ with the open form (english \"his/its\")."
                (x (if (and (lemma-in? x "αὐτός" "ἑαυτοῦ") (eqv? (or (tag-field (tp x) 'person) #\3) #\3)
                            (eqv? (num-of x) #\S) (case-of x) (not (eqv? (case-of x) #\N)))
                       (let* ((gs (if (mn-ambiguous? x) '(#\M #\N) (list (gen-of x))))
+                             (slot (slot us prev x))
                              ;; a reflexive points to its clause's subject, which may
                              ;; follow it: ἔλαβεν ἑαυτῷ Λάμεχ
                              (pool (append prev
@@ -1527,10 +1723,24 @@ with the open form (english \"his/its\")."
                                                (filter (lambda (y) (memv (case-of y) '(#\N #f))) (cdr us))
                                                '())))
                              (agrees? (lambda (y)
-                                        (and (or (is? y "N") (u y 'phrase)) (not (hashq-ref owned y))
+                                        (and (or (is? y "N") (u y 'phrase)
+                                                 ;; an earlier pronoun already resolved: the
+                                                 ;; chain (λέγει αὐτῇ ... ἐπηρώτησεν αὐτήν)
+                                                 ;; (a thing only through a form of one gender:
+                                                 ;; αὐτῷ for a neuter is no masculine's antecedent)
+                                                 (and (lemma-in? y "αὐτός")
+                                                      (or (eq? (u y 'ante) 'person)
+                                                          (and (eq? (u y 'ante) 'thing) (not (mn-ambiguous? y))))))
+                                             (not (hashq-ref owned y))
                                              (memv (num-of* y) '(#\S))
                                              (memv (or (gen-of y) (and (person-noun? env y) #\M)) gs))))
-                             (a (or (find agrees? pool)
+                             (in-verse (find agrees? pool))
+                             ;; the verse before: its nearest agreeing noun, when it is a
+                             ;; person (Lev 8:6 Ἀαρών ... 8:7 ἐνέδυσεν αὐτόν)
+                             (prev-person (and (not in-verse) (not (lemma-in? x "ἑαυτοῦ"))
+                                               (let ((b (find agrees? (reverse prev-units))))
+                                                 (and b (person? b) b))))
+                             (a (or in-verse prev-person
                                     ;; ποιήσεις τὴν λυχνίαν ... (next verse) αὐτῆς: the verse
                                     ;; before gives a thing, "it", only when neither verse
                                     ;; names a person of that gender (in dialogue it picked
@@ -1543,7 +1753,7 @@ with the open form (english \"his/its\")."
                                                   (any finite? units)
                                                   (not (any (lambda (y) (and (participle? y) (eqv? (case-of y) #\N))) units))
                                                   (find agrees? (reverse prev-units)))))
-                                      (and t (not (person-noun? env t))
+                                      (and t (not (person? t))
                                            ;; (nor speech: Δύο ἔθνη ἐν τῇ γαστρί σού εἰσιν ... then
                                            ;; τοῦ τεκεῖν αὐτήν is Rebekah, spoken to)
                                            (not (any (lambda (y) (or (u y 'speech) (and (is? y "P" "F") (memv (tag-field (tp y) 'person) '(#\1 #\2)))))
@@ -1552,7 +1762,27 @@ with the open form (english \"his/its\")."
                                                                       (or (not (gen-of y)) (memv (gen-of y) gs))))
                                                      (append prev-units units)))
                                            t)))))
-                        (if a (u+ x 'ante (if (person-noun? env a) 'person 'thing)) x))
+                        ;; A thing nearest, but the slot is a person's: a possessive
+                        ;; on a person's noun is the person ("his gift", "her
+                        ;; vows"); a bare dative or μετά/περί + genitive stays open
+                        ;; ("to him/it"), marked for check (pronoun-open). With no
+                        ;; noun at all, a possessive on a person's noun is the
+                        ;; person; a feminine in a thing's slot is open ("upon
+                        ;; her/it": never "her" for a thing silently).
+                        ;; (a thing from an instruction's verse before stays a thing:
+                        ;; ποιήσεις αὐτῇ "you will make to it")
+                        (cond ((and a (person? a)) (u+ x 'ante 'person))
+                              ((eq? slot 'owner) (u+ x 'ante 'person))
+                              ((and a (eq? slot 'person) (memq a pool)) (u+ x 'ante 'open 'pronoun-open #t))
+                              ;; ἐπὶ πρόσωπον αὐτοῦ after a thing, a person of the gender
+                              ;; named in the verse or the verse before: a body part
+                              ;; ((owner body)) stays open, "his/its face"
+                              ((and a (eq? slot 'body)
+                                    (any (lambda (y) (and (agrees? y) (person? y))) (append prev prev-units)))
+                               (u+ x 'ante 'open 'pronoun-open #t))
+                              (a (u+ x 'ante 'thing))
+                              ((and (eqv? (gen-of x) #\F) (eq? slot 'thing)) (u+ x 'ante 'open))
+                              (else x)))
                       x)))
           (loop (cdr us) (cons x prev) (cons x acc))))))
 
@@ -1664,6 +1894,45 @@ or another accusative follows (its object): μετὰ τὸ γεννῆσαι α
                              (for-each (lambda (m) (vector-set! v m (u+ (at m) 'inf-np #t))) (iota (- end k 1) (+ k 1)))
                              (subject-found!)))))))))))))))
 
+(define (mark-infinitive-subjects env units)
+  "The accusative subject of an anarthrous infinitive: after an intransitive
+or truly passive infinitive (εἶναι, a sense with (intransitive), a passive),
+past one adverb, an accusative noun phrase is its subject (ἐκλέξηται ...
+ἐπικληθῆναι τὸ ὄνομα αὐτοῦ ἐκεῖ \"choose his name to be called upon there\";
+φεύγειν ἐκεῖ τὸν φονευτήν \"the murderer to flee there\"); after a transitive
+one, a first or second person pronoun after its object pronoun is (ποιεῖν
+αὐτὰ ὑμᾶς \"you to do them\"). The infinitive gets 'acc-inf, the phrase
+'inf-np; move-verbal-subjects puts the phrase before it."
+  (let* ((v (list->vector units)) (n (vector-length v)))
+    (define (at i) (and (>= i 0) (< i n) (vector-ref v i)))
+    (do ((i 0 (+ i 1))) ((>= i n) (vector->list v))
+      (let ((x (at i)))
+        (when (and (infinitive? x) (not (u x 'gerund)) (not (is? (at (- i 1)) "T")) (string-null? (u x 'post))
+                   (not (and (at (- i 1)) (eq? (u (at (- i 1)) 'role) 'inf-subject))))
+          (let* ((sense (unit-sense env x))
+                 (k (if (and (at (+ i 1)) (is? (at (+ i 1)) "ADV") (not (interrogative? (at (+ i 1)))) (string-null? (u (at (+ i 1)) 'post)))
+                        (+ i 2) (+ i 1)))
+                 ;; εἶναι (not after its predicate: αὐτῶν εἶναι τὸ ὕδωρ, καλὸν εἶναι
+                 ;; τὸν ἄνθρωπον), a true passive, or (past an adverb only, since many
+                 ;; an (intransitive) verb takes an object: λειτουργεῖν τὰ ἔργα) an
+                 ;; intransitive sense
+                 (intrans (or (and (lemma-in? x "εἰμί") (not (let ((p (at (- i 1)))) (and p (or (nominal? p) (u p 'phrase)) (not (is? p "T"))))))
+                              (and (eqv? (tag-field (tp x) 'voice) #\P) (not (active-voice? sense (tag-field (tp x) 'tense))))
+                              (and (= k (+ i 2)) sense (assq 'intransitive (cdr sense)))))
+                 (s (at k)))
+            (cond
+             ((and intrans s (eqv? (case-of s) #\A) (not (is? s "R")) (not (eq? (u s 'role) 'possessive))
+                   (or (is? s "P") (and (is? s "T") (at (+ k 1)) (is? (at (+ k 1)) "N" "A"))))
+              (let ((np (if (is? s "P") (list (+ k 1)) (scan-np (vector->list v) k #f #:want #\A #:env env))))
+                (when (pair? np)
+                  (vector-set! v i (u+ x 'acc-inf #t))
+                  (for-each (lambda (m) (vector-set! v m (u+ (at m) 'inf-np #t))) (iota (- (first np) k) k)))))
+             ((and (not intrans) s (= k (+ i 1)) (is? s "P") (eqv? (case-of s) #\A) (not (eq? (u s 'role) 'possessive))
+                   (at (+ k 1)) (is? (at (+ k 1)) "P") (eqv? (case-of (at (+ k 1))) #\A)
+                   (memv (tag-field (tp (at (+ k 1))) 'person) '(#\1 #\2)) (string-null? (u s 'post)))
+              (vector-set! v i (u+ x 'acc-inf #t))
+              (vector-set! v (+ k 1) (u+ (at (+ k 1)) 'inf-np #t))))))))))
+
 (define (mark-genitive-absolutes env units)
   "A genitive absolute: an anarthrous genitive participle with a genitive
 subject agreeing with it, not governed by a preposition, an article, a noun
@@ -1749,8 +2018,8 @@ prohibition ('prohibit: no subject pronoun, \"do not pass by\")."
         (cond
          ((and (lemma-in? x "μή") (not (u x 'sense)))
           (let ((sub? (or (and p (or (apply lemma-in? p %mh-subordinators) (is? p "T" "R")
-                                     ;; οὐ μή, οὐδὲ μή: the emphatic negation
-                                     (lemma-in? p "οὐ" "οὐδέ")))
+                                     ;; οὐ μή, οὐδὲ μή, οὔτε μή: the emphatic negation
+                                     (lemma-in? p "οὐ" "οὐδέ" "οὔτε" "οὐκέτι")))
                           ;; ἐὰν ὀρθῶς προσενέγκῃς, ὀρθῶς δὲ μὴ διέλῃς: a subordinator
                           ;; earlier in the sentence (not before direct speech)
                           (let back ((k (- i 1)))
@@ -1808,7 +2077,28 @@ prohibition ('prohibit: no subject pronoun, \"do not pass by\")."
                   (when (sense-of env "μή" 'lest)
                     (vector-set! v i (u+ (set-sense x 'lest) 'opener #t))))))))
          ((and (lemma-in? x "μηδέ") (finite? nx) (eqv? (mood nx) #\S) (eqv? (tag-field (tp nx) 'person) #\2))
-          (vector-set! v (+ i 1) (u+ nx 'prohibit #t))))))))
+          (vector-set! v (+ i 1) (u+ nx 'prohibit #t)))
+         ;; οὐχ οὕτως ἐποίησαν οἱ πατέρες ὑμῶν ...; "Did your fathers not make
+         ;; so?": οὐ opening a sentence that ends in a question mark, its verb
+         ;; right after (past one adverb), no interrogative in it: a question
+         ;; expecting "yes", inverted like the μή question but keeping "not"
+         ((and (lemma-in? x "οὐ" "οὐχί") (not (u x 'sense))
+               (or (not p) (lemma-in? p "καί") (u x 'speech) (u x 'cap))
+               (question-end? i)
+               ;; (ponytail: not past a demonstrative, Οὐ τοῦτό ἐστιν τὸ ῥῆμα; the
+               ;; inversion split "this the utterance" from its "not")
+               (let ((k (if (and nx (is? nx "ADV") (not (interrogative? nx))) (+ i 2) (+ i 1))))
+                 (and (at k) (finite? (at k))
+                      (not (let fwd ((m i)) (let ((y (at m))) (and y (or (interrogative? y) (and (lemma-in? y "τίς") (is? y "I"))
+                                                                         (and (not (string-contains (u y 'post) ";")) (fwd (+ m 1))))))))
+                      ;; (nor one earlier in the sentence: Τίς ὁ ἄνθρωπος ... καὶ οὐκ
+                      ;; ἐνεκαίνισεν αὐτήν;)
+                      (not (let back ((m (- i 1))) (let ((y (at m))) (and y (not (strong-stop? (u y 'post)))
+                                                                         (or (interrogative? y) (and (lemma-in? y "τίς") (is? y "I")) (back (- m 1)))))))
+                      k)))
+          => (lambda (k)
+               (vector-set! v i (u+ x 'ou-q #t))
+               (vector-set! v k (u+ (at k) 'yn-question #t)))))))))
 
 ;;; Clauses: every unit gets 'cl, a number that changes where a clause opens
 ;;; (direct speech, a relative, a subordinator, καί before a finite verb).
@@ -1829,6 +2119,41 @@ mark (;), also past commas: Τί τοῦτο ἐποίησάς μοι, ὅτι .
                        ((strong-stop? (u x 'post)) #f)
                        (else q?))))
          (loop rest q? (cons (u+ x 'in-question q?) acc)))))))
+
+(define (mark-subject-before units)
+  "ἡ δορὰ τῆς ὁλοκαυτώσεως ἧς αὐτὸς προσφέρει, αὐτῷ ἔσται: a third person
+verb with no nominative in its clause whose subject was stated before a
+relative clause (only relative-clause verbs between, inside the sentence) is
+marked 'subject-before: find-subjects gives it no pronoun (\"the skin ...
+which he himself offers, will be to him\")."
+  (let* ((v (list->vector units)) (n (vector-length v))
+         (first-of (let ((h (make-hash-table)))
+                     (for-each (lambda (x) (unless (hashv-ref h (u x 'cl)) (hashv-set! h (u x 'cl) x))) units)
+                     h))
+         (relative? (lambda (x) (let ((f (hashv-ref first-of (u x 'cl)))) (and f (is? f "R"))))))
+    (define (at i) (vector-ref v i))
+    (do ((i 0 (+ i 1))) ((>= i n) (vector->list v))
+      (let ((x (at i)))
+        (when (and (finite? x) (eqv? (or (tag-field (tp x) 'person) #\3) #\3) (not (relative? x))
+                   ;; (a main clause: not ὅτε ἔβοσκεν, nor speech)
+                   (let ((f (hashv-ref first-of (u x 'cl))))
+                     (not (or (u f 'speech) (and (apply lemma-in? f %clause-openers) (not (eq? f x))))))
+                   (not (any (lambda (k) (let ((y (at k))) (and (eqv? (u y 'cl) (u x 'cl)) (eqv? (case-of y) #\N) (nominal? y)))) (iota n))))
+          (let back ((k (- i 1)) (rel? #f))
+            (when (>= k 0)
+              (let ((y (at k)))
+                (cond
+                 ((strong-stop? (u y 'post)) #f)
+                 ((and (finite? y) (not (relative? y))) #f)
+                 ((is? y "R") (back (- k 1) #t))
+                 ((and rel? (is? y "N") (eqv? (case-of y) #\N) (not (relative? y))
+                       (not (and (> k 0) (is? (at (- k 1)) "PREP")))
+                       ;; (not the subject of a verb of its own clause: γνωσθῇ ...
+                       ;; ἡ ἁμαρτία ἣν ἥμαρτεν ..., καὶ προσοίσει)
+                       (not (any (lambda (m) (let ((z (at m))) (and (finite? z) (eqv? (u z 'cl) (u y 'cl))))) (iota n)))
+                       (or (eqv? (num-of y) (num-of x)) (and (neuter-plural? y) (eqv? (num-of x) #\S))))
+                  (vector-set! v i (u+ x 'subject-before #t)))
+                 (else (back (- k 1) rel?)))))))))))
 
 (define (mark-clauses units)
   (let loop ((us (mark-questions units)) (cl 0) (acc '()))
@@ -1922,6 +2247,18 @@ at TO (TO > FROM)."
             (let ((k (index-where span (lambda (w) (u w 'yn-question)))))
               (loop (if (and k (> k (+ i 1))) (move span k (+ i 1)) span) (+ i 1))))
            ((memq (u x 'sense) '(lest question)) (loop span (+ i 1)))
+           ;; οὐχ οὕτως ἐποίησαν ...; the question's place (an empty marker,
+           ;; invert-questions puts the auxiliary there), then the verb with its
+           ;; "not", then the adverb: "Did your fathers not make so?"
+           ((and (u x 'ou-q) (index-where span (lambda (w) (u w 'yn-question))))
+            => (lambda (k)
+                 (if (<= k (+ i 2))
+                     (let ((marker `((supplied-piece . #t) (yn-q . #t) (text . "") (refs . ()) (helper . "") (post . "")
+                                     (cap . #f) (idx . ,(u x 'idx)) (cl . ,(u x 'cl)) (in-question . #t)))
+                           (verb (u+ (merge-refs x (list-ref span k)) 'neg #t))
+                           (between (take (drop span (+ i 1)) (- k i 1))))
+                       (loop (append (take span i) (list marker verb) between (drop span (+ k 1))) (+ i 2)))
+                     (loop span (+ i 1)))))
            ;; οὐ μή σε ἐγκαταλείπω: the pronoun goes after the verb
            ((and (lemma-in? x "οὐ") (lemma-in? y "μή") z (is? z "P" "F") (not (eqv? (case-of z) #\N))
                  (< (+ i 3) (length span)) (finite? (list-ref span (+ i 3))))
@@ -1930,14 +2267,42 @@ at TO (TO > FROM)."
                     (+ i 1))))
            ((and (lemma-in? x "οὐ") (lemma-in? y "μή") (finite? z))
             (loop (append (take span i) (list (u+ (merge-refs x (merge-refs y z)) 'neg #t 'at-all #t)) (drop span (+ i 3))) (+ i 1)))
-           ;; οὐδὲ μή: "nor at all will you serve"
-           ((and (lemma-in? x "οὐδέ") (lemma-in? y "μή") (finite? z))
-            (loop (append (take span i)
-                          (list (u+ (merge-refs (set-sense x 'nor) (merge-refs (set-sense y 'at-all) z)) 'neg #t 'at-all #t 'nor #t))
-                          (drop span (+ i 3)))
+           ;; οὐκέτι μὴ λυτρώσηται "will no longer redeem at all" (not "no longer
+           ;; ... do not redeem", a double negative)
+           ((and (lemma-in? x "οὐκέτι") (lemma-in? y "μή") (finite? z))
+            (loop (append (take span i) (list (u+ (merge-refs x (merge-refs (set-sense y 'at-all) z)) 'neg #t 'no-longer #t)) (drop span (+ i 3)))
                   (+ i 1)))
+           ;; οὐδὲ μή, οὔτε μή, οὐδ’ οὐ μή (+ object pronouns): "nor at all will
+           ;; you serve", οὔτε μή σε ἀνῇ "nor at all will he/she/it abandon you"
+           ;; (the doubled οὐ unrendered: English "nor not" would cancel it)
+           ((and (lemma-in? x "οὐδέ" "οὔτε")
+                 (let* ((k (if (lemma-in? y "οὐ") (+ i 2) (+ i 1)))
+                        (m (and (< k (length span)) (lemma-in? (list-ref span k) "μή") (+ k 1)))
+                        (v (and m (let past ((v m))
+                                    (and (< v (length span))
+                                         (let ((w (list-ref span v)))
+                                           (cond ((finite? w) v)
+                                                 ((and (is? w "P" "F") (not (eqv? (case-of w) #\N)) (string-null? (u w 'post))) (past (+ v 1)))
+                                                 (else #f))))))))
+                   (and v (list k m v))))
+            => (match-lambda
+                 ((k m v)
+                  (let* ((ou (and (> k (+ i 1)) (list-ref span (+ i 1))))
+                         (mh (list-ref span k))
+                         (verb (list-ref span v))
+                         (prons (take (drop span m) (- v m)))
+                         (merged (merge-refs (set-sense x 'nor)
+                                             (if ou
+                                                 (merge-refs (set-sense ou 'unrendered) (merge-refs (set-sense mh 'at-all) verb))
+                                                 (merge-refs (set-sense mh 'at-all) verb)))))
+                    (loop (append (take span i) (list (u+ merged 'neg #t 'at-all #t 'nor #t)) prons (drop span (+ v 1)))
+                          (+ i 1))))))
            ((and (lemma-in? x "οὐ" "μή") (finite? y))
             (loop (append (take span i) (list (u+ (merge-refs x y) 'neg #t)) (drop span (+ i 2))) (+ i 1)))
+           ;; οὐχὶ πολυημερεύσετε "you will not spend long days": the emphatic οὐ
+           ;; before its verb is "not" (sense not), not the answer "No"
+           ((and (lemma-in? x "οὐχί") (finite? y) (not (u x 'sense)) (string-null? (u x 'post)))
+            (loop (append (take span i) (list (u+ (merge-refs (set-sense x 'not) y) 'neg #t)) (drop span (+ i 2))) (+ i 1)))
            ;; μή με ἀναγάγῃς "do not lead me up"; οὐ κακῶς ἐρεῖς "you will not say
            ;; badly": the negation joins the verb, the pronoun or adverb after it
            ((and (lemma-in? x "οὐ" "μή") y z (finite? z) (string-null? (u y 'post))
@@ -2122,6 +2487,14 @@ participle in the nominative (καθημένου αὐτοῦ \"he being seated\
                    (span (list-set-copy span (- end 1) (u+ (list-ref span (- end 1)) 'poss-s #t)))
                    (to (if (and (> i 0) (lemma-in? (list-ref span (- i 1)) "μή")) (- i 1) i)))
               (loop (move-range span (+ i 1) end to) (+ i 1 (- end i 1)))))
+           ;; ἐπικληθῆναι τὸ ὄνομα αὐτοῦ ἐκεῖ: "his name to be called upon there"
+           ;; (past an adverb or the infinitive's object pronoun)
+           ((and (u x 'acc-inf) (not (u x 'gerund))
+                 (let ((k (index-where (drop span (+ i 1)) (lambda (y) (u y 'inf-np)))))
+                   (and k (<= k 1) (+ i 1 k))))
+            => (lambda (s)
+                 (let ((end (block-end span s 'inf-np)))
+                   (loop (move-range span s end i) (+ i 1 (- end s))))))
            ((and (u x 'gabs) (< (+ i 1) (length span)) (u (list-ref span (+ i 1)) 'gabs-subj))
             (let* ((end (block-end span (+ i 1) 'gabs-subj))
                    (to (if (and (> i 0) (lemma-in? (list-ref span (- i 1)) "ἔτι")) (- i 1) i))
@@ -2286,6 +2659,9 @@ indeclinable name followed by a person noun in another case (ἐκάλεσεν �
                      (or (not (eqv? want #\G)) (is? x "N")))
                 (loop (+ k 1) 'post coord head starts arth))
                ((and (memq (u x 'role) '(possessive post-demonstrative)) (not (u x 'moved))) (loop (+ k 1) 'post coord head starts arth))
+               ;; οἱ Λευεῖται αὐτοί: the intensive goes with its noun
+               ((and (u x 'intensive-person) (not (u x 'intensive-subject)) (eqv? (case-of x) want) (is? p "N"))
+                (loop (+ k 1) 'post coord head starts arth))
                ((eq? (u x 'role) 'attributive) (loop (+ k 1) 'attr coord head starts arth))
                ;; σὰρξ κινουμένη ἐπὶ τῆς γῆς: an anarthrous participle agreeing
                ;; with an anarthrous common noun, with its complements
@@ -2370,7 +2746,7 @@ indeclinable name followed by a person noun in another case (ἐκάλεσεν �
     ((#\2) "you")
     (else (if (eqv? number #\P) "they" #f))))
 
-(define (neg-ref? r) (and (pair? r) (member (third r) '("οὐ" "μή")) #t))
+(define (neg-ref? r) (and (pair? r) (= (length r) 3) (member (third r) '("οὐ" "μή" "οὐχί")) #t))
 
 (define (insert-let span vi at x)
   "A third person imperative at VI with its subject before it: \"let\" (owning
@@ -2517,7 +2893,8 @@ English-style: ποῦ εἶ \"where are you\", ἵνα τί συνέπεσεν 
                       (and (u x 'subj-moved) (every (lambda (y) (and (eqv? (u y 'cl) (u x 'cl)) (not (apply lemma-in? y %clause-openers)))) between)
                            (not (any finite? between))))
                   ;; The auxiliary goes before the subject, the rest after it.
-                  (let ((marker `((let-marker . #t) (question-aux . #t) (refs . ,(u x 'refs)) (idx . ,(u x 'idx))
+                  ;; (a negation stays with the rest: "Did" | "your fathers" | "not make")
+                  (let ((marker `((let-marker . #t) (question-aux . #t) (refs . ,(remove neg-ref? (u x 'refs))) (idx . ,(u x 'idx))
                                   (helper . "") (post . "") (cap . #f) (greek . ,(u x 'greek)) (verb . ,(u+ x 'question #t)))))
                     (append (take span (+ q 1)) (list marker) between
                             (list (u+ x 'question #t 'let-rest #t 'question-rest #t))
@@ -2592,7 +2969,11 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                             ;; an optative of wish in a main clause: "may God give",
                             ;; "may it not come to be" (the subject after "may")
                             'wish (and (eqv? (mood x) #\O) (not (u x 'would))
-                                       (not (any (lambda (y) (apply lemma-in? y (delete "μή" %subordinators))) (take span i))))))
+                                       (not (any (lambda (y) (apply lemma-in? y (delete "μή" %subordinators))) (take span i)))
+                                       ;; (τίς δῴη "who may give", not "may who give"; nor
+                                       ;; past ὡσεί: ὡσεὶ ἄραι "as it were may lift")
+                                       (not (any (lambda (y) (or (and (lemma-in? y "τίς") (is? y "I")) (lemma-in? y "ὡσεί" "ὡς" "ὥσπερ")))
+                                                 (take span i))))))
                      (wish (u x 'wish)))
                 (define (dative-possessor?)
                   ;; καὶ τῷ Σὴθ ἐγένετο υἱός: a bare dative (it has "to") makes
@@ -2665,6 +3046,8 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                     (loop (list-set-copy span vi (u+ x 'subj (if (or explicit-before (any own? after) imper (u x 'prohibit)) #f (personal-subject person number #f))
                                                      'hortatory (and (eqv? (mood x) #\S) (eqv? person #\1) (eqv? number #\P)
                                                                      (not (u x 'yn-question))
+                                                                     ;; (οὐ μὴ ἀποστραφῶμεν "we will not turn back at all")
+                                                                     (not (u x 'at-all)) (not (u x 'nor))
                                                                      (not (any (lambda (y) (apply lemma-in? y %subordinators)) (take span i))))
                                                      'may (and (memv (mood x) '(#\S)) (any (lambda (y) (lemma-in? y "ἵνα" "ὅπως")) (take span i)))))
                           (+ vi 1))))
@@ -2689,6 +3072,34 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                          (x (if (u first-word 'speech) (u+ x 'speech #t 'cap #t) x))
                          (span (if (u first-word 'speech) (list-set-copy span run-start (u+ first-word 'speech #f 'cap #f)) span)))
                     (loop (move (list-set-copy span i x) i run-start) (+ i 1))))
+                 ;; θυσία ἐστίν "he/she/it is sacrifice", ἀσχημοσύνη πατρός σού
+                 ;; ἐστιν "he/she/it is your father's shame", κάρπωμά ἐστιν θυσίας:
+                 ;; an anarthrous common noun (with its genitives) opening its
+                 ;; clause right before a present or future εἰμί, with nothing after
+                 ;; but datives and genitives, is the predicate; the subject is the
+                 ;; ending's ("he/she/it", "they"). (καὶ πῦρ ἦν ἐπ’ αὐτῆς, with a
+                 ;; preposition after, stays existential.)
+                 ((and (lemma-in? x "εἰμί") (not (u x 'neg)) (not imper) (eqv? (or person #\3) #\3)
+                       (memv (tag-field (tp x) 'tense) '(#\P #\F)) (< clause-start i)
+                       (let ((y (at clause-start)))
+                         (and (is? y "N") (not (u y 'phrase)) (not (name-like? env y)) (not (person-noun? env y))
+                              (or (eqv? (case-of y) #\N) (and (eqv? (gen-of y) #\N) (eqv? (case-of y) #\A)))))
+                       (every (lambda (k) (let ((y (at k)))
+                                            (or (and (eqv? (case-of y) #\G) (or (nominal? y) (u y 'phrase)))
+                                                (eq? (u y 'role) 'possessive) (apply lemma-in? y %postpositive))))
+                              (iota (- i clause-start 1) (+ clause-start 1)))
+                       (not (any (lambda (y) (nom? y #t)) after))
+                       ;; (a future only with nothing after: ἐπισκοπὴ ἔσται αὐτοῖς,
+                       ;; "visitation will be to them", says they will have it)
+                       (every (lambda (y) (or (and (memv (case-of y) '(#\D #\G)) (or (nominal? y) (u y 'phrase))
+                                                   (eqv? (tag-field (tp x) 'tense) #\P))
+                                              (apply lemma-in? y %postpositive)))
+                              after))
+                  (let* ((y (at clause-start))
+                         (span (list-set-copy span i (u+ x 'subj (if (eqv? number #\P) "they" "he/she/it")
+                                                          'cap (or (u y 'cap) (u x 'cap)) 'speech (or (u y 'speech) (u x 'speech)))))
+                         (span (list-set-copy span clause-start (u+ y 'cap #f 'speech #f))))
+                    (loop (move span i clause-start) (+ i 1))))
                  ((pair? before-noms)
                   ;; Subject already before the verb; a third person imperative's
                   ;; "let" goes before the nominative run touching the verb.
@@ -2717,13 +3128,20 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                                             (let ((noun (np-noun span k)))
                                               (and noun (in-cl? noun) (is? noun "N") (not (caseless-name? noun))
                                                    (or (eqv? (case-of noun) #\D)
-                                                       (and (eqv? (case-of noun) #\A) (memv (gen-of noun) '(#\M #\F)))))))
-                                       (let obj ((m k) (c #f))
+                                                       (and (eqv? (case-of noun) #\A) (memv (gen-of noun) '(#\M #\F)))
+                                                       ;; πλυνεῖ τὰ ἱμάτια αὐτοῦ ὁ ἱερεύς: an articular
+                                                       ;; neuter, when a masculine or feminine
+                                                       ;; nominative follows (checked below)
+                                                       (and (eqv? (case-of noun) #\A) (eqv? (gen-of noun) #\N)
+                                                            ;; (its article, or its possessive moved before it)
+                                                            (or (is? y "T") (eq? (u y 'role) 'possessive))
+                                                            (eqv? (tag-field (tp x) 'voice) #\A))))))
+                                       (let obj ((m k) (c #f) (neut (let ((noun (np-noun span k))) (and noun (eqv? (gen-of noun) #\N)))))
                                          (let ((z (at m)))
                                            (if (and (in-cl? z) (or (is? z "T" "N" "A") (eq? (u z 'role) 'possessive))
                                                     (not (eqv? (case-of z) #\N)) (not (caseless-name? z))
                                                     (if c (or (eqv? (case-of z) c) (eqv? (case-of z) #\G)) #t))
-                                               (obj (+ m 1) (or c (and (not (eq? (u z 'role) 'possessive)) (case-of z))))
+                                               (obj (+ m 1) (or c (and (not (eq? (u z 'role) 'possessive)) (case-of z))) neut)
                                                ;; only if a nominative comes next
                                                ;; (or a neuter after a passive: ἀπηγγέλη τῇ
                                                ;; Ῥεβέκκᾳ τὰ ῥήματα); a name right after an
@@ -2732,8 +3150,12 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                                                (if (and (in-cl? z)
                                                         (not (and (caseless-name? z)
                                                                   (any (lambda (q) (eq? (u (at q) 'role) 'possessive)) (iota (- m k) k))))
-                                                        (or (nom? z #t (at (- m 1)))
-                                                                       (and (eqv? (tag-field (tp x) 'voice) #\P) (nom? z #f (at (- m 1))))))
+                                                        (or (and (nom? z #t (at (- m 1)))
+                                                                 ;; (after a neuter object only a nominative
+                                                                 ;; of another gender is surely the subject)
+                                                                 (not (and neut (or (eqv? (gen-of z) #\N)
+                                                                                    (let ((h (np-noun span m))) (and h (eqv? (gen-of h) #\N)))))))
+                                                            (and (not neut) (eqv? (tag-field (tp x) 'voice) #\P) (nom? z #f (at (- m 1))))))
                                                    (skip m left pp adv 0)
                                                    k)))))
                                       ((and (> left 0) (is? y "P" "F") (not (eqv? (case-of y) #\N)) (not (eq? (u y 'role) 'possessive)))
@@ -2849,6 +3271,19 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                                                                   (not (is? (phrase-before span k) "PREP")))))
                                                (iota (max 0 (- clause-end end)) end)))))
                          (ok (and (pair? np) (not unsure)
+                                  ;; ἀνήνεγκεν αὐτὰ ἀφαίρεμα, ἐψώμισέν σε τὸ μάννα: a neuter
+                                  ;; right after an object pronoun is a second object or
+                                  ;; a predicate ("brought them up [as] removed
+                                  ;; portion"), not the subject, when it has no article or
+                                  ;; the verb takes a person object (its sense says
+                                  ;; (object person): feed, clothe, teach)
+                                  ;; (a bare noun only, not πᾶν τὸ πλῆθος; not a
+                                  ;; preposition's pronoun: ἐπέλθῃ ἐπ’ αὐτὸ ὕδωρ)
+                                  (not (and (eqv? (gen-of head) #\N) (> j 1)
+                                            (let ((p (at (- j 1))))
+                                              (and (is? p "P") (memv (case-of p) '(#\A)) (not (eq? (u p 'role) 'possessive))
+                                                   (not (is? (at (- j 2)) "PREP"))))
+                                            (or (and (eq? (at j) head) (is? head "N")) (field (unit-sense env x) 'object))))
                                   ;; (ἐγώ is no third person verb's subject: ταῦτά ἐστιν
                                   ;; ἐγὼ ἐν γαστρὶ ἔχω)
                                   (not (and (is? head "P") (memv (tag-field (tp head) 'person) '(#\1 #\2))))
@@ -2872,7 +3307,9 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                                       (and (eqv? number #\P) (eqv? (num-of head) #\S)
                                            (or (apply lemma-in? head %collectives)
                                                (lemma-in? (at j) "πᾶς" "ἅπας"))
-                                           (not (lemma-in? (at (first np)) "καί")))
+                                           ;; (a καί before a verb opens the next clause:
+                                           ;; ἀποστελοῦσιν ἡ γερουσία ... καὶ λήμψονται)
+                                           (not (and (lemma-in? (at (first np)) "καί") (not (finite? (at (+ (first np) 1)))))))
                                       (and (eqv? (gen-of head) #\N) (eqv? number #\S)))))
                          (pronoun-object? (any (lambda (y) (and (is? y "P") (eqv? (case-of y) #\A) (not (memq (u y 'role) '(inf-subject possessive)))
                                                                 (not (eqv? (tag-field (tp y) 'person) #\1)) (not (eqv? (tag-field (tp y) 'person) #\2))))
@@ -2897,21 +3334,6 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                                              (any (lambda (y) (and (nom? y #f) (not (is? y "P")))) before)))
                          (subj (and (not ok) (personal-subject person number #f))))
                     (cond
-                     ;; κάρπωμά ἐστιν "he/she/it is fruit offering": an anarthrous
-                     ;; neuter noun opening its clause right before εἰμί, with no
-                     ;; subject after, is the predicate
-                     ((and neuter-before (not (u x 'neg)) (not (string? (u x 'subject))) (= clause-start (- i 1))
-                           (let ((y (at (- i 1))))
-                             (and (is? y "N") (not (u y 'phrase)) (eqv? (gen-of y) #\N) (memv (case-of y) '(#\N #\A))
-                                  (not (name-like? env y)) (not (u y 'speech))))
-                           (not (any (lambda (y) (nom? y #t)) after))
-                           ;; (only with nothing after it but a dative: καὶ πῦρ ἦν ἐπ’
-                           ;; αὐτῆς "and fire was upon it" is existential)
-                           (every (lambda (y) (or (eqv? (case-of y) #\D) (apply lemma-in? y %postpositive))) after))
-                      (let* ((y (at (- i 1)))
-                             (span (list-set-copy span i (u+ x 'subj "he/she/it" 'cap (u y 'cap) 'speech (u y 'speech))))
-                             (span (list-set-copy span (- i 1) (u+ y 'cap #f 'speech #f))))
-                        (loop (move span i (- i 1)) (+ i 1))))
                      ((and run-start (< run-start i))
                       (let ((x (plural-agreement x (map at (iota (- i run-start) run-start)))))
                         (if (or imper wish)
@@ -2945,7 +3367,28 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                              (span (if pred?
                                        (let ((rest (append (take span (- i 1)) (drop span i))))
                                          (append (take rest vi) (list adj) (drop rest vi)))
-                                       span)))
+                                       span))
+                             ;; ὅταν ὑμᾶς καταλάβῃ τὰ κακά "whenever the bad overtake
+                             ;; you": object pronouns right before the verb go after it
+                             ;; once its subject has moved in between
+                             ;; (only the verb's own: not after a preposition, an
+                             ;; infinitive or a participle, ἐπ’ ἐμέ, καλέσαι σε)
+                             (p0 (and (not pred?) (not imper) (not wish)
+                                      (let* ((k (let back ((k i))
+                                                  (let ((y (and (> k clause-start) (at (- k 1)))))
+                                                    (if (and y (is? y "P") (memv (case-of y) '(#\A #\D)) (not (eq? (u y 'role) 'possessive))
+                                                             (not (u y 'speech)) (string-null? (u y 'post)))
+                                                        (back (- k 1))
+                                                        k))))
+                                             (w (and (> k 0) (at (- k 1)))))
+                                        (and (not (and w (or (is? w "PREP") (infinitive? w) (participle? w)))) k))))
+                             (span (if (and p0 (< p0 i))
+                                       (let ((pron (take (drop span p0) (- i p0)))
+                                             (rest (append (take span p0) (drop span i))))
+                                         (let ((v2 (- vi (- i p0))))
+                                           (append (take rest (+ v2 1)) pron (drop rest (+ v2 1)))))
+                                       span))
+                             (vi (if (and p0 (< p0 i)) (- vi (- i p0)) vi)))
                         (if (or imper wish)
                             (loop (insert-let span vi i x) (+ vi 2))
                             (loop span (+ vi 1)))))
@@ -2967,6 +3410,8 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                                                                        "it")
                                                                   ;; καὶ συνέλαβεν: joined to the verb before, no pronoun
                                                                   (and (u x 'kai-joined) (not imper) "")
+                                                                  ;; its subject stated before a relative clause
+                                                                  (and (u x 'subject-before) (not imper) "")
                                                                   subj
                                                                   (gender-cue)
                                                                   "he/she/it")))
@@ -3074,6 +3519,17 @@ for a third person imperative whose subject stands between, else #f."
             ((#\R) (w (and neg "not") "to have" (if passive "been" #f) pp))
             (else (if passive (w (and neg "not") "to be" pp) (w (and neg "not") "to" head))))))
     (define (base-form) (if passive (w "be" pp) (w head)))
+    (cond
+     ;; οὐδὲ μή / οὐ μή with a future indicative too: "nor at all will ...",
+     ;; "will not ... at all"
+     ((and (u x 'nor) (memv m '(#\I #\S #\O)))
+      (cons #f (if passive (w "nor at all will" (u x 'subj) "be" pp) (w "nor at all will" (u x 'subj) head))))
+     ;; οὐκέτι μή: "will no longer redeem at all"
+     ((u x 'no-longer)
+      (cons #f (string-append (if passive (w "will no longer be" pp) (w "will no longer" head)) " at all")))
+     ((and (u x 'at-all) (eqv? m #\I))
+      (cons #f (string-append (if passive (w "will not be" pp) (w "will not" head)) " at all")))
+     (else
     (case m
       ((#\P) (cons #f (participial)))
       ((#\N) (cons #f (infinitival)))
@@ -3120,7 +3576,7 @@ for a third person imperative whose subject stands between, else #f."
                ((#\L) (if passive (neg-aux "had" "been" pp) (neg-aux "had" pp)))
                (else (cond (be? (neg-aux (be-form 'past person number)))
                            (passive (neg-aux (be-form 'past person number) pp))
-                           (else (simple past "did"))))))))))
+                           (else (simple past "did"))))))))))))
 
 (define (pronoun-english x)
   (let* ((t (tp x)) (person (tag-field t 'person)) (c (tag-field t 'case))
@@ -3151,6 +3607,10 @@ for a third person imperative whose subject stands between, else #f."
            ;; αὐτοῦ, αὐτῷ stay open, "his/its", "him/it" (resolve-pronouns).
            (cond
             ((and (not (eqv? c #\N)) (eq? (u x 'ante) 'thing)) (if poss "its" "it"))
+            ;; a person's slot with a thing nearest, or a feminine with no noun:
+            ;; the open form (resolve-pronouns)
+            ((and (not (eqv? c #\N)) (eq? (u x 'ante) 'open) (not (eqv? g #\N)))
+             (cond ((eqv? g #\F) (if poss "her/its" "her/it")) (poss "his/its") (else "him/it")))
             ((and (mn-ambiguous? x) (eq? (u x 'ante) 'person)) (if poss "his" "him"))
             ((mn-ambiguous? x) (if poss "his/its" "him/it"))
             ((eqv? g #\F) (cond (poss "her") ((eqv? c #\N) "she") (else "her")))
@@ -3168,6 +3628,8 @@ for a third person imperative whose subject stands between, else #f."
       ((#\2) (if (eqv? n #\P) "yourselves" "yourself"))
       (else (cond ((eqv? n #\P) "themselves")
                   ((eq? (u x 'ante) 'thing) "itself")
+                  ((and (eq? (u x 'ante) 'open) (eqv? g #\F)) "herself/itself")
+                  ((and (eq? (u x 'ante) 'open) (not (eqv? g #\N))) "himself/itself")
                   ((and (mn-ambiguous? x) (eq? (u x 'ante) 'person)) "himself")
                   ((mn-ambiguous? x) "himself/itself")
                   ((eqv? g #\F) "herself")
@@ -3222,7 +3684,10 @@ third person imperative (let . rest)."
         ((#\C) (cond ((field1 sense 'comparative) => identity)
                      ((string-suffix? "er" (gloss1 sense)) (gloss1 sense))
                      (else (string-append "more " (gloss1 sense)))))
-        (else (gloss1 sense))))
+        ;; οἱ ὑπεναντίοι "the adversaries", πάροικοι: a plural adjective whose
+        ;; sense lists a plural form of its gloss (an adjective used as a noun)
+        (else (let* ((g (gloss1 sense)) (pl (and (eqv? (num-of x) #\P) (not (string-null? g)) (english-plural g))))
+                (if (and pl (member pl (gloss-list sense)) (not (string=? pl g))) pl g)))))
      (else (gloss1 sense)))))
 
 (define (punct-english p)
@@ -3309,7 +3774,8 @@ lemma) or (cont n)."
                  ;; override is the whole English, helper included
                  ((u x 'english)
                   (let* ((h (if (and (is? x "P" "F")
-                                     (member (u x 'english) '("him/it" "his/its" "himself/itself" "him" "her" "it" "them" "his" "its" "he/it")))
+                                     (member (u x 'english) '("him/it" "his/its" "himself/itself" "him" "her" "it" "them" "his" "its" "he/it"
+                                                              "her/it" "her/its" "herself/itself" "herself" "himself" "itself")))
                                 (u x 'helper) ""))
                          (t (u x 'english))
                          (b (and (not (string-null? (u x 'helper))) (u x 'before)))
@@ -3324,7 +3790,7 @@ lemma) or (cont n)."
                      (if (u x 'let-rest)
                          ;; (a wish's "may" went before its subject: "may my soul not come")
                          (list (mk (if (or (u x 'question-rest) (and (u x 'wish) (string-prefix? "may " rest))) (cdr (split-first rest)) rest)
-                                   (append (if (u x 'wish) (filter neg-ref? (u x 'refs)) '()) (list (list 'cont (u x 'n))))))
+                                   (append (if (or (u x 'wish) (u x 'question-rest)) (filter neg-ref? (u x 'refs)) '()) (list (list 'cont (u x 'n))))))
                          (next)))
                     ((_ . rest) (=> next)
                      ;; a wish with a pronoun subject: "May it not come to be"
@@ -3384,7 +3850,11 @@ lemma) or (cont n)."
          (n (length merged)))
     (map (lambda (p k)
            (let* ((text (u p 'text))
-                  (text (if (or (and (= k 0) span-cap?) (u p 'speech)) (capitalize-text text) text))
+                  ;; a human lord (sense master) opening a sentence or speech stays
+                  ;; "lord": a capital would make him "Lord" (Num 11:28 Κύριε Μωυσῆ)
+                  (master-first? (and (string-prefix? "lord" text)
+                                      (any (lambda (r) (and (pair? r) (eq? (second r) 'master) (equal? (third r) "κύριος"))) (u p 'refs))))
+                  (text (if (and (or (and (= k 0) span-cap?) (u p 'speech)) (not master-first?)) (capitalize-text text) text))
                   (text (if (and (< (+ k 1) n) (u (list-ref merged (+ k 1)) 'speech)) (string-append text ",") text))
                   (text (if (= k (- n 1)) (string-append text punct) text)))
              (cons text (u p 'refs))))
@@ -3453,15 +3923,17 @@ what one swears by (ὄμοσόν μοι τὸν θεόν \"swear to me by the G
                   (vector-set! v k (u+ (at k) 'helper "by"))))))))))
 
 (define (verse-units env ref words)
-  (mark-clauses
+  (mark-subject-before (mark-clauses
    (mark-mh env
-            (assign-verse-context env (mark-gerunds env (mark-oaths env (assign-helpers env (mark-genitive-absolutes env (assign-roles env (collapse-phrases env (base-units env ref words)))))))))))
+            (assign-verse-context env (mark-infinitive-subjects env (mark-gerunds env (mark-oaths env (assign-helpers env (mark-genitive-absolutes env (assign-roles env (collapse-phrases env (base-units env ref words)))))))))))))
 
 (define* (analyze-verse env ref words #:optional (prev-words '()))
   "The verse's units with readings, roles, helpers and context, in Greek
 order; PREV-WORDS the verse before, for pronoun antecedents."
+  ;; (the verse before with its own pronouns resolved, so a chain carries:
+  ;; ... αὐτῆς; next verse ἐπηρώτησεν αὐτήν)
   (resolve-pronouns env (verse-units env ref words)
-                    (if (null? prev-words) '() (verse-units env "" prev-words))))
+                    (if (null? prev-words) '() (resolve-pronouns env (verse-units env "" prev-words) '()))))
 
 (define (sentence-end? post)
   "Greek full stop or question mark (;) ends a sentence."
@@ -3503,10 +3975,11 @@ order; PREV-WORDS the verse before, for pronoun antecedents."
 ;;; Checks on the data behind a verse
 ;;; ---------------------------------------------------------------------------
 
-(define (verse-warnings env ref words)
+(define* (verse-warnings env ref words #:optional (prev-words '()))
   "Warnings (kind ref#n greek detail) that do not fail the check: a reading
 borrowed from the New Testament where it was ambiguous in lemma or part of
-speech, and a verse more than half of whose words are overridden."
+speech, and a verse more than half of whose words are overridden. PREV-WORDS:
+the verse before, as the generator passes it."
   (let* ((override? (lambda (w) (hash-ref (env-overrides env) (format #f "~a#~a" ref (word-n w)))))
          (borrowed
           (filter-map
@@ -3524,7 +3997,7 @@ speech, and a verse more than half of whose words are overridden."
          ;; καὶ ὕπνωσεν after ἐπέβαλεν ὁ θεὸς ἔκστασιν ἐπὶ τὸν Ἀδάμ: a verb with
          ;; no pronoun after a clause that names another person in a
          ;; non-nominative case may read as continuing the wrong subject.
-         (units (analyze-verse env ref words))
+         (units (analyze-verse env ref words prev-words))
          (kai-after-person
           (let loop ((us units) (since-verb '()) (seen-verb? #f) (acc '()))
             (match us
@@ -3549,6 +4022,43 @@ speech, and a verse more than half of whose words are overridden."
                                    "subject not certain: Greek order kept; check the verse states the right actor, else add an override")))
                       (append-map (lambda (span) (order-span env span)) (split-spans units)))))
     (append borrowed kai-after-person unsure
+            ;; a form row that carries a sense, overridden here with another: the
+            ;; row may be wrong for other verses too (προσάξετε come-near)
+            (filter-map (lambda (w)
+                          (let* ((o (hash-ref (env-overrides env) (format #f "~a#~a" ref (word-n w))))
+                                 (os (and o (assq 'sense o) (cadr (assq 'sense o))))
+                                 (rows (hash-ref (env-forms env) (form-key (word-text* w))))
+                                 (rs (and rows (pair? rows) (third (car rows)))))
+                            (and os rs (not (eq? os rs)) (not (assq 'tag o)) (not (assq 'lemma o))
+                                 (list 'form-sense-overridden (format #f "~a#~a" ref (word-n w)) (word-text* w)
+                                       (format #f "the form row gives sense ~a, this verse overrides ~a: check the row is right for its other verses" rs os)))))
+                        words)
+            ;; καὶ οὐκ ἀποθανεῖται after ἡ ἀτμίς ... καλύψει: a verb with no
+            ;; pronoun after a clause whose subject is a thing (assign-verse-context)
+            (filter-map (lambda (x)
+                          (and (u x 'kai-after-thing) (not (u x 'subject))
+                               (list 'kai-joined-after-thing (format #f "~a#~a" ref (u x 'n)) (u x 'greek)
+                                     "no pronoun after a clause whose subject is a thing: if a person acts here, override (subject \"he/she/it\")")))
+                        units)
+            ;; Εἰ ὄψεται ... ἣν ὤμοσα: εἰ + future indicative in an oath (a verb of
+            ;; swearing or Ζῶ ἐγώ in the verse or the verse before) is the Hebrew
+            ;; oath "surely not", rendered "If ..." as the Greek has it: read it
+            (let ((oath? (any (lambda (y) (or (apply lemma-in? y %swearing) (lemma-in? y "ζάω")
+                                              (and (u y 'phrase) (equal? (u y 'fixed) "surely"))))
+                              (append units (if (null? prev-words) '() (verse-units env "" prev-words))))))
+              (filter-map (lambda (x rest)
+                            (let ((y (find finite? (take-while (lambda (z) (string-null? (u z 'post))) (append rest '())))))
+                              (and oath? (lemma-in? x "εἰ") (eq? (u x 'sense) #f) y (eqv? (mood y) #\I)
+                                   (eqv? (tag-field (tp y) 'tense) #\F)
+                                   (list 'oath-if (format #f "~a#~a" ref (u x 'n)) (u x 'greek)
+                                         "εἰ + future in an oath means \"surely not\"; rendered \"If\" as the Greek has it: check the verse does not read as a plain condition"))))
+                          units (pair-fold-right (lambda (p acc) (cons (cdr p) acc)) '() units)))
+            ;; a person's slot with a thing nearest: the open form (resolve-pronouns)
+            (filter-map (lambda (x)
+                          (and (u x 'pronoun-open) (not (u x 'english))
+                               (list 'pronoun-open (format #f "~a#~a" ref (u x 'n)) (u x 'greek)
+                                     "a person's slot (dative, with, concerning, clothe) with a thing nearest: rendered open (him/it); fine unless the verse names who")))
+                        units)
             ;; ἔλαβον with no cue for "I" or "they" (person-1s-3p!)
             (filter-map (lambda (x)
                           (and (u x 'person-unsure)

@@ -905,7 +905,7 @@
   (literal
     ("and" 1)
     ("the name" 2 3)
-    ("of his/its" 6)
+    ("of his" 6)
     ("woman" (4 absorbed) 5)
     ("[was]")
     ("Jochebed," (7 name "Ἰωχάβεδ"))

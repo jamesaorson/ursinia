@@ -140,7 +140,7 @@
     ("But" 2)
     ("God" (4 unrendered) 5)
     ("said" 1)
-    ("to him/it" 3)
+    ("to him" 3)
     ("during" (6 during))
     ("sleep," (7 sleep "ὕπνος"))
     ("And I" 8)
@@ -193,7 +193,7 @@
     ("will die" 23)
     ("and" 25)
     ("all" 26)
-    ("your" (27 absorbed) 28)
+    ("yours" (27 absorbed) 28)
     ("[things].")))
 
 (verse 8
@@ -206,7 +206,7 @@
     ("and" 6)
     ("called" 7)
     ("all" 8)
-    ("his/its" 11)
+    ("his" 11)
     ("servants," (9 absorbed) 10)
     ("and" 12)
     ("spoke" 13)

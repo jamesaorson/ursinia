@@ -255,11 +255,10 @@
     ("work," 21)
     ("that" 25)
     ("soul" (23 absorbed) 24)
-    ("will be destroyed utterly" 22)
-    ("out of" 26)
-    ("midst" (27 midst))
+    ("out of [the] midst" 26 (27 midst))
     ("of his/its" 30)
-    ("people." (28 absorbed) 29)))
+    ("people" (28 absorbed) 29)
+    ("will be destroyed utterly." 22)))
 
 (verse 15
   (status draft)

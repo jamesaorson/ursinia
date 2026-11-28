@@ -3,6 +3,12 @@
 ;; concordance sense of each word; TAG (optional) is the grammar of the whole,
 ;; else the last word's.
 
+(phrase (lemmas "ἀντί" "ὅς") (senses because anth-phrase) (english "because") (tag "CONJ")
+  (why "ἀνθ’ ὧν, \"in return for which [things]\", the Septuagint's \"because\" (Genesis 22:18; Leviticus 26:43; Deuteronomy 8:20): word for word \"in place of which\", which does not read. Fourth fix round, ursinia-vff.59 #15."))
+
+(phrase (lemmas "ἐκ" "μέσος") (senses out-of midst) (english "out of [the] midst")
+  (why "ἐκ μέσου, \"out of [the] midst\", as ἐν μέσῳ \"in [the] midst\"; the following genitive takes \"of\" (Genesis 19:29; Numbers 16:33; Deuteronomy 5:4). Word for word the rules gave \"out of between of\". Fourth fix round, ursinia-vff.57 #11."))
+
 (phrase (lemmas "ἀνά" "μέσος") (senses meson between) (english "between") (tag "PREP")
   (why "ἀνὰ μέσον is the Septuagint's \"between\"; the concordance gives the English to μέσος (sense between) and leaves ἀνά unrendered."))
 

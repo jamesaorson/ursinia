@@ -546,7 +546,7 @@
     ("will not go forth" 32 (33 go-forth "ἐξέρχομαι"))
     ("each" 34)
     ("the door" 35 36)
-    ("of his/its" 39)
+    ("of his" 39)
     ("house" (37 absorbed) 38)
     ("until" 40)
     ("morning." 41)))
@@ -606,7 +606,7 @@
     ("if" (1 if))
     ("you go in" 3)
     ("into" 4)
-    ("the earth" 5 6)
+    ("the land" 5 (6 land))
     ("which" 7)
     ("ever" 8)
     ("[the]")
@@ -979,8 +979,8 @@
 (verse 42
   (status draft)
   (literal
-    ("Vigil" (1 vigil "προφυλακή"))
-    ("is" 2)
+    ("He/she/it is" 2)
+    ("vigil" (1 vigil "προφυλακή"))
     ("to the Lord" 3 4)
     ("so as" 5)
     ("to bring" 6)
@@ -1040,7 +1040,7 @@
     ("at that time" 9)
     ("he/she/it will eat" 10)
     ("from" 11)
-    ("him/it;" 12)))
+    ("him;" 12)))
 
 (verse 45
   (status draft)
@@ -1050,7 +1050,7 @@
     ("hireling" 3)
     ("will not eat" 4 (5 eat "ἐσθίω"))
     ("from" 6)
-    ("him/it." 7)))
+    ("him." 7)))
 
 (verse 46
   (status draft)
@@ -1113,7 +1113,7 @@
     ("uncircumcised" (30 uncircumcised "ἀπερίτμητος"))
     ("will not eat" 31 (32 eat "ἐσθίω"))
     ("from" 33)
-    ("him/it." 34)))
+    ("him." 34)))
 
 (verse 49
   (status draft)

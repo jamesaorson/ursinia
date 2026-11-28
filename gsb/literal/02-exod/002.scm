@@ -72,7 +72,7 @@
   (status draft)
   (literal
     ("And" 1)
-    ("his/its" 5)
+    ("his" 5)
     ("sister" (3 absorbed) 4)
     ("was spying out" (2 spy-out "κατασκοπεύω"))
     ("from afar" 6)
@@ -80,7 +80,7 @@
     ("what" 8)
     ("[is]")
     ("the [thing] about to turn out" 9 (10 turn-out "ἀποβαίνω"))
-    ("to him/it." 11)))
+    ("to him." 11)))
 
 (verse 5
   (status draft)
@@ -106,7 +106,7 @@
     ("having sent" (25 send "ἀποστέλλω"))
     ("the maid" 26 (27 maid "ἅβρα"))
     ("she took" (28 take-up))
-    ("her/it" 29)
+    ("her" 29)
     ("up." (cont 28))))
 
 (verse 6
@@ -136,7 +136,7 @@
   (status draft)
   (literal
     ("And" 1)
-    ("his/its" 5)
+    ("his" 5)
     ("sister" (3 absorbed) 4)
     ("said" 2)
     ("to the daughter" 6 7)
@@ -457,7 +457,7 @@
   (literal
     ("But" 2)
     ("he said" (1 pronoun) 3)
-    ("to his/its" 6)
+    ("to his" 6)
     ("daughters," (4 absorbed) (5 daughter "θυγάτηρ"))
     ("And" 7)
     ("where" 8)

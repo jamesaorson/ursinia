@@ -33,7 +33,7 @@
     ("out" (cont 22))
     ("out of" 24)
     ("his/its" 27)
-    ("earth." (25 absorbed) 26)))
+    ("land." (25 absorbed) (26 land))))
 
 (verse 2
   (status draft)
@@ -86,9 +86,9 @@
     ("so as" 8)
     ("to give" 9)
     ("to them" 10)
-    ("the earth" 11 12)
+    ("the land" 11 (12 land))
     ("of the Canaanites," 13 (14 name "Χαναναῖος"))
-    ("the earth" 15 16)
+    ("the land" 15 (16 land))
     ("which" 17)
     ("they have sojourned," (18 sojourn "παροικέω"))
     ("in" 19)
@@ -184,7 +184,7 @@
     ("you" 3)
     ("out" (cont 2))
     ("into" 4)
-    ("the earth" 5 6)
+    ("the land" 5 (6 land))
     ("into" 7)
     ("which" 8)
     ("I stretched out" (9 stretch-out "ἐκτείνω"))
@@ -252,7 +252,7 @@
     ("of Israel" 10)
     ("out of" 11)
     ("his" 14)
-    ("earth." (12 absorbed) 13)))
+    ("land." (12 absorbed) (13 land))))
 
 (verse 12
   (status draft)

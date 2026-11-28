@@ -47,7 +47,7 @@
     ("be" 6)
     ("to you" 7)
     ("beside" 8)
-    ("him/it," 9)
+    ("him," 9)
     ("of your" 12)
     ("brother" (10 absorbed) 11)
     ("remission" 13)
@@ -85,7 +85,7 @@
 (verse 5
   (status draft)
   (literal
-    ("But" 2)
+    ("but" 2)
     ("if" (1 if))
     ("by hearing" 3)
     ("you hearken" (4 hearken "εἰσακούω"))
@@ -166,11 +166,11 @@
 (verse 8
   (status draft)
   (literal
-    ("Opening" 1)
+    ("opening" 1)
     ("you will open" (2 open "ἀνοίγω"))
     ("your" 5)
     ("hands" (3 absorbed) 4)
-    ("to him/it," 6)
+    ("to him," 6)
     ("loan" (7 loan "δάνειον"))
     ("you will loan" (8 loan "δανείζω"))
     ("to him/it" 9)

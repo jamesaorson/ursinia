@@ -79,11 +79,11 @@
   (literal
     ("And" 1)
     ("he/she/it gave" 2)
-    ("to him/it" 3)
+    ("to him" 3)
     ("Bilhah" (4 bilhah "Βάλλα"))
     ("her" 7)
     ("maidservant" (5 absorbed) 6)
-    ("to him/it" 8)
+    ("to him" 8)
     ("woman," 9)
     ("and" 10)
     ("Jacob" 14)
@@ -212,7 +212,7 @@
     ("fortune;" (5 fortune "τύχη"))
     ("and" 6)
     ("he/she/it named" (7 name "ἐπονομάζω"))
-    ("his/its" 10)
+    ("his" 10)
     ("name" (8 absorbed) 9)
     ("Gad." 11)))
 
@@ -359,7 +359,7 @@
     ("And" 1)
     ("God" (4 unrendered) 5)
     ("listened to" (2 listen-to "ἐπακούω"))
-    ("her," 3)
+    ("her/it," 3)
     ("and" 6)
     ("having conceived" 7)
     ("she bore" 8)
@@ -378,8 +378,7 @@
     ("to me" 5)
     ("my" 10)
     ("wage" (8 absorbed) 9)
-    ("in place of" 11)
-    ("which" 12)
+    ("because" (11 because) (12 anth-phrase))
     ("I gave" 13)
     ("my" 16)
     ("maidservant" (14 absorbed) 15)
@@ -523,7 +522,7 @@
     ("and" 20)
     ("into" 21)
     ("my" 24)
-    ("earth." (22 absorbed) 23)))
+    ("land." (22 absorbed) (23 land))))
 
 (verse 26
   (status draft)
@@ -769,7 +768,7 @@
     ("gave" 39)
     ("through" 40)
     ("hand" 41)
-    ("of his/its" 44)
+    ("of his" 44)
     ("sons." (42 absorbed) 43)))
 
 (verse 36
@@ -798,7 +797,7 @@
     ("But" 2)
     ("Jacob" 4)
     ("took" 1)
-    ("to him/it" 3)
+    ("to him" 3)
     ("storax" (6 storax "στυράκινος"))
     ("staff" 5)
     ("green" (7 green "χλωρός"))

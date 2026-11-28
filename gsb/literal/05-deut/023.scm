@@ -70,7 +70,7 @@
 (verse 5
   (status draft)
   (literal
-    ("And" 1)
+    ("and" 1)
     ("the Lord your God" 4 5 6 7)
     ("did not want" 2 3)
     ("to hearken" (8 hearken "εἰσακούω"))
@@ -275,7 +275,7 @@
     ("where" (7 where "οὗ"))
     ("ever" 8)
     ("he/she/it please" 9)
-    ("him/it," 10)
+    ("him," 10)
     ("you will not afflict" 11 (12 afflict "θλίβω"))
     ("him." 13)))
 
@@ -399,7 +399,7 @@
 (verse 22
   (status draft)
   (literal
-    ("But" 2)
+    ("but" 2)
     ("if" (1 if))
     ("you do not want" 3 4)
     ("to vow," (5 vow "εὔχομαι"))

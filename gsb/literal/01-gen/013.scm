@@ -320,7 +320,7 @@
   (literal
     ("because" (1 because))
     ("all" 2)
-    ("the earth" 3 4)
+    ("the land" 3 (4 land))
     ("which" 5)
     ("you" 6)
     ("see," (7 see "ὁράω"))

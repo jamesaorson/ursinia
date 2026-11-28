@@ -269,20 +269,41 @@ instructions (verses whose finite verbs are all second person) a thing
 pronoun may take its antecedent from the verse before ("you will gild over
 it"); read those.
 
+**Done by rule now (fourth fix round, README "Added in the fourth fix
+round"): do not add overrides for these.** "his gift", "her vows" (a
+possessive on a noun with `(owner person)`: when a new noun names what a
+person owns, add `(owner person)` to its sense instead of overriding "his");
+"to him/it", "concerning him/it", "clothed him/it" when a thing is nearest
+(open by rule, warned `pronoun-open`); "her/it" for a feminine with no noun;
+a pronoun from the verse before when it names a person; the pronoun of a
+καί verb after a passive with a dative of the earlier subject, after καὶ
+ἔσται αὐτῷ, and after a thing subject for a verb with `(actor person)` (add
+the field to a new verb that only living beings do: die, sin, say); θυσία
+ἐστίν "he/she/it is sacrifice"; οὐδὲ/οὔτε (οὐ) μή "nor at all will"; οὐ ...
+πᾶς "any"; οὐ-questions "Did ... not ...?"; ἐπικληθῆναι τὸ ὄνομα αὐτοῦ ἐκεῖ
+"his name to be called upon there"; "than" after a comparative; ἀνθ’ ὧν
+"because"; ἐκ μέσου "out of [the] midst"; διὰ παντός "through all"; γῆ
+"land" with a possessive, demonstrative, relative, ῥέουσαν or a genitive of
+a people, person or dwelling; ἀπόλλυμι middle "perish" (a verb sense's
+`(middle ...)` field). An old override that did one of these is now
+redundant: delete it. Read every `kai-joined-after-thing` and `pronoun-open`
+warning.
+
 **What to expect in legal and cultic chapters** (Leviticus, Numbers,
 Deuteronomy; from a look-ahead at Lev 1 and Deut 6):
-- Third person pronouns: the offerer is usually named verses back, so
-  αὐτοῦ/αὐτῷ in "his gift", "acceptable to him" take the nearest noun
-  (τὸ δῶρον αὐτοῦ after ὁλοκαύτωμα: "its gift"; δεκτὸν αὐτῷ after τοῦ
-  μαρτυρίου: "to it"). Expect many `(english "his/its")` / `(english
-  "him/it")` overrides; a whole-chapter pattern is worth reporting as a rule
-  fault rather than overriding forty times.
+- Third person pronouns: the offerer is usually named verses back. The
+  slot rules above give "his gift" and "acceptable to him/it"; a body part
+  (κεφαλή, αἷμα, σάρξ) or an object with a thing nearest still takes the
+  thing ("its head", "burn it"): where a person is meant, the open form
+  `(english "his/its")` / `(english "him/it")`, never a referent by meaning.
 - Verbless ἐάν protases (Ἐὰν ὁλοκαύτωμα τὸ δῶρον αὐτοῦ ...) read as
   fragments: supply `[is]` by override where a clause does not read.
-- κάρπωμά ἐστιν, ἅγιόν ἐστιν: an anarthrous neuter noun opening its clause
-  before εἰμί, with nothing after it but a dative, is the predicate: "he/she/it
-  is fruit offering" (by rule). With a genitive after (κάρπωμά ἐστιν θυσίας)
-  the rule does not fire and θυσίας may need `(tag "N-GSF")`.
+- κάρπωμά ἐστιν, θυσία ἐστίν: an anarthrous common noun (any gender, with
+  its genitives) opening its clause before a present εἰμί, with nothing after
+  it but datives and genitives, is the predicate: "he/she/it is fruit
+  offering" (by rule; a future only with nothing after). A form read as an
+  accusative plural after it (θυσίας) may need `(tag "N-GSF")`. An anarthrous
+  adjective (ἅγιόν ἐστιν) is not covered.
 - Lower-case τῷ κυρίῳ in the formula ὀσμὴ εὐωδίας τῷ κυρίῳ is "to the Lord"
   by rule (README "κύριος"); no override. Only a human κύριος needs data
   (sense `master`).

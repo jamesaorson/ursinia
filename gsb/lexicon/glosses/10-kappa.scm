@@ -12,6 +12,8 @@
 
 (lemma "Καδής" (sense name (gloss "Kadesh") (why "(LXX, supplied.) Kadesh in the southern wilderness (Genesis 14:7; 16:14; 20:1); traditional English Kadesh.")))
 
+(lemma "κάδιον" (sense pouch (gloss "pouch" "pouches") (why "(LXX, supplied.) A small jar or bag, diminutive of κάδος \"jar\": David's shepherd's bag, ἐν τῷ καδίῳ τῷ ποιμενικῷ (1 Kingdoms 17:40, 49), where he puts the five stones. \"Pouch\" for a small carrying bag.")))
+
 (lemma "καθά" (sense according-as (gloss "according as") (why "(LXX, supplied.) According as, just as: καθὰ ἐνετείλατο αὐτῷ ὁ θεός, \"according as God commanded him\" (Genesis 7:9, 16; Matthew 27:10). \"According as\" keeps it apart from ὡς \"as\" and καθώς \"just as\".")))
 
 (lemma "καθαγιάζω" (sense consecrate (gloss "consecrate" "consecrated" "consecrates" "consecrating") (why "(LXX, supplied.) To make holy, dedicate (κατά + ἁγιάζω): the gold plate on Aaron's turban, τὸ πέταλον τὸ χρυσοῦν τὸ καθηγιασμένον ἅγιον, \"the consecrated holy gold plate\" (Leviticus 8:9). \"Consecrate\" keeps it apart from ἁγιάζω \"sanctify\".")))
@@ -376,7 +378,9 @@
 
 (lemma "κατάξηρος" (sense parched (gloss "parched") (why "(LXX, supplied.) Quite dry, dried up (κατά + ξηρός \"dry\"): νυνὶ δὲ ἡ ψυχὴ ἡμῶν κατάξηρος (Numbers 11:6). \"Parched\" keeps it apart from ξηρός.")))
 
-(lemma "κατάπαυσις" (sense rest (gloss "rest" "rests") (why "(LXX form supplied.) A ceasing, a rest (Exodus 34:21 τῇ δὲ ἑβδόμῃ κατάπαυσις; 35:2; Hebrews 3:11-4:11, quoting Psalm 94). It takes \"rest\" with its verb καταπαύω, as that entry planned; it shares the English with ἀνάπαυσις \"rest\" unavoidably (both stand in Exodus 35:2, κατάπαυσις ... ἀνάπαυσις Κυρίῳ).")))
+(lemma "κατάπαυσις" (sense rest (owner person) (gloss "rest" "rests") (why "(LXX form supplied.) A ceasing, a rest (Exodus 34:21 τῇ δὲ ἑβδόμῃ κατάπαυσις; 35:2; Hebrews 3:11-4:11, quoting Psalm 94). It takes \"rest\" with its verb καταπαύω, as that entry planned; it shares the English with ἀνάπαυσις \"rest\" unavoidably (both stand in Exodus 35:2, κατάπαυσις ... ἀνάπαυσις Κυρίῳ).")))
+
+(lemma "καταπατέω" (sense trample (gloss "trample" "trampled" "tramples" "trampling") (why "To tread down, trample (1 Kingdoms 17:53 κατεπάτουν τὰς παρεμβολὰς αὐτῶν, Israel trampling the Philistine camps; Matthew 5:13; 7:6; Hebrews 10:29). (LXX form supplied.)")))
 
 (lemma "καταπαύω"
   (sense rest
@@ -449,7 +453,7 @@
 
 (lemma "καταστρώννυμι" (sense lay-low (verb "lay low" "laid low" "laid low") (gloss "lay low" "laid low" "lays low" "laying low") (why "(LXX, supplied.) To strew on the ground, lay low, of the slain (Numbers 14:16 κατέστρωσεν αὐτοὺς ἐν τῇ ἐρήμῳ; 1 Corinthians 10:5 κατεστρώθησαν ἐν τῇ ἐρήμῳ, recalling it).")))
 
-(lemma "κατάσχεσις" (sense possession (with-preposition "εἰς" for) (gloss "possession" "possessions") (why "A holding, possession (Genesis 17:8 εἰς κατάσχεσιν αἰώνιον \"for everlasting possession\"; Acts 7:5, 45, which recall it).")))
+(lemma "κατάσχεσις" (sense possession (owner person) (with-preposition "εἰς" for) (gloss "possession" "possessions") (why "A holding, possession (Genesis 17:8 εἰς κατάσχεσιν αἰώνιον \"for everlasting possession\"; Acts 7:5, 45, which recall it).")))
 
 (lemma "κατατείνω" (sense overstrain (gloss "overstrain" "overstrained" "overstrains" "overstraining") (why "(LXX, supplied.) To stretch tight, strain, and so overwork: οὐ κατατενεῖς αὐτὸν ἐν τῷ μόχθῳ (Leviticus 25:43, 46, 53), of driving a fellow Israelite in hardship. \"Overstrain\" keeps the stretching of τείνω.")))
 
@@ -594,7 +598,7 @@
   (sense sum (gloss "sum" "sums") (why "The total of a count: Λάβε τὸ κεφάλαιον τῶν υἱῶν Καάθ, \"Take the sum of the sons of Kohath\" (Numbers 4:2), the census of a clan, not money owed; Acts 22:28 πολλοῦ κεφαλαίου \"for much sum\". Chosen by word override.")))
 
 (lemma "κεφαλή"
-  (sense head
+  (sense head (owner body)
     (gloss "head" "heads")
     (why "Head (Genesis 3:15; and of Christ, Ephesians 1:22).")))
 
@@ -665,7 +669,7 @@
 
 (lemma "κληρονομέω" (sense inherit (gloss "inherit" "inherited" "inherits" "inheriting") (why "To receive a share (κλῆρος), to inherit (Genesis 21:10, quoted in Galatians 4:30; 22:17; Matthew 5:5).")))
 
-(lemma "κληρονομία" (sense inheritance (gloss "inheritance" "inheritances") (why "An inheritance (Genesis 31:14 μερὶς ἢ κληρονομία; Matthew 21:38; Acts 7:5). The noun of κληρονομέω.")))
+(lemma "κληρονομία" (sense inheritance (owner person) (gloss "inheritance" "inheritances") (why "An inheritance (Genesis 31:14 μερὶς ἢ κληρονομία; Matthew 21:38; Acts 7:5). The noun of κληρονομέω.")))
 
 (lemma "κλητός" (sense called (gloss "called") (why "Called, invited, summoned (Exodus 12:16 ἡ ἡμέρα ἡ ἑβδόμη κλητὴ ἁγία, the seventh day a holy assembly called together; Romans 1:1, 6-7; Matthew 22:14). It shares \"called\" with the past participle of καλέω \"call\", its verb; the alignment shows which word stands.")))
 
@@ -684,6 +688,8 @@
 (lemma "κλωστός" (sense twined (gloss "twined") (why "(LXX, supplied.) Spun, twined (the verbal adjective of κλώθω): τὸ κλωστὸν κόκκινον \"the twined scarlet\" (Leviticus 14:6, beside τὸ κεκλωσμένον κόκκινον, 14:4, 51). \"Twined\" keeps it apart from κλώθω's \"twisted\" and νηστός \"spun\".")))
 
 (lemma "κνήμη" (sense shin (gloss "shin" "shins") (why "(LXX, supplied.) The lower leg, shin: ἐν ἕλκει πονηρῷ ἐπὶ τὰ γόνατα καὶ ἐπὶ τὰς κνήμας (Deuteronomy 28:35). Kept apart from σκέλος \"leg\" and μηρός \"thigh\".")))
+
+(lemma "κνημίς" (sense greave (gloss "greave" "greaves") (why "(LXX, supplied.) A greave, armor for the shin (κνήμη \"shin\"): κνημῖδες χαλκαῖ ἐπάνω τῶν σκελῶν αὐτοῦ (1 Kingdoms 17:6), Goliath's bronze greaves.")))
 
 (lemma "κνήφη" (sense rash (dative "with") (gloss "rash") (why "(LXX, supplied.) An itching skin eruption (from κνάω, scratch): πατάξαι σε Κύριος ... ψώρᾳ ἀγρίᾳ καὶ κνήφῃ (Deuteronomy 28:27). \"Rash\" because ψώρα has \"itch\". The dative is the means of striking, \"with\".")))
 
@@ -714,7 +720,7 @@
 
 (lemma "κολοβόριν" (sense nose-docked (gloss "nose-docked") (why "(LXX, supplied.) With the nose cut short or mutilated (κολοβός \"docked\" + ῥίς \"nose\"), a blemish barring a priest from the altar (Leviticus 21:18; Swete prints the single ρ, kept as the lemma). \"Nose-docked\" beside κολοβόκερκος \"tail-docked\".")))
 
-(lemma "κόλπος" (sense bosom (gloss "bosom") (why "Bosom, lap (Genesis 16:5, \"into your bosom\"; Luke 16:22; John 1:18).")))
+(lemma "κόλπος" (sense bosom (owner person) (gloss "bosom") (why "Bosom, lap (Genesis 16:5, \"into your bosom\"; Luke 16:22; John 1:18).")))
 
 (lemma "κοιμάομαι" (sense lie-down (voice active) (intransitive) (verb"lie down" "lay" "lain") (gloss "lie down" "lay down" "lain down" "lies down" "lying down") (why "To lie down to sleep, and so to sleep with (Genesis 19:4, 32-35; 1 Corinthians 7:39). The passive-deponent forms are rendered active. \"Lie down\" because ὑπνόω and ὕπνος have \"sleep\"; the New Testament's \"fall asleep\" (die, John 11:11; 1 Thessalonians 4:13) will be its own sense."))
   (sense make-lie-down
@@ -743,6 +749,8 @@
 (lemma "κονιάω" (sense whitewash (gloss "whitewash" "whitewashed" "whitewashes" "whitewashing") (why "(LXX, supplied.) To coat with lime, whitewash (κονία \"lime\"): κονιάσεις αὐτοὺς κονίᾳ (Deuteronomy 27:2, 4); Matthew 23:27 τάφοις κεκονιαμένοις \"whitewashed tombs\", Acts 23:3. \"Whitewash\" because ἐξαλείφω has \"plaster\" (Leviticus 14:42).")))
 
 (lemma "κονιορτός" (sense fine-dust (gloss "fine dust" "fine dusts") (why "Dust stirred up, a cloud of fine dust (Exodus 9:9, the soot becoming dust over all Egypt; Matthew 10:14; Acts 22:23). \"Fine dust\" keeps it apart from χοῦς \"dust\" (Genesis 2:7).")))
+
+(lemma "κοντός" (sense haft (gloss "haft" "hafts") (why "(LXX, supplied.) A pole, and so the wooden shaft of a spear: ὁ κοντὸς τοῦ δόρατος αὐτοῦ ὡσεὶ μέσακλον ὑφαινόντων (1 Kingdoms 17:7). \"Haft\" because \"shaft\" is βέλος's and \"pole\" is in use.")))
 
 (lemma "κοπάζω" (sense abate (intransitive) (gloss "abate" "abated" "abates" "abating") (why "To grow weary, abate, cease (Genesis 8:1, 7-8, 11, the water abated; Matthew 14:32, the wind abated).")))
 
@@ -859,13 +867,13 @@
 (lemma "κτάομαι" (sense acquire (gloss "acquire" "acquired" "acquires" "acquiring") (why "To acquire, get (Luke 18:12; Acts 22:28). Genesis 4:1 Ἐκτησάμην, \"I acquired\", the play on Cain's name.")))
 
 (lemma "κτῆνος"
-  (sense livestock
+  (sense livestock (owner person)
     (gloss "livestock")
     (why "A domestic animal, beast of burden, livestock (Genesis 1:24-26; Luke 10:34). \"Livestock\" (singular and plural) rather than \"cattle\", which suggests cows only.")))
 
 (lemma "κτηνοτρόφος" (sense livestock-keeping (gloss "livestock-keeping") (why "(LXX, supplied.) Keeping or rearing livestock (Genesis 4:20); built on κτῆνος \"livestock\".")))
 
-(lemma "κτῆσις" (sense property (with-preposition "εἰς" for) (gloss "property" "properties") (why "(LXX, supplied.) Acquisition, a holding, property (Genesis 23:4, 9, 18, 20, κτῆσιν τάφου, \"property of a tomb\"). \"Property\" keeps it apart from κατάσχεσις \"possession\" and κτῆμα.")))
+(lemma "κτῆσις" (sense property (owner person) (with-preposition "εἰς" for) (gloss "property" "properties") (why "(LXX, supplied.) Acquisition, a holding, property (Genesis 23:4, 9, 18, 20, κτῆσιν τάφου, \"property of a tomb\"). \"Property\" keeps it apart from κατάσχεσις \"possession\" and κτῆμα.")))
 
 (lemma "κτίζω" (sense create (gloss "create" "created" "creates" "creating") (why "To create, found (Genesis 14:19, 22, who created the heaven and the earth; Mark 13:19; Ephesians 3:9). \"Create\" keeps it apart from ποιέω \"make\" (Genesis 1:1).")))
 

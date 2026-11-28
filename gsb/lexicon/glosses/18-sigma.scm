@@ -15,6 +15,8 @@
 
 (lemma "Σαβάν" (sense name (gloss "Sheba") (why "(LXX, supplied.) A son of Jokshan (Genesis 25:3), Greek Σαβάν for the Hebrew Sheba; traditional English Sheba. Σαβεῦ (10:28) is also \"Sheba\", another man of the same Hebrew name in another Greek spelling.")))
 
+(lemma "Σαβαώθ" (sense name (gloss "Sabaoth") (why "The Hebrew for \"armies, hosts\", transliterated as a title of God: ἐν ὀνόματι Κυρίου θεοῦ σαβαὼθ (1 Kingdoms 17:45); Romans 9:29 κύριος σαβαώθ; James 5:4. Indeclinable; kept transliterated, as in the New Testament, Sabaoth.")))
+
 (lemma "σαββατίζω" (sense keep-sabbath (intransitive) (verb "keep sabbath" "kept sabbath" "kept sabbath") (gloss "keep sabbath" "kept sabbath" "keeps sabbath" "keeping sabbath") (why "(LXX, supplied.) To keep sabbath, rest on the sabbath (Exodus 16:30, the people kept sabbath on the seventh day). From σάββατον.")))
 
 (lemma "Σαβεῦ" (sense name (gloss "Sheba") (why "(LXX, supplied.) A son of Joktan (Genesis 10:28), Greek Σαβεῦ; traditional English Sheba.")))
@@ -25,7 +27,7 @@
 
 (lemma "σάγμα" (sense packsaddle (gloss "packsaddle" "packsaddles") (why "(LXX, supplied.) A packsaddle, a camel's saddle-bags (Genesis 31:34, Rachel puts the idols εἰς τὰ σάγματα τῆς καμήλου). \"Packsaddle\" keeps it apart from the verb ἐπισάσσω \"saddle\".")))
 
-(lemma "σάκκος" (sense bag (gloss "bag" "bags") (why "Sackcloth, and a bag made of it (Genesis 42:25, 35, the brothers' grain bags; Revelation 6:12 and Matthew 11:21 \"sackcloth\", a sense of its own when needed). \"Bag\" because μάρσιππος has \"sack\" (Genesis 42:27-28 uses both for the same bags)."))
+(lemma "σάκκος" (sense bag (owner person) (gloss "bag" "bags") (why "Sackcloth, and a bag made of it (Genesis 42:25, 35, the brothers' grain bags; Revelation 6:12 and Matthew 11:21 \"sackcloth\", a sense of its own when needed). \"Bag\" because μάρσιππος has \"sack\" (Genesis 42:27-28 uses both for the same bags)."))
   (sense sackcloth (gloss "sackcloth") (why "The coarse hair cloth itself, worn in mourning (Genesis 37:34, Jacob ἐπέθετο σάκκον ἐπὶ τὴν ὀσφὺν αὐτοῦ; Matthew 11:21; Revelation 6:12).")))
 
 (lemma "Σαθούρ" (sense name (gloss "Sethur") (why "(LXX, supplied.) Sethur son of Michael, the spy from Asher (Numbers 13:13). Greek Σαθούρ, indeclinable; traditional English Sethur.")))
@@ -78,7 +80,7 @@
 
 (lemma "Σάρρα" (sense name (gloss "Sarah") (why "The name God gives Σάρα in Genesis 17:15; traditional English Sarah, as in the New Testament (Romans 4:19; 9:9; Hebrews 11:11; 1 Peter 3:6).")))
 (lemma "σάρξ"
-  (sense flesh
+  (sense flesh (owner body)
     (dative "in")
     (gloss "flesh" "fleshes")
     (why "Flesh, and the human being as flesh (Genesis 2:23-24; John 1:14).")))
@@ -343,7 +345,8 @@
 
 (lemma "Σουφί" (sense name (gloss "Suphi") (why "(LXX, supplied.) Father of Hanniel, leader of Manasseh for the dividing of the land (Numbers 34:23). The Hebrew has Ephod; the Greek gives a different name, so the English follows the Greek: Suphi. Indeclinable.")))
 
-(lemma "Σοκχώθ" (sense name (gloss "Succoth") (why "(LXX, supplied.) Israel's first camp after Rameses (Exodus 12:37; 13:20, ἐκ Σοκχώθ), indeclinable, the Hebrew name transliterated; traditional English Succoth.")))
+(lemma "Σοκχώθ" (sense name (gloss "Succoth") (why "(LXX, supplied.) Israel's first camp after Rameses (Exodus 12:37; 13:20, ἐκ Σοκχώθ), indeclinable, the Hebrew name transliterated; traditional English Succoth."))
+  (sense socoh (gloss "Socoh") (why "(LXX sense.) A different place with the same Greek spelling: the town of Judah where the Philistines gathered, εἰς Σοκχὼθ τῆς Ἰδουμαίας (1 Kingdoms 17:1), the Hebrew Socoh; traditional English Socoh. Chosen by override.")))
 
 (lemma "Σομαῖος" (sense name (person) (gloss "Zuzite" "Zuzites") (why "(LXX, supplied.) Genesis 14:5 τοὺς Σομαίους, a people the Hebrew calls the Zuzim; traditional English Zuzites, taking the Greek as the same people in its own spelling. For the owner: whether Σομαῖοι is a different name (\"Somaeans\").")))
 
@@ -481,9 +484,9 @@
 
 (lemma "στοιβάζω" (sense pile (gloss "pile" "piled" "piles" "piling") (why "(LXX, supplied.) To pile up, stack wood or a sacrifice on the altar: στοιβάσει ἐπ’ αὐτοῦ τὴν ὁλοκαύτωσιν \"he will pile upon it the whole burning\" (Leviticus 6:12). The simple verb of ἐπιστοιβάζω \"pile on\"; \"stack\" is θιμωνιά's.")))
 
-(lemma "στολή" (sense robe (gloss "robe" "robes") (why "A long robe (Genesis 27:15, Esau's fine robe put on Jacob; Mark 16:5; Luke 15:22; Revelation 7:9). Kept apart from χιτών \"tunic\" and ἱμάτιον \"garment\". (LXX form supplied.)")))
+(lemma "στολή" (sense robe (owner person) (gloss "robe" "robes") (why "A long robe (Genesis 27:15, Esau's fine robe put on Jacob; Mark 16:5; Luke 15:22; Revelation 7:9). Kept apart from χιτών \"tunic\" and ἱμάτιον \"garment\". (LXX form supplied.)")))
 
-(lemma "στόμα" (sense mouth (dative "with") (gloss "mouth" "mouths") (why "Mouth.")))
+(lemma "στόμα" (sense mouth (owner body) (dative "with") (gloss "mouth" "mouths") (why "Mouth.")))
 
 (lemma "στοχάζομαι" (sense calculate (gloss "calculate" "calculated" "calculates" "calculating") (why "(LXX, supplied.) To aim at, reckon, work out by estimate: στόχασαί σοι τὴν ὁδόν (Deuteronomy 19:3), measure out the road to the cities of refuge.")))
 
@@ -561,7 +564,7 @@
     (gloss "Confusion")
     (why "(LXX, supplied.) The name the Greek gives the city of Genesis 11:9, Σύγχυσις, \"Confusion\", where the Hebrew has Babel; we translate the Greek name (rule 8), capitalized as a name.")))
 
-(lemma "συζώννυμι" (sense gird-together (verb "gird together" "girded together" "girded together") (gloss "gird together" "girded together" "girds together" "girding together") (why "(LXX, supplied.) To gird together, belt up (σύν + ζώννυμι \"gird\"): Moses συνέζωσεν αὐτὸν κατὰ τὴν ποίησιν τῆς ἐπωμίδος, girding Aaron with the ephod's band (Leviticus 8:7). Kept apart from ζώννυμι \"gird\" and περιζώννυμι \"gird about\" by the particle.")))
+(lemma "συζώννυμι" (sense gird-together (object person) (verb "gird together" "girded together" "girded together") (gloss "gird together" "girded together" "girds together" "girding together") (why "(LXX, supplied.) To gird together, belt up (σύν + ζώννυμι \"gird\"): Moses συνέζωσεν αὐτὸν κατὰ τὴν ποίησιν τῆς ἐπωμίδος, girding Aaron with the ephod's band (Leviticus 8:7). Kept apart from ζώννυμι \"gird\" and περιζώννυμι \"gird about\" by the particle.")))
 
 (lemma "συκῆ"
   (sense fig-tree
@@ -577,6 +580,8 @@
   (sense seize (gloss "seize" "seized" "seizes" "seizing") (why "To lay hold of, seize, catch, and in the passive to be caught (Numbers 5:13 καὶ αὐτὴ μὴ ᾖ συνειλημμένη, the wife not caught in the act; Luke 22:54; Acts 12:3). \"Seize\" keeps it apart from κρατέω and λαμβάνω \"take\".")))
 
 (lemma "συλλέγω" (sense collect (gloss "collect" "collected" "collects" "collecting") (why "To gather up, collect (Genesis 31:46 Συλλέγετε λίθους; Matthew 13:28-30, 40-41). \"Collect\" keeps it apart from συνάγω \"gather\".")))
+
+(lemma "συλλογή" (sense collecting (gloss "collecting") (why "(LXX, supplied.) A gathering together, collection: David's pouch τῷ ὄντι αὐτῷ εἰς συλλογήν \"being to him for collecting\" (1 Kingdoms 17:40). \"Collecting\" because \"collection\" is σύστημα's and \"gathering\" is in use; συλλέγω is \"collect\".")))
 
 (lemma "συλλογίζομαι" (sense tally (gloss "tally" "tallied" "tallies" "tallying") (why "(LXX, supplied.) To reckon together, count in with others (Numbers 23:9 ἐν ἔθνεσιν οὐ συλλογισθήσεται, the people \"will not be tallied among nations\"). The verb of συλλογισμός \"tally\", so it shares that noun's English on purpose.")))
 
@@ -604,6 +609,8 @@
 (lemma "Συμαερεί" (sense name (gloss "Shemidaite") (why "(LXX, supplied.) The clan of Shemida (Συμαέρ), δῆμος ὁ Συμαερεί (Numbers 26:32); traditional English Shemidaites.")))
 
 (lemma "Συμεών" (sense name (gloss "Simeon") (why "Jacob's second son by Leah (Genesis 29:33; 34:25; 42:24); Luke 2:25 and Revelation 7:7 Συμεών. Traditional English Simeon.")))
+
+(lemma "συμμαχέω" (sense ally (dative "with") (gloss "ally" "allied" "allies" "allying") (why "(LXX, supplied.) To fight on the same side, be an ally (σύν + μάχομαι): καὶ συμμαχήσετε αὐτοῖς (Joshua 1:14), the eastern tribes fighting beside their brothers. \"Ally\" keeps it apart from συμπολεμέω \"wage war with\".")))
 
 (lemma "συμμίγνυμι" (sense mingle (dative "with") (gloss "mingle" "mingled" "mingles" "mingling") (why "(LXX, supplied.) To mix together; of armies, to come into contact, close with (Exodus 14:20, οὐ συνέμιξαν ἀλλήλοις ὅλην τὴν νύκτα).")))
 
@@ -765,7 +772,7 @@
 
 (lemma "συστρέφω" (sense twist-together (verb "twist together" "twisted together" "twisted together") (gloss "twist together" "twisted together" "twists together" "twisting together") (why "(LXX, supplied.) To twist or roll together, gather up; passive of the inward parts, to be wrung, churned (Genesis 43:30 συνεστρέφετο γὰρ τὰ ἔντερα αὐτοῦ, Joseph's bowels; Acts 28:3, gathering sticks). Kept apart from στρέφω \"turn\".")))
 
-(lemma "συσφίγγω" (sense bind-tight (verb "bind tight" "bound tight" "bound tight") (gloss "bind tight" "bound tight" "binds tight" "binding tight") (why "(LXX, supplied.) To bind tight, fasten together (σύν + σφίγγω \"squeeze, bind\"): συνέσφιγξεν τὸ λόγιον, the oracle fastened to the shoulder-piece's rings (Exodus 39:21). \"Bind tight\" keeps it apart from συνδέω \"bind together\". Tabernacle term.")))
+(lemma "συσφίγγω" (sense bind-tight (object person) (verb "bind tight" "bound tight" "bound tight") (gloss "bind tight" "bound tight" "binds tight" "binding tight") (why "(LXX, supplied.) To bind tight, fasten together (σύν + σφίγγω \"squeeze, bind\"): συνέσφιγξεν τὸ λόγιον, the oracle fastened to the shoulder-piece's rings (Exodus 39:21). \"Bind tight\" keeps it apart from συνδέω \"bind together\". Tabernacle term.")))
 
 (lemma "Συχέμ" (sense name (gloss "Shechem") (why "The place in Canaan (Genesis 12:6; Acts 7:16), traditional English Shechem.")))
 
@@ -780,6 +787,10 @@
 (lemma "σφακελίζω" (sense waste-away (intransitive) (verb "waste away" "wasted away" "wasted away") (gloss "waste away" "wasted away" "wastes away" "wasting away") (why "(LXX, supplied.) To be gangrened, mortify, and so to waste and fail: καὶ οἱ ὀφθαλμοί σου βλέψονται σφακελίζοντες εἰς αὐτά, eyes failing with looking for children given to another people (Deuteronomy 28:32). Kept apart from τήκω \"melt\" and ἐκλείπω \"fail\".")))
 
 (lemma "σφάλλω" (sense slip (voice active) (intransitive) (gloss "slip" "slipped" "slips" "slipping") (why "(LXX, supplied.) To trip up; the passive, to stumble, slip, rendered active: ὅταν σφαλῇ ὁ ποὺς αὐτῶν (Deuteronomy 32:35, quoted in part in Romans 12:19 and Hebrews 10:30).")))
+
+(lemma "σφενδονάω" (sense sling (intransitive) (verb "sling" "slung" "slung") (gloss "sling" "slung" "slings" "slinging") (why "(LXX, supplied.) To throw with a sling (σφενδόνη): καὶ ἐσφενδόνησεν καὶ ἐπάταξεν τὸν ἀλλόφυλον (1 Kingdoms 17:49). It shares \"sling\" with the noun σφενδόνη, unavoidably: English uses one word for both.")))
+
+(lemma "σφενδόνη" (sense sling (gloss "sling" "slings") (why "(LXX, supplied.) A sling, the shepherd's weapon: καὶ σφενδόνην αὐτοῦ ἐν τῇ χειρὶ αὐτοῦ (1 Kingdoms 17:40). It shares \"sling\" with the verb σφενδονάω, unavoidably.")))
 
 (lemma "σφηκία" (sense hornet (gloss "hornet" "hornets") (why "(LXX, supplied.) A hornet, a wasp's nest (Exodus 23:28 ἀποστελῶ τὰς σφηκίας προτέρας σου).")))
 
@@ -805,7 +816,7 @@
 
 (lemma "σῴζω" (sense save (gloss "save" "saved" "saves" "saving") (why "To save, rescue, keep safe (Genesis 19:17 Σώζων σῶζε τὴν σεαυτοῦ ψυχήν, 19:20, 22; Matthew 1:21). The middle σώζου, \"save [yourself]\", is rendered active.")))
 
-(lemma "σῶμα" (sense body (gloss "body" "bodies") (why "Body; a dead body, carcass (Genesis 15:11, the birds came down on the bodies; Matthew 6:22; Luke 17:37).")))
+(lemma "σῶμα" (sense body (owner body) (gloss "body" "bodies") (why "Body; a dead body, carcass (Genesis 15:11, the birds came down on the bodies; Matthew 6:22; Luke 17:37).")))
 
 (lemma "σχίζω" (sense split (verb "split" "split" "split") (gloss "split" "splits" "splitting") (why "To split, cleave, tear (Genesis 22:3 σχίσας ξύλα; Matthew 27:51 τὸ καταπέτασμα ἐσχίσθη, Luke 5:36).")))
 

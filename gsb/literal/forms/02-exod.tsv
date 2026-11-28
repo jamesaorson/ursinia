@@ -1,5 +1,6 @@
 form	lemma	tag	sense	note
 ἐξήγαγον	ἐξάγω	V-2AAI-1S		also ἐξήγαγόν (enclitic accent)
+ἐξήγαγον	ἐξάγω	V-2AAI-3P		third plural, one spelling with the first singular (Lev 24:23 "they brought out"); the person rule chooses
 δουλίας	δουλεία	N-GSF		Swete's spelling of δουλείας
 ὁμοίωμα	ὁμοίωμα	N-ASN
 λατρεύσῃς	λατρεύω	V-AAS-2S
@@ -468,14 +469,12 @@ form	lemma	tag	sense	note
 ἐκχεεῖς	ἐκχέω	V-FAI-2S
 ξηροῦ	ξηρός	A-GSN
 ἤρξω	ἄρχω	V-AMI-2S	begin
-ἰσχνόφωνος	ἰσχνόφωνος	A-NSM
 βραδύγλωσσος	βραδύγλωσσος	A-NSM
 δύσκωφον	δύσκωφος	A-ASM
 συμβιβάσω	συμβιβάζω	V-FAI-1S
 προχείρισαι	προχειρίζομαι	V-ADM-2S
 ἀποστελεῖς	ἀποστέλλω	V-FAI-2S
 θυμωθεὶς	θυμόω	V-APP-NSM
-Βάδιζε	βαδίζω	V-PAM-2S
 ὑγιαίνων	ὑγιαίνω	V-PAP-NSM
 ἀποστρέφοντος	ἀποστρέφω	V-PAP-GSM
 ἀποκτέννω	ἀποκτείνω	V-PAI-1S		Swete's spelling, the by-form ἀποκτέννω
@@ -766,7 +765,6 @@ form	lemma	tag	sense	note
 λατρία	λατρεία	N-NSF		Swete's spelling of λατρεία
 Μωσῇ	Μωϋσῆς	N-DSM
 αἰχμαλωτίδος	αἰχμαλωτίς	N-GSF
-θεράποντες	θεράπων	N-NPM
 εὐλογήσατε	εὐλογέω	V-AAM-2P
 κατεβιάζοντο	καταβιάζομαι	V-INI-3P
 σταῖς	σταῖς	N-ASN
@@ -844,7 +842,6 @@ form	lemma	tag	sense	note
 ἀνανεύων	ἀνανεύω	V-PAP-NSM
 ἀνανεύσῃ	ἀνανεύω	V-AAS-3S
 φερνὴ	φερνή	N-NSF
-Φαρμακοὺς	φαρμακός	N-APM
 περιποιήσετε	περιποιέω	V-FAI-2P
 κοιμώμενον	κοιμάομαι	V-PNP-NSN
 κοιμώμενον	κοιμάομαι	V-PNP-ASN

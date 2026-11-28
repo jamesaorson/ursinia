@@ -174,7 +174,7 @@
     ("it;" 10)
     ("and" 11)
     ("you will make" 12)
-    ("to it" 13)
+    ("to her/it" 13)
     ("wreathed" (15 wreathed "στρεπτός"))
     ("moldings" (14 molding "κυμάτιον"))
     ("golden" 16)
@@ -426,7 +426,7 @@
     ("round about;" 7)
     ("and" 8)
     ("you will make" 9)
-    ("to it" 10)
+    ("to her/it" 10)
     ("rim" (11 rim "στεφάνη"))
     ("of handbreadth" (12 handbreadth "παλαιστής"))
     ("round about;" 13)))
@@ -530,8 +530,7 @@
     ("in front of" 8)
     ("me" 9)
     ("through" 10)
-    ("all" 11)
-    ("[time].")))
+    ("all." 11)))
 
 (verse 31
   (status draft)

@@ -900,7 +900,6 @@ form	lemma	tag	sense	note
 Γελμὼν	Γελμών	N-PRI
 Δεβλαθάιμ	Δεβλαθάιμ	N-PRI
 Ἀβαρεὶμ	Ἀβαρείμ	N-PRI
-Ναβαύ	Ναβαύ	N-PRI
 Αἱσιμὼθ	Αἱσιμώθ	N-PRI
 Βελσὰ	Βελσά	N-PRI
 ἐξαρεῖτε	ἐξαίρω	V-FAI-2P	remove
@@ -1068,7 +1067,6 @@ form	lemma	tag	sense	note
 Σελλημεί	Σελλημεί	N-PRI
 μερισθήσεται	μερίζω	V-FPI-3S
 πλεονάσεις	πλεονάζω	V-FAI-2S	increase
-ἐλάττοσιν	ἐλάσσων	A-DPM-C
 ἐλαττώσεις	ἐλαττόω	V-FAI-2S
 ὀνόμασιν	ὄνομα	N-DPN
 μεριεῖς	μερίζω	V-FAI-2S
@@ -1185,11 +1183,9 @@ form	lemma	tag	sense	note
 ἀπεδόθησαν	ἀποδίδωμι	V-API-3P
 διασώζεσθαι	διασῴζω	V-PPN		Swete prints no iota subscript
 αἰχμάλωτοι	αἰχμάλωτος	A-NPF
-Δαιβών	Δαιβών	N-PRI
 προσεξέκαυσαν	προσεκκαίω	V-AAI-3P
 κατελάβοντο	καταλαμβάνω	V-2AMI-3P
 κατοικοῦντα	κατοικέω	V-PAP-ASM
-Σεπφὼρ	Σεπφώρ	N-PRI
 Ἀμορραίῳ	Ἀμορραῖος	N-DSM
 ἐκλίξει	ἐκλείχω	V-FAI-3S		Swete's ι for ει (ἐκλείξει)
 ἐκλίξαι	ἐκλείχω	V-AAO-3S		Swete's ι for ει; read as the aorist optative after ὡς (Num 22:4); the infinitive would be accented ἐκλεῖξαι. Unsure
@@ -1198,9 +1194,6 @@ form	lemma	tag	sense	note
 Φαθούρα	Φαθούρα	N-PRI
 κατεκάλυψεν	κατακαλύπτω	V-AAI-3S
 ἐνκάθηται	ἐγκάθημαι	V-PDI-3S	be-settled	Swete's unassimilated ἐν-
-ἄρασαί	ἀράομαι	V-ADM-2S
-εὐλόγηνται	εὐλογέω	V-RPI-3P
-κεκατήρανται	καταράομαι	V-RPI-3P
 μαντεῖα	μαντεῖον	N-NPN
 ἀποκριθήσομαι	ἀποκρίνομαι	V-FDI-1S		passive form, deponent
 πράγματα	πρᾶγμα	N-APN
@@ -1211,9 +1204,6 @@ form	lemma	tag	sense	note
 ἐντιμοτέρους	ἔντιμος	A-APM-C
 Ἀξιῶ	ἀξιόω	V-PAI-1S
 ἐντίμως	ἐντίμως	ADV
-τιμήσω	τιμάω	V-FAI-1S
-ἐπικατάρασαί	ἐπικαταράομαι	V-ADM-2S
-παραβῆναι	παραβαίνω	V-2AAN
 ὑπομείνατε	ὑπομένω	V-AAM-2P
 ἀκολούθησον	ἀκολουθέω	V-AAM-2S
 ἐνδιαβαλεῖν	ἐνδιαβάλλω	V-2AAN
@@ -1254,13 +1244,11 @@ form	lemma	tag	sense	note
 Ῥόκομ	Ῥόκομ	N-PRI
 Οὓρ	Οὔρ	N-PRI
 Ῥόβοκ	Ῥόβοκ	N-PRI
-Βαλαὰμ	Βαλαάμ	N-PRI
 ἐπρονόμευσαν	προνομεύω	V-AAI-3P
 ἔνκτητα	ἔγκτητος	A-APN		Swete's spelling ἐνκ-
 ἐπαύλεις	ἔπαυλις	N-APF
 ἐπαύλεις	ἔπαυλις	N-NPF
 ἐνέπρησαν	ἐμπίμπρημι	V-AAI-3P
-Ἀραβὼθ	Ἀραβώθ	N-PRI
 ἑκατοντάρχοις	ἑκατοντάρχης	N-DPM		second-declension form (ἑκατόνταρχος), the same word
 παρατάξεως	παράταξις	N-GSF
 ἐζωγρήσατε	ζωγρέω	V-AAI-2P
@@ -1301,13 +1289,10 @@ form	lemma	tag	sense	note
 ἀφεῖλον	ἀφαιρέω	V-2AAI-3P
 ἀφεῖλον	ἀφαιρέω	V-2AAI-1S
 ἑκατοντάρχων	ἑκατοντάρχης	N-GPM
-Ἰαζὴρ	Ἰαζήρ	N-PRI
 Ἀταρὼθ	Ἀταρώθ	N-PRI
-Δαιβὼν	Δαιβών	N-PRI
 Ναμβρὰ	Ναμβρά	N-PRI
 Ἐλεαλὴ	Ἐλεαλή	N-PRI
 Σεβαμὰ	Σεβαμά	N-PRI
-Ναβαὺ	Ναβαύ	N-PRI
 Βαιάν	Βαιάν	N-PRI
 κτηνοτρόφος	κτηνοτρόφος	A-NSF
 δοθήτω	δίδωμι	V-APM-3S
@@ -1356,6 +1341,5 @@ form	lemma	tag	sense	note
 Καριαιθάμ	Καριαιθάμ	N-PRI
 Βεελμεών	Βεελμεών	N-PRI
 περικεκυκλωμένας	περικυκλόω	V-RPP-APF
-κατοικοῦντα	κατοικέω	V-PAP-ASM
 Νάβαυ	Νάβαυ	N-PRI
 Νάβωθ	Νάβωθ	N-PRI
