@@ -120,7 +120,7 @@
   (literal
     ("But" 2)
     ("he/she/it said" 1)
-    ("to his" 5)
+    ("to his/its" 5)
     ("nation," (3 absorbed) 4)
     ("Behold" (6 behold))
     ("the race" 7 (8 race))

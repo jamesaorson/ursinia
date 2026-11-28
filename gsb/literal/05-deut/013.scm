@@ -399,7 +399,7 @@
     ("in front of" 23)
     ("the Lord your God;" 24 25 26 27)
     ("and" 28)
-    ("she will be" 29)
+    ("he/she/it will be" 29)
     ("uninhabited" (30 uninhabited "ἀοίκητος"))
     ("into" 31)
     ("the age," 32 33)

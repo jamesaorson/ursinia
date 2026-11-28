@@ -483,7 +483,7 @@
     ("but" 20)
     ("hand" 19)
     ("do not bring upon" 21 (22 bring-upon "ἐπιφέρω"))
-    ("him;" 23)
+    ("him/it;" 23)
     ("in order that" 24)
     ("he/she/it may take" 25)
     ("him" 26)
@@ -720,7 +720,7 @@
   (literal
     ("And" 1)
     ("he/she/it recognized" (2 recognize "ἐπιγινώσκω"))
-    ("him" 3)
+    ("him/it" 3)
     ("and" 4)
     ("said," 5)
     ("He/she/it is" 10)

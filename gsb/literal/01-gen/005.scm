@@ -483,7 +483,7 @@
   (literal
     ("And" 1)
     ("he named" (2 name "ἐπονομάζω"))
-    ("his" 5)
+    ("his/its" 5)
     ("name" (3 absorbed) 4)
     ("Noah" 6)
     ("saying," 7)
@@ -500,7 +500,7 @@
     ("hands" (19 absorbed) 20)
     ("and" 22)
     ("from" 23)
-    ("the land" 24 (25 land))
+    ("the earth" 24 25)
     ("which" 26)
     ("the Lord God" 28 29 30)
     ("cursed." (27 curse "καταράομαι"))))

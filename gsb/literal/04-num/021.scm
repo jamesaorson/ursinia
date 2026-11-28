@@ -220,7 +220,7 @@
     ("all" 20)
     ("the [one] bitten" 21 (22 bite "δάκνω"))
     ("having seen" 23)
-    ("him" 24)
+    ("him/it" 24)
     ("will live." 25)))
 
 (verse 9

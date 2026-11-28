@@ -183,7 +183,7 @@
 (has "gen.9.22" "And Ham the father of Canaan saw the nakedness of his father")
 (has "gen.9.23" "And Shem and Japheth having taken the garment")
 (has "gen.7.21" "And every flesh moving upon the earth of the birds and the livestock and the beasts died")
-(has "gen.10.10" "beginning of his kingdom came to be Babylon")   ; Nimrod, named in 10:9
+(has "gen.10.10" "beginning of his/its kingdom came to be Babylon")
 (has "gen.25.11" "God blessed Isaac his son")
 (has "gen.26.5" "Abraham your father obeyed")
 (has "gen.12.7" "Abram built there altar")
@@ -400,7 +400,7 @@
 (has "lev.8.27" "brought them up removed portion")        ; a predicate after the object pronoun
 (has "num.19.7" "And the priest will launder his garments")
 (has "num.32.23" "whenever the bad overtake you")
-(has "deut.19.12" "And the senate of his city will send")
+(has "deut.19.12" "And the senate of his/its city will send")
 (has "deut.4.20" "But God took you")
 ;; 4. Negation.
 (has "deut.31.6" "nor at all will he/she/it spare you nor at all will he/she/it forsake you")

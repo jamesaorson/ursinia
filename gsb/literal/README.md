@@ -129,6 +129,7 @@ consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 | `(anarthrous "[the]")` | supplied before the noun without its article (κύριος: "[the] Lord") |
 | `(with-adjective "καθαρός" pure)` | on a noun sense: that adjective agreeing with the noun (before or after it, past an article) takes that sense (χρυσίον: χρυσίῳ καθαρῷ "with pure gold", not "clean") |
 | `(owner person)` | on a noun sense: what it names belongs to a person (δῶρον gift, εὐχή vow, ἁμαρτία sin, ἱμάτιον garment, οἶκος house, χείρ hand, ψυχή soul, kin: γυνή, ἀνήρ, πατήρ, υἱός ...): a third person possessive on it is the person, "his gift", "her vows", even when the nearest noun is a thing (see the pronoun rules). Not on a noun an animal or a thing can have (κεφαλή, αἷμα, σάρξ, μήτηρ: Exod 23:19 "its mother", of a lamb; κύριος: "its owner", of an ox) |
+| `(owner body)` | on a noun sense: a body part (πρόσωπον, κεφαλή, ὀφθαλμός, πούς, σῶμα, σάρξ, στόμα, μέτωπον, τράχηλος, ὦμος): with a thing nearest and a person of the pronoun's gender in the verse or the verse before, the possessive stays open, "his/its face" |
 | `(object person)` | on a verb sense: its accusative object is a person (ἐνδύω clothe, ζώννυμι gird, ἐκδύω strip): an object pronoun with a thing nearest is open, "clothed him/it"; a neuter after the object pronoun is the second object, not the subject (ἐψώμισέν σε τὸ μάννα) |
 | `(actor person)` | on a verb sense: its subject is a living being (ἀποθνῄσκω die, ζάω live, ἁμαρτάνω sin, λέγω, λαλέω, λαμβάνω, φέρω, προσφέρω, ἐσθίω, πίνω, ἔρχομαι, ἥκω, δείκνυμι, ἀποδίδωμι, ἐξαποστέλλω): after a clause whose subject is a thing, a καί-joined verb of this sense gets its pronoun ("the vapor ... will cover ..., and he/she/it will not die") |
 | `(middle perish)` | on a verb's (active) sense: its middle forms (voice M) take that sense (ἀπόλλυμι destroy: ἀπώλοντο "they perished") |
@@ -304,7 +305,27 @@ auxiliaries ("will", "was", "has", "let", "did").
     nouns) takes the nearest thing: "burn it", "upon it", "its fat".
   - A feminine with no candidate in a thing's slot is "her/it" ("her/its"),
     never "her" for a thing silently (θυσία, γῆ, πόλις); in a person's slot
-    or as an infinitive's subject it stays "her".
+    or as an infinitive's subject it stays "her". A name with no gender
+    still counts as masculine (places are names too): a woman named only by
+    an indeclinable name stays "her/it" unless an override says "her".
+  - The verse before gives its person only to a person's slot, a possessive
+    on a person's or a body part's noun, or a feminine; an object or a
+    preposition's pronoun (ἐπ’ αὐτοῦ of τὸ πάσχα, συνάξεις αὐτόν of an ox)
+    stays open.
+  - An object pronoun (accusative or dative, not a possessive) never takes
+    its own clause's subject inside one punctuation stretch (ὃν ἂν
+    ἐκλέξηται Κύριος ὁ θεός σου αὐτόν is the place: "him/it"); Greek would
+    say ἑαυτόν.
+  - A body part (`(owner body)`: πρόσωπον, κεφαλή, ὀφθαλμός, πούς, σῶμα,
+    σάρξ, στόμα ...) with a thing nearest is open ("his/its face") when a
+    person of the pronoun's gender is named in the verse or the verse before.
+  - ὄνομα αὐτῷ "name to him": a masculine/neuter dative after ὄνομα is a
+    person's.
+  - Reviewed in the fourth round: the nearest person still wins over a
+    thing in a thing's slot (ἔναντι Κυρίου, a priest named in the verse), so
+    "his blood", "upon him" for a victim or an altar is fixed by the open
+    form `(english "his/its")` / `(english "him/it")`. Do not remove those
+    overrides as redundant: they are review judgments.
 - **Articular infinitive with a subject: the possessive gerund.** After a
   preposition (or ἕως, πρό) the articular infinitive is a gerund. Its
   subject goes before it as a possessive, a pronoun as "his", "my", "your",
@@ -614,7 +635,20 @@ punctuation-delimited stretch:
   relative of its gender and number, ῥέουσαν, or a genitive naming a people,
   a person, a name or a dwelling (-σις, κληρονομία); ἐπὶ τῆς γῆς alone stays
   "earth". A plural adjective whose sense lists a plural gloss is plural (οἱ
-  ὑπεναντίοι "the adversaries").
+  ὑπεναντίοι "the adversaries") when no agreeing noun stands beside it
+  (ἀμνοὺς ἐνιαυσίους "yearling lambs") and it is no possessive adjective.
+  A plural article before a singular person's or tribe's name is "the
+  [ones]", the name its genitive (τῶν Συμεών "of the [ones] of Simeon"), not
+  before a people's name plural in English (οἱ Φυλιστιείμ "the
+  Philistines") or a place after its noun (τὰ ὄρη τὰ Ἀραράτ). οὗ after a
+  preposition is the relative (περὶ οὗ "concerning which"), and ἄν after
+  the adverb οὗ is "ever". A nominative intensive αὐτός right after a
+  nominative noun goes with it ("the Levites themselves"). The articular
+  neuter object between a verb and its subject is not ὄνομα after a verb of
+  naming (ἐπωνόμασεν τὸ ὄνομα αὐτοῦ Ἐχθρία: the name given). "Than" only
+  for a pronoun, a demonstrative or a person after a comparative. Check
+  warns `oath-if` for εἰ + future in an oath (Num 14:30): rendered "If" as
+  the Greek has it.
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and

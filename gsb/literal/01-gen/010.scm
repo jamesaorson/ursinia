@@ -163,7 +163,7 @@
   (literal
     ("And" 1)
     ("beginning" 3)
-    ("of his" 6)
+    ("of his/its" 6)
     ("kingdom" (4 absorbed) 5)
     ("came to be" 2)
     ("Babylon" 7)
@@ -215,27 +215,27 @@
     ("And" 1)
     ("Mizraim" (2 name "Μεσράιν"))
     ("begot" 3)
-    ("the [ones] of Ludim" 4 (5 name "Λουδιείμ"))
+    ("the Ludim" 4 (5 name "Λουδιείμ"))
     ("and" 6)
-    ("the [ones] of Naphtuhim" 7 (8 name "Νεφθαλιείμ"))
+    ("the Naphtuhim" 7 (8 name "Νεφθαλιείμ"))
     ("and" 9)
-    ("the [ones] of Anamim" 10 (11 name "Αἰνεμετιείμ"))
+    ("the Anamim" 10 (11 name "Αἰνεμετιείμ"))
     ("and" 12)
-    ("the [ones] of Lehabim" 13 (14 name "Λαβιείμ"))))
+    ("the Lehabim" 13 (14 name "Λαβιείμ"))))
 
 (verse 14
   (status draft)
   (literal
     ("and" 1)
-    ("the [ones] of Pathrusim" 2 (3 name "Πατροσωνιείμ"))
+    ("the Pathrusim" 2 (3 name "Πατροσωνιείμ"))
     ("and" 4)
-    ("the [ones] of Casluhim," 5 (6 name "Χασμωνιείμ"))
+    ("the Casluhim," 5 (6 name "Χασμωνιείμ"))
     ("from where" 7)
     ("Philistines" (10 name "Φυλιστιείμ"))
     ("went forth" 8)
     ("from there," 9)
     ("and" 11)
-    ("the [ones] of Caphtorim." 12 (13 name "Χαφθοριείμ"))))
+    ("the Caphtorim." 12 (13 name "Χαφθοριείμ"))))
 
 (verse 15
   (status draft)

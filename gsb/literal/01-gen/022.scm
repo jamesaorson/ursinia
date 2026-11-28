@@ -70,7 +70,7 @@
     ("but" 11)
     ("he/she/it took along" 10)
     ("with" 12)
-    ("himself" 13)
+    ("himself/itself" 13)
     ("two" 14)
     ("servants" 15)
     ("and" 16)
@@ -525,7 +525,7 @@
   (status draft)
   (literal
     ("And" 1)
-    ("his" 4)
+    ("his/its" 4)
     ("concubine" (2 absorbed) (3 concubine "παλλακή"))
     ("to whom" 5)
     ("name" 6)

@@ -1140,3 +1140,24 @@
 (word "gen.47.18#47" (sense master) (why "ἐναντίον τοῦ κυρίου: the Egyptians address Joseph."))
 (word "gen.47.25#9" (sense master) (why "ἐναντίον τοῦ κυρίου ἡμῶν: the Egyptians address Joseph."))
 (word "gen.49.23#8" (sense master) (why "κύριοι τοξευμάτων: archers, masters of arrows."))
+;; Fourth fix round: tag overrides restored after the redundancy pass (they
+;; change no English but give the parsing the study page shows).
+(word "gen.41.37#4" (tag "N-NPN") (why "Ἤρεσεν δὲ τὰ ῥήματα: the words pleased; read as the object, \"he/she/it pleased the utterances\"."))
+(word "gen.38.27#8" (tag "A-NPN") (english "twins") (why "ἦν δίδυμα: the subject, nominative; the neuter plural, \"twins\"."))
+(word "gen.31.27#12" (tag "N-GPM") (why "μουσικῶν: the adjective as a noun, plural \"musicians\"."))
+;; Fourth fix round: open-form overrides restored after review (the new
+;; pronoun rules resolved these to a person where a thing or animal is meant).
+(word "gen.17.16#21" (english "him/it") (why "αὐτοῦ is not τέκνον's \"it\" by necessity; the open form."))
+(word "gen.27.15#17" (english "her/it") (why "παρ’ αὐτῇ: with Rebekah, not with the robe."))
+(word "gen.22.3#13" (english "himself/itself") (why "ἑαυτοῦ refers to the subject; the nearest neuter noun πρωί is not it."))
+(word "gen.3.3#18" (english "him/it") (why "ἀπ’ αὐτοῦ is the fruit or tree; resolved to the nearest person θεός it read \"eat from him\" (God). The open form (rule 16a)."))
+(word "gen.3.5#12" (english "him/it") (why "ἀπ’ αὐτοῦ is the tree, not θεός (word 4); the open form."))
+(word "gen.37.22#23" (english "him/it") (why "χεῖρα δὲ μὴ ἐπενέγκητε αὐτῷ: the open form, not \"it\" from χεῖρα."))
+(word "gen.37.33#3" (english "him/it") (why "αὐτόν is the tunic (χιτών, masculine) Jacob recognized, not a person: the open form."))
+(word "gen.2.19#41" (english "his/its") (why "τοῦτο ὄνομα αὐτοῦ: the creature named, not Adam; the nearest masculine noun gave \"his\". The open form (review of the second fix round)."))
+(word "gen.41.42#11" (english "it") (why "περιέθηκεν αὐτόν: the ring (δακτύλιον) of the clause before; the chain took Pharaoh's αὐτοῦ (fourth round review)."))
+(word "gen.39.12#16" (subject "he") (why "καταλείπων ... ἔφυγεν: the masculine participle gives the subject, Joseph, not the woman of ἐπεσπάσατο (fourth round review)."))
+(word "gen.33.9#11" (english "your") (why "τὰ σά: \"your [things]\" (fourth round review)."))
+(word "gen.35.18#11" (subject "he/she/it") (why "ἐκάλεσεν τὸ ὄνομα αὐτοῦ Υἱὸς ὀδύνης μου: the nominative is the name given, not the subject (fourth round review)."))
+(word "gen.3.23#14" (sense earth) (why "τὴν γῆν ἐξ ἧς ἐλήμφθη: the ground Adam was taken from, as 3:19, not a land (the relative rule)."))
+(word "gen.5.29#25" (sense earth) (why "τῆς γῆς ἧς κατηράσατο: the cursed ground of 3:17, not a land."))

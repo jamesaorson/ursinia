@@ -305,7 +305,7 @@
     ("having gone away" 1)
     ("she was seated" 3)
     ("facing" 4)
-    ("him" 5)
+    ("him/it" 5)
     ("farther," (6 farther "μακρός"))
     ("about" 7)
     ("of bow" (8 bow "τόξον"))
@@ -663,8 +663,8 @@
     ("and" 24)
     ("they turned again" 25)
     ("into" 26)
-    ("the earth" 27 28)
-    ("of the [ones] of Philistines." 29 (30 name "Φυλιστιείμ"))))
+    ("the land" 27 (28 land))
+    ("of the Philistines." 29 (30 name "Φυλιστιείμ"))))
 
 (verse 33
   (status draft)

@@ -290,7 +290,7 @@
     ("of mountain" 22)
     ("of Gilead;" (23 name "Γαλαάδ"))
     ("and" 24)
-    ("his" 27)
+    ("his/its" 27)
     ("cities" (25 absorbed) 26)
     ("I gave" 28)
     ("to Reuben" (29 unrendered) 30)

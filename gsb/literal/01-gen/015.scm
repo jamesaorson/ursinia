@@ -245,7 +245,7 @@
     ("fear" 11)
     ("great" 13)
     ("falls upon" (14 fall-upon "ἐπιπίπτω"))
-    ("him/it;" 15)))
+    ("him;" 15)))
 
 (verse 13
   (status draft)

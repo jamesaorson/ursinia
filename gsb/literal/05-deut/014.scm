@@ -440,7 +440,7 @@
     ("ever" 19)
     ("the Lord your God" 21 22 23 24)
     ("choose" (20 choose "ἐκλέγω"))
-    ("him;" 25)))
+    ("him/it;" 25)))
 
 (verse 26
   (status draft)

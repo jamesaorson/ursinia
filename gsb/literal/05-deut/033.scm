@@ -57,7 +57,7 @@
   (literal
     ("And" 1)
     ("he/she/it spared" 2)
-    ("his" 5)
+    ("his/its" 5)
     ("people," (3 absorbed) 4)
     ("and" 6)
     ("all" 7)
@@ -432,7 +432,7 @@
   (literal
     ("And" 1)
     ("he/she/it saw" (2 see "ὁράω"))
-    ("his" 4)
+    ("his/its" 4)
     ("firstfruit," 3)
     ("because" (5 because))
     ("there" 6)

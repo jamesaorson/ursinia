@@ -478,7 +478,7 @@
     ("sacrifice" 27)
     ("of this" 28)
     ("and" 29)
-    ("his" 31)
+    ("his/its" 31)
     ("libation" (30 libation "σπονδή"))
     ("according to" 32)
     ("the quota," 33 (34 quota "σύνταξις"))
@@ -581,7 +581,7 @@
     ("Lord," 14)
     ("to appease" (15 appease "ἐξιλάσκομαι"))
     ("concerning" 16)
-    ("him." 17)))
+    ("him/it." 17)))
 
 (verse 29
   (status draft)
@@ -644,10 +644,10 @@
     ("that" 15)
     ("soul" (13 absorbed) 14)
     ("will be rubbed out," (12 rub-out "ἐκτρίβω"))
-    ("her" (16 absorbed) 18)
+    ("her/its" (16 absorbed) 18)
     ("sin" 17)
     ("in" 19)
-    ("her." 20)))
+    ("her/it." 20)))
 
 (verse 32
   (status draft)

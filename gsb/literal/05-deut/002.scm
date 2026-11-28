@@ -765,7 +765,7 @@
     ("and" 1)
     ("we held" 2)
     ("all" 3)
-    ("his" 6)
+    ("his/its" 6)
     ("cities" (4 absorbed) 5)
     ("in" 7)
     ("that" 10)

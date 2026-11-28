@@ -68,10 +68,10 @@
     ("He/she/it will not be defiled" 1 (2 defile "μιαίνω"))
     ("suddenly" 3)
     ("in" 4)
-    ("his" 7)
+    ("his/its" 7)
     ("people" (5 absorbed) 6)
     ("into" 8)
-    ("his" 10)
+    ("his/its" 10)
     ("profanation." (9 profanation "βεβήλωσις"))))
 
 (verse 5
@@ -253,7 +253,7 @@
     ("[one]")
     ("virgin" 2)
     ("out of" 3)
-    ("his" 6)
+    ("his/its" 6)
     ("kind" (4 absorbed) 5)
     ("will take;" 7)))
 

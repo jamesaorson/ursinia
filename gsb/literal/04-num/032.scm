@@ -315,7 +315,7 @@
     ("that" 1)
     ("you will turn back" (2 turn-back "ἀποστρέφω"))
     ("from" 3)
-    ("him" 4)
+    ("him/it" 4)
     ("to add" 5)
     ("further" 6)
     ("to leave" (7 leave "καταλείπω"))

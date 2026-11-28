@@ -177,7 +177,7 @@
     ("die" 4)
     ("suddenly" 5)
     ("upon" 6)
-    ("him," 7)
+    ("him/it," 7)
     ("immediately" 8)
     ("the head" 10 11)
     ("of his" 13)

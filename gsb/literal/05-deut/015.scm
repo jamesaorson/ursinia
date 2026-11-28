@@ -47,7 +47,7 @@
     ("be" 6)
     ("to you" 7)
     ("beside" 8)
-    ("him," 9)
+    ("him/it," 9)
     ("of your" 12)
     ("brother" (10 absorbed) 11)
     ("remission" 13)

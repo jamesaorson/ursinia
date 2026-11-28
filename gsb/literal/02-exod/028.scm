@@ -143,7 +143,7 @@
     ("shoulder-pieces" (2 shoulder-piece "ἐπωμίς"))
     ("holding together" (3 hold-together "συνέχω"))
     ("will be" 4)
-    ("to him" 5)
+    ("to him/it" 5)
     ("other" 6)
     ("the other," 7 8)
     ("upon" 9)
@@ -561,7 +561,7 @@
     ("the coupling" 15 (16 coupling "συμβολή"))
     ("woven together" (17 weave-together "συνυφαίνω"))
     ("out of" 18)
-    ("him," 19)
+    ("him/it," 19)
     ("so that" 20)
     ("he/she/it may not burst." 21 (22 burst "ῥήγνυμι"))))
 

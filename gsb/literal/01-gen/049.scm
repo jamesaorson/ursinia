@@ -218,7 +218,7 @@
     ("Binding" 1)
     ("to" (2 to))
     ("vine" 3)
-    ("his" 6)
+    ("his/its" 6)
     ("colt," (4 absorbed) 5)
     ("and" 7)
     ("to the tendril" 8 (9 tendril "ἕλιξ"))

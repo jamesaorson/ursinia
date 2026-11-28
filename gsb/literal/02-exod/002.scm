@@ -106,7 +106,7 @@
     ("having sent" (25 send "ἀποστέλλω"))
     ("the maid" 26 (27 maid "ἅβρα"))
     ("she took" (28 take-up))
-    ("her" 29)
+    ("her/it" 29)
     ("up." (cont 28))))
 
 (verse 6

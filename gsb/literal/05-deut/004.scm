@@ -1181,7 +1181,7 @@
   (literal
     ("And" 1)
     ("they inherited" (2 inherit "κληρονομέω"))
-    ("his" 5)
+    ("his/its" 5)
     ("land" (3 absorbed) (4 land))
     ("and" 6)
     ("the land" 7 (8 land))

@@ -193,7 +193,7 @@
     ("will die" 23)
     ("and" 25)
     ("all" 26)
-    ("yours" (27 absorbed) 28)
+    ("your" (27 absorbed) 28)
     ("[things].")))
 
 (verse 8

@@ -108,7 +108,7 @@
     ("his/its" 20)
     ("field" (18 absorbed) 19)
     ("according to" 21)
-    ("his" 24)
+    ("his/its" 24)
     ("product;" (22 absorbed) (23 product "γένημα"))
     ("but" 26)
     ("if" (25 if))
@@ -288,7 +288,7 @@
     ("if" (1 if))
     ("he/she/it be stolen" (3 steal "κλέπτω"))
     ("from" (4 from))
-    ("him," 5)
+    ("him/it," 5)
     ("he/she/it will make good" (6 make-good "ἀποτίνω"))
     ("to the lord." 7 (8 master))))
 

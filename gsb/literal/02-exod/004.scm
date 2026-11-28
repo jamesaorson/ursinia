@@ -68,7 +68,7 @@
     ("Moses" 19)
     ("fled" 18)
     ("from" 20)
-    ("him." 21)))
+    ("him/it." 21)))
 
 (verse 4
   (status draft)

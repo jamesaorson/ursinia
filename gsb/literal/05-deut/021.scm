@@ -98,7 +98,7 @@
     ("them" 8)
     ("out" (cont 9))
     ("to have stood by" (13 stand-by "παρίστημι"))
-    ("to him" 14)
+    ("to him/it" 14)
     ("and" 15)
     ("to bless" 16)
     ("upon" 17)
@@ -463,7 +463,7 @@
   (literal
     ("and" 1)
     ("the men" 4 5)
-    ("of his" 8)
+    ("of his/its" 8)
     ("city" (6 absorbed) 7)
     ("will stone" (2 stone "λιθοβολέω"))
     ("him" 3)

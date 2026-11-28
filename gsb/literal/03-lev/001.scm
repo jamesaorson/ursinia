@@ -235,7 +235,7 @@
     ("of Aaron" 16)
     ("the priests" 17 18)
     ("will pour" (13 pour "προσχέω"))
-    ("his" 21)
+    ("his/its" 21)
     ("blood" (19 absorbed) 20)
     ("upon" 22)
     ("the altar" 23 24)

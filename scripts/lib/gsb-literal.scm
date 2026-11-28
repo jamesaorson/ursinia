@@ -833,6 +833,13 @@ name, or #f."
   (and t n (is? t "T") (case-of t) (is? n "N") (agree? t n) (or (not (name-like? env n)) (gentilic? env n)) (person-noun? env n)
        (case-of t)))
 
+(define (plural-name? env x)
+  "X's English name is a plural (a people: Φυλιστιείμ \"Philistines\",
+Λουδιείμ \"Ludim\")."
+  (let ((g (gloss1 (or (unit-sense env x) '(#f)))))
+    ;; (Ἐφραίμ "Ephraim" is one tribe: the Greek -ιείμ marks the plural)
+    (and (not (string-null? g)) (or (string-suffix? "s" g) (and (string? (lemma x)) (string-suffix? "ιείμ" (lemma x)))) #t)))
+
 (define (gentilic? env x)
   "X names a people or one of it (Χετταῖος \"Hittite\", Αἰγυπτία \"Egyptian\"):
 its gloss ends -ite, -ian or -ean. ponytail: by the English gloss; a
@@ -959,7 +966,9 @@ Clauses):
                 ;; τῶν Συμεών "of the [ones] of Simeon": a plural article before an
                 ;; indeclinable name of a person or tribe is "the [ones]", the name
                 ;; its genitive (one name is not plural)
+                ;; (not a people's name, plural in English: τοὺς Λουδιείμ, οἱ Φυλιστιείμ)
                 ((and (is? p "T") (case-of p) (is? x "N") (eqv? (num-of p) #\P) (person-noun? env x)
+                      (not (plural-name? env x))
                       (not (let ((nn (at (+ i 1)))) (and nn (is? nn "N") (case-of nn) (eqv? (num-of nn) #\P)))))
                  (vector-set! v i (u+ x 'tp (append '((case . #\G) (number . #\S)) (tp x)) 'plural-article-name #t)))
                 ((and (is? p "T") (case-of p))
@@ -1111,8 +1120,12 @@ Clauses):
                             (sense-of env "ὁ" 'pronoun))
                        'pronoun)
                       ;; τῶν Συμεών "of the [ones] of Simeon" (a plural article)
+                      ;; (a person's or tribe's name, not a place after its noun: τὰ ὄρη
+                      ;; τὰ Ἀραράτ; not a people plural in English)
                       ((and nx (or (u nx 'plural-article-name)
-                                   (and (name-like? env nx) (eqv? (num-of x) #\P) (eqv? (num-of nx) #\S) (not (gentilic? env nx)))))
+                                   (and (name-like? env nx) (person-noun? env nx) (not (plural-name? env nx))
+                                        (eqv? (num-of x) #\P) (eqv? (num-of nx) #\S) (not (gentilic? env nx))
+                                        (not (and p (is? p "N") (agree? p x))))))
                        'the-one)
                       ;; The article before a name is unrendered (τὸν Ἀβραάμ, Ἐφρὼν
                       ;; τοῦ Σάαρ "Ephron of Zohar"), but before the name of a people
@@ -1177,6 +1190,8 @@ Clauses):
           (vector-set! v i (u+ x 'role 'possessive 'moved #t))
           (vector-set! v (+ i 1) (u+ nx 'role 'absorbed 'absorbed-by-pre #t)))
          ((and (is? x "P") (eqv? (case-of x) #\G) (is? nx "N") (not (is? p "N" "PREP"))
+               ;; (nor an adverb used as a preposition: ὀπίσω αὐτοῦ "behind him")
+               (not (and p (lemma p) (assoc (lemma p) %prep-case)))
                ;; ἄκουσον δὲ ἡμῶν. βασιλεύς: not across punctuation
                (string-null? (u x 'post))
                ;; οὐκ εἰσακούσεται ὑμῶν Φαραώ: the object of a verb taking the
@@ -1284,6 +1299,14 @@ Clauses):
                                       (and (string? (lemma noun)) (string-suffix? "σις" (lemma noun)))
                                       (lemma-in? noun "κληρονομία" "κατάσχεσις"))))))
               (vector-set! v i (set-sense x 'land)))))))
+    ;; an adjective with an agreeing noun beside it (past an article) is no
+    ;; noun itself: its English stays singular (unit-english)
+    (do ((i 0 (+ i 1))) ((>= i n))
+      (let ((x (at i)))
+        (when (and (is? x "A") (eqv? (num-of x) #\P)
+                   (any (lambda (y) (and y (is? y "N") (agree? x y)))
+                        (list (at (- i 1)) (at (+ i 1)) (and (at (- i 1)) (is? (at (- i 1)) "T") (at (- i 2))) (at (+ i 2)))))
+          (vector-set! v i (u+ x 'has-noun #t)))))
     ;; τὰ σά, τῶν σῶν: a possessive adjective with no noun, "your [things]"
     (do ((i 1 (+ i 1))) ((>= i n))
       (let ((x (at i)) (nx (at (+ i 1))))
@@ -1482,8 +1505,10 @@ Clauses):
                                 => (lambda (p) (values (cdr p) #t)))
                                ;; ἰσχυρότερα ὑμῶν "mightier than you": a genitive right
                                ;; after a comparative is the thing compared (not "of")
+                               ;; (a pronoun, demonstrative or person: not νεώτερον γήρως
+                               ;; "younger of old age")
                                ((and p (is? p "A") (eqv? (tag-field (tp p) 'degree) #\C) (eqv? c #\G)
-                                     (not (is? x "T")) (or (is? x "P") (np-start? x p)))
+                                     (or (is? x "P" "D") (and (is? x "N") (person-noun? env x) (np-start? x p))))
                                 (values "than" #f))
                                (gov-field (values gov-field #t))
                                (own (values own #t))
@@ -1733,11 +1758,31 @@ with the open form (english \"his/its\")."
                                                           (and (eq? (u y 'ante) 'thing) (not (mn-ambiguous? y))))))
                                              (not (hashq-ref owned y))
                                              (memv (num-of* y) '(#\S))
+                                             ;; (a name with no gender counts as masculine:
+                                             ;; places are names too, so Θαμάρ ... αὐτήν stays open)
                                              (memv (or (gen-of y) (and (person-noun? env y) #\M)) gs))))
+                             (pronoun? (lambda (y) (lemma-in? y "αὐτός")))
+                             ;; (a noun before a pronoun of the chain: περιέθηκεν αὐτόν takes
+                             ;; τὸν δακτύλιον, not the nearer αὐτοῦ of Pharaoh)
+                             ;; (a non-reflexive pronoun is not its own clause's subject:
+                             ;; ὃν ἂν ἐκλέξηται Κύριος ὁ θεός σου αὐτόν is the place)
+                             ;; (an object pronoun only: a possessive may be the subject's,
+                             ;; τὸ ὄνομα αὐτοῦ of ὁ θεός)
+                             (own-subject? (lambda (y) (and (not (lemma-in? x "ἑαυτοῦ")) (eqv? (case-of y) #\N)
+                                                            (memv (case-of x) '(#\A #\D)) (not (eq? (u x 'role) 'possessive))
+                                                            (u y 'cl) (eqv? (u y 'cl) (u x 'cl)))))
+                             ;; (inside one punctuation stretch: ἐπικατάρατος ἡ γῆ ...· ἐν
+                             ;; λύπαις φάγῃ αὐτήν is the earth)
+                             (stretch (take-while (lambda (y) (string-null? (u y 'post))) prev))
+                             (pool (remove (lambda (y) (and (own-subject? y) (memq y stretch))) pool))
                              (in-verse (find agrees? pool))
                              ;; the verse before: its nearest agreeing noun, when it is a
                              ;; person (Lev 8:6 Ἀαρών ... 8:7 ἐνέδυσεν αὐτόν)
+                             ;; (only for a person's slot or a feminine: after a preposition
+                             ;; or as an object a masculine/neuter stays open, ἐπ’ αὐτοῦ of
+                             ;; τὸ πάσχα, συνάξεις αὐτόν of a stray ox)
                              (prev-person (and (not in-verse) (not (lemma-in? x "ἑαυτοῦ"))
+                                               (or (memq slot '(person owner subject body)) (eqv? (gen-of x) #\F))
                                                (let ((b (find agrees? (reverse prev-units))))
                                                  (and b (person? b) b))))
                              (a (or in-verse prev-person
@@ -3135,7 +3180,10 @@ oblique noun, two nominatives), leave the Greek order and mark the verb
                                                        (and (eqv? (case-of noun) #\A) (eqv? (gen-of noun) #\N)
                                                             ;; (its article, or its possessive moved before it)
                                                             (or (is? y "T") (eq? (u y 'role) 'possessive))
-                                                            (eqv? (tag-field (tp x) 'voice) #\A))))))
+                                                            (eqv? (tag-field (tp x) 'voice) #\A)
+                                                            ;; (not a name given: ἐπωνόμασεν τὸ ὄνομα αὐτοῦ Ἐχθρία)
+                                                            (not (lemma-in? noun "ὄνομα"))
+                                                            (not (lemma-in? x "καλέω" "ἐπονομάζω" "ὀνομάζω" "ἐπικαλέω")))))))
                                        (let obj ((m k) (c #f) (neut (let ((noun (np-noun span k))) (and noun (eqv? (gen-of noun) #\N)))))
                                          (let ((z (at m)))
                                            (if (and (in-cl? z) (or (is? z "T" "N" "A") (eq? (u z 'role) 'possessive))
@@ -3686,7 +3734,12 @@ third person imperative (let . rest)."
                      (else (string-append "more " (gloss1 sense)))))
         ;; οἱ ὑπεναντίοι "the adversaries", πάροικοι: a plural adjective whose
         ;; sense lists a plural form of its gloss (an adjective used as a noun)
-        (else (let* ((g (gloss1 sense)) (pl (and (eqv? (num-of x) #\P) (not (string-null? g)) (english-plural g))))
+        ;; (not beside its noun, ἀμνοὺς ἐνιαυσίους "yearling lambs", nor a
+        ;; possessive adjective, τὰ σά "your [things]")
+        (else (let* ((g (gloss1 sense))
+                     (pl (and (eqv? (num-of x) #\P) (not (string-null? g)) (not (u x 'has-noun))
+                              (not (and (string? (u x 'tag)) (string-prefix? "S-" (u x 'tag))))
+                              (english-plural g))))
                 (if (and pl (member pl (gloss-list sense)) (not (string=? pl g))) pl g)))))
      (else (gloss1 sense)))))
 

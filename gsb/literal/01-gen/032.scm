@@ -557,7 +557,7 @@
     ("and" 8)
     ("touched" 9)
     ("the breadth" 10 (11 breadth "πλάτος"))
-    ("of his" 14)
+    ("of his/its" 14)
     ("thigh," (12 absorbed) (13 thigh "μηρός"))
     ("and" 15)
     ("grew numb" (16 grow-numb "ναρκάω"))

@@ -452,7 +452,7 @@
     ("and" 9)
     ("little child" 10)
     ("younger" (11 young "νέος"))
-    ("than old age" (12 old-age "γῆρας"))
+    ("of old age" (12 old-age "γῆρας"))
     ("to him/it," 13)
     ("and" 14)
     ("his" 17)
@@ -484,7 +484,7 @@
     ("me," 10)
     ("and" 11)
     ("I take care" (12 take-care "ἐπιμελέομαι"))
-    ("of him." 13)))
+    ("of him/it." 13)))
 
 (verse 22
   (status draft)

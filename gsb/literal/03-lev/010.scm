@@ -468,7 +468,7 @@
   (literal
     ("For" 2)
     ("he/she/it was not brought in" 1 (3 bring-in "εἰσάγω"))
-    ("of his" 6)
+    ("of his/its" 6)
     ("blood" (4 absorbed) 5)
     ("into" 7)
     ("the holy;" 8 9)

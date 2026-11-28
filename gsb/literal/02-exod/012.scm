@@ -1040,7 +1040,7 @@
     ("at that time" 9)
     ("he/she/it will eat" 10)
     ("from" 11)
-    ("him;" 12)))
+    ("him/it;" 12)))
 
 (verse 45
   (status draft)
@@ -1050,7 +1050,7 @@
     ("hireling" 3)
     ("will not eat" 4 (5 eat "ἐσθίω"))
     ("from" 6)
-    ("him." 7)))
+    ("him/it." 7)))
 
 (verse 46
   (status draft)
@@ -1113,7 +1113,7 @@
     ("uncircumcised" (30 uncircumcised "ἀπερίτμητος"))
     ("will not eat" 31 (32 eat "ἐσθίω"))
     ("from" 33)
-    ("him." 34)))
+    ("him/it." 34)))
 
 (verse 49
   (status draft)

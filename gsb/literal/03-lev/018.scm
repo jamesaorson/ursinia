@@ -511,7 +511,7 @@
     ("in" 8)
     ("your" (9 infinitive) 11)
     ("defiling" (10 defile "μιαίνω"))
-    ("it," 12)
+    ("her/it," 12)
     ("which" 13)
     ("manner" 14)
     ("he/she/it was vexed" 15)

@@ -268,7 +268,7 @@
     ("he/she/it will lay on" 2)
     ("the hands" 3 4)
     ("upon" 5)
-    ("his" 8)
+    ("his/its" 8)
     ("head," (6 absorbed) 7)
     ("and" 9)
     ("they will slaughter" 10)

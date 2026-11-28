@@ -212,7 +212,7 @@
     ("fortune;" (5 fortune "τύχη"))
     ("and" 6)
     ("he/she/it named" (7 name "ἐπονομάζω"))
-    ("his" 10)
+    ("his/its" 10)
     ("name" (8 absorbed) 9)
     ("Gad." 11)))
 

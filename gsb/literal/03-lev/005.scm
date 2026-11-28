@@ -211,7 +211,7 @@
     ("and" 16)
     ("the priest" 18 19)
     ("will nip off" (17 nip-off "ἀποκνίζω"))
-    ("his" 22)
+    ("his/its" 22)
     ("head" (20 absorbed) 21)
     ("from" 23)
     ("the vertebra" 24 (25 vertebra "σφόνδυλος"))

@@ -850,7 +850,7 @@
     ("his" 9)
     ("hand" (7 absorbed) 8)
     ("put around" 10)
-    ("him" 11)
+    ("it" 11)
     ("upon" 12)
     ("the hand" 13 14)
     ("of Joseph," 15)

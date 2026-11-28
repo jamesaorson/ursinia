@@ -129,7 +129,7 @@
     ("they said," (5 pronoun) 7)
     ("He/she/it is healthy." (8 be-healthy "ὑγιαίνω"))
     ("Further" 9)
-    ("he" 10)
+    ("he/it" 10)
     ("speaking" 11)
     ("and" 12)
     ("behold" (13 behold))

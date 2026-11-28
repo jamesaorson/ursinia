@@ -286,8 +286,11 @@ the field to a new verb that only living beings do: die, sin, say); θυσία
 "land" with a possessive, demonstrative, relative, ῥέουσαν or a genitive of
 a people, person or dwelling; ἀπόλλυμι middle "perish" (a verb sense's
 `(middle ...)` field). An old override that did one of these is now
-redundant: delete it. Read every `kai-joined-after-thing` and `pronoun-open`
-warning.
+redundant: delete it, but never an open-form override ("his/its", "him/it")
+whose removal would make the rules say "his"/"him" for a thing or animal
+(the nearest person still wins over a thing: ἔναντι Κυρίου, a priest in the
+verse), nor a `(tag ...)` that only fixes the parsing. Read every
+`kai-joined-after-thing`, `pronoun-open` and `oath-if` warning.
 
 **What to expect in legal and cultic chapters** (Leviticus, Numbers,
 Deuteronomy; from a look-ahead at Lev 1 and Deut 6):

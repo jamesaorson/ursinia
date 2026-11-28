@@ -194,7 +194,7 @@
     ("many," 6)
     ("brother;" 7)
     ("let" 8)
-    ("yours" (10 absorbed) 11)
+    ("your" (10 absorbed) 11)
     ("[things]")
     ("be" (cont 8))
     ("to you." 9)))

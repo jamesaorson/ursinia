@@ -47,7 +47,7 @@
     ("his" 15)
     ("sons" (13 absorbed) 14)
     ("will burn" (9 burn "καίω"))
-    ("him" 10)
+    ("him/it" 10)
     ("from" 16)
     ("evening" 17)
     ("until" 18)

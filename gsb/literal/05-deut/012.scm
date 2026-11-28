@@ -174,7 +174,7 @@
     ("each" 9)
     ("the pleasing" 10 11)
     ("in sight of" 12)
-    ("him;" 13)))
+    ("him/it;" 13)))
 
 (verse 9
   (status draft)
@@ -322,7 +322,7 @@
     ("ever" 7)
     ("the Lord your God" 9 10 11 12)
     ("choose" (8 choose "ἐκλέγω"))
-    ("him" 13)
+    ("him/it" 13)
     ("in" 14)
     ("one" 15)
     ("of your" 18)
@@ -438,7 +438,7 @@
     ("ever" 14)
     ("the Lord your God" 16 17 18 19)
     ("choose" (15 choose "ἐκλέγω"))
-    ("to him," 20)
+    ("to him/it," 20)
     ("you" 21)
     ("and" 22)
     ("your" 25)

@@ -488,7 +488,7 @@
     ("blemish" (30 blemish "μῶμος"))
     ("will not be" 31 32)
     ("in" 33)
-    ("it." 34)))
+    ("him." 34)))
 
 (verse 22
   (status draft)

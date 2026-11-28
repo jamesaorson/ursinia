@@ -322,7 +322,7 @@
     ("Why" (12 why-phrase) (13 why))
     ("so" 14)
     ("you do" (15 do))
-    ("to yours" (16 absorbed) (17 your "σός"))
+    ("to your" (16 absorbed) (17 your "σός"))
     ("house servants?" (18 house-servant "οἰκέτης"))))
 
 (verse 16

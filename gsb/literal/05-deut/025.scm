@@ -222,7 +222,7 @@
   (status draft)
   (literal
     ("and" 1)
-    ("his" 5)
+    ("his/its" 5)
     ("name" (3 absorbed) 4)
     ("will be called" 2)
     ("in" 6)

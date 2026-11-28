@@ -528,7 +528,7 @@
     ("the [one] entering" 12 13)
     ("to minister," (14 minister "λειτουργέω"))
     ("to make" 15)
-    ("his" 18)
+    ("his/its" 18)
     ("works" (16 absorbed) 17)
     ("in" 19)
     ("the tent" 20 21)

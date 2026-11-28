@@ -867,7 +867,7 @@
     ("you will make" 5)
     ("upon" 6)
     ("the altar;" 7 8)
-    ("yearlings" (10 yearling "ἐνιαύσιος"))
+    ("yearling" (10 yearling "ἐνιαύσιος"))
     ("lambs" (9 lamb "ἀμνός"))
     ("unblemished" 11)
     ("two" 12)

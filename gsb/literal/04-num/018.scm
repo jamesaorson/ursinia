@@ -733,7 +733,7 @@
     ("of the firstfruits" 12 (13 firstfruit "ἀπαρχή"))
     ("the [thing] sanctified" 14 15)
     ("from" 16)
-    ("him." 17)))
+    ("him/it." 17)))
 
 (verse 30
   (status draft)
@@ -746,7 +746,7 @@
     ("you remove" (6 remove "ἀφαιρέω"))
     ("the firstfruit" 7 8)
     ("from" 9)
-    ("him," 10)
+    ("him/it," 10)
     ("and" 11)
     ("he/she/it will be reckoned" 12)
     ("to the Levites" 13 (14 name "Λευίτης"))

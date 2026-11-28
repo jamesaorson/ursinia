@@ -121,7 +121,7 @@
   (literal
     ("And" 1)
     ("they will guard" (2 guard "φυλάσσω"))
-    ("his" 5)
+    ("his/its" 5)
     ("duties" (3 absorbed) (4 duty))
     ("and" 6)
     ("the duties" 7 (8 duty))

@@ -361,7 +361,7 @@
     ("kings" 18)
     ("of nations" 19)
     ("out of" 20)
-    ("him" 21)
+    ("him/it" 21)
     ("will be." 22)))
 
 (verse 17

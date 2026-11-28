@@ -303,7 +303,7 @@
   (literal
     ("And" 1)
     ("he/she/it slaughtered" 2)
-    ("him;" 3)
+    ("him/it;" 3)
     ("and" 4)
     ("Moses" 6)
     ("took" 5)
@@ -502,7 +502,7 @@
     ("Moses" 6)
     ("took" 5)
     ("from" 7)
-    ("his" 10)
+    ("his/its" 10)
     ("blood" (8 absorbed) 9)
     ("and" 11)
     ("laid on" 12)
