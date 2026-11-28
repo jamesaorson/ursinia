@@ -728,7 +728,7 @@
     ("you will remove" (6 remove "ἀφαιρέω"))
     ("removed portion" (7 removed-portion "ἀφαίρεμα"))
     ("to [the] Lord," 8)
-    ("which" (9 which "ὅς"))
+    ("or" 9)
     ("from" 10)
     ("all" 11)
     ("of the firstfruits" 12 (13 firstfruit "ἀπαρχή"))

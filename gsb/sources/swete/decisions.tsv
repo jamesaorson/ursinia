@@ -3102,6 +3102,7 @@ gen	theoldtestamenti00unknuoft	71	31	ἐμου.	ἐμοῦ.	ἐμοῦ.	ἐμο�
 gen	theoldtestamenti00unknuoft	71	31	καὶ	““καὶ	καὶ	καὶ	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
 gen	theoldtestamenti00unknuoft	71	31	εἰπεν	εἶπέν	εἶπέν	εἶπέν	image (3x): accent before enclitic as printed
 gen	theoldtestamenti00unknuoft	71	5	-	-	καὶ	καὶ	image: inline (26) printed at line start before καὶ εἶπεν; Swete superscript 26 before καὶ εὐδοκήσας; encoded {26}{=24:25}καὶ εὐδοκήσας ... {=24:26}καὶ εἶπεν
+gen	theoldtestamenti00unknuoft	71	16	-	-	Κύριος·	Κύριος·	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Gen 24:31 εὐλογητὸς Κύριος (nominative, capital)
 gen	theoldtestamenti00unknuoft	72	1	oO	ὁ	ὁ	ὁ	class R5: Latin-letter substitution in OCR; c read from the image strip
 gen	theoldtestamenti00unknuoft	72	1	€0S,	θεός,	θεός,	θεός,	class R5: Latin-letter substitution in OCR; c read from the image strip
 gen	theoldtestamenti00unknuoft	72	1	4	ᾧ.	ᾧ	ᾧ	image (3x): ᾧ with iota subscript; following mid-height dot is lighter and smaller than a real point: speck
@@ -7933,6 +7934,7 @@ gen	theoldtestamenti00unknuoft	127	28	am᾽	ἀπ᾽	ἀπ᾽	ἀπ᾽	class R5:
 gen	theoldtestamenti00unknuoft	127	28	Αἰγύπτου	Αἰγύπτου	Αἰγύπτου	Αἰγύπτου	image (3x): smooth breathing on ι of Αἰ
 gen	theoldtestamenti00unknuoft	127	29	“xwpls	“χωρὶς	χωρὶς	χωρὶς	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
 gen	theoldtestamenti00unknuoft	127	29	μόνον:	μόνον:	μόνον·	μόνον·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
+gen	theoldtestamenti00unknuoft	127	24	-	-	ἐρημω-	ἐρημω-	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Gen 47:19 καὶ ἡ γῆ ἐρημω-θήσεται: no οὐκ printed
 gen	theoldtestamenti00unknuoft	128	1	Ἰωσήφ:	Ἰωσήφ"	Ἰωσήφ·	Ἰωσήφ·	image (3x): smooth breathing on Ι; acute; ano teleia
 gen	theoldtestamenti00unknuoft	128	2	Φαραώ"	Φαραώ:	Φαραώ·	Φαραώ·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 gen	theoldtestamenti00unknuoft	128	3	γὴν	γὴν	γῆν	γῆν	image (3x): circumflex on γῆν
@@ -9623,6 +9625,7 @@ exod	theoldtestamenti00unknuoft	148	29	Κύριος"	Κύριος"	Κύριος�
 exod	theoldtestamenti00unknuoft	148	30	ἐπάταξεν +ν	ἐπάταξεν +ν	ἐπάταξεν	ἐπάταξεν	class R3: OCR appended accent-row or margin junk; c read from the image strip
 exod	theoldtestamenti00unknuoft	148	30	ὕδωρ +ρ	ὕδωρ	ὕδωρ	ὕδωρ	class R3: OCR appended accent-row or margin junk; c read from the image strip
 exod	theoldtestamenti00unknuoft	148	13	-	-	λαόν.	λαόν.	ambiguous: period prints as a small hollow ring (worn type) on the baseline; read period
+exod	theoldtestamenti00unknuoft	148	4	-	-	ἔριψεν	ἔριψεν	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Exod 7:10 ἔριψεν with one ρ
 exod	theoldtestamenti00unknuoft	149	1	ἐναντίον.	ἐναντίον.	ἐναντίον	ἐναντίον	image (3x): speck after ἐναντίον, not a period
 exod	theoldtestamenti00unknuoft	149	2	“kal	“"καὶ	καὶ	καὶ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
 exod	theoldtestamenti00unknuoft	149	3	Kal	καὶ	καὶ	καὶ	class R5: Latin-letter substitution in OCR; c read from the image strip
@@ -12241,6 +12244,7 @@ exod	theoldtestamenti00unknuoft	186	24	προσώπου.	προσώπου. +3“
 exod	theoldtestamenti00unknuoft	186	24	ὃ +Kai	καὶ	καὶ	καὶ	class R6 (OCR letters differ): the other OCR reading agrees with c
 exod	theoldtestamenti00unknuoft	186	17	-	-	καρυίσκους·	καρυίσκους·	ambiguous: ano teleia followed by a second lighter dot (speck or doubled point); read single ano teleia
 exod	theoldtestamenti00unknuoft	186	16	-	-	λυχνίᾳ	λυχνίᾳ	versification: margin prints 33 (34) here and 35 (34) at line 20 (a doublet of common 25:34); encoded {=25:34a}/{=25:34b}, letters not printed; no (27) printed on the page (Swete 26 = common 26, Swete 27 = (28))
+exod	theoldtestamenti00unknuoft	186	6	-	-	χρυσίου	χρυσίου	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Exod 25:29 οἷς σπείσεις ἐν αὐτοῖς χρυσίου καθαροῦ ποιήσεις αὐτά
 exod	theoldtestamenti00unknuoft	187	1	ποιήσεις"	ποιήσεις" +39	ποιήσεις·	ποιήσεις·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 exod	theoldtestamenti00unknuoft	187	1	39.πάντα	πάντα	πάντα	πάντα	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
 exod	theoldtestamenti00unknuoft	187	1	“dpa	“ὅρα	ὅρα	ὅρα	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
@@ -13953,6 +13957,7 @@ exod	theoldtestamenti00unknuoft	213	28	“OL	“οι	οἱ	οἱ	image (3x): ο�
 exod	theoldtestamenti00unknuoft	213	28	-	-	οἱ	οἱ	ambiguous: a stray mark like an acute or smooth breathing stands detached before ο (broken or misplaced type); read οἱ
 exod	theoldtestamenti00unknuoft	213	6	-	-	Καὶ	Καὶ	numbering: margin prints (…XXVIII) (9) 7 with the first letter(s) of the numeral lost at the binding, and (9) also stands in the text before Swete 7; read common chapter XXXVIII (38 after the 36:37, 36:38 above); encoded {7}{=38:9}
 exod	theoldtestamenti00unknuoft	213	28	-	-	αὐτοὶ	αὐτοὶ	numbering: margin (20) beside Swete 18; Swete prints (20) of chapter XXXVIII again before his 37:21 (leaf 215): encoded {=38:20a} here and {=38:20b} there, letters ours, not printed
+exod	theoldtestamenti00unknuoft	213	3	-	-	χερου-	χερου-	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Exod 36:37 ἔργον ὑφαντὸν τοῦ χερου-βείμ (τοῦ printed)
 exod	theoldtestamenti00unknuoft	214	1	χαλκοῖ.	χαλκοῖ. +᾿9	χαλκοῖ.	χαλκοῖ.	class R3: OCR appended accent-row or margin junk; c read from the image strip
 exod	theoldtestamenti00unknuoft	214	1	Kat	Καὶ	Καὶ	Καὶ	class R5: Latin-letter substitution in OCR; c read from the image strip
 exod	theoldtestamenti00unknuoft	214	1	τῆς +19	τῆς +το	τῆς	τῆς	class R3: OCR appended accent-row or margin junk; c read from the image strip
@@ -14377,6 +14382,7 @@ lev	theoldtestamenti00unknuoft	221	31	Κυρίῳ. +7	Κυρίῳ.	Κυρίῳ.	
 lev	theoldtestamenti00unknuoft	221	31	ἐὰν	7ἐὰν	ἐὰν	ἐὰν	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
 lev	theoldtestamenti00unknuoft	221	1	-	-	αὐτό,	αὐτό,	ambiguous: accent on ο is a clear acute with a faint grave-like ghost beside it (worn type or show-through); read acute
 lev	theoldtestamenti00unknuoft	221	21	-	-	ἐστίν.	ἐστίν.	image (3x): ἐστίν with acute on ι before a period, as printed
+lev	theoldtestamenti00unknuoft	221	27	-	-	λιβάνου,	λιβάνου,	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 2:4 two words ἐκ λιβάνου with a clear space, λ (not κλ); not κλιβάνου
 lev	theoldtestamenti00unknuoft	222	1	gov,	σου,	σου,	σου,	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	222	1	ev	ἐν	ἐν	ἐν	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	222	1	“kal	“καὶ	καὶ	καὶ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
@@ -14544,6 +14550,8 @@ lev	theoldtestamenti00unknuoft	224	30	Κυρίου" +"ὃ	Κυρίου: +"ὅ	Κ
 lev	theoldtestamenti00unknuoft	224	30	εἰσοίσει	εἰσοίσει +τό	εἰσοίσει	εἰσοίσει	class R3: OCR appended accent-row or margin junk; c read from the image strip
 lev	theoldtestamenti00unknuoft	224	25	-	-	ἣ	ἣ	image (3x): compact d mark = rough + grave
 lev	theoldtestamenti00unknuoft	224	26	-	-	ἣν	ἣν	image (3x): compact d mark = rough + grave (ἥμαρτον beside it has the open V = rough + acute)
+lev	theoldtestamenti00unknuoft	224	16	-	-	ἀφαιρεῖτε	ἀφαιρεῖτε	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 4:10 ἀφαιρεῖτε (circumflex on ει)
+lev	theoldtestamenti00unknuoft	224	17	-	-	διανοίσει	διανοίσει	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 4:10 διανοίσει
 lev	theoldtestamenti00unknuoft	225	1	μαρτυρίου:	μαρτυρίου:	μαρτυρίου·	μαρτυρίου·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 lev	theoldtestamenti00unknuoft	225	1	“καὶ	“καὶ	καὶ	καὶ	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
 lev	theoldtestamenti00unknuoft	225	1	6	ὁ	ὁ	ὁ	class R6 (OCR letters differ): the other OCR reading agrees with c
@@ -14689,6 +14697,7 @@ lev	theoldtestamenti00unknuoft	227	30	κριὸν	Κριὸν	κριὸν	κρι
 lev	theoldtestamenti00unknuoft	227	30	ἄμωμον	ἀμῶμον	ἄμωμον	ἄμωμον	image (3x): smooth + acute on α, no circumflex on ω
 lev	theoldtestamenti00unknuoft	227	30	ἐκ	εκ	ἐκ	ἐκ	class R7 (OCR dropped diacritics): the other OCR reading agrees with c
 lev	theoldtestamenti00unknuoft	227	30	-	-	καὶ	καὶ	ambiguous: faint tick over α of καὶ (5:18), lighter than the printed grave on ι; read as a speck, καὶ
+lev	theoldtestamenti00unknuoft	227	25	-	-	ἀποτίσαι	ἀποτίσαι	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 5:16 ἀποτίσαι, acute on ί
 lev	theoldtestamenti00unknuoft	228	1	eis	εἰς	εἰς	εἰς	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	228	1	Tov	τὸν	τὸν	τὸν	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	228	1	ἱερέα:	ἱερέα:	ἱερέα·	ἱερέα·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
@@ -14751,6 +14760,7 @@ lev	theoldtestamenti00unknuoft	228	31	σβεσθήσεται:	σβεσθήσετ
 lev	theoldtestamenti00unknuoft	228	2	ὁ	ὁ	ὑ	ὑ	image (8x): misprint, the letter is υ (cup open at the top, same as the υ of ἱερεὺς beside it) with rough breathing, for ὁ; kept as printed
 lev	theoldtestamenti00unknuoft	228	13	-	-	ὤμοσεν	ὤμοσεν	ambiguous: a stray grave-like mark stands over the final ν and a small tick under μ; neither belongs to the word, read ὤμοσεν
 lev	theoldtestamenti00unknuoft	228	28	-	-	αὐτοὺ	αὐτοὺ	image (3x): grave, not circumflex, on the final υ of αὐτοὺ (genitive); apparent misprint, kept as printed
+lev	theoldtestamenti00unknuoft	228	21	-	-	αὐτὴ	αὐτὴ	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 6:2 Swete (English 6:9) αὐτὴ, smooth breathing, grave on η; not αὕτη
 lev	theoldtestamenti00unknuoft	229	2	Kai	"“βΞκαὶ	καὶ	καὶ	image (3x): word as printed; OCR fused verse number, lost or garbled it
 lev	theoldtestamenti00unknuoft	229	3	TO	τὸ	τὸ	τὸ	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	229	3	ov	οὐ	οὐ	οὐ	class R5: Latin-letter substitution in OCR; c read from the image strip
@@ -14890,6 +14900,7 @@ lev	theoldtestamenti00unknuoft	231	26	‘mas	πᾶς	πᾶς	πᾶς	class R5: L
 lev	theoldtestamenti00unknuoft	231	28	"““πᾶν	"““πᾶν	πᾶν	πᾶν	image (3x): verse superscript fused into the word, not text
 lev	theoldtestamenti00unknuoft	231	22	πρὸς	πρὸς	πρός	πρός	image (3x): acute printed on πρός at line end (OCRs read grave)
 lev	theoldtestamenti00unknuoft	231	22	-	-	πρός	πρός	image (3x): acute, not grave, at line end mid-sentence; kept as printed
+lev	theoldtestamenti00unknuoft	231	28	-	-	γῇ	γῇ	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 7:26 ἐν πάσῃ τῇ γῇ κατοικίᾳ ὑμῶν
 lev	theoldtestamenti00unknuoft	232	1	φάγῃ +17 (27)	φάγῃ +τ17 (27)	φάγῃ	φάγῃ	class R3: OCR appended accent-row or margin junk; c read from the image strip
 lev	theoldtestamenti00unknuoft	232	2	Tov	τοῦ	τοῦ	τοῦ	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	232	2	αὐτῆς.	αὐτῆς. +18	αὐτῆς.	αὐτῆς.	class R3: OCR appended accent-row or margin junk; c read from the image strip
@@ -15339,6 +15350,7 @@ lev	theoldtestamenti00unknuoft	239	27	ὑμών:	ὑμών:	ὑμῶν·	ὑμ�
 lev	theoldtestamenti00unknuoft	239	28	αὐτών	αὐτών	αὐτῶν	αὐτῶν	image (3x): circumflex on ω
 lev	theoldtestamenti00unknuoft	239	4	-	-	ἔναντι	ἔναντι	ambiguous: a small stray mark prints over τ (worn type or speck); read ἔναντι
 lev	theoldtestamenti00unknuoft	239	22	-	-	ἐστὶν	ἐστὶν	image (4x): grave on ἐστὶν before αὐτοῖς, as printed
+lev	theoldtestamenti00unknuoft	239	3	-	-	προσαγιόχασιν	προσαγιόχασιν	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 10:19 π-ρ-ο-σ-α-γ-ι-ό-χ-α-σ-ι-ν, letter by letter
 lev	theoldtestamenti00unknuoft	240	1	kal	“καὶ	καὶ	καὶ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
 lev	theoldtestamenti00unknuoft	240	2	τοῦτό	τοῦτό	τοῦτό	τοῦτό	image (3x): acute before enclitic ἐστιν, as printed
 lev	theoldtestamenti00unknuoft	240	2	ὑμῖν. +13	ὑμῖν. +13	ὑμῖν.	ὑμῖν.	class R3: OCR appended accent-row or margin junk; c read from the image strip
@@ -15641,6 +15653,7 @@ lev	theoldtestamenti00unknuoft	245	32	“ἐὰν	“ἐὰν	ἐὰν	ἐὰν	
 lev	theoldtestamenti00unknuoft	245	32	δέ	δέ	δέ	δέ	image (3x): acute before enclitic as written
 lev	theoldtestamenti00unknuoft	245	32	κεφαλὴ.	κεφαλὴ.	κεφαλὴ	κεφαλὴ	image (5x): faint speck off the line, not a period; verse runs on to next page
 lev	theoldtestamenti00unknuoft	245	4	-	-	ᾖ	ᾖ	ambiguous: breathing under the circumflex is small; read smooth (ᾖ)
+lev	theoldtestamenti00unknuoft	245	29	-	-	αὔγασμα,	αὔγασμα,	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 13:38 αὔγασμα
 lev	theoldtestamenti00unknuoft	246	1	φαλακρός	φαλακρός	φαλακρός	φαλακρός	image (3x): acute before enclitic as written
 lev	theoldtestamenti00unknuoft	246	1	καθαρός	καθαρός	καθαρός	καθαρός	image (3x): acute before enclitic as written
 lev	theoldtestamenti00unknuoft	246	1	ἐστιν᾽	ἐστιν᾽	ἐστιν·	ἐστιν·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
@@ -15908,6 +15921,7 @@ lev	theoldtestamenti00unknuoft	250	32	“Kal	καὶ	καὶ	καὶ	class R5: L
 lev	theoldtestamenti00unknuoft	250	32	ἕν	ἕν	ἓν	ἓν	image (3x): compact d-shape = rough + grave (ἓν mid-sentence)
 lev	theoldtestamenti00unknuoft	250	1	ἀφὴν	ἀφὴν	ἁφὴν	ἁφὴν	image (5x): rough breathing on ἁφή (open-left hook, unlike the smooth on ἐν)
 lev	theoldtestamenti00unknuoft	250	20	-	-	ἡ	ἡ	ambiguous: breathing over η printed taller than usual, OCRs read a circumflex; read plain rough breathing (article)
+lev	theoldtestamenti00unknuoft	250	12	-	-	ἔστιν	ἔστιν	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 14:40 τοὺς λίθους· ἔστιν ἡ ἁφή·
 lev	theoldtestamenti00unknuoft	251	1	ζῶντι,	ζῶντι, +5᾽	ζῶντι,	ζῶντι,	class R3: OCR appended accent-row or margin junk; c read from the image strip
 lev	theoldtestamenti00unknuoft	251	1	Kal	καὶ	καὶ	καὶ	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	251	2	kal	καὶ	καὶ	καὶ	class R5: Latin-letter substitution in OCR; c read from the image strip
@@ -15964,6 +15978,8 @@ lev	theoldtestamenti00unknuoft	251	27	ἕως	εἐὡς	ἕως	ἕως	class R
 lev	theoldtestamenti00unknuoft	251	27	ἑσπέρας:	ἐσπέρας"	ἑσπέρας·	ἑσπέρας·	image (3x): rough breathing; ano teleia after; dot before ε is a speck
 lev	theoldtestamenti00unknuoft	251	27	®eav	“ἐὰν	ἐὰν	ἐὰν	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
 lev	theoldtestamenti00unknuoft	251	14	-	-	τοῖς	τοῖς	ambiguous: accent prints as a slanted stroke between ο and ι (worn or misplaced circumflex); read τοῖς
+lev	theoldtestamenti00unknuoft	251	5	-	-	τοῦ	τοῦ	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 14:52 τοῦ ὀρνιθίου τοῦ καὶ ἐν τῷ ὕδατι: the second τοῦ stands bare before καὶ
+lev	theoldtestamenti00unknuoft	251	13	-	-	λέγων	λέγων	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 15:1 πρὸς Μωυσῆν λέγων καὶ Ἀαρών, nothing between
 lev	theoldtestamenti00unknuoft	252	1	ατι,	ὕδατι,	ὕδατι,	ὕδατι,	class R6 (OCR letters differ): the other OCR reading agrees with c
 lev	theoldtestamenti00unknuoft	252	1	Kal	και	καὶ	καὶ	image (3x): reads as in the page file; OCR dropped or garbled diacritics, Latin look-alikes or margin numbers
 lev	theoldtestamenti00unknuoft	252	1	εσται	εσται	ἔσται	ἔσται	image (3x): reads as in the page file; OCR dropped or garbled diacritics, Latin look-alikes or margin numbers
@@ -16116,6 +16132,7 @@ lev	theoldtestamenti00unknuoft	252	28	mag	πᾶς	πᾶς	πᾶς	class R5: Lati
 lev	theoldtestamenti00unknuoft	252	28	OS	ὃς	ὃς	ὃς	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	252	28	εαν +{21	ἐὰν +21	ἐὰν	ἐὰν	image (3x): reads as in the page file; OCR dropped or garbled diacritics, Latin look-alikes or margin numbers
 lev	theoldtestamenti00unknuoft	252	30	ὃ +22	ὃ +22	ὁ	ὁ	image (3x): ὁ rough breathing only, no accent; OCR read margin 22
+lev	theoldtestamenti00unknuoft	252	9	-	-	νιφήσεται	νιφήσεται	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 15:12 νιφήσεται
 lev	theoldtestamenti00unknuoft	253	1	πλυνεῖ	πλυνεὶ	πλυνεῖ	πλυνεῖ	image (3x): reads as in the page file; OCR dropped or garbled diacritics, punctuation or margin numbers
 lev	theoldtestamenti00unknuoft	253	2	Kal	καὶ	καὶ	καὶ	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	253	2	ἕως	ἔως	ἕως	ἕως	image (3x): reads as in the page file; OCR dropped or garbled diacritics, punctuation or margin numbers
@@ -16511,6 +16528,7 @@ lev	theoldtestamenti00unknuoft	258	27	οὐκ	Οὐκ	οὐκ	οὐκ	class R7 (
 lev	theoldtestamenti00unknuoft	258	27	ἀποκαλύψεις" +τι	ΑἼΤΟΚ +ύψεις 1τ	ἀποκαλύψεις·	ἀποκαλύψεις·	image (3x): ἀποκαλύψεις followed by ano teleia
 lev	theoldtestamenti00unknuoft	258	11	-	-	Αἰγύπτου,	Αἰγύπτου,	ambiguous: small dark mark between π and τ (like an apostrophe); read as a speck, not text
 lev	theoldtestamenti00unknuoft	258	6	-	-	λούσεται	λούσεται	ambiguous: -σεται blurred/smudged in print but legible; read λούσεται
+lev	theoldtestamenti00unknuoft	258	11	-	-	κατοικήσατε	κατοικήσατε	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 18:3 κατοικήσατε
 lev	theoldtestamenti00unknuoft	259	1	ἀδελφὴ	ἀδελφή	ἀδελφή	ἀδελφή	image (3x): acute on η of ἀδελφή before enclitic
 lev	theoldtestamenti00unknuoft	259	1	σού	σού	σού	σού	image (3x): σού with acute before enclitic
 lev	theoldtestamenti00unknuoft	259	2	“ἀσχημοσύνην	“ἀσχημοσύνην	ἀσχημοσύνην	ἀσχημοσύνην	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
@@ -16644,6 +16662,7 @@ lev	theoldtestamenti00unknuoft	260	26	ὑμῶν:	ὑμῶν:	ὑμῶν·	ὑμ
 lev	theoldtestamenti00unknuoft	260	26	ἐγώ	ἐγώ	ἐγώ	ἐγώ	image (3x): acute on ἐγώ before enclitic εἰμι
 lev	theoldtestamenti00unknuoft	260	27	οὐκ	"οὐκ	οὐκ	οὐκ	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
 lev	theoldtestamenti00unknuoft	260	27	ἄρπᾷ,	ἁρπᾷ,	ἁρπᾷ,	ἁρπᾷ,	image (3x): rough breathing only on α, circumflex and iota subscript on final α
+lev	theoldtestamenti00unknuoft	260	14	-	-	δεκάτην	δεκάτην	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 19:5 δεκάτην (α between κ and τ), not δεκτήν
 lev	theoldtestamenti00unknuoft	261	2	“tov	“Γοὐ	οὐ	οὐ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
 lev	theoldtestamenti00unknuoft	261	2	ov	οὐ	οὐ	οὐ	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	261	3	λον:	λον:	λον·	λον·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
@@ -16956,6 +16975,7 @@ lev	theoldtestamenti00unknuoft	265	27	“ras	"πᾶς	πᾶς	πᾶς	class R5+R
 lev	theoldtestamenti00unknuoft	265	28	ἢ	ἢ	ᾖ	ᾖ	image (3x): ᾖ smooth + circumflex + iota subscript
 lev	theoldtestamenti00unknuoft	265	28	ov	οὐ	οὐ	οὐ	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	265	28	προσελεύσεται:	προσελεύσεται:	προσελεύσεται·	προσελεύσεται·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
+lev	theoldtestamenti00unknuoft	265	3	-	-	ξυρηθήσεσθε	ξυρηθήσεσθε	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 21:5 ξυρηθήσεσθε (2nd plural), not ξυρηθήσονται
 lev	theoldtestamenti00unknuoft	266	1	“avOpwmos	1ο +᾿άνθρωπος “	ἄνθρωπος	ἄνθρωπος	image (3x): smooth + acute ἄνθρωπος; small raised tick after it is a stray mark, not text
 lev	theoldtestamenti00unknuoft	266	1	σύντριμμα +το	σύντριμμα +το	σύντριμμα	σύντριμμα	class R3: OCR appended accent-row or margin junk; c read from the image strip
 lev	theoldtestamenti00unknuoft	266	2	7	“ἢ	ἢ	ἢ	image (3x): word after superscript verse number
@@ -17363,6 +17383,7 @@ lev	theoldtestamenti00unknuoft	271	28	εἷς:	εἷς:	εἷς·	εἷς·	clas
 lev	theoldtestamenti00unknuoft	271	28	6 +“καὶ	6	καὶ	καὶ	image (3x): reads as transcribed
 lev	theoldtestamenti00unknuoft	271	28	ἐπιθή-	“καὶ +ἐπιθη-	ἐπιθή-	ἐπιθή-	class R6 (OCR letters differ): the other OCR reading agrees with c
 lev	theoldtestamenti00unknuoft	271	22	-	-	κεκομμένον	κεκομμένον	ambiguous: small light speck at mid-height after the word, much lighter and smaller than an ano teleia (a like speck stands before the word); read as speck, no punctuation
+lev	theoldtestamenti00unknuoft	271	17	-	-	κατοίκισα	κατοίκισα	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 23:43 κατοίκισα
 lev	theoldtestamenti00unknuoft	272	1	gere	σετε	σετε	σετε	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	272	1	ἕξ	ἕξ	ἓξ	ἓξ	image (3x): compact d-shaped mark = rough breathing + grave (mid-sentence)
 lev	theoldtestamenti00unknuoft	272	1	ἕν	ἕν	ἓν	ἓν	image (3x): compact d-shaped mark = rough breathing + grave (mid-sentence)
@@ -17816,6 +17837,8 @@ lev	theoldtestamenti00unknuoft	278	30	ὑμῶών-	ὑμών-:	ὑμῶν·	ὑ
 lev	theoldtestamenti00unknuoft	278	30	“καὶ	“καὶ	καὶ	καὶ	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
 lev	theoldtestamenti00unknuoft	278	30	ὑμῶν, +29	ὑμῶν, +0	ὑμῶν,	ὑμῶν,	class R3: OCR appended accent-row or margin junk; c read from the image strip
 lev	theoldtestamenti00unknuoft	278	26	-	-	ἑνί,	ἑνί,	image (4x): rough breathing on ἑνί
+lev	theoldtestamenti00unknuoft	278	4	-	-	ἴκτερα	ἴκτερα	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 26:16 τὸν ἴκτερα
+lev	theoldtestamenti00unknuoft	278	17	-	-	θήρια	θήρια	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 26:22 θήρια, acute on η
 lev	theoldtestamenti00unknuoft	279	1	Tas	τὰς	τὰς	τὰς	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	279	1	φάγεσθε:	φάγεσθε:	φάγεσθε·	φάγεσθε·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 lev	theoldtestamenti00unknuoft	279	1	Kal	᾿᾽᾿καὶ	καὶ	καὶ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
@@ -18019,6 +18042,7 @@ lev	theoldtestamenti00unknuoft	281	29	∅	εστιν. +εαν	ἐὰν	ἐὰν	
 lev	theoldtestamenti00unknuoft	281	29	∅	δὲ	δὲ	δὲ	class R0: OCR lost the word in extraction; c read from the image strip
 lev	theoldtestamenti00unknuoft	281	29	∅	των	τῶν	τῶν	image (3x): reads as transcribed; OCR noise, verse superscript or lost line
 lev	theoldtestamenti00unknuoft	281	5	-	-	ὡς	ὡς	image (4x): rough breathing alone, no accent mark on ω
+lev	theoldtestamenti00unknuoft	281	1	-	-	τιμηθή-	τιμηθή-	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 27:12 τιμηθή-σεται
 lev	theoldtestamenti00unknuoft	282	1	Kal	καὶ	καὶ	καὶ	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	282	2	αὐτῷ:	αὐτῷ:	αὐτῷ·	αὐτῷ·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 lev	theoldtestamenti00unknuoft	282	4	avOparov	ἀνθρώπου	ἀνθρώπου	ἀνθρώπου	class R5: Latin-letter substitution in OCR; c read from the image strip
@@ -18347,6 +18371,7 @@ num	theoldtestamenti00unknuoft	286	28	υἱοὶ	υἱοὶ	υἱοὶ	υἱο�
 num	theoldtestamenti00unknuoft	286	28	Ἰσραήλ.	Ἰσραήλ.	Ἰσραήλ.	Ἰσραήλ.	image (3x): smooth breathing on the capital, as transcribed
 num	theoldtestamenti00unknuoft	286	28	3Καὶ	3Καὶ	Καὶ	Καὶ	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
 num	theoldtestamenti00unknuoft	286	28	παρεμβα- +3	παρεμβα- +3	παρεμβα-	παρεμβα-	class R3: OCR appended accent-row or margin junk; c read from the image strip
+num	theoldtestamenti00unknuoft	286	7	-	-	τρισχίλιοι	τρισχίλιοι	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 1:46 ἑξακόσιαι χιλιάδες καὶ τρισχίλιοι καὶ πεντακόσιοι καὶ πεντήκοντα = 603,550
 num	theoldtestamenti00unknuoft	287	1	Ἰούδα	Ἰούδα	Ἰούδα	Ἰούδα	image (3x): smooth breathing on the capital, as transcribed
 num	theoldtestamenti00unknuoft	287	2	Ἰούδα	Ἰούδα	Ἰούδα	Ἰούδα	image (3x): smooth breathing on the capital, as transcribed
 num	theoldtestamenti00unknuoft	287	2	υἱὸς	υἱὸς	υἱὸς	υἱὸς	image (3x): grave before the capitalized name (not a quotation)
@@ -18479,6 +18504,10 @@ num	theoldtestamenti00unknuoft	288	23	kal	καὶ	καὶ	καὶ	class R5: Lati
 num	theoldtestamenti00unknuoft	288	24	viol	υἱοὶ	υἱοὶ	υἱοὶ	image (3x): grave before capitalized name, as printed
 num	theoldtestamenti00unknuoft	288	24	Ἰσραὴλ	Ἰσραὴλ	Ἰσραὴλ	Ἰσραὴλ	image (3x): smooth breathing on capital
 num	theoldtestamenti00unknuoft	288	24	Μωυσῇ:	Μωυσῇ:	Μωυσῇ·	Μωυσῇ·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
+num	theoldtestamenti00unknuoft	288	3	-	-	τριάκοντα	τριάκοντα	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 2:21 δύο καὶ τριάκοντα χιλιάδες καὶ τετρακόσιοι = 32,400 (1:35 has 32,300)
+num	theoldtestamenti00unknuoft	288	11	-	-	ἑξήκοντα	ἑξήκοντα	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 2:26 δύο καὶ ἑξήκοντα χιλιάδες καὶ πεντα-κόσιοι = 62,500 (1:39 has 62,700)
+num	theoldtestamenti00unknuoft	288	8	-	-	ὀκτακισχίλιοι	ὀκτακισχίλιοι	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 2:24 ἑκατὸν χιλιάδες καὶ ὀκτακισχίλιοι καὶ ἑκατόν = 108,100
+num	theoldtestamenti00unknuoft	288	21	-	-	ἑξακόσιαι	ἑξακόσιαι	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 2:32 ἑξακόσιαι χιλιάδες καὶ τρισχίλιοι πεντακόσιοι πεντήκοντα = 603,550
 num	theoldtestamenti00unknuoft	289	3	"Kal	τΚαὶ	Καὶ	Καὶ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
 num	theoldtestamenti00unknuoft	289	3	ai	αἱ	αἱ	αἱ	class R5: Latin-letter substitution in OCR; c read from the image strip
 num	theoldtestamenti00unknuoft	289	3	Ἀαρὼν	Ἀαρὼν	Ἀαρὼν	Ἀαρὼν	image (3x): smooth breathing on capital
@@ -18902,6 +18931,7 @@ num	theoldtestamenti00unknuoft	295	30	διακόσιοι:	διακόσιοι:	δ
 num	theoldtestamenti00unknuoft	295	30	Mepapei,	Μεραρεί,	Μεραρεί,	Μεραρεί,	class R5: Latin-letter substitution in OCR; c read from the image strip
 num	theoldtestamenti00unknuoft	295	15	-	-	Καάθ,	Καάθ,	image (3x): acute on the second α, Καάθ, as printed (elsewhere Καὰθ)
 num	theoldtestamenti00unknuoft	295	25	-	-	καὶ	καὶ	ambiguous: grave on καὶ (δὲ καὶ δῆμος) prints slightly broken; read grave
+num	theoldtestamenti00unknuoft	295	14	-	-	δισχίλιοι	δισχίλιοι	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 4:36 δισχίλιοι διακόσιοι πεντήκοντα = 2,250
 num	theoldtestamenti00unknuoft	296	1	ois	οὺς	οὓς	οὓς	image (3x): rough breathing + grave (compact d shape), οὓς
 num	theoldtestamenti00unknuoft	296	1	Ἀαρὼν	Ἀαρὼν	Ἀαρὼν	Ἀαρὼν	image (3x): smooth breathing on Ἀαρὼν
 num	theoldtestamenti00unknuoft	296	1	χειρὶ	χειρὶ	χειρὶ	χειρὶ	image (3x): grave before a proper name (not a quotation)
@@ -18956,6 +18986,7 @@ num	theoldtestamenti00unknuoft	296	28	υἱοῖς +9	υἱοῖς +9	υἱοῖ
 num	theoldtestamenti00unknuoft	296	29	Ἰσραήλ,	Ἰσραήλ, +᾽	Ἰσραήλ,	Ἰσραήλ,	image (3x): smooth breathing on Ἰσραήλ/Ἰσραὴλ
 num	theoldtestamenti00unknuoft	296	29	ἔσται.	ἔσται. +ι. "ὁ	ἔσται.	ἔσται.	class R3: OCR appended accent-row or margin junk; c read from the image strip
 num	theoldtestamenti00unknuoft	296	29	Kal	καὶ	καὶ	καὶ	class R5: Latin-letter substitution in OCR; c read from the image strip
+num	theoldtestamenti00unknuoft	296	7	-	-	ὀκτακισχίλιοι	ὀκτακισχίλιοι	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 4:48 ὀκτακισχίλιοι πεντακόσιοι ὀγδοήκοντα = 8,580
 num	theoldtestamenti00unknuoft	297	1	ἔσται:	ἔσται:	ἔσται·	ἔσται·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 num	theoldtestamenti00unknuoft	297	2	Kal	τ +καὶ	Καὶ	Καὶ	image (3x): καὶ/Καὶ with grave; OCR fused the verse superscript or lost the words
 num	theoldtestamenti00unknuoft	297	2	"Λάλησον	"Λάλησον	Λάλησον	Λάλησον	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
@@ -19377,6 +19408,8 @@ num	theoldtestamenti00unknuoft	302	33	πέντε:	πέντε:	πέντε·	πέ�
 num	theoldtestamenti00unknuoft	302	33	Ἐλεισὰφ	Ἐλεισὰφ	Ἐλεισὰφ	Ἐλεισὰφ	image (3x): smooth breathing on Ἐλιὰβ, Ἐλισοὺρ, Ἐδισούρ, Ἐλεισὰφ
 num	theoldtestamenti00unknuoft	302	33	Ραγουήλ.	Ραγουήλ.	Ῥαγουήλ.	Ῥαγουήλ.	image (3x): rough breathing on Ῥουβήν, Ῥαγουήλ; Ῥουβήν acute before comma
 num	theoldtestamenti00unknuoft	302	33	8TH +48	15.:Ὁ7).48	Τῇ	Τῇ	image (3x): reads as page file (circumflexes, ano teleia; superscript numbers not text)
+num	theoldtestamenti00unknuoft	302	6	-	-	κριοὺς	κριοὺς	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 7:29 κριοὺς πέντε, ἀμνάδας: no τράγους πέντε printed
+num	theoldtestamenti00unknuoft	302	23	-	-	κριοὺς	κριοὺς	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 7:41 κριοὺς / πέντε, ἀμνάδας: no τράγους πέντε printed
 num	theoldtestamenti00unknuoft	303	1	Ἐφράιμ,	Ἐφράιμ,	Ἐφράιμ,	Ἐφράιμ,	image (3x): smooth breathing (apostrophe shape) on the capital
 num	theoldtestamenti00unknuoft	303	1	“EXuoapa	Ἐ̓λισαμὰ	Ἐλισαμὰ	Ἐλισαμὰ	image (3x): smooth breathing (apostrophe shape) on the capital
 num	theoldtestamenti00unknuoft	303	1	υἱὸς	υἱὸς	υἱὸς	υἱὸς	image (3x): accent as transcribed before a name (not a quotation)
@@ -20000,6 +20033,7 @@ num	theoldtestamenti00unknuoft	311	28	κρέα᾽	κρέα᾽	κρέα·	κρέ�
 num	theoldtestamenti00unknuoft	311	28	Tis	Τίς	Τίς	Τίς	class R5: Latin-letter substitution in OCR; c read from the image strip
 num	theoldtestamenti00unknuoft	311	29	Αἰγυπτῳ"	Αἰγύπτῳ"	Αἰγύπτῳ·	Αἰγύπτῳ·	image (3x): smooth breathing on the capital
 num	theoldtestamenti00unknuoft	311	29	ὑυμιν	ὑμιν	ὑμῖν	ὑμῖν	image (3x): rough breathing + circumflex
+num	theoldtestamenti00unknuoft	311	22	-	-	εἶδες	εἶδες	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 11:16 οὓς αὐτός σοι / εἶδες
 num	theoldtestamenti00unknuoft	312	1	“odx	""οὐχ	οὐχ	οὐχ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
 num	theoldtestamenti00unknuoft	312	1	οὐδὲ +19	οὐδὲ +19	οὐδὲ	οὐδὲ	class R3: OCR appended accent-row or margin junk; c read from the image strip
 num	theoldtestamenti00unknuoft	312	2	ἡμέρας"	ἡμέρας.	ἡμέρας·	ἡμέρας·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
@@ -20129,6 +20163,8 @@ num	theoldtestamenti00unknuoft	313	29	Ἀαρὼν	Ἀαρὼν	Ἀαρὼν	Ἀ
 num	theoldtestamenti00unknuoft	313	29	“kal	"'καὶ	καὶ	καὶ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
 num	theoldtestamenti00unknuoft	313	29	Ἀαρὼν	Ἀαρὼν	Ἀαρὼν	Ἀαρὼν	image (3x): smooth breathing
 num	theoldtestamenti00unknuoft	313	1	-	-	ὡσεὶ	ὡσεὶ	image (3x): rough breathing only on ω, no circumflex
+num	theoldtestamenti00unknuoft	313	4	-	-	ψυγμοὺς	ψυγμοὺς	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 11:32 ψυγμοὺς
+num	theoldtestamenti00unknuoft	313	17	-	-	τρεῖς	τρεῖς	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 12:4 Ἐξέλθατε ὑμεῖς οἱ τρεῖς τὴν σκηνὴν: no εἰς printed here (the next clause has εἰς τὴν σκηνὴν)
 num	theoldtestamenti00unknuoft	314	1	συνεπιθῆ	συνεπιθῆ	συνεπιθῇ	συνεπιθῇ	image (3x): iota subscript under eta
 num	theoldtestamenti00unknuoft	314	2	ἡμάρτομεν"	ἡμάρτομεν"	ἡμάρτομεν·	ἡμάρτομεν·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 num	theoldtestamenti00unknuoft	314	2	“py	"“μὴ	μὴ	μὴ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
@@ -20498,6 +20534,7 @@ num	theoldtestamenti00unknuoft	317	31	TO	Τὸ	τὸ	τὸ	image (3x): diacritic
 num	theoldtestamenti00unknuoft	317	31	σπερμα	σπερμα	σπέρμα	σπέρμα	image (3x): diacritics as transcribed; OCR dropped or misread them
 num	theoldtestamenti00unknuoft	317	31	αὐτου	αὐτου	αὐτοῦ	αὐτοῦ	image (3x): diacritics as transcribed; OCR dropped or misread them
 num	theoldtestamenti00unknuoft	317	31	αὐτὴν.	αὐτὴν.	αὐτήν.	αὐτήν.	image (3x): diacritics as transcribed; OCR dropped or misread them
+num	theoldtestamenti00unknuoft	317	27	-	-	κακόν;	κακόν;	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 14:23 a question mark (;) after κακόν
 num	theoldtestamenti00unknuoft	318	1	356	5ὺ	ὁ	ὁ	image (3x): superscript verse number before the word, not text; word as read
 num	theoldtestamenti00unknuoft	318	1	Ἀμαλὴκ	Ἀμαλὴκ	Ἀμαλὴκ	Ἀμαλὴκ	image (3x): smooth breathing on the capital
 num	theoldtestamenti00unknuoft	318	1	ev	ἐν	ἐν	ἐν	class R5: Latin-letter substitution in OCR; c read from the image strip
@@ -21296,7 +21333,8 @@ num	theoldtestamenti00unknuoft	329	28	6	ὁ	ὁ	ὁ	class R6 (OCR letters differ
 num	theoldtestamenti00unknuoft	329	29	ἑσπέ-	ἕσπέ-	ἑσπέ-	ἑσπέ-	image (3x): reads as page (smooth breathings on Ἰ/Ἀ/Ἐ; Αὕτη and Ὅταν rough; ᾗ rough+circumflex with iota subscript; acute before capitalized quotation and enclitic; ano teleia; superscript numbers not text)
 num	theoldtestamenti00unknuoft	329	30	ρας"	ρας"	ρας·	ρας·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 num	theoldtestamenti00unknuoft	329	30	Ἰσραὴλ	Ἰσραὴλ	Ἰσραὴλ	Ἰσραὴλ	image (3x): reads as page (smooth breathings on Ἰ/Ἀ/Ἐ; Αὕτη and Ὅταν rough; ᾗ rough+circumflex with iota subscript; acute before capitalized quotation and enclitic; ano teleia; superscript numbers not text)
-num	theoldtestamenti00unknuoft	329	1	ἢ	ἢ	ἣ	ἣ	image (3x): compact d-shaped breathing+accent = rough + grave (ἣ), not smooth ἢ; compared with ἀπὸ beside it
+num	theoldtestamenti00unknuoft	329	1	ἢ	ἢ	ἣ	ἢ	image (8-12x), rechecked 2026-11-28: breathing is a comma-shaped smooth mark with a separate grave, identical to ἂν on line 6 and ἢ Γὼγ (Num 24:7, leaf 341); not the closed d-shaped rough+grave of ὃ (leaf 328 l26); smooth + grave = ἢ (both OCRs agree)
+num	theoldtestamenti00unknuoft	329	6	-	-	ἂν	ἂν	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 18:32 two words, ὅτι ἂν (smooth + grave on ἂν)
 num	theoldtestamenti00unknuoft	330	1	∅	νόμιμον	νόμιμον	νόμιμον	class R0: OCR lost the word in extraction; c read from the image strip
 num	theoldtestamenti00unknuoft	330	1	∅	αἰώνιον.	αἰώνιον.	αἰώνιον.	class R0: OCR lost the word in extraction; c read from the image strip
 num	theoldtestamenti00unknuoft	330	1	∅	τα +0	Ὁ	Ὁ	image (3x): reads as page (Ὁ rough; ἡ rough no accent; ὁ article; smooth breathing on Ἰ; acute before enclitic; brown speck on τ at L26 is not ink of the text; superscript numbers not text)
@@ -21683,6 +21721,7 @@ num	theoldtestamenti00unknuoft	334	28	Kai	“5καὶ	καὶ	καὶ	class R5+R
 num	theoldtestamenti00unknuoft	334	29	Ἰσραὴλ	Ἰσραὴλ	Ἰσραὴλ	Ἰσραὴλ	image (3x): smooth breathing on the capital
 num	theoldtestamenti00unknuoft	334	29	ταύτας:	ταύτας:	ταύτας·	ταύτας·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 num	theoldtestamenti00unknuoft	334	29	Ἰσραὴλ	Ἰσραὴλ	Ἰσραὴλ	Ἰσραὴλ	image (3x): smooth breathing on the capital
+num	theoldtestamenti00unknuoft	334	28	-	-	Ἀμμάν·	Ἀμμάν·	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 21:24 Ἀμμάν first, then Ἀμμών later in the line
 num	theoldtestamenti00unknuoft	335	1	ev	ἐν	ἐν	ἐν	class R5: Latin-letter substitution in OCR; c read from the image strip
 num	theoldtestamenti00unknuoft	335	1	Αμορραίων,	ΤΌ, +Αμορραίων,	Ἀμορραίων,	Ἀμορραίων,	image (3x): smooth breathing on the capital; punctuation as transcribed
 num	theoldtestamenti00unknuoft	335	1	ev	ἐν +δις	ἐν	ἐν	class R5+R3: Latin-letter substitution in OCR; OCR appended accent-row or margin junk; c read from the image strip
@@ -22180,6 +22219,7 @@ num	theoldtestamenti00unknuoft	341	30	BoXiow	βολίσιν	βολίσιν	βο�
 num	theoldtestamenti00unknuoft	341	15	-	-	ὕπνῳ,	ὕπνῳ,	image (4x): small speck before ὕπνῳ on the baseline, not a mark; ignored
 num	theoldtestamenti00unknuoft	341	24	-	-	ἢ	ἢ	image (8x): smooth breathing + grave (ἢ), not ἡ; kept as printed
 num	theoldtestamenti00unknuoft	341	26	-	-	ὡδήγησεν	ὡδήγησεν	image (8x): rough breathing on ω, acute on η; kept as printed
+num	theoldtestamenti00unknuoft	341	12	-	-	ἀληθινῶς	ἀληθινῶς	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 24:3 adverb ἀληθινῶς with circumflex (24:15 has ἀληθινὸς)
 num	theoldtestamenti00unknuoft	342	1	ϑκατακλιθεὶς	ϑκατακλιθεὶς	κατακλιθεὶς	κατακλιθεὶς	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
 num	theoldtestamenti00unknuoft	342	1	ws	ὡς	ὡς	ὡς	class R5: Latin-letter substitution in OCR; c read from the image strip
 num	theoldtestamenti00unknuoft	342	1	σκύμνος" +9	σκύμνος" +9	σκύμνος·	σκύμνος·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
@@ -22231,6 +22271,7 @@ num	theoldtestamenti00unknuoft	342	32	Ἰακώβ,	Ἰακώβ,	Ἰακώβ,	Ἰ
 num	theoldtestamenti00unknuoft	342	12	-	-	ἢ	ἢ	image (4x): smooth breathing + grave (ἢ); kept as printed
 num	theoldtestamenti00unknuoft	342	32	-	-	Ἰακώβ,	Ἰακώβ,	ambiguous: ink smudge under ακ; letters clear, read Ἰακώβ
 num	theoldtestamenti00unknuoft	342	33	-	-	σωζόμενον	σωζόμενον	image (3x): no iota subscript printed under ω; kept as printed
+num	theoldtestamenti00unknuoft	342	18	-	-	ἀληθινὸς	ἀληθινὸς	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 24:15 adjective ἀληθινὸς (24:3 has ἀληθινῶς)
 num	theoldtestamenti00unknuoft	343	1	Ἀμαλὴκ	Ἀμαλὴκ	Ἀμαλὴκ	Ἀμαλὴκ	image (3x): smooth breathing
 num	theoldtestamenti00unknuoft	343	2	Ἀρχὴ	Ἀρχὴ	Ἀρχὴ	Ἀρχὴ	image (3x): smooth breathing
 num	theoldtestamenti00unknuoft	343	2	ἐθνών	ἐθνών	ἐθνῶν	ἐθνῶν	image (3x): circumflex (and iota subscript) printed as transcribed
@@ -22556,6 +22597,7 @@ num	theoldtestamenti00unknuoft	346	24	∅	Σουτάλα:	Σουτάλα·	Σο�
 num	theoldtestamenti00unknuoft	346	24	∅	Ἐδέν,	Ἐδέν,	Ἐδέν,	image (3x): smooth breathing
 num	theoldtestamenti00unknuoft	346	24	∅	δῆμος	δῆμος	δῆμος	class R0: OCR lost the word in extraction; c read from the image strip
 num	theoldtestamenti00unknuoft	346	19	-	-	ἢ	ἢ	image (4x): smooth breathing + grave
+num	theoldtestamenti00unknuoft	346	11	-	-	Κάρα.	Κάρα.	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 26:46 Κ, not Σ
 num	theoldtestamenti00unknuoft	347	1	ἘἜδενεί. +4“	Ἐδενεί.	Ἐδενεί.	Ἐδενεί.	image (3x): smooth breathing
 num	theoldtestamenti00unknuoft	347	1	οὗτοι	“οὗτοι	οὗτοι	οὗτοι	class R6 (OCR letters differ): the other OCR reading agrees with c
 num	theoldtestamenti00unknuoft	347	1	Ἔφράιμ	Ἔφράιμ	Ἐφράιμ	Ἐφράιμ	image (3x): smooth breathing
@@ -23431,6 +23473,7 @@ num	theoldtestamenti00unknuoft	358	30	∅	ἀφεῖλον	ἀφεῖλον	ἀ�
 num	theoldtestamenti00unknuoft	358	30	∅	Κυρίῳ,	Κυρίῳ,	Κυρίῳ,	class R0: OCR lost the word in extraction; c read from the image strip
 num	theoldtestamenti00unknuoft	358	30	∅	ἐξ	ἓξ	ἓξ	image (3x): compact d-shape mark, rough breathing + grave
 num	theoldtestamenti00unknuoft	358	30	∅	καὶ	καὶ	καὶ	class R0: OCR lost the word in extraction; c read from the image strip
+num	theoldtestamenti00unknuoft	358	4	-	-	τριάκοντα	τριάκοντα	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 31:36 τριακόσιαι καὶ τριάκοντα χιλιάδες καὶ πεντακισχίλιοι καὶ πεντακόσιοι = 335,500
 num	theoldtestamenti00unknuoft	359	1	παρὰ.	παρὰ.	παρὰ	παρὰ	image (3x): light speck after παρὰ, not a period
 num	theoldtestamenti00unknuoft	359	2	53 +ἄρχων	53 +ἄρχων	άρχων	άρχων	image (3x): continuation of χιλι-άρχων, acute only, no breathing; margin 53 is not text
 num	theoldtestamenti00unknuoft	359	2	“Kal	53καὶ	καὶ	καὶ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
@@ -24210,6 +24253,7 @@ num	theoldtestamenti00unknuoft	368	29	TO	τὸ	τὸ	τὸ	class R5: Latin-lette
 num	theoldtestamenti00unknuoft	368	29	yap	γὰρ	γὰρ	γὰρ	class R5: Latin-letter substitution in OCR; c read from the image strip
 num	theoldtestamenti00unknuoft	368	29	THY	τὴν	τὴν	τὴν	class R5: Latin-letter substitution in OCR; c read from the image strip
 num	theoldtestamenti00unknuoft	368	30	Tod	τοῦ	τοῦ	τοῦ	class R5: Latin-letter substitution in OCR; c read from the image strip
+num	theoldtestamenti00unknuoft	368	2	-	-	ἐπιρίψει	ἐπιρίψει	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Num 35:20 ἐπιρίψει (ει), not ἐπιρίψῃ; 35:22 has ἐπιρίψῃ
 num	theoldtestamenti00unknuoft	369	1	ἐπ	ἐπ	ἐπ᾽	ἐπ᾽	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 num	theoldtestamenti00unknuoft	369	1	ἀλλ	αλλ᾽	ἀλλ᾽	ἀλλ᾽	image (3x): smooth breathing + grave, elision mark
 num	theoldtestamenti00unknuoft	369	1	αἵματος	αἰἱματος	αἵματος	αἵματος	class R6 (OCR letters differ): the other OCR reading agrees with c

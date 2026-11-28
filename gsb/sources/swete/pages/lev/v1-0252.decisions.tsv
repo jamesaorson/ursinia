@@ -151,3 +151,4 @@ lev	theoldtestamenti00unknuoft	252	28	mag	πᾶς	πᾶς	πᾶς	class R5: Lati
 lev	theoldtestamenti00unknuoft	252	28	OS	ὃς	ὃς	ὃς	class R5: Latin-letter substitution in OCR; c read from the image strip
 lev	theoldtestamenti00unknuoft	252	28	εαν +{21	ἐὰν +21	ἐὰν	ἐὰν	image (3x): reads as in the page file; OCR dropped or garbled diacritics, Latin look-alikes or margin numbers
 lev	theoldtestamenti00unknuoft	252	30	ὃ +22	ὃ +22	ὁ	ὁ	image (3x): ὁ rough breathing only, no accent; OCR read margin 22
+lev	theoldtestamenti00unknuoft	252	9	-	-	νιφήσεται	νιφήσεται	checked against the image on 2026-11-28 (3x zoom) after a translator doubt; as printed: Lev 15:12 νιφήσεται
