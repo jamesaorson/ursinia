@@ -17,6 +17,8 @@
 
 (lemma "ἤδη"(sense already (gloss "already") (why "Already, now by this time (Genesis 27:36 ἤδη δεύτερον τοῦτο; John 4:35). (LXX form supplied.)")))
 
+(lemma "ἡδονή" (sense pleasure (gloss "pleasure" "pleasures") (why "(LXX, supplied.) Pleasure, delight, and of food its pleasant taste: ἦν ἡ ἡδονὴ αὐτοῦ ὡσεὶ γεῦμα ἐνκρὶς ἐξ ἐλαίου (Numbers 11:8); Luke 8:14; Titus 3:3; James 4:1.")))
+
 (lemma "ἥδυσμα" (sense spice (gloss "spice" "spices") (why "(LXX, supplied.) What sweetens, a spice, aromatic (Exodus 30:23 λάβε ἡδύσματα; 30:34; 35:8, 28). Tabernacle term: always \"spice\"; kept apart from ἡδυσμός \"sweetening\". ἄρωμα (Mark 16:1), when it comes, needs another word.")))
 
 (lemma "ἡδυσμός" (sense sweetening (gloss "sweetening") (why "(LXX, supplied.) A sweetening, seasoning, from ἡδύνω (Exodus 30:34 χαλβάνην ἡδυσμοῦ, \"galbanum of sweetening\"). Kept apart from ἥδυσμα \"spice\", of the same root.")))
@@ -43,13 +45,16 @@
 
 (lemma "ἡμίονος" (sense mule (gloss "mule" "mules") (why "(LXX, supplied.) A mule, half-donkey (Genesis 12:16).")))
 
+(lemma "ἡμίσευμα" (sense half-share (gloss "half share" "half shares") (why "(LXX, supplied.) A half portion, the half into which the spoil was divided (Numbers 31:36 καὶ ἐγενήθη τὸ ἡμίσευμα ἡ μερὶς τῶν ἐκπεπορευμένων εἰς τὸν πόλεμον; 31:42-43, 47). \"Half share\" keeps it apart from ἥμισυς \"half\", which stands beside it in 31:29-30.")))
+
 (lemma "ἥμισυς" (sense half (gloss "half" "halves") (why "Half; τὸ ἥμισυ \"the half\" (Exodus 24:6, half the blood; Mark 6:23; Luke 19:8), and in measures καὶ ἡμίσους \"and half\" (Exodus 25:10, two cubits and half). It shares \"half\" with διχοτόμημα, a half cut off: English has one word.")))
 
 (lemma "ἡνίκα" (sense when (gloss "when") (why "At the time when, when (Genesis 6:1; 2 Corinthians 3:15-16, quoting Exodus 34:34). It shares \"when\" with ὅτε: both are plain temporal \"when\", and the fuller \"at the time when\" would put an unbracketed \"the\" in the text; the alignment shows which Greek word stands behind it.")))
 
 (lemma "ἧπαρ" (sense liver (gloss "liver" "livers") (why "(LXX, supplied.) The liver, seat of the passions (Genesis 49:6 μὴ ἐρίσαι τὰ ἥπατά μου, \"may my livers not strive\").")))
 
-(lemma "Ἤρ" (sense name (gloss "Er") (why "(LXX, supplied.) Judah's firstborn by Shua's daughter, put to death by God (Genesis 38:3-7; 46:12); Luke 3:28 has another Ἤρ. Traditional English Er, indeclinable in Greek.")))
+(lemma "Ἤρ" (sense name (gloss "Er") (why "(LXX, supplied.) Judah's firstborn by Shua's daughter, put to death by God (Genesis 38:3-7; 46:12); Luke 3:28 has another Ἤρ. Traditional English Er, indeclinable in Greek."))
+  (sense ar (gloss "Ar") (why "(LXX, supplied.) The town of Moab on the Arnon, κατοικίσαι Ἤρ (Numbers 21:15). The Greek spells it like Judah's son, a little differently from the Hebrew name; traditional English of Numbers, Ar. Chosen by override.")))
 
 (lemma "Ἡρώων" (sense name (gloss "Heroes") (why "(LXX, supplied.) The first part of the city name Ἡρώων πόλις, \"city of heroes\" (Heroonpolis), where the Septuagint has Joseph meet Jacob (Genesis 46:28-29; the Hebrew has Goshen). Swete capitalizes it as a name; the genitive plural of ἥρως, kept undeclined in English: \"Heroes city\".")))
 

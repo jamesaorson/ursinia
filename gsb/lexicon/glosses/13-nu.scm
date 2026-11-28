@@ -4,15 +4,35 @@
 
 (lemma "Ναασσών" (sense name (gloss "Nahshon") (why "Amminadab's son, brother of Elisheba (Exodus 6:23); Matthew 1:4 and Luke 3:32 Ναασσών, the same man (KJV Naasson). Traditional English Nahshon.")))
 
+(lemma "Ναβεί" (sense name (gloss "Nahbi") (why "(LXX, supplied.) Nahbi son of Vophsi, the spy from Naphtali (Numbers 13:14). Greek Ναβεί, indeclinable; traditional English Nahbi.")))
+
+(lemma "Ναβαύ" (sense name (gloss "Nebo") (why "(LXX, supplied.) Mount Nebo, from which Moses sees the land (Numbers 27:12 τοῦτο τὸ ὄρος Ναβαύ, where the Hebrew names the range Abarim; Deuteronomy 32:49), and the town of Reuben (Numbers 32:3, 38). Greek Ναβαύ, indeclinable; the Greek gives the name Nebo, so the English follows it: traditional English Nebo.")))
+
+(lemma "Νάβαυ" (sense name (gloss "Nobah") (why "(LXX, supplied.) Nobah, a man of Manasseh who took Kenath and its villages and named them after himself (Numbers 32:42 καὶ Νάβαυ ἐπορεύθη). Greek Νάβαυ, indeclinable, accented on the first syllable in Swete, unlike the town and mount Ναβαύ \"Nebo\" (32:3); the Hebrew Nobah, traditional English Nobah.")))
+
 (lemma "Ναβαιώθ" (sense name (gloss "Nebaioth") (why "(LXX, supplied.) Ishmael's firstborn (Genesis 25:13; 28:9); Greek Ναβαιώθ, traditional English Nebaioth.")))
 
 (lemma "Ναβδεήλ" (sense name (gloss "Adbeel") (why "(LXX, supplied.) A son of Ishmael (Genesis 25:13), Greek Ναβδεήλ for the Hebrew Adbeel, traditional English Adbeel. The Greek also lists a Ναβδεήλ among Dedan's sons (25:3), where the Hebrew has none; one Greek name, one English.")))
+
+(lemma "Νάβωθ" (sense name (gloss "Nobah") (why "(LXX, supplied.) The name Nobah gave Kenath (Numbers 32:42 ἐπωνόμασεν αὐτὰς Νάβωθ ἐκ τοῦ ὀνόματος αὐτοῦ), Hebrew Nobah: the Greek spells the town Νάβωθ beside the man Νάβαυ, but \"after his name\" says it is the same name, so traditional English Nobah. The same Greek spelling is Naboth of Jezreel in Kings, who will need his own sense. Indeclinable.")))
 
 (lemma "Ναδάβ" (sense name (gloss "Nadab") (why "(LXX, supplied.) Aaron's firstborn (Exodus 6:23), Greek Ναδάβ; traditional English Nadab.")))
 
 (lemma "ναί" (sense yes (gloss "yes") (why "Yes, truly (Genesis 17:19; Matthew 5:37; Revelation 22:20).")))
 
+(lemma "Ναθαναήλ" (sense name (gloss "Nethanel") (why "(LXX, supplied form.) Zuar's son, leader of Issachar (Numbers 1:8; 2:5); the Hebrew Nethanel, traditional English Nethanel. John 1:45-49 has the same Greek name for another man, traditionally Nathanael in English: that one will need a sense of its own when the New Testament is done.")))
+
 (lemma "Ναΐδ" (sense name (gloss "Nod") (why "(LXX, supplied.) The land of Genesis 4:16: Greek Ναΐδ, traditional English \"Nod\".")))
+
+(lemma "Ναμβρά" (sense name (gloss "Nimrah") (why "(LXX, supplied.) A town east of the Jordan asked for by Reuben and Gad (Numbers 32:3), Greek Ναμβρά; traditional English Nimrah. Indeclinable.")))
+
+(lemma "Ναμουήλ" (sense name (gloss "Nemuel") (why "(LXX, supplied.) Eliab's son, of Reuben (Numbers 26:9), and Simeon's son (26:12; Ἰεμουήλ, Jemuel, at Genesis 46:10), Greek Ναμουήλ; traditional English Nemuel.")))
+
+(lemma "Ναμουηλεί" (sense name (gloss "Nemuelite") (why "(LXX, supplied.) The clan of Nemuel (Ναμουήλ), δῆμος ὁ Ναμουηλεί (Numbers 26:12); traditional English Nemuelites.")))
+
+(lemma "Ναμράμ" (sense name (gloss "Nimrah") (why "(LXX, supplied.) Numbers 32:36 καὶ Ναμρὰμ καὶ τὴν Βαιθαράν, where the Hebrew has Beth-nimrah: the Greek gives the town as Ναμράμ, a spelling of the Nimrah of 32:3 (Ναμβρά), so the same English, Nimrah. Indeclinable.")))
+
+(lemma "νάπη" (sense glen (gloss "glen" "glens") (why "(LXX, supplied.) A wooded valley, glen: καὶ ἐνεκαθήμεθα ἐν νάπῃ σύνεγγυς οἴκου Φογώρ (Deuteronomy 3:29). \"Glen\" keeps it apart from φάραγξ \"ravine\" and κοιλάς \"valley\".")))
 
 (lemma "ναρκάω" (sense grow-numb (verb "grow numb" "grew numb" "grown numb") (gloss "grow numb" "grew numb" "grows numb" "growing numb" "grown numb") (why "(LXX, supplied.) To grow numb, stiff (Genesis 32:25, 32 ἐνάρκησεν τὸ πλάτος τοῦ μηροῦ Ἰακώβ, after the wrestling).")))
 
@@ -69,6 +89,8 @@
 
 (lemma "νίπτω" (sense wash (gloss "wash" "washed" "washes" "washing") (why "To wash part of the body, hands or feet (Genesis 18:4 νιψάτω τοὺς πόδας ὑμῶν; John 13:5-14). Kept apart from λούω (the whole body) and πλύνω (clothes).")))
 
+(lemma "νιφετός" (sense snowfall (gloss "snowfall") (why "(LXX, supplied.) Falling snow, a snowstorm: ὡσεὶ νιφετὸς ἐπὶ χόρτον (Deuteronomy 32:2). Kept apart from χιών \"snow\".")))
+
 (lemma "Νοεμά" (sense name (gloss "Naamah") (why "(LXX, supplied.) Genesis 4:22, traditional English Naamah.")))
 
 (lemma "Νοεμάν" (sense name (gloss "Naaman") (why "(LXX, supplied.) A son of Benjamin's line (Genesis 46:21), Greek Νοεμάν (Luke 4:27 Ναιμάν for the Syrian); traditional English Naaman.")))
@@ -85,9 +107,17 @@
 
 (lemma "νοσσιά" (sense nest (gloss "nest" "nests") (why "(LXX, supplied.) A nest, a brood (Genesis 6:14, the ark made in \"nests\", compartments). The literal layer keeps \"nests\".")))
 
+(lemma "νοσσός" (sense nestling (gloss "nestling" "nestlings") (why "A young bird, nestling (νοσσιά \"nest\"): δύο νοσσοὺς περιστερῶν \"two nestlings of doves\", the poor person's offering (Leviticus 5:7, 11; Luke 2:24, quoting Leviticus 12:8). \"Nestling\" keeps its link with \"nest\" and apart from νέος \"young\".")))
+
 (lemma "νότος" (sense south (gloss "south") (why "The south wind, the south (Exodus 14:21, ἐν ἀνέμῳ νότῳ βιαίῳ, a south wind; Luke 12:55; Acts 27:13; Matthew 12:42, the queen of the south).")))
 
 (lemma "νοῦς" (sense intellect (gloss "intellect" "intellects") (why "The mind as the faculty of perceiving and judging, intellect (Exodus 7:23, Pharaoh did not apply his intellect even to this; Luke 24:45; Romans 12:2; 1 Corinthians 2:16). \"Intellect\" because \"mind\" is διάνοια's, as διάνοια's entry foresaw.")))
+
+(lemma "Νουά" (sense name (gloss "Noah") (why "(LXX, supplied.) The second of Zelophehad's daughters (Numbers 26:33; 27:1; 36:11), Hebrew Noa. Greek Νουά, indeclinable; traditional English Noah. Unavoidably the same English as Νῶε (Noah of the flood), a different Greek and Hebrew name; the Greek on hover tells them apart.")))
+
+(lemma "νυκτερίς" (sense bat (gloss "bat" "bats") (why "(LXX, supplied.) The bat, the night creature (νύξ \"night\"), last of the flying things not to be eaten (Leviticus 11:19; Deuteronomy 14:18).")))
+
+(lemma "νυκτικόραξ" (sense night-raven (gloss "night raven" "night ravens") (plural "night ravens") (why "(LXX, supplied.) The \"night raven\" (νύξ + κόραξ \"raven\"), a night bird, perhaps an owl, among the birds not to be eaten (Leviticus 11:17; Deuteronomy 14:16). The English keeps the Greek compound.")))
 
 (lemma "νυμφαγωγός" (sense groomsman (person) (gloss "groomsman" "groomsmen") (why "(LXX, supplied.) The one who leads the bride (νύμφη) to the groom: the bridegroom's friend, a groomsman (Genesis 21:22, 32; 26:26), where the Hebrew has \"friend\".")))
 
@@ -105,6 +135,8 @@
   (sense now
     (gloss "now")
     (why "The temporal adverb \"now\" (Genesis 2:23; 3:22).")))
+
+(lemma "νυνί" (sense now (gloss "now") (why "The emphatic form of νῦν, \"now\" (Deuteronomy 10:22, νυνὶ δὲ ἐποίησέν σε; Romans 3:21; 1 Corinthians 13:13). It shares \"now\" with νῦν: English has no separate emphatic word, and the alignment shows which. (LXX form supplied.)")))
 
 (lemma "νύξ"
   (sense night

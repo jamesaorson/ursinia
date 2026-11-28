@@ -15,6 +15,8 @@
 
 (lemma "θάλλω" (sense flourish (gloss "flourish" "flourished" "flourishes" "flourishing") (why "(LXX, supplied.) To bloom, thrive, flourish (Genesis 40:10, the vine flourishing).")))
 
+(lemma "θάλπω" (sense warm (gloss "warm" "warmed" "warms" "warming") (why "To warm, keep warm, of a bird on its nest: ἡ μήτηρ θάλπῃ ἐπὶ τῶν νοσσῶν (Deuteronomy 22:6); figuratively, to cherish, as a nurse her children (1 Thessalonians 2:7; Ephesians 5:29). \"Warm\", the plain sense, for both.")))
+
 (lemma "Θαμάρ" (sense name (gloss "Tamar") (why "Tamar (Matthew 1:3; Genesis 38). In Genesis 14:7 Ἁσασὰν Θαμάρ, Hazazon-tamar, the place name's second word.")))
 
 (lemma "Θαμνά" (sense name (gloss "Timna") (why "(LXX, supplied.) Timna, the concubine of Eliphaz and sister of Lotan, and a chief of Esau (Genesis 36:12, 22, 40), traditional English Timna. The town Timnah (Genesis 38:12) is spelled the same in Greek; give it its own sense when met."))
@@ -25,6 +27,8 @@
     (dative "by")
     (gloss "death")
     (why "Death. The dative in θανάτῳ ἀποθανεῖσθε is \"by death\".")))
+
+(lemma "θανατηφόρος" (sense death-bearing (gloss "death-bearing") (why "Bringing death (θάνατος + φέρω): Numbers 18:22 λαβεῖν ἁμαρτίαν θανατηφόρον, to take death-bearing sin; James 3:8, the tongue μεστὴ ἰοῦ θανατηφόρου. \"Death-bearing\" keeps the two roots. (LXX form supplied.)")))
 
 (lemma "θανατόω" (sense put-to-death (verb "put to death" "put to death" "put to death") (gloss "put to death" "puts to death" "putting to death") (why "To put to death (Genesis 38:10, God ἐθανάτωσεν also Onan; Matthew 10:21; Romans 8:13). Kept apart from ἀποκτείνω \"kill\".")))
 
@@ -52,6 +56,10 @@
 
 (lemma "θέλω" (sense want (gloss "want" "wanted" "wants" "wanting") (why "To will, want, be willing (Genesis 24:8, ἐὰν δὲ μὴ θέλῃ ἡ γυνή; Matthew 1:19; John 7:17). \"Want\" keeps it apart from βούλομαι \"wish\".")))
 
+(lemma "θέμα" (sense arrangement (gloss "arrangement" "arrangements") (why "(LXX, supplied.) A thing set down (τίθημι), here a set row or pile of loaves on the table: δύο θέματα, ἓξ ἄρτους τὸ ἓν θέμα, two arrangements, six loaves the one arrangement (Leviticus 24:6-7). \"Arrangement\" because \"row\", \"pile\" and \"stack\" belong to other words.")))
+
+(lemma "θεμέλιος" (sense foundation (gloss "foundation" "foundations") (why "A foundation; the Septuagint's neuter plural θεμέλια for the foundations of the mountains (Deuteronomy 32:22); Luke 6:48; 1 Corinthians 3:11; Hebrews 11:10. (LXX form supplied.)")))
+
 (lemma "θεός"
   (sense god
     (gloss "God" "god" "gods" "God's")
@@ -67,7 +75,13 @@
 
 (lemma "θεράπων" (sense attendant (person) (gloss "attendant" "attendants") (why "An attendant, one who serves willingly (Genesis 24:44, Isaac τῷ ἑαυτοῦ θεράποντι; Hebrews 3:5, Moses faithful as a θεράπων). \"Attendant\" keeps it apart from παῖς \"servant\" and δοῦλος.")))
 
+(lemma "Θελαμείν" (sense name (gloss "Talmai") (why "(LXX, supplied.) Talmai, one of the three of the race of Anak at Hebron (Numbers 13:22). Greek Θελαμείν, indeclinable; the Greek spelling differs a little, the same man, so traditional English Talmai.")))
+
 (lemma "Θεργαμά" (sense name (gloss "Togarmah") (why "(LXX, supplied.) Gomer's son (Genesis 10:3), Greek Θεργαμά; traditional English Togarmah.")))
+
+(lemma "Θερσά" (sense name (gloss "Tirzah") (why "(LXX, supplied.) The fifth of Zelophehad's daughters (Numbers 26:33; 27:1; 36:11). Greek Θερσά, indeclinable; traditional English Tirzah.")))
+
+(lemma "θερίζω" (sense harvest (gloss "harvest" "harvested" "harvests" "harvesting") (why "To reap, gather the harvest (Leviticus 23:10, 22 θερίζητε τὸν θερισμόν; Matthew 6:26; John 4:36-38; Galatians 6:7). \"Harvest\" because ἀμάω has \"reap\" and ἐκθερίζω \"reap out\"; it shares the English with its noun θερισμός \"harvest\", as the Greek shares the root, so θερίζητε τὸν θερισμόν reads \"harvest the harvest\".")))
 
 (lemma "θερισμός" (sense harvest (gloss "harvest" "harvests") (why "Harvest, reaping (Genesis 8:22, seed and harvest; Matthew 9:37-38; John 4:35).")))
 
@@ -79,12 +93,16 @@
 
 (lemma "θηλάζω" (sense suckle (gloss "suckle" "suckled" "suckles" "suckling") (why "To suckle, nurse at the breast (Genesis 21:7; Matthew 24:19 ταῖς θηλαζούσαις).")))
 
+(lemma "θηλυκός" (sense female (gloss "female" "females") (why "(LXX, supplied.) Female, of the female sex, formed from θῆλυς as ἀρσενικός from ἄρσην: ἀπὸ ἀρσενικοῦ ἕως θηλυκοῦ \"from male to female\" (Numbers 5:3). It shares \"female\" with θῆλυς, as ἀρσενικός shares \"male\" with ἄρσην: English has no second word, and the alignment shows which the Greek has.")))
+
 (lemma "θῆλυς"
   (sense female
     (gloss "female")
     (why "Female (Genesis 1:27; Matthew 19:4; Galatians 3:28).")))
 
 (lemma "θήρα" (sense game (gloss "game") (why "(LXX, supplied.) Hunting, and what is hunted, game (Genesis 27:3-33, Esau's θήρα; Romans 11:9 has it as \"trap\" in a quotation of Psalm 69, a separate sense). \"Game\" beside θηρεύω \"hunt\".")))
+
+(lemma "θήρευμα" (sense catch (gloss "catch" "catches") (why "(LXX, supplied.) What is taken in hunting, the catch (Leviticus 17:13 ὃς ἂν θηρεύσῃ θήρευμα θηρίον ἢ πετεινόν, \"who ever hunts catch, beast or bird\"). The -μα noun of θηρεύω \"hunt\"; \"catch\" keeps it apart from θήρα \"game\".")))
 
 (lemma "θηρεύω" (sense hunt (gloss "hunt" "hunted" "hunts" "hunting") (why "To hunt (Genesis 27:3, 5, 33, Esau hunting game; Luke 11:54, of catching a word). (LXX form supplied.)")))
 
@@ -103,6 +121,8 @@
 
 (lemma "θιγγάνω" (sense handle (gloss "handle" "handled" "handles" "handling") (why "To touch, handle (Exodus 19:12, θιγεῖν τι αὐτοῦ, of the mountain; Colossians 2:21, μὴ ἅψῃ μηδὲ γεύσῃ μηδὲ θίγῃς, where ἅπτω is \"touch\"; Hebrews 12:20). \"Handle\" keeps it apart from ἅπτω \"touch\". (LXX form supplied.)")))
 
+(lemma "θλαδίας" (sense crushed-one (person) (gloss "crushed one" "crushed ones") (plural "crushed ones") (why "(LXX, supplied.) One whose testicles are crushed (θλάω \"crush, bruise\"), a eunuch made so, kept out of the assembly of the Lord (Deuteronomy 23:1). \"Crushed one\" says what the Greek word is made of; \"crushed\" is also a form of συντρίβω's gloss, but the noun cannot be confused with that verb.")))
+
 (lemma "θλίβω" (sense afflict (gloss "afflict" "afflicted" "afflicts" "afflicting") (why "To press, squeeze, and so afflict, oppress (Exodus 3:9, the oppression with which the Egyptians afflict them; 2 Corinthians 4:8; 2 Thessalonians 1:6). The verb of θλῖψις \"affliction\". (LXX form supplied.)")))
 
 (lemma "θλιμμός" (sense oppression (gloss "oppression" "oppressions") (why "(LXX, supplied.) Pressing, oppression (θλίβω): Exodus 3:9, τὸν θλιμμὸν ὃν οἱ Αἰγύπτιοι θλίβουσιν αὐτούς. \"Oppression\" keeps it apart from θλῖψις \"affliction\".")))
@@ -113,9 +133,17 @@
 
 (lemma "θίς" (sense mound (gloss "mound" "mounds") (why "(LXX, supplied.) A heap, a sand-bank or dune, a hill (Genesis 49:26 θινῶν ἀενάων, Swete's θεινῶν, \"of everflowing mounds\"). \"Mound\" keeps it apart from βουνός and ὄρος.")))
 
+(lemma "θνησιμαῖος" (sense carrion (gloss "carrion") (why "(LXX, supplied.) Dead of itself, not slaughtered (θνῄσκω \"die\"); as a noun, a carcass that died so: στέαρ θνησιμαίων \"fat of carrion\" (Leviticus 7:24; also 5:2; 11). \"Carrion\" serves as adjective and noun alike and keeps it apart from νεκρός \"dead\" and πτῶμα.")))
+
 (lemma "θνῄσκω" (sense die (intransitive) (gloss "die" "died" "dies" "dying") (why "To die; in the perfect, to be dead (Genesis 50:15 τέθνηκεν ὁ πατὴρ αὐτῶν, \"their father has died\"; Matthew 2:20; Luke 8:49; John 11:44). The simple verb of ἀποθνῄσκω, which also has \"die\": the English cannot tell the two apart, and the Greek difference is slight. (LXX form supplied.)")))
 
 (lemma "Θόβελ"(sense name (gloss "Tubal") (why "(LXX, supplied.) Genesis 4:22: Greek Θόβελ where the Hebrew has Tubal-cain; the Greek name is Tubal alone.")))
+
+(lemma "θρασύς" (sense bold (gloss "bold") (why "(LXX, supplied.) Bold, daring, overbold (Numbers 13:28 θρασὺ τὸ ἔθνος, the spies' report of the people of Canaan). \"Bold\" keeps it apart from τολμάω \"dare\" and θαρσέω.")))
+
+(lemma "θραῦσις" (sense shattering (gloss "shattering" "shatterings") (why "(LXX, supplied.) A breaking, shattering, and so a stroke that breaks a people, a slaughter (Numbers 16:47-50 ἐνῆρκται ἡ θραῦσις ἐν τῷ λαῷ ... ἐκόπασεν ἡ θραῦσις, the shattering in the people commenced ... ceased). The noun of θραύω \"shatter\" (Numbers 16:46 ἦρκται θραύειν τὸν λαόν), so \"shattering\"; θραῦσμα, the broken patch, is \"fracture\".")))
+
+(lemma "θραῦσμα" (sense fracture (gloss "fracture" "fractures") (why "(LXX, supplied.) A broken thing, a break (θραύω \"shatter\"), of a patch in the hair of head or beard where the hairs are broken and thin: θραῦσμά ἐστιν, λέπρα τῆς κεφαλῆς (Leviticus 13:30-37; 14:54). \"Fracture\" keeps it apart from the verb's \"shatter\".")))
 
 (lemma "θραύω" (sense shatter (gloss "shatter" "shattered" "shatters" "shattering") (why "To break in pieces, shatter (Exodus 15:6, your right hand shattered enemies; Luke 4:18 τεθραυσμένους). Kept apart from συντρίβω \"crush\".")))
 
@@ -126,6 +154,8 @@
 (lemma "θυγάτηρ" (sense daughter (person) (gloss "daughter" "daughters") (why "Daughter.")))
 
 (lemma "θύελλα" (sense tempest (gloss "tempest" "tempests") (why "A storm, whirlwind, tempest (Exodus 10:22 σκότος γνόφος θύελλα, the darkness of the ninth plague; Hebrews 12:18, the same three words at Sinai). \"Tempest\" keeps it apart from the other words for wind and storm.")))
+
+(lemma "θυία" (sense mortar (gloss "mortar" "mortars") (why "(LXX, supplied.) A mortar for pounding: the people ἔτριβον the manna ἐν τῇ θυίᾳ (Numbers 11:8).")))
 
 (lemma "θυίσκη" (sense incense-pan (gloss "incense-pan" "incense-pans") (why "(LXX, supplied.) A small vessel for burning or holding incense (from θύω), one of the table's vessels (Exodus 25:29 τὰς θυίσκας; 37:16). \"Incense-pan\" keeps it apart from θυμιατήριον and λιβανωτός.")))
 
@@ -143,12 +173,16 @@
 
 (lemma "θυρίς" (sense window (gloss "window" "windows") (why "A small opening, window (Genesis 8:6, Noah opened the window of the ark; Acts 20:9; 2 Corinthians 11:33). Kept apart from θύρα \"door\".")))
 
-(lemma "θυσία" (sense sacrifice (gloss "sacrifice" "sacrifices") (why "Sacrifice, offering (Genesis 4:3; Hebrews 11:4, Abel's sacrifice).")))
+(lemma "θυσία" (sense sacrifice (with-preposition "εἰς" for) (gloss "sacrifice" "sacrifices") (why "Sacrifice, offering (Genesis 4:3; Hebrews 11:4, Abel's sacrifice).")))
 
 (lemma "θυσιάζω" (sense make-sacrifice (verb "make sacrifice" "made sacrifice" "made sacrifice") (gloss "make sacrifice" "made sacrifice" "makes sacrifice" "making sacrifice") (why "(LXX, supplied.) To offer sacrifice, with the dative of the god (Exodus 22:20 Ὁ θυσιάζων θεοῖς). \"Make sacrifice\" because θύω has \"sacrifice\"; the noun θυσία \"sacrifice\" shows inside it.")))
+
+(lemma "θυσίασμα" (sense oblation (gloss "oblation" "oblations") (why "(LXX, supplied.) What is sacrificed, an offering, the noun of θυσιάζω (Leviticus 2:13 ἀπὸ θυσιασμάτων ὑμῶν, of the grain offerings to be salted). \"Oblation\" keeps it apart from θυσία \"sacrifice\", κάρπωμα \"fruit offering\" and δῶρον \"gift\".")))
 
 (lemma "θυσιαστήριον" (sense altar (gloss "altar" "altars") (why "Altar, the place of sacrifice (θυσία).")))
 
 (lemma "θύω" (sense sacrifice (gloss "sacrifice" "sacrificed" "sacrifices" "sacrificing") (why "To sacrifice, the verb of θυσία.")))
 
 (lemma "Θωλά" (sense name (gloss "Tola") (why "(LXX, supplied.) Issachar's firstborn (Genesis 46:13), Greek Θωλά; traditional English Tola.")))
+
+(lemma "Θωλαεί" (sense name (gloss "Tolaite") (why "(LXX, supplied.) The clan of Tola (Θωλά), δῆμος ὁ Θωλαεί (Numbers 26:23); traditional English Tolaites.")))

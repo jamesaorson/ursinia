@@ -10,6 +10,8 @@
 
 (lemma "λάγανον" (sense wafer (gloss "wafer" "wafers") (why "(LXX, supplied.) A thin cake, wafer: λάγανα ἄζυμα κεχρισμένα ἐν ἐλαίῳ \"unleavened wafers anointed in oil\" (Exodus 29:2, 23; Leviticus 2:4).")))
 
+(lemma "λάθρᾳ" (sense covertly (gloss "covertly") (why "(LXX form supplied.) Unseen, by stealth (from λανθάνω \"escape notice\"): the enticer to other gods speaks λάθρα, \"covertly\" (Deuteronomy 13:6, Swete without iota subscript; Matthew 1:19; John 11:28). \"Covertly\" keeps it apart from κρυφῇ \"secretly\".")))
+
 (lemma "λάκκος" (sense pit (gloss "pit" "pits") (why "(LXX, supplied.) A pit, cistern; a dungeon (Genesis 37:20-29, the pit Joseph was thrown into; 40:15, the prison called \"this pit\").")))
 
 (lemma "λαλέω" (sense speak (gloss "speak" "spoke" "spoken" "speaks" "speaking") (why "To speak; kept apart from λέγω \"say\".")))
@@ -25,9 +27,17 @@
 
 (lemma "λαμπάδιον" (sense small-torch (gloss "small torch" "small torches") (why "(LXX, supplied.) Diminutive of λαμπάς \"torch\": the flame-shaped tops of the lampstand's branches, τὰ λαμπάδια αὐτῶν ἅ ἐστιν ἐπὶ τῶν ἄκρων (Exodus 37:19-22). \"Small torch\" keeps the diminutive, as καλαμίσκος \"small reed\". Tabernacle term.")))
 
+(lemma "λαμπηνικός" (sense covered (gloss "covered") (why "(LXX, supplied.) Of a λαμπήνη, a covered carriage: ἁμάξας λαμπηνικάς \"covered wagons\" (Numbers 7:3). \"Covered\" names what the word adds to ἅμαξα \"wagon\"; it is no form of a verb of covering.")))
+
+(lemma "λανθάνω" (sense escape-notice (intransitive) (verb "escape notice" "escaped notice" "escaped notice") (gloss "escape notice" "escaped notice" "escapes notice" "escaping notice") (why "To escape notice, be unseen: καὶ λάθῃ ῥῆμα ἐξ ὀφθαλμῶν τῆς συναγωγῆς \"and a matter escape notice from eyes of the congregation\" (Leviticus 4:13); Mark 7:24; Luke 8:47; Hebrews 13:2. \"Escape notice\" keeps it apart from κρύπτω \"hide\".")))
+
+(lemma "λαξευτός" (sense chisel-cut (gloss "chisel-cut") (why "(LXX, supplied.) Cut in stone, hewn (λαξεύω \"chisel\"): ἀπὸ Ἀσηδὼθ τὴν λαξευτήν (Deuteronomy 4:49), the Greek rendering the name Pisgah as \"the hewn [one]\"; Luke 23:53 ἐν μνήματι λαξευτῷ. \"Chisel-cut\" keeps the link with λαξεύω and stays apart from τμητός \"hewn\".")))
+
 (lemma "λαξεύω" (sense chisel (verb "chisel" "chiseled" "chiseled") (gloss "chisel" "chiseled" "chisels" "chiseling") (why "(LXX, supplied.) To cut stone, dress it with the chisel (λᾶς \"stone\" + ξέω \"scrape\"): Λάξευσον σεαυτῷ δύο πλάκας λιθίνας (Exodus 34:1, 4), the second tablets; compare λαξευτός, the rock-cut tomb of Luke 23:53. \"Chisel\" keeps it apart from τμητός \"hewn\" and γλύφω \"carve\".")))
 
 (lemma "λαός" (sense people (gloss "people" "peoples") (why "A people.")))
+
+(lemma "λάρος" (sense gull (gloss "gull" "gulls") (why "(LXX, supplied.) The gull, a sea bird, among the birds not to be eaten (Leviticus 11:15; Deuteronomy 14:14).")))
 
 (lemma "Λατουσιείμ" (sense name (gloss "Letushim") (why "(LXX, supplied.) A son of Dedan (Genesis 25:3), traditional English Letushim.")))
 
@@ -39,6 +49,8 @@
 
 (lemma "λατρεύω" (sense serve (gloss "serve" "served" "serves" "serving") (dative "") (why "To serve (in worship), Exodus 20:5; Matthew 4:10.")))
 
+(lemma "λαχανεία" (sense vegetable-plot (gloss "vegetable plot" "vegetable plots") (why "(LXX, supplied.) A bed or plot of vegetables, from λάχανον \"vegetable\" (Deuteronomy 11:10, ὡσεὶ κῆπον λαχανείας, Swete's spelling λαχανία, \"like garden of vegetable plot\").")))
+
 (lemma "λάχανον" (sense vegetable (gloss "vegetable" "vegetables") (why "A garden plant, vegetable, green (Genesis 9:3, ὡς λάχανα χόρτου, \"as vegetables of grass\"; Matthew 13:32; Romans 14:2). \"Vegetable\" against χόρτος \"grass\" and βοτάνη.")))
 
 (lemma "λέβης" (sense cauldron (gloss "cauldron" "cauldrons") (why "(LXX, supplied.) A cooking pot, cauldron (Exodus 16:3, the cauldrons of meat in Egypt).")))
@@ -48,19 +60,34 @@
     (gloss "say" "said" "says" "saying")
     (why "To say. The table lemmatizes εἶπον under λέγω; both are \"say\".")))
 
+(lemma "Λεαλήμ" (sense name (gloss "Elealeh") (why "(LXX, supplied.) A town built by the sons of Reuben (Numbers 32:37 τὴν Ἑσεβὼν καὶ Λεαλὴμ καὶ Καριαιθάμ), Hebrew Elealeh: the same town as Ἐλεαλή beside Heshbon in 32:3, so the same traditional English Elealeh. Indeclinable.")))
+
 (lemma "Λεία" (sense name (gloss "Leah") (why "(LXX, supplied.) Laban's older daughter, Jacob's wife (Genesis 29:16-35; 30-31; 49:31), Greek Λεία, declined (Λείας, Λείᾳ, Λείαν); traditional English Leah.")))
 
 (lemma "λεῖος" (sense smooth (gloss "smooth") (why "Smooth (Genesis 27:11, Jacob ἀνὴρ λεῖος against Esau ἀνὴρ δασύς; Luke 3:5 quoting Isaiah 40:4). (LXX form supplied.)")))
 
 (lemma "λειτουργέω" (sense minister (intransitive) (gloss "minister" "ministered" "ministers" "ministering") (why "To perform a public or sacred service, minister (Hebrews 10:11, every priest stands λειτουργῶν; Acts 13:2; Romans 15:27): Aaron ἐν τῷ λειτουργεῖν \"in ministering\" (Exodus 28:35, 43; 29:30; 30:20). \"Minister\" keeps it apart from λατρεύω \"serve\" and διακονέω. Use this English in every tabernacle chapter.")))
 
+(lemma "λειτούργημα" (sense ministration (gloss "ministration" "ministrations") (why "(LXX, supplied.) A thing used in ministering, a ministration (λειτουργέω \"minister\"): πάντα τὰ λειτουργήματα αὐτῶν among the Merarites' loads (Numbers 4:32). \"Ministration\" keeps it apart from λειτουργία \"ministry\".")))
+
 (lemma "λειτουργία" (sense ministry (gloss "ministry" "ministries") (why "A public or sacred service, ministry (Exodus 38:21 τὴν λειτουργίαν εἶναι τῶν Λευειτῶν; Luke 1:23; Hebrews 8:6; 9:21). The noun of λειτουργέω \"minister\"; \"ministry\" keeps it apart from λατρεία \"service\". Tabernacle term. (LXX form supplied.)")))
 
 (lemma "λειτουργικός" (sense ministerial (gloss "ministerial") (why "Of ministering, used in sacred service (Exodus 31:10 τὰς στολὰς τὰς λειτουργικάς, Aaron's robes; 39:1, 41; Numbers 4:12, 26; Hebrews 1:14 λειτουργικὰ πνεύματα). The adjective of λειτουργέω \"minister\"; \"ministerial\" keeps the root without repeating the verb's participle \"ministering\". Tabernacle term. (LXX form supplied.)")))
 
+(lemma "Λεμωνά" (sense name (gloss "Libnah") (why "(LXX, supplied.) A camp of the wandering (Numbers 33:20-21). Greek Λεμωνά, the Hebrew Libnah as the Greek heard it; traditional English Libnah (rule 8). Indeclinable.")))
+
 (lemma "λεπίζω" (sense peel (gloss "peel" "peeled" "peels" "peeling") (why "(LXX, supplied.) To strip off the bark or rind, peel (Genesis 30:37-38, Jacob peeled the rods in white peelings, λεπίσματα).")))
 
+(lemma "λεπίς" (sense scale (gloss "scale" "scales") (why "A scale, of a fish: water creatures that have little wings and scales may be eaten (Leviticus 11:9-12; Deuteronomy 14:9-10); Acts 9:18, ὡς λεπίδες, scales fell from Saul's eyes."))
+  (sense sheet (gloss "sheet" "sheets") (why "A thin flake of metal, a plate or sheet: Numbers 16:38 ποίησον αὐτὰ λεπίδας ἐλατάς, the bronze firepans made into beaten sheets as a covering for the altar. \"Scale\" would say fish; \"plate\" is πέταλον's. Shares \"sheet\" with ἱστίον (a sail, a cloth sheet); the context keeps them apart. Chosen by word override.")))
+
 (lemma "λέπισμα" (sense peeling (gloss "peeling" "peelings") (why "(LXX, supplied.) A strip peeled off, peeling (Genesis 30:37 ἐλέπισεν αὐτὰς λεπίσματα λευκά), the noun of λεπίζω \"peel\".")))
+
+(lemma "λέπρα" (sense leprosy (gloss "leprosy") (why "(LXX, supplied.) A scaly skin disease (λεπίς \"scale\"), and the like mark in garments and houses: ἁφὴ λέπρας \"stroke of leprosy\" (Leviticus 13-14; Matthew 8:3; Mark 1:42). The traditional \"leprosy\"; the Greek word is wider than the modern disease.")))
+
+(lemma "λεπράω" (sense be-leprous (intransitive) (verb "be leprous" "was leprous" "been leprous") (gloss "be leprous" "was leprous" "been leprous" "is leprous" "being leprous") (why "(LXX, supplied.) To be leprous, have leprosy, the verb of λέπρα: καὶ ἰδοὺ Μαριὰμ λεπρῶσα ὡσεὶ χιών (Numbers 12:10).")))
+
+(lemma "λεπρός" (sense leper (person) (gloss "leper" "lepers") (why "Leprous, and as a noun a leper, one with a scaly skin disease that makes him unclean (Numbers 5:2, put out of the camp; Leviticus 13:44-45; Matthew 8:2; 11:5). The traditional \"leper\", used also where it stands as an adjective with πᾶς (πάντα λεπρόν \"every leper\").")))
 
 (lemma "λεπτός" (sense thin (gloss "thin") (why "Fine, small, thin (Genesis 41:3-27, the thin cows and thin ears of Pharaoh's dreams; Mark 12:42 λεπτά, the small coins, a sense of its own).")))
 
@@ -68,9 +95,15 @@
 
 (lemma "Λευίτης" (sense name (person) (gloss "Levite" "Levites") (why "A Levite, a man of the tribe of Levi (Exodus 4:14, Ἀαρὼν ... ὁ Λευείτης, Swete's spelling; Luke 10:32; John 1:19); traditional English.")))
 
+(lemma "λευκαθίζω" (sense turn-whitish (intransitive) (verb "turn whitish" "turned whitish" "turned whitish") (gloss "turn whitish" "turned whitish" "turns whitish" "turning whitish") (why "(LXX, supplied.) To be whitish, show white (λευκός \"white\"): αὔγασμα, αὐγάζοντα λευκαθίζοντα (Leviticus 13:38-39). \"Turn whitish\" keeps it apart from λευκαίνω \"whiten\".")))
+
+(lemma "λευκαίνω" (sense whiten (verb "whiten" "whitened" "whitened") (gloss "whiten" "whitened" "whitens" "whitening") (why "(LXX, supplied.) To make white, and intransitively to grow white (Leviticus 13:19 τηλαυγὴς λευκαίνουσα; Mark 9:3; Revelation 7:14).")))
+
 (lemma "λευκός" (sense white (gloss "white") (why "White (Genesis 30:35, 37; 31:8; 49:12; Matthew 5:36; 17:2; Revelation 1:14).")))
 
 (lemma "λέων" (sense lion (gloss "lion" "lions") (why "(LXX form supplied.) A lion (Genesis 49:9, Judah a lion's whelp; Revelation 5:5 ὁ λέων ὁ ἐκ τῆς φυλῆς Ἰούδα; 1 Peter 5:8).")))
+
+(lemma "λήθη" (sense forgetfulness (dative "in") (gloss "forgetfulness") (why "Forgetting, oblivion (2 Peter 1:9 λήθην λαβών). In Numbers 5:27 λήθῃ λάθῃ τὸν ἄνδρα αὐτῆς, the noun beside its verb λανθάνω, the Hebrew's doubled verb: \"in forgetfulness escape notice [of] her man\". Kept apart from ἐπιλανθάνομαι \"forget\".")))
 
 (lemma "ληνός" (sense vat (gloss "vat" "vats") (why "A trough or tub; the winepress vat (Revelation 14:19-20; Matthew 21:33). Genesis 30:38, 41 ἐν ταῖς ληνοῖς τῶν ποτιστηρίων, the vats of the watering troughs. \"Vat\" keeps it apart from ποτιστήριον \"trough\".")))
 
@@ -97,15 +130,23 @@
 
 (lemma "λιθουργικός" (sense stoneworking (gloss "stoneworking") (why "(LXX, supplied.) Of the stone-worker's craft (λίθος + ἔργον): ἔργον λιθουργικῆς τέχνης \"work of stoneworking craft\" (Exodus 28:11; 31:5; 35:33). Use this English in every tabernacle chapter.")))
 
+(lemma "λιμαγχονέω" (sense starve (gloss "starve" "starved" "starves" "starving") (why "(LXX, supplied.) To starve, afflict with hunger (Deuteronomy 8:3, καὶ ἐκάκωσέν σε καὶ ἐλιμαγχόνησέν σε, before the manna). Beside λιμός \"famine\".")))
+
 (lemma "λιμός" (sense famine (gloss "famine" "famines") (why "Hunger, famine (Genesis 12:10; Luke 4:25; 15:14).")))
 
 (lemma "λίνον" (sense flax (gloss "flax" "flaxes") (why "Flax, and what is made of it, linen, a wick (Exodus 9:31 τὸ δὲ λίνον καὶ ἡ κριθὴ ἐπλήγη, the flax struck by the hail; Matthew 12:20 quoting Isaiah 42:3; Revelation 15:6).")))
 
 (lemma "λινοῦς" (sense linen (gloss "linen") (why "(LXX, supplied.) Of flax (λίνον \"flax\"), linen: περισκελῆ λινᾶ \"linen breeches\" (Exodus 28:42; Leviticus 6:10; 16:4). Plain \"linen\", kept apart from βύσσος/βύσσινος \"fine linen\".")))
 
+(lemma "λιπαίνω" (sense make-sleek (verb "make sleek" "made sleek" "made sleek") (gloss "make sleek" "made sleek" "makes sleek" "making sleek") (why "(LXX, supplied.) To oil, anoint, and so to make fat and sleek; the passive of the well-fed beloved one, ἐλιπάνθη (Deuteronomy 32:15). \"Make sleek\" keeps it apart from παχύνω \"thicken\" and στέαρ \"fat\".")))
+
+(lemma "λιχήν" (sense lichen (gloss "lichen" "lichens") (why "(LXX, supplied.) A scaly eruption on the skin, tetter (Leviticus 21:20 of a man, 22:22 of a beast; Swete spells λιχ-). The English medical word \"lichen\" comes from this Greek word; the readable layer may want a plainer one.")))
+
 (lemma "λίψ" (sense southwest (gloss "southwest") (why "(LXX, supplied.) The southwest wind, the southwest (Genesis 13:14 πρὸς βορρᾶν καὶ λίβα; Acts 27:12). The Hebrew has \"south\"; we translate the Greek.")))
 
 (lemma "Λοβενί" (sense name (gloss "Libni") (why "(LXX, supplied.) A son of Gershon (Exodus 6:17), Greek Λοβενί; traditional English Libni.")))
+
+(lemma "Λοβόν" (sense name (gloss "Laban") (why "(LXX, supplied.) A place named in the setting of Moses' words (Deuteronomy 1:1 Τόφολ καὶ Λοβὸν καὶ Αὐλῶν), the Hebrew Laban; the Greek spelling differs a little, so the traditional English Laban. A place, not Rebekah's brother Λαβάν, who has the same English. Chosen by word override, since the lowercase form λοβόν is the lobe (λοβός) in Exodus. Indeclinable.")))
 
 (lemma "λοβός" (sense lobe (gloss "lobe" "lobes") (why "(LXX, supplied.) A lobe: of the liver, τὸν λοβὸν τοῦ ἥπατος \"the lobe of the liver\" (Exodus 29:13, 22), and of the ear, τὸν λοβὸν τοῦ ὠτός (29:20).")))
 
@@ -156,6 +197,10 @@
 (lemma "λύτρον" (sense ransom (gloss "ransom" "ransoms") (why "The price of release, ransom, usually plural λύτρα (Exodus 21:30, λύτρα τῆς ψυχῆς αὐτοῦ, for the owner of the goring bull; Matthew 20:28; Mark 10:45). (LXX form supplied.)")))
 
 (lemma "λυτρόω" (sense redeem (voice middle) (gloss "redeem" "redeemed" "redeems" "redeeming") (why "To set free for a ransom, redeem; mostly middle, in the active sense (Exodus 13:13, 15, λυτρώσῃ, λυτρώσομαι, of the firstborn; Luke 24:21; Titus 2:14).")))
+
+(lemma "λύτρωσις" (sense ransoming (gloss "ransoming" "ransomings") (why "The act of setting free for a ransom (λυτρόω \"redeem\", λύτρον \"ransom\"): Numbers 18:16 ἡ λύτρωσις αὐτοῦ, the ransoming of a firstborn at a month old; Luke 1:68; 2:38; Hebrews 9:12. \"Ransoming\" because ἐκλύτρωσις has \"redemption\". (LXX form supplied.)")))
+
+(lemma "λυτρωτός" (sense redeemable (gloss "redeemable") (why "(LXX, supplied.) Able to be redeemed: λυτρωταὶ διὰ παντὸς ἔσονται (Leviticus 25:31-32), of houses in unwalled villages and of the Levites' houses. The verbal adjective of λυτρόω \"redeem\".")))
 
 (lemma "λυχνία" (sense lampstand (gloss "lampstand" "lampstands") (why "A lampstand, the stand that holds the lamps (λύχνος): the gold lampstand of the tent (Exodus 25:31-35; 26:35; 31:8; 37:17; 40:4, 24), as in Hebrews 9:2 ἥ τε λυχνία καὶ ἡ τράπεζα and Revelation 1:12-20. Tabernacle term: always \"lampstand\".")))
 

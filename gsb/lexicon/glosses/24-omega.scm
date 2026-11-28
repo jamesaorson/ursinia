@@ -6,11 +6,17 @@
 
 (lemma "ᾤα" (sense edging (gloss "edging" "edgings") (why "(LXX, supplied.) A border, edging of a garment: the undergarment's opening ᾤαν ἔχον κύκλῳ \"having edging round about\" (Exodus 28:32; 36:31). Kept apart from λῶμα \"hem\" and ὅριον \"border\". Use this English in every tabernacle chapter.")))
 
+(lemma "Ὠβώθ" (sense name (gloss "Oboth") (why "(LXX, supplied.) A camp of Israel after the bronze serpent, καὶ παρενέβαλον ἐν Ὠβώθ (Numbers 21:10-11); traditional English Oboth. Indeclinable.")))
+
+(lemma "Ὤγ" (sense name (gloss "Og") (why "(LXX, supplied.) Og, king of Bashan (Deuteronomy 1:4 Ὢγ βασιλέα τῆς Βασάν); traditional English Og. Indeclinable.")))
+
 (lemma "ὧδε" (sense here (gloss "here") (why "Here, hither (Genesis 15:14, 16 ἐξελεύσονται ὧδε, \"they will come out here\"; Matthew 14:18).")))
 
 (lemma "ᾠδή" (sense song (gloss "song" "songs") (why "A song (Exodus 15:1, the song of the sea; Ephesians 5:19; Revelation 15:3, the song of Moses). The noun of ᾄδω \"sing\".")))
 
 (lemma "ὠδίν" (sense pang (gloss "pang" "pangs") (why "A birth pang, and so any sharp anguish (Exodus 15:14, pangs took the inhabitants of Philistia; Matthew 24:8; 1 Thessalonians 5:3).")))
+
+(lemma "ὠθέω" (sense thrust (verb "thrust" "thrust" "thrust") (gloss "thrust" "thrusts" "thrusting") (why "(LXX, supplied.) To push, shove, thrust (Numbers 35:20, 22 ἐὰν δὲ δι’ ἔχθραν ὤσῃ αὐτόν, the manslayer who thrusts a man down). The simple verb of ἐξωθέω \"thrust out\", whose English it shares as the Greek shares the root; διαβιάζομαι has \"push through\".")))
 
 (lemma "Ὠμάν" (sense name (gloss "Omar") (why "(LXX, supplied.) A son of Eliphaz (Genesis 36:11), Greek Ὠμάν (Ὠμάρ at 36:15) for the Hebrew Omar, the same name: traditional English Omar."))
   (sense onam (gloss "Onam") (why "(LXX, supplied.) A son of Shobal the Horite (Genesis 36:23), also printed Ὠμάν, for the Hebrew Onam: another man, traditional English Onam. Chosen by word override.")))
@@ -27,9 +33,12 @@
 
 (lemma "ὠνέομαι"(sense purchase (gloss "purchase" "purchased" "purchases" "purchasing") (why "(LXX, supplied.) To buy, purchase, with its aorist ἐπριάμην (Genesis 43:2 πρίασθε ἡμῖν μικρὰ βρώματα; 43:20 πρίασθαι; Acts 7:16 ὠνήσατο). \"Purchase\" keeps it apart from ἀγοράζω \"buy\".")))
 
+(lemma "ὠόν" (sense egg (gloss "egg" "eggs") (why "An egg (Deuteronomy 22:6, the mother bird on the nestlings or the eggs; Luke 11:12). (LXX form supplied.)")))
+
 (lemma "Ὤξ" (sense name (gloss "Uz") (why "(LXX, supplied.) Nahor's firstborn (Genesis 22:21); Ὤξ is the Greek for the Hebrew Uz. Traditional English Uz.")))
 
-(lemma "Ὤρ" (sense name (gloss "Hur") (why "(LXX, supplied.) Hur, who with Aaron held up Moses' hands (Exodus 17:10, 12; 24:14). Greek Ὤρ (Swete Ὣρ before a word), indeclinable; traditional English Hur.")))
+(lemma "Ὤρ" (sense name (gloss "Hur") (why "(LXX, supplied.) Hur, who with Aaron held up Moses' hands (Exodus 17:10, 12; 24:14). Greek Ὤρ (Swete Ὣρ before a word), indeclinable; traditional English Hur."))
+  (sense hor (gloss "Hor") (why "(LXX, supplied.) Mount Hor, where Aaron died (Numbers 20:22-28; 21:4; 27:13 ἐν τῷ Ὣρ τῷ ὄρει; 33:37-41; 34:7-8; Deuteronomy 32:50). The same Greek spelling as the man Hur, a different Hebrew name and a mountain: its own sense, traditional English Hor. Chosen by word override.")))
 
 (lemma "ὥρα" (sense hour (gloss "hour" "hours") (why "An hour, a season, the due time (Genesis 18:10, 14 εἰς ὥρας \"into hours\", at the due season; Matthew 8:13; John 2:4). \"Hour\" in the literal layer so the New Testament's ὥρα keeps one English word; καιρός takes \"season\".")))
 
@@ -43,7 +52,8 @@
 (lemma "ὡς"
   (sense as
     (gloss "as")
-    (why "Comparison: \"as\" (Genesis 3:5, 22). ὅμοιος takes \"like\".")))
+    (why "Comparison: \"as\" (Genesis 3:5, 22). ὅμοιος takes \"like\"."))
+  (sense how (gloss "how") (why "Exclamation before an adjective: \"how\" (Numbers 24:5 ὡς καλοί σου οἱ οἶκοι, Ἰακώβ, \"How good [are] your houses, Jacob\"; Romans 10:15 ὡς ὡραῖοι οἱ πόδες, quoting Isaiah 52:7). No comparison is made, so \"as\" would not read. Shares \"how\" with the interrogative πῶς unavoidably. Chosen by word override.")))
 
 (lemma "ὡσαύτως" (sense likewise (gloss "likewise") (why "In the same way, likewise (ὡς + αὕτως): Exodus 7:11, 22; 8:7, 18, the enchanters did likewise; Matthew 20:5; Luke 22:20). Kept apart from ὁμοίως.")))
 
@@ -57,3 +67,9 @@
   (sense so-as
     (gloss "so as")
     (why "Result or purpose with the infinitive: \"so as to\" (Genesis 1:15, 17). \"So that\" is kept for ἵνα.")))
+
+(lemma "ὠτίον" (sense ear (gloss "ear" "ears") (why "The ear, a diminutive of οὖς that in common Greek means simply the ear (Deuteronomy 15:17 τρυπήσεις τὸ ὠτίον αὐτοῦ, the slave's ear bored at the door; Matthew 26:51; Mark 14:47). It shares \"ear\" with οὖς: English has no plain word for the diminutive.")))
+
+(lemma "ὠτότμητος" (sense ear-cut (gloss "ear-cut") (why "(LXX, supplied.) With the ear cut (οὖς, ὠτός \"ear\" + τέμνω \"cut\"), a blemish of a priest (Leviticus 21:18) or a beast (22:23). Made as γλωσσότμητος \"tongue-cut\" is.")))
+
+(lemma "ὤχρα" (sense yellowness (dative "with") (gloss "yellowness") (why "(LXX, supplied.) Pale yellow color (ὠχρός \"pale\"), a sickly yellowing, of men or of grain: πατάξαι σε Κύριος ... ἀνεμοφθορίᾳ καὶ τῇ ὤχρᾳ (Deuteronomy 28:22). The dative is the means of striking, \"with\".")))

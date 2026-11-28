@@ -2,6 +2,8 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
+(lemma "Ῥαάβ" (sense rehob (gloss "Rehob") (why "(LXX, supplied.) Rehob, the northern limit of the spies' survey (Numbers 13:21 ἕως Ῥαάβ). Greek Ῥαάβ, indeclinable; the Greek spelling differs a little from the Hebrew Rehob, the place is the same, so traditional English Rehob. The same spelling names Rahab of Jericho (Joshua 2; Matthew 1:5; Hebrews 11:31), who will be her own sense; a form row picks this one in Numbers.")))
+
 (lemma "ῥάβδος" (sense staff (dative "with") (gloss "staff" "staffs") (why "A staff, rod (Genesis 47:31 προσεκύνησεν Ἰσραὴλ ἐπὶ τὸ ἄκρον τῆς ῥάβδου αὐτοῦ, quoted in Hebrews 11:21; Mark 6:8). \"Staff\" for the walking staff; a rod of rule or punishment (1 Corinthians 4:21; Revelation 2:27) may become its own sense. (LXX form supplied.)")))
 
 (lemma "Ῥαγαύ" (sense name (gloss "Reu") (why "Peleg's son (Genesis 11:18-21; Luke 3:35, Ῥαγαύ, KJV \"Ragau\"), traditional Old Testament English Reu.")))
@@ -10,9 +12,17 @@
 
 (lemma "ῥᾳθυμέω" (sense idle (gloss "idle" "idled" "idles" "idling") (why "(LXX, supplied.) To take things easy, be slack, idle (Genesis 42:1 Ἵνα τί ῥᾳθυμεῖτε; Jacob to his sons, sitting still in the famine).")))
 
+(lemma "Ῥαθαμά" (sense name (gloss "Rithmah") (why "(LXX, supplied.) A camp of the wandering (Numbers 33:18-19). Greek Ῥαθαμά, indeclinable; traditional English Rithmah.")))
+
 (lemma "ῥαίνω" (sense sprinkle (gloss "sprinkle" "sprinkled" "sprinkles" "sprinkling") (why "(LXX, supplied.) To sprinkle, spatter (blood or water): ῥανεῖς ἐπὶ Ἀαρὼν καὶ ἐπὶ τὴν στολὴν αὐτοῦ \"you will sprinkle on Aaron and on his robe\" (Exodus 29:21; Leviticus passim). ῥαντίζω (Hebrews 9:13-21) will share \"sprinkle\" or take another word when it comes.")))
 
 (lemma "Ῥαμεσσή" (sense name (gloss "Rameses") (why "(LXX, supplied.) The district of Egypt where Joseph settled his family (Genesis 47:11 ἐν γῇ Ῥαμεσσή); traditional English Rameses.")))
+
+(lemma "Ῥαμώθ" (sense name (gloss "Ramoth") (why "(LXX, supplied.) Ramoth in Gilead, the city of refuge of Gad (Deuteronomy 4:43 τὴν Ῥαμὼθ ἐν Γαλαὰδ τῷ Γαδδεί). Greek Ῥαμώθ, indeclinable; traditional English Ramoth.")))
+
+(lemma "ῥαντίζω" (sense spatter (gloss "spatter" "spattered" "spatters" "spattering") (why "To sprinkle, spatter (ῥαίνω's -ίζω verb): ὃ ἐὰν ῥαντισθῇ ἐπ’ αὐτό, of the sin offering's blood on a garment (Leviticus 6:27); Hebrews 9:13, 19, 21; 10:22. \"Spatter\" because ῥαίνω, its commoner Septuagint twin, has \"sprinkle\"; the owner may prefer the two to share \"sprinkle\" (open question).")))
+
+(lemma "ῥαντισμός" (sense spattering (gloss "spattering" "spatterings") (why "(LXX, supplied.) A spattering, the noun of ῥαντίζω \"spatter\": ὕδωρ ῥαντισμοῦ \"water of spattering\" (Numbers 19:9-21), the water with the heifer's ash; Hebrews 12:24 αἵματι ῥαντισμοῦ; 1 Peter 1:2. Its English matches ῥαντίζω's -ing form on purpose, the two being one family; if the owner moves ῥαντίζω to \"sprinkle\", this becomes \"sprinkling\".")))
 
 (lemma "ῥαντός" (sense speckled (gloss "speckled") (why "(LXX, supplied.) Sprinkled, and so speckled, spotted (Genesis 30:32-39; 31:10-12, Jacob's wage among the goats), from ῥαίνω \"sprinkle\". Kept apart from διάραντος \"dappled\", διάλευκος \"white-flecked\" and ποικίλος \"many-colored\".")))
 
@@ -23,7 +33,11 @@
 
 (lemma "Ῥαφαείν" (sense name (person) (plural "Rephaim") (gloss "Rephaim") (why "(LXX, supplied.) The Rephaim, a people of giants (Genesis 14:5; 15:20). Greek Ῥαφαείν, the Hebrew plural, indeclinable; traditional English Rephaim, already plural.")))
 
+(lemma "Ῥαφακά" (sense name (gloss "Dophkah") (why "(LXX, supplied.) A camp between the wilderness of Sin and Alush (Numbers 33:12-13). Greek Ῥαφακά, the Hebrew Dophkah with ρ for the like-shaped Hebrew d, the same name as the Greek read it; traditional English Dophkah (rule 8). Indeclinable. For the owner: whether it is a different name.")))
+
 (lemma "Ῥαφιδείν" (sense name (gloss "Rephidim") (why "(LXX, supplied.) The camp where the people found no water and fought Amalek (Exodus 17:1, 8; 19:2). Greek Ῥαφιδείν, indeclinable; traditional English Rephidim.")))
+
+(lemma "Ῥαφού" (sense name (gloss "Raphu") (why "(LXX, supplied.) Father of Palti, the spy from Benjamin (Numbers 13:9). Greek Ῥαφού, indeclinable; traditional English Raphu.")))
 
 (lemma "ῥαφιδευτής" (sense needleworker (person) (gloss "needleworker" "needleworkers") (why "(LXX, supplied.) One who works with the needle (ῥαφίς), an embroiderer: τῇ ποικιλίᾳ τοῦ ῥαφιδευτοῦ (Exodus 27:16; 35-38). \"Needleworker\" keeps it apart from ποικιλτής \"embroiderer\" and ὑφάντης \"weaver\".")))
 
@@ -38,7 +52,9 @@
 (lemma "Ῥεηρά" (sense name (gloss "Reumah") (why "(LXX, supplied.) Nahor's concubine (Genesis 22:24); Swete's Ῥεηρά stands for the Hebrew Reumah, a variant of the same name (ρ for μ), not a different one. Traditional English Reumah.")))
 (lemma "Ῥεισών" (sense name (gloss "Dishan") (why "(LXX, supplied.) The last son of Seir the Horite, and a chief (Genesis 36:21, 28, 30); Swete's Ῥεισών is the Hebrew Dishan with ρ for δ (the letters look alike in Hebrew), the same name, so the traditional English Dishan (rule 8).")))
 
-(lemma "ῥέω" (sense flow (gloss "flow" "flowed" "flows" "flowing") (why "(LXX, supplied.) To flow, run (John 7:38); in the Septuagint with an accusative of what flows, γῆ ῥέουσα γάλα καὶ μέλι, \"land flowing milk and honey\" (Exodus 3:8, 17).")))
+(lemma "Ῥεμμών" (sense name (gloss "Rimmon") (why "(LXX, supplied.) The first part of the camp Ῥεμμὼν Φάρες (Numbers 33:19-20; Swete Ῥαμμών at 33:20), the Hebrew Rimmon-perez printed as two words. Traditional English Rimmon (with Φάρες \"Perez\", the same Hebrew word as Judah's son). Indeclinable.")))
+
+(lemma "ῥέω" (sense flow (dative "with") (gloss "flow" "flowed" "flows" "flowing") (why "(LXX, supplied.) To flow, run (John 7:38); in the Septuagint with an accusative of what flows, γῆ ῥέουσα γάλα καὶ μέλι, \"land flowing milk and honey\" (Exodus 3:8, 17).")))
 
 (lemma "ῥήγνυμι"(sense burst (voice active) (verb "burst" "burst" "burst") (gloss "burst" "bursts" "bursting") (why "To break, tear; the passive, to break open, burst, is rendered as the intransitive \"burst\" (Genesis 7:11, all the springs of the abyss burst; Matthew 9:17, the wineskins burst). The transitive \"tear\" (Mark 9:18) will be its own sense.")))
 
@@ -49,15 +65,23 @@
 
 (lemma "ῥητός" (sense stated (gloss "stated") (why "(LXX, supplied.) Stated, specified; with a negative, not a single thing that could be named (Exodus 9:4 οὐ τελευτήσει ... ῥητόν, of Israel's livestock not one will die).")))
 
-(lemma "ῥίπτω" (sense throw (gloss "throw" "threw" "thrown" "throws" "throwing") (why "To throw, cast down (Genesis 21:15; Matthew 27:5; Luke 17:2). \"Throw\" keeps it apart from (ἐπι)βάλλω \"cast\".")))
+(lemma "ῥῖγος" (sense chill (dative "with") (gloss "chill" "chills") (why "(LXX, supplied.) Cold, shivering, the chill of a fever: πατάξαι σε Κύριος ... πυρετῷ καὶ ῥίγει (Deuteronomy 28:22). The dative is the means of striking, \"with\".")))
+
+(lemma "ῥίζα" (sense root (gloss "root" "roots") (why "A root (Matthew 3:10; Romans 11:16-18; 15:12). Deuteronomy 29:18 ῥίζα ἄνω φύουσα ἐν χολῇ καὶ πικρίᾳ, \"root growing up in gall and bitterness\", taken up in Hebrews 12:15. (LXX form supplied.)")))
+
+(lemma "ῥίπτω"(sense throw (gloss "throw" "threw" "thrown" "throws" "throwing") (why "To throw, cast down (Genesis 21:15; Matthew 27:5; Luke 17:2). \"Throw\" keeps it apart from (ἐπι)βάλλω \"cast\".")))
 
 (lemma "Ῥιφάθ" (sense name (gloss "Riphath") (why "(LXX, supplied.) Gomer's son (Genesis 10:3), traditional English Riphath.")))
 
 (lemma "ῥόα" (sense pomegranate (gloss "pomegranate" "pomegranates") (why "(LXX, supplied.) The pomegranate, tree and fruit: ὡσεὶ ἐξανθούσης ῥόας ῥοίσκους \"as of blossoming pomegranate, little pomegranates\" (Exodus 28:33; Numbers 13:23; 20:5). Its diminutive ῥοίσκος is \"little pomegranate\".")))
 
+(lemma "Ῥόβοκ" (sense name (gloss "Reba") (why "(LXX, supplied.) One of the five kings of Midian killed by Israel (Numbers 31:8 καὶ τὸν Ῥόβοκ), Hebrew Reba; the Greek form differs in its ending but is the same man's name, so traditional English Reba. Indeclinable.")))
+
 (lemma "Ῥόδιος" (sense name (person) (plural "Rodanim") (gloss "Rodanim") (why "(LXX, supplied.) Genesis 10:4, οἱ Ῥόδιοι, \"the Rhodians\", among Javan's sons, where the Hebrew has Dodanim (1 Chronicles 1:7, Rodanim). The Greek follows the R reading; the English gives its traditional form Rodanim. The owner may prefer \"Rhodians\".")))
 
 (lemma "ῥοίσκος" (sense little-pomegranate (gloss "little pomegranate" "little pomegranates") (plural "little pomegranates") (why "(LXX, supplied.) A little pomegranate, the diminutive of ῥόα: the woven pomegranates on the hem of the undergarment, between the gold bells (Exodus 28:33-34; 36:31-33). Use this English in every tabernacle chapter.")))
+
+(lemma "Ῥόκομ" (sense name (gloss "Rekem") (why "(LXX, supplied.) One of the five kings of Midian killed by Israel (Numbers 31:8 καὶ τὸν Ῥόκομ), Greek Ῥόκομ; traditional English Rekem. Indeclinable.")))
 
 (lemma "ῥομφαία"
   (sense sword
@@ -73,5 +97,9 @@
 (lemma "ῥυθμός" (sense fashion (gloss "fashion" "fashions") (why "(LXX, supplied.) Measured form, proportion, fashion (from ῥέω, the shape a thing takes): κατὰ τὸν ῥυθμὸν τῆς ἐπωμίδος \"according to the fashion of the shoulder-piece\" (Exodus 28:15). \"Fashion\" (the way a thing is made) keeps it apart from παράδειγμα and τύπος.")))
 
 (lemma "ῥύομαι" (sense deliver (gloss "deliver" "delivered" "delivers" "delivering") (why "To rescue, deliver (Genesis 48:16 ὁ ἄγγελος ὁ ῥυόμενός με ἐκ πάντων τῶν κακῶν; Matthew 6:13; 27:43; Colossians 1:13). \"Deliver\" keeps it apart from σῴζω \"save\" and διασῴζω \"rescue\". (LXX form supplied.)")))
+
+(lemma "ῥύσις" (sense flux (gloss "flux" "fluxes") (why "A flowing, a discharge from the body, the noun of ῥέω \"flow\": the man's ῥύσις that makes him unclean (Leviticus 15:2-15), the woman's ῥύσις αἵματος (Leviticus 15:19, 25; Mark 5:25; Luke 8:43-44). \"Flux\" keeps the noun apart from the verb's \"flow\". (LXX form supplied.)")))
+
+(lemma "ῥώξ" (sense berry (gloss "berry" "berries") (why "(LXX, supplied.) A single grape, a berry of the cluster: τοὺς ῥῶγας τοῦ ἀμπελῶνός σου, the fallen grapes left for the poor (Leviticus 19:10). \"Berry\" because \"grape\" is σταφυλή's.")))
 
 (lemma "Ῥώς" (sense name (gloss "Rosh") (why "(LXX, supplied.) A son of Benjamin's line (Genesis 46:21), Greek Ῥώς; traditional English Rosh.")))

@@ -2,11 +2,27 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
+(lemma "Ἰαβεί" (sense name (gloss "Vophsi") (why "(LXX, supplied.) Father of Nahbi, the spy from Naphtali (Numbers 13:14 Ναβεὶ υἱὸς Ἰαβεί). Swete's Ἰαβεί, indeclinable, stands where the Hebrew has Vophsi: not another known name, so taken as a spelling of the same man's name, traditional English Vophsi (rule 8, as Ἰεούλ is Ishvi). Open question for the owner.")))
+
 (lemma "Ἰαβόκ" (sense name (gloss "Jabbok") (why "(LXX, supplied.) The torrent Jabbok, east of the Jordan (Genesis 32:22); Greek Ἰαβόκ, traditional English Jabbok.")))
+
+(lemma "Ἰαείρ" (sense name (gloss "Jair") (why "(LXX, supplied.) Jair son of Manasseh, who took the region of Argob and named its villages after himself (Deuteronomy 3:14 Ἰαεὶρ υἱὸς Μανασσή; Αὑὼθ Ἰαείρ). Greek Ἰαείρ, indeclinable; traditional English Jair.")))
+
+(lemma "Ἰαζήρ" (sense name (gloss "Jazer") (why "(LXX, supplied.) Jazer, a town and its land east of the Jordan, good for livestock (Numbers 32:1 τὴν χώραν Ἰαζήρ; 32:3, 35); traditional English Jazer. Indeclinable.")))
+
+(lemma "Ἰακείμ" (sense name (gloss "Jaakan") (why "(LXX, supplied.) The clan whose wells were a station of the wandering, Βηρὼθ υἱῶν Ἰακείμ (Deuteronomy 10:6), Hebrew Bene-jaakan. Greek Ἰακείμ, indeclinable, a spelling of the same name; traditional English Jaakan.")))
 
 (lemma "Ἰακώβ" (sense name (gloss "Jacob") (why "Traditional English form.")))
 
 (lemma "Ἰαμείν" (sense name (gloss "Jamin") (why "(LXX, supplied.) Genesis 36:24, ὃς εὗρεν τὸν Ἰαμείν ἐν τῇ ἐρήμῳ: the Greek takes the Hebrew word there (of uncertain sense) as a name, the same spelling as Simeon's son Jamin (Genesis 46:10); the English follows the Greek, traditional English Jamin.")))
+
+(lemma "Ἰαμινεί" (sense name (gloss "Jaminite") (why "(LXX, supplied.) The clan of Jamin (Ἰαμείν): of Simeon, δῆμος ὁ Ἰαμινεί (Numbers 26:12), and of Asher, Swete's Ἰαμεινεί (26:44), where the Hebrew has Imnah and the Imnites; the Greek gives Jamin there too, so the English follows it. Traditional English Jaminites.")))
+
+(lemma "Ἰαμούν" (sense name (gloss "Hamul") (why "(LXX, supplied.) A son of Perez, of Judah (Numbers 26:21), Greek Ἰαμούν, standing where the Hebrew has Hamul; traditional English Hamul.")))
+
+(lemma "Ἰαμουνεί" (sense name (gloss "Hamulite") (why "(LXX, supplied.) The clan of Hamul (Ἰαμούν), δῆμος ὁ Ἰαμουνεί (Numbers 26:21); traditional English Hamulites.")))
+
+(lemma "Ἰανήν" (sense name (gloss "Ianen") (why "(LXX, supplied.) ἀπὸ Βαμὼθ εἰς Ἰανήν, ἥ ἐστιν ἐν τῷ πεδίῳ Μωάβ (Numbers 21:20). The Hebrew has a common noun here, \"the valley\", so there is no traditional English name; the Greek gives a name and the English transcribes it (rule 8). Indeclinable.")))
 
 (lemma "ἰάομαι"(sense heal (gloss "heal" "healed" "heals" "healing") (why "To heal (Genesis 20:17, God healed Abimelech; Matthew 8:8; Luke 9:2).")))
 
@@ -14,9 +30,13 @@
 
 (lemma "Ἰάρεδ" (sense name (gloss "Jared") (why "(LXX spelling supplied.) Genesis 5:15-20, traditional English Jared; Luke 3:37 spells Ἰάρετ.")))
 
+(lemma "Ἰασουβεί" (sense name (gloss "Jashubite") (why "(LXX, supplied.) The clan of Jashub (Swete's Ἰασούβ here, Ἰασούφ at Genesis 46:13), δῆμος Ἰασουβεί (Numbers 26:24); traditional English Jashubites.")))
+
 (lemma "Ἰασούφ" (sense name (gloss "Jashub") (why "(LXX, supplied.) A son of Issachar (Genesis 46:13), Greek Ἰασούφ. The Hebrew of Genesis has Iob here but Jashub in Numbers 26:24 and 1 Chronicles 7:1; the Greek gives Jashub, so the English follows it (rule 8).")))
 
 (lemma "ἴασπις" (sense jasper (gloss "jasper" "jaspers") (why "Jasper (Revelation 4:3; 21:11, 18-19), the third stone of the oracle's second row (Exodus 28:18; 36:18). The stones of the oracle keep the names the Greek gives them, in their English forms.")))
+
+(lemma "Ἰάσσα" (sense name (gloss "Jahaz") (why "(LXX, supplied.) Where Sihon met Israel in battle (Deuteronomy 2:32 εἰς πόλεμον Ἰάσσα); the Greek spelling differs a little, traditional English Jahaz. Indeclinable.")))
 
 (lemma "ἰατρεῖον" (sense healing-fee (gloss "healing fee" "healing fees") (why "(LXX, supplied.) A physician's fee, the cost of the cure (Exodus 21:19, ἀποτίσει ... τὰ ἰατρεῖα, the striker pays them). The English shares \"healing\" with ἰάομαι \"heal\", the verb it comes from.")))
 
@@ -24,16 +44,28 @@
 
 (lemma "Ἰαχείμ" (sense name (gloss "Jachin") (why "(LXX, supplied.) A son of Simeon (Genesis 46:10), Greek Ἰαχείμ; traditional English Jachin.")))
 
+(lemma "Ἰαχειράν" (sense name (gloss "Ahiram") (why "(LXX, supplied.) A son of Benjamin (Numbers 26:38), Greek Ἰαχειράν, standing where the Hebrew has Ahiram; traditional English Ahiram.")))
+
+(lemma "Ἰαχειρανεί" (sense name (gloss "Ahiramite") (why "(LXX, supplied.) The clan of Ahiram (Ἰαχειράν), δῆμος ὁ Ἰαχειρανεί (Numbers 26:38); traditional English Ahiramites.")))
+
+(lemma "Ἰαχινεί" (sense name (gloss "Jachinite") (why "(LXX, supplied.) The clan of Jachin (Ἰαχείμ, Swete's Ἰαχείν), of Simeon, δῆμος ὁ Ἰαχινεί (Numbers 26:12); traditional English Jachinites.")))
+
+(lemma "ἶβις" (sense ibis (gloss "ibis" "ibises") (why "(LXX, supplied.) The ibis, a wading bird, among the birds not to be eaten (Leviticus 11:17; Deuteronomy 14:16); Swete spells it εἶβις.")))
+
 (lemma "ἴδιος" (sense own (gloss "own") (why "One's own (Genesis 14:14, his own home-born; John 1:11).")))
 
 (lemma "Ἰδουμά" (sense name (gloss "Dumah") (why "(LXX, supplied.) A son of Ishmael (Genesis 25:14); the Greek Ἰδουμά for the Hebrew Dumah, traditional English Dumah. Not Ἰδουμαία, Idumea (Edom).")))
 
 (lemma "Ἰδουμαία" (sense name (gloss "Idumea") (why "(LXX, supplied.) The Greek name of the land of Edom (Genesis 36:16 ἐν γῇ Ἰδουμαίᾳ, where the Hebrew has Edom; Mark 3:8). The Greek gives its own name, so the English follows it, as in the New Testament: Idumea.")))
 
+(lemma "Ἰδουμαῖος" (sense name (person) (gloss "Idumean" "Idumeans") (why "(LXX, supplied.) A man of Idumea (Ἰδουμαία), an Edomite: οὐ βδελύξῃ Ἰδουμαῖον, ὅτι ἀδελφός σού ἐστιν (Deuteronomy 23:7). The Greek gives its own name, so the English follows it, as for Ἰδουμαία \"Idumea\".")))
+
 (lemma "ἱδρώς"
   (sense sweat
     (gloss "sweat")
     (why "(Supplied in Genesis 3:19.) Sweat. Luke 22:44 (Jesus' sweat like drops of blood) is the only New Testament use.")))
+
+(lemma "ἱέραξ" (sense hawk (gloss "hawk" "hawks") (why "(LXX, supplied.) The hawk, falcon, among the birds not to be eaten (Leviticus 11:16; Deuteronomy 14:17).")))
 
 (lemma "ἱερατεία" (sense priestly-office (gloss "priestly office" "priestly offices") (plural "priestly offices") (why "The office or service of a priest (Luke 1:9 κατὰ τὸ ἔθος τῆς ἱερατείας; Hebrews 7:5): καὶ ἔσται αὐτοῖς ἱερατία μοι εἰς τὸν αἰῶνα \"and priestly office will be to them for me into the age\" (Exodus 29:9; Swete spells ἱερατία). \"Priestly office\" keeps it apart from ἱεράτευμα \"priesthood\", the body of priests.")))
 
@@ -67,13 +99,23 @@
 
 (lemma "Ἰεούς" (sense name (gloss "Jeush") (why "(LXX, supplied.) A son of Esau by Oholibamah, and a chief (Genesis 36:5; Swete prints Ἰεύς at 36:14 and Ἰεούλ at 36:18 for the same man), Greek Ἰεούς; traditional English Jeush.")))
 
+(lemma "Ἰεριχώ" (sense name (gloss "Jericho") (why "Jericho, the city west of the Jordan opposite the camp in the plains of Moab (Numbers 22:1; 31:12 ἐπὶ τοῦ Ἰορδάνου κατὰ Ἰερειχώ; Luke 18:35; Hebrews 11:30). Swete spells it Ἰερειχώ, the New Testament Ἰεριχώ. Indeclinable; traditional English Jericho.")))
+
 (lemma "Ἰεσβόκ"(sense name (gloss "Ishbak") (why "(LXX, supplied.) A son of Abraham and Keturah (Genesis 25:2), traditional English Ishbak.")))
+
+(lemma "Ἰεσερεί" (sense name (gloss "Jezerite") (why "(LXX, supplied.) The clan of Jezer (Swete's Ἰέσερ here, Ἴσσααρ at Genesis 46:24), of Naphtali, δῆμος ὁ Ἰεσερεί (Numbers 26:49); traditional English Jezerites.")))
+
+(lemma "Ἰεσού" (sense name (gloss "Ishvi") (why "(LXX, supplied.) A son of Asher (Numbers 26:44), Greek Ἰεσού, standing where the Hebrew has Ishvi (Ἰεούλ at Genesis 46:17); traditional English Ishvi. Shares \"Ishvi\" with Ἰεούλ, the same man.")))
+
+(lemma "Ἰεσουεί" (sense name (gloss "Ishvite") (why "(LXX, supplied.) The clan of Ishvi (Ἰεσού), δῆμος ὁ Ἰεσουεί (Numbers 26:44); traditional English Ishvites.")))
 
 (lemma "Ἰεσσαί" (sense name (gloss "Jesse") (why "Jesse, the father of David (Matthew 1:5-6; Luke 3:32; Acts 13:22). Swete also prints Ἰεσσαί for a son of Asher (Genesis 46:17), where the Hebrew has Ishvah: the Greek gives the name Jesse, so the English follows it (rule 8, as Μαθουσαλά).")))
 
 (lemma "Ἰεσχά" (sense name (gloss "Iscah") (why "(LXX, supplied.) Haran's daughter (Genesis 11:29), traditional English Iscah.")))
 
 (lemma "Ἰετούρ" (sense name (gloss "Jetur") (why "(LXX, supplied.) A son of Ishmael (Genesis 25:15), traditional English Jetur.")))
+
+(lemma "Ἰεφοννή" (sense name (gloss "Jephunneh") (why "(LXX, supplied.) Caleb's father (Deuteronomy 1:36 Χαλὲβ υἱὸς Ἰεφοννή); traditional English Jephunneh. Indeclinable.")))
 
 (lemma "Ἰησοῦς" (sense name (gloss "Joshua") (why "Joshua son of Nun, Moses' servant and successor (Exodus 17:9-14, first named leading the fight against Amalek; 24:13). Greek Ἰησοῦς; traditional English Joshua, as in Acts 7:45 and Hebrews 4:8 (KJV \"Jesus\" there), which name this man. The New Testament's Jesus will be its own sense when the New Testament is rendered (rule 8: the same Greek, two traditional English names).")))
 
@@ -83,7 +125,15 @@
 
 (lemma "ἱκανόω" (sense make-sufficient (verb "make sufficient" "made sufficient" "made sufficient") (gloss "make sufficient" "made sufficient" "makes sufficient" "making sufficient") (why "To make sufficient, qualify (2 Corinthians 3:6; Colossians 1:12). Genesis 32:10, as Swete is transcribed, ἱκανοῦσαί μοι, taken as the passive ἱκανοῦταί, \"it is made sufficient to me\", Jacob's \"enough for me of all the righteousness\". The reading is unsure.")))
 
+(lemma "ἴκτερος" (sense jaundice (gloss "jaundice") (why "(LXX, supplied.) Jaundice, a yellowing disease, among the plagues of Leviticus 26:16 (τὸν ἴκτερα, as Swete prints it).")))
+
+(lemma "ἰκτίν" (sense kite (gloss "kite" "kites") (why "(LXX, supplied.) The kite, a bird of prey, among the birds not to be eaten (Leviticus 11:14; Deuteronomy 14:13).")))
+
+(lemma "Ἰλαάλ" (sense name (gloss "Igal") (why "(LXX, supplied.) Igal son of Joseph, the spy from Issachar (Numbers 13:7). Swete's Ἰλαάλ, indeclinable, likely the same name with Γ read as Λ (ΙΓΑΑΛ/ΙΛΑΑΛ); not another known name, so traditional English Igal (rule 8, as Ναυή is Nun). Open question for the owner.")))
+
 (lemma "ἱλάσκομαι" (sense propitiate (gloss "propitiate" "propitiated" "propitiates" "propitiating") (why "To make propitious, propitiate; passive, to be propitiated, become gracious (Exodus 32:14, ἱλάσθη Κύριος, the Lord relenting at Moses' plea; Luke 18:13 ἱλάσθητί μοι; Hebrews 2:17). \"Propitiate\" ties it to ἱλαστήριος \"propitiatory\" and keeps it apart from the compound ἐξιλάσκομαι \"appease\".")))
+
+(lemma "ἱλασμός" (sense propitiation (gloss "propitiation" "propitiations") (why "A propitiating, atonement: ὁ κριὸς τοῦ ἱλασμοῦ \"the ram of the propitiation\" (Numbers 5:8; Leviticus 25:9 ἡμέρα τοῦ ἱλασμοῦ); 1 John 2:2; 4:10. Shares its root with ἱλάσκομαι \"propitiate\" and ἱλαστήριος \"propitiatory\".")))
 
 (lemma "ἱλαστήριος"(sense propitiatory (gloss "propitiatory" "propitiatories") (why "Propitiatory, having to do with appeasing (ἱλάσκομαι \"propitiate\"); the neuter τὸ ἱλαστήριον is the gold lid on the ark (Exodus 25:17-22 ἱλαστήριον ἐπίθεμα χρυσίου καθαροῦ; 31:7; 35:12; 37:6-9), the place of atonement, traditionally \"mercy seat\". Hebrews 9:5 uses it of the same object and Romans 3:25 of Christ: \"propitiatory\" in all, so the link the New Testament draws stays visible. Lemmatized as in the New Testament table. Tabernacle term.")))
 
@@ -131,6 +181,10 @@
 
 (lemma "Ἰσραήλ" (sense name (gloss "Israel") (why "Traditional English form.")))
 
+(lemma "Ἰσραηλίτης" (sense name (person) (gloss "Israelite" "Israelites") (why "An Israelite man (John 1:47; Romans 11:1): τοῦ ἀνθρώπου τοῦ Ἰσραηλείτου (Numbers 25:8, 14); Swete spells it with ει. Shares \"Israelite\" with the feminine Ἰσραηλῖτις.")))
+
+(lemma "Ἰσραηλῖτις" (sense name (gloss "Israelite" "Israelites") (why "(LXX, supplied.) An Israelite woman, the feminine of Ἰσραηλίτης (John 1:47; Romans 11:1): παρθένον Ἰσραηλεῖτιν (Deuteronomy 22:19), γυναικὸς Ἰσραηλείτιδος (Leviticus 24:10); Swete spells it with ει. English has one word for both genders, \"Israelite\".")))
+
 (lemma "Ἴσσααρ" (sense name (gloss "Jezer") (why "(LXX, supplied.) A son of Naphtali (Genesis 46:24), Greek Ἴσσααρ for the Hebrew Jezer; traditional English Jezer.")))
 
 (lemma "Ἰσσαάρ" (sense name (gloss "Izhar") (why "(LXX, supplied.) A son of Kohath, father of Korah (Exodus 6:21), Greek Ἰσσαάρ for the Hebrew Izhar; traditional English Izhar. In 6:18 Swete prints Ἰσσαχάρ (Issachar) for the same man; there the English follows the Greek.")))
@@ -151,11 +205,15 @@
 
 (lemma "ἰσχυρός" (sense strong (comparative "stronger") (gloss "strong" "stronger") (why "Strong, mighty (Genesis 14:5, strong nations; Matthew 12:29). Beside ἰσχύς \"strength\".")))
 
-(lemma "ἰσχύς" (sense strength (gloss "strength") (why "Strength.")))
+(lemma "ἰσχυρῶς" (sense strongly (gloss "strongly") (why "(LXX, supplied.) Strongly, firmly, the adverb of ἰσχυρός \"strong\" (Deuteronomy 12:23, πρόσεχε ἰσχυρῶς τοῦ μὴ φαγεῖν αἷμα, \"take heed strongly\").")))
+
+(lemma "ἰσχύς" (sense strength (dative "by") (gloss "strength") (why "Strength.")))
 
 (lemma "ἰσχύω" (sense have-strength (verb "have strength" "had strength" "had strength") (gloss "have strength" "had strength" "has strength" "having strength") (why "To be strong, have strength, be able (Genesis 31:29 ἰσχύει ἡ χείρ μου κακοποιῆσαί σε; Matthew 8:28; Philippians 4:13). \"Have strength\" keeps it apart from δύναμαι, with the noun ἰσχύς \"strength\" visible in it.")))
 
 (lemma "ἴσως" (sense perhaps (gloss "perhaps") (why "Perhaps, it may be (Genesis 32:20 ἴσως γὰρ προσδέξεταί τὸ πρόσωπόν μου; Luke 20:13).")))
+
+(lemma "ἰτέα" (sense willow (gloss "willow" "willows") (why "(LXX, supplied.) The willow, a tree of stream banks: ἰτέας καὶ ἄγνου κλάδους ἐκ χειμάρρου (Leviticus 23:40), its branches taken for the feast of tents.")))
 
 (lemma "ἰχθύς"
   (sense fish
