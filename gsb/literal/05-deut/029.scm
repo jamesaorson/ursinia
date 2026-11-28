@@ -263,7 +263,7 @@
   (status draft)
   (literal
     ("so that" 1)
-    ("he/she/it may stand" 2)
+    ("he/she/it may establish" (2 establish))
     ("you" 3)
     ("to him/it" 4)
     ("into" 5)

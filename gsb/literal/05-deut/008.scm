@@ -413,7 +413,7 @@
     ("power," 15)
     ("and" 16)
     ("so that" 17)
-    ("he/she/it may stand" 18)
+    ("he/she/it may establish" (18 establish))
     ("the covenant" 19 20)
     ("which" 21)
     ("[the]")
