@@ -24,6 +24,57 @@ jobs:
             rsync \
             sqlite3
 
+      # Caches. A fresh checkout gives every file a new timestamp, so a
+      # restored build output looks older than its sources to make and Guile.
+      # The database and the compiled Scheme are restored only on an exact key
+      # (a hash of everything they are made from) and then touched, so they
+      # count as current; any change to an input misses the cache and builds
+      # from scratch. The GSB pages may be restored from an older run: each
+      # book page records a hash of what it was made from, and
+      # scripts/gsb-site.scm re-renders only the books that changed.
+      - name: Cache - compiled Scheme
+        id: guile-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/guile
+          key: guile-${{ runner.os }}-${{ hashFiles('scripts/**/*.scm', 'templates/**/*.scm') }}
+
+      - name: Cache - GSB database
+        id: gsb-db-cache
+        uses: actions/cache@v4
+        with:
+          path: build/gsb/gsb.sqlite
+          key: gsb-db-${{ runner.os }}-${{ hashFiles('gsb/**', 'scripts/**', 'Makefile') }}
+
+      - name: Cache - GSB pages
+        uses: actions/cache@v4
+        with:
+          path: |
+            wwwroot/bible/versions/gsb
+            !wwwroot/bible/versions/gsb/data/gsb.sqlite
+            !wwwroot/bible/versions/gsb/data/gsb.sqlite.gz
+          key: gsb-site-${{ runner.os }}-${{ hashFiles('gsb/**', 'scripts/**', 'assets/bible/gsb/*.css', 'assets/bible/gsb/*.js', 'templates/**', 'Makefile') }}
+          restore-keys: |
+            gsb-site-${{ runner.os }}-
+
+      - name: Mark restored caches current
+        run: |
+          if [[ "${{ steps.guile-cache.outputs.cache-hit }}" == "true" ]]; then
+            find ~/.cache/guile -name '*.go' -exec touch {} +
+          fi
+          if [[ "${{ steps.gsb-db-cache.outputs.cache-hit }}" == "true" ]]; then
+            touch build/gsb/gsb.sqlite
+          fi
+
+      # Compile every library module once, so the parallel jobs of make -j
+      # find them compiled instead of each compiling them again.
+      - name: Compile Scheme modules
+        run: |
+          for f in $(find scripts/lib -name '*.scm' -not -path '*/test/*'); do
+            module=$(echo "${f%.scm}" | tr / ' ')
+            guile -L . -c "(use-modules (${module}))"
+          done
+
       - name: Test
         run: |
           make test
