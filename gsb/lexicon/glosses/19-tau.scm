@@ -8,7 +8,13 @@
 
 (lemma "Ταβάθ" (sense name (gloss "Tabbath") (why "(LXX, supplied.) Where Midian fled from Gideon, ἕως χείλους Ἀβωμεουλὰ ἐπὶ Ταβάθ (Judges 7:22). Greek Ταβάθ, indeclinable, the same name; traditional English Tabbath.")))
 
+(lemma "ταβείν" (sense tabin (gloss "tabin") (why "(LXX, supplied.) A Hebrew word (for field workers) kept untranslated and lowercase: εἰς ἀμπελουργοὺς καὶ εἰς ταβείν (4 Kingdoms 25:12). Transliterated by its sound, ει written i.")))
+
 (lemma "Τάβεκ" (sense name (gloss "Tebah") (why "(LXX, supplied.) Son of Nahor and Reumah (Genesis 22:24); the Greek form of the Hebrew Tebah. Traditional English Tebah.")))
+
+(lemma "Ταβερεμά" (sense name (person) (gloss "Tabrimmon") (why "(LXX, supplied.) Father of Ben-hadad king of Syria (3 Kingdoms 15:18 υἱὸν Ἁδὲρ υἱὸν Ταβερεμὰ υἱοῦ Ἁζείν), the Hebrew Tabrimmon. Greek Ταβερεμά, indeclinable, short of the Hebrew's ending; read as the same name, traditional English Tabrimmon. For the owner: else transliterate Taberema.")))
+
+(lemma "Ταβληθεί" (sense name (person) (gloss "Tablethi") (why "(LXX, supplied.) ἀνὴρ Ταβληθεί, θυγάτηρ Σαλωμὼν ἦν αὐτῷ εἰς γυναῖκα (3 Kingdoms 4:11), the officer's wife, the Hebrew Taphath daughter of Solomon. Not plainly the same name, so it is transliterated with ει as i, Tablethi. Indeclinable. For the owner: Taphath could be argued.")))
 
 (lemma "Ταιβάθα" (sense name (gloss "Jotbathah") (why "(LXX, supplied.) A station of the wandering, a land of torrents of water (Deuteronomy 10:7, ἀπὸ Γαδγὰδ εἰς Ταιβάθα). Greek Ταιβάθα, indeclinable, a spelling of the Hebrew Jotbathah; traditional English Jotbathah.")))
 
@@ -53,6 +59,8 @@
 
 (lemma "ταῦρος" (sense bull (gloss "bull" "bulls") (why "(LXX form supplied.) A bull (Genesis 49:6, they hamstrung a bull; Matthew 22:4; Acts 14:13). Kept apart from μόσχος \"calf\".")))
 
+(lemma "Τάφεθ" (sense name (gloss "Topheth") (why "(LXX, supplied.) μιανεῖτε τὸν Τάφεθ (4 Kingdoms 23:10), the Hebrew Topheth; traditional English. Indeclinable.")))
+
 (lemma "Ταφέκ" (sense name (gloss "Aphek") (why "(LXX, supplied.) καὶ οἱ Σιδώνιοι ἕως Ταφέκ (Joshua 13:4), the Hebrew \"as far as Aphekah\", Aphek: the Greek has a Τ- before the name (Ἀφέκ elsewhere). Taken as the same name: traditional English Aphek. Indeclinable. For the owner: the owner may prefer the Greek form Taphek.")))
 
 (lemma "ταφή" (sense burial (gloss "burial" "burials") (why "(LXX form supplied.) Burial, the rites of burial (Genesis 50:3, the days of the burial; Matthew 27:7). Kept apart from τάφος \"tomb\".")))
@@ -79,7 +87,9 @@
 
 (lemma "τειχίζω" (sense fortify (gloss "fortify" "fortified" "fortifies" "fortifying") (why "(LXX, supplied.) To build a wall (τεῖχος) round, fortify: Deuteronomy 1:28 πόλεις μεγάλαι καὶ τετειχισμέναι ἕως τοῦ οὐρανοῦ. \"Fortify\" because τεῖχος and τοῖχος have \"wall\" and τειχήρης is the adjective.")))
 
-(lemma "τεῖχος" (sense wall (gloss "wall" "walls") (why "A wall, of a city or as here of water (Exodus 14:22, 29, τεῖχος ἐκ δεξιῶν καὶ τεῖχος ἐξ εὐωνύμων; Acts 9:25; Hebrews 11:30).")))
+(lemma "τειχιστής" (sense wall-builder (person) (gloss "wall builder" "wall builders") (why "(LXX, supplied.) A builder of walls, mason (τειχίζω \"fortify\", τεῖχος \"wall\"): καὶ τοῖς τειχισταῖς καὶ τοῖς λατόμοις τῶν λίθων (4 Kingdoms 12:12). Kept apart from οἰκοδόμος \"builder\".")))
+
+(lemma "τεῖχος"(sense wall (gloss "wall" "walls") (why "A wall, of a city or as here of water (Exodus 14:22, 29, τεῖχος ἐκ δεξιῶν καὶ τεῖχος ἐξ εὐωνύμων; Acts 9:25; Hebrews 11:30).")))
 
 (lemma "τέκνον"
   (sense child (person)
@@ -90,6 +100,7 @@
 
 (lemma "τεκτονικός" (sense carpentry (gloss "carpentry") (why "(LXX, supplied.) Of the builder or carpenter (τέκτων, Matthew 13:55): Exodus 31:5 εἰς τὰ ἔργα τὰ τεκτονικὰ τῶν ξύλων, \"into the carpentry works of the timbers\"; 35:33. Rendered by the English noun used as an adjective.")))
 
+(lemma "τελαμών" (sense bandage (dative "with") (gloss "bandage" "bandages") (why "(LXX, supplied.) A strap or band, a bandage: the prophet κατεδήσατο τελαμῶνι τοὺς ὀφθαλμοὺς αὐτοῦ (3 Kingdoms 20:38), ἀφεῖλεν τὸν τελαμῶνα (20:41).")))
 (lemma "τέλειος" (sense perfect (gloss "perfect") (why "Complete, whole, perfect (Genesis 6:9, Noah; Matthew 5:48). τελειόω, when it comes, will share \"perfect\" as the verb of this adjective; συντελέω keeps \"complete\".")))
 
 (lemma "τέκτων" (sense artisan (person) (gloss "artisan" "artisans") (why "(LXX, supplied form.) A worker in wood or stone, builder: τέκτονας ξύλων καὶ τέκτονας λίθων, the workmen Hiram sent David (2 Kingdoms 5:11); Matthew 13:55 ὁ τοῦ τέκτονος υἱός. \"Artisan\" because the Greek joins it to stone as well as wood, where \"carpenter\" would not serve, and τεχνίτης has \"craftsman\".")))
@@ -101,6 +112,8 @@
 (lemma "τελείωσις" (sense perfection (gloss "perfection" "perfections") (why "Completion, perfection (Luke 1:45; Hebrews 7:11 εἰ μὲν οὖν τελείωσις διὰ τῆς Λευιτικῆς ἱερωσύνης ἦν): in Exodus the ordination of the priests, ὁ κριὸς τῆς τελειώσεως \"the ram of the perfection\" (29:22, 26-27, 31, 34; Leviticus 8:22-33), the ram the English tradition calls the ram of consecration. \"Perfection\" keeps the link with τελειόω \"perfect\" and with Hebrews. Use this English in every tabernacle chapter.")))
 
 (lemma "τελεσφόρος" (sense initiate (person) (gloss "initiate" "initiates") (why "(LXX, supplied.) One who performs or is dedicated to (pagan) rites (τέλος, τελετή \"rite\" + φέρω): οὐκ ἔσται τελεσφόρος ἀπὸ θυγατέρων Ἰσραήλ, beside the harlot, of cult service (Deuteronomy 23:17). \"Initiate\" keeps the word's meaning of one admitted to rites, without resolving its sexual sense.")))
+
+(lemma "τελετή" (sense rite (gloss "rite" "rites") (why "(LXX, supplied.) An initiation, a mystery rite (τελέω \"accomplish, initiate\"): Asa ἀφεῖλεν τὰς τελετὰς ἀπὸ τῆς γῆς (3 Kingdoms 15:12), where the Hebrew has the cult prostitutes. The Greek names the rites, so the English follows it.")))
 
 (lemma "τελέω" (sense finish (gloss "finish" "finished" "finishes" "finishing") (why "To bring to an end, finish, complete (Ruth 2:21; Matthew 11:1; John 19:28, 30 Τετέλεσται). \"Finish\" keeps it apart from συντελέω and τελειόω \"perfect\"."))
   (sense initiate (gloss "initiate" "initiated" "initiates" "initiating") (why "(LXX, supplied.) Passive, to be initiated into a cult, consecrated to a god: ἐτελέσθη Ἰσραὴλ τῷ Βεελφεγώρ, τὸν τετελεσμένον τῷ Βεελφεγώρ (Numbers 25:3, 5), where the Hebrew has \"yoked to\"; the Greek word of the mysteries. Chosen by form row.")))
@@ -123,6 +136,10 @@
 
 (lemma "τέλος" (sense end (gloss "end" "ends") (why "End, goal, completion (Genesis 46:4 εἰς τέλος, \"into end\"; Matthew 10:22; 24:6; Romans 10:4). It shares \"end\" with τελευτή, the end of life: English has no second plain word; the alignment shows which Greek word stands behind it.")) (sense levy (gloss "levy" "levies") (why "A due paid, a tax or toll (Matthew 17:25 τέλη ἢ κῆνσον; Romans 13:7): the Lord's levy taken from the spoil of Midian, one in five hundred (Numbers 31:28 ἀφελεῖτε τέλος Κυρίῳ; 31:37-41). \"Levy\" because \"end\" would say the opposite of a share paid; chosen by word override.")))
 
+(lemma "τέρψις" (sense enjoyment (gloss "enjoyment") (why "(LXX, supplied.) Delight, enjoyment (τέρπω): ἀκούειν τῆς τέρψεως ἧς ὁ δοῦλός σου προσεύχεται (3 Kingdoms 8:28), where the Hebrew has the cry of prayer. \"Enjoyment\" because τρυφή has \"delight\".")))
+
+(lemma "τέρμα" (sense terminus (gloss "terminus" "termini") (why "(LXX, supplied.) An end-point, boundary, limit: οὐκ ἦν τέρμα τῶν σταθμῶν τοῦ χαλκοῦ, no limit to the weight of the bronze (3 Kingdoms 7:47). \"Terminus\" because \"end\" is τέλος's, \"limit\" ὅρος's and \"extremity\" ἀκρωτήριον's.")))
+
 (lemma "τέσσαρες"
   (sense four
     (gloss "four")
@@ -141,9 +158,15 @@
 
 (lemma "τετράγωνος" (sense squared (gloss "squared") (why "(LXX, supplied.) Four-cornered, squared (Genesis 6:14, squared timbers; Revelation 21:16, the city lies τετράγωνος).")))
 
-(lemma "τετρακισμύριοι" (sense forty-thousand (gloss "forty thousand") (why "(LXX, supplied.) The numeral forty thousand, four times ten thousand (τετράκις + μύριοι): τετρακισμύριοι εὔζωνοι εἰς μάχην διέβησαν (Joshua 4:13).")))
+(lemma "τετραίνω" (sense drill (gloss "drill" "drilled" "drills" "drilling") (why "(LXX, supplied.) To bore through, pierce a hole: καὶ ἔτρησεν τρώγλην ἐν τῇ τρώγλῃ αὐτῆς (4 Kingdoms 12:9), Jehoiada's chest for the silver. \"Drill\" keeps it apart from τρυπάω \"bore through\" and κατανύσσω \"pierce\".")))
+
+(lemma "τετρακισμύριοι"(sense forty-thousand (gloss "forty thousand") (why "(LXX, supplied.) The numeral forty thousand, four times ten thousand (τετράκις + μύριοι): τετρακισμύριοι εὔζωνοι εἰς μάχην διέβησαν (Joshua 4:13).")))
 
 (lemma "τετρακόσιοι" (sense four-hundred (gloss "four hundred") (why "The numeral four hundred (Genesis 11:13-17; Acts 7:6).")))
+
+(lemma "τετρακοσιοστός" (sense four-hundredth (gloss "four hundredth") (why "(LXX, supplied.) The ordinal four hundredth: ἐν τῷ τεσσερακοστῷ καὶ τετρακοσιοστῷ ἔτει τῆς ἐξόδου (3 Kingdoms 6:1).")))
+
+(lemma "τετραπλῶς" (sense fourfold (gloss "fourfold") (why "(LXX, supplied.) Fourfold, in four (τετραπλοῦς \"fourfold\"): στοαὶ τετραπλῶς (3 Kingdoms 6:33).")))
 
 (lemma "τετράπους"
   (sense four-footed
@@ -200,6 +223,8 @@
 
 (lemma "τίμιος" (sense precious (gloss "precious") (why "Of great price, precious, rare and so valued (τιμή): καὶ ῥῆμα Κυρίου ἦν τίμιον ἐν ταῖς ἡμέραις ἐκείναις, \"utterance of [the] Lord was precious\" (1 Kingdoms 3:1); 1 Corinthians 3:12; 1 Peter 1:19; Hebrews 13:4. \"Precious\" keeps it apart from ἔντιμος and πολυτελής.")))
 
+(lemma "τιμογραφέω" (sense assess (gloss "assess" "assessed" "assesses" "assessing") (why "(LXX, supplied.) To register a valuation, assess for tax (τιμή + γράφω): ἐτιμογράφησαν τὴν γῆν τοῦ δοῦναι τὸ ἀργύριον (4 Kingdoms 23:35).")))
+
 (lemma "τίς"
   (sense who
     (gloss "who" "what" "whom")
@@ -223,9 +248,13 @@
 
 (lemma "τοῖχος" (sense wall (gloss "wall" "walls") (why "(LXX, supplied.) The wall of a house or building; of the altar of incense its sides (Exodus 30:3 τοὺς τοίχους αὐτοῦ κύκλῳ; Acts 23:3 τοῖχε κεκονιαμένε). Shares \"wall\" with τεῖχος (a city wall), unavoidably: English has one word; τὸ κλίτος and πλευρόν have \"side\".")))
 
-(lemma "τόκος" (sense interest (gloss "interest") (why "What money brings forth, interest on a loan (Exodus 22:25 οὐκ ἐπιθήσεις αὐτῷ τόκον; Matthew 25:27; Luke 19:23). Kept apart from τοκετός \"childbirth\".")))
+(lemma "τοκάς" (sense breeding (gloss "breeding") (why "(LXX, supplied.) Of female animals, breeding, with young (τίκτω \"bear\"): τεσσεράκοντα χιλιάδες τοκάδες ἵπποι (3 Kingdoms 2:46i), breeding mares.")))
 
-(lemma "Τομμάν" (sense name (gloss "Tomman") (why "(LXX, supplied.) A town of Issachar (Joshua 19:21), where the Hebrew has En-haddah. The Greek gives a different name, so it is transliterated, Tomman. Indeclinable. For the owner.")))
+(lemma "τόκος" (sense interest (gloss "interest" "interests") (why "What money brings forth, interest on a loan (Exodus 22:25 οὐκ ἐπιθήσεις αὐτῷ τόκον; Matthew 25:27; Luke 19:23). Kept apart from τοκετός \"childbirth\".")))
+
+(lemma "τολύπη" (sense ball (gloss "ball" "balls") (why "(LXX, supplied.) A ball, clew of wool, and so a round clump: συνέλεξεν ἀπ’ αὐτῆς τολύπην ἀγρίαν (4 Kingdoms 4:39), the wild gourds gathered from the vine.")))
+
+(lemma "Τομμάν"(sense name (gloss "Tomman") (why "(LXX, supplied.) A town of Issachar (Joshua 19:21), where the Hebrew has En-haddah. The Greek gives a different name, so it is transliterated, Tomman. Indeclinable. For the owner.")))
 
 (lemma "τόξευμα" (sense arrow (gloss "arrow" "arrows") (why "(LXX, supplied.) An arrow, a shot (Genesis 49:23, κύριοι τοξευμάτων, \"lords of arrows\"). The noun of τοξεύω; beside τόξον \"bow\" and τοξότης \"archer\".")))
 
@@ -253,6 +282,10 @@
 (lemma "Τόφολ" (sense name (gloss "Tophel") (why "(LXX, supplied.) A place named in the setting of Moses' words (Deuteronomy 1:1 ἀνὰ μέσον Φαρὰν Τόφολ); traditional English Tophel. Indeclinable.")))
 
 (lemma "Τόχος" (sense name (gloss "Tahash") (why "(LXX, supplied.) Son of Nahor and Reumah (Genesis 22:24); the Greek form of the Hebrew Tahash. Traditional English Tahash.")))
+
+(lemma "τριακοστός" (sense thirtieth (gloss "thirtieth") (why "(LXX, supplied.) The ordinal of τριάκοντα \"thirty\": ἐν τῷ ἔτει τῷ τριακοστῷ καὶ πρώτῳ τοῦ βασιλέως Ἀσά (3 Kingdoms 16:23).")))
+
+(lemma "τρισσόω" (sense triple (gloss "triple" "tripled" "triples" "tripling") (why "(LXX, supplied.) To do a third time: Elijah's Τρισσώσατε (3 Kingdoms 18:34), answered by ἐτρίσσευσαν from τρισσεύω \"do thrice\". The two verbs side by side get two English words.")))
 
 (lemma "Τύριος" (sense name (gloss "Tyrian" "Tyrians") (why "A man of Tyre, Τύριος; the plural οἱ Τύριοι, \"the Tyrians\" (Acts 12:20 Τυρίοις; Joshua 19:29, 35). The adjective of Τύρος, Tyre.")))
 
@@ -314,7 +347,9 @@
 
 (lemma "τρισσεύω" (sense do-thrice (verb "do thrice" "did thrice" "done thrice") (gloss "do thrice" "did thrice" "done thrice" "does thrice" "doing thrice") (why "(LXX, supplied.) To do a thing the third time, or on the third day: καὶ τρισσεύσεις (1 Kingdoms 20:19), καὶ ἐγὼ τρισσεύσω ταῖς σχίζαις (20:20). \"Do thrice\" keeps it apart from τρίς \"three times\" and τρισσῶς \"threefold\".")))
 
-(lemma "τρισσῶς" (sense threefold (gloss "threefold") (why "(LXX, supplied.) The adverb of τρισσός \"threefold\": ὡς ἂν ὁ καιρὸς τρισσῶς (1 Kingdoms 20:12), about this time on the third day. \"Threefold\" keeps it apart from τρίς \"three times\".")))
+(lemma "τρισσός" (sense threefold (gloss "threefold") (why "(LXX, supplied.) Threefold, triple; here used as a noun of some royal weapon or gear: τοὺς σειρομάστας καὶ τοὺς τρισσοὺς τοῦ βασιλέως Δαυείδ (4 Kingdoms 11:10), where the Hebrew has shields. The Greek does not say what is threefold, so the English keeps the adjective; shared with the adverb τρισσῶς as cognates do.")))
+
+(lemma "τρισσῶς"(sense threefold (gloss "threefold") (why "(LXX, supplied.) The adverb of τρισσός \"threefold\": ὡς ἂν ὁ καιρὸς τρισσῶς (1 Kingdoms 20:12), about this time on the third day. \"Threefold\" keeps it apart from τρίς \"three times\".")))
 
 (lemma "τριστάτης" (sense officer (person) (gloss "officer" "officers") (why "(LXX, supplied.) A chariot officer: literally \"third-stander\", the third man of a chariot's crew, or an officer of the third rank (Exodus 14:7, τριστάτας ἐπὶ πάντων; 15:4). \"Officer\" keeps the rank without deciding which.")))
 

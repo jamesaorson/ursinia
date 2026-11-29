@@ -32,12 +32,16 @@
 
 (lemma "λαλέω" (sense speak (actor person) (gloss "speak" "spoke" "spoken" "speaks" "speaking") (why "To speak; kept apart from λέγω \"say\".")))
 
+(lemma "λάλημα" (sense byword (gloss "byword" "bywords") (why "(LXX, supplied.) A thing talked of, a byword (λαλέω \"speak\"): ἔσται Ἰσραὴλ εἰς ἀφανισμὸν καὶ εἰς λάλημα εἰς πάντας τοὺς λαούς (3 Kingdoms 9:7).")))
+
 (lemma "λαμβάνω"
   (sense take (actor person)
     (gloss "take" "took" "taken" "takes" "taking")
     (why "To take, receive. \"Take\" in Genesis 2-3; \"receive\" (John 1:12) will be its own sense.")))
 
 (lemma "Λάμεχ" (sense name (gloss "Lamech") (why "Traditional English form; also Luke 3:36.")))
+
+(lemma "λαμπαδεῖον" (sense torch-holder (gloss "torch-holder" "torch-holders") (why "(LXX, supplied.) A holder for a torch or flame (λαμπάς \"torch\"), among the golden things of the lampstands: τὰ λαμπαδεῖα καὶ τοὺς λύχνους (3 Kingdoms 7:49). Kept apart from λαμπάδιον \"small torch\".")))
 
 (lemma "λαμπάς" (sense torch (gloss "torch" "torches") (why "Torch, lamp (Exodus 20:18; Matthew 25:1).")))
 
@@ -67,7 +71,11 @@
 
 (lemma "λατομέω" (sense quarry (gloss "quarry" "quarried" "quarries" "quarrying") (why "To cut stone, quarry, hew out (Exodus 21:33, ἀνοίξῃ λάκκον ἢ λατομήσῃ, of a pit; Matthew 27:60 and Mark 15:46, a tomb hewn in rock, which may need its own sense). (LXX form supplied.)")))
 
-(lemma "λατρεία" (sense service (gloss "service") (why "Service, worship rendered to God (Exodus 13:5, ποιήσεις τὴν λατρίαν ταύτην, Swete's spelling λατρία; John 16:2; Romans 12:1). The noun of λατρεύω \"serve\".")))
+(lemma "λατομητός" (sense quarried (gloss "quarried") (why "(LXX, supplied.) Cut from the quarry, hewn: τοῦ κτήσασθαι ξύλα καὶ λίθους λατομητούς (4 Kingdoms 12:12). The adjective of λατομέω \"quarry\", sharing its participle as cognates do; kept apart from τμητός \"hewn\".")))
+
+(lemma "λατόμος" (sense quarrier (person) (gloss "quarrier" "quarriers") (why "(LXX, supplied.) A stonecutter, one who quarries stone (λατομέω \"quarry\"): τοῖς λατόμοις τῶν λίθων (4 Kingdoms 12:12), among the temple workmen.")))
+
+(lemma "λατρεία"(sense service (gloss "service") (why "Service, worship rendered to God (Exodus 13:5, ποιήσεις τὴν λατρίαν ταύτην, Swete's spelling λατρία; John 16:2; Romans 12:1). The noun of λατρεύω \"serve\".")))
 
 (lemma "λατρευτός" (sense servile (gloss "servile") (why "(LXX, supplied.) Of service, of hired or servant's labor: πᾶν ἔργον λατρευτόν, \"every servile work\", forbidden on the feast days (Exodus 12:16; Leviticus 23 passim). The adjective of λατρεύω \"serve\"; \"servile\" keeps it apart from λατρεία \"service\".")))
 
@@ -102,6 +110,8 @@
 
 (lemma "λεαίνω" (sense pulverize (gloss "pulverize" "pulverized" "pulverizes" "pulverizing") (why "(LXX, supplied.) To smooth, grind down to powder: ἐλέανα αὐτοὺς ὡς χνοῦν γῆς (2 Kingdoms 22:43). \"Pulverize\" keeps it apart from λεῖος \"smooth\" and λεπτύνω \"make fine\".")))
 
+(lemma "λεῖμμα" (sense remnant (gloss "remnant" "remnants") (why "What is left over, a remnant (λείπω \"leave\"): περὶ τοῦ λήμματος τοῦ εὑρισκομένου (4 Kingdoms 19:4, Swete's η for ει, the remnant being found; Romans 11:5 λεῖμμα κατ’ ἐκλογὴν χάριτος). Shares \"remnant\" with κατάλειμμα: English has one plain word for both, and κατάλειμμα stands in the same chapter (19:31). (LXX form supplied.)")))
+
 (lemma "λεῖος" (sense smooth (gloss "smooth") (why "Smooth (Genesis 27:11, Jacob ἀνὴρ λεῖος against Esau ἀνὴρ δασύς; Luke 3:5 quoting Isaiah 40:4). (LXX form supplied.)")))
 
 (lemma "λειτουργέω" (sense minister (intransitive) (gloss "minister" "ministered" "ministers" "ministering") (why "To perform a public or sacred service, minister (Hebrews 10:11, every priest stands λειτουργῶν; Acts 13:2; Romans 15:27): Aaron ἐν τῷ λειτουργεῖν \"in ministering\" (Exodus 28:35, 43; 29:30; 30:20). \"Minister\" keeps it apart from λατρεύω \"serve\" and διακονέω. Use this English in every tabernacle chapter.")))
@@ -114,6 +124,7 @@
 
 (lemma "λειτουργός" (sense minister (person) (gloss "minister" "ministers") (why "One who ministers, a servant in office (Romans 13:6; 15:16; Hebrews 1:7; 8:2): 2 Kingdoms 13:18, Amnon's attendant. Shares \"minister\" with its verb λειτουργέω: English has one word for noun and verb. (LXX form supplied.)")))
 
+(lemma "λείχω" (sense lick (gloss "lick" "licked" "licks" "licking") (why "(LXX, supplied.) To lick: ἐν παντὶ τόπῳ ᾧ ἔλιξαν αἱ ὕες καὶ οἱ κύνες τὸ αἷμα Ναβουθαί, ἐκεῖ λίξουσιν (3 Kingdoms 21:19; Swete's ι for ει, ἔλειξαν, λείξουσιν). Kept apart from ἐκλείχω \"lick up\".")))
 (lemma "λεκάνη" (sense basin (gloss "basin" "basins") (why "(LXX, supplied.) A dish or basin: ἐν λεκάνῃ ὑπερεχόντων προσήνεγκεν βούτυρον (Judges 5:25); πλήρης λεκάνη ὕδατος (6:38), the water wrung from Gideon's fleece.")))
 (lemma "Λεμνά" (sense name (gloss "Libnah") (why "(LXX, supplied.) Libnah, a Levite town of Judah after Hebron (Joshua 21:13 καὶ τὴν Λεμνὰ καὶ τὰ ἀφωρισμένα). Indeclinable; another Greek spelling of Λεβνά (Joshua 10:29) and Λεμωνά (Numbers 33:20), the same name, so traditional English Libnah.")))
 
@@ -130,9 +141,12 @@
 
 (lemma "λεπράω" (sense be-leprous (intransitive) (verb "be leprous" "was leprous" "been leprous") (gloss "be leprous" "was leprous" "been leprous" "is leprous" "being leprous") (why "(LXX, supplied.) To be leprous, have leprosy, the verb of λέπρα: καὶ ἰδοὺ Μαριὰμ λεπρῶσα ὡσεὶ χιών (Numbers 12:10).")))
 
-(lemma "λεπρός" (sense leper (person) (gloss "leper" "lepers") (why "Leprous, and as a noun a leper, one with a scaly skin disease that makes him unclean (Numbers 5:2, put out of the camp; Leviticus 13:44-45; Matthew 8:2; 11:5). The traditional \"leper\", used also where it stands as an adjective with πᾶς (πάντα λεπρόν \"every leper\").")))
+(lemma "λεπρός" (sense leper (person) (gloss "leper" "lepers") (why "Leprous, and as a noun a leper, one with a scaly skin disease that makes him unclean (Numbers 5:2, put out of the camp; Leviticus 13:44-45; Matthew 8:2; 11:5). The traditional \"leper\", used also where it stands as an adjective with πᾶς (πάντα λεπρόν \"every leper\")."))
+  (sense leprous (gloss "leprous") (why "The neuter used of the disease, not a person: καὶ ἀποσυνάξει τὸ λεπρόν, \"and will gather away the leprous [thing]\" (4 Kingdoms 5:11, Naaman expecting the prophet to remove it); \"leper\" there would make Naaman the one removed. \"Leprous\" is also in the glosses of λεπράω \"be leprous\" and λεπρόω \"make leprous\", its own verbs.")))
 
-(lemma "λεπτός" (sense thin (gloss "thin") (why "Fine, small, thin (Genesis 41:3-27, the thin cows and thin ears of Pharaoh's dreams; Mark 12:42 λεπτά, the small coins, a sense of its own).")))
+(lemma "λεπρόω" (sense make-leprous (verb "make leprous" "made leprous" "made leprous") (gloss "make leprous" "made leprous" "makes leprous" "making leprous") (why "(LXX, supplied.) To make leprous; passive, to be a leper (λέπρα \"leprosy\"): Naaman ἦν δυνατὸς ἰσχύι, λελεπρωμένος (4 Kingdoms 5:1, 27).")))
+
+(lemma "λεπτός"(sense thin (gloss "thin") (why "Fine, small, thin (Genesis 41:3-27, the thin cows and thin ears of Pharaoh's dreams; Mark 12:42 λεπτά, the small coins, a sense of its own).")))
 
 (lemma "λεπτύνω" (sense make-fine (verb "make fine" "made fine" "made fine") (gloss "make fine" "made fine" "makes fine" "making fine") (why "(LXX, supplied.) To make thin, crush fine, from λεπτός \"thin\": ὡς πηλὸν ἐξόδων ἐλέπτυνα αὐτούς (2 Kingdoms 22:43).")))
 
@@ -152,7 +166,11 @@
 
 (lemma "λήθη" (sense forgetfulness (dative "in") (gloss "forgetfulness") (why "Forgetting, oblivion (2 Peter 1:9 λήθην λαβών). In Numbers 5:27 λήθῃ λάθῃ τὸν ἄνδρα αὐτῆς, the noun beside its verb λανθάνω, the Hebrew's doubled verb: \"in forgetfulness escape notice [of] her man\". Kept apart from ἐπιλανθάνομαι \"forget\".")))
 
-(lemma "ληνός" (sense vat (gloss "vat" "vats") (why "A trough or tub; the winepress vat (Revelation 14:19-20; Matthew 21:33). Genesis 30:38, 41 ἐν ταῖς ληνοῖς τῶν ποτιστηρίων, the vats of the watering troughs. \"Vat\" keeps it apart from ποτιστήριον \"trough\".")))
+(lemma "λῆμμα" (sense burden (gloss "burden" "burdens") (why "(LXX, supplied.) A thing taken up (λαμβάνω), a burden laid on someone, and in the prophets a burden-oracle: καὶ Κύριος ἔλαβεν ἐπ’ αὐτὸν τὸ λῆμμα τοῦτο (4 Kingdoms 9:25), the word against Ahab's house. \"Burden\" is shared with γόμος (a beast's load) because the other words are taken: φορτίον \"load\", λόγιον \"oracle\", αἰτία \"charge\". For the owner: the prophets' λῆμμα will use this gloss.")))
+
+(lemma "Λημνά" (sense name (gloss "Libnah") (why "(LXX, supplied.) Home of Jehoahaz's mother, ἐκ Λημνά (4 Kingdoms 23:31), the Hebrew Libnah (Joshua 21:13 Λεμνά); traditional English Libnah. Indeclinable.")))
+
+(lemma "ληνός"(sense vat (gloss "vat" "vats") (why "A trough or tub; the winepress vat (Revelation 14:19-20; Matthew 21:33). Genesis 30:38, 41 ἐν ταῖς ληνοῖς τῶν ποτιστηρίων, the vats of the watering troughs. \"Vat\" keeps it apart from ποτιστήριον \"trough\".")))
 
 (lemma "λίαν"
   (sense very
@@ -228,11 +246,15 @@
 
 (lemma "λοιπός" (sense remaining (gloss "remaining") (why "Left, remaining, the rest (Genesis 45:6, further remaining five years; Matthew 22:6; Acts 2:37). It shares \"remaining\" with καταμένω's participle; the alignment shows which Greek word stands behind it.")))
 
+(lemma "Λομνά" (sense name (gloss "Libnah") (why "(LXX, supplied.) πολεμοῦντα ἐπὶ Λομνά (4 Kingdoms 19:8), the Hebrew Libnah (Joshua 10:29 Λεβνά); traditional English Libnah. Indeclinable.")))
+
 (lemma "Λούδ" (sense name (gloss "Lud") (why "(LXX, supplied.) Shem's son (Genesis 10:22), traditional English Lud.")))
 
 (lemma "Λουδιείμ" (sense name (person) (plural "Ludim") (gloss "Ludim") (why "(LXX, supplied.) A people descended from Mizraim (Genesis 10:13), Greek Λουδιείμ; traditional English Ludim.")))
 
 (lemma "Λοῦζα" (sense name (gloss "Luz") (why "(LXX, supplied.) The old name of Bethel (Genesis 35:6; 48:3, where God appeared to Jacob), Greek Λοῦζα; traditional English Luz. Genesis 28:19 has Οὐλαμλούς for the same place.")))
+
+(lemma "Λουκάμ" (sense name (gloss "Lukam") (why "(LXX, supplied.) ἕως Μαέβερ Λουκάμ (3 Kingdoms 4:12), where the Hebrew has Jokmeam. The Greek gives a different name, so it is transliterated, Lukam. Indeclinable. For the owner.")))
 
 (lemma "λουτήρ" (sense laver (gloss "laver" "lavers") (why "(LXX, supplied.) A washing basin (from λούω \"bathe\"): the bronze laver between the tent and the altar where the priests wash hands and feet (Exodus 30:18, 28; 31:9; 35:16; 38:8; 40). Tabernacle term: always \"laver\", the traditional English word for this basin, which keeps the washing root (Latin lavare) as the Greek keeps λούω.")))
 
@@ -261,7 +283,9 @@
 
 (lemma "λυτρόω" (sense redeem (voice middle) (gloss "redeem" "redeemed" "redeems" "redeeming") (why "To set free for a ransom, redeem; mostly middle, in the active sense (Exodus 13:13, 15, λυτρώσῃ, λυτρώσομαι, of the firstborn; Luke 24:21; Titus 2:14).")))
 
-(lemma "λύτρωσις" (sense ransoming (gloss "ransoming" "ransomings") (why "The act of setting free for a ransom (λυτρόω \"redeem\", λύτρον \"ransom\"): Numbers 18:16 ἡ λύτρωσις αὐτοῦ, the ransoming of a firstborn at a month old; Luke 1:68; 2:38; Hebrews 9:12. \"Ransoming\" because ἐκλύτρωσις has \"redemption\". (LXX form supplied.)")))
+(lemma "λυτρών" (sense privy (gloss "privy" "privies") (why "(LXX, supplied.) καὶ ἐπάταξεν αὐτὸν εἰς λυτρῶνας ἕως τῆς ἡμέρας ταύτης (4 Kingdoms 10:27), the house of Baal turned to a place of shame. The word is uncertain: apparently a form of λουτρών, a washing place, and the context asks for a privy. \"Privy\" is the reading taken; for the owner.")))
+
+(lemma "λύτρωσις"(sense ransoming (gloss "ransoming" "ransomings") (why "The act of setting free for a ransom (λυτρόω \"redeem\", λύτρον \"ransom\"): Numbers 18:16 ἡ λύτρωσις αὐτοῦ, the ransoming of a firstborn at a month old; Luke 1:68; 2:38; Hebrews 9:12. \"Ransoming\" because ἐκλύτρωσις has \"redemption\". (LXX form supplied.)")))
 
 (lemma "λυτρωτός" (sense redeemable (gloss "redeemable") (why "(LXX, supplied.) Able to be redeemed: λυτρωταὶ διὰ παντὸς ἔσονται (Leviticus 25:31-32), of houses in unwalled villages and of the Levites' houses. The verbal adjective of λυτρόω \"redeem\".")))
 

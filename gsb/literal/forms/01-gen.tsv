@@ -353,9 +353,11 @@ form	lemma	tag	sense	note
 ἐνεδίδου	ἐνδίδωμι	V-IAI-3S
 ἠλαττονοῦτο	ἐλαττονόω	V-IPI-3S
 ἑβδόμῳ	ἕβδομος	A-DSM
+ἑβδόμῳ	ἕβδομος	A-DSN		neuter, with ἔτει (4 Kgdms 11:4)
 Ἀραράτ	Ἀραράτ	N-PRI
 δεκάτου	δέκατος	A-GSM
 ἑνδεκάτῳ	ἑνδέκατος	A-DSM
+ἑνδεκάτῳ	ἑνδέκατος	A-DSN		neuter, with ἔτει (4 Kgdms 9:29)
 θυρίδα	θυρίς	N-ASF
 κόρακα	κόραξ	N-ASM
 κεκόπακεν	κοπάζω	V-RAI-3S
@@ -1251,7 +1253,7 @@ form	lemma	tag	sense	note
 εἴρηκας	λέγω	V-RAI-2S		perfect of λέγω (the table's εἶπον)
 κυρία	κυρία	N-NSF		nominative (Genesis 16:4 ἡ κυρία); the New Testament's only reading is the vocative (2 John 5)
 μὴν	μήν (I)	PRT		the particle; εἰ μήν "surely" in oaths (Hebrews 6:14)
-μὴν	μήν (II)	N-NSM		"month" (Exodus 12:2)
+μὴν	μήν	N-NSM		"month" (Exodus 12:2); the table's lemma is μήν (II), the concordance spells it μήν
 ἀκροβυστίας	ἀκροβυστία	N-GSF
 ἀκροβυστίας	ἀκροβυστία	N-APF
 βόας	βοῦς	N-APF		feminine, the cattle (Gen 18:7 τὰς βόας)

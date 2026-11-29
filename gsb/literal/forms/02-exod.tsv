@@ -1216,6 +1216,7 @@ form	lemma	tag	sense	note
 κάτεργον	κάτεργον	N-ASN
 λουτῆρα	λουτήρ	N-ASM
 χαλκοῦν	χαλκοῦς	A-ASM
+χαλκοῦν	χαλκοῦς	A-ASN		neuter accusative, τὸ θυσιαστήριον τὸ χαλκοῦν (4 Kgdms 16:14-15)
 βάσιν	βάσις	N-ASF
 χαλκῆν	χαλκοῦς	A-ASF
 νίπτεσθαι	νίπτω	V-PMN
@@ -1502,6 +1503,8 @@ form	lemma	tag	sense	note
 ἐσχάτου	ἔσχατος	A-GSM
 χερουβείν	Χερούβ	N-GPN		Swete's genitive plural spelling (Exodus 25:20, 22 τῶν χερουβείν); also χερουβεὶν
 χερουβείν	Χερούβ	N-GPM
+χερουβείν	Χερούβ	N-NPN		indeclinable in Swete: also nominative (τὰ χερουβεὶν διαπεπετασμένα, 3 Kingdoms 8:7)
+χερουβείν	Χερούβ	N-APN
 πλείους	πολύς	A-NPM-C	more
 πλείους	πολύς	A-APM-C	more
 πλείους	πολύς	A-NPF-C	more
@@ -1943,6 +1946,7 @@ form	lemma	tag	sense	note
 πυρείων	πυρεῖον	N-GPN
 πυρείου	πυρεῖον	N-GSN
 χαλκῶν	χαλκοῦς	A-GPN
+χαλκῶν	χαλκοῦς	A-GPM		masculine, τῶν βοῶν τῶν χαλκῶν "the bronze oxen" (4 Kgdms 16:17)
 καταστασιάσασι	καταστασιάζω	V-AAP-DPM
 παράθεμα	παράθεμα	N-ASN
 παράθεμα	παράθεμα	N-NSN

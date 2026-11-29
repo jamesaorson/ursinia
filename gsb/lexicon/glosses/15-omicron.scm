@@ -52,6 +52,8 @@
 
 (lemma "ὀδούς" (sense tooth (plural "teeth") (gloss "tooth" "teeth") (why "(LXX form supplied.) A tooth (Genesis 49:12, his teeth white rather than milk; Matthew 5:38; 8:12, the gnashing of teeth).")))
 
+(lemma "ὀδυνηρός" (sense painful (gloss "painful") (why "(LXX, supplied.) Painful, grievous (ὀδύνη \"anguish\"): Shimei cursed David κατάραν ὀδυνηράν (3 Kingdoms 2:8; 2:35m). \"Painful\" keeps it apart from λυπηρός \"grievous\".")))
+
 (lemma "Ὀεβοχά" (sense name (person) (gloss "Oebocha") (why "(LXX, supplied.) The man who struck Saph of the offspring of Rapha (2 Kingdoms 21:18 ἐπάταξεν Ὀεβοχὰ ὁ Ἁστατωθεί). Greek Ὀεβοχά, indeclinable. For the owner: the Hebrew has Sibbecai; the Greek name is too far from it to read as the same spelling, so the English transcribes the Greek: Oebocha.")))
 
 (lemma "Ὀζά" (sense name (gloss "Azzan") (why "(LXX, supplied.) Father of Paltiel, leader of Issachar for the dividing of the land (Numbers 34:26). Greek Ὀζά, the Hebrew Azzan as the Greek heard it; traditional English Azzan. Indeclinable. For the owner: whether it is a different name (Uzza)."))
@@ -64,6 +66,10 @@
 (lemma "Ὀζειήλ" (sense name (gloss "Uzziel") (why "(LXX, supplied.) A son of Kohath (Exodus 6:18, 22), Greek Ὀζειήλ; traditional English Uzziel.")))
 
 (lemma "Ὀζειηλείς" (sense name (person) (gloss "Uzzielite" "Uzzielites") (why "(LXX, supplied.) The clan descended from Uzziel (Ὀζειήλ), son of Kohath: δῆμος ὁ Ὀζειηλείς (Numbers 3:27). Traditional English Uzzielites.")))
+
+(lemma "Ὀζίας" (sense name (person) (gloss "Uzziah") (why "(LXX form supplied.) Uzziah, Jotham's father, ὅσα ἐποίησεν Ὀζείας ὁ πατὴρ αὐτοῦ (4 Kingdoms 15:34), elsewhere called Azariah (Ἀζαρίας, 15:1-7). Swete spells Ὀζείας; the concordance keeps the New Testament lemma Ὀζίας (Matthew 1:8-9). Traditional English Uzziah.")))
+
+(lemma "Ὀζονίας" (sense name (person) (gloss "Ozonias") (why "(LXX, supplied.) One of the captains who came to Gedaliah (4 Kingdoms 25:23), where the Hebrew has Jaazaniah; the Greek gives another name, so the English follows the Greek: Ozonias. Declined. For the owner.")))
 
 (lemma "ὄζω" (sense stink (intransitive) (gloss "stink" "stank" "stunk" "stinks" "stinking") (verb "stink" "stank" "stunk") (why "To smell, give off a smell, stink (Exodus 8:14 ὤζεσεν ἡ γῆ, the land stank of the dead frogs; John 11:39 ἤδη ὄζει). \"Stink\" keeps it apart from ἐπόζω \"reek\".")))
 
@@ -82,6 +88,8 @@
 
 (lemma "οἰκειότης" (sense kinship (gloss "kinship") (why "(LXX, supplied.) Close relationship, kinship: of the aunt, τὴν γὰρ οἰκειότητα ἀπεκάλυψεν, \"for he uncovered the kinship\" (Leviticus 20:19). The noun of οἰκεῖος \"of the household\"; kept apart from συγγένεια \"kindred\".")))
 
+(lemma "οἰκεσία" (sense household (gloss "household" "households") (why "(LXX, supplied.) A household, a body of dwellers (οἰκέω \"dwell\"): ἀπὸ οἰκεσιῶν μαχίμων (4 Kingdoms 19:25). Kept apart from οἶκος and οἰκία \"house\".")))
+
 (lemma "οἰκέτης" (sense house-servant (person) (gloss "house servant" "house servants") (why "A household servant, domestic (Genesis 9:25, παῖς οἰκέτης; Luke 16:13; Acts 10:7; 1 Peter 2:18). \"House servant\" renders οἶκος and keeps it apart from παῖς \"servant\" and δοῦλος.")))
 
 (lemma "οἰκέτις" (sense housemaid (person) (gloss "housemaid" "housemaids") (why "(LXX, supplied.) A female household slave, the feminine of οἰκέτης \"house servant\" (Exodus 21:7, a man who sells his daughter as οἰκέτιν). Kept apart from παιδίσκη \"maidservant\", θεράπαινα \"handmaid\" and δούλη \"bondwoman\".")))
@@ -99,7 +107,11 @@
 
 (lemma "οἰκογενής" (sense home-born (gloss "home-born") (why "(LXX, supplied.) Born in the house, of a slave born in the household (Genesis 17:12-27, beside the ἀργυρώνητος \"bought with silver\"). \"Home-born\" renders οἶκος + γίνομαι.")))
 
-(lemma "οἶκος" (sense house (owner person) (gloss "house" "houses") (why "House, household (\"house of slavery\", \"house of Jacob\").")))
+(lemma "οἰκονόμος" (sense steward (person) (gloss "steward" "stewards") (why "The manager of a household (οἶκος + νέμω \"manage\"): ἐν τῷ οἴκῳ Ὠσὰ τοῦ οἰκονόμου (3 Kingdoms 16:9); Obadiah τὸν οἰκονόμον (18:3); Luke 12:42; 16:1-8. Traditional English steward. (LXX form supplied.)")))
+
+(lemma "οἰκοδόμος" (sense builder (person) (gloss "builder" "builders") (why "A builder of houses (οἶκος + δέμω): τοῖς οἰκοδόμοις τοῖς ποιοῦσιν ἐν οἴκῳ Κυρίου (4 Kingdoms 12:11); Acts 4:11 ὑπὸ ὑμῶν τῶν οἰκοδόμων. The noun of οἰκοδομέω \"build\". (LXX form supplied.)")))
+
+(lemma "οἶκος"(sense house (owner person) (gloss "house" "houses") (why "House, household (\"house of slavery\", \"house of Jacob\").")))
 
 (lemma "οἰκουμένη" (sense inhabited-earth (gloss "inhabited earth") (why "The inhabited earth, the settled land (Exodus 16:35, until they came into the inhabited earth; Luke 2:1; Acts 17:31). The participle of οἰκέω used as a noun; \"inhabited earth\" keeps it apart from κόσμος and γῆ.")))
 
@@ -109,11 +121,15 @@
 
 (lemma "οἰκτίρω" (sense pity (gloss "pity" "pitied" "pities" "pitying") (why "To have pity, compassion on (Exodus 33:19, οἰκτειρήσω ὃν ἂν οἰκτείρω, quoted in Romans 9:15). Swete spells it οἰκτείρω, the New Testament table οἰκτίρω. \"Pity\" keeps it apart from ἐλεέω \"have mercy on\", its pair in the same verse.")))
 
+(lemma "οἴμοι" (sense alas (gloss "alas") (why "(LXX, supplied.) οἴ μοι, \"woe [to] me\", a cry of grief: Οἴμοι Κύριε (3 Kingdoms 17:20), Elijah over the widow's son. \"Alas\" keeps it apart from οὐαί \"woe\".")))
+
 (lemma "οἶνος" (sense wine (gloss "wine" "wines") (why "Wine (Genesis 9:21, 24, Noah's wine; John 2:3-10).")))
 
 (lemma "οἰνοφλυγέω" (sense guzzle-wine (verb "guzzle wine" "guzzled wine" "guzzled wine") (gloss "guzzle wine" "guzzled wine" "guzzles wine" "guzzling wine") (why "(LXX, supplied.) To be overflowing with wine, a drunkard, from οἶνος \"wine\" and φλύω \"bubble over\": the rebellious son συμβολοκοπῶν οἰνοφλυγεῖ (Deuteronomy 21:20). The noun οἰνοφλυγία is in 1 Peter 4:3. \"Guzzle wine\" keeps \"wine\" visible and stays apart from μεθύω \"be drunk\".")))
 
 (lemma "οἰνοχοέω" (sense pour-wine (gloss "pour wine" "poured wine" "pours wine" "pouring wine") (why "(LXX, supplied.) To pour wine, serve as cupbearer (Genesis 40:13 ὡς ἦσθα οἰνοχοῶν); the verb of ἀρχιοινοχόος \"chief cupbearer\".")))
+
+(lemma "οἰνοχόος" (sense cupbearer (person) (gloss "cupbearer" "cupbearers") (why "(LXX, supplied.) A wine-pourer, cupbearer (οἶνος + χέω): τοὺς οἰνοχόους αὐτοῦ (3 Kingdoms 10:5). Kept with ἀρχιοινοχόος \"chief cupbearer\" (Genesis 40).")))
 
 (lemma "οἴομαι" (sense suppose (gloss "suppose" "supposed" "supposes" "supposing") (why "To think, suppose, imagine (Genesis 40:16 ᾤμην, the baker in his dream; John 21:25 οἶμαι; Philippians 1:17). Kept apart from δοκέω.")))
 
@@ -133,15 +149,26 @@
 
 (lemma "ὀθόνιον" (sense linen-cloth (gloss "linen cloth" "linen cloths") (plural "linen cloths") (why "A piece of linen, a linen cloth (John 19:40; 20:5-7, the grave cloths; Luke 24:12): Samson's wager, τριάκοντα ὀθόνια (Judges 14:13), beside σινδόνας \"linen sheets\" in 14:12. \"Linen cloth\" keeps it apart from σινδών \"linen sheet\" and λίνον \"flax\".")))
 
+(lemma "ὀκλάζω" (sense crouch (gloss "crouch" "crouched" "crouches" "crouching") (why "(LXX, supplied.) To crouch, sink on bent knees: πάντα γόνατα ἃ οὐκ ὤκλασαν γόνυ τῷ Βάαλ (3 Kingdoms 19:18), the seven thousand who did not bow to Baal. \"Crouch\" because κάμπτω has \"bend\" and προσκυνέω \"bow down\"; Romans 11:4 quotes the verse with ἔκαμψαν.")))
+
 (lemma "ὀκνέω" (sense hesitate (gloss "hesitate" "hesitated" "hesitates" "hesitating") (why "To shrink from, delay, hesitate (Numbers 22:16 μὴ ὀκνήσῃς ἐλθεῖν πρὸς μέ; Acts 9:38 μὴ ὀκνήσῃς διελθεῖν).")))
 
 (lemma "ὀκτακισχίλιοι" (sense eight-thousand (gloss "eight thousand") (why "(LXX, supplied.) The numeral eight thousand (Numbers 2:24), as τρισχίλιοι \"three thousand\".")))
 
 (lemma "ὀκτακόσιοι" (sense eight-hundred (gloss "eight hundred") (why "(LXX, supplied.) The numeral eight hundred (Genesis 5:17, 19).")))
 
+(lemma "ὀκτάπηχυς" (sense eight-cubit (gloss "eight-cubit") (why "(LXX, supplied.) Of eight cubits (ὀκτώ + πῆχυς): λίθοις δεκαπήχεσιν καὶ τοῖς ὀκταπήχεσιν (3 Kingdoms 7:10). Beside δεκάπηχυς \"ten-cubit\".")))
+
 (lemma "ὀκτώ" (sense eight (gloss "eight") (why "The numeral eight (Genesis 5:28; 1 Peter 3:20, the eight souls saved in the ark).")))
 
+(lemma "ὀκτωκαιδέκατος" (sense eighteenth (gloss "eighteenth") (why "(LXX, supplied.) The ordinal eighteenth (ὀκτώ + καί + δέκα): ἐν τῷ ὀκτωκαιδεκάτῳ ἔτει βασιλεύοντος Ἰεροβοάμ (3 Kingdoms 15:1).")))
+
+(lemma "Ὅλδα" (sense name (person) (gloss "Huldah") (why "(LXX, supplied.) Huldah the prophetess (4 Kingdoms 22:14), accusative Ὅλδαν; traditional English Huldah.")))
+
 (lemma "ὀλεθρεύω" (sense exterminate (gloss "exterminate" "exterminated" "exterminates" "exterminating") (why "(LXX, supplied.) To destroy, bring to ruin (Exodus 22:20 Ὁ θυσιάζων θεοῖς θανάτῳ ὀλεθρευθήσεται; Hebrews 11:28 ὁ ὀλοθρεύων, the destroyer of the firstborn). \"Exterminate\" because ἀπόλλυμι has \"destroy\" and ἐξολεθρεύω \"destroy utterly\".")))
+
+(lemma "ὀλέθριος" (sense destructive (gloss "destructive") (why "(LXX, supplied.) Destructive, deadly; of a man, one doomed to destruction: ἐξήνεγκας σὺ ἄνδρα ὀλέθριον ἐκ χειρός σου (3 Kingdoms 20:42), Ben-hadad set free. The adjective of ὄλεθρος \"destruction\".")))
+(lemma "ὄλεθρος" (sense destruction (gloss "destruction") (why "Destruction, ruin, death (ὄλλυμι \"destroy\"): Jeroboam's sin εἰς ὄλεθρον καὶ εἰς ἀφανισμόν (3 Kingdoms 13:34); 1 Corinthians 5:5; 1 Thessalonians 5:3; 1 Timothy 6:9. \"Destruction\" is the plain word, shared unavoidably with φθορά's sense destruction; ἀπώλεια has \"ruin\" and ἀφανισμός \"obliteration\".")))
 
 (lemma "Ὀλιβεμά" (sense name (gloss "Oholibamah") (why "(LXX, supplied.) Esau's wife, daughter of Anah (Genesis 36:2, 5, 14, 18, 25), and a chief of Esau (36:41); Swete prints Ὀλιβεμά, Ἐλιβέμας and Ἐλιβεμᾶς. Traditional English Oholibamah.")))
 
@@ -177,6 +204,7 @@
 
 (lemma "ὄλυρα" (sense spelt (gloss "spelt") (why "(LXX, supplied.) Spelt, a late-ripening grain (Exodus 9:32 ὁ δὲ πυρὸς καὶ ἡ ὄλυρα οὐκ ἐπλήγησαν, spared by the hail with the wheat).")))
 
+(lemma "ὀλυρίτης" (sense spelt (gloss "spelt") (why "(LXX, supplied.) Made of ὄλυρα, spelt: the cake at Elijah's head, ἐνκρυφίας ὀλυρείτης (3 Kingdoms 19:6, Swete's spelling with ει), \"spelt ash-cake\". Shares \"spelt\" with ὄλυρα, whose adjective it is; the English adjective use names the same grain.")))
 (lemma "Ὁμαχαθεί" (sense name (gloss "Maachathi") (why "(LXX, supplied.) Deuteronomy 3:14 ἕως τῶν ὁρίων Γαρτασεὶ καὶ Ὁμαχαθεί, the Hebrew ha-Maachathi, \"the Maacathite\", with the Hebrew article taken into the Greek name. Indeclinable; traditional English Maachathi (as \"Geshuri and Maachathi\" for Γαρτασεί καὶ Ὁμαχαθεί).")))
 
 (lemma "ὄμβρος" (sense rainstorm (gloss "rainstorm") (why "A heavy shower, a rainstorm: ὡσεὶ ὄμβρος ἐπ’ ἄγρωστιν (Deuteronomy 32:2); Luke 12:54. Kept apart from ὑετός \"rain\".")))
@@ -280,6 +308,8 @@
 
 (lemma "ὀπτάζομαι" (sense be-seen (intransitive) (verb "be seen" "was seen" "been seen") (gloss "be seen" "was seen" "were seen" "is seen" "are seen" "been seen" "being seen") (why "(LXX, supplied.) To be seen, let oneself be seen, appear (Numbers 14:14 ὀφθαλμοῖς κατ’ ὀφθαλμοὺς ὀπτάζῃ, Κύριε). A deponent of the root of ὄψομαι; \"be seen\" keeps it apart from ὁράω's \"appear\".")))
 
+(lemma "ὀπτάνομαι" (sense be-seen (intransitive) (verb "be seen" "was seen" "been seen") (gloss "be seen" "was seen" "were seen" "is seen" "are seen" "been seen" "being seen" "were not seen" "was not seen") (why "To be seen, let oneself be seen (Acts 1:3 ὀπτανόμενος αὐτοῖς): the poles of the ark, καὶ οὐκ ὠπτάνοντο ἔξω (3 Kingdoms 8:8). A by-form of ὀπτάζομαι, whose \"be seen\" it shares; ὁράω's passive has \"appear\".")))
+
 (lemma "ὀπτάω" (sense bake (gloss "bake" "baked" "bakes" "baking") (why "(LXX, supplied.) To roast, bake (Genesis 11:3, \"let us bake them with fire\", of bricks)."))
   (sense roast (gloss "roast" "roasted" "roasts" "roasting") (why "Of meat, to roast over the fire: Δὸς κρέας ὀπτῆσαι τῷ ἱερεῖ (1 Kingdoms 2:15), the priest's lad wanting meat to roast, not boiled. The same Greek act as \"bake\"; English says \"roast\" of meat. Shares \"roasted\" with ὀπτός. Chosen by word override.")))
 
@@ -316,6 +346,8 @@
 
 (lemma "ὀρεινός" (sense hill-country (gloss "hill country") (why "Mountainous; ἡ ὀρεινή (γῆ), the hill country (Genesis 14:10, the ones left fled into the hill country; Luke 1:39, 65). Swete spells it ὀρινή.")))
 
+(lemma "Ὀρή" (sense name (gloss "Ore") (why "(LXX, supplied.) καὶ Ὀρὴ Μήδων (4 Kingdoms 17:6; 18:11), where the Hebrew has \"cities of the Medes\". Swete prints a capital and the accent on the last syllable, a name, not ὄρη \"mountains\"; it is transliterated, Ore. Indeclinable. For the owner: the English word ore may mislead.")))
+
 (lemma "ὄρθιος" (sense erect (gloss "erect") (why "(LXX, supplied.) Standing straight up, erect (ὀρθός \"straight\"): Ἄνδρα ὄρθιον ἀναβαίνοντα ἐκ τῆς γῆς (1 Kingdoms 28:14), the man the woman saw coming up. \"Erect\" keeps it apart from εὐθής \"upright\" and ὀρθόω \"set upright\".")))
 
 (lemma "ὀρθός" (sense erect (gloss "erect") (why "Straight, upright, standing (Acts 14:10 ἀνάστηθι ... ὀρθός; Hebrews 12:13): στάχυες ὀρθοί, the standing grain (Judges 15:5). \"Erect\" keeps it apart from εὐθής \"upright\". (LXX form supplied.)")))
@@ -346,7 +378,9 @@
 
 (lemma "ὅριον" (sense border (gloss "border" "borders") (why "A boundary; in the plural the borders, the territory they enclose (Genesis 10:19, τὰ ὅρια Χαναναίων; Matthew 2:16; 4:13). \"Borders\" keeps the plural visible; \"region\" is a reading.")))
 
-(lemma "ὁρμάω" (sense rush (gloss "rush" "rushed" "rushes" "rushing") (why "To set off, rush (Genesis 31:21 ὥρμησεν εἰς τὸ ὄρος Γαλαάδ; Mark 5:13; Acts 7:57).")))
+(lemma "ὁρκόω" (sense bind-by-oath (verb "bind by oath" "bound by oath" "bound by oath") (gloss "bind by oath" "bound by oath" "binds by oath" "binding by oath") (why "(LXX, supplied.) To make swear, bind by an oath (ὅρκος \"oath\"): Jehoiada with the commanders, καὶ διέθετο αὐτοῖς διαθήκην Κυρίου καὶ ὥρκωσεν (4 Kingdoms 11:4). Kept apart from ὁρκίζω \"swear in\" and ὀμνύω \"swear\".")))
+
+(lemma "ὁρμάω"(sense rush (gloss "rush" "rushed" "rushes" "rushing") (why "To set off, rush (Genesis 31:21 ὥρμησεν εἰς τὸ ὄρος Γαλαάδ; Mark 5:13; Acts 7:57).")))
 
 (lemma "ὁρμή" (sense onrush (gloss "onrush" "onrushes") (why "(LXX, supplied.) A rush, onset, the press of a crowd: Moses asks why the Lord would lay τὴν ὁρμὴν τοῦ λαοῦ τούτου upon him (Numbers 11:11, 17); Acts 14:5; James 3:4. The noun of ὁρμάω \"rush\"; \"onrush\" because the longer ὅρμημα has \"impulse\".")))
 
@@ -358,6 +392,8 @@
 
 (lemma "Ὀρνά" (sense name (person) (gloss "Ornan") (why "(LXX, supplied.) The Jebusite whose threshing floor David bought: τῷ ἅλῳ Ὀρνὰ τοῦ Ἰεβουσαίου (2 Kingdoms 24:16-24). The Hebrew of Samuel has Araunah; the Greek gives the form that traditional English writes Ornan (1 Chronicles 21), so the English follows the Greek: Ornan. Indeclinable. For the owner.")))
 
+(lemma "Ὀρνειά" (sense name (person) (gloss "Ornia") (why "(LXX, supplied.) Solomon's officer, son of Nathan, over the appointed ones (3 Kingdoms 4:5; 2:46h, spelled Ὀρνειού), where the Hebrew has Azariah son of Nathan. The Greek gives a different name, so it is transliterated with ει as i, Ornia. Indeclinable. For the owner.")))
+
 (lemma "Ὀρνείλ" (sense name (person) (gloss "Orneil") (why "(LXX, supplied.) David's fourth son born in Hebron, son of Haggith (2 Kingdoms 3:4 ὁ τέταρτος Ὀρνεὶλ υἱὸς Φεγγείθ). Greek Ὀρνείλ, indeclinable. For the owner: the Hebrew names this son Adonijah, a different name, so the English follows the Greek in a plain transliteration (as for Μαθουσαλά).")))
 
 (lemma "ὄρνεον" (sense fowl (gloss "fowl" "fowls") (why "A bird (Genesis 6:20; Revelation 18:2; 19:17, 21). \"Fowl\" to keep it apart from πετεινός \"bird\", which follows it in Genesis 6:20 (τῶν ὀρνέων τῶν πετεινῶν).")))
@@ -365,6 +401,8 @@
 (lemma "ὀρνίθιον" (sense little-bird (gloss "little bird" "little birds") (why "(LXX, supplied.) A little bird, the diminutive of ὄρνις \"bird\": δύο ὀρνίθια ζῶντα καθαρά, the two birds of the leper's cleansing (Leviticus 14:4-7, 49-53). \"Little bird\" keeps it apart from ὄρνεον \"fowl\" and πετεινός \"bird\".")))
 
 (lemma "ὀρνιθοσκοπέομαι" (sense watch-birds (intransitive) (verb "watch birds" "watched birds" "watched birds") (gloss "watch birds" "watched birds" "watches birds" "watching birds") (why "(LXX, supplied.) To watch birds for omens, divine from their flight: οὐκ οἰωνιεῖσθε οὐδὲ ὀρνιθοσκοπήσεσθε (Leviticus 19:26). From ὄρνις \"bird\" and σκοπέω \"watch\"; beside οἰωνίζομαι \"take omens\".")))
+
+(lemma "ὄρνις" (sense bird (gloss "bird" "birds") (why "(LXX form supplied.) A bird, especially a fowl for the table: among Solomon's provision, ὀρνίθων ἐκλεκτῶν (3 Kingdoms 2:46e; 4:23); the hen of Matthew 23:37 and Luke 13:34. \"Bird\": it shares the English with πετεινός, the flying creature, since no other plain word fits; ὄρνεον has \"fowl\".")))
 
 (lemma "ὄρος" (sense mountain (gloss "mountain" "mountains") (why "Mountain.")))
 
@@ -398,6 +436,8 @@
 (lemma "ὁσιόω" (sense make-devout (verb "make devout" "made devout" "made devout") (gloss "make devout" "made devout" "makes devout" "making devout") (why "(LXX, supplied.) To make or show ὅσιος \"devout\"; the passive, to show oneself devout: μετὰ ὁσίου ὁσιωθήσῃ (2 Kingdoms 22:26).")))
 
 (lemma "ὁσιότης"(sense devoutness (gloss "devoutness") (why "Devoutness, piety toward what is sacred, the quality of the ὅσιος (Deuteronomy 9:5, τὴν ὁσιότητα τῆς καρδίας σου, beside δικαιοσύνη; Luke 1:75; Ephesians 4:24, also beside δικαιοσύνη). \"Devoutness\" keeps it apart from ἅγιος \"holy\" and θεοσέβεια \"piety\". (LXX form supplied.)")))
+
+(lemma "ὁσίως" (sense devoutly (gloss "devoutly") (why "Devoutly, the adverb of ὅσιος \"devout\": καὶ ὁσίως πορεύεσθαι ἐν τοῖς προστάγμασιν αὐτοῦ (3 Kingdoms 8:61); 1 Thessalonians 2:10.")))
 
 (lemma "ὀσμή" (sense odor (gloss "odor" "odors") (why "A smell, odor (Genesis 8:21, ὀσμὴ εὐωδίας, an odor of fragrance; John 12:3; 2 Corinthians 2:14-16; Ephesians 5:2). Kept apart from εὐωδία \"fragrance\".")))
 
@@ -459,6 +499,9 @@
 
 (lemma "οὐαί" (sense woe (gloss "woe") (why "Woe, a cry of grief or doom over someone (Numbers 21:29 Οὐαί σοι, Μωάβ; Matthew 11:21; 23:13). The dative is the one it is said over, \"woe to you\". (LXX form supplied.)")))
 
+(lemma "οὐδαμοῦ" (sense nowhere (gloss "nowhere") (why "(LXX, supplied.) Nowhere, to no place (οὐδαμός \"not one\"). \"Nowhere\" where it stands alone."))
+  (sense anywhere (gloss "anywhere") (why "After a negation that it doubles, as οὐδείς is \"anyone\" there: Solomon's charge to Shimei, οὐκ ἐξελεύσῃ ἐκεῖθεν οὐδαμοῦ (3 Kingdoms 2:36), \"you will not go out from there anywhere\"; \"not ... nowhere\" would cancel in English.")))
+
 (lemma "Οὐδάν" (sense name (gloss "Udan") (why "(LXX, supplied.) A place on the census route, εἰς Δὰν Εἰδὰν καὶ Οὐδάν (2 Kingdoms 24:6), where the Hebrew has Dan-jaan and around to Sidon; the Greek gives other names, so the English follows the Greek: Udan. Indeclinable. For the owner.")))
 
 (lemma "οὐδέ"
@@ -475,9 +518,12 @@
   (sense anything (gloss "anything") (why "The neuter οὐδέν (οὐθέν) after another negative, as the sense anyone for persons (Genesis 39:9 οὐχ ὑπερέχει ... οὐθέν, οὐδὲ ὑπεξῄρηται ... οὐδέν): English takes one negation, \"nothing does not surpass\" would reverse it. Shares \"anything\" with μηδέν, the same word with μή, as \"nothing\" does. Chosen by override."))
   (sense any (gloss "any") (why "(LXX use, supplied.) Attributive, agreeing with a noun, after another negative in its clause: οὐκ ἦν ἐν αὐτοῖς φρόνησις οὐδεμία (Joshua 5:1), \"was not in them any prudence\"; English takes one negation, as for the sense anyone, and \"anyone prudence\" is not English. Shares \"any\" with πᾶς after a negation (its sense any). Chosen by override.")))
 
-(lemma "οὐδέποτε" (sense never (gloss "never") (why "Not ever, never (Exodus 10:6 ἃ οὐδέποτε ἑωράκασιν οἱ πατέρες σου; Matthew 7:23; 9:33; Acts 10:14).")))
+(lemma "οὐδέποτε" (sense never (gloss "never") (why "Not ever, never (Exodus 10:6 ἃ οὐδέποτε ἑωράκασιν οἱ πατέρες σου; Matthew 7:23; 9:33; Acts 10:14)."))
+  (sense ever (gloss "ever") (why "(LXX sense.) After another negation in its clause the Greek doubles the negative, which English \"not ... never\" would cancel: οὐκ ἀπεκώλυσεν αὐτὸν ὁ πατὴρ αὐτοῦ οὐδέποτε (3 Kingdoms 1:6) \"did not ever hold him off\". \"Ever\", as for ποτέ, its second half (like οὐδείς \"anyone\" after a negation). Chosen by word override.")))
 
 (lemma "οὐδέπω" (sense never-yet (gloss "never yet") (why "Not even yet, never yet (Exodus 9:30 οὐδέπω πεφόβησθε τὸν θεόν; Luke 23:53; John 19:41; 20:9). \"Never yet\" keeps it apart from οὔπω \"not yet\" and οὐδέποτε \"never\".")))
+
+(lemma "Οὐδού" (sense name (gloss "Udu") (why "(LXX, supplied.) ποῦ Σεφφαρουάιν, Ἁνὲς καὶ Οὐδού; (4 Kingdoms 19:13), where the Hebrew has Ivvah; the Greek gives another name, so the English follows the Greek: Udu (ου written u). Indeclinable. For the owner.")))
 
 (lemma "Οὐεσβεί" (sense name (person) (gloss "Shobi") (why "(LXX, supplied.) Οὐεσβεὶ υἱὸς Ναὰς ἐκ Ῥαβὰθ υἱῶν Ἀμμών (2 Kingdoms 17:27), the Ammonite who brought provisions to David at Mahanaim, the Hebrew Shobi son of Nahash. Swete's Greek Οὐεσβεί is far from the Hebrew but keeps its σ-β consonants, the same man and name as the Greek heard it; traditional English Shobi. For the owner: the Greek form differs enough that \"Ouesbei\" could be argued.")))
 
@@ -517,6 +563,8 @@
 
 (lemma "Οὐρείας" (sense name (gloss "Uri") (why "(LXX, supplied.) Bezalel's father, son of Hur (Exodus 31:2; 35:30; 38:22 ὁ τοῦ Οὐρείου). Only the genitive Οὐρείου occurs; the nominative Οὐρείας is assumed. The Greek adds a declinable ending to the Hebrew Uri; it is the same name, so the traditional English Uri (rule 8), not Uriah (Οὐρίας, Matthew 1:6)."))
   (sense uriah (person) (gloss "Uriah") (why "(LXX sense.) Uriah the Hittite, Bathsheba's husband, whom David had killed (2 Kingdoms 11:3-26; 12:9-10, 15; 23:39), the Οὐρίας of Matthew 1:6. Swete spells him Οὐρείας, declined (Οὐρείαν, Οὐρείᾳ, Οὐρείου), as the Uri of Exodus; the Hebrew names differ (Uriah, Uri), so his own sense, traditional English Uriah. The form rows of 2 Kingdoms for the nominative, accusative and dative carry this sense (only the genitive occurs for Uri); the genitive Οὐρείου takes it by word override.")))
+
+(lemma "οὖρον" (sense urine (gloss "urine") (why "(LXX, supplied.) πιεῖν τὸ οὖρον αὐτῶν (4 Kingdoms 18:27).")))
 
 (lemma "οὖς" (sense ear (gloss "ear" "ears") (why "The ear (Genesis 20:8 εἰς τὰ ὦτα αὐτῶν; Matthew 11:15; Luke 1:44).")))
 
@@ -571,6 +619,7 @@
 
 (lemma "ὄχλος" (sense crowd (gloss "crowd" "crowds") (why "A crowd, a throng of people: Edom came out ἐν ὄχλῳ βαρεῖ \"in heavy crowd\" (Numbers 20:20), with a host of people; in the Gospels the crowds that follow Jesus (Matthew 4:25; Mark 2:4). \"Crowd\" keeps it apart from πλῆθος \"multitude\" and λαός \"people\". (LXX form supplied.)")))
 
+(lemma "Ὀχοζείας" (sense name (person) (gloss "Ahaziah") (why "(LXX, supplied.) Ahaziah son of Ahab, king of Israel after him: ἐβασίλευσεν Ὀχοζείας υἱὸς αὐτοῦ ἀντ’ αὐτοῦ (3 Kingdoms 22:40). Greek Ὀχοζείας (Swete's spelling) for the Hebrew Ahaziah, the same name: traditional English Ahaziah.")))
 (lemma "ὀχυρός" (sense fortified (gloss "fortified") (why "(LXX, supplied.) Firm, strong, fortified, of cities (Exodus 1:11 πόλεις ὀχυράς, built for Pharaoh). The adjective behind ὀχύρωμα \"stronghold\".")))
 
 (lemma "ὀχυρόω" (sense secure (gloss "secure" "secured" "secures" "securing") (why "(LXX, supplied.) To make firm, fortify, the verb of ὀχυρός and ὀχύρωμα: Ἰερειχὼ συνκεκλεισμένη καὶ ὠχυρωμένη (Joshua 6:1), Jericho shut up and made fast. \"Secure\" keeps it apart from τειχίζω \"fortify\" (wall).")))
@@ -578,6 +627,8 @@
 (lemma "ὀχύρωμα" (sense stronghold (gloss "stronghold" "strongholds") (why "A fortified place, stronghold; in Genesis 39:20-40:14 the prison where the king's prisoners are held (2 Corinthians 10:4, figurative). The literal \"stronghold\" is kept.")))
 
 (lemma "ὀψέ" (sense late (gloss "late") (why "Late, late in the day (Genesis 24:11, τὸ πρὸς ὀψέ, \"toward late\", toward evening; Mark 11:19; 13:35).")))
+
+(lemma "Ὁψειβά" (sense name (person) (gloss "Hephzibah") (why "(LXX, supplied.) Manasseh's mother (4 Kingdoms 21:1), the Hebrew Hephzibah; the Greek spelling is recognizably the same name, traditional English Hephzibah. Indeclinable. For the owner.")))
 
 (lemma "ὄψιμος" (sense late (gloss "late") (why "Late, late in the season (Exodus 9:32 ὄψιμα γὰρ ἦν, the wheat and spelt not yet up when the hail fell; James 5:7, the late rain). It shares \"late\" with the adverb ὀψέ: English has one plain word, and the part of speech keeps them apart.")))
 

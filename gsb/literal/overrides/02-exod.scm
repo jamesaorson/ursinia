@@ -28,6 +28,7 @@
 ;; Exodus 21
 (word "exod.21.1#2" (after "[are]") (why "Καὶ ταῦτα τὰ δικαιώματα: a verbless heading, \"And these [are] the statutes\"; without the verb the clause does not read."))
 (word "exod.21.2#12" (english "year") (why "τῷ δὲ ἑβδόμῳ ἔτει: one helper for the phrase; the article's and the noun's helpers made \"in the seventh on year\". Rule fault: an attributive adjective between article and a noun with a dative field doubles the helper."))
+(word "exod.21.2#11" (tag "A-DSM") (why "ἑβδόμῳ: the A-DSN reading added for 4 Kingdoms (ἔτει) puts the dative helper on the adjective after δέ (\"in the in seventh\"); the masculine reading keeps the old rendering. Rule fault: postpositive δέ inside article + adjective."))
 ;; κύριος of a human master or owner: sense master, "lord" (README "κύριος").
 (word "exod.21.4#4" (sense master) (why "ὁ κύριος: the slave's master."))
 (word "exod.21.4#21" (sense master) (why "τῷ κυρίῳ αὐτοῦ: the slave's master."))

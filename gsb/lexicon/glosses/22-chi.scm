@@ -2,7 +2,10 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
-(lemma "Χάβερ" (sense name (person) (gloss "Heber") (why "(LXX, supplied.) Heber the Kenite, Jael's husband (Judges 4:11, 17, 21). Greek Χάβερ, indeclinable; the same name, traditional English Heber. Shares the English with Χόβωρ, Asher's grandson (Genesis 46:17), a different man whose Hebrew name is the same.")))
+(lemma "Χαανά" (sense name (person) (gloss "Chenaanah") (why "(LXX, supplied.) Father of the prophet Zedekiah, Σεδεκίας υἱὸς Χαανά (3 Kingdoms 22:11; at 22:24 Swete prints υἱὸς Χανάαν, the form of Canaan). Greek Χαανά for the Hebrew Chenaanah, recognizably the same name: traditional English Chenaanah. Indeclinable.")))
+(lemma "χαββά" (sense chabba (gloss "chabba") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: καὶ ἔλαβεν τὸν χαββὰ καὶ ἔβαψεν τῷ ὕδατι καὶ περιέβαλεν ἐπὶ τὸ πρόσωπον αὐτοῦ (4 Kingdoms 8:15), something dipped in water and spread over the king's face; the Hebrew word is usually taken as a coverlet. The Greek does not translate it, so the English transliterates it, as χαβραθά.")))
+
+(lemma "Χάβερ"(sense name (person) (gloss "Heber") (why "(LXX, supplied.) Heber the Kenite, Jael's husband (Judges 4:11, 17, 21). Greek Χάβερ, indeclinable; the same name, traditional English Heber. Shares the English with Χόβωρ, Asher's grandson (Genesis 46:17), a different man whose Hebrew name is the same.")))
 
 (lemma "Χαβρά" (sense name (gloss "Chabra") (why "(LXX, supplied.) A town of the lowland (Joshua 15:40), where the Hebrew has Cabbon. Greek Χαβρά, indeclinable, not plainly Cabbon, so the Greek is transliterated, Chabra. For the owner.")))
 
@@ -30,6 +33,12 @@
 
 (lemma "Χαλέβ" (sense name (gloss "Caleb") (why "(LXX, supplied.) Caleb son of Jephunneh, one of the twelve spies (Deuteronomy 1:36 πλὴν Χαλὲβ υἱὸς Ἰεφοννή); traditional English Caleb. Indeclinable.")))
 
+(lemma "Χαλειά" (sense name (person) (gloss "Chalia") (why "(LXX, supplied.) Azariah's mother, ὄνομα τῇ μητρὶ αὐτοῦ Χαλειὰ ἐξ Ἰερουσαλήμ (4 Kingdoms 15:2), where the Hebrew has Jecoliah. Greek Χαλειά, indeclinable, only the end of that name, so it is transliterated, Chalia. For the owner: perhaps Jecoliah.")))
+
+(lemma "Χαλκάδ" (sense name (person) (gloss "Calcol") (why "(LXX, supplied.) A wise man (3 Kingdoms 4:31), the Hebrew Calcol; read as the same name, traditional English Calcol. Indeclinable. For the owner: a transliteration, Chalcad, could be argued.")))
+
+(lemma "χαλινός" (sense bridle (gloss "bridle" "bridles") (why "(LXX, supplied.) A bridle, bit (James 3:3; Revelation 14:20): χαλινὸν ἐν τοῖς χείλεσίν σου (4 Kingdoms 19:28).")))
+
 (lemma "χάλκειος" (sense brazen (gloss "brazen") (why "(LXX, supplied.) Of bronze, a by-form beside χαλκοῦς \"bronze\": ἐν πέδαις χαλκείαις (Judges 16:21). \"Brazen\" keeps the two lemmas apart.")))
 
 (lemma "χαλκεύς"(sense smith (person) (gloss "smith" "smiths") (why "A metalworker, smith (2 Timothy 4:14).")))
@@ -52,9 +61,12 @@
 
 (lemma "Χαμώς" (sense name (gloss "Chemosh") (why "(LXX, supplied.) The god of Moab, ἀπώλου, λαὸς Χαμώς (Numbers 21:29); traditional English Chemosh. Indeclinable.")))
 
-(lemma "Χανάαν" (sense name (gloss "Canaan") (why "Ham's son and the land named after him (Genesis 9:18; 11:31; 12:5; Acts 7:11), traditional English Canaan.")))
+(lemma "Χανάαν" (sense name (gloss "Canaan") (why "Ham's son and the land named after him (Genesis 9:18; 11:31; 12:5; Acts 7:11), traditional English Canaan."))
+  (sense chenaanah (person) (gloss "Chenaanah") (why "(LXX, supplied.) At 3 Kingdoms 22:24 Swete prints Σεδεκιοὺ υἱὸς Χανάαν, the spelling of Canaan, for the father of the prophet Zedekiah, who is Σεδεκίας υἱὸς Χαανά at 22:11: the same man, traditional English Chenaanah as for Χαανά. Chosen by word override.")))
 
 (lemma "Χαναναῖος" (sense name (person) (gloss "Canaanite" "Canaanites") (why "A Canaanite (Genesis 12:6; Matthew 15:22, the feminine), traditional English.")))
+
+(lemma "Χανανείτης" (sense name (person) (gloss "Canaanite" "Canaanites") (why "(LXX, supplied.) τὸν Χανανείτην τὸν κατοικοῦντα ἐν Μεργάβ (3 Kingdoms 9:16): the -ίτης form of the ethnic, in Swete's ει spelling, beside Χαναναῖος, whose traditional English Canaanite it shares.")))
 
 (lemma "Χανανῖτις" (sense name (person) (gloss "Canaanitess") (why "(LXX, supplied.) A Canaanite woman, the feminine of Χαναναῖος (Genesis 46:10, the son of the Canaanitess). One word for one Greek word; Matthew 15:22 has the adjective γυνὴ Χαναναία.")))
 
@@ -69,6 +81,9 @@
 (lemma "χαράκωσις" (sense palisading (gloss "palisading") (why "(LXX, supplied.) A fencing with stakes, siege works (the noun of χαρακόω, from χάραξ \"palisade\"): οἰκοδομήσεις χαράκωσιν ἐπὶ τὴν πόλιν (Deuteronomy 20:20).")))
 
 (lemma "χάραξ" (sense palisade (gloss "palisade" "palisades") (why "A pointed stake, and a fence of stakes thrown up against a city, a palisade (Deuteronomy 20:19 εἰσελθεῖν ... εἰς τὸν χάρακα; Luke 19:43 παρεμβαλοῦσιν ... χάρακά σοι). Its noun χαράκωσις is \"palisading\".")))
+
+(lemma "χαράσσω" (sense hack (gloss "hack" "hacked" "hacks" "hacking") (why "(LXX, supplied.) To cut, scratch, engrave (χάραξ, χαρακτήρ): καὶ ἐχάραξεν αὐτὸν ἐν Γαβαθών (3 Kingdoms 15:27), Baasha's blow against Nadab, where the Hebrew has \"struck him down\". \"Hack\" for cutting a man down, because τέμνω has \"cut\", κατατέμνω \"gash\", and the engraving verbs \"engrave\" and \"carve\". For the owner: the sense here is uncertain."))
+  (sense etch (gloss "etch" "etched" "etches" "etching") (why "(LXX, supplied.) To cut marks into, without a person as object: καὶ ἐποίησαν κοινωνοὺς καὶ ἐχάραξαν (4 Kingdoms 17:11), of what Israel made for idolatry. \"Etch\" keeps it apart from κολάπτω and διαγλύφω \"engrave\" and γλύφω \"carve\".")))
 
 (lemma "χάρις" (sense grace (gloss "grace") (why "Favor, grace (Genesis 6:8, Noah found grace; Luke 1:30; John 1:14-17). \"Grace\" in both testaments so \"found grace\" (Genesis 6:8; Luke 1:30) stays recognizable.")))
 
@@ -110,6 +125,8 @@
 
 (lemma "Χεβρωνείς" (sense name (person) (gloss "Hebronite" "Hebronites") (why "(LXX, supplied.) The clan descended from Hebron (Χεβρών), son of Kohath: δῆμος ὁ Χεβρωνείς (Numbers 3:27). Traditional English Hebronites.")))
 
+(lemma "Χεζράθ" (sense name (gloss "Chezrath") (why "(LXX, supplied.) A region struck by Ben-hadad's commanders (3 Kingdoms 15:20 καὶ πᾶσαν τὴν Χεζράθ), where the Hebrew has Chinneroth. The Greek is not recognizably that name, so it is transliterated. Indeclinable. For the owner: perhaps Chinneroth.")))
+
 (lemma "χεῖλος" (sense lip (dative "with") (gloss "lip" "lips") (why "Lip, and so speech, language (Genesis 11:1, 6, 9, \"one lip\"; Matthew 15:8; Romans 3:13). \"Lip\" kept word for word; γλῶσσα is \"tongue\".")))
 
 (lemma "χείμαρρος" (sense torrent (gloss "torrent" "torrents") (why "A winter-flowing stream, torrent, wadi (Genesis 32:23 διέβη τὸν χειμάρρουν, the Jabbok; John 18:1 πέραν τοῦ χειμάρρου τῶν Κέδρων). Swete's accusative χειμάρρουν is the contracted form.")))
@@ -129,6 +146,8 @@
 (lemma "χείρων" (sense worse (comparative "worse") (gloss "worse") (why "Worse, the comparative of κακός \"bad\": Οὐχί, ἀλλ’ ἢ χείρω κυνός \"No, but rather worse than dog\" (1 Kingdoms 17:43, David to Goliath); Matthew 9:16; 12:45; 1 Timothy 5:8. (LXX form supplied.)")))
 
 (lemma "Χελκανά" (sense name (gloss "Kanah") (why "(LXX, supplied.) ἐπὶ Χελκανά (Joshua 16:8), the Hebrew \"brook of Kanah\" (nahal Kanah) as one name. Greek Χελκανά, indeclinable; traditional English Kanah. For the owner: the Χελ- is the Hebrew word for brook.")))
+
+(lemma "Χελκείας" (sense name (person) (gloss "Hilkiah") (why "(LXX, supplied.) Hilkiah: the father of Eliakim, Ἐλιακεὶμ υἱὸς Χελκίου (4 Kingdoms 18:18; Χελκείου 18:26), and the high priest of Josiah, Χελκείας (22:4-14). Greek Χελκείας, declined; traditional English Hilkiah.")))
 
 (lemma "Χενάρα" (sense name (gloss "Chinnereth") (why "(LXX, supplied.) The sea on the eastern border, ἐπὶ νώτου θαλάσσης Χενάρα (Numbers 34:11). Greek Χενάρα, the Hebrew Chinnereth as the Greek heard it; traditional English Chinnereth, the same place and English as Μαχαναρέθ (Deuteronomy 3:17). Indeclinable.")))
 
@@ -162,6 +181,10 @@
 (lemma "Χετταῖος" (sense name (person) (gloss "Hittite" "Hittites") (why "(LXX, supplied.) The Hittites (Genesis 15:20; 23:10), by the traditional English name.")))
 
 (lemma "Χεττείν" (sense name (gloss "Hittites") (why "(LXX, supplied.) The Hittites, the Hebrew plural kept as an indeclinable name: εἰς γῆν Χεττείν, \"into land of [the] Hittites\" (Judges 1:26). Traditional English Hittites; it shares the gloss with Χετταῖος, the declined Greek name of the same people.")))
+
+(lemma "Χεττιείν" (sense name (gloss "Hittites") (why "(LXX, supplied.) τοῖς βασιλεῦσιν πᾶσιν Χεττιείν (3 Kingdoms 10:29), the Hebrew plural kept as an indeclinable name; another spelling of Χεττείν (Judges 1:26). Traditional English Hittites, shared with Χεττείν and Χετταῖος.")))
+
+(lemma "χεττιείν" (sense chettiin (plural "chettiin") (gloss "chettiin") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: οὗ αἱ γυναῖκες ὕφαινον ἐκεῖ χεττιεὶν τῷ ἄλσει (4 Kingdoms 23:7), what the women wove for the grove; the Hebrew there has \"houses\" (hangings). Not the name Χεττιείν \"Hittites\" (3 Kingdoms 10:29), which Swete capitalizes. Transliterated, ει as i.")))
 
 (lemma "Χεττούρα" (sense name (gloss "Keturah") (why "(LXX, supplied.) Abraham's wife after Sarah (Genesis 25:1, 4), declined in the Greek (Χεττούρας); traditional English Keturah.")))
 
@@ -217,6 +240,8 @@
 
 (lemma "Χοδολλογόμορ" (sense name (gloss "Chedorlaomer") (why "(LXX, supplied.) King of Elam (Genesis 14:1-17; Swete spells Χοδαλλογόμορ at 14:17); traditional English Chedorlaomer.")))
 
+(lemma "χοεύς" (sense chous (plural "choes") (gloss "chous" "choes") (why "(LXX, supplied.) A by-form of χοῦς, the liquid measure: each stem-pot holding τεσσεράκοντα χοεῖς (3 Kingdoms 7:38). Shares the transliteration \"chous\" with that sense of χοῦς, being the same unit.")))
+
 (lemma "χοιρογρύλλιος" (sense rock-badger (gloss "rock badger" "rock badgers") (plural "rock badgers") (why "(LXX, supplied.) The rock badger, hyrax, literally \"pig-grunter\" (χοῖρος + γρύλλος): it brings up cud but does not cleave the hoof (Leviticus 11:6; Deuteronomy 14:7).")))
 
 (lemma "Χολασεωλά" (sense name (gloss "Hazar-shual") (why "(LXX, supplied.) A town of Judah's south (Joshua 15:28), the Hebrew Hazar-shual. Greek Χολασεωλά, indeclinable, one word; traditional English Hazar-shual.")))
@@ -227,6 +252,8 @@
 
 (lemma "χονδρίτης" (sense groat-cake (gloss "groat cake" "groat cakes") (why "(LXX, supplied.) Bread or cake of groats, coarse-ground grain (χόνδρος), Genesis 40:16, the baker's three baskets of them.")))
 
+(lemma "χορηγέω" (sense provide (gloss "provide" "provided" "provides" "providing") (why "To supply, provide (properly to bear the cost of a chorus): the twelve officers χορηγεῖν τῷ βασιλεῖ (3 Kingdoms 4:7, 27); 2 Corinthians 9:10; 1 Peter 4:11. \"Provide\" because ἐφοδιάζω has \"supply\".")))
+
 (lemma "χόριον" (sense afterbirth (gloss "afterbirth" "afterbirths") (why "(LXX, supplied.) The membrane around the unborn, the afterbirth: in the siege the delicate woman grudges τὸ χόριον αὐτῆς τὸ ἐξελθὸν διὰ τῶν μηρῶν αὐτῆς (Deuteronomy 28:57).")))
 
 (lemma "χορεύω" (sense dance-in-chorus (actor person) (intransitive) (verb "dance in chorus" "danced in chorus" "danced in chorus") (gloss "dance in chorus" "danced in chorus" "dances in chorus" "dancing in chorus") (why "(LXX, supplied.) To dance in a chorus, a band of dancers (the verb of χορός \"dance\"): αἱ χορεύουσαι, the women who came out to meet David (1 Kingdoms 18:6). \"In chorus\" keeps it apart from ὀρχέομαι \"dance\", with which it shares that word.")))
@@ -234,9 +261,12 @@
 (lemma "χορός" (sense dance (gloss "dance" "dances") (why "A dance, dancing (Exodus 15:20, the women went out with drums and dances; Luke 15:25)."))
   (sense chorus (person) (gloss "chorus" "choruses") (why "A band of dancers and singers, the company that dances: ἦσαν μετ’ αὐτῶν αἴροντες τὴν κιβωτὸν ἑπτὰ χοροί (2 Kingdoms 6:13), bands carrying the ark, which a dance cannot do. \"Chorus\" is the Greek word's own sense. Chosen by word override.")))
 
+(lemma "Χορράθ" (sense name (gloss "Cherith") (why "(LXX, supplied.) The wadi east of the Jordan where Elijah hid and the ravens fed him (3 Kingdoms 17:3, 5 ἐν τῷ χειμάρρῳ Χορράθ). Greek Χορράθ, indeclinable; traditional English Cherith.")))
+
 (lemma "Χορραῖος" (sense name (person) (gloss "Horite" "Horites") (why "(LXX, supplied.) The Horites of Mount Seir (Genesis 14:6); traditional English Horite.")))
 
-(lemma "Χορρεί" (sense name (gloss "Hori") (why "(LXX, supplied.) Hori, a son of Lotan (Genesis 36:22); at 36:29-30 ἡγεμόνες Χορρεί, where the Hebrew has \"the Horite\", the Greek gives the same name, so \"chiefs of Hori\". Traditional English Hori; the people are Χορραῖος \"Horite\".")))
+(lemma "Χορρεί" (sense name (gloss "Hori") (why "(LXX, supplied.) Hori, a son of Lotan (Genesis 36:22); at 36:29-30 ἡγεμόνες Χορρεί, where the Hebrew has \"the Horite\", the Greek gives the same name, so \"chiefs of Hori\". Traditional English Hori; the people are Χορραῖος \"Horite\"."))
+  (sense carites (gloss "Carites") (why "(LXX, supplied.) With the commanders of hundreds, τὸν Χορρεὶ καὶ τὸν Ῥασείν (4 Kingdoms 11:4, 19), where the Hebrew has \"the Carites and the runners\", the royal guard: the Greek spells the Hebrew word for the Carites like the name Hori, but no son of Lotan is meant. Traditional English Carites. Chosen by word override. For the owner: Ῥασείν beside it is transliterated \"Rasin\".")))
 
 (lemma "χόρτασμα"(sense fodder (gloss "fodder" "fodders") (why "Food for animals, fodder (Genesis 24:25, 32; Acts 7:11, the food the fathers could not find). Kept apart from χόρτος \"grass\".")))
 
@@ -244,6 +274,10 @@
   (sense grass
     (gloss "grass")
     (why "Grass, green plants (Genesis 1:11-12, 29-30; Matthew 6:30).")))
+
+(lemma "Χούθ" (sense name (gloss "Cuth") (why "(LXX, supplied.) οἱ ἄνδρες Χούθ (4 Kingdoms 17:30), Cuth, the Cuthah of 17:24 (Χουνθά). Greek Χούθ, indeclinable; traditional English Cuth.")))
+
+(lemma "Χουνθά" (sense name (gloss "Cuthah") (why "(LXX, supplied.) One of the places the king of Assyria brought settlers from, τὸν ἐκ Χουνθά (4 Kingdoms 17:24). Greek Χουνθά, indeclinable; traditional English Cuthah.")))
 
 (lemma "χοῦς"
   (sense dust
@@ -266,6 +300,8 @@
 (lemma "χρῄζω" (sense need (gloss "need" "needed" "needs" "needing") (why "To have need of, want: ἡνίκα χρῄζετε (Judges 11:7), Jephthah to the elders of Gilead, \"when you need\"; Matthew 6:32; Luke 11:8. (LXX form supplied.)")))
 
 (lemma "χρῆμα" (sense goods (gloss "goods") (plural "goods") (why "A thing one uses or needs (χράομαι \"use\"), and in the plural goods, property, money (Mark 10:23; Acts 4:37; 8:18): καὶ ἐν χρήμασιν πολλοῖς ἀπήλθοσαν (Joshua 22:8). \"Goods\" keeps it apart from πλοῦτος \"wealth\".")))
+
+(lemma "χρηματίζω" (sense do-business (verb "do business" "did business" "done business") (gloss "do business" "did business" "does business" "doing business" "done business") (why "To transact business, deal (χρῆμα \"affair, thing\"): Elijah mocking Baal, μή ποτε χρηματίζει αὐτός (3 Kingdoms 18:27), lest he is busy at business. The New Testament's \"warn\" and \"be called\" (Matthew 2:12; Acts 11:26) will be their own senses. For the owner: the sense here is uncertain (perhaps \"gives oracles\"). (LXX form supplied.)")))
 
 (lemma "χρήσιμος"(sense useful (gloss "useful") (why "Useful, profitable (Genesis 37:26, Judah: Τί χρήσιμον ἐὰν ἀποκτείνωμεν τὸν ἀδελφὸν ἡμῶν; 2 Timothy 2:14).")))
 
@@ -295,6 +331,8 @@
 
 (lemma "χρυσόλιθος" (sense chrysolite (gloss "chrysolite" "chrysolites") (why "Chrysolite, \"gold stone\" (Revelation 21:20), the first stone of the oracle's fourth row (Exodus 28:20; 36:20). The stones of the oracle keep the names the Greek gives them, in their English forms.")))
 
+(lemma "χρυσός" (sense gold (gloss "gold") (why "Gold, the metal (Matthew 2:11; Revelation 18:12): κάμηλοι αἴρουσαι ἡδύσματα καὶ χρυσὸν πολὺν σφόδρα (3 Kingdoms 10:2). It shares \"gold\" with χρυσίον, as that entry foresees: the two are used alike.")))
+
 (lemma "χρυσοτόρευτος" (sense gold-embossed (gloss "gold-embossed") (why "(LXX, supplied.) Worked in relief in gold (χρυσός + τορευτός \"embossed\"): δύο χερουβεὶμ χρυσοτορευτά, the two cherubim of the propitiatory (Exodus 25:18).")))
 
 (lemma "χρυσοῦς" (sense golden (gloss "golden") (why "Made of gold.")))
@@ -306,6 +344,10 @@
 (lemma "χρώς" (sense skin (gloss "skin" "skins") (why "(LXX, supplied.) The skin, the surface of the body: καλύψαι ἀσχημοσύνην χρωτὸς αὐτῶν \"to cover shame of their skin\" (Exodus 28:42). It shares \"skin\" with δέρμα, unavoidably: \"flesh\" is σάρξ's and \"body\" σῶμα's; χρόα is \"color\"."))
   (sense body (gloss "body" "bodies") (why "The body as a surface, the person's flesh under the skin, where δέρμα beside it is the skin itself: ἐν δέρματι χρωτὸς αὐτοῦ, \"in skin of his body\" (Leviticus 13:2-21), and χρὼς ζῶν/ὑγιής, the living or healthy flesh showing (13:14-16); \"skin of his skin\" said nothing. It shares \"body\" with σῶμα, unavoidably (\"flesh\" is σάρξ's, which stands beside δέρμα in 13:39, 43); the alignment shows which. Chosen by word override and form row in Leviticus.")))
 
+(lemma "χυτρόκαυλος" (sense stem-pot (gloss "stem-pot" "stem-pots") (why "(LXX, supplied.) A pot on a stem (χύτρα \"pot\" + καυλός \"stalk\"), the bronze basins set on the ten stands: ἐποίησεν δέκα χυτροκαύλους χαλκοῦς (3 Kingdoms 7:38, 43). \"Stem-pot\" keeps the parts of the word; \"cauldron\" is λέβης's and \"laver\" λουτήρ's.")))
+
+(lemma "χύμα" (sense effusion (gloss "effusion") (why "(LXX, supplied.) A pouring, a flood (χέω \"pour\"): God gave Solomon χύμα καρδίας ὡς ἡ ἄμμος (3 Kingdoms 4:29), where 2:35a has πλάτος καρδίας \"breadth of heart\". \"Effusion\" because ἔκχυσις has \"outpouring\".")))
+
 (lemma "Χωβάλ" (sense name (gloss "Hobah") (why "(LXX, supplied.) Genesis 14:15, the place on the left of Damascus, Greek Χωβάλ for the Hebrew Hobah; traditional English Hobah, the same place in a Greek spelling.")))
 
 (lemma "χυδαῖος" (sense teeming (gloss "teeming") (why "(LXX, supplied.) Poured out, abundant, numerous (Exodus 1:7 καὶ χυδαῖοι ἐγένοντο, the sons of Israel came to be teeming). From χέω \"pour\"; \"teeming\" keeps it apart from πολύς \"many\" and πλῆθος \"multitude\".")))
@@ -314,13 +356,19 @@
 
 (lemma "Χωβαμασομέλ" (sense name (gloss "Chobamasomel") (why "(LXX, supplied.) On Asher's border (Joshua 19:27), where the Hebrew has \"Cabul on the left\": the Greek runs the name and \"on the left\" into one word, so it is transliterated, Chobamasomel. Indeclinable. For the owner.")))
 
+(lemma "χωθάρ" (sense chothar (gloss "chothar") (why "(LXX, supplied.) A Hebrew word (kothereth, a pillar's capital) kept untranslated and lowercase: τὸ χωθὰρ ἐπ’ αὐτοῦ τὸ χαλκοῦν (4 Kingdoms 25:17). Transliterated by its sound.")))
+
 (lemma "χῶμα" (sense soil (gloss "soil" "soils") (why "(LXX, supplied.) Heaped-up earth, loose soil, dust (χώννυμι \"heap up\"): Exodus 8:16-17, Aaron struck τὸ χῶμα τῆς γῆς and it became gnats. \"Soil\" because \"dust\" is χοῦς's and \"earth\" γῆ's.")))
+
+(lemma "χωμαρείμ" (sense chomarim (plural "chomarim") (gloss "chomarim") (why "(LXX, supplied.) A Hebrew word (kemarim, idol priests) kept untranslated and lowercase: κατέκαυσεν τοὺς χωμαρείμ (4 Kingdoms 23:5). Transliterated by its sound, ει written i.")))
 
 (lemma "χωματίζω" (sense embank (gloss "embank" "embanked" "embanks" "embanking") (why "(LXX, supplied.) To raise with heaped earth (χῶμα \"soil\"): πάσας τὰς πόλεις τὰς κεχωματισμένας (Joshua 11:13), the cities standing on their mounds, which Israel did not burn. \"Embank\" because βουνίζω has \"heap up\" and θίς \"mound\".")))
 
 (lemma "χώνευσις"(sense smelting (gloss "smelting" "smeltings") (why "(LXX, supplied.) A melting, casting of metal (χωνεύω \"mold\"): the hundred talents of silver went εἰς τὴν χώνευσιν of the hundred capitals (Exodus 38:27). \"Smelting\" because κυμάτιον has \"molding\" and βάλλω \"cast\".")))
 
 (lemma "χώνευμα" (sense molded-work (gloss "molded work" "molded works") (why "(LXX, supplied.) A thing cast in a mold, a molten image (Deuteronomy 9:12, ἐποίησαν ἑαυτοῖς χώνευμα, the calf). The -μα noun of χωνεύω \"mold\", so \"molded work\" like ἐκτύπωμα \"figured work\"; shares \"molded\" with χωνευτός as the Greek shares the root.")))
+
+(lemma "χωνευτήριον" (sense crucible (gloss "crucible" "crucibles") (why "(LXX, supplied.) A smelting furnace, crucible (χωνεύω \"cast\"): ἐκ μέσου χωνευτηρίου σιδήρου, of Egypt (3 Kingdoms 8:51). \"Crucible\" because κάμινος has \"furnace\".")))
 
 (lemma "χωνευτός" (sense molded (gloss "molded") (why "(LXX, supplied.) Cast in a mold, molten (Exodus 32:4, 8, μόσχον χωνευτόν, the golden calf). The verbal adjective of χωνεύω \"mold\", so \"molded\"; traditional \"molten\".")))
 

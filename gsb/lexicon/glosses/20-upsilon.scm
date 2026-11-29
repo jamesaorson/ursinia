@@ -21,11 +21,15 @@
 
 (lemma "ὑγρός" (sense moist (gloss "moist") (why "Moist, green, still full of sap (Luke 23:31 ἐν ὑγρῷ ξύλῳ, \"in the green wood\"): νευραὶ ὑγραί, bowstrings not yet dried (Judges 16:7-8). (LXX form supplied.)")))
 
+(lemma "ὑδραγωγός" (sense conduit (gloss "conduit" "conduits") (why "(LXX, supplied.) A channel leading water (ὕδωρ + ἄγω): ἔστησαν ἐν τῷ ὑδραγωγῷ τῆς κολυμβήθρας τῆς ἄνω (4 Kingdoms 18:17).")))
+
 (lemma "ὑδρεύω"(sense fetch-water (dative "for") (gloss "fetch water" "fetched water" "fetches water" "fetching water" "fetch") (why "(LXX, supplied.) Middle: to draw water for oneself, fetch water (Genesis 24:11, 13, 19-20, 43-45, the women fetching water). The verb holds its object, so \"fetch water\"; where ὕδωρ follows (24:43) an override gives \"fetch\" alone. Kept apart from ἀντλέω \"draw\". The dative is \"for\": \"for your camels I will fetch water\".")))
 
 (lemma "ὑδρία" (sense jar (gloss "jar" "jars") (why "A water jar (Genesis 24:14-20, 43-46, Rebekah's jar; John 2:6-7; 4:28).")))
 
-(lemma "ὑδροφόρος" (sense water-carrier (person) (gloss "water carrier" "water carriers") (why "(LXX, supplied.) One who carries water (ὕδωρ \"water\" + φέρω \"carry\"), with the woodcutter the lowest ranks of the camp: ἀπὸ ξυλοκόπου ὑμῶν καὶ ἕως ὑδροφόρου ὑμῶν (Deuteronomy 29:11).")))
+(lemma "ὑδρίσκη" (sense little-jar (gloss "little jar" "little jars") (why "(LXX, supplied.) A small water jar, the diminutive of ὑδρία \"jar\": Λάβετέ μοι ὑδρίσκην καινήν (4 Kingdoms 2:20).")))
+
+(lemma "ὑδροφόρος"(sense water-carrier (person) (gloss "water carrier" "water carriers") (why "(LXX, supplied.) One who carries water (ὕδωρ \"water\" + φέρω \"carry\"), with the woodcutter the lowest ranks of the camp: ἀπὸ ξυλοκόπου ὑμῶν καὶ ἕως ὑδροφόρου ὑμῶν (Deuteronomy 29:11).")))
 
 (lemma "ὕδωρ"
   (sense water
@@ -59,7 +63,8 @@
 
 (lemma "ὑπέρ" (sense beyond (object-case "A") (gloss "beyond") (why "With the accusative: over and above, beyond, more than (Genesis 48:22 ὑπὲρ τοὺς ἀδελφούς σου, a select [portion] beyond your brothers; Matthew 10:37; Philippians 2:9). The genitive \"on behalf of, for\" (John 10:11) will be its own sense."))
   (sense on-behalf-of (object-case "G") (gloss "on behalf of") (why "With the genitive: over, for the sake of, in place of, on behalf of (Deuteronomy 24:16 Οὐκ ἀποθανοῦνται πατέρες ὑπὲρ τέκνων, fathers not put to death for children; John 10:11; Romans 5:8). \"On behalf of\" keeps it apart from γάρ \"for\" and ἀντί; chosen by the genitive object."))
-  (sense above (gloss "above") (why "With the genitive of place: over, above: ὁ οὐρανὸς ὁ ὑπὲρ κεφαλῆς σου (Deuteronomy 28:23), the sky over one's head. \"On behalf of\" would make the sky act for the head. \"Above\", which the adverb ἄνω also has, since ἐπάνω has \"over\"; chosen by word override.")))
+  (sense above (gloss "above") (why "With the genitive of place: over, above: ὁ οὐρανὸς ὁ ὑπὲρ κεφαλῆς σου (Deuteronomy 28:23), the sky over one's head. \"On behalf of\" would make the sky act for the head. \"Above\", which the adverb ἄνω also has, since ἐπάνω has \"over\"; chosen by word override."))
+  (sense regarding (gloss "regarding") (why "With the genitive of a topic: about, regarding: καὶ ἐλάλησεν ὑπὲρ τῶν ξύλων (3 Kingdoms 4:33), Solomon's sayings on the trees, then περὶ τῶν κτηνῶν; 2 Corinthians 8:23 ὑπὲρ Τίτου. \"On behalf of\" would make him plead for the trees; \"regarding\" keeps it apart from περί \"concerning\" and ὡσεί \"about\". Chosen by word override.")))
 
 (lemma "ὑπεξαιρέω" (sense withhold (verb "withhold" "withheld" "withheld") (gloss "withhold" "withheld" "withholds" "withholding") (why "(LXX, supplied.) To take out from under, except, keep back for oneself (Genesis 39:9, nothing withheld from Joseph except Potiphar's wife). \"Withhold\" because \"keep back\" is κωλύω's.")))
 
@@ -107,6 +112,8 @@
 
 (lemma "ὑποβλέπω" (sense look-askance (actor person) (verb "look askance at" "looked askance at" "looked askance at") (gloss "look askance at" "looked askance at" "looks askance at" "looking askance at") (why "(LXX, supplied.) To look from under the brows (ὑπό + βλέπω), eye with suspicion or jealousy; middle in the same sense: καὶ ἦν Σαοὺλ ὑποβλεπόμενος τὸν Δαυείδ, after the women's song (1 Kingdoms 18:9). \"Look askance at\" keeps it apart from βλέπω \"look\".")))
 
+(lemma "ὑποδείκνυμι" (sense indicate (gloss "indicate" "indicated" "indicates" "indicating") (why "To show, point out, indicate (Luke 3:7; 6:47; Acts 20:35). 3 Kingdoms 9:20 πάντα τὸν λαὸν τὸν ὑποδεδειγμένον ὑπὸ τοῦ Χετταίου, as Swete prints it, where the Hebrew has the people left of the Amorites: perhaps a corruption of ὑπολελειμμένον. \"Indicate\" keeps it apart from δείκνυμι \"show\" and παραδείκνυμι \"point out\". For the owner.")))
+
 (lemma "ὑπόδημα" (sense sandal (owner person) (gloss "sandal" "sandals") (why "A sandal, shoe (Genesis 14:23, a sandal's thong; Mark 1:7, the strap of whose sandals).")))
 
 (lemma "ὑποδύτης" (sense undergarment (gloss "undergarment" "undergarments") (why "(LXX, supplied.) A garment one slips into, worn under (ὑπό + δύω): the high priest's ὑποδύτης ποδήρης ὅλος ὑακίνθινος \"foot-length undergarment all blue\" (Exodus 28:31-34), the robe of the Hebrew. \"Undergarment\" keeps it apart from στολή \"robe\", χιτών \"tunic\" and ἱμάτιον. Use this English in every tabernacle chapter.")))
@@ -133,6 +140,8 @@
 
 (lemma "ὑπομένω" (sense wait (gloss "wait" "waited" "waits" "waiting") (why "To stay behind, wait, and so to hold out (Numbers 22:19 ὑπομείνατε αὐτοῦ καὶ ὑμεῖς τὴν νύκτα ταύτην; Luke 2:43 ὑπέμεινεν Ἰησοῦς). \"Wait\" for staying, kept apart from καταμένω \"remain\"; the New Testament's endure (Matthew 10:22) will be its own sense. (LXX form supplied.)")))
 
+(lemma "ὑπομιμνῄσκω" (sense remind (gloss "remind" "reminded" "reminds" "reminding") (why "To remind, put in mind (John 14:26; 2 Timothy 2:14): Jehoshaphat son of Ahilud ὑπομιμνήσκων (3 Kingdoms 4:3), the king's recorder. Kept apart from ἀναμιμνῄσκω \"call to mind\".")))
+
 (lemma "ὑπόμνημα" (sense record (gloss "record" "records") (why "(LXX, supplied.) A reminder, a written memorandum, record (ὑπό + μιμνῄσκω \"remind\"): Jehoshaphat ἐπὶ τῶν ὑπομνημάτων (2 Kingdoms 8:16), the king's recorder, \"upon the records\". \"Record\" keeps it apart from μνημόσυνον \"memorial\".")))
 
 (lemma "ὑποπυρρίζω" (sense turn-reddish (intransitive) (verb "turn reddish" "turned reddish" "turned reddish") (gloss "turn reddish" "turned reddish" "turns reddish" "turning reddish") (why "(LXX, supplied.) To be slightly red (ὑπο- \"somewhat\" + πυρρίζω \"turn red\"), of a healed burn: ὑποπυρρίζον ἢ ἔκλευκον (Leviticus 13:24).")))
@@ -143,11 +152,17 @@
 
 (lemma "ὑπόστημα" (sense outpost (gloss "outpost" "outposts") (why "(LXX, supplied.) A post, a station of troops (ὑφίστημι \"set under\"): τὸ ὑπόστημα τῶν ἀλλοφύλων τότε ἐν Βαιθλέεμ (2 Kingdoms 23:14). \"Outpost\" because φρουρά has \"garrison\" and σύστημα \"collection\".")))
 
+(lemma "ὑποστήριγμα" (sense underpinning (gloss "underpinning" "underpinnings") (why "(LXX, supplied.) A support set beneath (ὑπό + στηρίζω \"support\"): among the bronze works, τὴν θάλασσαν καὶ τὰ ὑποστηρίγματα (3 Kingdoms 2:35e), the stands. \"Underpinning\" keeps it apart from στηρίζω \"support\".")))
+
 (lemma "ὑποστρέφω" (sense return (intransitive) (gloss "return" "returned" "returns" "returning") (why "To turn back, return (Genesis 8:7, the raven did not return; Luke 2:20; 24:52). \"Return\" keeps it apart from ἀποστρέφω \"turn back\", ἀναστρέφω \"come back\" and ἐπιστρέφω \"turn again\".")))
+
+(lemma "ὑποτάσσω" (sense subordinate (gloss "subordinate" "subordinated" "subordinates" "subordinating") (why "To place under, subject (ὑπό + τάσσω): χωρὶς τῶν φόρων τῶν ὑποτεταγμένων (3 Kingdoms 10:15); Romans 13:1; 1 Corinthians 15:27. \"Subordinate\" because ὑποχείριος has \"subject\" and τάσσω \"appoint\".")))
 
 (lemma "ὑποτίθημι" (sense put-under (verb "put under" "put under" "put under") (gloss "put under" "puts under" "putting under") (why "To place under (Genesis 47:29 ὑπόθες τὴν χεῖρά σου ὑπὸ τὸν μηρόν μου, the oath-gesture of 24:2; 49:15; Romans 16:4, \"laid down their necks\"). \"Put under\" keeps it apart from τίθημι \"put\"; the middle \"suggest, point out\" (1 Timothy 4:6) will be its own sense.")))
 
 (lemma "ὑπουργός" (sense assistant (person) (gloss "assistant" "assistants") (why "(LXX, supplied.) One who works under another, an assistant, aide (ὑπό + ἔργον): Joshua τῷ ὑπουργῷ Μωυσῆ (Joshua 1:1). \"Assistant\" keeps it apart from θεράπων \"attendant\", παῖς \"servant\" and λειτουργέω \"minister\".")))
+
+(lemma "ὑποφέρω" (sense endure (gloss "endure" "endured" "endures" "enduring") (why "To bear up under, endure (1 Corinthians 10:13; 2 Timothy 3:11; 1 Peter 2:19): the bronze altar μικρὸν τοῦ μὴ δύνασθαι τὴν ὁλοκαύτωσιν ... ὑπενεγκεῖν (3 Kingdoms 8:64), too small to bear them. \"Endure\" because ἀναβαστάζω has \"bear up\".")))
 
 (lemma "ὑποχείριος" (sense subject (gloss "subject") (why "(LXX, supplied.) Under the hand, subject (Genesis 14:20, handed over your enemies subject to you), from ὑπό + χείρ.")))
 

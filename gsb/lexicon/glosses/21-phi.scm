@@ -12,6 +12,8 @@
 
 (lemma "Φαδασούρ" (sense name (gloss "Pedahzur") (why "(LXX, supplied.) Father of Gamaliel, leader of Manasseh (Numbers 1:10; Swete spells Φαδασσούρ at 2:20); the Hebrew Pedahzur; traditional English Pedahzur.")))
 
+(lemma "Φαθεί" (sense name (gloss "Phathi") (why "(LXX, supplied.) ἀνὰ Φαθεί (3 Kingdoms 4:11), where the Hebrew has Naphath-dor. The Greek gives a different name, so it is transliterated with ει as i, Phathi. Indeclinable. For the owner.")))
+
 (lemma "Φαθούρα" (sense name (gloss "Pethor") (why "(LXX, supplied.) Balaam's home on the river, πρὸς Βαλαὰμ υἱὸν Βεὼρ Φαθούρα (Numbers 22:5); the Greek keeps the ending of the Hebrew \"to Pethor\". Traditional English Pethor. Indeclinable.")))
 
 (lemma "φαίνω"
@@ -24,6 +26,10 @@
     (why "Passive: to appear, to seem (Genesis 21:11 σκληρὸν δὲ ἐφάνη τὸ ῥῆμα, \"hard the utterance appeared\"; Matthew 1:20, 2:13 ἐφάνη κατ' ὄναρ). It shares \"appear\" with ὁράω's passive (ὤφθη); English has no second plain word (δοκέω has \"seem\"), and the alignment shows which Greek word stands behind it. Chosen by a form row or word override.")))
 
 (lemma "φαιός" (sense gray (gloss "gray") (why "(LXX, supplied.) Dusky, gray (Genesis 30:32-35, every φαιὸν among the lambs, Jacob's wage). Kept apart from σποδοειδής \"ash-colored\".")))
+
+(lemma "Φάκεε" (sense name (person) (gloss "Pekah") (why "(LXX, supplied.) Pekah son of Remaliah, king of Israel (4 Kingdoms 15:25-37; 16:1, 5). Greek Φάκεε, indeclinable; traditional English Pekah.")))
+
+(lemma "Φακεσίας" (sense name (person) (gloss "Pekahiah") (why "(LXX, supplied.) Pekahiah son of Menahem, king of Israel (4 Kingdoms 15:22-26). Greek Φακεσίας, declined; traditional English Pekahiah.")))
 
 (lemma "φακός" (sense lentil (gloss "lentil" "lentils") (why "(LXX, supplied.) The lentil (Genesis 25:34 ἕψεμα φακοῦ, \"stew of lentil\"; 2 Kingdoms 17:28)."))
   (sense flask (gloss "flask" "flasks") (why "(LXX, supplied.) A flask, a lentil-shaped vessel for oil: ἔλαβεν Σαμουὴλ τὸν φακὸν τοῦ ἐλαίου (1 Kingdoms 10:1). Chosen by override where the vessel is meant; kept apart from ἀγγεῖον \"container\".")))
@@ -69,11 +75,15 @@
 
 (lemma "φαρέτρα" (sense quiver (gloss "quiver") (why "(LXX, supplied.) A quiver for arrows (Genesis 27:3, Esau's hunting gear).")))
 
+(lemma "φαρουρείμ" (sense pharurim (gloss "pharurim") (why "(LXX, supplied.) A Hebrew word (parwarim, the precincts) kept untranslated and lowercase: ἐν φαρουρείμ (4 Kingdoms 23:11). Transliterated by its sound, ου written u, ει written i.")))
+
 (lemma "φάρυγξ" (sense throat (gloss "throat" "throats") (why "(LXX, supplied.) The throat, gullet: David seizes the lion τοῦ φάρυγγος αὐτοῦ (1 Kingdoms 17:35). \"Throat\" for the part of the neck an attacker grips.")))
 
 (lemma "φαρμακεία" (sense sorcery (dative "with") (gloss "sorcery" "sorceries") (why "The use of drugs and spells, sorcery (Exodus 7:11, 22; 8:7, 18, the enchanters did likewise ταῖς φαρμακίαις αὐτῶν, Swete's spelling, \"with their sorceries\"; Galatians 5:20; Revelation 18:23). The instrumental dative takes \"with\".")))
 
-(lemma "φαρμακός" (sense sorcerer (person) (gloss "sorcerer" "sorcerers") (why "One who uses drugs and spells, a sorcerer (Exodus 7:11, Pharaoh's φαρμακοί beside the sages; Revelation 21:8; 22:15). Kept apart from ἐπαοιδός \"enchanter\". (LXX form supplied.)")))
+(lemma "φάρμακον" (sense drug (gloss "drug" "drugs") (why "(LXX, supplied.) A drug, potion, a charm worked with drugs: Jehu to Joram, ἕως αἱ πορνεῖαι Ἰεζάβελ ... καὶ τὰ φάρμακα αὐτῆς τὰ πολλά (4 Kingdoms 9:22). \"Drug\" keeps the noun itself apart from φαρμακεία \"sorcery\" and φαρμακός \"sorcerer\".")))
+
+(lemma "φαρμακός"(sense sorcerer (person) (gloss "sorcerer" "sorcerers") (why "One who uses drugs and spells, a sorcerer (Exodus 7:11, Pharaoh's φαρμακοί beside the sages; Revelation 21:8; 22:15). Kept apart from ἐπαοιδός \"enchanter\". (LXX form supplied.)")))
 
 (lemma "Φαρνάχ" (sense name (gloss "Parnach") (why "(LXX, supplied.) Father of Elizaphan, leader of Zebulun for the dividing of the land (Numbers 34:25). Greek Φαρνάχ, indeclinable; traditional English Parnach.")))
 
@@ -82,6 +92,8 @@
 (lemma "φάσκω" (sense claim (gloss "claim" "claimed" "claims" "claiming") (why "To say, assert, claim (Genesis 26:20 φάσκοντες αὐτῶν εἶναι τὸ ὕδωρ, the herdsmen claiming the water was theirs; Acts 24:9; 25:19; Romans 1:22). \"Claim\" keeps it apart from λέγω \"say\" and φημί.")))
 
 (lemma "φάσμα" (sense apparition (gloss "apparition" "apparitions") (why "(LXX, supplied.) An appearance, a sight shown, apparition (φαίνω \"shine, appear\"): Numbers 16:30 ἀλλ’ ἢ ἐν φάσματι δείξει Κύριος, \"but rather [the] Lord will show in apparition\". \"Apparition\" keeps it apart from ὅραμα \"vision\" and σημεῖον \"sign\".")))
+
+(lemma "φατνόω" (sense coffer (verb "coffer" "coffered" "coffered") (gloss "coffer" "coffered" "coffers" "coffering") (why "(LXX, supplied.) To panel a ceiling in sunk compartments like mangers (φάτνη \"manger\"), coffer: ἐφάτνωσεν τὸν οἶκον ἄνωθεν (3 Kingdoms 7:3). Kept apart from κοιλοσταθμέω \"ceil\".")))
 
 (lemma "φαυλίζω" (sense slight (gloss "slight" "slighted" "slights" "slighting") (why "(LXX, supplied.) To think little of, make light of, slight (Genesis 25:34 ἐφαύλισεν Ἠσαὺ τὰ πρωτοτοκεῖα; compare Hebrews 12:16). From φαῦλος \"worthless\"; kept apart from καταφρονέω.")))
 
@@ -153,6 +165,8 @@
     (gloss "kiss" "kissed" "kisses" "kissing")
     (why "To kiss (Genesis 27:26-27, Isaac kissing Jacob; Matthew 26:48; Luke 22:47). The aorist forms of Genesis 27 carry this sense in the form rows.")))
 
+(lemma "φιλογύνης" (sense lover-of-women (person) (plural "lovers of women") (gloss "lover of women" "lovers of women") (why "(LXX, supplied.) Fond of women (φίλος + γυνή): Καὶ ὁ βασιλεὺς Σαλωμὼν ἦν φιλογύνης (3 Kingdoms 11:1a). One Greek word rendered by the English phrase.")))
+
 (lemma "φίλος" (sense friend (person) (gloss "friend" "friends") (why "A friend, one loved (Exodus 33:11, as anyone will speak πρὸς τὸν ἑαυτοῦ φίλον; Luke 11:5; John 15:13-15; James 2:23, Abraham the friend of God). The noun of φιλέω \"like\". (LXX form supplied.)")))
 
 (lemma "Φινεές"(sense name (gloss "Phinehas") (why "(LXX, supplied.) Eleazar's son by a daughter of Putiel (Exodus 6:25), Greek Φινεές; traditional English Phinehas.")))
@@ -214,6 +228,8 @@
 
 (lemma "φορτίον" (sense load (gloss "load" "loads") (why "A thing carried, a load (φέρω \"carry\"; Matthew 11:30; 23:4; Galatians 6:5): Barzillai, ἵνα τί ἔσται ἔτι ὁ δοῦλός σου εἰς φορτίον ἐπὶ τὸν κύριόν μου (2 Kingdoms 19:35). \"Load\", the noun; γεμίζω uses the verb \"load\", and γόμος has \"burden\".")))
 
+(lemma "Φουασούδ" (sense name (person) (gloss "Phuasud") (why "(LXX, supplied.) Jehoshaphat's father (3 Kingdoms 4:17), where the Hebrew has Paruah. The Greek gives a different name, so it is transliterated, Phuasud. Indeclinable. For the owner.")))
+
 (lemma "Φουτιήλ" (sense name (gloss "Putiel") (why "(LXX, supplied.) Father-in-law of Eleazar (Exodus 6:25), Greek Φουτιήλ; traditional English Putiel.")))
 
 (lemma "φραγμός" (sense fence (gloss "fence" "fences") (why "A fence, hedge, partition (Genesis 38:29, Τί διεκόπη διὰ σὲ φραγμός; at Perez's birth; Matthew 21:33; Ephesians 2:14).")))
@@ -221,7 +237,8 @@
 (lemma "φρέαρ" (sense well (gloss "well" "wells") (why "A well, a dug water-pit (Genesis 16:14; 21:19; John 4:11-12). It shares the spelling \"well\" with the adverb εὖ; the alignment shows which.")))
 
 (lemma "Φουά" (sense name (gloss "Puvah") (why "(LXX, supplied.) A son of Issachar (Genesis 46:13), Greek Φουά; traditional English of Genesis, Puvah."))
-  (sense puah (gloss "Puah") (why "(LXX, supplied.) The second Hebrew midwife (Exodus 1:15 τὸ ὄνομα τῆς δευτέρας Φουά). The Greek spells her name like Issachar's son, and Swete accents both alike, but the person and the Hebrew name differ: traditional English Puah. Chosen by override.")))
+  (sense puah (gloss "Puah") (why "(LXX, supplied.) The second Hebrew midwife (Exodus 1:15 τὸ ὄνομα τῆς δευτέρας Φουά). The Greek spells her name like Issachar's son, and Swete accents both alike, but the person and the Hebrew name differ: traditional English Puah. Chosen by override."))
+  (sense pul (gloss "Pul") (why "(LXX, supplied.) The king of Assyria to whom Menahem paid a thousand talents (4 Kingdoms 15:19 ἀνέβη Φουὰ βασιλεὺς Ἀσσυρίων): the Greek spells the Hebrew Pul like Issachar's son, but the person differs: traditional English Pul. Chosen by override.")))
 
 (lemma "Φουαεί" (sense name (gloss "Punite") (why "(LXX, supplied.) The clan of Puvah (Φουά), of Issachar, δῆμος ὁ Φουαεί (Numbers 26:23); traditional English Punites, the Hebrew's clan name for Puvah's descendants.")))
 
@@ -283,6 +300,8 @@
 (lemma "φυράω" (sense knead (gloss "knead" "kneaded" "kneads" "kneading") (why "(LXX, supplied.) To mix, knead dough (Genesis 18:6 φύρασον τρία μέτρα σεμιδάλεως). The noun φύραμα \"lump\" (Romans 9:21; 1 Corinthians 5:6-7) is from the same root.")))
 
 (lemma "φύρω" (sense smear (gloss "smear" "smeared" "smears" "smearing") (why "(LXX, supplied.) To mix up, mix something wet with something, and so to soil, smear: Ἀμεσσαεὶ πεφυρμένος ἐν τῷ αἵματι (2 Kingdoms 20:12), Amasa lying in his blood. \"Smear\" keeps it apart from φυράω \"knead\" and μολύνω \"stain\".")))
+
+(lemma "φυτεία" (sense planting (gloss "planting" "plantings") (why "A planting, a plant (Matthew 15:13 πᾶσα φυτεία): φυτεία ἀμπελώνων (4 Kingdoms 19:29). Kept apart from φυτεύω \"plant\" by the noun ending.")))
 
 (lemma "φυτεύω"
   (sense plant

@@ -21,6 +21,8 @@
 
 (lemma "ξίφος" (sense blade (dative "with") (gloss "blade" "blades") (why "(LXX, supplied.) A sword, the straight two-edged blade: ἐν στόματι ξίφους, \"in mouth of blade\" (Joshua 10:30-39), in the same formula where 10:28 has μαχαίρας. \"Blade\" keeps it apart from ῥομφαία \"sword\" and μάχαιρα \"short sword\".")))
 
+(lemma "ξυλάριον" (sense stick (gloss "stick" "sticks") (why "(LXX, supplied.) A little piece of wood, the diminutive of ξύλον \"wood\": ἰδοὺ συλλέγω δύο ξυλάρια (3 Kingdoms 17:12), the widow gathering sticks.")))
+
 (lemma "ξύλινος" (sense wooden (gloss "wooden") (why "Made of wood, wooden (Deuteronomy 10:1, κιβωτὸν ξυλίνην; 2 Timothy 2:20; Revelation 9:20). The adjective of ξύλον. (LXX form supplied.)")))
 
 (lemma "ξυλοκόπος" (sense woodcutter (person) (gloss "woodcutter" "woodcutters") (why "(LXX, supplied.) One who cuts wood (ξύλον \"wood\" + κόπτω \"cut\"), with the water carrier the lowest ranks of the camp: ἀπὸ ξυλοκόπου ὑμῶν καὶ ἕως ὑδροφόρου ὑμῶν (Deuteronomy 29:11).")))

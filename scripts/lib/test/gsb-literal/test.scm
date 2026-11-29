@@ -136,7 +136,7 @@
       (make-env (env-forms e) (env-nt e) (env-senses e) (env-phrases e) (make-hash-table) (make-hash-table)))))
 (define gen-verses (append (read-greek-table "gsb/greek/01-gen.tsv") (read-greek-table "gsb/greek/02-exod.tsv")
                            (read-greek-table "gsb/greek/03-lev.tsv") (read-greek-table "gsb/greek/04-num.tsv")
-                           (read-greek-table "gsb/greek/05-deut.tsv")))
+                           (read-greek-table "gsb/greek/05-deut.tsv") (read-greek-table "gsb/greek/11-3kgdms.tsv")))
 (define (prev-verse-words ref)
   ;; the verse before in the same chapter, as the generator passes it
   (let* ((chap (let ((p (string-split ref #\.))) (string-append (car p) "." (cadr p) ".")))
@@ -409,6 +409,7 @@
 (has "deut.4.26" "you will not spend long days")
 (has "lev.27.20" "will no longer redeem at all")
 (has "num.32.8" "Did your fathers not make so")
+(has "3kgdms.22.18" "prophesies")                        ; a second οὐ-question after an earlier one (crashed)
 (has "num.32.18" "We will not turn back at all")
 (lacks "gen.9.11" "any flesh")                             ; a subject keeps "every"
 ;; 5. Infinitives with an accusative subject.

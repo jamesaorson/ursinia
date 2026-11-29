@@ -2,6 +2,8 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
+(lemma "Ζαβούθ" (sense name (person) (gloss "Zabud") (why "(LXX, supplied.) Son of Nathan, the king's companion (3 Kingdoms 4:5), the Hebrew Zabud with θ for d; traditional English Zabud. Indeclinable.")))
+
 (lemma "Ζαβουλών" (sense name (gloss "Zebulun") (why "Jacob's sixth son by Leah (Genesis 30:20); Matthew 4:13, 15 and Revelation 7:8 Ζαβουλών. Traditional English Zebulun.")))
 
 (lemma "Ζαβουλωνίτης" (sense name (person) (gloss "Zebulunite" "Zebulunites") (why "(LXX, supplied.) A man of Zebulun (Ζαβουλών), the declined gentilic: Αἰλὼμ ὁ Ζαβουλωνείτης (Judges 12:11-12, Swete's spelling with ει). Traditional English Zebulunite.")))
@@ -22,9 +24,13 @@
 
 (lemma "Ζάρε" (sense name (gloss "Zerah") (why "(LXX, supplied.) A son of Reuel, Esau's grandson, and a chief (Genesis 36:13, 17), Greek Ζάρε; traditional English Zerah. Shares \"Zerah\" with Ζάρα, the same Hebrew name.")))
 
+(lemma "Ζαρείτης" (sense name (person) (gloss "Zarhite") (why "(LXX, supplied.) The gentilic of Zerah, τὸν Ζαρείτην of Ethan (3 Kingdoms 4:31), where the Hebrew has Ezrahite. The Greek names the clan of Zerah, so it shares the English Zarhite with Ζαραεί (Numbers 26:13, 20). Declined, Swete's -ει-. For the owner: Ezrahite could be argued.")))
+
 (lemma "Ζάρετ" (sense name (gloss "Zered") (why "(LXX, supplied.) The torrent valley Israel crossed at the end of the forty years (Deuteronomy 2:13-14 τὴν φάραγγα Ζάρετ); the Greek spelling differs a little, traditional English Zered. Not Ζάρε (Zerah). Indeclinable.")))
 
 (lemma "Ζαφωεί" (sense name (gloss "Zaphoi") (why "(LXX, supplied.) The last chief of Edom in the list (Genesis 36:43), where the Hebrew has Iram. The Greek gives a different name, so the English transcribes the Greek (rule 8).")))
+
+(lemma "Ζαχαρίας" (sense name (person) (gloss "Zechariah") (why "(LXX form supplied.) Zechariah son of Jeroboam, king of Israel (4 Kingdoms 14:29; 15:8-11), and the father of Hezekiah's mother (18:2 θυγάτηρ Ζαχαρίου). The New Testament's Ζαχαρίας (Luke 1:5) is the same name. Traditional English Zechariah.")))
 
 (lemma "ζάω"
   (sense live (actor person)
@@ -37,6 +43,8 @@
 (lemma "Ζεβούλ" (sense name (person) (gloss "Zebul") (why "(LXX, supplied.) Abimelech's overseer in Shechem (Judges 9:28 καὶ Ζεβούλ, ἐπίσκοπος αὐτοῦ; 9:30-41). Greek Ζεβούλ, indeclinable; traditional English Zebul.")))
 
 (lemma "Ζεβράν" (sense name (gloss "Zimran") (why "(LXX, supplied.) A son of Abraham and Keturah (Genesis 25:2); Greek Ζεβράν for the Hebrew Zimran, traditional English Zimran.")))
+
+(lemma "Ζεγούβ" (sense name (person) (gloss "Segub") (why "(LXX, supplied.) Hiel's youngest son, on whom he set up the gates of Jericho (3 Kingdoms 16:34 τῷ Ζεγοὺβ τῷ νεωτέρῳ αὐτοῦ). Greek Ζεγούβ, indeclinable; traditional English Segub.")))
 
 (lemma "Ζείφ" (sense name (gloss "Ziph") (why "(LXX, supplied.) The wilderness and hill country where David hid from Saul, ἐν τῷ ὄρει Ζείφ (1 Kingdoms 23:14), ἐν τῇ καινῇ Ζείφ (23:15), the same name as the Hebrew Ziph; traditional English Ziph. Indeclinable.")))
 
@@ -83,6 +91,8 @@
 (lemma "ζυγός"(sense yoke (gloss "yoke" "yokes") (why "A yoke (Genesis 27:40, Esau shall loosen Jacob's yoke from his neck; Matthew 11:29-30; Acts 15:10). (LXX form supplied.)"))
   (sense scale (gloss "scale" "scales") (why "The beam of a balance, a pair of scales (Leviticus 19:35-36 ἐν ζυγοῖς, ζυγὰ δίκαια, with the neuter plural ζυγά; Revelation 6:5 ζυγὸν ἐν τῇ χειρὶ αὐτοῦ). \"Scale\" because \"balance\" is σταθμός's.")))
 
+(lemma "ζυγόω" (sense couple (gloss "couple" "coupled" "couples" "coupling") (why "(LXX, supplied.) To join as with a yoke (ζυγός), couple, bind together with crossbeams: the porch of the columns ἐν πλάτει ἐζυγωμένα (3 Kingdoms 7:6). \"Couple\" because \"yoke\" is ζυγός's and ζεύγνυμι's.")))
+
 (lemma "ζύμη" (sense leaven (gloss "leaven") (why "Leaven, sourdough (Exodus 12:15, 19; 13:3, 7; Matthew 13:33; 16:6; 1 Corinthians 5:6). ἄζυμος, unleavened, is its negative.")))
 
 (lemma "ζυμίτης" (sense leaven-made (gloss "leaven-made") (why "(LXX, supplied.) Made with ζύμη \"leaven\", of bread: ἐπ’ ἄρτοις ζυμίταις, the leavened loaves with the sacrifice of laudation (Leviticus 7:13). \"Leaven-made\" because \"leavened\" is ζυμωτός's and \"ferment\" ζυμόω's.")))
@@ -94,6 +104,8 @@
 (lemma "ζωγρεία" (sense live-capture (gloss "live capture" "live captures") (why "(LXX, supplied.) A taking alive (ζωός + ἀγρέω), and so one taken alive, a survivor kept as prisoner: Deuteronomy 2:34 οὐ κατελίπομεν ζωγρείαν, after the ban on Sihon's cities. The verb ζωγρέω \"catch alive\" is Luke 5:10. \"Live capture\" keeps the word's own image.")))
 
 (lemma "ζωγρέω" (sense catch-alive (verb "catch alive" "caught alive" "caught alive") (gloss "catch alive" "caught alive" "catches alive" "catching alive") (why "To take alive, spare as a captive (ζωγρεία \"live capture\"): οὐ ζωγρήσετε πᾶν ἐνπνέον (Deuteronomy 20:16); Luke 5:10 ἀνθρώπους ἔσῃ ζωγρῶν; 2 Timothy 2:26.")))
+
+(lemma "Ζωελεθεί" (sense name (gloss "Zoheleth") (why "(LXX, supplied.) In Αἰθὴ τοῦ Ζωελεθεί (3 Kingdoms 1:9), the Hebrew Zoheleth with the ending heard as -ει; traditional English Zoheleth. Indeclinable.")))
 
 (lemma "ζωή"
   (sense life
@@ -115,3 +127,5 @@
   (sense animal
     (gloss "animal" "animals")
     (why "A living being, an animal (Genesis 1:21; Hebrews 13:11; 2 Peter 2:12). \"Animal\" keeps it apart from ψυχή (\"soul\") and ζάω (\"living\"). In Revelation 4-6 tradition says \"living creatures\"; the owner may want a separate sense there.")))
+
+(lemma "ζωπυρέω" (sense quicken (gloss "quicken" "quickened" "quickens" "quickening") (why "(LXX, supplied.) To kindle into life, bring back to life (ζωός \"alive\" + πῦρ \"fire\"): the woman ἧς ἐζωπύρησεν τὸν υἱόν (4 Kingdoms 8:1, 5), whose son Elisha raised. \"Quicken\" keeps it apart from ἀναζωπυρέω \"rekindle\", ἀναψύχω \"revive\" and ζωοποιέω \"make alive\".")))

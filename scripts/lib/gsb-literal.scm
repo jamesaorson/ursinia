@@ -2297,7 +2297,8 @@ at TO (TO > FROM)."
            ;; "not", then the adverb: "Did your fathers not make so?"
            ((and (u x 'ou-q) (index-where span (lambda (w) (u w 'yn-question))))
             => (lambda (k)
-                 (if (<= k (+ i 2))
+                 ;; k before i: an earlier question in the span (3 Kgdms 22:18)
+                 (if (< i k (+ i 3))
                      (let ((marker `((supplied-piece . #t) (yn-q . #t) (text . "") (refs . ()) (helper . "") (post . "")
                                      (cap . #f) (idx . ,(u x 'idx)) (cl . ,(u x 'cl)) (in-question . #t)))
                            (verb (u+ (merge-refs x (list-ref span k)) 'neg #t))

@@ -28,6 +28,8 @@
 
 (lemma "Ἠλά" (sense name (gloss "Elah") (why "(LXX, supplied.) The valley where David struck Goliath, ἐν τῇ κοιλάδι Ἠλά (1 Kingdoms 21:9). Indeclinable; traditional English Elah. The same English as Ἠλᾶς, a chief of Esau, as the Hebrew names are alike.")))
 
+(lemma "Ἠλαάν" (sense name (person) (gloss "Elah") (why "(LXX, supplied.) Elah son of Baasha, king of Israel (3 Kingdoms 16:6 βασιλεύει Ἠλαὰν υἱὸς αὐτοῦ ἀντ’ αὐτοῦ). Greek Ἠλαάν, indeclinable, the Hebrew Elah with an added ending; traditional English Elah, the same English as Ἠλά (the valley) and Ἠλᾶς.")))
+
 (lemma "Ἠλάδ" (sense name (gloss "Elad") (why "(LXX, supplied.) A royal town in the list of kings Joshua struck, βασιλέα Ἠλάδ (Joshua 12:16), where the Hebrew names Makkedah and Bethel. Greek Ἠλάδ, indeclinable, is neither name, so the Greek is transliterated, Elad. For the owner.")))
 
 (lemma "Ἠλᾶς"(sense name (gloss "Elah") (why "(LXX, supplied.) A chief of Esau (Genesis 36:41), Greek Ἠλᾶς; traditional English Elah.")))
@@ -37,6 +39,8 @@
 (lemma "Ἠλείου" (sense name (gloss "Elihu") (why "(LXX, supplied.) Elkanah's great-grandfather, υἱοῦ Ἠλείου (1 Kingdoms 1:1), where the Hebrew has Elihu: the same name, so traditional English Elihu. Unsure whether Swete's form is an indeclinable name or the genitive of a declined Ἠλείας; it stands here as printed. Not Ἠλίας, Elijah.")))
 
 (lemma "ἡλιάζω" (sense sun (verb "sun" "sunned" "sunned") (gloss "sun" "sunned" "suns" "sunning") (why "(LXX, supplied.) To set in the sun, expose to the sun, the simple verb of ἐξηλιάζω \"expose\": τῶν ἡλιασθέντων (2 Kingdoms 21:14), the bones of the men exposed at Gibeon. \"Sun\" is the verb of ἥλιος \"sun\", shared deliberately: the Greek verb is made from the noun.")))
+
+(lemma "Ἠλίας" (sense name (person) (gloss "Elijah") (why "Elijah the Tishbite (3 Kingdoms 17-19, 21; 4 Kingdoms 1-2), Swete's indeclinable Ἠλειού; the New Testament's Ἠλίας (Matthew 11:14; 17:3; Luke 4:25-26; James 5:17). Traditional English Elijah in both testaments (rule 8), not the KJV's New Testament Elias. (LXX form supplied.)")))
 
 (lemma "ἥλιος"(sense sun (gloss "sun" "suns") (why "The sun (Genesis 15:12, 17; Matthew 5:45). Genesis 1:16 calls it the \"great luminary\" (φωστήρ) without naming it.")))
 
@@ -66,12 +70,15 @@
 
 (lemma "ἡνίκα" (sense when (gloss "when") (why "At the time when, when (Genesis 6:1; 2 Corinthians 3:15-16, quoting Exodus 34:34). It shares \"when\" with ὅτε: both are plain temporal \"when\", and the fuller \"at the time when\" would put an unbracketed \"the\" in the text; the alignment shows which Greek word stands behind it.")))
 
+(lemma "ἡνίοχος" (sense charioteer (person) (gloss "charioteer" "charioteers") (why "(LXX, supplied.) One who holds the reins, a charioteer, driver: εἶπεν τῷ ἡνιόχῳ αὐτοῦ Ἐπίστρεψον τὰς χεῖράς σου (3 Kingdoms 22:34).")))
 (lemma "ἧπαρ" (sense liver (gloss "liver" "livers") (why "(LXX, supplied.) The liver, seat of the passions (Genesis 49:6 μὴ ἐρίσαι τὰ ἥπατά μου, \"may my livers not strive\").")))
 
 (lemma "Ἤρ" (sense name (gloss "Er") (why "(LXX, supplied.) Judah's firstborn by Shua's daughter, put to death by God (Genesis 38:3-7; 46:12); Luke 3:28 has another Ἤρ. Traditional English Er, indeclinable in Greek."))
   (sense ar (gloss "Ar") (why "(LXX, supplied.) The town of Moab on the Arnon, κατοικίσαι Ἤρ (Numbers 21:15). The Greek spells it like Judah's son, a little differently from the Hebrew name; traditional English of Numbers, Ar. Chosen by override.")))
 
 (lemma "Ἡρώων" (sense name (gloss "Heroes") (why "(LXX, supplied.) The first part of the city name Ἡρώων πόλις, \"city of heroes\" (Heroonpolis), where the Septuagint has Joseph meet Jacob (Genesis 46:28-29; the Hebrew has Goshen). Swete capitalizes it as a name; the genitive plural of ἥρως, kept undeclined in English: \"Heroes city\".")))
+
+(lemma "Ἠσαΐας" (sense name (person) (gloss "Isaiah") (why "The prophet Isaiah son of Amoz (4 Kingdoms 19:2-20:19; Matthew 3:3, Ἠσαΐας). Swete prints Ἠσαίας. Declined. Traditional English Isaiah.")))
 
 (lemma "Ἠσαῦ" (sense name (gloss "Esau") (why "Isaac's elder son, Jacob's twin (Genesis 25:25-36:43; Romans 9:13; Hebrews 11:20; 12:16). Greek Ἠσαῦ (Swete prints the grave Ἠσαὺ before another word), traditional English Esau, the same in both testaments.")))
 
@@ -82,6 +89,8 @@
 (lemma "ἡσυχία" (sense quiet (gloss "quiet") (why "Quiet, rest, stillness, the noun of ἡσυχάζω (Joshua 5:8 περιτμηθέντες δὲ ἡσυχίαν εἶχον, the circumcised keeping still while they healed; Acts 22:2; 2 Thessalonians 3:12; 1 Timothy 2:11). \"Quiet\" keeps it apart from the verb's \"be still\" and from ἀνάπαυσις \"rest\".")))
 
 (lemma "Ἠτάμ" (sense name (gloss "Etam") (why "(LXX, supplied.) The rock where Samson stayed, ἐν τρυμαλιᾷ τῆς πέτρας Ἠτάμ (Judges 15:8, 11). Indeclinable; traditional English Etam, the same English as Αἰτάν, the town of Joshua 15:59a, as the Hebrew names are one.")))
+
+(lemma "ἡττάω" (sense defeat (gloss "defeat" "defeated" "defeats" "defeating") (why "(LXX, supplied.) To make less, worst (ἥττων \"less, weaker\"); passive, to be worsted, defeated: καὶ ἡττήθη ὁ λαὸς ὁ ὢν ὀπίσω Θαμνεί (3 Kingdoms 16:22); 2 Peter 2:19-20, where ἥττηται is to be overcome. \"Defeat\" because κατακρατέω has \"overcome\".")))
 
 (lemma "ἠχέω"(sense resound (intransitive) (gloss "resound" "resounded" "resounds" "resounding") (why "To sound, ring out, resound (Exodus 19:16, φωνὴ τῆς σάλπιγγος ἤχει μέγα, \"[the] voice of the trumpet was resounding great\"; 1 Corinthians 13:1, χαλκὸς ἠχῶν). (LXX form supplied.)")))
 

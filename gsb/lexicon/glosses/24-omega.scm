@@ -18,6 +18,8 @@
 
 (lemma "ὠδίν" (sense pang (gloss "pang" "pangs") (why "A birth pang, and so any sharp anguish (Exodus 15:14, pangs took the inhabitants of Philistia; Matthew 24:8; 1 Thessalonians 5:3).")))
 
+(lemma "ᾠδός" (sense singer (person) (gloss "singer" "singers") (why "(LXX, supplied.) A singer (ᾠδή \"song\"): νάβλας καὶ κινύρας τοῖς ᾠδοῖς (3 Kingdoms 10:12).")))
+
 (lemma "ὠθέω" (sense thrust (verb "thrust" "thrust" "thrust") (gloss "thrust" "thrusts" "thrusting") (why "(LXX, supplied.) To push, shove, thrust (Numbers 35:20, 22 ἐὰν δὲ δι’ ἔχθραν ὤσῃ αὐτόν, the manslayer who thrusts a man down). The simple verb of ἐξωθέω \"thrust out\", whose English it shares as the Greek shares the root; διαβιάζομαι has \"push through\".")))
 
 (lemma "Ὡμαθά" (sense name (gloss "Hammath") (why "(LXX, supplied.) A walled city of Naphtali (Joshua 19:35), the Hebrew Hammath; the same name, traditional English Hammath. Indeclinable.")))
@@ -26,6 +28,8 @@
   (sense onam (gloss "Onam") (why "(LXX, supplied.) A son of Shobal the Horite (Genesis 36:23), also printed Ὠμάν, for the Hebrew Onam: another man, traditional English Onam. Chosen by word override.")))
 
 (lemma "Ὠμάρ" (sense name (gloss "Omar") (why "(LXX, supplied.) The chief Omar, son of Eliphaz (Genesis 36:15), Greek Ὠμάρ; the same man as Ὠμάν of 36:11. Traditional English Omar.")))
+
+(lemma "ὠμία" (sense shoulder-side (gloss "shoulder-side" "shoulder-sides") (why "(LXX, supplied.) A shoulder (ὦμος) of a building or a stand, its side or flank and the supports there: ὑπὸ τὴν ὠμίαν τοῦ οἴκου τὴν δεξιάν (3 Kingdoms 6:8; 7:39); ὠμίαι under the lavers (7:30, 34) and at the columns (7:2). \"Shoulder-side\" because \"shoulder-piece\" is ἐπωμίς's and \"flank\" πλάγιος's.")))
 
 (lemma "ὦμος"(sense shoulder (owner body) (gloss "shoulder" "shoulders") (why "The shoulder (Genesis 21:14; Matthew 23:4; Luke 15:5).")))
 
@@ -66,6 +70,8 @@
     (gloss "as")
     (why "Comparison: \"as\" (Genesis 3:5, 22). ὅμοιος takes \"like\"."))
   (sense how (gloss "how") (why "Exclamation before an adjective: \"how\" (Numbers 24:5 ὡς καλοί σου οἱ οἶκοι, Ἰακώβ, \"How good [are] your houses, Jacob\"; Romans 10:15 ὡς ὡραῖοι οἱ πόδες, quoting Isaiah 52:7). No comparison is made, so \"as\" would not read. Shares \"how\" with the interrogative πῶς unavoidably. Chosen by word override.")))
+
+(lemma "Ὠσά" (sense name (person) (gloss "Osa") (why "(LXX, supplied.) The steward in whose house Elah was drunk (3 Kingdoms 16:9 ἐν τῷ οἴκῳ Ὠσὰ τοῦ οἰκονόμου), where the Hebrew has Arza. The Greek gives a different name, so it is transliterated. Indeclinable. For the owner.")))
 
 (lemma "ὡσαύτως" (sense likewise (gloss "likewise") (why "In the same way, likewise (ὡς + αὕτως): Exodus 7:11, 22; 8:7, 18, the enchanters did likewise; Matthew 20:5; Luke 22:20). Kept apart from ὁμοίως.")))
 
