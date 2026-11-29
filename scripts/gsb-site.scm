@@ -13,7 +13,8 @@
 ;;   wwwroot/bible/versions/gsb/study/concordance/index.html  every gloss with its reasoning
 ;;   wwwroot/bible/versions/gsb/data/index.html   the dataset page; beside it
 ;;     schema.sql, and the files the study pages' script loads on demand
-;;     (NN-<id>.tsv, strongs.tsv, glosses.json, translation/NN-<id>.json)
+;;     (NN-<id>.tsv, strongs.tsv, glosses.json, pronunciations.tsv,
+;;     translation/NN-<id>.json)
 ;;
 ;; A study page is plain text per verse; assets/bible/gsb/gsb.js adds
 ;; per-word markup on demand. Output is deterministic and unchanged files are
@@ -41,6 +42,8 @@
 (define %gz (string-append %out "/data/gsb.sqlite.gz"))   ; always published
 (define %plain (string-append %out "/data/gsb.sqlite"))   ; published while small enough (Makefile)
 (define %study "/bible/versions/gsb/study/")
+;; Lemma audio (make gsb/audio): static files served at /assets/bible/gsb/audio/lemma/.
+(define %audio "assets/bible/gsb/audio/lemma/")
 
 (define (usage port)
   (format port "Usage: ./scripts/gsb-site.sh [-h|--help]~%~%")
@@ -1144,6 +1147,11 @@ the concordance); [cont n...], present only when non-empty, lists the words of
     (emit (string-append data "strongs.tsv")
           (tsv '("strong" "lemma" "strongs_headword" "gloss" "definition" "definition_source")
                (q "SELECT strong, ifnull(lemma,''), ifnull(strongs_headword,''), ifnull(gloss,''), ifnull(definition,''), ifnull(definition_source,'') FROM lexicon ORDER BY rowid")))
+    ;; The popup's play button: lemmas whose audio file exists (make gsb/audio).
+    (emit (string-append data "pronunciations.tsv")
+          (tsv '("lemma" "ipa" "audio")
+               (filter (lambda (r) (file-exists? (string-append %audio (third r))))
+                       (q "SELECT lemma, ipa, audio FROM pronunciations ORDER BY lemma"))))
     (emit (string-append data "glosses.json") (glosses-json glosses))))
 
 (main (command-line))

@@ -14,6 +14,7 @@
   #:use-module (scripts lib gsb)
   #:use-module (scripts lib gsb-translation)
   #:use-module (scripts lib gsb-literal)
+  #:use-module (scripts lib gsb-koine)
   #:use-module (scripts lib swete)
   #:use-module (scripts lib bible)
   #:use-module (ice-9 format)
@@ -413,6 +414,12 @@ them (gsb/schema.sql), and the transcription_bases rows: (rows bases)."
                                   '()))))
                     books))
          (verse-id 0)
+         (ot-lemmas (make-hash-table))
+         (note-lemmas! (lambda (testament rows)
+                         ;; the Septuagint's lemmas, for the pronunciations table
+                         (when (equal? testament "OT")
+                           (for-each (lambda (r) (let ((l (seventh r))) (when (and l (not (string-null? l))) (hash-set! ot-lemmas l #t)))) rows))
+                         rows))
          (all-notes '()))
     (display (slurp "gsb/schema.sql") port)
     (display "BEGIN;\n" port)
@@ -480,7 +487,8 @@ them (gsb/schema.sql), and the transcription_bases rows: (rows bases)."
                      verses)))
            (insert port "verses" '("id" "ref" "book" "chapter" "verse" "swete_ref" "leaf_first" "line_first" "leaf_last" "line_last" "printed" "greek") rows))
          (insert port "words" '("ref" "n" "book" "pre" "word" "post" "lemma" "strong" "morph" "flags")
-                 (append-map (lambda (v)
+                 (note-lemmas! (book-field book 'testament)
+                  (append-map (lambda (v)
                                ;; LXX: lemma and tag of the reading the literal layer
                                ;; chooses, where it has a tag.
                                (let ((readings (if (equal? (book-field book 'testament) "OT")
@@ -493,7 +501,7 @@ them (gsb/schema.sql), and the transcription_bases rows: (rows bases)."
                                                 (if tagged (second r) (word-morph* w))
                                                 (and (pair? (word-flags* w)) (json (list->vector (word-flags* w)))))))
                                       (cdr v) readings)))
-                             verses))
+                             verses)))
          (for-each
           (lambda (t)
             (unless (hash-ref greek (assq-ref t 'ref))
@@ -618,6 +626,12 @@ them (gsb/schema.sql), and the transcription_bases rows: (rows bases)."
                      (list i (json (list->vector (f 'lemmas))) (json (list->vector (map symbol->string (f 'senses))))
                            (car (f 'english)) (and (f 'tag) (car (f 'tag))) (car (f 'why)))))
                  (literal-phrase-forms) (iota (length (literal-phrase-forms)) 1)))
+    ;; pronunciations of the Septuagint's lemmas (scripts/lib/gsb-koine.scm)
+    (insert port "pronunciations" '("lemma" "said" "ipa" "espeak" "audio")
+            (filter-map (lambda (l)
+                          (and (koine-lemma l)
+                               (list l (koine-lemma l) (koine-ipa l) (koine-espeak l) (koine-audio-name l))))
+                        (sort (hash-map->list (lambda (k _) k) ot-lemmas) string<?)))
     ;; ponytail: write-sql is one long function; split it into a list of steps
     ;; once it gains more inputs.
 
