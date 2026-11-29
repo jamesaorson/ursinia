@@ -4,6 +4,10 @@
 
 (lemma "Φαγαιήλ" (sense name (gloss "Pagiel") (why "(LXX, supplied.) Ocran's son, leader of Asher (Numbers 1:13; 2:27); Swete's Φαγαιήλ for the Hebrew Pagiel; traditional English Pagiel.")))
 
+(lemma "Φαγγαί" (sense name (gloss "Phangai") (why "(LXX, supplied.) On Zebulun's border, προσαναβήσεται ἐπὶ Φαγγαί (Joshua 19:12), where the Hebrew has Japhia. The Greek is not clearly the same name, so it is transliterated, Phangai. Indeclinable. For the owner.")))
+
+(lemma "Φαγώρ" (sense name (gloss "Phagor") (why "(LXX, supplied.) A town of the group the Greek alone gives (Joshua 15:59a); no Hebrew counterpart, so the Greek is transliterated, Phagor. For the owner.")))
+
 (lemma "Φαδαήλ" (sense name (gloss "Pedahel") (why "(LXX, supplied.) Son of Beniamiud, leader of Naphtali for the dividing of the land (Numbers 34:28). Greek Φαδαήλ, indeclinable; traditional English Pedahel.")))
 
 (lemma "Φαδασούρ" (sense name (gloss "Pedahzur") (why "(LXX, supplied.) Father of Gamaliel, leader of Manasseh (Numbers 1:10; Swete spells Φαδασσούρ at 2:20); the Hebrew Pedahzur; traditional English Pedahzur.")))
@@ -21,7 +25,10 @@
 
 (lemma "φαιός" (sense gray (gloss "gray") (why "(LXX, supplied.) Dusky, gray (Genesis 30:32-35, every φαιὸν among the lambs, Jacob's wage). Kept apart from σποδοειδής \"ash-colored\".")))
 
-(lemma "φακός" (sense lentil (gloss "lentil" "lentils") (why "(LXX, supplied.) The lentil (Genesis 25:34 ἕψεμα φακοῦ, \"stew of lentil\"; 2 Kingdoms 17:28).")))
+(lemma "φακός" (sense lentil (gloss "lentil" "lentils") (why "(LXX, supplied.) The lentil (Genesis 25:34 ἕψεμα φακοῦ, \"stew of lentil\"; 2 Kingdoms 17:28)."))
+  (sense flask (gloss "flask" "flasks") (why "(LXX, supplied.) A flask, a lentil-shaped vessel for oil: ἔλαβεν Σαμουὴλ τὸν φακὸν τοῦ ἐλαίου (1 Kingdoms 10:1). Chosen by override where the vessel is meant; kept apart from ἀγγεῖον \"container\".")))
+
+(lemma "Φακουά" (sense name (gloss "Aphekah") (why "(LXX, supplied.) A town of the hill country (Joshua 15:53), the Hebrew Aphekah. Greek Φακουά, indeclinable, the spelling differs a little; traditional English Aphekah.")))
 
 (lemma "Φαλδάς" (sense name (gloss "Pildash") (why "(LXX, supplied.) Nahor's son (Genesis 22:22); the Greek form of the Hebrew Pildash. Traditional English Pildash.")))
 
@@ -43,7 +50,16 @@
 
 (lemma "φανερός" (sense apparent (gloss "apparent") (why "Visible, plain, known (Genesis 42:16 ἕως τοῦ φανερὰ γενέσθαι τὰ ῥήματα ὑμῶν; Mark 4:22; Romans 1:19). \"Apparent\" keeps it apart from διάδηλος \"evident\" and the verb ἐμφανίζω.")))
 
+(lemma "Φανουήλ" (sense name (gloss "Penuel") (why "(LXX, supplied.) The town east of the Jordan whose tower Gideon pulled down (Judges 8:8-9, 17 τὸν πύργον Φανουὴλ κατέστρεψεν), the place of Jacob's struggle. Greek Φανουήλ, indeclinable; traditional English Penuel. Luke 2:36 Φανουήλ, Anna's father, is a person of the same Greek name: his English (Phanuel) is a second sense when the New Testament is done.")))
+
 (lemma "φάραγξ" (sense ravine (gloss "ravine" "ravines") (why "A ravine, gorge, valley (Genesis 14:3, the salty ravine; Luke 3:5 quoting Isaiah 40:4). Kept apart from κοιλάς \"valley\".")))
+
+(lemma "Φαρά" (sense name (person) (gloss "Purah") (why "(LXX, supplied.) Gideon's servant, who went down with him to the camp (Judges 7:10-11 καὶ Φαρὰ τὸ παιδάριόν σου). Greek Φαρά, indeclinable, taken as the same name in another spelling; traditional English Purah. For the owner: the vowels differ (Phara); if read as another name, the English would be Phara."))
+  (sense town (gloss "Parah") (why "(LXX, supplied.) A town of Benjamin, καὶ Αἰεὶν καὶ Φαρά (Joshua 18:23), the Hebrew Parah; traditional English Parah. Chosen by override.")))
+
+(lemma "Φαραθώμ" (sense name (gloss "Pirathon") (why "(LXX, supplied.) Abdon's burial town in Ephraim, ἐτάφη ἐν Φαραθώμ (Judges 12:15). The Greek ends in -μ where the gentilic Φαραθωνείτης keeps the -ν; the spelling differs a little, so traditional English Pirathon. Indeclinable.")))
+
+(lemma "Φαραθωνίτης" (sense name (person) (gloss "Pirathonite" "Pirathonites") (why "(LXX, supplied.) A man of Pirathon (Φαραθώμ), the declined gentilic: Ἀβδὼν ... ὁ Φαραθωνείτης (Judges 12:13, 15, Swete's spelling with ει). Traditional English Pirathonite.")))
 
 (lemma "Φαράν" (sense name (gloss "Paran") (why "(LXX, supplied.) The wilderness of Paran (Genesis 21:21); traditional English Paran. Indeclinable.")))
 
@@ -75,26 +91,49 @@
     (gloss "illumination")
     (why "(LXX, supplied.) A giving of light, illumination (Genesis 1:14-15). Not in the New Testament.")))
 
+(lemma "φέγγος" (sense brightness (gloss "brightness" "brightnesses") (why "Light, brightness, gleam: ἀπὸ τοῦ φέγγους ἐναντίον αὐτοῦ (2 Kingdoms 22:13); Matthew 24:29, Mark 13:24 ἡ σελήνη οὐ δώσει τὸ φέγγος αὐτῆς. \"Brightness\" keeps it apart from φῶς \"light\". (LXX form supplied.)")))
+
 (lemma "φείδομαι" (sense spare (genitive "") (gloss "spare" "spared" "spares" "sparing") (why "To spare, hold back (genitive): Genesis 22:12, 16 οὐκ ἐφείσω τοῦ υἱοῦ σου, echoed in Romans 8:32 τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο; 2 Peter 2:4-5.")))
 
+(lemma "Φεγγείθ" (sense name (person) (gloss "Haggith") (why "(LXX, supplied.) A wife of David, mother of his fourth son (2 Kingdoms 3:4 υἱὸς Φεγγείθ). Greek Φεγγείθ, indeclinable. For the owner: the Hebrew is Haggith; read as the same name with φ for the opening breath, so traditional English Haggith.")))
+
+(lemma "Φειδών" (sense name (person) (gloss "Phidon") (why "(LXX, supplied.) King of Jarmuth, called by Adonizedek (Joshua 10:3 πρὸς Φειδὼν βασιλέα Ἰερειμούθ), where the Hebrew names him Piram. Indeclinable here; the Greek gives a different name (a Greek name, Pheidon), so the English follows the Greek, Phidon. For the owner.")))
+
 (lemma "Φεινώ" (sense name (gloss "Punon") (why "(LXX, supplied.) A camp of the wandering (Numbers 33:42-43). Greek Φεινώ, the Hebrew Punon as the Greek heard it; traditional English Punon. Indeclinable.")))
+
+(lemma "Φειρά" (sense name (gloss "Phira") (why "(LXX, supplied.) A town of Benjamin (Joshua 18:27), in a list where the Hebrew has Rekem, Irpeel and Taralah; indeclinable, so the Greek is transliterated, Phira. For the owner.")))
 
 (lemma "Φεισών"
   (sense name
     (gloss "Pishon")
     (why "(LXX, supplied.) The first river of Genesis 2:11, given its traditional English name; the Greek spells it Φεισών (Pheison).")))
 
-(lemma "Φερεζαῖος" (sense name (person) (gloss "Perizzite" "Perizzites") (why "(LXX, supplied.) The Perizzites, a people of Canaan (Genesis 13:7; 15:20), by the traditional English name.")))
+(lemma "Φελεττεί" (sense name (gloss "Pelethite") (why "(LXX, supplied.) The Pelethites of David's guard, beside the Cherethites (2 Kingdoms 8:18 καὶ ὁ Χελεθθεὶ καὶ ὁ Φελεττεί), with the singular article as a collective. Indeclinable; traditional English Pelethite.")))
+
+(lemma "Φελλανεί" (sense name (gloss "Phellani") (why "(LXX, supplied.) ἐν τῷ τόπῳ τῷ λεγομένῳ Θεοῦ πίστις, Φελλανεὶ Μαεμωνεί (1 Kingdoms 21:2). The Hebrew has a phrase for an unnamed place (\"such and such\"); the Greek transliterates it as if a name, so the English transliterates: Phellani (ει as i), with Μαεμωνεί \"Maemoni\". For the owner. Indeclinable.")))
+
+(lemma "Φεναεδδώρ" (sense name (gloss "Naphoth-dor") (why "(LXX, supplied.) εἰς Φεναεδδώρ (Joshua 11:2), the heights of Dor on the coast, the Hebrew Naphoth-dor written as one word; indeclinable; traditional English Naphoth-dor (also Φεννεδδώρ, Joshua 12:23, Naphath-dor).")))
+
+(lemma "Φεννάνα"(sense name (gloss "Peninnah") (why "(LXX, supplied.) Elkanah's second wife, who had children (1 Kingdoms 1:2, 4), Greek Φεννάνα, declined (τῇ Φεννάνᾳ): the same name as the Hebrew Peninnah, so traditional English Peninnah.")))
+
+(lemma "Φεννεδδώρ" (sense name (gloss "Naphath-dor") (why "(LXX, supplied.) βασιλέα Ἐλδὼμ τοῦ Φεννεδδώρ (Joshua 12:23), the Hebrew Naphath-dor written as one word; indeclinable; traditional English Naphath-dor (Φεναεδδώρ, Joshua 11:2, Naphoth-dor).")))
+
+(lemma "Φερεζαῖος"(sense name (person) (gloss "Perizzite" "Perizzites") (why "(LXX, supplied.) The Perizzites, a people of Canaan (Genesis 13:7; 15:20), by the traditional English name.")))
 
 (lemma "φερνή" (sense dowry (gloss "dowry") (why "(LXX, supplied.) The bride-price, dowry (Genesis 34:12, πληθύνατε τὴν φερνήν, multiply the dowry).")))
 
 (lemma "φερνίζω" (sense endow (gloss "endow" "endowed" "endows" "endowing") (why "(LXX, supplied.) To give a bride-price for, endow (Exodus 22:16 φερνῇ φερνιεῖ αὐτὴν αὐτῷ γυναῖκα, \"with dowry he/she/it will endow her\"). The verb of φερνή \"dowry\".")))
 
-(lemma "φέρω" (sense carry (actor person) (gloss "carry" "carried" "carries" "carrying") (why "To carry, bear. \"Carry\" because \"bring\" is ἄγω's and \"bear\" τίκτω's; Genesis 4:3-4, Cain and Abel carried [offerings].")))
+(lemma "φέρω" (sense carry (actor person) (gloss "carry" "carried" "carries" "carrying") (why "To carry, bear. \"Carry\" because \"bring\" is ἄγω's and \"bear\" τίκτω's; Genesis 4:3-4, Cain and Abel carried [offerings]."))
+  (sense lead (intransitive) (gloss "lead" "led" "leads" "leading") (why "(LXX.) Of a road, gate or ridge, to lead somewhere: ἀπὸ τῆς λοφιᾶς τῆς φερούσης ἐπὶ λίβα (Joshua 15:2), \"the ridge leading toward [the] southwest\"; Acts 12:10 τὴν πύλην ... τὴν φέρουσαν εἰς τὴν πόλιν. The noun \"lead\" (the metal) is μόλιβος.")))
 
 (lemma "φεύγω" (sense flee (intransitive) (verb "flee" "fled" "fled") (gloss "flee" "fled" "flees" "fleeing") (why "To flee, run away (Genesis 14:10, the king of Sodom fled; Matthew 2:13).")))
 
 (lemma "φημί" (sense affirm (gloss "affirm" "affirmed" "affirms" "affirming") (why "To declare, say (Genesis 24:47, ἡ δὲ ἔφη; Matthew 4:7; Acts 26:24). \"Affirm\" keeps it apart from λέγω \"say\", λαλέω \"speak\" and ἀναγγέλλω \"declare\"; the readable layer may say \"said\".")))
+
+(lemma "Φθαιήλ" (sense name (gloss "Iphtah-el") (why "(LXX, supplied.) On Asher's border, ἐκ Γαὶ καὶ Φθαιήλ (Joshua 19:27), where the Hebrew has \"the valley of Iphtah-el\": the Greek makes the valley (Γαί) a name and keeps Iphtah-el without its first vowel; the same name, traditional English Iphtah-el. Indeclinable.")))
+
+(lemma "φθάνω" (sense come-first (intransitive) (verb "come first" "came first" "come first") (gloss "come first" "came first" "comes first" "coming first") (why "To come before another, be first, and so arrive (Matthew 12:28; 1 Thessalonians 4:15 οὐ μὴ φθάσωμεν; Philippians 3:16): ἡνίκα δὲ ἔφθασεν ἐκ τῆς τρίβου (2 Kingdoms 20:13). \"Come first\" keeps the verb's own sense and keeps it apart from ἀφικνέομαι \"reach\", καταντάω and ἐξικνέομαι \"attain\".")))
 
 (lemma "φθαρτός" (sense corruptible (gloss "corruptible") (why "Liable to decay, corruptible, the adjective of φθείρω \"corrupt\" (1 Corinthians 15:53-54; 1 Peter 1:18, 23): ὅτι φθαρτά ἐστιν ἐν αὐτοῖς, of blemished offerings from an alien's hand (Leviticus 22:25). (LXX form supplied.)")))
 
@@ -119,6 +158,8 @@
 (lemma "Φινεές"(sense name (gloss "Phinehas") (why "(LXX, supplied.) Eleazar's son by a daughter of Putiel (Exodus 6:25), Greek Φινεές; traditional English Phinehas.")))
 
 (lemma "Φινές" (sense name (gloss "Pinon") (why "(LXX, supplied.) A chief of Esau (Genesis 36:41); Swete's Φινές for the Hebrew Pinon, a variant of the same name, so the traditional English Pinon (rule 8). It is not the Φινεές (Phinehas) of Exodus 6:25.")))
+
+(lemma "φιλιάζω" (sense befriend (gloss "befriend" "befriended" "befriends" "befriending") (why "(LXX, supplied.) To be a friend, make a friend of (from φίλος \"friend\"): Samson's wife was given ἑνὶ τῶν φίλων αὐτοῦ ὧν ἐφιλίασεν (Judges 14:20), to one of his friends whom he befriended (the relative attracted to the genitive of φίλων). \"Befriend\" keeps it apart from φιλέω.")))
 
 (lemma "φιμόω" (sense muzzle (gloss "muzzle" "muzzled" "muzzles" "muzzling") (why "To muzzle; passive, to be silenced: Οὐ φιμώσεις βοῦν ἀλοῶντα (Deuteronomy 25:4), quoted in 1 Corinthians 9:9 and 1 Timothy 5:18; Matthew 22:12, 34; Mark 1:25 φιμώθητι. One English verb for the literal and the figurative use, as the Greek has one.")))
 
@@ -169,6 +210,10 @@
 
 (lemma "φορολόγητος" (sense tributary (gloss "tributary") (why "(LXX, supplied.) Subject to tribute (φόρος \"tribute\" + λογέω): ἔσονταί σοι φορολόγητοι (Deuteronomy 20:11), a city that surrenders.")))
 
+(lemma "φόρος" (sense tribute (gloss "tribute" "tributes") (why "Tribute, a levy paid by a subject people: ἐποίησεν τὸν Χαναναῖον εἰς φόρον, \"made the Canaanite into tribute\", and ἐγένετο εἰς φόρον, \"came to be for tribute\" (Judges 1:28-35); Luke 20:22; Romans 13:6-7. Its adjective is φορολόγητος \"tributary\".")))
+
+(lemma "φορτίον" (sense load (gloss "load" "loads") (why "A thing carried, a load (φέρω \"carry\"; Matthew 11:30; 23:4; Galatians 6:5): Barzillai, ἵνα τί ἔσται ἔτι ὁ δοῦλός σου εἰς φορτίον ἐπὶ τὸν κύριόν μου (2 Kingdoms 19:35). \"Load\", the noun; γεμίζω uses the verb \"load\", and γόμος has \"burden\".")))
+
 (lemma "Φουτιήλ" (sense name (gloss "Putiel") (why "(LXX, supplied.) Father-in-law of Eleazar (Exodus 6:25), Greek Φουτιήλ; traditional English Putiel.")))
 
 (lemma "φραγμός" (sense fence (gloss "fence" "fences") (why "A fence, hedge, partition (Genesis 38:29, Τί διεκόπη διὰ σὲ φραγμός; at Perez's birth; Matthew 21:33; Ephesians 2:14).")))
@@ -184,10 +229,16 @@
 
 (lemma "φρονέω" (sense think (verb "think" "thought" "thought") (gloss "think" "thought" "thinks" "thinking") (why "To have understanding, think, be minded: οὐκ ἐφρόνησαν συνιέναι (Deuteronomy 32:29); Matthew 16:23; Romans 8:5; 12:3; Philippians 2:5. Beside φρόνιμος. (LXX form supplied.)")))
 
+(lemma "φρόνησις" (sense prudence (gloss "prudence") (why "Practical wisdom, prudence, presence of mind (φρονέω): οὐκ ἦν ἐν αὐτοῖς φρόνησις οὐδεμία (Joshua 5:1), the kings left without a plan; Luke 1:17; Ephesians 1:8. \"Prudence\" keeps it apart from σοφία \"wisdom\" and σύνεσις \"understanding\".")))
+
 (lemma "φρόνιμος"
   (sense prudent
     (gloss "prudent")
     (why "(Supplied in Genesis 3:1, a superlative.) Prudent, sensible, shrewd. Genesis 3:1 calls the serpent φρονιμώτατος, \"most prudent\", where translations from the Hebrew have \"crafty\"; Matthew 10:16 (\"be prudent as the serpents\") uses the same word. One gloss keeps the echo.")))
+
+(lemma "φρουρά" (sense garrison (gloss "garrison" "garrisons") (why "(LXX, supplied.) A guard, a garrison (φρουρέω \"guard\", 2 Corinthians 11:32): καὶ ἔθετο Δαυεὶδ φρουρὰν ἐν Συρίᾳ (2 Kingdoms 8:6, 14). \"Garrison\" keeps it apart from φύλαξ \"guard\" and φυλακή.")))
+
+(lemma "φροντίζω" (sense worry (gloss "worry" "worried" "worries" "worrying") (why "(LXX, supplied.) To think about, be anxious, take care (φροντίς \"thought\"): μὴ ... φροντίζει περὶ ἡμῶν, lest Saul's father worry about them (1 Kingdoms 9:5); Titus 3:8, \"take care to\". \"Worry\" keeps it apart from μεριμνάω and φρονέω.")))
 
 (lemma "φρύγω" (sense parch (gloss "parch" "parched" "parches" "parching") (why "(LXX, supplied.) To roast, parch grain at the fire (Leviticus 2:14 νέα πεφρυγμένα χίδρα, \"new parched grits\"). \"Parch\" keeps it apart from ὀπτάω \"bake\" and ὀπτός \"roasted\".")))
 
@@ -196,6 +247,8 @@
 (lemma "φυγάδιον" (sense haven (gloss "haven" "havens") (why "(LXX, supplied.) A place of flight, refuge (φυγάς \"fugitive\"): φυγάδιον ἔσται τοῖς υἱοῖς Ἰσραήλ (Numbers 35:14-15), of the six cities. \"Haven\" because φυγαδευτήριον, the chapter's usual word, has \"asylum\" and καταφυγή \"refuge\".")))
 
 (lemma "φυγάς" (sense fugitive (person) (gloss "fugitive" "fugitives") (why "(LXX, supplied.) One who flees, a fugitive (Exodus 23:27 δώσω πάντας τοὺς ὑπεναντίους σου φυγάδας, \"I will give all your adversaries [as] fugitives\"). The noun of φεύγω \"flee\".")))
+
+(lemma "φυγή" (sense flight (dative "in") (gloss "flight" "flights") (why "A fleeing, flight (φεύγω \"flee\"): ἐὰν φυγῇ φύγωμεν, \"if in flight we flee\" (2 Kingdoms 18:3), the dative strengthening its own verb; Matthew 24:20. (LXX form supplied.)")))
 
 (lemma "φύλαγμα" (sense observance (gloss "observance" "observances") (why "(LXX, supplied.) A thing to be guarded, kept (φυλάσσω \"guard\"): φυλάξεσθε τὰ φυλάγματα Κυρίου, \"you will guard the observances of [the] Lord\" (Leviticus 8:35). \"Observance\" keeps it apart from φυλακή \"custody\" and from ἐντολή, πρόσταγμα and δικαίωμα.")))
 
@@ -210,7 +263,11 @@
 (lemma "φυλάσσω"
   (sense guard
     (gloss "guard" "guards" "guarded" "guarding")
-    (why "To guard, keep watch over (Genesis 2:15; 3:24; Luke 2:8). \"Guard\" so that τηρέω can keep \"keep\" / \"watch\". Keeping commandments (Matthew 19:20) will be checked against it.")))
+    (why "To guard, keep watch over (Genesis 2:15; 3:24; Luke 2:8). \"Guard\" so that τηρέω can keep \"keep\" / \"watch\". Keeping commandments (Matthew 19:20) will be checked against it."))
+  (sense guard-against
+    (verb "guard against" "guarded against" "guarded against")
+    (gloss "guard against" "guarded against" "guards against" "guarding against")
+    (why "Middle with an object to be feared: to be on one's guard against (Luke 12:15; 2 Timothy 4:15; Acts 21:25): Ἀμεσσαεὶ οὐκ ἐφυλάξατο τὴν μάχαιραν (2 Kingdoms 20:10). \"Did not guard the sword\" would say he failed to protect it. Chosen by word override.")))
 
 (lemma "φυλή" (sense tribe (gloss "tribe" "tribes") (why "A tribe, clan (Genesis 12:3, \"all the tribes of the earth\"; Matthew 19:28; 24:30).")))
 
@@ -224,6 +281,8 @@
 (lemma "φύραμα" (sense lump (gloss "lump" "lumps") (why "What is kneaded or mixed (φυράω \"knead\"), a lump of dough or clay (Exodus 8:3, frogs ἐν τοῖς φυράμασίν σου, in the kneaded dough; Romans 9:21, the potter's lump; 1 Corinthians 5:6-7). \"Lump\", as φυράω's entry foresaw, because \"dough\" would not serve Romans 9:21. (LXX form supplied.)")))
 
 (lemma "φυράω" (sense knead (gloss "knead" "kneaded" "kneads" "kneading") (why "(LXX, supplied.) To mix, knead dough (Genesis 18:6 φύρασον τρία μέτρα σεμιδάλεως). The noun φύραμα \"lump\" (Romans 9:21; 1 Corinthians 5:6-7) is from the same root.")))
+
+(lemma "φύρω" (sense smear (gloss "smear" "smeared" "smears" "smearing") (why "(LXX, supplied.) To mix up, mix something wet with something, and so to soil, smear: Ἀμεσσαεὶ πεφυρμένος ἐν τῷ αἵματι (2 Kingdoms 20:12), Amasa lying in his blood. \"Smear\" keeps it apart from φυράω \"knead\" and μολύνω \"stain\".")))
 
 (lemma "φυτεύω"
   (sense plant

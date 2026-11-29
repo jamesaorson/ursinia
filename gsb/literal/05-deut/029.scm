@@ -416,7 +416,7 @@
     ("and" 10)
     ("pronounce" (11 pronounce "ἐπιφημίζω"))
     ("in" 12)
-    ("his/its" 15)
+    ("his" 15)
     ("heart" (13 absorbed) 14)
     ("saying," 16)
     ("Devout" 17)

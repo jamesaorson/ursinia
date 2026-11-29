@@ -447,7 +447,7 @@
     ("the [one]" (2 attributive))
     ("lying down" 3)
     ("with" 4)
-    ("his/its" 6)
+    ("his" 6)
     ("daughter-in-law." (5 daughter-in-law))
     ("And" 7)
     ("all" 9)

@@ -429,7 +429,7 @@
     ("acceptable" (1 acceptable "δεκτός"))
     ("to you" 2)
     ("unblemished" 3)
-    ("male" 4)
+    ("males" 4)
     ("out of" 5)
     ("the herds" 6 (7 herd "βουκόλιον"))
     ("and" 8)

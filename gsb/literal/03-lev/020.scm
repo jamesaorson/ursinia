@@ -267,7 +267,7 @@
     ("one" 3)
     ("lie down" 4)
     ("with" 5)
-    ("his/its" 7)
+    ("his" 7)
     ("daughter-in-law," (6 daughter-in-law))
     ("by death" 8)
     ("let them be put to death" (9 put-to-death "θανατόω"))

@@ -185,6 +185,19 @@
       (lambda () (check '((status draft) (literal ("This" 1) ("[one]") ("was" 2) ("in" 3) ("beginning On" 4) ("with" 5) ("God." (6 unrendered) 7)) (readable "x")) g))
     (lambda (e w) (unless (any (lambda (m) (string-contains m "says \"On\"")) e)
                     (fail "FAIL a name not at a segment's start not reported: ~s~%" e)))))
+;; 2b. A name given by a lemma's second sense (Θαμνά `timnah` "Timnah") is
+;; that lemma's name too, though another lemma's `name` sense spells it alike.
+;; A capitalized gloss of a lowercase lemma (ἐγώ "I") is no name.
+(let* ((g (parse-glosses '((lemma "Θαμνά" (sense name (gloss "Timna") (why "w"))
+                                  (sense timnah (gloss "Timnah") (why "w")))
+                           (lemma "Θαμνᾶθα" (sense name (gloss "Timnah") (why "w")))
+                           (lemma "ἐγώ" (sense i (gloss "I") (why "w")))
+                           (lemma "λαλέω" (sense speak (gloss "speak") (why "w"))))))
+       (vs '(("gen.38.12" (1 "" "Θαμνά" "" "Θαμνά" "" "N-PRI" ()) (2 "" "λαλήσω" "" "λαλέω" "" "V-FAI-1S" ()))))
+       (e (check-chapter "t.scm" "gen" 38
+                         '((verse 12 (status draft) (literal ("Timnah" (1 timnah)) ("I will speak" 2)) (readable "x")))
+                         vs g #:avoid avoid)))
+  (unless (null? e) (fail "FAIL a name from a name's second sense, or \"I\", rejected: ~s~%" e)))
 ;; 3. A plain readable layer: more names than the literal; a lost demonstrative.
 (expect "readable layer says \"God\" 2 times, the literal layer 1" '(status draft) good-literal
         '(readable "This one was in the beginning with God, God."))

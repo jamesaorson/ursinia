@@ -805,7 +805,7 @@ Testament total, the New Testament as one row, and the overall total."
   (string-append
    (page-head "Ursinia - GSB" #:back "/bible/versions/" #:back-name "versions")
    (heading "h1" "ursinia---gsb" "Ursinia - GSB") "\n"
-   "<p>The Greek Source Bible: the whole Bible translated from Greek, the Old Testament from the Septuagint and the New Testament from the Greek New Testament. A work in progress, dedicated to the public domain (CC0).</p>\n"
+   "<p>The Greek Source Bible (or, less formally, the New James Version): the whole Bible translated from Greek, the Old Testament from the Septuagint and the New Testament from the Greek New Testament. A work in progress, dedicated to the public domain (CC0).</p>\n"
    "<ul>"
    "<li><a href=\"/bible/versions/gsb/text/\">Full text</a>: the readable translation, so far as it is written</li>"
    "<li><a href=\"/bible/versions/gsb/study/\">Study edition</a>: Greek and English side by side, word by word, with every translation decision</li>"

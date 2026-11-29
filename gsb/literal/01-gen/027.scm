@@ -330,7 +330,7 @@
     ("of the kids" 4 5)
     ("he/she/it put around" 6)
     ("upon" 7)
-    ("his/its" 10)
+    ("his" 10)
     ("arms" (8 absorbed) (9 arm "βραχίων"))
     ("and" 11)
     ("upon" 12)

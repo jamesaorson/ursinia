@@ -2,20 +2,56 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
+(lemma "Γάαδ" (sense name (person) (gloss "Gaad") (why "(LXX, supplied.) Judges 9:28 καὶ εἶπεν Γάαδ υἱὸς Ἰώβηλ: Swete's name here for the man the rest of the chapter calls Γάλααδ (the Hebrew Gaal son of Ebed). Indeclinable. The Greek gives a name unlike either, so the English follows the Greek, transliterated: Gaad. For the owner: perhaps a slip in B for Γάαλ (Gaal).")))
+
+(lemma "Γαάλ" (sense name (person) (gloss "Gaal") (why "(LXX, supplied.) One of David's thirty, Γαὰλ υἱὸς Ναθὰν ἀπὸ δυνάμεως (2 Kingdoms 23:36), where the Hebrew has Igal; the Greek gives the name traditionally Gaal in English (Gaal son of Ebed, Judges 9), so the English follows the Greek (rule 8). Indeclinable. For the owner.")))
+
+(lemma "Γαβαά" (sense name (gloss "Gibeah") (why "(LXX, supplied.) Gibeah of Benjamin, Saul's town (1 Kingdoms 11:4 ἔρχονται οἱ ἄγγελοι εἰς Γαβαὰ πρὸς Σαούλ). Greek Γαβαά, indeclinable; traditional English Gibeah.")))
+
+(lemma "Γαβααθαμωρά" (sense name (gloss "Gibeath-hammoreh") (why "(LXX, supplied.) Where the camp of Midian lay, ἀπὸ βορρᾶ ἀπὸ Γαβααθαμωρὰ ἐν κοιλάδι (Judges 7:1), indeclinable: the Greek transliterates as one name what the Hebrew calls the hill (Γαβαά, Gibeah) of Moreh. Rendered as a name, as the Greek has it, in the traditional spelling of its parts: Gibeath-hammoreh. For the owner: English Bibles translate it \"the hill of Moreh\".")))
+
+(lemma "Γαβαάρ" (sense name (gloss "Gibeah") (why "(LXX, supplied.) Where Eleazar was buried, ἐν Γαβαὰρ Φεινεὲς τοῦ υἱοῦ αὐτοῦ (Joshua 24:33; again 24:33a), the Hebrew Gibeah (\"hill\") of Phinehas. Indeclinable; Swete's Γαβαάρ is the same name as Γαβαά with a final ρ, so traditional English Gibeah, shared with Γαβαά. For the owner: or \"Gabaar\" as the Greek spells it.")))
+
+(lemma "Γαβαέθ" (sense name (gloss "Gibeath") (why "(LXX, supplied.) ἐκ Γαβαὲθ υἱὸς Βενιαμείν (2 Kingdoms 23:29), the Hebrew construct Gibeath, Gibeah of the sons of Benjamin. Greek Γαβαέθ, indeclinable, keeps the construct ending, so traditional English Gibeath (as Joshua 18:28), apart from Γαβαά \"Gibeah\".")))
+
+(lemma "Γαβαωθιαρείμ" (sense name (gloss "Gabaothiarim") (why "(LXX, supplied.) A town of Benjamin, καὶ πόλεις καὶ Γαβαωθιαρείμ (Joshua 18:28), where the Hebrew has Gibeath and Kiriath; the Greek gives one name, indeclinable, Gibeath and (Kiriath-)jearim run together, so the Greek is transliterated, Gabaothiarim. For the owner.")))
+
+(lemma "Γαβαών" (sense name (gloss "Gibeon") (why "(LXX, supplied.) Gibeon of Benjamin, where Abner killed Asahel in the war (2 Kingdoms 2:12-24; 3:30 ἐν Γαβαὼν ἐν τῷ πολέμῳ). Greek Γαβαών, indeclinable; traditional English Gibeon. Not Γαβαά (Gibeah).")))
+
+(lemma "Γαβαωνείτης" (sense name (person) (gloss "Gibeonite" "Gibeonites") (why "(LXX, supplied.) A man of Gibeon (Γαβαών), the Amorite remnant Israel swore to spare, whom Saul tried to strike (2 Kingdoms 21:1-9 τοὺς Γαβαωνείτας). Declined; traditional English Gibeonite.")))
+
+(lemma "Γαβεέ" (sense name (gloss "Geba") (why "(LXX, supplied.) A town of Benjamin where Jonathan and then Saul held the line against the Philistines at Michmash: ἐν Γαβεὲ τοῦ Βενιαμείν (1 Kingdoms 13:2), 13:16, 18; 14:16; Γαβαέ 14:5. Indeclinable. The Greek keeps it apart from Γαβαά \"Gibeah\" (13:15), so the English does too; Γαβεέ is the town traditional English calls Geba. For the owner: some of these places are Gibeah in traditional English Bibles.")))
+
 (lemma "Γάβερ" (sense name (gloss "Geber") (why "(LXX, supplied.) The second part of the port name Ezion-geber, printed as two words: Deuteronomy 2:8 ἀπὸ Γασιὼν Γάβερ. Traditional English Geber (with Γασιών \"Ezion\"). Not Γάθερ (Gether). Indeclinable.")))
 
 (lemma "Γάδ" (sense name (gloss "Gad") (why "Jacob's son by Zilpah (Genesis 30:11, named Ἐν τύχῃ \"In fortune\"); Revelation 7:5 Γάδ. Traditional English Gad.")))
+
+(lemma "Γάας" (sense name (gloss "Gaash") (why "(LXX, supplied.) The mountain north of Joshua's burial place, ἀπὸ βορρᾶ τοῦ ὄρους Γάας (Judges 2:9). Indeclinable; traditional English Gaash.")))
+
+(lemma "Γαδαβιήλ" (sense name (person) (gloss "Gadabiel") (why "(LXX, supplied.) One of David's thirty, Γαδαβιὴλ υἱὸς τοῦ Ἀραβωθαίου (2 Kingdoms 23:31), where the Hebrew has Abi-albon the Arbathite; the Greek gives a different name, so the English follows the Greek: Gadabiel. Indeclinable. For the owner.")))
 
 (lemma "Γαδγάδ" (sense name (gloss "Gudgodah") (why "(LXX, supplied.) A station of the wandering (Deuteronomy 10:7, ἀπῆραν εἰς Γαδγάδ), Hebrew Gudgodah (Hor-haggidgad in Numbers 33:32). Greek Γαδγάδ, indeclinable, a spelling of the same name; traditional English Gudgodah.")))
 
 (lemma "Γαδδεί" (sense name (gloss "Gadite") (why "(LXX, supplied.) Deuteronomy 4:43 τὴν Ῥαμὼθ ἐν Γαλαὰδ τῷ Γαδδεί, the city of refuge given to the tribe of Gad: Greek Γαδδεί, the Hebrew gentilic \"the Gadite\", indeclinable. Traditional English Gadite, kept apart from the name Γάδ \"Gad\"."))
   (sense gaddi (gloss "Gaddi") (why "(LXX, supplied.) Gaddi son of Susi, the spy from Manasseh (Numbers 13:11 Γαδδεὶ υἱὸς Σουσεί): the same spelling, a man's name; traditional English Gaddi. A word override picks it.")))
 
+(lemma "Γαδηρά" (sense name (gloss "Gederah") (why "(LXX, supplied.) A town of the lowland (Joshua 15:36 καὶ Γαδηρὰ καὶ αἱ ἐπαύλεις αὐτῆς), the Hebrew Gederah. Greek Γαδηρά, indeclinable; traditional English Gederah.")))
+
 (lemma "Γάζα" (sense name (gloss "Gaza") (why "Gaza (Genesis 10:19; Acts 8:26).")))
 
-(lemma "Γάθερ" (sense name (gloss "Gether") (why "(LXX, supplied.) A son of Aram (Genesis 10:23), Greek Γάθερ; traditional English Gether.")))
+(lemma "Γάθεθ" (sense name (gloss "Gatheth") (why "(LXX, supplied.) A Levite town of Benjamin after Gibeon (Joshua 21:17 καὶ Γάθεθ καὶ τὰ ἀφωρισμένα αὐτῇ), where the Hebrew has Geba. The Greek gives a different name, so the English follows it (rule 8). Indeclinable.")))
+
+(lemma "Γάθερ"(sense name (gloss "Gether") (why "(LXX, supplied.) A son of Aram (Genesis 10:23), Greek Γάθερ; traditional English Gether.")))
 
 (lemma "Γάδερ" (sense name (gloss "Eder") (why "(LXX, supplied.) ὁ πύργος Γάδερ, the tower of Eder (Genesis 35:21; Hebrew Migdal-eder); Γάδερ renders the Hebrew Eder with its guttural as γ, the same name: traditional English Eder.")))
+
+(lemma "Γάζερ" (sense name (gloss "Gezer") (why "(LXX, supplied.) The town where the Canaanite stayed in the midst of Ephraim (Judges 1:29 ἐν Γάζερ). Indeclinable; traditional English Gezer.")))
+
+(lemma "Γαζαῖος" (sense name (person) (gloss "Gazite" "Gazites") (why "(LXX, supplied.) A man of Gaza (Γάζα), one of the five Philistine lordships: τῷ Γαζαίῳ (Joshua 13:3). Traditional English Gazite.")))
+
+(lemma "Γαζαρά" (sense name (gloss "Gezer") (why "(LXX, supplied.) Gezer, a Levite town of Ephraim (Joshua 21:21 καὶ Γαζαρὰ καὶ τὰ πρὸς αὐτήν). Indeclinable; another Greek spelling of Γάζερ and Γαζηρά; traditional English Gezer.")))
+
+(lemma "Γαζηρά"(sense name (gloss "Gezer") (why "(LXX, supplied.) The town to which David struck the Philistines, ἕως τῆς γῆς Γαζηρά (2 Kingdoms 5:25). Indeclinable; another Greek spelling of Γάζερ (Judges 1:29), the same name: traditional English Gezer.")))
 
 (lemma "Γαί" (sense name (gloss "Gai") (why "(LXX, supplied.) A camp on the border of Moab (Numbers 33:44-45, ἐν Γαί, ἐν τῷ πέρα ἐπὶ τῶν ὁρίων Μωάβ). The Hebrew has Iye-abarim; the Greek gives only a short, different name, so the English follows the Greek: Gai. Indeclinable. Where Γαί is the Ai of Joshua it will need its own sense.")))
 
@@ -25,21 +61,55 @@
 
 (lemma "Γαιδάδ"(sense name (gloss "Irad") (why "(LXX, supplied.) Genesis 4:18: Greek Γαιδάδ for the Hebrew Irad; the traditional English name.")))
 
+(lemma "Γαίεννα" (sense name (gloss "Ge-hinnom") (why "(LXX, supplied.) καὶ καταβήσεται Γαίεννα (Joshua 18:16), the Hebrew Ge-hinnom, \"valley of Hinnom\", kept by the Greek as one name, as Ἐμεκαχώρ \"Emek-achor\"; indeclinable; Ge-hinnom (rule 8). For the owner: the same name as γέεννα, Gehenna (Matthew 5:22), which may be wanted here instead.")))
+
+(lemma "Γαιθβώρ" (sense name (gloss "Gaithbor") (why "(LXX, supplied.) On Issachar's border, ἐπὶ Γαιθβώρ (Joshua 19:22), where the Hebrew has Tabor. The Greek is not clearly the same name (Tabor is Θαβώρ, 19:34), so it is transliterated, Gaithbor. Indeclinable. For the owner.")))
+
+(lemma "γαῖσος" (sense javelin (gloss "javelin" "javelins") (why "(LXX, supplied.) A light spear, javelin, a loanword (of Celtic origin): Joshua stretches out his hand ἐν τῷ γαίσῳ against Gai (Joshua 8:18, masculine τὸν γαῖσον). \"Javelin\" because δόρυ has \"spear\", λόγχη \"spearhead\" and βολίς \"dart\".")))
+
+(lemma "Γαιφαήλ" (sense name (gloss "Gaiphael") (why "(LXX, supplied.) The outlet of Zebulun's border (Joshua 19:14), where the Hebrew has \"the valley of Iphtah-el\"; the Greek makes valley and name one word, so it is transliterated, Gaiphael (compare Φθαιήλ, Joshua 19:27). Indeclinable. For the owner.")))
+
 (lemma "γάλα" (sense milk (gloss "milk") (why "Milk (Genesis 18:8; 1 Corinthians 3:2; 1 Peter 2:2).")))
 
 (lemma "Γαλαάδ" (sense name (gloss "Gilead") (why "(LXX, supplied.) Gilead, the hill country east of the Jordan (Genesis 31:21, 23, 25); Greek Γαλαάδ, indeclinable, traditional English Gilead.")))
 
+(lemma "Γάλααδ" (sense name (person) (gloss "Gilead") (why "(LXX, supplied.) The man who stirred Shechem against Abimelech: ἦλθεν Γάλααδ υἱὸς Ἰώβηλ (Judges 9:26-41), where the Hebrew has Gaal son of Ebed. Indeclinable, accented on the first syllable in Swete (the land is Γαλαάδ). The Greek gives a different name, so the English follows it, in its traditional English form: Gilead (as the person of Judges 11:1). For the owner: Gaal, the Hebrew name, if the Greek is to be read as a corruption.")))
+
 (lemma "Γαλααδεί" (sense name (gloss "Gileadite") (why "(LXX, supplied.) The clan of Gilead (Γαλαάδ), Machir's son, δῆμος ὁ Γαλααδεί (Numbers 26:29); traditional English Gileadites.")))
+
+(lemma "Γαλααδίτης" (sense name (person) (gloss "Gileadite" "Gileadites") (why "(LXX, supplied.) A man of Gilead, the declined gentilic: Βερζελλεὶ ὁ Γαλααδείτης (2 Kingdoms 17:27, Swete's spelling with ει, as Ἰσραηλείτης). Traditional English Gileadite; it shares the gloss with the indeclinable clan name Γαλααδεί, the same word.")))
+
+(lemma "Γαλααδῖτις" (sense name (gloss "Gilead") (why "(LXX, supplied.) The land of Gilead as a feminine noun, ἡ Γαλααδῖτις (Swete spells -εῖτις): Ἰαβεὶς τῆς Γαλααδείτιδος \"Jabesh of Gilead\", ἐβασίλευσεν αὐτὸν ἐπὶ τὴν Γαλααδεῖτιν (2 Kingdoms 2:4-5, 9). Traditional English Gilead; it shares the gloss with Γαλαάδ, which names the same land.")))
+
+(lemma "γαλαθηνός" (sense unweaned (gloss "unweaned") (why "(LXX, supplied.) Still feeding on milk (γάλα \"milk\" + θῆσθαι \"suck\"), unweaned: ἄρνα γαλαθηνὸν ἕνα \"one unweaned lamb\" (1 Kingdoms 7:9), Samuel's whole burning. \"Unweaned\" because θηλάζω has \"suckle\" (\"suckling\").")))
+
+(lemma "Γαλαμαάν" (sense name (gloss "Galamaan") (why "(LXX, supplied.) One of the sons born to David in Jerusalem in the Greek's second list of names (2 Kingdoms 5:16, after Ναθάν). Indeclinable. For the owner: the second list has no Hebrew counterpart name by name, so the English transcribes the Greek, Galamaan; it may be a second spelling of Σαλωμών (Solomon), which follows Nathan in the first list (5:14).")))
+
+(lemma "Γάλγαλα"(sense name (plural "Gilgal") (gloss "Gilgal") (why "(LXX, supplied.) Gilgal, the first camp west of the Jordan (Joshua 4:19-20 ἐν Γαλγάλοις; 5:9 the name given, Γάλγαλα), declined as a neuter plural; traditional English Gilgal. The same place as the indeclinable Γολγόλ of Deuteronomy 11:30, so the one English name for both.")))
+
+(lemma "Γαλγαά" (sense name (gloss "Galgaa") (why "(LXX, supplied.) ἀπὸ Γαλγαὰ ὑπὸ τὸ ὄρος τὸ Ἁερμών (Joshua 13:5), where the Hebrew has Baal-gad under Mount Hermon (Βαλαγάδ, Joshua 11:17). Greek Γαλγαά, indeclinable, is neither that name nor Gilgal (Γαλγάλ), so the Greek is transliterated, Galgaa. For the owner.")))
+
+(lemma "Γαλγάλ" (sense name (gloss "Gilgal") (why "(LXX, supplied.) Gilgal, from which the angel of the Lord went up (Judges 2:1 ἀπὸ Γαλγάλ). Indeclinable; traditional English Gilgal, shared with Γολγόλ (Deuteronomy 11:30), another spelling of the name.")))
+
+(lemma "Γαλέμ" (sense name (gloss "Galem") (why "(LXX, supplied.) A town of the group the Greek alone gives (Joshua 15:59a); no Hebrew counterpart, so the Greek is transliterated, Galem. For the owner: perhaps Gallim.")))
 
 (lemma "γαλῆ" (sense weasel (gloss "weasel" "weasels") (why "(LXX, supplied.) The weasel, first of the unclean creeping things on the ground (Leviticus 11:29).")))
 
-(lemma "Γαμαί" (sense name (gloss "Gemalli") (why "(LXX, supplied.) Father of Ammiel, the spy from Dan (Numbers 13:12). Greek Γαμαί, indeclinable, a shorter spelling of the Hebrew Gemalli (likely ΓΑΜΑΛΙ with the Λ lost): the same man, so traditional English Gemalli (rule 8, as Ναυή is Nun). Open question for the owner.")))
+(lemma "Γαλιάθ" (sense name (gloss "Galiath") (why "(LXX, supplied.) πᾶσαν τὴν γῆν Γαλιὰθ Φυλιστιείμ (Joshua 13:5), where the Hebrew (13:2) has \"all the regions (geliloth) of the Philistines\". The Greek takes the Hebrew common noun as a name, indeclinable, so it is transliterated, Galiath.")))
 
-(lemma "Γαμαλιήλ" (sense name (gloss "Gamaliel") (why "Pedahzur's son, leader of Manasseh (Numbers 1:10; 2:20); the same name as the Pharisee teacher of Acts 5:34; 22:3. Traditional English Gamaliel.")))
+(lemma "Γαλιαώθ" (sense name (gloss "Geliloth") (why "(LXX, supplied.) καὶ παρελεύσεται ἐπὶ Γαλιαώθ (Joshua 18:17), the Hebrew Geliloth; indeclinable; traditional English Geliloth.")))
+
+(lemma "Γαλιλαία" (sense name (gloss "Galilee") (why "Galilee, the northern district (Matthew 4:15; Mark 1:9, the New Testament lemma Γαλιλαία; Swete spells it Γαλειλαία). Joshua 12:23 βασιλέα Γεεὶ τῆς Γαλειλαίας, where the Hebrew has Gilgal: the Greek gives a different name, so the English follows it (rule 8). For the owner.")))
+
+(lemma "Γαμαί"(sense name (gloss "Gemalli") (why "(LXX, supplied.) Father of Ammiel, the spy from Dan (Numbers 13:12). Greek Γαμαί, indeclinable, a shorter spelling of the Hebrew Gemalli (likely ΓΑΜΑΛΙ with the Λ lost): the same man, so traditional English Gemalli (rule 8, as Ναυή is Nun). Open question for the owner.")))
+
+(lemma "Γαμαλά" (sense name (gloss "Gamala") (why "(LXX, supplied.) A Levite town of Benjamin after Anathoth (Joshua 21:18 καὶ Γαμαλὰ καὶ τὰ ἀφωρισμένα αὐτῇ), where the Hebrew has Almon. The Greek gives a different name, so the English follows it (rule 8). Indeclinable.")))
+
+(lemma "Γαμαλιήλ"(sense name (gloss "Gamaliel") (why "Pedahzur's son, leader of Manasseh (Numbers 1:10; 2:20); the same name as the Pharisee teacher of Acts 5:34; 22:3. Traditional English Gamaliel.")))
 
 (lemma "γαμβρεύω" (sense wed (gloss "wed" "wedded" "weds" "wedding") (why "(LXX, supplied.) To make a marriage tie, from γαμβρός \"son-in-law\"; in Genesis 38:8 the levirate duty, Judah to Onan: γάμβρευσαι αὐτήν, \"wed her\" (the wife of the dead brother). Matthew 22:24 has the compound ἐπιγαμβρεύω for the same duty. \"Wed\" keeps it apart from γαμέω, which should have \"marry\" when it comes.")))
 
-(lemma "γαμβρός" (sense son-in-law (person) (plural "sons-in-law") (gloss "son-in-law" "sons-in-law") (why "(LXX, supplied.) A daughter's husband, son-in-law (Genesis 19:12, 14, Lot's sons-in-law)."))
+(lemma "γαμβρός" (sense son-in-law (person) (owner person) (plural "sons-in-law") (gloss "son-in-law" "sons-in-law") (why "(LXX, supplied.) A daughter's husband, son-in-law (Genesis 19:12, 14, Lot's sons-in-law)."))
   (sense father-in-law (person) (plural "fathers-in-law") (gloss "father-in-law" "fathers-in-law") (why "The word names a relative by marriage either way; Jethro is Moses' γαμβρός, his wife's father (Exodus 3:1; 4:18; 18:1-27), chosen by the Exodus form rows. It shares \"father-in-law\" with πενθερός (Genesis 38:13, 25): English has no second word; the alignment shows which Greek word stands behind it.")))
 
 (lemma "Γάμερ" (sense name (gloss "Gomer") (why "(LXX, supplied.) Japheth's son (Genesis 10:2-3), Greek Γάμερ; traditional English Gomer.")))
@@ -51,9 +121,13 @@
     (gloss "for")
     (why "The explanatory particle, always rendered \"for\" and always placed first in its English clause (the Greek puts it second).")))
 
+(lemma "Γαραγάθα" (sense name (gloss "Garagatha") (why "(LXX, supplied.) Where Midian fled from Gideon, ἕως Βηθσεεδτὰ Γαραγάθα (Judges 7:22), indeclinable. The Hebrew has another name there (toward Zererah), so the English follows the Greek name (rule 8, as Μαθουσαλά): Garagatha. For the owner.")))
+
 (lemma "Γαριζείν" (sense name (gloss "Gerizim") (why "(LXX, supplied.) Mount Gerizim, where the blessing was to be set (Deuteronomy 11:29 ἐπ’ ὄρος Γαριζείν; 27:12; John 4:20 \"this mountain\"). Swete's Γαριζείν, the Hebrew Gerizim; traditional English Gerizim.")))
 
 (lemma "Γαρτασεί" (sense name (gloss "Geshuri") (why "(LXX, supplied.) Deuteronomy 3:14 ἕως τῶν ὁρίων Γαρτασεὶ καὶ Ὁμαχαθεί, the people on the border of Argob; the Hebrew has the Geshurite (Geshuri). Greek Γαρτασεί, indeclinable, taken as a spelling of the same name (as Γαιδάδ for Irad): traditional English Geshuri. Question for the owner, who may prefer the Greek form Gartasi.")))
+
+(lemma "Γασείν" (sense name (gloss "Gasin") (why "(LXX, supplied.) καὶ διελεύσεται ὅρια εἰς Γασείν (Joshua 18:15), where the Hebrew has the border going out westward; the Greek gives a name, indeclinable, so the Greek is transliterated, Gasin. For the owner.")))
 
 (lemma "Γασιών" (sense name (gloss "Ezion") (why "(LXX, supplied.) The first part of the port name Ezion-geber, printed as two words: Deuteronomy 2:8 ἀπὸ Γασιὼν Γάβερ. Traditional English Ezion; with Γάβερ \"Geber\" the two words render the traditional Ezion-geber. Indeclinable.")))
 
@@ -65,25 +139,69 @@
 
 (lemma "γέ" (sense even (gloss "even") (why "The intensive enclitic particle, stressing the word before it (Genesis 18:13 Ἆρά γε \"is it even\"; Luke 11:8; Romans 8:32). \"Even\" is used because δή takes \"indeed\"; καί's adverbial \"even\" (still unused) would share it, and its entry should take another word or a note.")))
 
+(lemma "Γεβεελάν" (sense name (gloss "Gebeelan") (why "(LXX, supplied.) A town of Dan (Joshua 19:44), where the Hebrew has Baalath. The Greek is not clearly the same name, so it is transliterated, Gebeelan. Indeclinable. For the owner.")))
+
+(lemma "Γεβέλεμ" (sense name (gloss "Gebelem") (why "(LXX, supplied.) The place where David struck Idumea (2 Kingdoms 8:13 ἐν Γεβέλεμ), where the Hebrew has the Valley of Salt (Ge-melah): the Greek gives a name, not a valley, and a different one, so the English follows the Greek (rule 8). Indeclinable. For the owner.")))
+
+(lemma "Γεβερέ" (sense name (gloss "Gebere") (why "(LXX, supplied.) On Zebulun's border, ἐπὶ Γεβερέ (Joshua 19:13), where the Hebrew has Gath-hepher. The Greek is not clearly the same name, so it is transliterated, Gebere. Indeclinable. For the owner: perhaps Gath-hepher.")))
+
+(lemma "Γεδάν" (sense name (gloss "Gidom") (why "(LXX, supplied.) κατέβησαν ὀπίσω αὐτῶν ... ἕως Γεδάν (Judges 20:45), the Hebrew Gidom; Greek Γεδάν, indeclinable, with ν for μ and ε for ι, the same place; traditional English Gidom.")))
+
+(lemma "γεδδούρ" (sense geddour (gloss "geddour") (why "(LXX, supplied.) A Hebrew word the Greek keeps in its own letters, lower case in Swete: the Hebrew gedud, a raiding band, of the Amalekites (1 Kingdoms 30:8, 15, 23: ὀπίσω τοῦ γεδδοὺρ τούτου; τὸ γεδδοὺρ τοῦτο; τὸν γεδδοὺρ τὸν ἐπερχόμενον). Indeclinable, masculine or neuter by its article. Transliterated as σαφφώθ \"saphphoth\" is, since the Greek does not translate it.")))
+
+(lemma "Γεδδών" (sense name (gloss "Gedor") (why "(LXX, supplied.) A town of the hill country (Joshua 15:58), the Hebrew Gedor. Greek Γεδδών, indeclinable, with ν for ρ (Γεδδώρ, 15:41); traditional English Gedor.")))
+
+(lemma "Γεδδώρ" (sense name (gloss "Gedor") (why "(LXX, supplied.) A town of the lowland (Joshua 15:41), where the Hebrew has Gederoth. Greek Γεδδώρ, indeclinable, is the name Gedor (Γεδδών, 15:58); traditional English Gedor. For the owner.")))
+
+(lemma "Γεδεών" (sense name (person) (gloss "Gideon" "Gideon's") (why "(LXX form supplied.) Gideon son of Joash, of Abiezer, the judge who routed Midian (Judges 6-8), also called Jerubbaal (Ἰαρβάλ, Ἰεροβάαλ, Ἰεαροβάαλ in Swete). Indeclinable; Hebrews 11:32 Γεδεών. Traditional English Gideon.")))
+
 (lemma "Γεδεωνεί" (sense name (gloss "Gideoni") (why "(LXX, supplied.) Father of Abidan, leader of Benjamin (Numbers 1:11; Swete spells Γαδεωνεί at 2:22); the Hebrew Gideoni; traditional English Gideoni.")))
+
+(lemma "Γεδσούρ" (sense name (gloss "Geshur") (why "(LXX, supplied.) The kingdom of Talmai, where Absalom fled and stayed three years (2 Kingdoms 13:37-38; 14:23, 32). Greek Γεδσούρ, indeclinable, for the Hebrew Geshur; traditional English Geshur.")))
 
 (lemma "Γεδσωνεί" (sense name (gloss "Gershonite") (why "(LXX, supplied.) The clan of Gershon (Swete's Γεδσών), δῆμος ὁ Γεδσωνεί (Numbers 26:57); traditional English Gershonites.")))
 
-(lemma "Γέθ" (sense name (gloss "Gath") (why "(LXX, supplied.) The Philistine city, Goliath's home (1 Kingdoms 17:4 ἐκ Γέθ; 17:52), indeclinable; traditional English Gath.")))
+(lemma "Γεεί" (sense name (gloss "Goiim") (why "(LXX, supplied.) βασιλέα Γεεὶ τῆς Γαλειλαίας (Joshua 12:23), the Hebrew Goiim (\"nations\") as a name; Greek Γεεί, indeclinable; traditional English Goiim.")))
 
-(lemma "Γεθθάιμ" (sense name (gloss "Gittaim") (why "(LXX, supplied.) The city of the Edomite king Hadad (Genesis 36:35), where the Hebrew has Avith. The Greek gives a different name, the Gittaim of 2 Kingdoms 4:3, so the English follows the Greek (as Αἰθιοπία for Cush).")))
+(lemma "Γέθ"(sense name (gloss "Gath") (why "(LXX, supplied.) The Philistine city, Goliath's home (1 Kingdoms 17:4 ἐκ Γέθ; 17:52), indeclinable; traditional English Gath.")))
+
+(lemma "Γέθθα" (sense name (gloss "Gath") (why "(LXX, supplied.) Gath, the Philistine city, in the spelling εἰς Γέθθα (1 Kingdoms 5:8), indeclinable; the same city as Γέθ (6:17), so the traditional English Gath for both.")))
+
+(lemma "Γεθεδάν" (sense name (gloss "Gethedan") (why "(LXX, supplied.) A Levite town of Dan (Joshua 21:23 τὴν Γεθεδὰν καὶ τὰ ἀφωρισμένα αὐτῇ), where the Hebrew has Gibbethon. The Greek gives a different name, so the English follows it (rule 8). Indeclinable.")))
+
+(lemma "Γεθερεμμών" (sense name (gloss "Gath-rimmon") (why "(LXX, supplied.) Gath-rimmon, a Levite town of Dan (Joshua 21:24 καὶ Γεθερεμμὼν καὶ τὰ ἀφωρισμένα αὐτῇ). Greek Γεθερεμμών, indeclinable, the Hebrew name in Greek letters; traditional English Gath-rimmon.")))
+
+(lemma "Γεθθάιμ"(sense name (gloss "Gittaim") (why "(LXX, supplied.) The city of the Edomite king Hadad (Genesis 36:35), where the Hebrew has Avith. The Greek gives a different name, the Gittaim of 2 Kingdoms 4:3, so the English follows the Greek (as Αἰθιοπία for Cush).")))
+
+(lemma "Γεθθαῖος" (sense name (gloss "Gittite" "Gittites") (why "(LXX, supplied.) A man of Gath (Γέθ, Γέθθα): οἱ Γεθθαῖοι (1 Kingdoms 5:8-9); traditional English Gittite.")))
+
+(lemma "Γεθθόρ" (sense name (gloss "Geththor") (why "(LXX, supplied.) One of the towns David sends spoil to, τοῖς ἐν Γεθθόρ (1 Kingdoms 30:27), where the Hebrew has Jattir (Ἰεθέρ). The Greek gives a different name, so it is transliterated, Geththor. Indeclinable. For the owner: perhaps Jattir.")))
+
+(lemma "Γεθρεμμών" (sense name (gloss "Gath-rimmon") (why "(LXX, supplied.) A town of Dan (Joshua 19:45), the Hebrew Gath-rimmon; the same name, traditional English Gath-rimmon. Indeclinable.")))
 
 (lemma "γείτων" (sense neighbor (person) (gloss "neighbor" "neighbors") (why "(LXX, supplied.) One living near, a neighbor (Exodus 3:22 παρὰ γείτονος, the Hebrew women asking of their Egyptian neighbors; Luke 14:12; 15:6, 9; John 9:8). Shares \"neighbor\" with πλησίον (Exodus 20:16-17): English has no second plain word for the one living next door; the alignment shows which Greek word stands behind it.")))
 
 (lemma "γελάω"(sense laugh (gloss "laugh" "laughed" "laughs" "laughing") (why "To laugh (Genesis 17:17; 18:12-15, Abraham's and Sarah's laughter, behind the name Isaac; Luke 6:21, 25).")))
 
-(lemma "Γελμών" (sense name (gloss "Almon") (why "(LXX, supplied.) The first part of the camp Γελμὼν Δεβλαθάιμ (Numbers 33:46-47), the Hebrew Almon-diblathaim, printed as two words; the Hebrew ayin heard as γ (as Γαιβάλ \"Ebal\"). Traditional English Almon (with Δεβλαθάιμ \"Diblathaim\"). Indeclinable.")))
+(lemma "Γελαμψούρ" (sense name (gloss "Gelampsur") (why "(LXX, supplied.) A place in the land David raided from Ziklag: ἡ ἀπὸ Γελαμψοὺρ τετειχισμένων καὶ ἕως τῆς Αἰγύπτου (1 Kingdoms 27:8). Greek Γελαμψούρ, indeclinable, where the Hebrew has \"as you go to Shur\"; the Greek gives a different name (Telam + Shur run together), so the English follows the Greek: Gelampsur. Kept apart from Σούρ \"Shur\".")))
+
+(lemma "Γελβουέ" (sense name (gloss "Gilboa") (why "(LXX, supplied.) Mount Gilboa, where Saul fell: ἐν τῷ ὄρει τῷ Γελβοῦε, ὄρη τὰ ἐν Γελβοῦε (2 Kingdoms 1:6, 21; Swete accents Γελβοῦε). Indeclinable; traditional English Gilboa.")))
+
+(lemma "Γελλά" (sense name (gloss "Gella") (why "(LXX, supplied.) A Levite town of Judah (Joshua 21:15 καὶ τὴν Γελλὰ καὶ τὰ ἀφωρισμένα αὐτῇ), where the Hebrew has Holon. The Greek gives a different name, so the English follows it (rule 8). Indeclinable.")))
+
+(lemma "Γελμών"(sense name (gloss "Almon") (why "(LXX, supplied.) The first part of the camp Γελμὼν Δεβλαθάιμ (Numbers 33:46-47), the Hebrew Almon-diblathaim, printed as two words; the Hebrew ayin heard as γ (as Γαιβάλ \"Ebal\"). Traditional English Almon (with Δεβλαθάιμ \"Diblathaim\"). Indeclinable.")))
 
 (lemma "γελοιάζω" (sense jest (gloss "jest" "jested" "jests" "jesting") (why "(LXX, supplied.) To joke, jest (Genesis 19:14, Lot seemed to his sons-in-law to be jesting). Kept apart from γελάω \"laugh\".")))
+
+(lemma "Γελωνείτης" (sense name (person) (gloss "Gilonite" "Gilonites") (why "(LXX, supplied.) A man of Giloh: Ἐλιὰβ υἱὸς Ἀχειτόφελ τοῦ Γελωνείτου (2 Kingdoms 23:34). Greek Γελωνείτης (ει for ι), the same name as the Hebrew; traditional English Gilonite. At 15:12 the Greek calls Ahithophel Θεκωνεί instead.")))
+
+(lemma "Γελωρέ" (sense name (person) (gloss "Gelore") (why "(LXX, supplied.) Joab's armor-bearer among David's thirty, Γελωρὲ ὁ Βηθωραῖος (2 Kingdoms 23:37), where the Hebrew has Naharai; the Greek gives a different name, so the English follows the Greek: Gelore. Indeclinable. For the owner.")))
 
 (lemma "γέλως" (sense laughter (gloss "laughter") (why "Laughter (Genesis 21:6, Γέλωτά μοι ἐποίησεν Κύριος; James 4:9).")))
 
 (lemma "γεμίζω" (sense load (genitive "with") (gloss "load" "loaded" "loads" "loading") (why "To fill, load, the causative of γέμω, with the genitive of what fills (Genesis 45:17, load your pack animals; Mark 15:36; John 2:7, fill the jars). \"Load\" keeps it apart from πίμπλημι and πληρόω \"fill\".")))
+
+(lemma "Γέμνα" (sense name (gloss "Gemna") (why "(LXX, supplied.) ἀπὸ Ἀκκαρὼν Γέμνα (Joshua 15:46), where the Hebrew has \"from Ekron to the sea\" (yammah, which the Greek seems to keep as a name). Greek Γέμνα, indeclinable; transliterated, Gemna. For the owner.")))
 
 (lemma "γέμω" (sense be-full (verb "be full" "was full" "been full") (genitive "of") (gloss "be full" "is full" "are full" "was full" "were full" "been full" "being full") (why "To be full of, laden with, with the genitive (Genesis 37:25, the camels ἔγεμον θυμιαμάτων, \"were full of incenses\"; Matthew 23:27; Revelation 4:6, 8). \"Be full\" so every tense can be formed.")))
 
@@ -101,6 +219,8 @@
 
 (lemma "γεννάω" (sense beget (gloss "beget" "begot" "begotten" "begets" "begetting") (why "To beget (of the father), as in the genealogies of Genesis and Matthew 1. \"Beget\" keeps the genealogy formula recognizable.")))
 
+(lemma "γέννημα" (sense brood (gloss "brood" "broods") (why "What is begotten (γεννάω \"beget\"), offspring, brood: γεννήματα τοῦ Ἐνάκ, \"broods of Anak\" (Judges 1:10); Matthew 3:7 γεννήματα ἐχιδνῶν \"broods of vipers\". \"Brood\" keeps it apart from γένημα \"product\" (produce of the ground) and ἔκγονος \"offspring\".")))
+
 (lemma "γένος"
   (sense kind
     (gloss "kind" "kinds")
@@ -113,13 +233,21 @@
 
 (lemma "Γεργεσαῖος" (sense name (person) (gloss "Girgashite" "Girgashites") (why "(LXX, supplied.) The Girgashites, a people of Canaan (Genesis 10:16; 15:21), by the traditional English name.")))
 
-(lemma "γέρας" (sense privilege (gloss "privilege" "privileges") (why "(LXX, supplied.) A gift of honor, a privilege or prerogative given to someone by right of rank: the priests' share of the holy things given to Aaron εἰς γέρας (Numbers 18:8). \"Privilege\" because τιμή has \"honor\" and μερίς \"portion\".")))
+(lemma "Γεργεσεί" (sense name (gloss "Girgashite") (why "(LXX, supplied.) ἕως ὁρίων Γεργεσεὶ καὶ τὴν Μαχεί (Joshua 12:5), the border of Og's land, where the Hebrew has the Geshurites. The Greek gives the name of the Girgashites (Γεργεσαῖος), a different name, so the English follows it (rule 8), Girgashite; indeclinable. For the owner: Deuteronomy 3:14 has Γαρτασεί there, glossed Geshuri.")))
+
+(lemma "γέρας"(sense privilege (gloss "privilege" "privileges") (why "(LXX, supplied.) A gift of honor, a privilege or prerogative given to someone by right of rank: the priests' share of the holy things given to Aaron εἰς γέρας (Numbers 18:8). \"Privilege\" because τιμή has \"honor\" and μερίς \"portion\".")))
 
 (lemma "γερουσία" (sense senate (gloss "senate" "senates") (why "(LXX, supplied.) The body of elders, council of old men (γέρων): Exodus 3:16, 18; 4:29, ἡ γερουσία (τῶν υἱῶν) Ἰσραήλ. \"Senate\" (Latin senex, old man) is made the same way and is the English of Acts 5:21, which uses the very phrase πᾶσαν τὴν γερουσίαν τῶν υἱῶν Ἰσραήλ.")))
 
 (lemma "γεῦμα" (sense taste (gloss "taste" "tastes") (why "(LXX, supplied.) Taste, flavor (Exodus 16:31, the taste of the manna like a wafer in honey); the noun of γεύομαι.")))
 
+(lemma "γεύομαι" (sense taste (actor person) (genitive "") (gloss "taste" "tasted" "tastes" "tasting") (why "To taste, take food, with the genitive of what is tasted (2 Kingdoms 3:35, David's oath οὐ μὴ γεύσωμαι ἄρτου; Matthew 27:34; Hebrews 2:9). The middle whose active γεύω is \"feed\"; shares \"taste\" with the noun γεῦμα.")))
+
 (lemma "γεύω" (sense feed (gloss "feed" "fed" "feeds" "feeding") (why "(LXX, supplied.) The active of γεύομαι \"taste\": to make someone taste, give a taste of (Genesis 25:30 Γεῦσόν με ἀπὸ τοῦ ἑψέματος, Esau to Jacob). \"Feed\" because English \"taste\" cannot take the person as its object.")))
+
+(lemma "Γεσείρ" (sense name (gloss "Geshur") (why "(LXX, supplied.) Geshur, the kingdom whose king was Absalom's grandfather (2 Kingdoms 3:3 βασιλέως Γεσείρ). Greek Γεσείρ, indeclinable. For the owner: the Hebrew is Geshur; read as the same name with ει for ου, so traditional English Geshur.")))
+
+(lemma "Γεσειρεί" (sense name (gloss "Geshuri") (why "(LXX, supplied.) The people of Geshur (Γεσείρ), the Hebrew Geshuri, \"the Geshurite\": ὁ Γεσειρεὶ καὶ ὁ Χαναναῖος (Joshua 13:2), τὰ ὅρια Γεσειρεὶ καὶ τοῦ Μαχατεί (13:11, 13). Indeclinable, the gentilic in -εί; English Geshuri, shared with Γαρτασεί (Deuteronomy 3:14), the same people.")))
 
 (lemma "Γέσεμ" (sense name (gloss "Goshen") (why "(LXX, supplied.) The district of Egypt where Jacob's family settled (Genesis 45:10; 46:28-34; 47:1-6, 27), Greek Γέσεμ; traditional English Goshen.")))
 
@@ -138,6 +266,8 @@
     (why "A particular land or region: \"the land of Havilah\", \"the land of Ethiopia\" (Genesis 2:11-13), \"the land of Judah\" (Matthew 2:6).")))
 
 (lemma "Γηρά" (sense name (gloss "Gera") (why "(LXX, supplied.) A son of Bela in Benjamin's line (Genesis 46:21), Greek Γηρά; traditional English Gera. The table guessed γῆρας \"old age\".")))
+
+(lemma "Γηράβ" (sense name (person) (gloss "Gareb") (why "(LXX, supplied.) One of David's thirty, Γηρὰβ ὁ Ἐθθεναῖος (2 Kingdoms 23:38). Greek Γηράβ, indeclinable, the same name as the Hebrew; traditional English Gareb.")))
 
 (lemma "γῆρας" (sense old-age (gloss "old age") (why "Old age (Genesis 15:15 ἐν γήρει καλῷ; Luke 1:36).")))
 
@@ -175,6 +305,10 @@
 
 (lemma "γλυκαίνω" (sense sweeten (gloss "sweeten" "sweetened" "sweetens" "sweetening") (why "(LXX, supplied.) To make sweet; passive, to become sweet (Exodus 15:25 ἐγλυκάνθη τὸ ὕδωρ, \"the water was sweetened\"); from γλυκύς \"sweet\" (James 3:11).")))
 
+(lemma "γλυκύτης" (sense sweetness (gloss "sweetness") (why "(LXX, supplied.) Sweetness (γλυκύς \"sweet\"): the fig tree in Jotham's fable, Μὴ ἀπολείψασα ἐγὼ τὴν γλυκύτητά μου (Judges 9:11).")))
+
+(lemma "γλυκύς" (sense sweet (comparative "sweeter") (gloss "sweet" "sweeter") (why "Sweet (James 3:11-12; Revelation 10:9-10): Samson's riddle, ἀπὸ ἰσχυροῦ γλυκύ, and its answer, Τί γλυκύτερον μέλιτος (Judges 14:14, 18). The adjective of γλυκύτης \"sweetness\" and γλυκαίνω \"sweeten\".")))
+
 (lemma "γλύμμα" (sense carved-work (gloss "carved work" "carved works") (plural "carved works") (why "(LXX, supplied.) A thing carved, an intaglio: γλύμμα σφραγῖδος \"carved work of seal\", the names cut into the stones like a signet (Exodus 28:11; 36:13). From γλύφω \"carve\"; kept apart from γλυφή \"engraving\". Use this English in every tabernacle chapter.")))
 
 (lemma "γλυπτός" (sense graven (gloss "graven") (why "(LXX, supplied.) Carved, and as a neuter noun a carved image (γλύφω \"carve\"): τὰ γλυπτὰ τῶν θεῶν αὐτῶν (Exodus 34:13), the idols of the nations. \"Graven\", the traditional word, because γλύμμα has \"carved work\" and γλύφω \"carve\".")))
@@ -193,6 +327,12 @@
 
 (lemma "γνωρίζω" (sense make-known (verb "make known" "made known" "made known") (gloss "make known" "made known" "makes known" "making known") (why "To make known, and in the passive to be known, recognized (Exodus 21:36, ἐὰν δὲ γνωρίζηται ὁ ταῦρος ὅτι κερατιστής ἐστιν, \"if the bull is made known that it is gorer\"; Luke 2:15; John 15:15; Romans 9:22). The English is shared with ἀναγνωρίζω \"make known\" (Genesis 45:1), the compound of the same verb; a separate sense \"recognize\" may be wanted later. (LXX form supplied.)")))
 
+(lemma "γνῶσις" (sense knowledge (gloss "knowledge") (why "Knowledge, the noun of γινώσκω \"know\": θεὸς γνώσεως Κύριος, \"God of knowledge [is the] Lord\" (1 Kingdoms 2:3); Luke 1:77; Romans 11:33; 1 Corinthians 8:1. (LXX form supplied.)")))
+
+(lemma "γνώριμος" (sense acquaintance (person) (gloss "acquaintance" "acquaintances") (why "(LXX, supplied.) Known, well known (γνωρίζω); as a noun, an acquaintance, a familiar friend: Abner's ἐποίησα ἔλεος ... περὶ ἀδελφῶν καὶ γνωρίμων, \"concerning brothers and acquaintances\" (2 Kingdoms 3:8). Kept apart from γνωστός \"known\".")))
+
+(lemma "γνώστης" (sense knower (person) (gloss "knower" "knowers") (why "(LXX form supplied.) One who knows (γινώσκω \"know\"): beside the ventriloquists, τοὺς ἐνγαστριμύθους καὶ τοὺς γνώστας (1 Kingdoms 28:3, 9), those who claim knowledge from spirits, where the Hebrew has its word built on \"know\"; Acts 26:3, Agrippa γνώστην ὄντα, an expert. \"Knower\" keeps the root and stays apart from γνωστός \"known\".")))
+
 (lemma "γνωστός"
   (sense known
     (gloss "known")
@@ -206,7 +346,11 @@
 
 (lemma "γόγγυσις" (sense grumbling (gloss "grumbling" "grumblings") (why "(LXX, supplied.) A muttering in discontent, the other noun of γογγύζω \"murmur\" (Numbers 14:27 τὴν γόγγυσιν τῶν υἱῶν Ἰσραήλ). \"Grumbling\" keeps it apart from γογγυσμός \"murmuring\".")))
 
+(lemma "Γοδολίας" (sense name (person) (gloss "Gedaliah") (why "(LXX, supplied.) The Hittite whom Elhanan struck, his spear shaft like a weavers' beam (2 Kingdoms 21:19 ἐπάταξεν Ἐλεανὰν ... τὸν Γοδολίαν τὸν Χετταῖον). Declined, accusative Γοδολίαν. For the owner: the Greek gives a different name from the Hebrew (Goliath the Gittite); Γοδολίας is the Greek form of the Hebrew name Gedaliah, so by rule 8 the English follows the Greek: Gedaliah.")))
+
 (lemma "Γοθόμ" (sense name (gloss "Gatam") (why "(LXX, supplied.) A son of Eliphaz (Genesis 36:11; Swete prints Γοθά at 36:16), Greek Γοθόμ; traditional English Gatam.")))
+
+(lemma "Γοθονιήλ" (sense name (person) (gloss "Othniel") (why "(LXX, supplied.) Othniel son of Kenaz, who took the city of letters and was given Achsah (Judges 1:13-14). Greek Γοθονιήλ, indeclinable; the Greek spelling differs a little, the same man, so traditional English Othniel.")))
 
 (lemma "Γολγόλ" (sense name (gloss "Gilgal") (why "(LXX, supplied.) Gilgal, by which the mountains of blessing and curse lie (Deuteronomy 11:30, ἐχόμενον τοῦ Γολγόλ). Swete's Γολγόλ is the Hebrew Gilgal; traditional English Gilgal.")))
 
@@ -216,15 +360,23 @@
 
 (lemma "γόμος" (sense burden (gloss "burden" "burdens") (why "A load, a beast's burden, a ship's cargo (Exodus 23:5 πεπτωκὸς ὑπὸ τὸν γόμον αὐτοῦ; Acts 21:3; Revelation 18:11-12). \"Burden\" because the verb γεμίζω has \"load\".")))
 
+(lemma "Γοναιθλάν" (sense name (gloss "Gonaithlan") (why "(LXX, supplied.) τὴν Γοναιθλὰν τὴν ἄνω καὶ τὴν Γοναιθλὰν τὴν κάτω (Joshua 15:19), the Hebrew \"upper springs and lower springs\" (gulloth), kept by the Greek as a name. Greek Γοναιθλάν, indeclinable; there is no traditional English name (English Bibles translate the Hebrew word), so the Greek is transliterated, Gonaithlan. For the owner.")))
+
 (lemma "γόνος" (sense semen (gloss "semen") (why "(LXX, supplied.) That which is begotten, offspring; in Leviticus 15:3 (ῥέων γόνον ἐκ σώματος αὐτοῦ) the seed that flows from a man's body. \"Semen\" because σπέρμα has \"seed\" (κοίτη σπέρματος, Leviticus 15:16); a γόνος meaning offspring would want its own sense.")))
 
 (lemma "γονορρυής" (sense seed-flowing (gloss "seed-flowing") (why "(LXX, supplied.) Having a flow of seed, a discharge (γονή \"seed, offspring\" + ῥέω \"flow\"): of a man made unclean by a discharge, put out of the camp (Numbers 5:2 πάντα γονορρυῆ; Leviticus 15). The literal compound, \"seed-flowing\".")))
 
-(lemma "γόνυ"(sense knee (gloss "knee" "knees") (why "The knee (Genesis 48:12, Joseph brought the boys out from Israel's knees, where they had been set as his own; Mark 15:19; Romans 11:4; Philippians 2:10). (LXX form supplied.)")))
+(lemma "γόνυ"(sense knee (owner body) (gloss "knee" "knees") (why "The knee (Genesis 48:12, Joseph brought the boys out from Israel's knees, where they had been set as his own; Mark 15:19; Romans 11:4; Philippians 2:10). (LXX form supplied.)")))
+
+(lemma "Γόσομ" (sense name (gloss "Goshen") (why "(LXX, supplied.) A district in the south of Canaan struck by Joshua (Joshua 10:41 πᾶσαν τὴν Γόσομ), not Jacob's Goshen in Egypt (Γέσεμ, Genesis 45:10). Indeclinable; the Greek gives the Hebrew Goshen, so the traditional English Goshen.")))
 
 (lemma "Γουδιήλ" (sense name (gloss "Gaddiel") (why "(LXX, supplied.) Gaddiel son of Sodi, the spy from Zebulun (Numbers 13:10); Greek Γουδιήλ, indeclinable; traditional English Gaddiel. Swete prints the same name for the spy from Gad, son of Machi (13:15), where the Hebrew has Geuel: the Greek gives the name Gaddiel there too, so the English follows it (rule 8, as Σαμουήλ).")))
 
 (lemma "Γόμορρα" (sense name (gloss "Gomorrah") (why "The city (Genesis 10:19; 18:20; 19:24; Matthew 10:15; Romans 9:29); traditional English Gomorrah. Swete has the genitive Γομόρρας.")))
+
+(lemma "γοῦζα" (sense gouza (gloss "gouza") (why "(LXX, supplied.) A word the Greek does not explain: Δεῦρο εὑρέ μοι τὴν γοῦζαν (1 Kingdoms 20:21), what Jonathan sends the lad to find, where the rest of the passage has ἡ σχίζα \"the splinter\". Feminine, declined; transliterated, as the literal layer does with ἐργάβ. For the owner: the word is unknown to us and may be a transcription matter.")))
+
+(lemma "Γοφερά" (sense name (gloss "Ophrah") (why "(LXX, supplied.) ὁδὸν Γοφερὰ ἐπὶ τὴν Σωγάλ (1 Kingdoms 13:17), the road one company of Philistine raiders took; indeclinable. Greek Γοφερά, the town Ophrah with a γ before it; traditional English Ophrah.")))
 
 (lemma "γράμμα" (sense letter (gloss "letter" "letters") (why "A thing written, a letter of the alphabet; plural, writing (Exodus 39:30 ἔγραψεν ἐπ’ αὐτοῦ γράμματα, the letters cut on the gold plate; Luke 23:38; John 7:15; 2 Corinthians 3:6). From γράφω \"write\"; kept apart from γραφή. (LXX form supplied.)")))
 
@@ -263,7 +415,8 @@
 
 (lemma "Γώγ" (sense name (gloss "Og") (why "(LXX, supplied.) Swete (Vaticanus) prints Γώγ for Og king of Bashan at Deuteronomy 3:1, 3:13 and 4:47, beside Ὤγ elsewhere (3:3-11): the Hebrew Og begins with ayin, here heard as γ (as Γωλά for Alvah), the same name, so traditional English Og. The Gog of Revelation 20:8 (Ezekiel 38-39) is another bearer of the spelling and will want its own sense.")) (sense gog (gloss "Gog") (why "(LXX, supplied.) Gog, the name in Balaam's oracle (Numbers 24:7 ὑψωθήσεται ἢ Γὼγ βασιλεία, where the Hebrew has Agag) and of Ezekiel 38-39 and Revelation 20:8 (Γὼγ καὶ Μαγώγ). Not Og of Bashan: the Greek gives a different name here, so the English follows the Greek.")))
 
-(lemma "Γωλά" (sense name (gloss "Alvah") (why "(LXX, supplied.) A chief of Esau (Genesis 36:40), Greek Γωλά for the Hebrew Alvah (the Hebrew ayin heard as γ), the same name: traditional English Alvah.")))
+(lemma "Γωλά" (sense name (gloss "Alvah") (why "(LXX, supplied.) A chief of Esau (Genesis 36:40), Greek Γωλά for the Hebrew Alvah (the Hebrew ayin heard as γ), the same name: traditional English Alvah."))
+  (sense giloh (gloss "Giloh") (why "(LXX, supplied.) Ahithophel's town in Judah: ἐν πόλει αὐτοῦ εἰς Γωλά (2 Kingdoms 15:12), where the Hebrew has Giloh; Swete's Γωλά keeps its letters (G-l-h), so taken as the same town: traditional English Giloh. Another place than Esau's chief Alvah; chosen by override. For the owner: the same Greek spelling as Genesis 36:40.")))
 
 (lemma "Γωλών" (sense name (gloss "Alvan") (why "(LXX, supplied.) A son of Shobal the Horite (Genesis 36:23), Greek Γωλών for the Hebrew Alvan, the same name: traditional English Alvan.")))
 

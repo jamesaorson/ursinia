@@ -409,7 +409,7 @@
     ("to himself/itself" 4)
     ("women," 5)
     ("nor" (6 nor))
-    ("his/its" 8)
+    ("his" 8)
     ("heart" (9 absorbed) 10)
     ("will stand aside;" (7 stand-aside "μεθίστημι"))
     ("and" 11)
@@ -473,7 +473,7 @@
   (status draft)
   (literal
     ("so that" 1)
-    ("his/its" 6)
+    ("his" 6)
     ("heart" (4 absorbed) 5)
     ("may not be raised high" 2 (3 raise-high "ὑψόω"))
     ("from" 7)

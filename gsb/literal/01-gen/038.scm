@@ -269,7 +269,7 @@
     ("And" 1)
     ("it was reported" 2)
     ("to Tamar" 3)
-    ("his/its" 6)
+    ("his" 6)
     ("daughter-in-law" (4 absorbed) (5 daughter-in-law))
     ("saying," 7)
     ("Behold" (8 behold))
@@ -358,7 +358,7 @@
     ("for" 16)
     ("he/she/it did not know" 15 17)
     ("that" 18)
-    ("his/its" 21)
+    ("his" 21)
     ("daughter-in-law" (19 absorbed) (20 daughter-in-law))
     ("is." 22)
     ("But" 24)
@@ -628,7 +628,7 @@
     ("was" 7)
     ("twins" (8 twin "δίδυμος"))
     ("in" 9)
-    ("her/its" 12)
+    ("her" 12)
     ("belly." (10 absorbed) 11)))
 
 (verse 28

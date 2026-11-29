@@ -525,7 +525,7 @@
   (status draft)
   (literal
     ("And" 1)
-    ("his/its" 4)
+    ("his" 4)
     ("concubine" (2 absorbed) (3 concubine "παλλακή"))
     ("to whom" 5)
     ("name" 6)

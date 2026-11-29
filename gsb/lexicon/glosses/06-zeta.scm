@@ -4,7 +4,13 @@
 
 (lemma "Ζαβουλών" (sense name (gloss "Zebulun") (why "Jacob's sixth son by Leah (Genesis 30:20); Matthew 4:13, 15 and Revelation 7:8 Ζαβουλών. Traditional English Zebulun.")))
 
-(lemma "Ζάκχυρ" (sense name (gloss "Zaccur") (why "(LXX, supplied.) Father of the spy from Reuben (Numbers 13:4 Σαμουὴλ υἱὸς Ζάκχυρ). Greek Ζάκχυρ, indeclinable; traditional English Zaccur.")))
+(lemma "Ζαβουλωνίτης" (sense name (person) (gloss "Zebulunite" "Zebulunites") (why "(LXX, supplied.) A man of Zebulun (Ζαβουλών), the declined gentilic: Αἰλὼμ ὁ Ζαβουλωνείτης (Judges 12:11-12, Swete's spelling with ει). Traditional English Zebulunite.")))
+
+(lemma "Ζακανάειμ" (sense name (gloss "Zakanaim") (why "(LXX, supplied.) A town of the hill country (Joshua 15:56), where the Hebrew has Zanoah, and Kain follows: perhaps the two in one. Greek Ζακανάειμ, indeclinable; transliterated, Zakanaim. For the owner.")))
+
+(lemma "Ζακάχ" (sense name (gloss "Zakach") (why "(LXX, supplied.) A royal town in the list of kings Joshua struck, βασιλέα Ζακάχ (Joshua 12:21-22), in a stretch where the Hebrew has Taanach, Megiddo, Kedesh and Jokneam in another order. Greek Ζακάχ, indeclinable, is not recognizably one of those names, so the Greek is transliterated, Zakach. For the owner: perhaps Taanach.")))
+
+(lemma "Ζάκχυρ"(sense name (gloss "Zaccur") (why "(LXX, supplied.) Father of the spy from Reuben (Numbers 13:4 Σαμουὴλ υἱὸς Ζάκχυρ). Greek Ζάκχυρ, indeclinable; traditional English Zaccur.")))
 
 (lemma "Ζαμβράμ" (sense name (gloss "Shimron") (why "(LXX, supplied.) A son of Issachar (Genesis 46:13), Greek Ζαμβράμ for the Hebrew Shimron, the same name in Greek letters: traditional English Shimron.")))
 
@@ -26,9 +32,19 @@
     (gloss "live" "lives" "lived" "living")
     (why "To live. The participle is \"living\": ψυχὴ ζῶσα \"living soul\" (Genesis 1:24; 2:7; 1 Corinthians 15:45), οἱ ζῶντες \"the living\" (Genesis 3:20).")))
 
+(lemma "Ζέβεε" (sense name (person) (gloss "Zebah") (why "(LXX, supplied.) A king of Midian, named with Zalmunna (Judges 8:5 τοῦ Ζέβεε καὶ Σελμανὰ βασιλέων Μαδιάμ; 8:21). Greek Ζέβεε, indeclinable, the same name in Swete's spelling; traditional English Zebah.")))
+
+(lemma "Ζεβούλ" (sense name (person) (gloss "Zebul") (why "(LXX, supplied.) Abimelech's overseer in Shechem (Judges 9:28 καὶ Ζεβούλ, ἐπίσκοπος αὐτοῦ; 9:30-41). Greek Ζεβούλ, indeclinable; traditional English Zebul.")))
+
 (lemma "Ζεβράν" (sense name (gloss "Zimran") (why "(LXX, supplied.) A son of Abraham and Keturah (Genesis 25:2); Greek Ζεβράν for the Hebrew Zimran, traditional English Zimran.")))
 
+(lemma "Ζείφ" (sense name (gloss "Ziph") (why "(LXX, supplied.) The wilderness and hill country where David hid from Saul, ἐν τῷ ὄρει Ζείφ (1 Kingdoms 23:14), ἐν τῇ καινῇ Ζείφ (23:15), the same name as the Hebrew Ziph; traditional English Ziph. Indeclinable.")))
+
+(lemma "Ζειφαῖος" (sense name (person) (gloss "Ziphite" "Ziphites") (why "(LXX, supplied.) A man of Ζείφ \"Ziph\": οἱ Ζειφαῖοι, who told Saul where David hid (1 Kingdoms 23:19; 26:1); traditional English Ziphites.")))
+
 (lemma "Ζέλφα" (sense name (gloss "Zilpah") (why "(LXX, supplied.) Leah's slave girl, given to Jacob (Genesis 29:24; 30:9-12), Greek Ζέλφα (accusative Ζέλφαν) for the Hebrew Zilpah; traditional English Zilpah.")))
+
+(lemma "ζέμα" (sense zema (gloss "zema") (why "(LXX, supplied.) ὅτι ἐποίησαν ζέμα καὶ ἀπόπτωμα ἐν Ἰσραήλ (Judges 20:6): taken here as the Hebrew zimmah (a shameful deed) transliterated, indeclinable, beside the Greek ἀπόπτωμα \"lapse\". The spelling is also the Greek noun ζέμα, \"a boiling, decoction\", which does not fit the verse. For the owner: keep the transliteration \"zema\", or render the Greek noun.")))
 
 (lemma "ζεύγνυμι" (sense yoke (verb "yoke" "yoked" "yoked") (gloss "yoke" "yoked" "yokes" "yoking") (why "(LXX, supplied.) To yoke, harness (Genesis 46:29, Joseph yoked his chariots). Shares \"yoke\" with the noun ζυγός; the verb is its action.")))
 
@@ -36,11 +52,14 @@
 
 (lemma "Ζεχρεί" (sense name (gloss "Zichri") (why "(LXX, supplied.) A son of Izhar (Exodus 6:21), Greek Ζεχρεί; traditional English Zichri.")))
 
+(lemma "Ζήβ" (sense name (person) (gloss "Zeeb") (why "(LXX, supplied.) A ruler of Midian, taken with Oreb (Judges 7:25 τὸν Ὠρὴβ καὶ τὸν Ζήβ; 8:3). Greek Ζήβ, indeclinable; traditional English Zeeb.")))
+
 (lemma "ζῆλος" (sense zeal (dative "in") (gloss "zeal" "zeals") (why "Zeal, jealous ardor, the noun of ζηλόω: God's ἐν τῷ ζήλῳ μου, and τὸν ζῆλον that Phinehas showed for him (Numbers 25:11); John 2:17; Romans 10:2. \"Zeal\" keeps it apart from ζηλοτυπία \"jealousy\" and ζήλωσις \"jealousness\".")))
 
 (lemma "ζηλόω" (sense envy (gloss "envy" "envied" "envies" "envying") (why "To be jealous of, envy (Genesis 26:14, the Philistines envied Isaac; 37:11; Acts 7:9, the patriarchs envied Joseph). The good sense, \"be zealous\" (1 Corinthians 12:31), will be its own sense beside ζηλωτής \"zealous\"."))
   (sense be-jealous (verb "be jealous of" "was jealous of" "been jealous of") (gloss "be jealous of" "was jealous of" "were jealous of" "been jealous of" "is jealous of" "being jealous of") (why "Of a husband over his wife, to be jealous of, suspect her (Numbers 5:14, 30 καὶ ζηλώσῃ τὴν γυναῖκα αὐτοῦ, beside πνεῦμα ζηλώσεως). \"Envy\" would say he wants what she has. Shares \"jealous\" with ζηλωτός (Exodus 34:14), its verbal adjective; the alignment shows which word the Greek has."))
-  (sense be-zealous (dative "for") (verb "be zealous" "was zealous" "been zealous") (gloss "be zealous" "was zealous" "were zealous" "been zealous" "is zealous" "being zealous") (why "To be zealous for someone, in the good sense: Phinehas ἐζήλωσεν τῷ θεῷ αὐτοῦ, \"was zealous for his God\", and ἐν τῷ ζηλῶσαί μου τὸν ζῆλον, \"in being zealous [with] my zeal\" (Numbers 25:11, 13); 1 Corinthians 12:31. Shares \"zealous\" with ζηλωτής, its noun of agent.")))
+  (sense be-zealous (dative "for") (verb "be zealous" "was zealous" "been zealous") (gloss "be zealous" "was zealous" "were zealous" "been zealous" "is zealous" "being zealous") (why "To be zealous for someone, in the good sense: Phinehas ἐζήλωσεν τῷ θεῷ αὐτοῦ, \"was zealous for his God\", and ἐν τῷ ζηλῶσαί μου τὸν ζῆλον, \"in being zealous [with] my zeal\" (Numbers 25:11, 13); 1 Corinthians 12:31. Shares \"zealous\" with ζηλωτής, its noun of agent."))
+  (sense jealous (intransitive) (verb "be jealous" "was jealous" "been jealous") (gloss "be jealous" "was jealous" "were jealous" "been jealous" "is jealous" "being jealous") (why "With no object, of God: to be jealous, not suffer a rival (Joshua 24:19 θεὸς ἅγιός ἐστιν, καὶ ζηλώσας οὗτος, \"and this one having been jealous\"). The same English as be-jealous without its \"of\", since nothing follows; shares \"jealous\" with ζηλωτός, as that sense says.")))
 
 (lemma "ζήλωσις" (sense jealousness (gloss "jealousness") (why "(LXX, supplied.) The being jealous, the action noun of ζηλόω: πνεῦμα ζηλώσεως \"spirit of jealousness\" coming on a husband (Numbers 5:14, 30). \"Jealousness\" keeps it apart from ζηλοτυπία \"jealousy\", the offering's name in the same law.")))
 
@@ -81,6 +100,7 @@
     (gloss "life")
     (why "ζωή, life itself, against βίος, livelihood or manner of life, which gets its own gloss. In Genesis 3:20 the Septuagint gives the woman's name as Ζωή, \"Life\" (capitalized as a name); see the note there.")))
 
+(lemma "ζωμός" (sense broth (gloss "broth" "broths") (why "(LXX, supplied.) The liquid meat is boiled in, broth: καὶ τὸν ζωμὸν ἔβαλεν ἐν τῇ χύτρᾳ (Judges 6:19), καὶ τὸν ζωμὸν ἐχόμενα ἔκχεε (6:20).")))
 (lemma "ζώνη" (sense belt (dative "with") (gloss "belt" "belts") (why "A belt, girdle worn around the waist (Matthew 3:4 ζώνην δερματίνην; Acts 21:11; Revelation 1:13): of the priests' woven belts (Exodus 28:4, 39-40; 29:9 ζώσεις αὐτοὺς ταῖς ζώναις \"you will gird them with the belts\"). \"Belt\" in both testaments; its verb ζώννυμι is \"gird\". Use this English in every tabernacle chapter.")))
 
 (lemma "ζώννυμι" (sense gird (object person) (gloss "gird" "girded" "girds" "girding") (why "To put a belt on, gird (John 21:18 ἐζώννυες σεαυτόν; Acts 12:8): ζώσεις αὐτοὺς ταῖς ζώναις \"you will gird them with the belts\" (Exodus 29:9). The verb of ζώνη \"belt\".")))
@@ -88,6 +108,8 @@
 (lemma "Ζωόβ" (sense name (gloss "Zoob") (why "(LXX, supplied.) Τὴν Ζωὸβ ἐφλόγισεν (Numbers 21:14), in the words quoted from the book of the War of the Lord, where the Hebrew has Waheb. The Greek gives a different name, so the English transcribes the Greek (rule 8). Indeclinable.")))
 
 (lemma "ζωογονέω" (sense keep-alive (verb "keep alive" "kept alive" "kept alive") (gloss "keep alive" "kept alive" "keeps alive" "keeping alive") (why "To give life, preserve alive, let live (Exodus 1:17-18, 22, the midwives kept the males alive; Luke 17:33; Acts 7:19 εἰς τὸ μὴ ζωογονεῖσθαι, of the same story). From ζωή \"life\" + γόνος; kept apart from ζάω \"live\" and περιποιέω \"preserve\".")) (sense bear-alive (intransitive) (verb "bear alive" "bore alive" "borne alive") (gloss "bear alive" "bore alive" "borne alive" "bears alive" "bearing alive") (why "(LXX sense.) To bring forth living young, of animals: ἀνὰ μέσον τῶν ζωογονούντων τὰ ἐσθιόμενα, between the live-bearing creatures that are eaten and those not eaten (Leviticus 11:47). Not \"keep alive\", which would make the animals preserve the eaten ones.")))
+
+(lemma "ζωοποιέω" (sense make-alive (verb "make alive" "made alive" "made alive") (gloss "make alive" "made alive" "makes alive" "making alive") (why "To make alive (ζωός + ποιέω), give life; in Judges 21:14 to spare alive, τὰς γυναῖκας ἃς ἐζωοποίησαν, the women of Jabesh-gilead kept from the ban; John 5:21; Romans 4:17; 1 Corinthians 15:22. \"Make alive\" keeps the compound's parts and stays apart from ζωογονέω \"keep alive\" and ζωγρέω \"catch alive\".")))
 
 (lemma "ζῷον"
   (sense animal

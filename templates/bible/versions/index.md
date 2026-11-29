@@ -10,7 +10,7 @@ and download at their leisure.
   [read the full text](/bible/versions/kjv/text/)
 - [Berean Standard Bible](/bible/versions/bsb) —
   [read the full text](/bible/versions/bsb/text/)
-- [Greek Source Bible](/bible/versions/gsb) — our own translation from
+- [Greek Source Bible](/bible/versions/gsb) (a.k.a. the New James Version) — our own translation from
   the Greek, in progress; [read the full text](/bible/versions/gsb/text/),
   the [study edition](/bible/versions/gsb/study/) with the Greek, or
   [download the data](/bible/versions/gsb/data/)

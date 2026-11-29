@@ -310,7 +310,7 @@
     ("them," 12)
     ("and" 16)
     ("they were keeping alive" (17 keep-alive "ζωογονέω"))
-    ("the male" 18 19)
+    ("the males" 18 19)
     ("[ones].")))
 
 (verse 18
@@ -332,7 +332,7 @@
     ("matter" (14 absorbed) 15)
     ("and" 17)
     ("you were keeping alive" (18 keep-alive "ζωογονέω"))
-    ("the male" 19 20)
+    ("the males" 19 20)
     ("[ones]?")))
 
 (verse 19

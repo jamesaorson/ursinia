@@ -146,8 +146,8 @@
   (status draft)
   (literal
     ("And" 1)
-    ("he/she/it turned again" 2)
     ("all" 3)
+    ("turned again" 2)
     ("as many as" 4)
     ("was" 5)
     ("to him/it" 6)

@@ -24,13 +24,27 @@
 
 (lemma "ἡδυσμός" (sense sweetening (gloss "sweetening") (why "(LXX, supplied.) A sweetening, seasoning, from ἡδύνω (Exodus 30:34 χαλβάνην ἡδυσμοῦ, \"galbanum of sweetening\"). Kept apart from ἥδυσμα \"spice\", of the same root.")))
 
-(lemma "ἥκω" (sense come (actor person) (gloss "come" "came" "comes" "coming") (why "To have come, come (Exodus 20:24; John 8:42). Shares \"come\" with ἔρχομαι until the two are separated.")))
+(lemma "ἥκω" (sense come (actor person) (intransitive) (gloss "come" "came" "comes" "coming") (why "To have come, come (Exodus 20:24; John 8:42). Shares \"come\" with ἔρχομαι until the two are separated.")))
 
-(lemma "Ἠλᾶς" (sense name (gloss "Elah") (why "(LXX, supplied.) A chief of Esau (Genesis 36:41), Greek Ἠλᾶς; traditional English Elah.")))
+(lemma "Ἠλά" (sense name (gloss "Elah") (why "(LXX, supplied.) The valley where David struck Goliath, ἐν τῇ κοιλάδι Ἠλά (1 Kingdoms 21:9). Indeclinable; traditional English Elah. The same English as Ἠλᾶς, a chief of Esau, as the Hebrew names are alike.")))
+
+(lemma "Ἠλάδ" (sense name (gloss "Elad") (why "(LXX, supplied.) A royal town in the list of kings Joshua struck, βασιλέα Ἠλάδ (Joshua 12:16), where the Hebrew names Makkedah and Bethel. Greek Ἠλάδ, indeclinable, is neither name, so the Greek is transliterated, Elad. For the owner.")))
+
+(lemma "Ἠλᾶς"(sense name (gloss "Elah") (why "(LXX, supplied.) A chief of Esau (Genesis 36:41), Greek Ἠλᾶς; traditional English Elah.")))
+
+(lemma "Ἠλεί" (sense name (gloss "Eli") (why "(LXX, supplied.) Eli the priest at Shiloh, father of Hophni and Phinehas (1 Kingdoms 1-4), Greek Ἠλεί for the Hebrew Eli: the same name in Swete's spelling (ει for ι), so traditional English Eli. Not Ἠλί/Ἠλεί of Matthew 27:46, the Hebrew \"my God\".")))
+
+(lemma "Ἠλείου" (sense name (gloss "Elihu") (why "(LXX, supplied.) Elkanah's great-grandfather, υἱοῦ Ἠλείου (1 Kingdoms 1:1), where the Hebrew has Elihu: the same name, so traditional English Elihu. Unsure whether Swete's form is an indeclinable name or the genitive of a declined Ἠλείας; it stands here as printed. Not Ἠλίας, Elijah.")))
+
+(lemma "ἡλιάζω" (sense sun (verb "sun" "sunned" "sunned") (gloss "sun" "sunned" "suns" "sunning") (why "(LXX, supplied.) To set in the sun, expose to the sun, the simple verb of ἐξηλιάζω \"expose\": τῶν ἡλιασθέντων (2 Kingdoms 21:14), the bones of the men exposed at Gibeon. \"Sun\" is the verb of ἥλιος \"sun\", shared deliberately: the Greek verb is made from the noun.")))
 
 (lemma "ἥλιος"(sense sun (gloss "sun" "suns") (why "The sun (Genesis 15:12, 17; Matthew 5:45). Genesis 1:16 calls it the \"great luminary\" (φωστήρ) without naming it.")))
 
 (lemma "Ἡλίου" (sense name (gloss "Sun") (why "(LXX, supplied.) The first part of the city name Ἡλίου πόλις, \"city of [the] Sun\" (Heliopolis, the Hebrew On; Genesis 46:20), which Swete capitalizes as a name. Chosen by a word override, because the lowercase form ἡλίου is the sun itself (ἥλιος).")))
+
+(lemma "ἧλος" (sense nail (gloss "nail" "nails") (why "(LXX, supplied.) A nail, spike of metal: εἰς ἥλους ἐν ταῖς πτέρναις ὑμῶν (Joshua 23:13); John 20:25, the print of the nails. Shares \"nail\" with ὄνυξ's sense nail (a hoof's horn), unavoidably: \"spike\" is σκόλοψ and \"peg\" πάσσαλος; the alignment shows which word the Greek has.")))
+
+(lemma "Ἠλωνμαωνεμείν" (sense name (gloss "Elon-meonenim") (why "(LXX, supplied.) The way the second company came by: διὰ ὁδοῦ Ἠλωνμαωνεμείν (Judges 9:37), the Hebrew \"oak of the diviners\" (Elon-meonenim) kept as one name in Greek letters, indeclinable. The Greek makes it a name, so the English keeps it a name, in the traditional transliteration Elon-meonenim.")))
 
 (lemma "ἡμέρα"
   (sense day
@@ -61,6 +75,14 @@
 
 (lemma "Ἠσαῦ" (sense name (gloss "Esau") (why "Isaac's elder son, Jacob's twin (Genesis 25:25-36:43; Romans 9:13; Hebrews 11:20; 12:16). Greek Ἠσαῦ (Swete prints the grave Ἠσαὺ before another word), traditional English Esau, the same in both testaments.")))
 
-(lemma "ἡσυχάζω" (sense be-still (gloss "be still" "was still" "were still" "is still") (why "To be quiet, be still, rest (Luke 23:56). Genesis 4:7 ἡσύχασον, \"be still\".")))
+(lemma "ἥσσων" (sense less (comparative "less") (gloss "less") (why "(LXX, supplied.) Less, inferior, the comparative used with κακός; Attic ἥττων: ὅτι οὐχ ἧττον ὑμῶν εἰσιν \"that they are not less than you\" (1 Kingdoms 30:24); 2 Corinthians 12:15 ἧσσον. \"Less\" is itself the comparative English.")))
 
-(lemma "ἠχέω" (sense resound (intransitive) (gloss "resound" "resounded" "resounds" "resounding") (why "To sound, ring out, resound (Exodus 19:16, φωνὴ τῆς σάλπιγγος ἤχει μέγα, \"[the] voice of the trumpet was resounding great\"; 1 Corinthians 13:1, χαλκὸς ἠχῶν). (LXX form supplied.)")))
+(lemma "ἡσυχάζω" (sense be-still (gloss "be still" "was still" "were still" "is still" "are still" "being still" "been still") (why "To be quiet, be still, rest (Luke 23:56). Genesis 4:7 ἡσύχασον, \"be still\".")))
+
+(lemma "ἡσυχία" (sense quiet (gloss "quiet") (why "Quiet, rest, stillness, the noun of ἡσυχάζω (Joshua 5:8 περιτμηθέντες δὲ ἡσυχίαν εἶχον, the circumcised keeping still while they healed; Acts 22:2; 2 Thessalonians 3:12; 1 Timothy 2:11). \"Quiet\" keeps it apart from the verb's \"be still\" and from ἀνάπαυσις \"rest\".")))
+
+(lemma "Ἠτάμ" (sense name (gloss "Etam") (why "(LXX, supplied.) The rock where Samson stayed, ἐν τρυμαλιᾷ τῆς πέτρας Ἠτάμ (Judges 15:8, 11). Indeclinable; traditional English Etam, the same English as Αἰτάν, the town of Joshua 15:59a, as the Hebrew names are one.")))
+
+(lemma "ἠχέω"(sense resound (intransitive) (gloss "resound" "resounded" "resounds" "resounding") (why "To sound, ring out, resound (Exodus 19:16, φωνὴ τῆς σάλπιγγος ἤχει μέγα, \"[the] voice of the trumpet was resounding great\"; 1 Corinthians 13:1, χαλκὸς ἠχῶν). (LXX form supplied.)")))
+
+(lemma "ἦχος" (sense sound (gloss "sound" "sounds") (why "A sound, noise, roar (the noun of ἠχέω \"resound\"): Τίς ἡ φωνὴ τοῦ ἤχους τούτου; \"What [is] the voice of this sound?\" (1 Kingdoms 4:15); Luke 21:25; Acts 2:2; Hebrews 12:19. \"Sound\" keeps it apart from φωνή \"voice\".")))

@@ -99,7 +99,7 @@
   (literal
     ("and" 1)
     ("to the sons" 2 3)
-    ("of his/its" 6)
+    ("of his" 6)
     ("concubines" (4 absorbed) (5 concubine "παλλακή"))
     ("Abraham" 8)
     ("gave" 7)

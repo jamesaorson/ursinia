@@ -99,7 +99,7 @@ ursinia-vff`). Use `bd` for all task tracking, as the root `AGENTS.md` says.
 10. **Workflow:** the agent drafts a chapter with its decision notes, marked
     `draft`; the owner reviews and overrules; only the owner's review makes a
     verse `reviewed`. Never mark your own draft reviewed.
-11. **Name:** Greek Source Bible, GSB.
+11. **Name:** Greek Source Bible, GSB. Second, colloquial name (owner, 2026-11-28, a joke on the KJV/NKJV): New James Version, NJV. The formal name stays primary; NJV appears beside it on the landing page and the versions list.
 12. **Be upfront on the page** about limits: Swete essentially follows one
     manuscript (Vaticanus); the work is drafted with AI assistance and
     reviewed by the owner. The approved "Why do this?" wording lives in

@@ -351,7 +351,9 @@ first sense), ENGLISH the word's segment joined to its (cont n) segments by
 
 (define (name-table glosses)
   "Alist of proper name -> the lemmas that may stand behind it: every
-capitalized gloss of a sense named `name`, plus \"God\" and \"Lord\"."
+capitalized gloss of a sense named `name`, or of any sense of a capitalized
+lemma (a name's second sense, Θαμνά `timnah` \"Timnah\", is still a name;
+ἐγώ \"I\" is not), plus \"God\" and \"Lord\"."
   (let ((pairs (hash-fold
                 (lambda (lemma senses acc)
                   (append (append-map
@@ -359,7 +361,10 @@ capitalized gloss of a sense named `name`, plus \"God\" and \"Lord\"."
                              ((name gs . _)
                               (filter-map (lambda (g)
                                             (and (or (member g '("God" "Lord"))
-                                                     (and (eq? name 'name) (not (string-null? g))
+                                                     (and (or (eq? name 'name)
+                                                              (and (not (string-null? lemma))
+                                                                   (char-upper-case? (string-ref lemma 0))))
+                                                          (not (string-null? g))
                                                           (char-upper-case? (string-ref g 0))))
                                                  (cons g lemma)))
                                           gs)))

@@ -6,12 +6,20 @@
 
 (lemma "ξανθός" (sense yellow (gloss "yellow") (why "(LXX, supplied.) Yellow, golden, of hair: περὶ τῆς τριχὸς τῆς ξανθῆς (Leviticus 13:36).")))
 
+(lemma "ξένος" (sense guest (person) (gloss "guest" "guests") (why "A stranger received as a guest, one invited: μετὰ ταῦτα ἐσθίουσιν οἱ ξένοι, the invited eat after the blessing (1 Kingdoms 9:13); Romans 16:23 ὁ ξένος μου, \"my host\". The sense \"stranger, foreigner\" (Matthew 25:35) will be its own; γιώρας has \"stranger\"."))
+  (sense outsider (person) (gloss "outsider" "outsiders") (why "One from outside, a foreigner among a people not his own: Ruth to Boaz, καὶ ἐγώ εἰμι ξένη, \"and I am outsider\" (Ruth 2:10); Matthew 25:35; Ephesians 2:19. \"Outsider\" because γιώρας has \"stranger\", ἀλλόφυλος \"foreigner\" and ἀλλογενής \"alien\". Chosen by form row or override.")))
+
+(lemma "ξένιον" (sense guest-gift (gloss "guest gift" "guest gifts") (plural "guest gifts") (why "(LXX, supplied.) A gift given to a guest or host (ξένος \"stranger, guest\"), and so a present brought by a subject: Moab and the Syrian became David's εἰς δούλους φέροντας ξένια (2 Kingdoms 8:2, 6). \"Guest gift\" keeps the root ξένος and keeps it apart from δῶρον \"gift\".")))
+
 (lemma "ξηραίνω" (sense dry-up (gloss "dry up" "dried up" "dries up" "drying up") (why "To dry up; passive, to be dried up, wither (Genesis 8:7, 14, the earth was dried up; Mark 11:20-21, the fig tree dried up). \"Dry up\" keeps it apart from the adjective ξηρός \"dry\".")))
 
+(lemma "ξηρασία" (sense dryness (gloss "dryness") (why "(LXX, supplied.) Dryness, the state of being dry (ξηρός \"dry\"): ἐὰν δρόσος γένηται ἐπὶ τὸν πόκον μόνον καὶ ἐπὶ πᾶσαν τὴν γῆν ξηρασία (Judges 6:37, 39-40), Gideon's sign.")))
 (lemma "ξηρός"
   (sense dry
     (gloss "dry")
     (why "Dry. ἡ ξηρά (feminine, understood γῆ) is \"the dry [land]\" (Genesis 1:9-10; Hebrews 11:29).")))
+
+(lemma "ξίφος" (sense blade (dative "with") (gloss "blade" "blades") (why "(LXX, supplied.) A sword, the straight two-edged blade: ἐν στόματι ξίφους, \"in mouth of blade\" (Joshua 10:30-39), in the same formula where 10:28 has μαχαίρας. \"Blade\" keeps it apart from ῥομφαία \"sword\" and μάχαιρα \"short sword\".")))
 
 (lemma "ξύλινος" (sense wooden (gloss "wooden") (why "Made of wood, wooden (Deuteronomy 10:1, κιβωτὸν ξυλίνην; 2 Timothy 2:20; Revelation 9:20). The adjective of ξύλον. (LXX form supplied.)")))
 
