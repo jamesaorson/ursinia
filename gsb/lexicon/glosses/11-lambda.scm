@@ -83,11 +83,15 @@
 
 (lemma "λαμπηνικός" (sense covered (gloss "covered") (why "(LXX, supplied.) Of a λαμπήνη, a covered carriage: ἁμάξας λαμπηνικάς \"covered wagons\" (Numbers 7:3). \"Covered\" names what the word adds to ἅμαξα \"wagon\"; it is no form of a verb of covering.")))
 
+(lemma "λαμπρότης" (sense splendor (gloss "brilliance" "brilliances") (why "(LXX form supplied.) Brightness, splendor (λαμπρός): ἐν ταῖς λαμπρότησι τῶν ἁγίων (Psalm 109:3); Acts 26:13 of the light from heaven. \"Brilliance\" because φέγγος has \"brightness\" and καλλονή \"splendor\"; the sense keeps its first name, splendor.")))
+
 (lemma "λαμπτήρ" (sense lantern (gloss "lantern" "lanterns") (why "(LXX, supplied.) A lantern, light, beacon (λάμπω \"shine\"): λαμπτῆρα δόλου πυρσεύσει κακοῖς (Proverbs 16:28), λαμπτὴρ δὲ ἀσεβῶν (21:4). \"Lantern\" because λαμπάς has \"torch\" and λύχνος \"lamp\".")))
 
 (lemma "λάμπω" (sense shine (intransitive) (gloss "shine" "shone" "shines" "shining") (why "(LXX form supplied.) To give light, shine: αἱ δὲ ὁδοὶ τῶν δικαίων ὁμοίως φωτὶ λάμπουσιν (Proverbs 4:18; Matthew 5:15-16; 2 Corinthians 4:6). The simple verb of ἐκλάμπω \"shine out\" and διαφωτίζω \"shine through\".")))
 
 (lemma "λανθάνω" (sense escape-notice (intransitive) (verb "escape notice" "escaped notice" "escaped notice") (gloss "escape notice" "escaped notice" "escapes notice" "escaping notice") (why "To escape notice, be unseen: καὶ λάθῃ ῥῆμα ἐξ ὀφθαλμῶν τῆς συναγωγῆς \"and a matter escape notice from eyes of the congregation\" (Leviticus 4:13); Mark 7:24; Luke 8:47; Hebrews 13:2. \"Escape notice\" keeps it apart from κρύπτω \"hide\".")))
+
+(lemma "λαξευτήριον" (sense stone-chisel (gloss "stone-chisel" "stone-chisels") (why "(LXX, supplied.) A stonecutter's tool, from λαξεύω \"chisel\": ἐν πελέκει καὶ λαξευτηρίῳ κατέρραξαν αὐτήν (Psalm 73:6), the doors of the sanctuary hacked down. \"Stone-chisel\" keeps the noun apart from the verb's \"chisel\" and from πέλεκυς \"axe\" beside it.")))
 
 (lemma "λαξευτός" (sense chisel-cut (gloss "chisel-cut") (why "(LXX, supplied.) Cut in stone, hewn (λαξεύω \"chisel\"): ἀπὸ Ἀσηδὼθ τὴν λαξευτήν (Deuteronomy 4:49), the Greek rendering the name Pisgah as \"the hewn [one]\"; Luke 23:53 ἐν μνήματι λαξευτῷ. \"Chisel-cut\" keeps the link with λαξεύω and stays apart from τμητός \"hewn\".")))
 
@@ -274,11 +278,15 @@
 
 (lemma "λιμαγχονέω" (sense starve (gloss "starve" "starved" "starves" "starving") (why "(LXX, supplied.) To starve, afflict with hunger (Deuteronomy 8:3, καὶ ἐκάκωσέν σε καὶ ἐλιμαγχόνησέν σε, before the manna). Beside λιμός \"famine\".")))
 
+(lemma "λιμήν" (sense harbor (gloss "harbor" "harbors") (why "(LXX form supplied.) A harbor: ἔθετο ἔρημον εἰς λιμένας ὑδάτων (Psalm 106:35, where the Hebrew has pools); Acts 27:8, 12. Kept apart from λίμνη \"lake\".")))
+
 (lemma "λίμνη" (sense lake (gloss "lake" "lakes") (why "A pool, lake: ὀφθαλμοί σου ὡς λίμναι ἐν Ἐσεβών (Song 7:4); Luke 5:1 τὴν λίμνην Γεννησαρέτ; Revelation 19:20. \"Lake\" because \"pool\" is κολυμβήθρα's. (LXX form supplied.)")))
 
 (lemma "λιμοκτονέω" (sense famish (gloss "famish" "famished" "famishes" "famishing") (why "(LXX, supplied.) To kill with hunger (λιμός + κτείνω): οὐ λιμοκτονήσει Κύριος ψυχὴν δικαίαν (Proverbs 10:3). \"Famish\" because \"starve\" is λιμαγχονέω's.")))
 
 (lemma "λιμός" (sense famine (gloss "famine" "famines") (why "Hunger, famine (Genesis 12:10; Luke 4:25; 15:14).")))
+
+(lemma "λιμώσσω" (sense go-hungry (intransitive) (verb "go hungry" "went hungry" "gone hungry") (gloss "go hungry" "went hungry" "gone hungry" "goes hungry" "going hungry") (why "(LXX, supplied.) To suffer hunger, be famished (λιμός \"famine\"): καὶ λιμώξουσιν ὡς κύων (Psalm 58:7, 15). \"Go hungry\" because πεινάω has \"hunger\", λιμοκτονέω \"famish\" and λιμαγχονέω \"starve\".")))
 
 (lemma "λίνον" (sense flax (gloss "flax" "flaxes") (why "Flax, and what is made of it, linen, a wick (Exodus 9:31 τὸ δὲ λίνον καὶ ἡ κριθὴ ἐπλήγη, the flax struck by the hail; Matthew 12:20 quoting Isaiah 42:3; Revelation 15:6).")))
 
@@ -293,6 +301,8 @@
 (lemma "λίπασμα" (sense fat-thing (gloss "fat thing" "fat things") (why "(LXX, supplied.) Something fat or rich, rich food (λίπος \"fat\", λιπαίνω \"make sleek\"): φάγετε λιπάσματα καὶ πίετε γλυκάσματα (2 Esdras 18:10). \"Fat thing\" keeps it apart from στέαρ and πιότης \"fatness\"; paired with γλύκασμα \"sweet thing\".")))
 
 (lemma "λίσσομαι" (sense supplicate (gloss "supplicate" "supplicated" "supplicates" "supplicating") (why "(LXX, supplied.) To beg, pray: λίσσομαι κάμνων (Job 17:2). \"Supplicate\" because παραιτέομαι has \"implore\", καταδέομαι \"entreat\", ἀξιόω \"beseech\" and δικάζω \"plead\".")))
+
+(lemma "λιτανεύω" (sense importune (gloss "importune" "importuned" "importunes" "importuning") (why "(LXX, supplied.) To beg, pray earnestly to: τὸ πρόσωπόν σου λιτανεύσουσιν οἱ πλούσιοι τοῦ λαοῦ (Psalm 44:13). \"Importune\" because καταδέομαι has \"entreat\", ἱκετεύω and λίσσομαι \"supplicate\", παραιτέομαι \"implore\", ἀξιόω \"beseech\", δέομαι \"beg\" and εὔχομαι \"petition\". For the owner.")))
 
 (lemma "λιχήν" (sense lichen (gloss "lichen" "lichens") (why "(LXX, supplied.) A scaly eruption on the skin, tetter (Leviticus 21:20 of a man, 22:22 of a beast; Swete spells λιχ-). The English medical word \"lichen\" comes from this Greek word; the readable layer may want a plainer one.")))
 
@@ -387,6 +397,8 @@
 (lemma "λυτρών" (sense privy (gloss "privy" "privies") (why "(LXX, supplied.) καὶ ἐπάταξεν αὐτὸν εἰς λυτρῶνας ἕως τῆς ἡμέρας ταύτης (4 Kingdoms 10:27), the house of Baal turned to a place of shame. The word is uncertain: apparently a form of λουτρών, a washing place, and the context asks for a privy. \"Privy\" is the reading taken; for the owner.")))
 
 (lemma "λύτρωσις"(sense ransoming (gloss "ransoming" "ransomings") (why "The act of setting free for a ransom (λυτρόω \"redeem\", λύτρον \"ransom\"): Numbers 18:16 ἡ λύτρωσις αὐτοῦ, the ransoming of a firstborn at a month old; Luke 1:68; 2:38; Hebrews 9:12. \"Ransoming\" because ἐκλύτρωσις has \"redemption\". (LXX form supplied.)")))
+
+(lemma "λυτρωτής" (sense redeemer (person) (gloss "redeemer" "redeemers") (why "(LXX form supplied.) One who ransoms, the agent noun of λυτρόω \"redeem\": ὁ θεὸς ὁ ὕψιστος λυτρωτὴς αὐτῶν ἐστίν (Psalm 77:35); Acts 7:35, of Moses.")))
 
 (lemma "λυτρωτός" (sense redeemable (gloss "redeemable") (why "(LXX, supplied.) Able to be redeemed: λυτρωταὶ διὰ παντὸς ἔσονται (Leviticus 25:31-32), of houses in unwalled villages and of the Levites' houses. The verbal adjective of λυτρόω \"redeem\".")))
 

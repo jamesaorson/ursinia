@@ -820,7 +820,7 @@
     ("in" 10)
     ("your" 13)
     ("name" (11 absorbed) 12)
-    ("I will pluck;" 14)))
+    ("I will sing praise;" (14 sing-praise))))
 
 (verse 51
   (status draft)

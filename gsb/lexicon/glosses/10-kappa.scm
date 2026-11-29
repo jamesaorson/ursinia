@@ -67,6 +67,8 @@
     (gloss "be fitting" "is fitting" "was fitting" "been fitting" "being fitting")
     (why "Impersonal: it is fitting, proper (Genesis 19:31 ὡς καθήκει πάσῃ τῇ γῇ; Acts 22:22; Romans 1:28 τὰ μὴ καθήκοντα).")))
 
+(lemma "καθηλόω" (sense nail-down (verb "nail down" "nailed down" "nailed down") (gloss "nail down" "nailed down" "nails down" "nailing down") (why "(LXX, supplied.) To nail fast (κατά + ἧλος \"nail\"): καθήλωσον ἐκ τοῦ φόβου σου τὰς σάρκας μου (Psalm 118:120, the Hebrew \"my flesh shudders\"). Kept apart from διηλόω.")))
+
 (lemma "κάθημαι" (sense be-seated (verb "be seated" "was seated" "been seated") (gloss "be seated" "is seated" "are seated" "was seated" "were seated" "been seated" "being seated") (why "To be seated, sit (Genesis 18:1 καθημένου αὐτοῦ ἐπὶ τῆς θύρας, as he was seated at the door; Matthew 9:9; Revelation 4:2). \"Be seated\" keeps the state apart from καθίζω \"sit\" (sit down).")))
 
 (lemma "καθιζάνω" (sense set-down (verb "set down" "set down" "set down") (gloss "set down" "sets down" "setting down") (why "(LXX, supplied.) To cause to sit, seat (a later form of καθίζω): καὶ παρὰ δυνάσταις καθιζάνει αὐτόν (Proverbs 18:16). \"Set down\" because ἕδρα has the noun \"seat\" and καθίζω \"sit\".")))
@@ -171,6 +173,8 @@
 
 (lemma "κακός" (sense bad (gloss "bad") (why "Bad, harmful; τὰ κακά, bad things, harm (Genesis 19:19 μὴ καταλάβῃ με τὰ κακά; Romans 12:17, 21). \"Bad\" because πονηρός has \"evil\".")))
 
+(lemma "κακουργία" (sense villainy (gloss "villainy" "villainies") (why "(LXX, supplied.) Evil-doing, villainy (κακοῦργος, κακός + ἔργον): ἀποκατάστησον τὴν ψυχήν μου ἀπὸ τῆς κακουργίας αὐτῶν (Psalm 34:17). \"Villainy\" because κακοποίησις has \"evildoing\" and κακία, πονηρία their own words.")))
+
 (lemma "κακοῦργος" (sense malefactor (person) (gloss "malefactor" "malefactors") (why "An evildoer, criminal (κακός + ἔργον): εὑρίσκομεν οὐ κακούργους ὄντας (Esther E:15); Luke 23:32-33, 39. \"Malefactor\" as the KJV at Luke 23:32.")))
 
 (lemma "κακουχέω" (sense maltreat (gloss "maltreat" "maltreated" "maltreats" "maltreating") (why "(LXX form supplied.) To treat badly, afflict (κακός + ἔχω): Abiathar ἐκακουχήθη in all that David suffered (3 Kingdoms 2:26); Hebrews 11:37; 13:3 κακουχούμενοι. \"Maltreat\" keeps it apart from κακόω \"mistreat\" and θλίβω \"afflict\".")))
@@ -203,6 +207,8 @@
     (why "To call, name, summon. Passive \"will be called\" (Genesis 2:23).")))
 
 (lemma "καλλιόω" (sense embellish (gloss "embellish" "embellished" "embellishes" "embellishing") (why "(LXX, supplied.) To make beautiful (κάλλος \"beauty\"); passive, to be made fair: τί ἐκαλλιώθησαν μαστοί σου (Song 4:10). \"Embellish\" because \"make beautiful\" is ὡραιόω's, \"beautify\" καλλωπίζω's, \"fair\" καλός's and \"lovely\" προσφιλής's. For the owner.")))
+
+(lemma "καλλονή" (sense splendor (gloss "splendor" "splendors") (why "(LXX, supplied.) Beauty, splendor, a thing's pride (κάλλος \"beauty\"): τὴν καλλονὴν Ἰακὼβ ἣν ἠγάπησεν (Psalm 46:5); 77:61, his splendor into the hands of the enemy. \"Splendor\" because κάλλος has \"beauty\", ὡραιότης \"beautifulness\" and εὐπρέπεια \"seemliness\".")))
 
 (lemma "κάλλος" (sense beauty (gloss "beauty") (why "(LXX, supplied.) Beauty (Genesis 49:21, Naphtali yielding beauty in the produce). Kept apart from καλός \"good\" and ὡραῖος.")))
 
@@ -320,6 +326,8 @@
     (gloss "fruitful")
     (why "(LXX, supplied.) Fruit-bearing, fruitful (Genesis 1:11-12, ξύλον κάρπιμον). Not in the New Testament.")))
 
+(lemma "καρποφόρος" (sense fruit-bearing (gloss "fruit-bearing") (why "(LXX, supplied.) Bearing fruit (καρπός + φέρω): γῆν καρποφόρον εἰς ἅλμην (Psalm 106:34); Jeremiah 2:21; Acts 14:17 καιροὺς καρποφόρους. \"Fruitful\" would blur it with κάρπιμος; fruit-bearing shows both parts.")))
+
 (lemma "καρπωτός" (sense wrist-length (gloss "wrist-length") (why "(LXX, supplied.) Reaching to the wrist (καρπός \"wrist\"), of a long-sleeved tunic: 2 Kingdoms 13:18-19 χιτὼν καρπωτός, the robe of the king's virgin daughters. \"Wrist-length\" gives the Greek's picture without choosing a color or ornament.")))
 
 (lemma "καρτερέω" (sense hold-out (intransitive) (verb "hold out" "held out" "held out") (gloss "hold out" "held out" "holds out" "holding out") (why "To be steadfast, endure: Μέχρι τίνος καρτερήσεις λέγων (Job 2:9a), Job's wife; Hebrews 11:27 τὸν γὰρ ἀόρατον ὡς ὁρῶν ἐκαρτέρησεν. Hold out, kept apart from ὑποφέρω \"endure\", ὑπομένω \"wait\" and προσκαρτερέω \"persevere\".")))
@@ -357,6 +365,8 @@
 (lemma "κάρφος" (sense twig (gloss "twig" "twigs") (why "A dry stalk, twig, chip (Genesis 8:11, φύλλον ἐλαίας κάρφος, a leaf of olive, a twig, in the dove's mouth). The New Testament's speck in the eye (Matthew 7:3-5) is the same word; it will become its own sense there, or take \"twig\" with a note.")))
 
 (lemma "Κασία" (sense name (gloss "Keziah") (why "(LXX, supplied.) Job's second daughter, τὴν δὲ δευτέραν Κασίαν (Job 42:14), accusative. The Greek is the word for the spice cassia, as the Hebrew Keziah is: the same name, traditional English Keziah. For the owner (\"Cassia\" if the Greek is held to translate rather than transliterate).")))
+
+(lemma "κασία" (sense cassia (gloss "cassia") (why "(LXX, supplied.) Cassia, a fragrant bark like cinnamon: σμύρνα καὶ στακτὴ καὶ κασία ἀπὸ τῶν ἱματίων σου (Psalm 44:9). The traditional English name of the spice.")))
 
 (lemma "κασσίτερος" (sense tin (gloss "tin") (why "(LXX, supplied.) Tin, among the metals that must pass through fire (Numbers 31:22 καὶ μολίβου καὶ κασσιτέρου, \"and of lead and of tin\").")))
 
@@ -409,6 +419,8 @@
 
 (lemma "καταγελάω" (sense laugh-at (verb "laugh at" "laughed at" "laughed at") (genitive "") (gloss "laugh at" "laughed at" "laughs at" "laughing at") (why "To laugh at, deride, with the genitive (Matthew 9:24 κατεγέλων αὐτοῦ); passive, to be laughed at (Genesis 38:23, Judah: μή ποτε καταγελασθῶμεν, \"lest we be laughed at\"). Kept with γελάω \"laugh\".")))
 
+(lemma "καταγέλως" (sense laughingstock (gloss "laughingstock" "laughingstocks") (why "(LXX, supplied.) An object of laughter, a mockery (καταγελάω \"laugh at\"): μυκτηρισμὸν καὶ καταγέλωτα τοῖς κύκλῳ ἡμῶν (Psalm 43:14). \"Laughingstock\" keeps it apart from γέλως \"laughter\", μυκτηρισμός \"derision\" and ὀνειδισμός \"disgrace\" in the same verse.")))
+
 (lemma "καταγίνομαι" (sense spend-time (intransitive) (verb "spend time" "spent time" "spent time") (gloss "spend time" "spent time" "spends time" "spending time") (why "(LXX, supplied.) To be busy in a place, live, stay (Exodus 10:23 ἐν πᾶσιν οἷς κατεγίνοντο, light for Israel wherever they were). \"Spend time\" keeps it apart from οἰκέω \"dwell\", κατοικέω \"reside\" and μένω \"stay\".")))
 
 (lemma "καταγινώσκω" (sense condemn (genitive "") (gloss "condemn" "condemned" "condemns" "condemning") (why "To know against, find guilty, condemn, with the genitive of the person: καὶ δικαιώσωσιν τὸ δίκαιον καὶ καταγνῶσιν τοῦ ἀσεβοῦς (Deuteronomy 25:1), the judges clearing the righteous and condemning the impious; Galatians 2:11; 1 John 3:20-21. \"Condemn\" against δικαιόω \"justify\". (LXX form supplied.)")))
@@ -427,6 +439,8 @@
 
 (lemma "καταδέω" (sense tie-down (verb "tie down" "tied down" "tied down") (gloss "tie down" "tied down" "ties down" "tying down") (why "(LXX, supplied.) To tie down, bind fast, a compound of δέω \"tie\": of an open vessel, ὅσα οὐχὶ δεσμὸν καταδέδεται ἐν αὐτῷ \"as many as have not been tied down [with] binding on it\" (Numbers 19:15); Luke 10:34, of binding up wounds. \"Tie down\" renders the κατα- and keeps it apart from δέω.")))
 
+(lemma "καταδιαιρέω" (sense divide-asunder (verb "divide asunder" "divided asunder" "divided asunder") (gloss "divide asunder" "divided asunder" "divides asunder" "dividing asunder") (why "(LXX, supplied.) To divide down through, part, distinguish (κατά + διαιρέω \"divide\"): καταδιέλεσθε τὰς βάρεις αὐτῆς (Psalm 47:14), \"divide asunder her palaces\", go through them part by part; καταδίελε ... τὰς γλώσσας αὐτῶν (54:10). \"Divide asunder\" because διαιρέω has \"divide\", διαμερίζω \"divide up\", μερίζω \"apportion\" and καταμερίζω \"portion out\".")))
+
 (lemma "καταδικάζω" (sense sentence (gloss "sentence" "sentenced" "sentences" "sentencing") (why "To give judgment against, condemn: καὶ αὐτὸς ἡσυχίαν παρέξει, καὶ τίς καταδικάσεται; (Job 34:29); Matthew 12:7, 37; Luke 6:37. \"Sentence\" because κατακρίνω and καταγινώσκω have \"condemn\". (LXX form supplied.)")))
 
 (lemma "καταδιώκω" (sense chase (gloss "chase" "chased" "chases" "chasing") (why "To pursue closely, hunt down (Genesis 14:14, chased behind them as far as Dan; Mark 1:36). \"Chase\" keeps it apart from διώκω \"pursue\".")))
@@ -443,6 +457,8 @@
 
 (lemma "καταθαρσέω" (sense take-heart (verb "take heart" "took heart" "taken heart") (gloss "take heart" "took heart" "taken heart" "takes heart" "taking heart") (why "(LXX, supplied.) To gain confidence, be emboldened, an intensive of θαρσέω \"take courage\": καὶ κατεθάρσησεν ὁ λαὸς ἐπὶ τοῖς λόγοις Ἑζεκίου (2 Chronicles 32:8). \"Take heart\" keeps it apart from θαρσέω.")))
 
+(lemma "καταθλάω" (sense batter (gloss "batter" "battered" "batters" "battering") (why "(LXX, supplied.) To crush down, break in pieces (κατά + θλάω \"bruise\"): ἐν τῷ καταθλάσαι τὰ ὀστᾶ μου ὠνείδισάν με (Psalm 41:11), while my bones were being crushed. \"Batter\" keeps it apart from θλάω \"bruise\", συντρίβω \"crush\" and θραύω \"shatter\".")))
+
 (lemma "καταιγίς" (sense squall (gloss "squall" "squalls") (why "(LXX, supplied.) A sudden blast of wind, hurricane: ἡ δὲ καταστροφὴ ὁμοίως καταιγίδι παρῇ (Proverbs 1:27). \"Squall\" because θύελλα has \"tempest\".")))
 
 (lemma "καταισχύνω" (sense put-to-shame (verb "put to shame" "put to shame" "put to shame") (gloss "put to shame" "puts to shame" "putting to shame") (why "To disgrace, put to shame (κατά + αἰσχύνω \"be ashamed\"): 2 Kingdoms 10:6, the sons of Ammon saw ὅτι κατῃσχύνθησαν ὁ λαὸς Δαυείδ, \"that the people of David were put to shame\"; Romans 5:5; 1 Corinthians 1:27. \"Put to shame\" keeps it apart from αἰσχύνω \"be ashamed\" and ἀτιμάζω \"dishonor\". (LXX form supplied.)")))
@@ -452,6 +468,10 @@
 (lemma "κατακάλυμμα" (sense drape (gloss "drape" "drapes") (why "(LXX, supplied.) A covering let down over a thing (κατακαλύπτω \"cover up\"): the hanging stretched out above, εἰς τὸ ἐκτείνειν τὸ κατακάλυμμα ἄνωθεν (Exodus 36:34, 36b), laid over the tent (40:19, 21). \"Drape\" keeps it apart from κάλυμμα \"cover\", ἐπικάλυμμα \"upper cover\", περιβολή \"covering\" and καταπέτασμα \"veil\". Tabernacle term.")))
 
 (lemma "κατακαλύπτω" (sense cover-up (dative "with") (verb "cover up" "covered up" "covered up") (gloss "cover up" "covered up" "covers up" "covering up") (why "To cover up, veil; the middle, to cover oneself (Genesis 38:15, Tamar κατεκαλύψατο τὸ πρόσωπον αὐτῆς; 1 Corinthians 11:6-7). Kept apart from ἐπικαλύπτω \"cover over\".")))
+
+(lemma "κατακάμπτω" (sense bend-down (verb "bend down" "bent down" "bent down") (gloss "bend down" "bent down" "bends down" "bending down") (why "(LXX, supplied.) To bend down, bow (κατά + κάμπτω \"bend\"): ἐταλαιπώρησα καὶ κατεκάμφθην ἕως τέλους (Psalm 37:7), \"I was bent down\". \"Bend down\" keeps the compound beside κάμπτω.")))
+
+(lemma "κατάκαρπος" (sense fruitful (gloss "fruit-laden") (why "(LXX, supplied.) Full of fruit, laden with fruit (κατά + καρπός \"fruit\"): ἐγὼ δὲ ὡσεὶ ἐλαία κατάκαρπος ἐν τῷ οἴκῳ τοῦ θεοῦ (Psalm 51:10). \"Fruit-laden\" because κάρπιμος has \"fruitful\" and καρποφόρος \"fruit-bearing\"; the sense keeps its first name, fruitful.")))
 
 (lemma "κατακάρπωσις" (sense burned-offering-of-fruit (plural "burned offerings of fruit") (gloss "burned offering of fruit" "burned offerings of fruit") (why "(LXX, supplied.) κατά + κάρπωσις \"offering of fruit\": the fruit offering burned down on the altar, what the fire has consumed of the whole burnt offering, which the priest takes away and carries out of the camp: ἀφελεῖ τὴν κατακάρπωσιν ἣν ἂν καταναλώσῃ τὸ πῦρ \"he will take away the burned offering of fruit which the fire consumes entirely\" (Leviticus 6:10-11). The English keeps κάρπωσις's \"offering of fruit\" and gives the κατά as \"burned\", as in κατακαίω \"burn up\".")))
 
@@ -568,6 +588,8 @@
 
 (lemma "καταναλίσκω" (sense consume-entirely (verb "consume entirely" "consumed entirely" "consumed entirely") (gloss "consume entirely" "consumed entirely" "consumes entirely" "consuming entirely") (why "To use up completely, consume entirely (Deuteronomy 4:24; 9:3, πῦρ καταναλίσκον, the Lord as fire consuming; Hebrews 12:29 quotes it). Kept apart from ἀναλίσκω \"consume\" and ἐξαναλίσκω \"utterly consume\". (LXX form supplied.)")))
 
+(lemma "κατανέμω" (sense browse (gloss "browse" "browsed" "browses" "browsing") (why "(LXX, supplied.) Middle, to graze down, feed off a place (κατά + νέμω \"graze\"): καὶ ὄνος ἄγριος κατενεμήσατο αὐτήν (Psalm 79:14), of the vine. \"Browse\" (an animal feeding on shoots and leaves) keeps it apart from νέμω \"graze\" and καταβόσκω \"graze down\".")))
+
 (lemma "κατανοέω"
   (sense consider
     (gloss "consider" "considered" "considers" "considering")
@@ -576,6 +598,10 @@
 (lemma "κατανίστημι" (sense rebel (intransitive) (verb "rebel" "rebelled" "rebelled") (gloss "rebel" "rebelled" "rebels" "rebelling") (why "(LXX, supplied.) Middle, to rise up against, rebel (Numbers 16:3 διὰ τί κατανίστασθε ἐπὶ τὴν συναγωγὴν Κυρίου; \"why do you rebel upon the congregation of [the] Lord?\"). \"Rebel\" keeps it apart from ἀνίστημι and διανίστημι \"rise up\" and καταστασιάζω \"revolt\".")))
 
 (lemma "καταντάω" (sense attain (intransitive) (gloss "attain" "attained" "attains" "attaining") (why "To come down to, arrive at, reach a goal (κατά + ἀντάω \"meet\"): David's curse on Abner's blood, καταντησάτωσαν ἐπὶ κεφαλὴν Ἰωάβ, \"let them attain upon head of Joab\" (2 Kingdoms 3:29); Acts 16:1; Philippians 3:11. \"Attain\" keeps it apart from ἀφικνέομαι \"reach\" and παραγίνομαι \"arrive\".")))
+
+(lemma "κατάντημα" (sense goal (gloss "goal" "goals") (why "(LXX, supplied.) The point arrived at, the end of a course (καταντάω \"attain\"): καὶ τὸ κατάντημα αὐτοῦ ἕως ἄκρου τοῦ οὐρανοῦ (Psalm 18:7), of the sun's circuit. \"Goal\" because τέλος has \"end\".")))
+
+(lemma "κατάνυξις" (sense stupor (gloss "stupor") (why "A stunning, stupefaction, numbness (from κατανύσσω \"pierce\"): ἐπότισας ἡμᾶς οἶνον κατανύξεως (Psalm 59:5), wine that stuns; Romans 11:8 πνεῦμα κατανύξεως, from Isaiah 29:10.")))
 
 (lemma "κατανύσσω" (sense pierce (gloss "pierce" "pierced" "pierces" "piercing") (why "To prick, stab; passive, to be pierced, stung with grief (Genesis 34:7, κατενύχθησαν οἱ ἄνδρες, the men were pierced; Acts 2:37, κατενύγησαν τὴν καρδίαν).")))
 
@@ -586,6 +612,8 @@
 (lemma "κατάξιος" (sense deserved (gloss "deserved") (why "(LXX, supplied.) Fully worthy, well deserved: τὴν καταξίαν ... κρίσιν (Esther E:18), the judgment Haman deserved. \"Deserved\" because \"worthy\" is ἄξιος's.")))
 
 (lemma "καταπαίζω" (sense jeer (genitive "at") (gloss "jeer" "jeered" "jeers" "jeering") (why "(LXX, supplied.) To make sport of, jeer at, with the genitive: the boys of Bethel κατέπαιζον αὐτοῦ (4 Kingdoms 2:23). \"Jeer\" because ἐμπαίζω has \"mock\".")))
+
+(lemma "καταπανουργεύομαι" (sense plot-craftily (verb "plot craftily" "plotted craftily" "plotted craftily") (gloss "plot craftily" "plotted craftily" "plots craftily" "plotting craftily") (why "(LXX, supplied.) To act craftily against, devise with cunning (κατά + πανουργεύομαι \"act craftily\"), a deponent: ἐπὶ τὸν λαόν σου κατεπανουργεύσαντο γνώμην (Psalm 82:4). Transitive here (γνώμην is its object), so \"plot craftily\", not πανουργεύομαι's intransitive \"act craftily\". \"Plot\" alone is συντίθημι's sense and ἐπιβουλή's noun; \"craftily\" ties it to πανουργεύομαι.")))
 
 (lemma "καταπάσσω" (sense sprinkle-over (verb "sprinkle over" "sprinkled over" "sprinkled over") (gloss "sprinkle over" "sprinkled over" "sprinkles over" "sprinkling over") (why "(LXX, supplied.) To sprinkle upon (κατά + πάσσω), middle, upon oneself: κατεπάσατο σποδόν, he sprinkled ashes over [himself] (Esther 4:1). \"Sprinkle over\" keeps it apart from the simple πάσσω \"sprinkle\".")))
 
@@ -614,7 +642,11 @@
 
 (lemma "καταπλάσσω" (sense coat (gloss "coat" "coated" "coats" "coating") (why "(LXX, supplied.) To plaster over, cover over: καὶ ἐκλεκτὸν καταπλάσσει νεφέλη (Job 37:11). \"Coat\" because ἐξαλείφω has \"plaster\" and καταχρίω \"daub\".")))
 
+(lemma "καταποντισμός" (sense engulfment (gloss "engulfment") (why "(LXX, supplied.) A drowning, sinking in the sea, the noun of καταποντίζω \"drown\": ἠγάπησας πάντα τὰ ῥήματα καταποντισμοῦ (Psalm 51:6), words that swallow up. \"Engulfment\" because \"drowning\" is a form of καταποντίζω's gloss.")))
+
 (lemma "καταπρᾳΰνω" (sense calm-down (verb "calm down" "calmed down" "calmed down") (gloss "calm down" "calmed down" "calms down" "calming down") (why "(LXX, supplied.) To soothe completely, appease (κατά + πρᾳΰνω \"soothe\"): μακρόθυμος δὲ καὶ τὴν μέλλουσαν καταπρᾳΰνει (Proverbs 15:18).")))
+
+(lemma "κατάπτωμα" (sense collapse (gloss "collapse" "collapses") (why "(LXX, supplied.) A falling down, collapse (καταπίπτω): οὐκ ἔστιν κατάπτωμα φραγμοῦ (Psalm 143:14), no breach in the fence. \"Collapse\" because πτῶμα has \"downfall\".")))
 
 (lemma "κατάρα" (sense curse (gloss "curse" "curses") (why "A curse (Genesis 27:12-13, Jacob fearing a curse, Rebekah taking it on herself; Galatians 3:10, 13; Hebrews 6:8). Shares \"curse\" with its verb καταράομαι, as the Greek shares the root. (LXX form supplied.)")))
 
@@ -641,6 +673,8 @@
 (lemma "καταράομαι" (sense curse (gloss "curse" "cursed" "curses" "cursing") (why "To curse (Genesis 5:29, the earth which the Lord God cursed; Matthew 5:44; Mark 11:21). Its past \"cursed\" is also the English of the adjective ἐπικατάρατος (Genesis 3:14, 17); the alignment shows which Greek word stands behind it.")))
 
 (lemma "κατάρασις" (sense malediction (gloss "malediction" "maledictions") (why "(LXX, supplied.) The act of cursing, a malediction (Numbers 23:11 εἰς κατάρασιν ἐχθρῶν μου κέκληκά σε, \"I have called you for malediction of my enemies\"). \"Curse\" is κατάρα's and καταράομαι's, \"imprecation\" ἀρά's.")))
+
+(lemma "καταράσσω" (sense dash-down (verb "dash down" "dashed down" "dashed down") (gloss "dash down" "dashed down" "dashes down" "dashing down") (why "(LXX, supplied.) To dash down, hurl to the ground (κατά + ἀράσσω \"strike\"): ὅταν πέσῃ οὐ καταραχθήσεται (Psalm 36:24), he will not be dashed down. \"Dash down\" keeps it apart from ἐνσείω \"dash\" and καταβάλλω.")))
 
 (lemma "καταργέω" (sense make-idle (verb "make idle" "made idle" "made idle") (gloss "make idle" "made idle" "makes idle" "making idle") (why "To make idle, put out of action, bring to nothing (κατά + ἀργός \"not working\"; Luke 13:7; Romans 3:3, 31; 1 Corinthians 15:26): καταργῆσαι τοὺς ἄνδρας ἐκείνους (2 Esdras 4:21), κατήργησαν αὐτοὺς ἐν ἵπποις (4:23), τὸ μὴ καταργηθῆναι (6:8). \"Make idle\" keeps the root it shares with ἀργέω \"stand idle\" (4:24).")))
 
@@ -734,6 +768,8 @@
 
 (lemma "κατατρίβω" (sense wear-out (verb "wear out" "wore out" "worn out") (gloss "wear out" "wore out" "worn out" "wears out" "wearing out") (why "(LXX, supplied.) To rub away, wear out (Deuteronomy 8:4, τὰ ὑποδήματά σου οὐ κατετρίβη, \"your sandals were not worn out\"). Kept apart from παλαιόω \"make old\" in the same verse.")))
 
+(lemma "κατατρυφάω" (sense revel (genitive "in") (dative "in") (gloss "revel" "reveled" "revels" "reveling") (why "(LXX, supplied.) To take one's delight in, revel (κατά + τρυφάω \"luxuriate\"), with a genitive or ἐπί: κατατρύφησον τοῦ κυρίου (Psalm 36:4), κατατρυφήσουσιν ἐπὶ πλήθει εἰρήνης (36:11). \"Revel\" keeps it apart from τρυφάω \"luxuriate\" and τρυφή \"delight\".")))
+
 (lemma "κατατρώγω" (sense eat-away (verb "eat away" "ate away" "eaten away") (gloss "eat away" "ate away" "eaten away" "eats away" "eating away") (why "(LXX, supplied.) To gnaw up, eat away: ὀστᾶ ἀνδρῶν κατατρώγει (Proverbs 24:22e). The compound of τρώγω; kept apart from κατεσθίω \"devour\".")))
 
 (lemma "κατατυγχάνω" (sense hit-upon (verb "hit upon" "hit upon" "hit upon") (gloss "hit upon" "hits upon" "hitting upon") (why "(LXX, supplied.) To light on, attain what one seeks: ἐὰν κατατύχωσιν (Job 3:22), of those who long for death. Hit upon, kept apart from τυγχάνω \"happen upon\", ἐπιτυγχάνω \"succeed\" and the \"attain\" and \"obtain\" verbs.")))
@@ -751,6 +787,10 @@
 (lemma "καταφθορά" (sense ruination (gloss "ruination") (why "(LXX, supplied.) Destruction, ruin (καταφθείρω \"ruin\"): ἀπεστράφη ἀπ’ αὐτοῦ ὀργὴ Κυρίου, καὶ οὐκ εἰς καταφθορὰν εἰς τέλος (2 Chronicles 12:12). \"Ruination\" keeps the link with the verb's \"ruin\" while staying a noun apart from it; φθορά and ὄλεθρος have \"destruction\".")))
 
 (lemma "καταφιλέω" (sense kiss (gloss "kiss" "kissed" "kisses" "kissing") (why "To kiss, kiss warmly (Genesis 45:15, Joseph kissed all his brothers; Luke 7:38, 45; 15:20). It shares \"kiss\" with φιλέω's sense kiss: English has no second plain word; the alignment shows which Greek word stands behind it.")))
+
+(lemma "καταφλέγω" (sense burn-down (verb "burn down" "burned down" "burned down") (gloss "burn down" "burned down" "burns down" "burning down") (why "(LXX, supplied.) To burn utterly, consume with flame (κατά + φλέγω): πῦρ καταφλέγον (Psalm 104:32); φλὸξ κατέφλεξεν ἁμαρτωλούς (Psalm 105:18). \"Burn up\" is κατακαίω's and \"set aflame\" φλέγω's; κατά is kept as \"down\".")))
+
+(lemma "καταφλογίζω" (sense blaze-up (intransitive) (verb "blaze up" "blazed up" "blazed up") (gloss "blaze up" "blazed up" "blazes up" "blazing up") (why "(LXX, supplied.) To burn up with flame (κατά + φλογίζω \"blaze\"); in Psalm 17:9 without an object, πῦρ ἀπὸ προσώπου αὐτοῦ κατεφλόγισεν, \"fire from his face blazed up\". \"Blaze up\" keeps it beside φλογίζω; κατακαίω has \"burn up\". Where it takes an object a transitive sense is needed.")))
 
 (lemma "κατάφοβος" (sense terror-struck (gloss "terror-struck") (why "(LXX, supplied.) Very much afraid (κατά + φόβος): οἱ δὲ δίκαιοι ἐκείνων πιπτόντων κατάφοβοι γίνονται (Proverbs 29:16). \"Terror-struck\" keeps it apart from the verb φοβέω \"fear\".")))
 
@@ -823,6 +863,8 @@
   (sense overmaster (gloss "overmaster" "overmastered" "overmasters" "overmastering") (why "(LXX sense, supplied.) With an accusative of a person: to be too strong for, get the better of: κατίσχυσεν λόγος τοῦ βασιλέως τὸν Ἰωάβ (1 Chronicles 21:6, the king's word prevailed over Joab; the parallel 2 Kingdoms 24:4 has ὑπερίσχυσεν). \"Make strong\" would say the opposite. \"Overmaster\" because \"overpower\" is ὑπερισχύω's and \"prevail\" ἐπικρατέω's. Chosen by override.")))
 
 (lemma "κατοδυνάω" (sense distress (gloss "distress" "distressed" "distresses" "distressing") (why "(LXX, supplied.) To cause sharp pain, afflict sorely (Exodus 1:14 κατωδύνων αὐτῶν τὴν ζωήν). From ὀδύνη \"pain\"; \"distress\" keeps it apart from θλῖψις \"affliction\" and ταπεινόω \"humble\".")))
+
+(lemma "κατοικεσία" (sense inhabitation (gloss "inhabitation" "inhabitations") (why "(LXX, supplied.) Settled dwelling (κατοικέω): πόλιν κατοικεσίας (Psalm 106:36); Ezekiel 6:14. \"Habitation\" is κατοικία's, \"dwelling\" and \"residence\" other lemmas', \"settlement\" ἐποίκιον's.")))
 
 (lemma "κατοικέω"
   (sense reside
@@ -967,6 +1009,8 @@
 
 (lemma "κέρας" (sense horn (gloss "horn" "horns") (why "A horn (Genesis 22:13 τῶν κεράτων, the ram caught by the horns; Luke 1:69; Revelation 5:6).")))
 
+(lemma "κέρασμα" (sense blend (gloss "blend" "blends") (why "(LXX, supplied.) What is mixed, a mixed drink, from κεράννυμι \"blend\": ποτήριον ... οἴνου ἀκράτου πλῆρες κεράσματος (Psalm 74:9), a cup full of blend. It shares \"blend\" with its verb (as οἶκτος shares \"pity\" with οἰκτίρω); κρᾶμα keeps \"mixture\".")))
+
 (lemma "κεράστης" (sense horned-snake (gloss "horned snake" "horned snakes") (why "(LXX, supplied.) A horned viper: ὥσπερ ὑπὸ κεράστου διαχεῖται αὐτῷ ὁ ἰός (Proverbs 23:32). From κέρας \"horn\".")))
 
 (lemma "κερατίζω" (sense gore (gloss "gore" "gored" "gores" "goring") (why "(LXX, supplied.) To strike with the horns (κέρας), gore (Exodus 21:28-36, the goring bull).")))
@@ -1006,9 +1050,13 @@
 
 (lemma "Κηδάρ" (sense name (gloss "Kedar") (why "(LXX, supplied.) A son of Ishmael (Genesis 25:13), traditional English Kedar.")))
 
+(lemma "κημός" (sense noseband (gloss "noseband" "nosebands") (why "(LXX, supplied.) A muzzle or nose-band for a horse or mule, beside the bit: ἐν χαλινῷ καὶ κημῷ τὰς σιαγόνας αὐτῶν ἄγξαι (Psalm 31:9). \"Noseband\" because φιμός and φιμόω have \"muzzle\" and φορβεά \"halter\"; χαλινός is \"bridle\".")))
+
 (lemma "κῆπος" (sense garden (gloss "garden" "gardens") (why "A garden, a watered plot (Deuteronomy 11:10, ὡσεὶ κῆπον λαχανείας, Egypt watered by foot; Luke 13:19; John 18:1, 26; 19:41). \"Garden\"; παράδεισος (Genesis 2) has its own gloss.")))
 
 (lemma "κηρίον" (sense honeycomb (gloss "honeycomb" "honeycombs") (why "(LXX, supplied.) A honeycomb: Jonathan dips his staff εἰς τὸ κηρίον τοῦ μέλιτος (1 Kingdoms 14:27); Luke 24:42 in the Textus Receptus, μελισσίου κηρίου. Kept apart from μέλι \"honey\".")))
+
+(lemma "κηρός" (sense wax (gloss "wax") (why "(LXX, supplied.) Beeswax, the image of what melts: ἐγενήθη ἡ καρδία μου ὡσεὶ κηρὸς τηκόμενος (Psalm 21:15); 67:3; 96:5.")))
 
 (lemma "κήρυγμα" (sense preaching (gloss "preaching" "preachings") (why "(LXX, supplied.) What a herald cries out, a proclamation (κηρύσσω \"proclaim\"): διελθεῖν κήρυγμα ἐν παντὶ Ἰσραήλ (2 Chronicles 30:5); Matthew 12:41; 1 Corinthians 1:21. \"Preaching\", the usual English in the New Testament, because \"proclamation\" is διάγγελμα's and \"proclaiming\" is κηρύσσω's participle.")))
 
@@ -1025,6 +1073,8 @@
 (lemma "κίνδυνος" (sense danger (gloss "danger" "dangers") (why "Danger, peril: ὅτι κίνδυνός μου ἐν χειρί μου (Esther C.15), my danger is in my hand; Romans 8:35; 2 Corinthians 11:26, eight times κινδύνοις.")))
 
 (lemma "κίνησις" (sense movement (gloss "movement" "movements") (why "(LXX form supplied.) A moving, motion: κίνησιν δὲ χειλέων οὐ φείσομαι (Job 16:5); John 5:3 τὴν τοῦ ὕδατος κίνησιν. The noun of κινέω \"move\".")))
+
+(lemma "κισσάω" (sense crave (gloss "crave" "craved" "craves" "craving") (why "(LXX, supplied.) To have the cravings of pregnancy, and so to conceive (κίσσα, the craving of a pregnant woman): καὶ ἐν ἁμαρτίαις ἐκίσσησέν με ἡ μήτηρ μου (Psalm 50:7), beside συνελήμφθην (συλλαμβάνω \"conceive\") in the same verse. \"Crave\" is the gloss of its compound ἐγκισσάω, the same root; shared because English has no other word for it. For the owner.")))
 
 (lemma "Κιτιαῖος" (sense name (person) (plural "Kittim") (gloss "Kittim") (why "(LXX, supplied.) The people of Kition (Numbers 24:24 ἐκ χειρὸς Κιτιαίων), the Kittim of the Hebrew; the same people as Κήτιος (Genesis 10:4) under another form of the name, so the same traditional English Kittim.")))
 
@@ -1087,11 +1137,15 @@
 
 (lemma "κλέπτω" (sense steal (gloss "steal" "stole" "stolen" "steals" "stealing") (why "To steal.")))
 
+(lemma "κληροδοσία" (sense bequest (gloss "bequest" "bequests") (why "(LXX, supplied.) A giving by lot, an allotted inheritance, the noun of κληροδοτέω \"bequeath\": ἐκληροδότησεν αὐτοὺς ἐν σχοινίῳ κληροδοσίας (Psalm 77:55), the measuring cord of the land given. \"Bequest\" follows the verb's \"bequeath\"; \"allotment\" is σχοίνισμα's and \"apportionment\" μερισμός's. For the owner: the sense is allotment by lot more than a bequest by will.")))
+
 (lemma "κληροδοτέω" (sense bequeath (gloss "bequeath" "bequeathed" "bequeaths" "bequeathing") (why "(LXX, supplied.) To give as an inheritance (κλῆρος + δίδωμι), bequeath: καὶ κληροδοτήσητε τοῖς υἱοῖς ὑμῶν ἕως αἰῶνος (2 Esdras 9:12, Ezra 9:12). \"Bequeath\" keeps it apart from κατακληρονομέω \"allot\"; it shares \"bequeath\" with the causative sense of κληρονομέω, unavoidably, as that is the plain English for giving an inheritance.")))
 
 (lemma "κληρονόμος" (sense heir (person) (gloss "heir" "heirs") (why "One who receives an inheritance (κλῆρος + νέμω): 2 Kingdoms 14:7 τὸν κληρονόμον, the widow's last son; Matthew 21:38; Romans 8:17; Galatians 4:1. The kin of κληρονομία.")))
 
 (lemma "κλίβανος" (sense oven (gloss "oven" "ovens") (why "An oven for baking (Genesis 15:17 κλίβανος καπνιζόμενος; Matthew 6:30). \"Oven\" keeps it apart from κάμινος \"furnace\".")))
+
+(lemma "κλίμα" (sense region (gloss "region" "regions") (why "(LXX form supplied.) A tract, region (Romans 15:23; 2 Corinthians 11:10; Galatians 1:21). Swete prints ἀπὸ τῶν κλιμάτων σου οὐκ ἐξέκλινα (Psalm 118:102), where the sense and the Hebrew want κριμάτων \"judgments\": Vaticanus has a likely scribal slip, kept and translated as printed. For the owner.")))
 
 (lemma "κλίνη" (sense bed (gloss "bed" "beds") (why "A couch, bed (Genesis 48:2 ἐκάθισεν ἐπὶ τὴν κλίνην, Israel sat up on the bed; 47:31 in the Hebrew; Matthew 9:2, 6; Mark 4:21). (LXX form supplied.)")))
 
@@ -1308,6 +1362,8 @@
 (lemma "κόφινος" (sense wicker-basket (gloss "wicker basket" "wicker baskets") (why "(LXX, supplied.) A wicker basket: καὶ τὰ κρέα ἔθηκεν ἐν τῷ κοφίνῳ (Judges 6:19); Matthew 14:20, the twelve baskets of fragments. \"Wicker basket\" because \"basket\" is κανοῦν's and θῖβις's and \"hamper\" κάρταλλος's.")))
 (lemma "κράζω" (sense shout (gloss "shout" "shouted" "shouts" "shouting") (why "To cry aloud, shout (Genesis 41:55 ἐκέκραξεν δὲ πᾶς ὁ λαὸς πρὸς Φαραώ; Matthew 9:27; Mark 15:13). \"Shout\" keeps it apart from βοάω \"cry out\" and κραυγή \"cry\".")))
 
+(lemma "κραιπαλάω" (sense be-dazed (intransitive) (actor person) (verb "be dazed" "was dazed" "been dazed") (gloss "be dazed" "is dazed" "are dazed" "was dazed" "were dazed" "been dazed" "being dazed") (why "(LXX, supplied.) To be heavy, reeling from drink (κραιπάλη, Luke 21:34, the aftermath of drinking): ὡς δυνατὸς κεκραιπαληκὼς ἐξ οἴνου (Psalm 77:65), the Lord waking like a mighty man dazed from wine. \"Be dazed\" because \"carouse\" is συμβολοκοπέω's, \"reel\" μηρύομαι's, and μεθύω has \"be drunk\".")))
+
 (lemma "κρᾶμα" (sense mixture (gloss "mixture" "mixtures") (why "(LXX, supplied.) A mixture, wine mixed with water (κεράννυμι \"mix\"): κρατὴρ τορευτὸς μὴ ὑστερούμενος κρᾶμα (Song 7:2).")))
 
 (lemma "κρανίον" (sense skull (gloss "skull" "skulls") (why "The skull: ἔκλασεν τὸ κρανίον αὐτοῦ, Abimelech's skull broken by the millstone (Judges 9:53); Matthew 27:33 Κρανίου Τόπος, \"Place of a Skull\".")))
@@ -1316,10 +1372,16 @@
 
 (lemma "κραταιός" (sense powerful (gloss "powerful") (why "Powerful, mighty (κράτος): Exodus 3:19 μετὰ χειρὸς κραταιᾶς, \"with powerful hand\"; 1 Peter 5:6 ὑπὸ τὴν κραταιὰν χεῖρα τοῦ θεοῦ. \"Powerful\" keeps it apart from δυνατός and ἰσχυρός \"strong\". (LXX form supplied.)")))
 
+(lemma "κραταιότης" (sense powerfulness (gloss "powerfulness") (why "(LXX, supplied.) Mightiness, the noun of κραταιός \"powerful\": ἐταράχθησαν τὰ ὄρη ἐν τῇ κραταιότητι αὐτοῦ (Psalm 45:4). \"Powerfulness\" keeps the pair with κραταιός visible and leaves \"might\" for κράτος, \"strength\" for ἰσχύς.")))
+
 (lemma "κραταιόω" (sense be-strong (voice active) (intransitive) (verb "be strong" "was strong" "been strong") (gloss "be strong" "is strong" "are strong" "was strong" "were strong" "been strong" "being strong") (why "To make strong (κραταιός), and in the passive to grow strong, be strong: κραταιοῦσθε καὶ γίνεσθε εἰς ἄνδρας, the Philistines to one another (1 Kingdoms 4:9); 1 Corinthians 16:13 ἀνδρίζεσθε, κραταιοῦσθε; Luke 1:80, 2:40. The passive is rendered active, \"be strong\", which keeps it apart from ἐνισχύω \"strengthen\" and ἰσχύω. An active with an object, if met, becomes its own sense."))
   (sense make-strong (verb "make strong" "made strong" "made strong") (gloss "make strong" "made strong" "makes strong" "making strong") (why "(LXX sense.) The active with an object, to make strong: David's message to Joab, κραταίωσον τὸν πόλεμόν σου πρὸς τὴν πόλιν ... καὶ κραταίωσον αὐτόν (2 Kingdoms 11:25), \"make your war strong ... and make him strong\". \"Make strong\" keeps the root of \"be strong\" and stays apart from ἐνισχύω \"strengthen\". Chosen by word override.")))
 
+(lemma "κραταίωμα" (sense bulwark (gloss "bulwark" "bulwarks") (why "(LXX, supplied.) A thing made strong, a source of strength (κραταιόω \"be strong\"): κραταίωμα Κύριος τῶν φοβουμένων αὐτόν (Psalm 24:14), ὅτι κραταίωμά μου καὶ καταφυγή μου εἶ σύ (30:4; 27:8; 42:2). \"Bulwark\" because κράτος has \"might\", ἰσχύς \"strength\", ὀχύρωμα \"stronghold\", ἔρεισμα \"mainstay\", and \"strengthening\" is a form of ἐνισχύω's gloss. For the owner: a near-synonym of the Psalms' refuge words (καταφυγή, ὑπερασπιστής).")))
+
 (lemma "κραταιῶς" (sense powerfully (gloss "powerfully") (why "(LXX, supplied.) With might, by force, the adverb of κραταιός \"powerful\": ἐὰν μή, λήμψομαι κραταιῶς, the priest's lad taking the meat by force (1 Kingdoms 2:16).")))
+
+(lemma "κραταίωσις" (sense firmness (gloss "firmness") (why "(LXX, supplied.) A making strong, strength given, the noun of κραταιόω \"make strong\": αὐτὸς δώσει δύναμιν καὶ κραταίωσιν τῷ λαῷ αὐτοῦ (Psalm 67:36). \"Firmness\" because \"strengthening\" is a form of ἐνισχύω's \"strengthen\", κράτος has \"might\", and κραταίωμα has \"bulwark\".")))
 
 (lemma "κρατέω" (sense hold (genitive "") (dative "with") (gloss "hold" "held" "holds" "holding") (why "To grasp, take hold of, hold (Genesis 21:18 κράτησον τῇ χειρί σου αὐτό; Matthew 9:25; Mark 1:31). κατέχω is \"hold fast\".")))
 
@@ -1327,7 +1389,7 @@
 
 (lemma "κράτιστος" (sense most-excellent (gloss "most excellent") (why "The superlative of strength (κράτος \"might\"), the strongest, best: τὰ κράτιστα τοῦ ποιμνίου καὶ τῶν βοῶν, the choice animals Saul kept back (1 Kingdoms 15:15); in the New Testament as a title, κράτιστε Θεόφιλε (Luke 1:3; Acts 23:26). \"Most excellent\" fits both and stays apart from βέλτιστος \"best\". (LXX form supplied.)")))
 
-(lemma "κράτος" (sense might (gloss "might") (why "(LXX form supplied.) Strength, might, dominion (Genesis 49:24 μετὰ κράτους, \"with might\"; Ephesians 6:10 τῷ κράτει τῆς ἰσχύος; 1 Peter 4:11). \"Might\" keeps it apart from ἰσχύς and δύναμις.")))
+(lemma "κράτος" (sense might (gloss "might" "mights") (why "(LXX form supplied.) Strength, might, dominion (Genesis 49:24 μετὰ κράτους, \"with might\"; Ephesians 6:10 τῷ κράτει τῆς ἰσχύος; 1 Peter 4:11). \"Might\" keeps it apart from ἰσχύς and δύναμις.")))
 
 (lemma "κραυγάζω" (sense raise-outcry (verb "raise outcry" "raised outcry" "raised outcry") (gloss "raise outcry" "raised outcry" "raises outcry" "raising outcry") (why "To cry out, shout aloud, the verb of κραυγή \"outcry\": ὁ λαὸς ἐκραύγασεν φωνῇ μεγάλῃ (2 Esdras 3:13); Matthew 12:19; John 19:15 ἐκραύγασαν. \"Raise outcry\" keeps it with κραυγή, because κράζω has \"shout\", βοάω \"cry out\" and καταβοάω \"clamor\". (LXX form supplied.)")))
 
@@ -1420,9 +1482,13 @@
 
 (lemma "κτηνοτρόφος" (sense livestock-keeping (gloss "livestock-keeping") (why "(LXX, supplied.) Keeping or rearing livestock (Genesis 4:20); built on κτῆνος \"livestock\".")))
 
+(lemma "κτηνώδης" (sense beastlike (gloss "beastlike") (why "(LXX, supplied.) Like a beast (κτῆνος \"livestock\" + -ώδης), dull, brutish: κτηνώδης ἐγενόμην παρὰ σοί (Psalm 72:22). \"Beastlike\" because \"livestock\" will not take the ending and θηρίον has \"beast\" in its own right.")))
+
 (lemma "κτῆσις" (sense property (owner person) (with-preposition "εἰς" for) (gloss "property" "properties") (why "(LXX, supplied.) Acquisition, a holding, property (Genesis 23:4, 9, 18, 20, κτῆσιν τάφου, \"property of a tomb\"). \"Property\" keeps it apart from κατάσχεσις \"possession\" and κτῆμα.")))
 
 (lemma "κτίζω" (sense create (gloss "create" "created" "creates" "creating") (why "To create, found (Genesis 14:19, 22, who created the heaven and the earth; Mark 13:19; Ephesians 3:9). \"Create\" keeps it apart from ποιέω \"make\" (Genesis 1:1).")))
+
+(lemma "κτίσις" (sense creation (gloss "creation" "creations") (why "(LXX form supplied.) A creating, and what is created, the noun of κτίζω \"create\": μνήσθητι ταύτης τῆς κτίσεώς σου (Psalm 73:18); Mark 10:6 ἀπὸ δὲ ἀρχῆς κτίσεως; Romans 8:19-22.")))
 
 (lemma "κτίστης" (sense creator (person) (gloss "creator" "creators") (why "One who founds or creates, the noun of κτίζω \"create\": τίς κτίστης ἔσται πλὴν τοῦ θεοῦ ἡμῶν; (2 Kingdoms 22:32); 1 Peter 4:19 πιστῷ κτίστῃ. (LXX form supplied.)")))
 
@@ -1566,3 +1632,5 @@
 (lemma "κωφεύω" (sense be-mute (intransitive) (verb "be mute" "was mute" "been mute") (gloss "be mute" "was mute" "been mute" "is mute" "being mute" "are mute" "were mute") (why "(LXX, supplied.) To be mute (κωφός), keep silence: 2 Kingdoms 13:20 κώφευσον, Absalom to Tamar. \"Be mute\" with its adjective.")))
 
 (lemma "κωφός" (sense mute (gloss "mute") (why "Blunt, dull, and so dull of speech or hearing: mute (Matthew 9:32-33, the mute man spoke) or deaf (Matthew 11:5). Exodus 4:11 sets it beside δύσκωφος \"hard of hearing\", so \"mute\"; a sense deaf may be added where the context is hearing. (LXX form supplied.)")))
+
+(lemma "κωφόω" (sense mute (gloss "mute" "muted" "mutes" "muting") (why "(LXX, supplied.) To make mute (κωφός \"mute\"); passive, to be struck mute: ἐκωφώθην καὶ ἐταπεινώθην καὶ ἐσίγησα ἐξ ἀγαθῶν (Psalm 38:3, 10). Shares \"mute\" with its adjective κωφός, as the verb of the same root; kept apart from σιγάω \"stay silent\".")))

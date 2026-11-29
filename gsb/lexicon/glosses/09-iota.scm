@@ -220,6 +220,8 @@
 
 (lemma "Ἰδουμαῖος" (sense name (person) (gloss "Idumean" "Idumeans") (why "(LXX, supplied.) A man of Idumea (Ἰδουμαία), an Edomite: οὐ βδελύξῃ Ἰδουμαῖον, ὅτι ἀδελφός σού ἐστιν (Deuteronomy 23:7). The Greek gives its own name, so the English follows it, as for Ἰδουμαία \"Idumea\".")))
 
+(lemma "ἱδρύω" (sense settle (verb "set fast" "set fast" "set fast") (gloss "set fast" "sets fast" "setting fast") (why "(LXX, supplied.) To seat, set firmly in place: ὡς νεόφυτα ἡδρυμμένα ἐν τῇ νεότητι αὐτῶν (Psalm 143:12; Swete's spelling), young plants set fast. \"Set fast\" because κατοικίζω has \"settle\", ἑδράζω \"set firm\", καθίζω \"seat\", καταστηρίζω \"fix firmly\" and ἐρείδω \"fix\". The sense keeps the name settle, which the form rows use.")))
+
 (lemma "ἱδρώς"
   (sense sweat
     (gloss "sweat")
@@ -512,6 +514,8 @@
 
 (lemma "ἱκετηρία" (sense entreaty (gloss "entreaty" "entreaties") (why "(LXX, supplied.) An entreaty, a suppliant's plea: λαλήσει δέ σοι δεήσει, ἱκετηρίᾳ μαλακῶς; (Job 41:3); Hebrews 5:7 δεήσεις τε καὶ ἱκετηρίας. \"Entreaty\" because δέησις has \"supplication\" (καταδέομαι \"entreat\" is the verb).")))
 
+(lemma "ἱκέτης" (sense suppliant (person) (gloss "suppliant" "suppliants") (why "(LXX, supplied.) One who comes begging, a suppliant: μὴ ἐπιλάθῃ τῆς φωνῆς τῶν ἱκετῶν σου (Psalm 73:23). Hebrews 5:7 has the related ἱκετηρία.")))
+
 (lemma "ἰκμάς" (sense moisture (gloss "moisture" "moistures") (why "Moisture, a drop: καὶ ἐπὶ ἰκμάδα λόγου ἀκουσόμεθα ἐν αὐτῷ (Job 26:14), only a drop of his word; Luke 8:6 διὰ τὸ μὴ ἔχειν ἰκμάδα.")))
 
 (lemma "ἴκτερος" (sense jaundice (gloss "jaundice") (why "(LXX, supplied.) Jaundice, a yellowing disease, among the plagues of Leviticus 26:16 (τὸν ἴκτερα, as Swete prints it).")))
@@ -523,6 +527,8 @@
 (lemma "ἱλαρός" (sense cheerful (gloss "cheerful") (why "Glad, cheerful: τὸ πρόσωπον αὐτῆς ἱλαρόν (Esther D.5); 2 Corinthians 9:7 ἱλαρὸν γὰρ δότην ἀγαπᾷ ὁ θεός, \"God loves a cheerful giver\".")))
 
 (lemma "ἱλαρότης" (sense cheerfulness (gloss "cheerfulness") (why "(LXX, supplied.) Cheerfulness, gladness (ἱλαρός \"cheerful\", 2 Corinthians 9:7; ἱλαρότητι, Romans 12:8): ἔλαβεν δὲ παρὰ θεοῦ ἱλαρότητα (Proverbs 18:22).")))
+
+(lemma "ἱλαρύνω" (sense make-cheerful (verb "make cheerful" "made cheerful" "made cheerful") (gloss "make cheerful" "made cheerful" "makes cheerful" "making cheerful") (why "(LXX, supplied.) To make cheerful (ἱλαρός \"cheerful\"): τοῦ ἱλαρῦναι πρόσωπον ἐν ἐλαίῳ (Psalm 103:15). Kept apart from εὐφραίνω \"gladden\" and ἀγαθύνω \"cheer\".")))
 
 (lemma "ἱλαρῶς" (sense cheerfully (gloss "cheerfully") (why "(LXX, supplied.) Gladly, with a bright face: ἀναβλέψας εἰς τὸν οὐρανὸν ἱλαρῶς (Job 22:26). The adverb of ἱλαρός \"cheerful\".")))
 
@@ -536,6 +542,8 @@
 (lemma "ἵλεως" (sense gracious (gloss "gracious") (why "Propitious, gracious, merciful (Genesis 43:23 Ἵλεως ὑμῖν, \"Gracious [be God] to you\", the steward's greeting; Matthew 16:22 Ἵλεώς σοι; Hebrews 8:12). Akin to ἱλάσκομαι.")))
 
 (lemma "Ἰλουθώθ" (sense name (gloss "Iluthoth") (why "(LXX, supplied.) A town of the lowland (Joshua 15:34), not plainly a Hebrew name of the verse. Greek Ἰλουθώθ, indeclinable; transliterated, Iluthoth. For the owner.")))
+
+(lemma "ἰλύς" (sense mire (gloss "mire" "mires") (why "(LXX, supplied.) Mud, slime, the ooze at the bottom of a pit: ἀνήγαγέν με ἐκ λάκκου ταλαιπωρίας καὶ ἀπὸ πηλοῦ ἰλύος (Psalm 39:3), clay of mire. \"Mire\" because πηλός is \"clay\" and ἰχώρ \"ooze\".")))
 
 (lemma "Ἰμαβαήλ" (sense name (person) (gloss "Imabael") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:33), where the Hebrew has Bimhal. Greek Ἰμαβαήλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Imabael. For the owner.")))
 
@@ -661,6 +669,8 @@
 (lemma "ἰσότης" (sense equality (gloss "equality") (why "Equality, evenness: ἰσότητα σκηνῆς αὐτοῦ (Job 36:29); 2 Corinthians 8:13-14, Colossians 4:1. The noun of ἴσος \"equal\".")))
 
 (lemma "Ἰσουά" (sense name (person) (gloss "Ishvah") (why "(LXX, supplied.) A son of Asher (1 Chronicles 7:30), the Hebrew Ishvah. Greek Ἰσουά, indeclinable; the same name, traditional English Ishvah. Genesis 46:17 has Ἰεσσαί in his place.")))
+
+(lemma "ἰσόψυχος" (sense like-souled (gloss "like-souled") (why "(LXX, supplied.) Of the same soul, of one mind with another (ἴσος \"equal\" + ψυχή \"soul\"): σὺ δέ, ἄνθρωπε ἰσόψυχε, ἡγεμών μου καὶ γνωστέ μου (Psalm 54:14), the companion who betrayed. \"Like-souled\" keeps ψυχή \"soul\" visible; the New Testament has ἰσόψυχος once (Philippians 2:20).")))
 
 (lemma "ἰσόω" (sense equalize (gloss "equalize" "equalized" "equalizes" "equalizing") (why "(LXX, supplied.) To make equal (ἴσος); passive, to be equal to, with the dative: οὐκ ἰσωθήσεται αὐτῇ χρυσίον καὶ ὕαλος (Job 28:17, 19), of wisdom. \"Equalize\" because ἐξισόω has \"make equal\".")))
 

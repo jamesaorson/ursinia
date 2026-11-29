@@ -112,7 +112,8 @@
   (sense live (actor person)
     (intransitive)
     (gloss "live" "lives" "lived" "living")
-    (why "To live. The participle is \"living\": ψυχὴ ζῶσα \"living soul\" (Genesis 1:24; 2:7; 1 Corinthians 15:45), οἱ ζῶντες \"the living\" (Genesis 3:20).")))
+    (why "To live. The participle is \"living\": ψυχὴ ζῶσα \"living soul\" (Genesis 1:24; 2:7; 1 Corinthians 15:45), οἱ ζῶντες \"the living\" (Genesis 3:20)."))
+  (sense make-live (verb "make live" "made live" "made live") (gloss "make live" "made live" "makes live" "making live") (why "(LXX sense.) Causative, with an object: ζῆσόν με, \"make me live\", nine times in Psalm 118 (37, 40, 107, 116, 144, 149, 154, 156, 159; form row ζῆσόν). \"Live me\" is not English; \"keep alive\" is ζωογονέω's and \"quicken\" ζωπυρέω's.")))
 
 (lemma "Ζέβεε" (sense name (person) (gloss "Zebah") (why "(LXX, supplied.) A king of Midian, named with Zalmunna (Judges 8:5 τοῦ Ζέβεε καὶ Σελμανὰ βασιλέων Μαδιάμ; 8:21). Greek Ζέβεε, indeclinable, the same name in Swete's spelling; traditional English Zebah.")))
 
@@ -212,7 +213,7 @@
 
 (lemma "ζωή"
   (sense life
-    (gloss "life")
+    (gloss "life" "lives")
     (why "ζωή, life itself, against βίος, livelihood or manner of life, which gets its own gloss. In Genesis 3:20 the Septuagint gives the woman's name as Ζωή, \"Life\" (capitalized as a name); see the note there.")))
 
 (lemma "ζωμός" (sense broth (gloss "broth" "broths") (why "(LXX, supplied.) The liquid meat is boiled in, broth: καὶ τὸν ζωμὸν ἔβαλεν ἐν τῇ χύτρᾳ (Judges 6:19), καὶ τὸν ζωμὸν ἐχόμενα ἔκχεε (6:20).")))
@@ -232,6 +233,8 @@
   (sense animal
     (gloss "animal" "animals")
     (why "A living being, an animal (Genesis 1:21; Hebrews 13:11; 2 Peter 2:12). \"Animal\" keeps it apart from ψυχή (\"soul\") and ζάω (\"living\"). In Revelation 4-6 tradition says \"living creatures\"; the owner may want a separate sense there.")))
+
+(lemma "ζωόω" (sense enliven (gloss "enliven" "enlivened" "enlivens" "enlivening") (why "(LXX, supplied.) To make alive, give life (ζωή \"life\"): καὶ ζωώσεις ἡμᾶς, καὶ τὸ ὄνομά σου ἐπικαλεσόμεθα (Psalm 79:19). \"Enliven\" keeps it apart from ζωοποιέω \"make alive\", ζωογονέω \"keep alive\" and the causative ζάω.")))
 
 (lemma "ζωπυρέω" (sense quicken (gloss "quicken" "quickened" "quickens" "quickening") (why "(LXX, supplied.) To kindle into life, bring back to life (ζωός \"alive\" + πῦρ \"fire\"): the woman ἧς ἐζωπύρησεν τὸν υἱόν (4 Kingdoms 8:1, 5), whose son Elisha raised. \"Quicken\" keeps it apart from ἀναζωπυρέω \"rekindle\", ἀναψύχω \"revive\" and ζωοποιέω \"make alive\".")))
 

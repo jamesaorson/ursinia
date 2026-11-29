@@ -243,6 +243,8 @@
 
 (lemma "φθίνω" (sense wane (intransitive) (gloss "wane" "waned" "wanes" "waning") (why "(LXX, supplied.) To waste away, decline, of the moon: σελήνην δὲ φθίνουσαν (Job 31:26).")))
 
+(lemma "φθόγγος" (sense tone (gloss "tone" "tones") (why "A sound, a musical tone, a voice (φθέγγομαι): εἰς πᾶσαν τὴν γῆν ἐξῆλθεν ὁ φθόγγος αὐτῶν (Psalm 18:5, quoted in Romans 10:18); 1 Corinthians 14:7 διαστολὴν τοῖς φθόγγοις. \"Tone\" because ἦχος has \"sound\", φωνή \"voice\" and ῥῆμα \"utterance\".")))
+
 (lemma "φθορά" (sense destruction (dative "with") (gloss "destruction") (why "Ruin, destruction, decay (Exodus 18:18, φθορᾷ καταφθαρήσῃ, \"with destruction you will be ruined\", the noun beside its verb; Romans 8:21; Galatians 6:8 \"corruption\"). \"Destruction\" because καταφθείρω has \"ruin\" and φθείρω \"corrupt\".")))
 
 (lemma "φιάλη" (sense bowl (gloss "bowl" "bowls") (why "A broad bowl (Exodus 27:3, the altar's bowls; 25:29; Revelation 5:8; 15:7; 16:1). Kept apart from κρατήρ and τρυβλίον.")))
@@ -306,7 +308,11 @@
 
 (lemma "φοβερίζω" (sense frighten (gloss "frighten" "frightened" "frightens" "frightening") (why "(LXX, supplied.) To make afraid, frighten (φοβερός \"fearful\"): ἀνάστηθι καὶ φοβέρισον αὐτοὺς ἐν ἐντολαῖς θεοῦ ἡμῶν (2 Esdras 10:3, Ezra 10:3); πάντες φοβερίζουσιν ἡμᾶς (16:9), ἦσαν φοβερίζοντές με (16:14), ἐπιστολὰς ἐπέστειλεν Τωβίας φοβερίσαι με (16:19), the threats against Nehemiah. \"Frighten\" keeps it apart from φοβέω \"fear\", πτοέω \"terrify\" and ἐκφοβέω \"frighten away\".")))
 
+(lemma "φοβερισμός" (sense terror (gloss "terror" "terrors") (why "(LXX, supplied.) A terrifying, terror (φοβερίζω \"frighten\"): ἐπ’ ἐμὲ διῆλθον αἱ ὀργαί σου, καὶ οἱ φοβερισμοί σου ἐτάραξάν με (Psalm 87:17). \"Terror\" keeps it apart from φόβος \"fear\" and φοβερίζω.")))
+
 (lemma "φοβερός" (sense fearful (gloss "fearful") (why "Fearful, to be feared, dreadful (Genesis 28:17 Ὡς φοβερὸς ὁ τόπος οὗτος; Hebrews 10:27, 31; 12:21). The adjective of φόβος. (LXX form supplied.)")))
+
+(lemma "φοβερῶς" (sense fearfully (gloss "fearfully") (why "(LXX, supplied.) The adverb of φοβερός \"fearful\": ὅτι φοβερῶς ἐθαυμαστώθης (Psalm 138:14).")))
 
 (lemma "φοβέω"
   (sense fear
@@ -397,13 +403,19 @@
 
 (lemma "Φρουραί" (sense name (gloss "Purim") (why "(LXX, supplied.) The name of the feast of the lots: ἐπεκλήθησαν αἱ ἡμέραι αὗται Φρουραὶ διὰ τοὺς κλήρους, ὅτι τῇ διαλέκτῳ αὐτῶν καλοῦνται Φρουραί (Esther 9:26; 9:28-29; F:11). Swete's text spells it Φρουραί (like the Greek word for guards), but the verse says it is the name in their own language for the lots, the Hebrew Purim; so the traditional English Purim. Indeclinable (τῶν Φρουραί). For the owner: a transliteration, Phrourai, is the alternative.")))
 
+(lemma "φρυάσσω" (sense bluster (intransitive) (gloss "bluster" "blustered" "blusters" "blustering") (why "(LXX form supplied.) To snort and prance like a spirited horse, and so to be insolent, wanton: Ἵνα τί ἐφρύαξαν ἔθνη; (Psalm 2:1, quoted in Acts 4:25). \"Bluster\" for the loud, haughty display; the traditional \"rage\" is μῆνις's. For the owner.")))
+
 (lemma "φρύγανον" (sense dry-stick (gloss "dry stick" "dry sticks") (why "(LXX, supplied.) Dry sticks, brushwood: οἱ ὑπὸ φρύγανα ἄγρια διῃτῶντο (Job 30:7); Acts 28:3 φρυγάνων πλῆθος. \"Dry stick\" because ξύλον has \"tree\" and \"timber\".")))
+
+(lemma "φρύγιον" (sense tinder (gloss "tinder") (why "(LXX, supplied.) Dry wood for burning (φρύγω \"parch\"): καὶ τὰ ὀστᾶ μου ὡσεὶ φρύγιον συνεφρύγησαν (Psalm 101:4). \"Tinder\" (dry stuff that catches fire) keeps it apart from φρύγανον \"dry stick\".")))
 
 (lemma "φρύγω" (sense parch (gloss "parch" "parched" "parches" "parching") (why "(LXX, supplied.) To roast, parch grain at the fire (Leviticus 2:14 νέα πεφρυγμένα χίδρα, \"new parched grits\"). \"Parch\" keeps it apart from ὀπτάω \"bake\" and ὀπτός \"roasted\".")))
 
 (lemma "φυγαδεῖον" (sense hideout (gloss "hideout" "hideouts") (why "(LXX, supplied.) A place where runaways gather (φυγάς \"fugitive\"): φυγαδεῖα δούλων ἐν μέσῳ αὐτῆς (2 Esdras 4:15, 19). \"Hideout\" because καταφυγή has \"refuge\" and φυγαδευτήριον \"asylum\".")))
 
 (lemma "φυγαδευτήριον" (sense asylum (gloss "asylum" "asylums") (why "(LXX, supplied.) A place for fugitives (φυγάς \"fugitive\", φυγαδεύω), where the manslayer flees from the next of kin of the blood: αἱ πόλεις ... φυγαδευτήρια (Numbers 35:6-32; Joshua 20-21), the cities English tradition calls cities of refuge. \"Asylum\" because καταφυγή, which the same chapter uses (35:27-28), has \"refuge\"; φυγάδιον (35:14) is \"haven\".")))
+
+(lemma "φυγαδεύω" (sense flee-away (intransitive) (verb "flee away" "fled away" "fled away") (gloss "flee away" "fled away" "flees away" "fleeing away") (why "(LXX, supplied.) To be a fugitive, flee into exile (φυγάς \"fugitive\"); transitive, to banish: ἰδοὺ ἐμάκρυνα φυγαδεύων (Psalm 54:8). A transitive \"banish\" will be its own sense when met. Kept apart from φεύγω \"flee\".")))
 
 (lemma "φυγάδιον" (sense haven (gloss "haven" "havens") (why "(LXX, supplied.) A place of flight, refuge (φυγάς \"fugitive\"): φυγάδιον ἔσται τοῖς υἱοῖς Ἰσραήλ (Numbers 35:14-15), of the six cities. \"Haven\" because φυγαδευτήριον, the chapter's usual word, has \"asylum\" and καταφυγή \"refuge\".")))
 

@@ -84,6 +84,8 @@
 
 (lemma "Ναθαναήλ"(sense name (gloss "Nethanel") (why "(LXX, supplied form.) Zuar's son, leader of Issachar (Numbers 1:8; 2:5); the Hebrew Nethanel, traditional English Nethanel. John 1:45-49 has the same Greek name for another man, traditionally Nathanael in English: that one will need a sense of its own when the New Testament is done.")))
 
+(lemma "Ναιβάλ" (sense name (gloss "Naibal") (why "(LXX, supplied.) A people in the league against Israel: Ναιβὰλ καὶ Ἀμμὼν καὶ Ἀμαλήκ (Psalm 82:8), where the Hebrew has Gebal. Greek Ναιβάλ, indeclinable. The Greek is not plainly Gebal (Ν for Γ, αι for ε), so it is transliterated, Naibal, as Μααλώ \"Maalo\" is. For the owner: \"Gebal\" if the Greek is held to give the same name.")))
+
 (lemma "Ναΐδ" (sense name (gloss "Nod") (why "(LXX, supplied.) The land of Genesis 4:16: Greek Ναΐδ, traditional English \"Nod\".")))
 
 (lemma "Ναιμάν" (sense name (person) (gloss "Naaman") (why "(LXX, supplied.) The commander of the army of Syria healed of leprosy (4 Kingdoms 5); Luke 4:27 Ναιμὰν ὁ Σύρος. Indeclinable; traditional English Naaman, shared with Νοεμάν, a son of Benjamin's line (Genesis 46:21).")))
@@ -293,6 +295,8 @@
 
 (lemma "νομοθετέω" (sense legislate (gloss "legislate" "legislated" "legislates" "legislating") (why "(LXX, supplied.) To lay down law (νόμος + τίθημι), legislate: the stone tablets, the law and the commandments ἃς ἔγραψα νομοθετῆσαι αὐτοῖς, \"which I wrote to legislate to them\" (Exodus 24:12); Hebrews 7:11; 8:6.")))
 
+(lemma "νομοθέτης" (sense lawgiver (person) (gloss "lawgiver" "lawgivers") (why "(LXX, supplied.) One who lays down law (νόμος + τίθημι; νομοθετέω): κατάστησον, Κύριε, νομοθέτην ἐπ’ αὐτούς (Psalm 9:21). James 4:12 εἷς ἐστιν νομοθέτης.")))
+
 (lemma "νόμος" (sense law (gloss "law" "laws") (why "Law (Exodus 18:16, 20, τὰ προστάγματα τοῦ θεοῦ καὶ τὸν νόμον αὐτοῦ; Matthew 5:17; Romans 7:12). Kept apart from πρόσταγμα \"ordinance\" and δικαίωμα \"statute\". (LXX form supplied.)")))
 
 (lemma "Νοοζά" (sense name (person) (gloss "Nooza") (why "(LXX, supplied.) Father of Chthaod (1 Chronicles 11:30), where the Hebrew has Baanah. The Greek gives a different name, so the English follows the Greek: Nooza. Indeclinable. For the owner.")))
@@ -303,6 +307,8 @@
 (lemma "νόσος" (sense disease (gloss "disease" "diseases") (why "Disease, sickness (Exodus 15:26, every disease brought on the Egyptians; Matthew 4:23-24).")))
 
 (lemma "νοσσιά" (sense nest (gloss "nest" "nests") (why "(LXX, supplied.) A nest, a brood (Genesis 6:14, the ark made in \"nests\", compartments). The literal layer keeps \"nests\".")))
+
+(lemma "νοσσίον" (sense chick (gloss "chick" "chicks") (why "A young bird, diminutive of νοσσός: καὶ τρυγὼν νοσσιὰν ἑαυτῇ οὗ θήσει τὰ νοσσία αὐτῆς (Psalm 83:4); Luke 13:34 τὰ νοσσία αὐτῆς, the hen's brood. \"Chick\" keeps it apart from νοσσός \"nestling\" and νοσσιά \"nest\". (LXX form supplied.)")))
 
 (lemma "νοσσός" (sense nestling (gloss "nestling" "nestlings") (why "A young bird, nestling (νοσσιά \"nest\"): δύο νοσσοὺς περιστερῶν \"two nestlings of doves\", the poor person's offering (Leviticus 5:7, 11; Luke 2:24, quoting Leviticus 12:8). \"Nestling\" keeps its link with \"nest\" and apart from νέος \"young\".")))
 
@@ -361,6 +367,8 @@
     (why "Night.")))
 
 (lemma "νύσταγμα" (sense slumber (gloss "slumber" "slumbers") (why "(LXX, supplied.) Drowsiness, a dozing (νυστάζω \"doze\"): ἐπὶ νυσταγμάτων ἐπὶ κοίτης (Job 33:15). \"Slumber\" keeps it apart from ὕπνος \"sleep\" and the verb's \"doze\".")))
+
+(lemma "νυσταγμός" (sense drowsiness (gloss "drowsiness") (why "(LXX, supplied.) Drowsiness, the noun of νυστάζω \"doze\": τοῖς βλεφάροις μου νυσταγμόν (Psalm 131:4). \"Drowsiness\" because \"dozing\" is a form of νυστάζω's gloss.")))
 
 (lemma "νυστάζω" (sense doze (actor person) (intransitive) (gloss "doze" "dozed" "dozes" "dozing") (why "To nod, doze, fall half asleep: the doorkeeper ἐνύσταξεν καὶ ἐκάθευδεν, \"dozed and was asleep\" (2 Kingdoms 4:6); Matthew 25:5. \"Doze\" keeps it apart from καθεύδω \"be asleep\" and ὑπνόω \"sleep\".")))
 

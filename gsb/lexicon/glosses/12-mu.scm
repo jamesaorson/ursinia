@@ -191,7 +191,7 @@
 
 (lemma "μάκρυμμα" (sense estrangement (gloss "estrangement" "estrangements") (why "(LXX, supplied.) A thing put far away, kept at a distance (from μακρύνω \"go far\"), the Greek's word for what the Hebrew calls abominations: ἐν μακρύμμασιν αὐτῶν (2 Esdras 9:1, 11, Ezra 9:1, 11), the practices of the peoples of the lands. \"Estrangement\" keeps the sense of distance and stays apart from βδέλυγμα \"abomination\".")))
 
-(lemma "μακρύνω" (sense go-far (intransitive) (voice active) (verb "go far" "went far" "gone far") (gloss "go far" "went far" "gone far" "goes far" "going far") (why "(LXX, supplied.) To make long (μακρός), and intransitively to put a distance, go far: αὐτοὶ ἐμάκρυναν ἀπὸ οἴκου Μειχαία (Judges 18:22). \"Go far\" keeps it apart from μακράν \"far off\" and the lengthening verbs of days (μακροημερεύω).")) (sense lengthen (gloss "lengthen" "lengthened" "lengthens" "lengthening") (why "(LXX sense.) Transitive, to make long: οὐ μακρυνεῖ ἡμέρας (Ecclesiastes 8:13), he/she/it will not lengthen days. \"Go far\" does not take an object. Chosen by the form row μακρυνεῖ.")))
+(lemma "μακρύνω" (sense go-far (intransitive) (voice active) (verb "go far" "went far" "gone far") (gloss "go far" "went far" "gone far" "goes far" "going far") (why "(LXX, supplied.) To make long (μακρός), and intransitively to put a distance, go far: αὐτοὶ ἐμάκρυναν ἀπὸ οἴκου Μειχαία (Judges 18:22). \"Go far\" keeps it apart from μακράν \"far off\" and the lengthening verbs of days (μακροημερεύω).")) (sense lengthen (gloss "lengthen" "lengthened" "lengthens" "lengthening") (why "(LXX sense.) Transitive, to make long: οὐ μακρυνεῖ ἡμέρας (Ecclesiastes 8:13), he/she/it will not lengthen days. \"Go far\" does not take an object. Chosen by the form row μακρυνεῖ.")) (sense put-far (verb "put far" "put far" "put far") (gloss "put far" "puts far" "putting far") (why "(LXX sense.) Transitive, to remove to a distance: ἐμάκρυνεν ἀφ’ ἡμῶν τὰς ἀνομίας ἡμῶν (Psalm 102:12), he/she/it put far from us our lawlessnesses; the object is moved away, not made longer. Chosen by word override.")))
 
 (lemma "Μάλ" (sense name (person) (gloss "Mahol") (why "(LXX, supplied.) The father of Darda (3 Kingdoms 4:31), the Hebrew Mahol shortened; read as the same name, traditional English Mahol. Indeclinable. For the owner.")))
 
@@ -255,6 +255,8 @@
 (lemma "Μανασσῆ" (sense name (gloss "Manasseh") (why "Joseph's firstborn (Genesis 41:51; 46:20; 48:1-20), indeclinable; Swete spells Μανασσή and Μαννασσή. The same name as King Manasseh (Matthew 1:10) and the tribe (Revelation 7:6); traditional English Manasseh.")))
 (lemma "Μανθανίας" (sense name (person) (gloss "Mattaniah") (why "(LXX, supplied.) Mattaniah, a Levite, son of Mica (1 Chronicles 9:15), and other Levites of Chronicles. Greek Μανθανίας, declined, the Hebrew Mattaniah with ν before θ; the same name, traditional English Mattaniah (as Μαθθάν, Zedekiah's first name).")))
 (lemma "Μανθεί" (sense name (person) (gloss "Manthi") (why "(LXX, supplied.) A son of Heman (1 Chronicles 25:4), where the Hebrew has Mallothi: the Greek has ν for λλ, a different form, so the English follows it (rule 8), transliterated (ει as i). Indeclinable. For the owner.")))
+
+(lemma "μανία" (sense madness (gloss "madness" "madnesses") (why "(LXX, supplied.) Frenzy, madness: οὐκ ἐνέβλεψεν εἰς ματαιότητας καὶ μανίας ψευδεῖς (Psalm 39:5); Acts 26:24 εἰς μανίαν περιτρέπει, Festus to Paul. \"Madness\" is the plain word.")))
 
 (lemma "Μανῶε" (sense name (person) (gloss "Manoah") (why "(LXX, supplied.) Samson's father, a man of Zorah of the clan of the Danite (Judges 13:2-23). Greek Μανῶε, indeclinable; traditional English Manoah.")))
 (lemma "μάνδρα" (sense fold (gloss "fold" "folds") (why "(LXX, supplied.) An enclosure for animals, a fold, sheepfold: Ἔλαβόν σε ἐκ τῆς μάνδρας τῶν προβάτων (2 Kingdoms 7:8), David taken from the fold of the sheep. \"Fold\" keeps it apart from αὐλή \"court\" (John 10:1, the sheepfold) and ἔπαυλις.")))
@@ -488,11 +490,19 @@
 
 (lemma "Μαώρ" (sense name (gloss "Maon") (why "(LXX, supplied.) A town of the hill country (Joshua 15:55), the Hebrew Maon (Μαάν) with ρ for ν. Greek Μαώρ, indeclinable; traditional English Maon.")))
 
+(lemma "μεγαλαυχέω" (sense talk-big (intransitive) (verb "talk big" "talked big" "talked big") (gloss "talk big" "talked big" "talks big" "talking big") (why "(LXX, supplied.) To boast loudly, vaunt oneself (μέγα + αὐχέω): τοῦ μὴ προσθῇ ἔτι μεγαλαυχεῖν ἄνθρωπος ἐπὶ τῆς γῆς (Psalm 9:39). \"Talk big\" because καυχάομαι has \"boast\", ἀλαζονεύομαι \"brag\" and κόμπος \"vaunt\". For the owner.")))
+
 (lemma "μεγαλεῖος" (sense magnificent (gloss "magnificent") (why "Magnificent, grand; in the neuter plural with the article, the great deeds (Deuteronomy 11:2, τὰ μεγαλεῖα αὐτοῦ, God's mighty works in Egypt; Acts 2:11, τὰ μεγαλεῖα τοῦ θεοῦ). \"Magnificent\" keeps it apart from μέγας \"great\".")))
+
+(lemma "μεγαλοπρέπεια" (sense grandeur (gloss "grandeur") (why "(LXX, supplied.) Splendor befitting greatness, the noun of μεγαλοπρεπής \"majestic\": φωνὴ Κυρίου ἐν μεγαλοπρεπίᾳ (Psalm 28:4; Swete spells -ία). \"Grandeur\" because μεγαλωσύνη has \"majesty\" and μεγαλειότης its own word.")))
 
 (lemma "μεγαλοπρεπής" (sense majestic (gloss "majestic") (why "Fit for greatness, majestic (2 Peter 1:17 ὑπὸ τῆς μεγαλοπρεποῦς δόξης); Deuteronomy 33:26 ὁ μεγαλοπρεπὴς τοῦ στερεώματος, \"the majestic [one] of the firmament\". \"Majestic\" keeps it apart from μεγαλεῖος \"magnificent\" and μέγας \"great\". (LXX form supplied.)")))
 
+(lemma "μεγαλορημονέω" (sense speak-big (verb "speak big" "spoke big" "spoken big") (gloss "speak big" "spoke big" "spoken big" "speaks big" "speaking big") (why "(LXX, supplied.) To speak great words, boast (μέγας + ῥῆμα; the verb of μεγαλορημοσύνη \"grandiloquence\"): οἱ μεγαλορημονοῦντες ἐπ’ ἐμέ (Psalm 34:26), ἐπ’ ἐμὲ ἐμεγαλορημόνησαν (37:17). \"Speak big\" keeps the \"great utterance\" and stays apart from μεγαλαυχέω \"talk big\", ἀλαζονεύομαι \"brag\" and καυχάομαι.")))
+
 (lemma "μεγαλορημοσύνη" (sense grandiloquence (gloss "grandiloquence") (why "(LXX, supplied.) Big talk, boastful speech (μέγας + ῥῆμα): μὴ ἐξελθάτω μεγαλορημοσύνη ἐκ τοῦ στόματος ὑμῶν (1 Kingdoms 2:3). \"Grandiloquence\" keeps the \"great utterance\" of the compound.")))
+
+(lemma "μεγαλορήμων" (sense big-speaking (gloss "big-speaking") (why "(LXX, supplied.) Speaking great things, boastful in speech (μέγας + ῥῆμα): ἐξολεθρεύσαι Κύριος ... γλῶσσαν μεγαλορήμονα (Psalm 11:4). Swete's spelling with one ρ, as πολυρήμων. \"Big-speaking\" keeps both parts and stays apart from μεγαλαυχέω \"talk big\" and καυχάομαι \"boast\".")))
 
 (lemma "μεγαλόφρων" (sense high-minded (gloss "high-minded") (why "(LXX, supplied.) Of great thoughts of oneself, proud: μεγαλόφρων ἐφ’ ὕβρει θρασυκάρδιος (Proverbs 21:4). From μέγας and φρήν. Kept apart from ὑπερήφανος \"arrogant\".")))
 
@@ -755,6 +765,9 @@
 
 (lemma "μετάμελος" (sense remorse (gloss "remorse") (why "(LXX, supplied.) Change of feeling after the fact, remorse: after the king of Moab sacrificed his son, καὶ ἐγένετο μετάμελος μέγας ἐπὶ Ἰσραήλ (4 Kingdoms 3:27). \"Remorse\" because μεταμέλομαι has \"regret\".")))
 
+(lemma "μεταναστεύω" (sense emigrate (intransitive) (gloss "emigrate" "emigrated" "emigrates" "emigrating") (why "(LXX, supplied.) To move from one's home to another place (μετά + ναστεύω, ναίω \"dwell\"): Μεταναστεύου ἐπὶ τὰ ὄρη ὡς στρουθίον (Psalm 10:1), a middle imperative; οὐ μὴ μεταναστεύσω (61:7). \"Emigrate\" because μετοικέω has \"migrate\", μετανίστημι \"move off\" and ἐκχωρέω \"move out\"."))
+  (sense displace (gloss "dislodge" "dislodged" "dislodges" "dislodging") (why "(LXX sense.) Transitive, to remove someone from his home: ἐκτίλαι σε καὶ μεταναστεύσαι σε ἀπὸ σκηνώματος (Psalm 51:7). \"Dislodge\" because μεθίστημι has \"displace\"; the sense keeps its first name, displace.")))
+
 (lemma "μετανοέω"(sense repent (actor person) (gloss "repent" "repented" "repents" "repenting") (why "To change one's mind, repent (μετά + νοέω): of God, οὐκ ἀποστρέψει οὐδὲ μετανοήσει, ὅτι οὐχ ὡς ἄνθρωπός ἐστιν τοῦ μετανοῆσαι αὐτός (1 Kingdoms 15:29); Matthew 3:2; Mark 1:15; Acts 2:38. \"Repent\" keeps it apart from μεταμέλομαι \"regret\". (LXX form supplied.)")))
 
 (lemma "μετανίστημι" (sense move-off (verb "move off" "moved off" "moved off") (gloss "move off" "moved off" "moves off" "moving off") (why "(LXX, supplied.) To move from one place to another, make to remove (μετά + ἀνίστημι): David to Ittai, καί γε μεταναστήσεις τὸν τόπον σου, \"and also you will move off your place\" (2 Kingdoms 15:20). \"Move off\" keeps it apart from μετακινέω \"shift away\" and ἄπειμι \"move away\".")))
@@ -783,6 +796,10 @@
 
 (lemma "μετέχω" (sense partake (gloss "partake" "partook" "partaken" "partakes" "partaking") (why "(LXX form supplied.) To have a share in, partake of, with the genitive: οἱ φόνου μετέχοντες (Proverbs 1:18); μηδεὶς ἀλλότριος μετασχέτω σοι (5:17); 1 Corinthians 10:17; Hebrews 2:14.")))
 
+(lemma "μετεωρίζω" (sense lift-aloft (verb "lift aloft" "lifted aloft" "lifted aloft") (gloss "lift aloft" "lifted aloft" "lifts aloft" "lifting aloft") (why "To raise into the air (μετέωρος \"lofty\"); of the eyes, to be proud: οὐδὲ ἐμετεωρίσθησαν οἱ ὀφθαλμοί μου (Psalm 130:1). Luke 12:29 μὴ μετεωρίζεσθε (be in suspense) may become its own sense. \"Lift aloft\" keeps it apart from ὑψόω \"raise high\", ἐπαίρω and αἴρω. (LXX form supplied.)")))
+
+(lemma "μετεωρισμός" (sense upheaval (gloss "upheaval" "upheavals") (why "(LXX, supplied.) A lifting up on high (μετέωρος, μετεωρίζω), of the sea, the swell of the breakers: πάντες οἱ μετεωρισμοί σου καὶ τὰ κύματά σου ἐπ’ ἐμὲ διῆλθον (Psalm 41:8). \"Upheaval\" keeps the lifting and stays apart from κῦμα \"wave\", κλύδων \"billow\" and μαιμάσσω \"surge\".")))
+
 (lemma "μετέωρος" (sense lofty (gloss "lofty") (why "(LXX, supplied.) Raised off the ground, aloft, lofty: λύτρωσιν μετεώρων καὶ λύτρωσιν ταπεινῶν, \"ransom of lofty [ones] and ransom of low [ones]\" (Judges 1:15, the upper and lower springs). Luke 12:29 has the verb μετεωρίζομαι. \"Lofty\" keeps it apart from ὑψηλός \"high\".")))
 
 (lemma "Μετοδιήλ" (sense name (gloss "Magdiel") (why "(LXX, supplied.) A chief of Edom (Genesis 36:43); Swete's Μετοδιήλ is a variant spelling of the Hebrew Magdiel, the same name, so the traditional English Magdiel (rule 8).")))
@@ -792,6 +809,8 @@
 (lemma "μετοικία" (sense deportation (gloss "deportation" "deportations") (why "(LXX, supplied.) A removal to another home, exile: ἐν γῇ μετοικίας αὐτῶν (3 Kingdoms 8:47), beside μετάγω \"deport\". \"Deportation\" keeps it apart from ἀποικία \"exile\".")))
 
 (lemma "μετοικίζω" (sense resettle (gloss "resettle" "resettled" "resettles" "resettling") (why "To move people to another home, resettle (μετά + οἰκίζω \"settle\"): μετῴκισαν αὐτοὺς εἰς Μαχαναθεί (1 Chronicles 8:6); Acts 7:4 μετῴκισεν αὐτόν, of Abraham moved into this land; Acts 7:43 μετοικιῶ ὑμᾶς ἐπέκεινα Βαβυλῶνος. \"Resettle\" keeps it apart from μετάγω \"deport\", ἀποικίζω \"exile\" and the noun μετοικεσία \"deportation\".")))
+
+(lemma "μετοχή" (sense sharing (gloss "sharing") (why "A having a share together, partnership (μετέχω \"partake\"): πόλις ἧς ἡ μετοχὴ αὐτῆς ἐπὶ τὸ αὐτό (Psalm 121:3); 2 Corinthians 6:14 τίς γὰρ μετοχὴ δικαιοσύνῃ καὶ ἀνομίᾳ. \"Sharing\" because κοινωνία has \"partnership\" and μετέχω \"partaking\". (LXX form supplied.)")))
 
 (lemma "μέτοχος" (sense partaker (person) (dative "with") (gloss "partaker" "partakers") (why "Having a share, a partner (Luke 5:7; Hebrews 3:1, 14): μέτοχος εἶ σὺ τῷ υἱῷ Ἰεσσαί (1 Kingdoms 20:30), \"you are partaker with the son of Jesse\", the partner in the dative. (LXX form supplied.)")))
 
@@ -997,6 +1016,8 @@
 (lemma "Μολχά" (sense name (person) (gloss "Maacah") (why "(LXX, supplied.) The wife of the father of Gibeon (1 Chronicles 8:29 ὄνομα γυναικὶ αὐτοῦ Μολχά). Greek Μολχά, indeclinable, the Hebrew Maacah with an added λ (Μααχά elsewhere); read as the same name, traditional English Maacah. For the owner.")))
 (lemma "Μολχόλ" (sense name (gloss "Molchol") (why "(LXX, supplied.) τῷ Μολχὸλ βδελύγματι υἱῶν Ἀμμών (4 Kingdoms 23:13), where the Hebrew has Milcom; the Greek gives another name, so the English follows the Greek: Molchol. Indeclinable. For the owner.")))
 
+(lemma "μονάζω" (sense dwell-alone (intransitive) (verb "dwell alone" "dwelt alone" "dwelt alone") (gloss "dwell alone" "dwelt alone" "dwells alone" "dwelling alone") (why "(LXX, supplied.) To be alone, live solitary (μόνος \"alone\"): ἐγενήθην ὡσεὶ στρουθίον μονάζον ἐπὶ δώματι (Psalm 101:8). \"Dwell alone\" keeps μόνος in it; the participle reads \"dwelling alone\".")))
+
 (lemma "Μονεί" (sense name (gloss "Moni") (why "(LXX, supplied.) A town of Benjamin (Joshua 18:24), where the Hebrew has Ophni (after Chephar-ammoni); indeclinable, so the Greek is transliterated, Moni. For the owner.")))
 
 (lemma "μόνιμος" (sense lasting (gloss "lasting") (why "(LXX, supplied.) Staying, steadfast, lasting (Genesis 49:26 ὀρέων μονίμων, \"of lasting mountains\").")))
@@ -1018,6 +1039,8 @@
   (sense only
     (gloss "only")
     (why "The neuter μόνον as an adverb, only, just (Genesis 27:13 μόνον ὑπάκουσον τῆς φωνῆς μου; 24:8; Matthew 9:21; Galatians 2:10). Chosen in the form row for the adverb.")))
+
+(lemma "μονότροπος" (sense solitary (gloss "solitary") (why "(LXX, supplied.) Of one way of life, living alone (μόνος + τρόπος): ὁ θεὸς κατοικίζει μονοτρόπους ἐν οἴκῳ (Psalm 67:7), God settles the solitary [ones] in a house. \"Solitary\" keeps it apart from μόνος \"alone\". For the owner: \"of one mind\" is the other reading of the word.")))
 
 (lemma "Μοολάμ" (sense name (gloss "Moolam") (why "(LXX, supplied.) The start of Naphtali's border (Joshua 19:33), where the Hebrew has Heleph. The Greek gives a different name, so it is transliterated, Moolam. Indeclinable. For the owner.")))
 
@@ -1059,6 +1082,8 @@
 (lemma "Μοχόρ" (sense name (gloss "Mochor") (why "(LXX, supplied.) After Hepher among David's thirty (1 Chronicles 11:36 Ὅφαρ Μοχόρ), where the Hebrew has the Mecherathite: the Greek gives no gentilic ending, so the English follows it in transliteration: Mochor. Indeclinable. For the owner.")))
 (lemma "Μοωχά" (sense name (person) (gloss "Maacah") (why "(LXX, supplied.) Machir's sister and wife, ὄνομα ἀδελφῆς αὐτοῦ Μοωχά (1 Chronicles 7:15), the Hebrew Maacah. Greek Μοωχά, indeclinable; the same name, traditional English Maacah. Also 9:35 and 11:43. Μωχά (Genesis 22:24) is Nahor's son.")))
 
+(lemma "μυαλόω" (sense fill-with-marrow (verb "fill with marrow" "filled with marrow" "filled with marrow") (gloss "fill with marrow" "filled with marrow" "fills with marrow" "filling with marrow") (why "(LXX, supplied.) To fill with marrow, make fat (μυελός \"marrow\"): ὁλοκαυτώματα μεμυαλωμένα ἀνοίσω σοι (Psalm 65:15), whole burnt offerings of fatted beasts. Only the perfect passive participle occurs, \"filled with marrow\".")))
+
 (lemma "μυγαλῆ" (sense shrew (gloss "shrew" "shrews") (why "(LXX, supplied.) The shrew, \"mouse-weasel\" (μῦς + γαλῆ), among the unclean creeping things (Leviticus 11:30).")))
 
 (lemma "μυελός" (sense marrow (gloss "marrow") (why "Marrow, and so the richest part (Genesis 45:18, you will eat the marrow of the land; Hebrews 4:12).")))
@@ -1088,6 +1113,8 @@
 (lemma "μύριοι" (sense ten-thousand (gloss "ten thousand") (why "(LXX, supplied.) The numeral adjective, ten thousand: δέκα ἄνδρας τοῖς ἑκατόν ... καὶ χιλίους τοῖς μυρίοις (Judges 20:10), \"a thousand to the ten thousand\"; 1 Corinthians 4:15; 14:19. \"Ten thousand\" keeps it apart from the noun μυριάς \"myriad\".")))
 
 (lemma "μυριάς" (sense myriad (gloss "myriad" "myriads") (why "Ten thousand, a myriad (Genesis 24:60, εἰς χιλιάδας μυριάδων, \"into thousands of myriads\"; Luke 12:1; Revelation 5:11).")))
+
+(lemma "μυριοπλάσιος" (sense ten-thousandfold (gloss "ten-thousandfold") (why "(LXX, supplied.) Ten thousand times as many (μυρίοι + -πλάσιος): τὸ ἅρμα τοῦ θεοῦ μυριοπλάσιον (Psalm 67:18), the chariotry of God.")))
 
 (lemma "μυρμηκιάω" (sense have-warts (intransitive) (verb "have warts" "had warts" "had warts") (gloss "have warts" "had warts" "has warts" "having warts") (why "(LXX, supplied.) To have warts (μυρμηκία \"wart\"), of a beast unfit for the altar: μυρμηκιῶντα (Leviticus 22:22). The one Greek verb needs two English words.")))
 

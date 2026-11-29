@@ -118,6 +118,8 @@
 (lemma "Σαλέμ" (sense name (person) (gloss "Shallum") (why "(LXX, supplied.) Son of Shaul of Simeon, Σαλὲμ υἱὸς αὐτοῦ (1 Chronicles 4:25), the Hebrew Shallum. Greek Σαλέμ, indeclinable, has its consonants; traditional English Shallum.")))
 
 (lemma "σαλεύω" (sense shake (verb "shake" "shook" "shaken") (gloss "shake" "shook" "shaken" "shakes" "shaking") (why "(LXX, supplied.) To make to totter, shake: ὄρη ἐσαλεύθησαν ἀπὸ προσώπου Κυρίου (Judges 5:5), \"mountains were shaken\"; Matthew 24:29; Acts 4:31; Hebrews 12:26-27. Kept apart from σείω \"quake\".")))
+(lemma "σάλος" (sense swaying (gloss "swaying" "swayings") (why "(LXX, supplied.) A tossing, rolling motion, of the sea and of what is unsteady (σαλεύω \"shake\"): οὐ δώσει εἰς τὸν αἰῶνα σάλον τῷ δικαίῳ (Psalm 54:23); 65:9 and 120:3, εἰς σάλον of feet; 88:10 τὸν σάλον τῶν κυμάτων αὐτῆς; Luke 21:25. \"Swaying\" because σαλεύω has \"shake\" and διαρρίπτω \"toss about\".")))
+
 (lemma "Σάλεφ"(sense name (gloss "Sheleph") (why "(LXX, supplied.) A son of Joktan (Genesis 10:26), traditional English Sheleph.")))
 
 (lemma "σαλαμείν" (sense shelamim (gloss "shelamim") (why "(LXX, supplied.) Not a Greek word but the Hebrew shelamim, the peace offerings, written in Greek letters and left undeclined: ταῖς θυσίαις σαλαμεὶν καὶ τῇ θυσίᾳ τοῦ σωτηρίου (Joshua 22:29), beside the Greek rendering θυσία σωτηρίου \"sacrifice of salvation\". Kept as a loanword, \"shelamim\", in its usual English transliteration, as the Greek keeps it untranslated. For the owner.")))
@@ -517,6 +519,8 @@
 
 (lemma "Σελμανά" (sense name (person) (gloss "Zalmunna") (why "(LXX, supplied.) A king of Midian, named with Zebah (Judges 8:5 τοῦ Ζέβεε καὶ Σελμανὰ βασιλέων Μαδιάμ; Swete spells Σαλμανά at 8:21). Greek Σελμανά, indeclinable, the same name; traditional English Zalmunna. Not Σελμωνά, the camp Zalmonah.")))
 
+(lemma "Σελμών" (sense name (gloss "Zalmon") (why "(LXX, supplied.) A mountain where the snow falls, χιονωθήσονται ἐν Σελμών (Psalm 67:15), the Hebrew Zalmon (Psalm 68:14 in English Bibles). Greek Σελμών, indeclinable, recognizably the same name: traditional English Zalmon. Kept apart from Σελμωνά \"Zalmonah\", a camp in the wilderness.")))
+
 (lemma "Σελμωνά" (sense name (gloss "Zalmonah") (why "(LXX, supplied.) A camp of the wandering (Numbers 33:29-30 and 33:41-42). The Hebrew has two names, Hashmonah (33:29) and Zalmonah (33:41); the Greek gives one, Σελμωνά, which is Zalmonah, so the English follows the Greek in both places: Zalmonah. Indeclinable.")))
 
 (lemma "Σελμῶναν" (sense name (gloss "Azmon") (why "(LXX, supplied.) A point on the southern border, ἐκπορεύεται ἐπὶ Σελμῶναν (Joshua 15:4), the Hebrew Azmon (Ἀσεμῶνα, Numbers 34:4). Greek Σελμῶναν, indeclinable, another spelling of the same name; traditional English Azmon.")))
@@ -655,6 +659,10 @@
     (gloss "sign" "signs")
     (why "A sign, mark (Genesis 1:14; John 2:11).")))
 
+(lemma "σημειόω" (sense stamp (gloss "stamp" "stamped" "stamps" "stamping") (why "To set a sign or mark on (σημεῖον \"sign\"): ἐσημειώθη ἐφ’ ἡμᾶς τὸ φῶς τοῦ προσώπου σου, Κύριε (Psalm 4:7); 2 Thessalonians 3:14 τοῦτον σημειοῦσθε, \"mark this one\". \"Stamp\" because σημεῖον has \"sign\", διορίζω \"mark\" and σφραγίζω \"seal\".")))
+
+(lemma "σημείωσις" (sense beacon (gloss "beacon" "beacons") (why "(LXX, supplied.) A signal, a mark to rally to (σημεῖον \"sign\", σημειόω \"stamp\"): ἔδωκας τοῖς φοβουμένοις σε σημείωσιν τοῦ φυγεῖν ἀπὸ προσώπου τόξου (Psalm 59:6). \"Beacon\" because σημασία has \"signal\" and \"mark\" and σύσσημον \"token\".")))
+
 (lemma "σήμερον" (sense today (gloss "today") (why "Today.")))
 
 (lemma "Σήμηρ" (sense name (person) (gloss "Shemer") (why "(LXX, supplied.) A son of Elpaal, who built Ono (1 Chronicles 8:12), where the Hebrew has Shemed. The Greek gives another name, Σήμηρ (indeclinable), so the English follows it (rule 8) in that name's traditional form, Shemer. For the owner. The Greek gives Shemer, a name (Σέμμηρ, 6:46).")))
@@ -733,6 +741,10 @@
 (lemma "σιωπάω" (sense be-silent (intransitive) (verb "be silent" "was silent" "been silent") (gloss "be silent" "is silent" "was silent" "were silent" "been silent" "being silent" "are silent") (why "To be silent, say nothing (Mark 3:4; 14:61; Matthew 26:63). In the vows law the husband who says nothing on the day he hears lets the vow stand: σιωπῶν παρασιωπήσῃ, ἐσιώπησεν αὐτῇ (Numbers 30:14). \"Be silent\" keeps it apart from σιγάω \"stay silent\" and παρασιωπάω \"keep silent\".")))
 
 (lemma "σιώπησις" (sense hush (gloss "hush" "hushes") (why "(LXX, supplied.) A keeping silent (σιωπάω): ἐκτὸς τῆς σιωπήσεώς σου (Song 4:1, 3; 6:7), where the Hebrew speaks of the veil. \"Hush\" because \"silence\" is κατασιωπάω's verb. For the owner.")))
+
+(lemma "σκάλλω" (sense delve (intransitive) (gloss "delve" "delved" "delves" "delving") (why "(LXX, supplied.) To stir, hoe, dig, and so to search inwardly: νυκτὸς μετὰ τῆς καρδίας μου ἠδολέσχουν, καὶ ἔσκαλεν τὸ πνεῦμά μου (Psalm 76:7; Swete prints one λ). \"Delve\" keeps both the digging and the searching; \"search\" is ἐρευνάω's, \"probe\" ἀνακρίνω's, \"dig\" ὀρύσσω's.")))
+
+(lemma "σκαμβός" (sense warped (gloss "warped") (why "(LXX, supplied.) Bent, crooked (of the legs), and so perverse: οὐκ ἐκολλήθη μοι καρδία σκαμβή (Psalm 100:3). \"Warped\" keeps it apart from σκολιός \"crooked\".")))
 
 (lemma "σκάνδαλον" (sense snare (gloss "snare" "snares") (why "A trap, snare, anything that trips: ἀπέναντι τυφλοῦ οὐ προσθήσεις σκάνδαλον (Leviticus 19:14); Romans 9:33; 11:9 (with παγίς). \"Snare\" because \"stumbling block\" is πρόσκομμα's.")))
 
@@ -826,6 +838,8 @@
   (sense darkness
     (gloss "darkness")
     (why "Darkness (Genesis 1:2-18; 2 Corinthians 4:6, \"out of darkness light will shine\", Paul's echo of Genesis 1:3). Shares \"darkness\" with σκοτία; see that entry.")))
+
+(lemma "σκοτόμηνος" (sense moonless (gloss "moonless") (why "(LXX, supplied.) Dark for want of the moon (σκότος + μήνη \"moon\"): τοῦ κατατοξεῦσαι ἐν σκοτομήνῃ τοὺς εὐθεῖς τῇ καρδίᾳ (Psalm 10:2), \"in [a] moonless [night]\".")))
 
 (lemma "σκοτόω" (sense darken (verb "darken" "darkened" "darkened") (gloss "darken" "darkened" "darkens" "darkening") (why "To darken (σκότος \"darkness\"); passive, to be darkened: the sun and the air ἐσκοτώθη (Revelation 9:2; 16:10); of Sisera with the peg in his temple, ἐξεστὼς ἐσκοτώθη, darkened as he loses consciousness (Judges 4:21).")))
 
@@ -978,6 +992,8 @@
 (lemma "Σοφονίας" (sense name (person) (gloss "Zephaniah") (why "(LXX, supplied.) Zephaniah, the second priest (4 Kingdoms 25:18); traditional English. Declined, accusative Σοφονίαν.")))
 
 (lemma "σοφός" (sense wise (person) (gloss "wise") (why "Wise, skilled; as a noun, a wise man (Genesis 41:8 πάντας τοὺς σοφοὺς αὐτῆς, Egypt's wise men; Matthew 11:25; 1 Corinthians 1:19-27). \"Wise\" keeps it apart from φρόνιμος \"prudent\" and συνετός \"intelligent\".")))
+
+(lemma "σοφόω" (sense render-wise (verb "render wise" "rendered wise" "rendered wise") (gloss "render wise" "rendered wise" "renders wise" "rendering wise") (why "(LXX, supplied.) To make wise (σοφός): Κύριος σοφοῖ τυφλούς (Psalm 145:8). \"Render wise\" because σοφίζω already has \"make wise\".")))
 
 (lemma "σπάδων" (sense castrate (person) (gloss "castrate" "castrates") (why "(LXX, supplied.) A castrated man, a eunuch, from σπάω \"tear\" (Genesis 37:36, τῷ Πετρεφῇ τῷ σπάδοντι Φαραώ). \"Castrate\" (the noun) because εὐνοῦχος (Genesis 39:1; Matthew 19:12; Acts 8:27) should keep \"eunuch\".")))
 
@@ -1132,6 +1148,8 @@
 
 (lemma "στήλη"(sense pillar (gloss "pillar" "pillars") (why "(LXX, supplied.) An upright stone, pillar (Genesis 19:26, Lot's wife a pillar of salt; 28:18, 22, Jacob's stone at Bethel). Kept apart from στῦλος (Galatians 2:9; Revelation 3:12), which will need its own English.")))
 
+(lemma "στηλογραφία" (sense pillar-inscription (gloss "pillar inscription" "pillar inscriptions") (why "(LXX, supplied.) Writing cut on a pillar, a monument inscription (στήλη \"pillar\" + γράφω \"write\"), a title word: Στηλογραφία τῷ Δαυείδ (Psalm 15:1); εἰς στηλογραφίαν (55:1; 56:1; 57:1; 58:1; 59:1), where the Hebrew has miktam. The Greek takes the psalm as one to be engraved; the English follows the Greek.")))
+
 (lemma "στηλόω" (sense set-up-pillar (actor person) (verb "set up pillar" "set up pillar" "set up pillar") (gloss "set up pillar" "sets up pillar" "setting up pillar") (why "(LXX, supplied.) To set up a pillar (στήλη \"pillar\") as a memorial: Στήλωσον, Ἰσραήλ, ὑπὲρ τῶν τεθνηκότων (2 Kingdoms 1:19), the first words of David's lament.")))
 
 (lemma "στήμων" (sense warp (gloss "warp") (why "(LXX, supplied.) The warp, the threads stretched lengthwise on the loom (ἵστημι \"stand\"), beside κρόκη \"woof\": ἐν στήμονι ἢ ἐν κρόκῃ (Leviticus 13:48-59).")))
@@ -1145,6 +1163,8 @@
 (lemma "στικτός" (sense pricked (gloss "pricked") (why "(LXX, supplied.) Pricked, tattooed: γράμματα στικτά, letters pricked into the skin (Leviticus 19:28). From στίζω, prick; compare στίγμα (Galatians 6:17).")))
 
 (lemma "στίλβω" (sense glisten (intransitive) (gloss "glisten" "glistened" "glistens" "glistening") (why "To shine, gleam, glisten (Mark 9:3 τὰ ἱμάτια αὐτοῦ ἐγένετο στίλβοντα): σκεύη χαλκοῦ στίλβοντος ἀγαθοῦ (2 Esdras 8:27, Ezra 8:27), vessels of glistening bronze. \"Glisten\" because αὐγάζω has \"gleam\".")))
+
+(lemma "στιλβόω" (sense burnish (gloss "burnish" "burnished" "burnishes" "burnishing") (why "(LXX, supplied.) To make bright, polish a blade (στίλβω \"glisten\"): τὴν ῥομφαίαν αὐτοῦ στιλβώσει (Psalm 7:13). \"Burnish\" keeps the causative apart from στίλβω.")))
 
 (lemma "στιμίζω" (sense paint (gloss "paint" "painted" "paints" "painting") (why "(LXX, supplied.) To paint with stibium, the dark eye-paint (στίμμι); middle, to paint one's own: καὶ Ἰεζάβελ ἤκουσεν καὶ ἐστιμίσατο τοὺς ὀφθαλμοὺς αὐτῆς (4 Kingdoms 9:30).")))
 
@@ -1173,6 +1193,8 @@
 (lemma "στόμα"(sense mouth (owner body) (dative "with") (gloss "mouth" "mouths") (why "Mouth.")))
 
 (lemma "στοχάζομαι" (sense calculate (gloss "calculate" "calculated" "calculates" "calculating") (why "(LXX, supplied.) To aim at, reckon, work out by estimate: στόχασαί σοι τὴν ὁδόν (Deuteronomy 19:3), measure out the road to the cities of refuge.")))
+
+(lemma "στραγγαλιά" (sense tangle (gloss "tangle" "tangles") (why "(LXX, supplied.) A twist, knot, tangle (στραγγάλη \"cord\"): τοὺς ἐκκλίνοντας εἰς τὰς στραγγαλιάς (Psalm 124:5), crooked ways; Isaiah 58:6 διάλυε στραγγαλιὰς βιαίων συναλλαγμάτων. \"Tangle\" fits both; στραγγαλίς has \"twisted chain\" and στραγγαλώδης \"knotted\".")))
 
 (lemma "στραγγαλίς" (sense twisted-chain (gloss "twisted chain" "twisted chains") (why "(LXX, supplied.) Something twisted or knotted (στραγγάλη \"twisted cord\"), here an ornament of twisted work: παρὲξ τῶν μηνίσκων καὶ τῶν στραγγαλίδων (Judges 8:26), among the Midianite kings' finery. \"Twisted chain\" keeps the twist the Greek names; \"twisted\" is also in συστρέφω's \"twist together\", another word.")))
 
@@ -1250,6 +1272,8 @@
 
 (lemma "συγγραφή" (sense contract (gloss "contract" "contracts") (why "(LXX, supplied.) A written agreement, bond: συγγραφὴν δὲ ἣν εἶχον κατά τινος (Job 31:35). \"Contract\" because γραφή has \"writing\" and βιβλίον \"scroll\".")))
 
+(lemma "συγκάθημαι" (sense be-seated-together (intransitive) (verb "be seated together" "was seated together" "been seated together") (gloss "be seated together" "is seated together" "are seated together" "was seated together" "were seated together" "been seated together" "being seated together") (why "To sit together with (σύν + κάθημαι \"be seated\"): τοῦ συνκαθῆσθαι αὐτοὺς μετ’ ἐμοῦ (Psalm 100:6), Swete's συν- unassimilated; Mark 14:54; Acts 26:30. \"Together\" renders the σύν and keeps it apart from συγκαθίζω \"sit together\". (LXX form supplied.)")))
+
 (lemma "συγκαθίζω" (sense sit-together (dative "with") (gloss "sit together" "sat together" "sits together" "sitting together") (why "To sit down together (with someone): Genesis 15:11 συνεκάθισεν αὐτοῖς Ἀβράμ, \"Abram sat together with them\", where the Hebrew has \"drove them away\"; we translate the Greek. Luke 22:55.")))
 
 (lemma "συγκαίω" (sense scorch (gloss "scorch" "scorched" "scorches" "scorching") (why "(LXX, supplied.) To burn together, burn up; passive, to be scorched (Genesis 31:40 συγκαιόμενος τῷ καύσωνι, Jacob in the heat of the day).")))
@@ -1258,6 +1282,8 @@
 
 (lemma "συγκάμπτω" (sense bend-together (verb "bend together" "bent together" "bent together") (gloss "bend together" "bent together" "bends together" "bending together") (why "(LXX form supplied.) To bend together, bow down (σύν + κάμπτω \"bend\"): Elisha on the boy, καὶ συνέκαμψεν ἐπὶ τὸ παιδάριον ἕως ἑπτάκις (4 Kingdoms 4:35); Romans 11:10 τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον. Kept apart from διακάμπτω \"bend over\".")))
 
+(lemma "συγκαταβαίνω" (sense go-down-with (dative "") (verb "go down with" "went down with" "gone down with") (gloss "go down with" "went down with" "gone down with" "goes down with" "going down with") (why "(LXX, supplied.) To go down together with (σύν + καταβαίνω \"go down\"): οὐδὲ συνκαταβήσεται αὐτῷ ἡ δόξα αὐτοῦ (Psalm 48:18); Acts 25:5. Swete prints the unassimilated συνκατ-; the lemma has the usual συγκατ-.")))
+
 (lemma "συγκατακληρονομέω"(sense allot-together (verb "allot together" "allotted together" "allotted together") (gloss "allot together" "allotted together" "allots together" "allotting together") (why "(LXX, supplied.) To allot an inheritance together with others (σύν + κατακληρονομέω \"allot\"); passive, to be given a share of the land along with them: Numbers 32:30 καὶ συνκατακληρονομηθήσονται ἐν ὑμῖν ἐν τῇ γῇ Χανάαν (Swete's spelling συνκ-).")))
 
 (lemma "συγκαταμίγνυμι" (sense mingle-together (voice active) (dative "with") (verb "mingle together" "mingled together" "mingled together") (gloss "mingle together" "mingled together" "mingles together" "mingling together") (why "(LXX, supplied.) To mix in together with; passive, to mingle with a people by marriage: καὶ συνκαταμιγῆτε αὐτοῖς καὶ αὐτοὶ ὑμῖν (Joshua 23:12, Swete's spelling συνκ-). The passive is rendered active, \"mingle together\", which keeps it apart from συμμίγνυμι \"mingle\".")))
@@ -1265,6 +1291,8 @@
 (lemma "συγκατατίθημι" (sense consent (gloss "consent" "consented" "consents" "consenting") (why "Middle: to put down one's vote with another, consent, agree with (Exodus 23:1 οὐ συνκαταθήσῃ μετὰ τοῦ ἀδίκου; 23:32 οὐ συνκαταθήσῃ αὐτοῖς ... διαθήκην, Swete's spelling συνκ-; Luke 23:51). Kept apart from συμφωνέω \"agree\".")))
 
 (lemma "σύγκειμαι" (sense conspire (actor person) (intransitive) (gloss "conspire" "conspired" "conspires" "conspiring") (why "(LXX, supplied.) Deponent: to lie together, be set together, be agreed, and so to be in league: ὅτι σύγκεισθε πάντες ὑμεῖς ἐπ’ ἐμέ, Saul to his servants, \"that you all conspire upon me\" (1 Kingdoms 22:8). \"Conspire\" for the agreement against someone; the bare \"lie together\" would mislead. Kept apart from συντίθημι \"plot\".")))
+
+(lemma "συγκλάω" (sense snap (gloss "snap" "snapped" "snaps" "snapping") (why "(LXX, supplied.) To break in pieces, snap (σύν + κλάω): μοχλοὺς σιδηροῦς συνέκλασεν (Psalm 106:16). \"Break\" is κλάω's, \"break off\" ἐκκλάω's, \"break up\" διασκεδάζω's, \"shatter\" θραύω's.")))
 
 (lemma "σύγκλεισμα" (sense closure (gloss "closure" "closures") (why "(LXX, supplied.) A thing that closes in, a framed panel or border (συγκλείω \"shut up\"): on the stands ἐπὶ τὰ συνκλείσματα αὐτῶν ... λέοντες καὶ βόες καὶ χερουβείν (3 Kingdoms 7:29, 35-36). \"Closure\" because \"enclosure\" is περιοχή's and \"panel\" πτυχή's.")))
 
@@ -1343,6 +1371,8 @@
 
 (lemma "συλλογισμός" (sense tally (gloss "tally" "tallies") (why "(LXX, supplied.) A reckoning together, a sum, the count of the people (Exodus 30:12 Ἐὰν λάβῃς τὸν συλλογισμὸν τῶν υἱῶν Ἰσραήλ). \"Tally\" keeps it apart from λογίζομαι \"reckon\" and ἐπίσκεψις \"inspection\".")))
 
+(lemma "συλλυπέω" (sense grieve-with (voice active) (verb "grieve with" "grieved with" "grieved with") (gloss "grieve with" "grieved with" "grieves with" "grieving with") (why "(LXX form supplied.) In the passive, to grieve together with someone (σύν + λυπέω \"grieve\"): ὑπέμεινα συνλυπούμενον, καὶ οὐχ ὑπῆρξεν (Psalm 68:21; Swete's unassimilated συν-), one grieving with [me]; Mark 3:5 συλλυπούμενος, of Jesus. Passive forms are rendered active, as the passive is the verb's intransitive use.")))
+
 (lemma "Συμαρείμ" (sense name (gloss "Shemida") (why "(LXX, supplied.) τοῖς υἱοῖς Συμαρείμ (Joshua 17:2), the Hebrew Shemida (Numbers 26:32 Συμαέρ); indeclinable, another spelling; traditional English Shemida.")))
 
 (lemma "συμβαίνω" (sense befall (dative "") (subject "it") (gloss "befall" "befell" "befallen" "befalls" "befalling") (verb "befall" "befell" "befallen") (why "To come together, happen, befall (Genesis 42:4, 38; 44:29 συμβῇ αὐτῷ μαλακία, \"sickness may befall him\"; Mark 10:32; Acts 3:10). The dative is the one befallen.")))
@@ -1366,7 +1396,7 @@
 (lemma "συμβουλεύω" (sense advise (dative "") (gloss "advise" "advised" "advises" "advising") (why "To give counsel, advise, with the dative of the one advised (Exodus 18:19, συμβουλεύσω σοι; John 18:14; Revelation 3:18). \"Advise\" because βουλή has \"counsel\". (LXX form supplied.)"))
   (sense consult (dative "with") (gloss "consult" "consulted" "consults" "consulting") (why "(LXX.) The middle, to take counsel with, consult, with the dative of the one consulted: Achsah καὶ συνεβουλεύσατο αὐτῷ (Joshua 15:18), \"consulted with him\" about asking a field (Matthew 26:4 συνεβουλεύσαντο, the middle of plotting together).")))
 
-(lemma "συμβουλία" (sense advice (gloss "advice") (why "(LXX, supplied.) Advice, counsel given (συμβουλεύω \"advise\"): Nathan to Bathsheba, συμβουλεύσω σοι δὴ συμβουλίαν (3 Kingdoms 1:12), the cognate accusative. \"Advice\" keeps it with its verb and apart from βουλή \"counsel\".")))
+(lemma "συμβουλία" (sense advice (gloss "advice" "advices") (why "(LXX, supplied.) Advice, counsel given (συμβουλεύω \"advise\"): Nathan to Bathsheba, συμβουλεύσω σοι δὴ συμβουλίαν (3 Kingdoms 1:12), the cognate accusative. \"Advice\" keeps it with its verb and apart from βουλή \"counsel\".")))
 
 (lemma "σύμβουλος" (sense counselor (person) (gloss "counselor" "counselors") (why "One who counsels with another, a counselor (σύν + βουλή \"counsel\"): Βαναὶ υἱὸς Ἰανὰκ σύμβουλος (2 Kingdoms 8:18); Romans 11:34 quoting Isaiah 40:13. \"Counselor\" shares its root with βουλή \"counsel\" as the Greek does. (LXX form supplied.)")))
 
@@ -1390,9 +1420,15 @@
 
 (lemma "Συμοών" (sense name (gloss "Shimron") (why "(LXX, supplied.) A Canaanite royal town of the north, whose king Jabin summoned (Joshua 11:1 πρὸς βασιλέα Συμοών; 12:20). Greek Συμοών, indeclinable, the Hebrew Shimron as the Greek heard it; traditional English Shimron (the same English as the son of Issachar, Σαμαράμ).")))
 
+(lemma "συμπαραγίνομαι" (sense arrive-together (intransitive) (verb "arrive together" "arrived together" "arrived together") (gloss "arrive together" "arrived together" "arrives together" "arriving together") (why "To come along with, arrive together (σύν + παραγίνομαι \"arrive\"), a deponent: καὶ γὰρ καὶ Ἀσσοὺρ συνπαρεγένετο μετ’ αὐτῶν (Psalm 82:9), Swete's συν- unassimilated; Luke 23:48. \"Together\" renders the σύν. (LXX form supplied.)")))
+
 (lemma "συμπαραλαμβάνω"(sense take-along-with (verb "take along with" "took along with" "taken along with") (gloss "take along with" "took along with" "taken along with" "takes along with" "taking along with") (why "To take along with oneself (Acts 12:25; 15:37-38). Genesis 19:17 μή ποτε συνπαραλημφθῇς, lest you be taken along with [the city]. Built on παραλαμβάνω \"take along\".")))
 
+(lemma "συμπαραμένω" (sense abide-with (verb "abide with" "abode with" "abode with") (dative "") (gloss "abide with" "abode with" "abides with" "abiding with") (why "(LXX, supplied.) To remain beside together with (σύν + παραμένω \"abide\"): καὶ συνπαραμενεῖ τῷ ἡλίῳ (Psalm 71:5; Swete's unassimilated συν-), he will abide with the sun. \"Abide with\" keeps the compound beside παραμένω.")))
+
 (lemma "συμπάρειμι" (sense be-alongside (intransitive) (verb "be alongside" "was alongside" "been alongside") (gloss "be alongside" "is alongside" "are alongside" "was alongside" "were alongside" "been alongside" "being alongside") (why "To be present with (σύν + πάρειμι \"be present\"): ἡνίκα ἡτοίμαζεν τὸν οὐρανόν, συμπαρήμην αὐτῷ (Proverbs 8:27, Swete συνπαρήμην); Acts 25:24 οἱ συμπαρόντες ἡμῖν ἄνδρες. \"Be alongside\" because \"be present with\" is συμπρόσειμι's.")))
+
+(lemma "συμπαρίστημι" (sense stand-by-with (intransitive) (dative "") (verb "stand by with" "stood by with" "stood by with") (gloss "stand by with" "stood by with" "stands by with" "standing by with") (why "(LXX, supplied.) Middle, to take one's stand beside, stand by together with (σύν + παρίστημι \"stand by\"): ἢ τίς συνπαραστήσεταί μοι ἐπὶ ἐργαζομένους τὴν ἀνομίαν; (Psalm 93:16), Swete's συν- unassimilated. The dative is its object: \"stand by with me\".")))
 
 (lemma "σύμπας" (sense all-together (gloss "all together") (why "(LXX, supplied.) All together, the whole (σύν + πᾶς): ἐμίσησα ἐγὼ σύμπαντα μόχθον μου (Ecclesiastes 2:18), τὰ σύμπαντα (3:11) and often in the book. \"All together\" because πᾶς has \"all\" and ἅπας \"entire\". Stiff with the article (\"the all together [things]\"); for the owner.")))
 
@@ -1431,6 +1467,8 @@
 (lemma "συμφέρω" (sense profit (gloss "profit" "profited" "profits" "profiting") (why "To bring together; intransitive, to be of use, profit (Matthew 5:29 συμφέρει σοι; John 11:50; 1 Corinthians 6:12): τὰ συμφέροντα, profiting [things], what is to someone's good (Deuteronomy 23:6, not sought for the Ammonite and Moabite). (LXX form supplied.)")))
 
 (lemma "συμφορά" (sense calamity (gloss "calamity" "calamities") (why "(LXX, supplied.) A misfortune, calamity: περιέβαλε συμφοραῖς ἀνηκέστοις (Esther E:5).")))
+
+(lemma "συμφρύγω" (sense parch-together (verb "parch together" "parched together" "parched together") (gloss "parch together" "parched together" "parches together" "parching together") (why "(LXX, supplied.) To parch, scorch together (σύν + φρύγω \"parch\"): καὶ τὰ ὀστᾶ μου ὡσεὶ φρύγιον συνεφρύγησαν (Psalm 101:4). \"Together\" renders the σύν.")))
 
 (lemma "συμφωνέω" (sense agree (gloss "agree" "agreed" "agrees" "agreeing") (why "To sound together, agree (Genesis 14:3, all these agreed upon the salty ravine, joined forces there; Matthew 18:19; 20:2).")))
 
@@ -1493,6 +1531,8 @@
 
 (lemma "σύνδουλος" (sense fellow-bondman (person) (plural "fellow bondmen") (gloss "fellow bondman" "fellow bondmen") (why "A fellow slave, colleague in service (σύν + δοῦλος \"bondman\"; Matthew 18:28-33; Colossians 1:7; Revelation 6:11): the Persian officials καὶ οἱ κατάλοιποι σύνδουλοι αὐτῶν (2 Esdras 4:7, 9, 17, 23; 5:3, 6). \"Fellow bondman\" keeps δοῦλος's English. (LXX form supplied.)")))
 
+(lemma "συνδυάζω" (sense consort (intransitive) (gloss "consort" "consorted" "consorts" "consorting") (why "(LXX, supplied.) To join as a pair, keep company (σύν + δύο): οὐ μὴ συνδοιάσω μετὰ τῶν ἐκλεκτῶν αὐτῶν (Psalm 140:4; Swete prints συνδοιάσω). \"Consort\" is used by no other lemma.")))
+
 (lemma "σύνεγγυς" (sense close-by (genitive "") (gloss "close by") (why "(LXX, supplied.) Near at hand, close by, with the genitive: ἐν νάπῃ σύνεγγυς οἴκου Φογώρ (Deuteronomy 3:29). \"Close by\" keeps the added συν- apart from ἐγγύς \"near\".")))
 
 (lemma "συνεδριάζω" (sense sit-in-council (intransitive) (verb "sit in council" "sat in council" "sat in council") (gloss "sit in council" "sat in council" "sits in council" "sitting in council") (why "(LXX, supplied.) To sit together in council: ἐν δὲ δικαίοις οὐ συνεδριάζει (Proverbs 3:32). The verb of συνέδριον.")))
@@ -1509,6 +1549,8 @@
 (lemma "συνεκπολεμέω" (sense battle-together-against (dative "with") (verb "battle together against" "battled together against" "battled together against") (gloss "battle together against" "battled together against" "battles together against" "battling together against") (why "(LXX, supplied.) To fight a war through to the end (ἐκπολεμέω) together with someone: Deuteronomy 1:30 αὐτὸς συνεκπολεμήσει αὐτοὺς μεθ’ ὑμῶν, the Lord fighting the nations with Israel. Built on πολεμέω \"battle\", with \"together\" for συν- and \"against\" for the object.")))
 
 (lemma "συνέλευσις" (sense concourse (gloss "concourse" "concourses") (why "(LXX, supplied.) A coming together (συνέρχομαι \"come together\"), and so the place people gather to: ἦλθον εἰς συνέλευσιν Βαιθηρβερίθ (Judges 9:46, where the Hebrew has the stronghold of the house of El-berith; 9:49). \"Concourse\" keeps both the gathering and the place, and keeps it apart from συναγωγή \"gathering\" and συνάντησις \"meeting\".")))
+
+(lemma "συνέλκω" (sense drag-along (verb "drag along" "dragged along" "dragged along") (gloss "drag along" "dragged along" "drags along" "dragging along") (why "(LXX, supplied.) To draw along with, drag off together (σύν + ἕλκω \"drag\"): μὴ συνελκύσῃς μετὰ ἁμαρτωλῶν τὴν ψυχήν μου (Psalm 27:3). \"Drag along\" keeps the compound beside ἕλκω.")))
 
 (lemma "συνεξέρχομαι" (sense go-out-with (intransitive) (dative "") (verb "go out with" "went out with" "gone out with") (gloss "go out with" "went out with" "gone out with" "goes out with" "going out with") (why "(LXX, supplied.) To go out together with: καὶ συνεξελεύσεται αὐτῷ νεῖκος (Proverbs 22:10). Deponent.")))
 
@@ -1538,6 +1580,8 @@
 
 (lemma "συνετός" (sense intelligent (comparative "more intelligent") (gloss "intelligent" "more intelligent") (why "Of understanding, intelligent (Genesis 41:33 ἄνθρωπον φρόνιμον καὶ συνετόν; 41:39 συνετώτερος; Matthew 11:25; Acts 13:7). \"Intelligent\" keeps it apart from σοφός \"wise\" and φρόνιμος \"prudent\".")))
 
+(lemma "συνετῶς" (sense understandingly (gloss "understandingly") (why "(LXX, supplied.) With understanding, intelligently, the adverb of συνετός \"intelligent\": ψάλατε συνετῶς (Psalm 46:8). \"Understandingly\" because νοητῶς already has \"intelligently\".")))
+
 (lemma "συνευφραίνω" (sense gladden-together (verb "gladden together" "gladdened together" "gladdened together") (gloss "gladden together" "gladdened together" "gladdens together" "gladdening together") (why "(LXX, supplied.) Passive, to rejoice together: καὶ συνευφραίνου μετὰ γυναικὸς τῆς ἐκ νεότητός σου (Proverbs 5:18). εὐφραίνω \"gladden\" with \"together\" for σύν; the passive reads \"be gladdened together\".")))
 
 (lemma "συνέχω" (sense restrain (gloss "restrain" "restrained" "restrains" "restraining") (why "To hold together, hold back, restrain (Genesis 8:2, the rain was restrained from heaven; Luke 12:50; 2 Corinthians 5:14, the love of Christ constrains us). \"Restrain\" for holding back; \"hold together\" or \"press\" (Luke 8:45) may become their own senses."))
@@ -1551,6 +1595,8 @@
 (lemma "σύνθεσις" (sense composition (gloss "composition" "compositions") (why "(LXX, supplied.) A putting together, composition, the recipe of the anointing oil and the incense (Exodus 30:32, 37 κατὰ τὴν σύνθεσιν ταύτην; 31:11; 35:28 τὸ θυμίαμα τῆς συνθέσεως). Tabernacle term: always \"composition\"; the adjective σύνθετος is \"compounded\".")))
 
 (lemma "σύνθετος" (sense compounded (gloss "compounded") (why "(LXX, supplied.) Put together, compounded (Exodus 30:7 θυμίαμα σύνθετον λεπτόν, \"compounded fine incense\"). Kept apart from σύνθεσις \"composition\".")))
+
+(lemma "συνθλάω" (sense smash (gloss "smash" "smashed" "smashes" "smashing") (why "(LXX, supplied.) To crush together, break to pieces (σύν + θλάω \"bruise\"): ὁ θεὸς συνθλάσει κεφαλὰς ἐχθρῶν αὐτοῦ (Psalm 67:22); Matthew 21:44 συνθλασθήσεται. \"Smash\" because θλάω has \"bruise\", συντρίβω \"crush\", θραύω \"shatter\", καταθλάω \"batter\" and συγκλάω \"snap\".")))
 
 (lemma "συνλοχισμός" (sense enrollment (gloss "enrollment" "enrollments") (why "(LXX, supplied.) A grouping into companies (σύν + λόχος \"band\"), and so a muster roll, an enrollment: Καὶ πᾶς Ἰσραὴλ ὁ συνλοχισμὸς αὐτῶν (1 Chronicles 9:1), where the Hebrew has \"were enrolled by genealogies\". Swete prints the unassimilated συν-.")))
 (lemma "συννεφέω" (sense mass (gloss "mass" "massed" "masses" "massing") (why "(LXX, supplied.) To gather clouds, cloud over (σύν + νέφος); Genesis 9:14, ἐν τῷ συννεφεῖν με νεφέλας, with the cognate object, \"in my massing clouds\". \"Mass\" renders the σύν- and lets the object νεφέλας say \"clouds\"; \"gather\" is συνάγω's.")))
@@ -1603,6 +1649,8 @@
 
 (lemma "συντόμως" (sense shortly (gloss "shortly") (why "(LXX form supplied.) Briefly, quickly, in short order (σύντομος \"cut short\"): ἄδικοι δὲ ἀπολοῦνται συντόμως (Proverbs 13:23; 23:28); Acts 24:4 ἀκοῦσαί σε ἡμῶν συντόμως, \"briefly\". \"Shortly\" covers both brevity and speed; ταχύς has \"quickly\".")))
 
+(lemma "συντρέχω" (sense run-with (dative "") (verb "run with" "ran with" "run with") (gloss "run with" "ran with" "runs with" "running with") (why "(LXX, supplied.) To run together, run along with (σύν + τρέχω \"run\"): εἰ ἐθεώρεις κλέπτην, συνέτρεχες αὐτῷ (Psalm 49:18); Mark 6:33; Acts 3:11; 1 Peter 4:4. With the dative of the companion, \"run with\".")))
+
 (lemma "σύντροφος" (sense foster-brother (person) (plural "foster brothers") (gloss "foster brother" "foster brothers") (why "One brought up with another (σύν + τρέφω \"rear\"): Rehoboam's young men, οἱ σύντροφοι αὐτοῦ (3 Kingdoms 12:24r, s), the same as τὰ παιδάρια τὰ ἐκτραφέντα μετ’ αὐτοῦ (12:8); Acts 13:1, Manaen Ἡρῴδου τοῦ τετραάρχου σύντροφος. \"Foster brother\" is the English word for one reared with a prince.")))
 
 (lemma "συντροχάζω" (sense roll-together (intransitive) (verb "roll together" "rolled together" "rolled together") (gloss "roll together" "rolled together" "rolls together" "rolling together") (why "(LXX, supplied.) To run together, run round (σύν + τροχάζω, of a wheel, τροχός): συντροχάσῃ ὁ τροχὸς ἐπὶ τὸν λάκκον (Ecclesiastes 12:6). Unsure of the lemma and force (the wheel collapsing at the cistern); \"roll together\" keeps the wheel and leaves \"run\" for τρέχω. For the owner.")))
@@ -1638,6 +1686,8 @@
 
 (lemma "σύρω" (sense trail (gloss "trail" "trailed" "trails" "trailing") (why "To draw along, drag, trail; of serpents, to trail along the ground: συρόντων ἐπὶ γῆν (Deuteronomy 32:24); John 21:8; Acts 8:3; Revelation 12:4. \"Trail\" keeps it apart from ἕλκω \"drag\". (LXX form supplied.)")))
 
+(lemma "σῦς" (sense boar (gloss "boar" "boars") (why "(LXX, supplied.) A swine, here the wild boar of the forest: ἐλυμήνατο αὐτὴν σῦς ἐκ δρυμοῦ (Psalm 79:14). The same animal as ὗς \"swine\" (σῦς is the older form of the word); \"boar\" keeps the two apart and fits the forest.")))
+
 (lemma "σύσκηνος" (sense tent-mate (person) (gloss "tent-mate" "tent-mates") (why "(LXX, supplied.) One sharing the same tent, a fellow lodger (σύν + σκηνή): Exodus 3:22, παρὰ γείτονος καὶ συσκήνου αὐτῆς. \"Tent-mate\" is made the same way.")))
 
 (lemma "συσκιάζω" (sense shade (gloss "shade" "shaded" "shades" "shading") (why "(LXX, supplied.) To shade over, cover with shadow: the cherubim συσκιάζοντες ἐν ταῖς πτέρυξιν αὐτῶν ἐπὶ τοῦ ἱλαστηρίου, \"shading with their wings upon the propitiatory\" (Exodus 25:20; 37:9). \"Shade\" keeps it apart from ἐπισκιάζω and κατασκιάζω (Hebrews 9:5), which should take \"overshadow\".")))
@@ -1647,6 +1697,8 @@
 (lemma "συσκοτάζω" (sense grow-dark (intransitive) (dative "with") (verb "grow dark" "grew dark" "grown dark") (gloss "grow dark" "grew dark" "grows dark" "growing dark" "grown dark") (why "(LXX, supplied.) To grow dark all over (σύν + σκότος \"darkness\"): ὁ οὐρανὸς συνεσκότασεν νεφέλαις καὶ πνεύματι (3 Kingdoms 18:45), with the dative of what darkens it. Kept apart from σκοτόω \"darken\".")))
 
 (lemma "συσσεισμός" (sense commotion (gloss "commotion" "commotions") (why "(LXX, supplied.) A shaking together, a great shaking or quake: καὶ μετὰ τὸ πνεῦμα συνσεισμός, οὐκ ἐν τῷ συνσεισμῷ Κύριος (3 Kingdoms 19:11-12; Swete's unassimilated συν-). \"Commotion\" because σείω has \"quake\" and σεισμός will want \"earthquake\".")))
+(lemma "συσσείω" (sense rattle (gloss "rattle" "rattled" "rattles" "rattling") (why "(LXX, supplied.) To shake together, shake violently (σύν + σείω \"quake\"): φωνὴ Κυρίου συνσείοντος ἔρημον, συνσείσει Κύριος τὴν ἔρημον Καδής (Psalm 28:8; Swete prints the unassimilated συν-). \"Rattle\" because σείω has \"quake\", σαλεύω \"shake\" and διασείω, σπαράσσω \"convulse\".")))
+
 (lemma "σύσσημον" (sense token (gloss "token" "tokens") (why "(LXX, supplied as to this form.) A sign agreed beforehand, a token: ἀνενέγκαι αὐτοὺς σύσσημον καπνοῦ ἀπὸ τῆς πόλεως (Judges 20:38, 40), the smoke the ambush was to send up; Mark 14:44, Judas's kiss. \"Token\" keeps it apart from σημεῖον \"sign\" and σημασία \"signal\".")))
 
 (lemma "σύστασις" (sense league (gloss "league" "leagues") (why "(LXX, supplied.) A standing together: a band, a league, a conspiracy (Genesis 49:6, ἐπὶ τῇ συστάσει αὐτῶν, of Simeon and Levi). \"League\" keeps it apart from συναγωγή \"gathering\" and σύστημα.")))
@@ -1728,6 +1780,8 @@
 (lemma "σχοίνισμα" (sense allotment (gloss "allotment" "allotments") (why "(LXX, supplied.) A portion measured out with a cord (σχοῖνος), an allotment: σχοίνισμα κληρονομίας αὐτοῦ Ἰσραήλ (Deuteronomy 32:9). Kept apart from μερίς \"portion\" and κλῆρος.")))
 
 (lemma "σχοινισμός" (sense parceling (gloss "parceling" "parcelings") (why "(LXX, supplied.) A measuring out with a cord (σχοῖνος), a parceled share: καὶ ἔπεσεν ὁ σχοινισμὸς αὐτῶν (Joshua 17:5). \"Parceling\" keeps it apart from σχοίνισμα \"allotment\" and κλῆρος \"lot\".")))
+
+(lemma "σχοῖνος" (sense measuring-line (gloss "measuring line" "measuring lines") (why "(LXX, supplied.) A rush, then a rope of rushes and a measuring line, the portion it marks out (feminine here): τὴν τρίβον μου καὶ τὴν σχοῖνόν μου σὺ ἐξιχνίασας (Psalm 138:3). \"Measuring line\" because its diminutive σχοινίον has \"line\", κάλος \"rope\" and κλῶσμα \"cord\".")))
 
 (lemma "σχολάζω" (sense loaf (intransitive) (gloss "loaf" "loafed" "loafs" "loafing") (why "(LXX sense.) To have leisure, be idle, loaf (Exodus 5:8, 17, Pharaoh's charge: σχολάζουσιν γάρ; Σχολάζετε, σχολασταί ἐστε, \"You loaf, you are loafers\"). \"Loaf\" keeps it apart from ῥᾳθυμέω \"idle\" and pairs with σχολαστής \"loafer\"; the New Testament's \"devote oneself\" (1 Corinthians 7:5) and \"be empty\" (Matthew 12:44) become senses of their own.")))
 

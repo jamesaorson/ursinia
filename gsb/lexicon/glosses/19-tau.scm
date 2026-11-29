@@ -30,7 +30,12 @@
 
 (lemma "τακτός" (sense prescribed (gloss "prescribed") (why "(LXX form supplied.) Ordered, fixed: εἰς χρόνον γὰρ τακτὸν ἡτοίμαστο πεσεῖν (Job 12:5); Acts 12:21 τακτῇ δὲ ἡμέρᾳ. \"Prescribed\" because its verb τάσσω has \"appoint\" and ἐρείδω \"fix\".")))
 
+(lemma "ταλαιπωρέω" (sense be-miserable (intransitive) (verb "be miserable" "was miserable" "been miserable") (gloss "be miserable" "am miserable" "is miserable" "are miserable" "was miserable" "were miserable" "been miserable" "being miserable") (why "(LXX form supplied.) To suffer hardship, be wretched (ταλαιπωρία \"misery\"): ἐταλαιπώρησα καὶ κατεκάμφθην ἕως τέλους (Psalm 37:7); James 4:9 ταλαιπωρήσατε. \"Be miserable\" keeps it beside its noun \"misery\"."))
+  (sense make-miserable (verb "make miserable" "made miserable" "made miserable") (gloss "make miserable" "made miserable" "makes miserable" "making miserable") (why "(LXX sense.) Transitive, to bring misery on someone: ἀπὸ προσώπου ἀσεβῶν τῶν ταλαιπωρησάντων με (Psalm 16:9). The form row ταλαιπωρησάντων carries it.")))
+
 (lemma "ταλαιπωρία" (sense misery (gloss "misery" "miseries") (why "Wretchedness, distress: οἱ φεύγοντες ἄνυδρον ἐχθὲς συνοχὴν καὶ ταλαιπωρίαν (Job 30:3); Romans 3:16 σύντριμμα καὶ ταλαιπωρία; James 5:1. (LXX form supplied.)")))
+
+(lemma "ταλαίπωρος" (sense wretched (gloss "wretched") (why "Suffering, wretched: θυγάτηρ Βαβυλῶνος ἡ ταλαίπωρος (Psalm 136:8); Romans 7:24; Revelation 3:17. \"Wretched\" keeps it beside ταλαιπωρία \"misery\" and ταλαιπωρέω \"be miserable\". (LXX form supplied.)")))
 
 (lemma "τάλαντον" (sense talent (gloss "talent" "talents") (why "A talent, the largest weight and sum of money (Matthew 18:24; 25:15-28): the lampstand and its vessels weigh τάλαντον χρυσίου καθαροῦ, \"talent of pure gold\" (Exodus 25:39; 38:24-27).")))
 
@@ -55,6 +60,8 @@
 
 (lemma "ταπεινός" (sense low (comparative "lower") (gloss "low" "lower") (why "Low, lying low; of a mark on the skin, below the surface: ἡ ὄψις τῆς ἁφῆς ταπεινὴ ἀπὸ τοῦ δέρματος (Leviticus 13:3-25; 14:37 ταπεινοτέρα); of persons, lowly (Matthew 11:29; Luke 1:52; James 4:6). \"Low\" serves both; ταπεινόω is \"humble\".")))
 
+(lemma "ταπεινοφρονέω" (sense be-humble-minded (intransitive) (verb "be humble-minded" "was humble-minded" "been humble-minded") (gloss "be humble-minded" "am humble-minded" "is humble-minded" "are humble-minded" "was humble-minded" "were humble-minded" "been humble-minded" "being humble-minded" "humble-minded") (why "(LXX, supplied.) To think lowly of oneself: εἰ μὴ ἐταπεινοφρόνουν (Psalm 130:2). The verb of ταπεινόφρων \"humble-minded\", so the same English; ταπεινόω \"humble\" is to make low.")))
+
 (lemma "ταπεινόφρων" (sense humble-minded (person) (gloss "humble-minded") (why "Lowly in mind (ταπεινός + φρήν): τοὺς δὲ ταπεινόφρονας ἐρείδει δόξῃ Κύριος (Proverbs 29:23); 1 Peter 3:8 (Nestle; TR φιλόφρονες). (LXX form supplied.)")))
 
 (lemma "ταπεινόω" (sense humble (gloss "humble" "humbled" "humbles" "humbling") (why "To make low, humble, afflict (Genesis 15:13 ταπεινώσουσιν αὐτούς; 16:9 ταπεινώθητι, \"be humbled\"; Luke 14:11; Philippians 2:8).")))
@@ -70,6 +77,8 @@
 (lemma "ταραχή" (sense turmoil (dative "with") (gloss "turmoil" "turmoils") (why "(LXX, supplied.) A troubling, turmoil, the noun of ταράσσω \"trouble\": the cognate dative ταραχῇ ἐτάραξάς με (Judges 11:35), \"with turmoil you troubled me\". \"Turmoil\" keeps it apart from τάραχος \"commotion\".")))
 
 (lemma "τάραχος" (sense commotion (gloss "commotion" "commotions") (why "(LXX, supplied.) A disturbance, commotion, the noun of ταράσσω \"trouble\": τάραχος μέγας σφόδρα (1 Kingdoms 5:9); Acts 12:18; 19:23. \"Commotion\" keeps it apart from ταράσσω's \"trouble\".")))
+
+(lemma "ταραχώδης" (sense turbulent (gloss "turbulent") (why "(LXX, supplied.) Troubling, disorderly (ταραχή \"turmoil\", ταράσσω \"trouble\"): καὶ ἀπὸ λόγου ταραχώδους (Psalm 90:3). \"Turbulent\" keeps it apart from ταραχή and ταράσσω.")))
 
 (lemma "τάξις" (sense rank (gloss "rank" "ranks") (why "(LXX form supplied.) An ordering, one's place in it, rank (τάσσω): ἀνὴρ ἐν τῇ ἑαυτοῦ τάξει, \"a man in his own rank\" (Numbers 1:52); Luke 1:8 ἐν τῇ τάξει τῆς ἐφημερίας; Hebrews 5:6 κατὰ τὴν τάξιν Μελχισέδεκ. \"Rank\" keeps it apart from τάγμα \"division\" and σύνταξις \"order\".")))
 
@@ -182,6 +191,10 @@
 
 (lemma "τέλος" (sense end (gloss "end" "ends") (why "End, goal, completion (Genesis 46:4 εἰς τέλος, \"into end\"; Matthew 10:22; 24:6; Romans 10:4). It shares \"end\" with τελευτή, the end of life: English has no second plain word; the alignment shows which Greek word stands behind it.")) (sense levy (gloss "levy" "levies") (why "A due paid, a tax or toll (Matthew 17:25 τέλη ἢ κῆνσον; Romans 13:7): the Lord's levy taken from the spoil of Midian, one in five hundred (Numbers 31:28 ἀφελεῖτε τέλος Κυρίῳ; 31:37-41). \"Levy\" because \"end\" would say the opposite of a share paid; chosen by word override.")))
 
+(lemma "τερπνός" (sense delightful (gloss "delightful") (why "(LXX, supplied.) Pleasant, delightful (τέρπω \"delight\"): λάβετε ψαλμὸν ... ψαλτήριον τερπνὸν μετὰ κιθάρας (Psalm 80:3). \"Delightful\" keeps it apart from τρυφή \"delight\" and τερπνότης \"loveliness\".")))
+
+(lemma "τερπνότης" (sense loveliness (gloss "loveliness" "lovelinesses") (why "(LXX, supplied.) Delightfulness, pleasantness (τερπνός, τέρπω \"gratify\"): τοῦ θεωρεῖν με τὴν τερπνότητα τοῦ κυρίου (Psalm 26:4). \"Loveliness\" because ἡδύς has \"pleasant\", τρυφή \"delight\" and προσφιλής \"lovely\" (an adjective, the nearest English).")))
+
 (lemma "τέρπω" (sense gratify (gloss "gratify" "gratified" "gratifies" "gratifying") (why "(LXX, supplied.) To delight, gladden; passive, to take delight: μύροις καὶ οἴνοις καὶ θυμιάμασιν τέρπεται καρδία (Proverbs 27:9), πτέρυξ τερπομένων (Job 39:13), \"wing of [ones] being gratified\". \"Gratify\" because τρυφή has \"delight\", τέρψις \"enjoyment\" and εὐφραίνω \"gladden\".")))
 
 (lemma "τέρψις" (sense enjoyment (gloss "enjoyment") (why "(LXX, supplied.) Delight, enjoyment (τέρπω): ἀκούειν τῆς τέρψεως ἧς ὁ δοῦλός σου προσεύχεται (3 Kingdoms 8:28), where the Hebrew has the cry of prayer. \"Enjoyment\" because τρυφή has \"delight\".")))
@@ -227,6 +240,8 @@
     (gloss "four-footed")
     (why "Four-footed; as a noun, a quadruped (Genesis 1:24; Acts 10:12; Romans 1:23).")))
 
+(lemma "τετράς" (sense fourth-day (dative "on") (gloss "fourth day" "fourth days") (why "(LXX, supplied.) The number four; in dates, the fourth day: Ψαλμὸς τῷ Δαυείδ, τετράδι σαββάτων (Psalm 93:1, title), the fourth day of the week, as μιᾷ σαββάτων is the first. \"Fourth day\" keeps it apart from τέταρτος \"fourth\"; the dative of time is \"on\".")))
+
 (lemma "τετράστιχος" (sense four-rowed (gloss "four-rowed") (why "(LXX, supplied.) Of four rows (τέσσαρες + στίχος \"row\"): ὕφασμα κατάλιθον τετράστιχον \"weaving set with stones, four-rowed\" (Exodus 28:17; 36:17).")))
 
 (lemma "τέχνη" (sense craft (gloss "craft" "crafts") (why "Craft, art, skill of hand (Acts 17:29; 18:3; Revelation 18:22): ἔργον λιθουργικῆς τέχνης \"work of stoneworking craft\" (Exodus 28:11). \"Craft\" keeps it apart from ἔργον \"work\".")))
@@ -240,6 +255,8 @@
 (lemma "τηλαύγημα" (sense bright-spot (plural "bright spots") (gloss "bright spot" "bright spots") (why "(LXX, supplied.) A spot shining from afar, the noun of τηλαυγής \"bright\": ἐὰν δὲ κατὰ χώραν μείνῃ τὸ τηλαύγημα (Leviticus 13:23).")))
 
 (lemma "τηλαυγής" (sense bright (gloss "bright") (why "(LXX, supplied.) Shining afar, conspicuous, bright, of a mark on the skin: οὐλὴ σημασίας τηλαυγής (Leviticus 13:2-4, 19, 24); Mark 8:25 has the adverb τηλαυγῶς. \"Bright\" keeps it apart from αὐγάζω \"gleam\" and λαμπρός.")))
+
+(lemma "τηλαύγησις" (sense radiance (gloss "radiance") (why "(LXX, supplied.) Far-shining brightness (τηλαυγής \"bright\"): ἀπὸ τῆς τηλαυγήσεως ἐνώπιον αὐτοῦ αἱ νεφέλαι διῆλθον (Psalm 17:13). \"Radiance\" because τηλαύγημα has \"bright spot\" and φέγγος \"brightness\".")))
 
 (lemma "τηρέω"
   (sense watch
@@ -499,6 +516,8 @@
 
 (lemma "τρύγητος" (sense vintage (gloss "vintage" "vintages") (why "(LXX, supplied.) The grape harvest, vintage, the noun of τρυγάω \"pick\": καταλήμψεται ὑμῖν ὁ ἄμητος τὸν τρύγητον, καὶ ὁ τρύγητος καταλήμψεται τὸν σπόρον (Leviticus 26:5).")))
 
+(lemma "τρυγίας" (sense dregs (gloss "dregs") (why "(LXX, supplied.) The lees, the sediment of wine (from τρύξ): πλὴν ὁ τρυγίας αὐτοῦ οὐκ ἐξεκενώθη (Psalm 74:9), the dregs of the cup of wrath. A masculine singular in Greek; English says dregs.")))
+
 (lemma "τρυγών"(sense turtledove (gloss "turtledove" "turtledoves") (why "A turtledove (Genesis 15:9; Luke 2:24).")))
 
 (lemma "τρόμος" (sense trembling (gloss "trembling") (why "Trembling, quaking from fear (Genesis 9:2, ὁ τρόμος ὑμῶν καὶ ὁ φόβος; Mark 16:8; 1 Corinthians 2:3, \"in fear and in much trembling\"). It shares \"trembling\" with the participle of its own verb τρέμω; φόβος is \"fear\".")))
@@ -528,6 +547,8 @@
 (lemma "τυλόω" (sense make-callous (verb "make callous" "made callous" "made callous") (gloss "make callous" "made callous" "makes callous" "making callous") (why "(LXX, supplied.) To make callous, harden the skin; passive, to become calloused, swell from walking (Deuteronomy 8:4, οἱ πόδες σου οὐκ ἐτυλώθησαν, \"your feet were not made callous\").")))
 
 (lemma "τυμπανίζω" (sense drum (actor person) (intransitive) (gloss "drum" "drummed" "drums" "drumming") (why "(LXX, supplied.) To beat a drum (τύμπανον), drum upon: David καὶ ἐτυμπάνιζεν ἐπὶ ταῖς θύραις τῆς πόλεως, \"was drumming upon the doors of the city\" at Gath (1 Kingdoms 21:13). It shares \"drum\" with its noun, as English has one word for both. Hebrews 11:35 ἐτυμπανίσθησαν, of the martyrs beaten as on a drum, may become its own sense.")))
+
+(lemma "τυμπανίστρια" (sense drummer (person) (gloss "drummer" "drummers") (why "(LXX, supplied.) A woman who beats a drum, feminine of τυμπανιστής: ἐν μέσῳ νεανίδων τυμπανιστριῶν (Psalm 67:26), young women playing drums. \"Drummer\" from τύμπανον \"drum\" and τυμπανίζω \"drum\"; English has no feminine form, and the Greek's gender shows in νεανίδων.")))
 
 (lemma "τύμπανον" (sense drum (gloss "drum" "drums") (why "(LXX, supplied.) A hand drum, tambourine (Genesis 31:27 μετὰ μουσικῶν, τυμπάνων καὶ κιθάρας). The verb τυμπανίζω is in Hebrews 11:35.")))
 

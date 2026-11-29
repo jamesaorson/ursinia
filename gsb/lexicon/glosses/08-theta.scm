@@ -146,6 +146,8 @@
 
 (lemma "θαυμαστόω" (sense make-wonderful (verb "make wonderful" "made wonderful" "made wonderful") (gloss "make wonderful" "made wonderful" "makes wonderful" "making wonderful") (why "(LXX, supplied.) To make wonderful (θαυμαστός \"wonderful\"); passive, to be made wonderful, be wonderful: ἐθαυμαστώθη ἡ ἀγάπησίς σου ἐμοί (2 Kingdoms 1:26).")))
 
+(lemma "θαυμαστῶς" (sense wonderfully (gloss "wonderfully") (why "(LXX, supplied.) The adverb of θαυμαστός \"wonderful\": καὶ ὁδηγήσει σε θαυμαστῶς ἡ δεξιά σου (Psalm 44:5); 75:5. \"Wonderfully\" keeps the pair with θαυμαστός visible and leaves \"marvelous\" for θαυμάσιος.")))
+
 (lemma "Θαφθώθ" (sense name (gloss "Tappuah") (why "(LXX, supplied.) ἐπὶ πηγὴν Θαφθώθ (Joshua 17:7), the Hebrew En-tappuah, with πηγή for En; Swete prints Θαφέθ in 17:8 for the same place. Indeclinable; traditional English Tappuah, as Ἀταφούτ.")))
 
 (lemma "Θαχχειά" (sense name (gloss "Thacchia") (why "(LXX, supplied.) A Levite town of Zebulun (1 Chronicles 6:77), where the Hebrew has Tabor. Greek Θαχχειά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Thacchia. For the owner.")))
@@ -306,6 +308,8 @@
 (lemma "θήρα" (sense game (gloss "game") (why "(LXX, supplied.) Hunting, and what is hunted, game (Genesis 27:3-33, Esau's θήρα; Romans 11:9 has it as \"trap\" in a quotation of Psalm 69, a separate sense). \"Game\" beside θηρεύω \"hunt\".")))
 
 (lemma "θήρευμα" (sense catch (gloss "catch" "catches") (why "(LXX, supplied.) What is taken in hunting, the catch (Leviticus 17:13 ὃς ἂν θηρεύσῃ θήρευμα θηρίον ἢ πετεινόν, \"who ever hunts catch, beast or bird\"). The -μα noun of θηρεύω \"hunt\"; \"catch\" keeps it apart from θήρα \"game\".")))
+
+(lemma "θηρευτής" (sense trapper (person) (gloss "trapper" "trappers") (why "(LXX, supplied.) A hunter, one who takes game (θηρεύω \"hunt\"): ὅτι αὐτὸς ῥύσεται ἐκ παγίδος θηρευτῶν (Psalm 90:3), the snare of the hunters. \"Trapper\" fits the snare and keeps it apart from κυνηγός \"hunter\".")))
 
 (lemma "θηρεύω" (sense hunt (gloss "hunt" "hunted" "hunts" "hunting") (why "To hunt (Genesis 27:3, 5, 33, Esau hunting game; Luke 11:54, of catching a word). (LXX form supplied.)")))
 

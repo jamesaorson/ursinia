@@ -296,11 +296,15 @@
     (gloss "tunic" "tunics")
     (why "The tunic, the garment worn next to the skin (Genesis 3:21; John 19:23). Against ἱμάτιον, which will take \"garment\" or \"cloak\".")))
 
+(lemma "χιονόω" (sense make-white-as-snow (verb "make white as snow" "made white as snow" "made white as snow") (gloss "make white as snow" "made white as snow" "makes white as snow" "making white as snow") (why "(LXX, supplied.) To turn to snow, make snow-white (χιών \"snow\"): χιονωθήσονται ἐν Σελμών (Psalm 67:15), they will be made white as snow on Zalmon. For the owner: \"be snowed upon\" is the other reading of the passive.")))
+
 (lemma "χιών" (sense snow (gloss "snow") (why "Snow (Exodus 4:6, Moses' hand ὡσεὶ χιών; Matthew 28:3; Revelation 1:14).")))
 
 (lemma "χλαῖνα" (sense cape (gloss "cape" "capes") (why "(LXX, supplied.) A thick woolen outer garment: δισσὰς χλαίνας ἐποίησεν τῷ ἀνδρὶ αὐτῆς (Proverbs 31:22). \"Cape\" because μανδύας has \"cloak\" and περίβλημα \"mantle\".")))
 
 (lemma "χλεύασμα" (sense mockery (gloss "mockery") (why "(LXX, supplied.) A thing mocked: δίκαιος γὰρ ἀνὴρ καὶ ἄμεμπτος ἐγενήθη εἰς χλεύασμα (Job 12:4). \"Mockery\" because μυκτηρισμός has \"derision\".")))
+
+(lemma "χλευασμός" (sense gibe (gloss "gibe" "gibes") (why "(LXX, supplied.) Scoffing, jeering (χλευάζω, χλεύη \"jest\"): μυκτηρισμὸς καὶ χλευασμὸς τοῖς κύκλῳ ἡμῶν (Psalm 78:4). \"Gibe\" keeps it apart from μυκτηρισμός \"derision\", beside it, χλεύασμα \"mockery\" and καταπαίζω \"jeer\".")))
 
 (lemma "χλιδών" (sense bangle (gloss "bangle" "bangles") (why "(LXX, supplied.) An ornament worn on the arm or ankle (χλιδή \"luxury\"): Numbers 31:50, among the gold the commanders brought, χλίδωνα καὶ ψέλιον καὶ δακτύλιον. \"Bangle\" keeps it apart from ψέλιον \"bracelet\" and περιδέξιον \"armlet\".")))
 
@@ -312,6 +316,8 @@
   (sense green
     (gloss "green")
     (why "Green, pale green (Genesis 1:30; 2:5; Mark 6:39); \"pale\" of the horse in Revelation 6:8 may be its own sense.")))
+
+(lemma "χλωρότης" (sense greenness (gloss "greenness") (why "(LXX, supplied.) The color χλωρός \"green\", pale green or yellow-green: τὰ μετάφρενα αὐτῆς ἐν χλωρότητι χρυσίου (Psalm 67:14), the dove's back in the yellow sheen of gold. \"Greenness\" keeps the noun beside its adjective's \"green\".")))
 
 (lemma "χνοῦς" (sense powder (gloss "powder" "powders") (why "(LXX, supplied.) Fine dust, down, chaff blown by wind: ἐλέανα αὐτοὺς ὡς χνοῦν γῆς (2 Kingdoms 22:43). \"Powder\" keeps it apart from χοῦς \"dust\".")))
 
@@ -344,6 +350,8 @@
 (lemma "χόλος" (sense bile (gloss "bile") (why "(LXX, supplied.) Bile, and so bitter anger: ἐν πένθει καὶ θυμῷ πολλῷ καὶ ἀρρωστίᾳ καὶ χόλῳ (Ecclesiastes 5:17). \"Bile\" because χολή has \"gall\", θυμός \"fury\" and ὀργή \"wrath\".")))
 
 (lemma "χονδρίτης" (sense groat-cake (gloss "groat cake" "groat cakes") (why "(LXX, supplied.) Bread or cake of groats, coarse-ground grain (χόνδρος), Genesis 40:16, the baker's three baskets of them.")))
+
+(lemma "χορδή" (sense string (gloss "string" "strings") (why "(LXX, supplied.) A gut string of an instrument: αἰνεῖτε αὐτὸν ἐν χορδαῖς καὶ ὀργάνῳ (Psalm 150:4). The noun; ἐνείρω has the verb \"string\", another word.")))
 
 (lemma "χορηγέω" (sense provide (gloss "provide" "provided" "provides" "providing") (why "To supply, provide (properly to bear the cost of a chorus): the twelve officers χορηγεῖν τῷ βασιλεῖ (3 Kingdoms 4:7, 27); 2 Corinthians 9:10; 1 Peter 4:11. \"Provide\" because ἐφοδιάζω has \"supply\".")))
 

@@ -293,6 +293,8 @@
 
 (lemma "Βαραχιήλ" (sense name (person) (gloss "Barachel") (why "(LXX, supplied.) Elihu's father, Ἐλιοῦς ὁ τοῦ Βαραχιήλ (Job 32:2, 6), the Hebrew Barachel. Indeclinable; traditional English Barachel.")))
 
+(lemma "βάρβαρος" (sense barbarian (gloss "barbarian" "barbarians") (why "(LXX form supplied.) Of a foreign tongue, not speaking Greek (or here, Hebrew): ἐκ λαοῦ βαρβάρου (Psalm 113:1, of Egypt); Acts 28:2, 4; Romans 1:14; 1 Corinthians 14:11; Colossians 3:11. \"Barbarian\" serves as adjective and noun; \"foreign\" is ἀλλότριος's.")))
+
 (lemma "Βαργαά" (sense name (person) (gloss "Beriah") (why "(LXX, supplied.) The son born to Ephraim after his mourning, ἐκάλεσεν τὸ ὄνομα αὐτοῦ Βαργαά, ὅτι Ἐν κακοῖς ἐγένετο (1 Chronicles 7:23), the Hebrew Beriah. Greek Βαργαά, indeclinable; the same name, traditional English Beriah. The Greek name keeps the γ for the Hebrew guttural.")))
 
 (lemma "Βαρδιαμείτης" (sense name (person) (gloss "Bardiamite" "Bardiamites") (why "(LXX, supplied.) The clan name of one of David's thirty, Ἀσβὼθ ὁ Βαρδιαμείτης (2 Kingdoms 23:31). The Hebrew has the Barhumite; the Greek gives a different name, so the English follows the Greek: Bardiamite. For the owner.")))
@@ -318,6 +320,8 @@
 (lemma "βάρος" (sense baggage (gloss "baggage") (why "Weight, heaviness (βαρύς \"heavy\"), and so the heavy goods a people carries on the march: καὶ ἔθηκαν τὰ τέκνα καὶ τὴν κτῆσιν καὶ τὸ βάρος ἔμπροσθεν αὐτῶν (Judges 18:21). \"Baggage\" because \"weight\" is ὁλκή's and \"burden\" γόμος's; the New Testament's weight or burden (2 Corinthians 4:17; Galatians 6:2) may become its own sense.")))
 
 (lemma "βαρυθυμέω" (sense be-indignant (verb "be indignant" "was indignant" "been indignant") (gloss "be indignant" "is indignant" "was indignant" "were indignant" "been indignant" "being indignant") (why "(LXX, supplied.) To be heavy of spirit (βαρύς + θυμός), take something hard, be indignant (Numbers 16:15 ἐβαρυθύμησεν Μωυσῆς σφόδρα, \"Moses was indignant exceedingly\"). \"Be indignant\" keeps it apart from ὀργίζω and θυμόω, the words of anger.")))
+
+(lemma "βαρυκάρδιος" (sense heavy-hearted (gloss "heavy-hearted") (why "(LXX, supplied.) Heavy of heart, dull, stubborn (βαρύς + καρδία): υἱοὶ ἀνθρώπων, ἕως πότε βαρυκάρδιοι; (Psalm 4:3). \"Heavy-hearted\" keeps both parts of the compound; in English it now often means sad, which the Greek does not: the readable layer should say \"dull of heart\".")))
 
 (lemma "βαρυωπέω" (sense grow-dim (intransitive) (verb "grow dim" "grew dim" "grown dim") (gloss "grow dim" "grew dim" "grown dim" "grows dim" "growing dim") (why "(LXX, supplied.) To be heavy of sight (βαρύς + ὤψ), see dimly: Genesis 48:10, Israel's eyes grew dim from old age. \"Grow dim\" keeps it apart from ἀμβλύνω \"dull\" (Genesis 27:1).")))
 
@@ -353,6 +357,9 @@
 (lemma "Βασηδώθ" (sense name (gloss "Bozkath") (why "(LXX, supplied.) A town of the lowland (Joshua 15:39), the Hebrew Bozkath. Greek Βασηδώθ, indeclinable, the spelling differs a little; traditional English Bozkath.")))
 
 (lemma "Βασηζά" (sense name (person) (gloss "Baseza") (why "(LXX, supplied.) Father of Pethahiah, the king's agent (2 Esdras 21:24 Παθαιὰ υἱὸς Βασηζά), where the Hebrew has Meshezabel. The Greek gives a different name, so the English follows the Greek: Baseza. Indeclinable. For the owner.")))
+
+(lemma "βασιλίσκος" (sense basilisk (gloss "basilisk" "basilisks") (why "(LXX, supplied.) \"Little king\", a serpent: ἐπ’ ἀσπίδα καὶ βασιλίσκον ἐπιβήσῃ (Psalm 90:13), beside ἀσπίς \"asp\" and δράκων. The English basilisk is this Greek word, and keeps it apart from the other serpents.")))
+
 (lemma "βασίλισσα" (sense queen (person) (gloss "queen" "queens") (why "A queen, the feminine of βασιλεύς \"king\": βασίλισσα Σαβά (3 Kingdoms 10:1-13), recalled as βασίλισσα νότου in Matthew 12:42 and Luke 11:31; Acts 8:27.")))
 
 (lemma "βάσκανος" (sense grudging (gloss "grudging") (why "(LXX, supplied.) Envious, with the evil eye, begrudging: μὴ συνδείπνει ἀνδρὶ βασκάνῳ (Proverbs 23:6). Galatians 3:1 has the verb βασκαίνω \"bewitch\". \"Grudging\" says the meaning; kept apart from ζηλόω \"envy\".")))
@@ -411,6 +418,9 @@
 (lemma "βδελύσσω" (sense make-loathsome (verb "make loathsome" "made loathsome" "made loathsome") (gloss "make loathsome" "made loathsome" "makes loathsome" "making loathsome") (why "(LXX sense.) Active, to make loathsome, make to stink (Exodus 5:21 ἐβδελύξατε τὴν ὀσμὴν ἡμῶν ἐναντίον Φαραώ, \"you made our smell loathsome before Pharaoh\"). The middle \"abhor\" (Romans 2:22 ὁ βδελυσσόμενος τὰ εἴδωλα) becomes its own sense when needed.")))
 
 (lemma "βέβαιος" (sense firm (gloss "firm") (why "Firm, steadfast, sure (Hebrews 3:14; 2 Peter 1:19): βεβαίᾳ πίστει (Esther B:3). The adjective of βεβαίως \"firmly\".")))
+
+(lemma "βεβαιόω" (sense confirm (gloss "confirm" "confirmed" "confirms" "confirming") (why "(LXX form supplied.) To make firm, confirm, establish (βέβαιος): ἐβεβαίωσάς με ἐνώπιόν σου εἰς αἰῶνα (Psalm 40:13); Mark 16:20; Romans 15:8; Hebrews 2:3. \"Confirm\" because στερεόω has \"make firm\" and ἵστημι \"establish\".")))
+
 (lemma "βεβαίως" (sense firmly (gloss "firmly") (why "(LXX, supplied.) Firmly, securely, for good: κυρωθήσεται ἡ οἰκία ... βεβαίως τῷ κτησαμένῳ αὐτήν (Leviticus 25:30), the house will be ratified firmly to the one having acquired it. The adverb of βέβαιος.")))
 
 (lemma "βεβαίωσις" (sense confirmation (with-preposition "εἰς" for) (gloss "confirmation" "confirmations") (why "(LXX, supplied.) A making firm, a legal warranting, confirmation: ἡ γῆ οὐ πραθήσεται εἰς βεβαίωσιν (Leviticus 25:23), the land will not be sold for confirmation, that is, beyond recall; Philippians 1:7; Hebrews 6:16. The noun of βέβαιος.")))
@@ -676,6 +686,8 @@
 
 (lemma "Βοχορεί" (sense name (person) (gloss "Bichri") (why "(LXX, supplied.) Father of Sheba, who led Israel away from David (2 Kingdoms 20:1 Σάβεε, υἱὸς Βοχορεί). Greek Βοχορεί, indeclinable; the same name as the Hebrew, so traditional English Bichri.")))
 
+(lemma "βραγχιάω" (sense grow-hoarse (intransitive) (verb "grow hoarse" "grew hoarse" "grown hoarse") (gloss "grow hoarse" "grew hoarse" "grows hoarse" "growing hoarse" "grown hoarse") (why "(LXX, supplied.) To be hoarse, have a sore throat (from βράγχος, hoarseness): ἐκοπίασα κράζων, ἐβραγχίασεν ὁ λάρυγξ μου (Psalm 68:4), my throat grew hoarse from crying out.")))
+
 (lemma "βραδύγλωσσος" (sense slow-tongued (gloss "slow-tongued") (why "(LXX, supplied.) Slow of tongue (βραδύς + γλῶσσα): Exodus 4:10, Moses of himself, beside ἰσχνόφωνος \"thin-voiced\". One English word made the same way as the Greek.")))
 
 (lemma "βραδύνω" (sense delay (gloss "delay" "delayed" "delays" "delaying") (why "(LXX, supplied.) To be slow, delay, linger (Genesis 43:10 εἰ μὴ γὰρ ἐβραδύναμεν, \"for if we had not delayed\"; 1 Timothy 3:15; 2 Peter 3:9). From βραδύς \"slow\".")))
@@ -700,6 +712,8 @@
 (lemma "βροτός" (sense mortal-one (person) (gloss "mortal one" "mortal ones") (why "(LXX, supplied.) A mortal, a man as one who dies, a poetic word frequent in Job: πνεῦμά ἐστιν ἐν βροτοῖς (Job 32:8); οὐδὲ βροτὸν οὐ μὴ ἐντραπῶ (32:21). A noun here, so \"mortal one\", kept apart from the adjective θνητός \"mortal\", ἄνθρωπος \"human\" and ἀνήρ. For the owner: the two words share \"mortal\"; another English word for βροτός may be preferred.")))
 
 (lemma "βροῦχος"(sense grasshopper (gloss "grasshopper" "grasshoppers") (why "(LXX, supplied.) A wingless locust, a grasshopper, of the leaping kinds that may be eaten (Leviticus 11:22). \"Grasshopper\" keeps it apart from ἀκρίς \"locust\".")))
+
+(lemma "βροχή" (sense shower (gloss "wetting" "wettings") (why "(LXX form supplied.) A wetting, rain (βρέχω): ἔθετο τὰς βροχὰς αὐτῶν χάλαζαν (Psalm 104:32); Matthew 7:25, 27. \"Rain\" is ὑετός's and βρέχω's, \"rainstorm\" ὄμβρος's, \"downpour\" κατάχυσις's, \"rainfall\" ὄμβρημα's and \"shower\" the verb ἐπιβρέχω's, so wetting, from the root sense of βρέχω, to wet. The sense keeps its first name, shower.")))
 
 (lemma "βρόχος" (sense noose (gloss "noose" "nooses") (why "(LXX form supplied.) A noose, snare-loop: ἵνα σώζῃ ὥσπερ δορκὰς ἐκ βρόχων (Proverbs 6:5; 1 Corinthians 7:35). \"Noose\" because παγίς has \"trap\" and σκάνδαλον \"snare\".")))
 
@@ -727,6 +741,8 @@
 (lemma "βύσσινος" (sense fine-linen (gloss "fine linen") (why "Made of byssus, fine linen (Genesis 41:42 στολὴν βυσσίνην, the robe Pharaoh put on Joseph; Revelation 18:12, 16; 19:8, 14).")))
 
 (lemma "βύσσος" (sense fine-linen (gloss "fine linen") (why "Byssus, fine linen, the costly flax cloth or thread (Luke 16:19 πορφύραν καὶ βύσσον). In the tabernacle and priestly chapters with ὑάκινθος \"blue\", πορφύρα \"purple\" and κόκκινος \"scarlet\" (Exodus 25:4; 26:1; 28:5-8 βύσσου κεκλωσμένης \"of twisted fine linen\"). It shares \"fine linen\" with its adjective βύσσινος, unavoidably: English has no other noun for it (\"byssus\" is not understood); λινοῦς stays plain \"linen\". Use this English in every tabernacle chapter.")))
+
+(lemma "βύω" (sense close-up (verb "close up" "closed up" "closed up") (gloss "close up" "closed up" "closes up" "closing up") (why "(LXX, supplied.) To stuff, plug, close up: ὡσεὶ ἀσπίδος κωφῆς καὶ βυούσης τὰ ὦτα αὐτῆς (Psalm 57:5), the adder that stops her ears. \"Close up\" because ἐμφράσσω has \"stop up\", φράσσω \"plug\" and διαπαύω \"stop\".")))
 
 (lemma "Βωέ" (sense name (person) (gloss "Boe") (why "(LXX, supplied.) Son of Abishua (1 Chronicles 6:5), where the Hebrew has Bukki. The Greek gives a different name, so it is transliterated, Boe. Indeclinable. For the owner.")))
 

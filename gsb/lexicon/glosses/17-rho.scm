@@ -291,6 +291,8 @@
 
 (lemma "ῥύσις" (sense flux (gloss "flux" "fluxes") (why "A flowing, a discharge from the body, the noun of ῥέω \"flow\": the man's ῥύσις that makes him unclean (Leviticus 15:2-15), the woman's ῥύσις αἵματος (Leviticus 15:19, 25; Mark 5:25; Luke 8:43-44). \"Flux\" keeps the noun apart from the verb's \"flow\". (LXX form supplied.)")))
 
+(lemma "ῥύστης" (sense deliverer (person) (gloss "deliverer" "deliverers") (why "(LXX, supplied.) One who rescues, the noun of ῥύομαι \"deliver\": Κύριος στερέωμά μου καὶ καταφυγή μου καὶ ῥύστης μου (Psalm 17:3); 17:49; 69:6. \"Deliverer\" keeps it with ῥύομαι; σωτήρ has \"savior\" and λυτρωτής \"redeemer\".")))
+
 (lemma "Ῥωγελλείμ" (sense name (gloss "Rogelim") (why "(LXX, supplied.) The home of Barzillai the Gileadite (2 Kingdoms 17:27 ἐκ Ῥωγελλείμ). Greek Ῥωγελλείμ, indeclinable: the same name; traditional English Rogelim.")))
 
 (lemma "Ῥωγήλ" (sense name (gloss "Rogel") (why "(LXX, supplied.) ἐν τῇ πηγῇ Ῥωγήλ (2 Kingdoms 17:17), the spring below Jerusalem where Jonathan and Ahimaaz waited, the Hebrew En-rogel. The Greek translates the Hebrew En, \"spring\", by πηγή and keeps only Rogel as the name, so the English has \"spring of Rogel\"; traditional English Rogel for the name. Indeclinable.")))

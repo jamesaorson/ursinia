@@ -96,6 +96,8 @@
     (gloss "beautiful")
     (why "(Supplied in Genesis 2:9; 3:6.) Timely, ripe, and so beautiful (Matthew 23:27; Acts 3:2, the Beautiful Gate; Romans 10:15).")))
 
+(lemma "ὡραιότης" (sense beautifulness (gloss "beautifulness") (why "(LXX, supplied.) Beauty of form, comeliness, bloom, the noun of ὡραῖος \"beautiful\": τῇ ὡραιότητί σου καὶ τῷ κάλλει σου (Psalm 44:4), beside κάλλος \"beauty\"; ἐκ Σιὼν ἡ εὐπρέπεια τῆς ὡραιότητος αὐτοῦ (49:2); ὡραιότης ἀγροῦ (49:11). \"Beautifulness\" keeps the pair with ὡραῖος visible and leaves \"beauty\" for κάλλος, \"splendor\" for καλλονή.")))
+
 (lemma "ὡραιόω" (sense make-beautiful (verb "make beautiful" "made beautiful" "made beautiful") (gloss "make beautiful" "made beautiful" "makes beautiful" "making beautiful") (why "(LXX, supplied.) To make beautiful (ὡραῖος \"beautiful\"); passive, to be made beautiful, be lovely: ὡραιώθης μοι σφόδρα (2 Kingdoms 1:26, David to Jonathan). Kept apart from καλλωπίζω \"beautify\".")))
 
 (lemma "Ὠρήρ" (sense name (person) (gloss "Orer") (why "(LXX, supplied.) A Benjaminite, son of Beriah (1 Chronicles 8:15), where the Hebrew has Arad. The Greek gives a different name, so the English follows the Greek: Orer. Indeclinable. For the owner.")))

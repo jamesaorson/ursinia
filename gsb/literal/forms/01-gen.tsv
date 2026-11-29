@@ -2120,6 +2120,8 @@ form	lemma	tag	sense	note
 ζεύξας	ζεύγνυμι	V-AAP-NSM
 ἅρματα	ἅρμα	N-APN
 πίονι	πίων	A-DSM
+πίονι	πίων	A-DSN		πίων has one dative singular for all genders: agreement chooses (Ps 91:11 ἐν ἐλαίῳ πίονι)
+πίονι	πίων	A-DSF		as above (Ezek 34:14 ἐν νομῇ πίονι)
 Ἀποθανοῦμαι	ἀποθνῄσκω	V-FDI-1S
 ἐρῶ	λέγω	V-FAI-1S		future of λέγω (the table's εἶπον)
 κτηνοτρόφοι	κτηνοτρόφος	A-NPM

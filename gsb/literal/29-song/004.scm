@@ -281,7 +281,7 @@
     ("of aloth" (13 aloth "ἀλώθ"))
     ("with" 14)
     ("all" 15)
-    ("of most first" 16)
+    ("of first" 16)
     ("perfumes;" (17 perfume "μύρον"))))
 
 (verse 15

@@ -151,9 +151,13 @@
 
 (lemma "οἰκοδομή" (sense construction (gloss "construction" "constructions") (why "A building up, the work of building, and a building (Matthew 24:1; 1 Corinthians 3:9; Ephesians 2:21): τοῦ μὴ καθυστερῆσαι τὴν οἰκοδομὴν τοῦ οἴκου (1 Chronicles 26:27); καὶ ἤρξατο οἰκοδομή (2 Chronicles 3:2). \"Construction\" keeps it apart from οἰκοδομέω, whose participle is \"building\".")))
 
+(lemma "οἰκονομέω" (sense administer (gloss "administer" "administered" "administers" "administering") (why "(LXX form supplied.) To manage a household, administer (οἶκος + νέμω): οἰκονομήσει τοὺς λόγους αὐτοῦ ἐν κρίσει (Psalm 111:5); Luke 16:2. \"Manage\" is χειρίζω's; kept apart from οἰκονόμος \"steward\".")))
+
 (lemma "οἰκονόμος"(sense steward (person) (gloss "steward" "stewards") (why "The manager of a household (οἶκος + νέμω \"manage\"): ἐν τῷ οἴκῳ Ὠσὰ τοῦ οἰκονόμου (3 Kingdoms 16:9); Obadiah τὸν οἰκονόμον (18:3); Luke 12:42; 16:1-8. Traditional English steward. (LXX form supplied.)")))
 
 (lemma "οἰκοδόμος" (sense builder (person) (gloss "builder" "builders") (why "A builder of houses (οἶκος + δέμω): τοῖς οἰκοδόμοις τοῖς ποιοῦσιν ἐν οἴκῳ Κυρίου (4 Kingdoms 12:11); Acts 4:11 ὑπὸ ὑμῶν τῶν οἰκοδόμων. The noun of οἰκοδομέω \"build\". (LXX form supplied.)")))
+
+(lemma "οἰκόπεδον" (sense house-site (gloss "house site" "house sites") (why "(LXX, supplied.) The ground a house stands on, a homestead (οἶκος + πέδον): ἐκβληθήτωσαν ἐκ τῶν οἰκοπέδων αὐτῶν (Psalm 108:10). \"House\" alone is οἶκος's.")))
 
 (lemma "οἶκος"(sense house (owner person) (gloss "house" "houses") (why "House, household (\"house of slavery\", \"house of Jacob\").")))
 
@@ -237,6 +241,8 @@
 
 (lemma "ὀλιγοστός" (sense very-few (gloss "very few") (why "(LXX, supplied.) Fewest, very few, the superlative of ὀλίγος \"few\": ὀλιγοστοὺς ποιήσω ὑμᾶς (Leviticus 26:22).")))
 
+(lemma "ὀλιγότης" (sense fewness (gloss "fewness") (why "(LXX, supplied.) Smallness of number, fewness (ὀλίγος \"few\"): τὴν ὀλιγότητα τῶν ἡμερῶν μου ἀνάγγειλόν μοι (Psalm 101:24).")))
+
 (lemma "ὀλιγοψυχέω" (sense be-fainthearted (intransitive) (verb "be fainthearted" "was fainthearted" "been fainthearted") (gloss "be fainthearted" "was fainthearted" "were fainthearted" "is fainthearted" "are fainthearted" "been fainthearted" "being fainthearted") (why "(LXX, supplied.) To be small of soul, lose heart: καὶ ὠλιγοψύχησεν ὁ λαὸς ἐν τῇ ὁδῷ (Numbers 21:4). The verb of ὀλιγοψυχία \"faintheartedness\".")))
 
 (lemma "ὀλιγοψυχία" (sense faintheartedness (gloss "faintheartedness") (why "(LXX, supplied.) Smallness of soul, faintheartedness, discouragement (Exodus 6:9 οὐκ εἰσήκουσαν Μωυσῇ ἀπὸ τῆς ὀλιγοψυχίας), from ὀλίγος \"little\" and ψυχή \"soul\"; the adjective ὀλιγόψυχος is in 1 Thessalonians 5:14.")))
@@ -248,6 +254,8 @@
 (lemma "ὀλιγωρέω" (sense make-light-of (genitive "") (verb "make light of" "made light of" "made light of") (gloss "make light of" "made light of" "makes light of" "making light of") (why "(LXX form supplied.) To think little of, the genitive its object: Υἱέ, μὴ ὀλιγώρει παιδείας Κυρίου (Proverbs 3:11, quoted at Hebrews 12:5).")))
 
 (lemma "ὀλισθαίνω" (sense slide (intransitive) (verb "slide" "slid" "slid") (gloss "slide" "slid" "slides" "sliding") (why "(LXX, supplied.) To slip, fall: ὀλισθήσουσιν κακοὶ ἔναντι ἀγαθῶν (Proverbs 14:19). \"Slide\" because σφάλλω has \"slip\".")))
+
+(lemma "ὀλίσθημα" (sense slipperiness (gloss "slipperiness") (why "(LXX, supplied.) A slip, a slippery place (ὀλισθαίνω \"slide\"): γενηθήτω ἡ ὁδὸς αὐτῶν σκότος καὶ ὀλίσθημα (Psalm 34:6; Jeremiah 23:12). \"Slipperiness\" because σφάλλω has \"slip\" and the verb \"slide\".")))
 
 (lemma "ὁλκή" (sense weight (gloss "weight" "weights") (why "(LXX, supplied.) A drawing down of the scale, weight (Genesis 24:22, a ring of a drachma's weight and bracelets of ten gold [pieces] their weight).")))
 
@@ -282,6 +290,8 @@
 
 (lemma "ὀλυρίτης" (sense spelt (gloss "spelt") (why "(LXX, supplied.) Made of ὄλυρα, spelt: the cake at Elijah's head, ἐνκρυφίας ὀλυρείτης (3 Kingdoms 19:6, Swete's spelling with ει), \"spelt ash-cake\". Shares \"spelt\" with ὄλυρα, whose adjective it is; the English adjective use names the same grain.")))
 (lemma "Ὁμαχαθεί" (sense name (gloss "Maachathi") (why "(LXX, supplied.) Deuteronomy 3:14 ἕως τῶν ὁρίων Γαρτασεὶ καὶ Ὁμαχαθεί, the Hebrew ha-Maachathi, \"the Maacathite\", with the Hebrew article taken into the Greek name. Indeclinable; traditional English Maachathi (as \"Geshuri and Maachathi\" for Γαρτασεί καὶ Ὁμαχαθεί).")))
+
+(lemma "ὄμβρημα" (sense rainfall (gloss "rainfall" "rainfalls") (why "(LXX, supplied.) Rain water, what the rain brings, the streams it fills (from ὄμβρος \"rainstorm\"): καὶ τὰ ὀμβρήματα αὐτῶν, ὅπως μὴ πίωσιν (Psalm 77:44), the Nile's waters turned to blood. \"Rainfall\" because ὑετός has \"rain\", ὄμβρος \"rainstorm\", βροχή \"wetting\" and κατάχυσις \"downpour\".")))
 
 (lemma "ὄμβρος" (sense rainstorm (gloss "rainstorm") (why "A heavy shower, a rainstorm: ὡσεὶ ὄμβρος ἐπ’ ἄγρωστιν (Deuteronomy 32:2); Luke 12:54. Kept apart from ὑετός \"rain\".")))
 
@@ -335,6 +345,8 @@
 
 (lemma "ὁμονοέω" (sense be-of-one-mind (intransitive) (dative "with") (verb "be of one mind" "was of one mind" "been of one mind") (gloss "be of one mind" "was of one mind" "were of one mind" "been of one mind" "being of one mind") (why "(LXX, supplied.) To be of one mind, agree with: πάντας τοὺς ὁμονοοῦντας αὐτῷ, those who side with the man who gives his seed to the ruler (Leviticus 20:5).")))
 
+(lemma "ὁμόνοια" (sense concord (gloss "concord") (why "(LXX, supplied.) Oneness of mind, agreement (ὁμός \"same\" + νοῦς \"mind\"): ἐν τῷ οἴκῳ τοῦ θεοῦ ἐπορεύθημεν ἐν ὁμονοίᾳ (Psalm 54:15); 82:6 ἐβουλεύσαντο ἐν ὁμονοίᾳ.")))
+
 (lemma "ὁμοπάτριος" (sense same-father (gloss "same-father") (why "(LXX, supplied.) Born of the same father (Leviticus 18:11 ὁμοπατρία ἀδελφή σού ἐστιν, \"she is your same-father sister\", the daughter of the father's wife). Made like ὁμομήτριος \"same-mother\".")))
 
 (lemma "ὁμορέω" (sense border-on (verb "border on" "bordered on" "bordered on") (dative "") (gloss "border on" "bordered on" "borders on" "bordering on") (why "(LXX, supplied.) To have a common border with: καὶ οἱ ὁμοροῦντες αὐτοῖς, \"and the ones bordering on them\" (1 Chronicles 12:40). The verb of ὅμορος \"bordering\"; it shares \"border\" with the noun ὅριον, the word its root is.")))
@@ -348,6 +360,8 @@
 (lemma "ὀμφαλός" (sense navel (gloss "navel" "navels") (why "(LXX, supplied.) The navel, and so the middle, highest point of a land: ἀπὸ τοῦ ἐχόμενα ὀμφαλοῦ τῆς γῆς (Judges 9:37). \"Navel\" keeps the Greek image, as the literal layer does.")))
 
 (lemma "ὄμφαξ" (sense unripe-grape (gloss "unripe grape" "unripe grapes") (why "(LXX, supplied.) A sour, unripe grape: ὥσπερ ὄμφαξ ὀδοῦσι βλαβερὸν (Proverbs 10:26).")))
+
+(lemma "ὄναγρος" (sense wild-ass (plural "wild asses") (gloss "wild ass" "wild asses") (why "(LXX, supplied.) The wild ass (ὄνος + ἄγριος): προσδέξονται ὄναγροι εἰς δίψαν αὐτῶν (Psalm 103:11). \"Wild ass\" keeps the one Greek word apart from ὄνος ἄγριος, \"wild donkey\" (Psalm 79:14), which renders ὄνος \"donkey\" and ἄγριος \"wild\".")))
 
 (lemma "ὀνειδίζω" (sense taunt (gloss "taunt" "taunted" "taunts" "taunting") (why "To reproach, insult, taunt (1 Kingdoms 17:10 ὠνείδισα τὴν παράταξιν Ἰσραήλ, Goliath's defiance; 17:26, 36, 45; Matthew 5:11; 27:44; Romans 15:3). \"Taunt\" keeps it apart from the noun ὄνειδος \"reproach\" and λοιδορέω \"revile\". (LXX form supplied.)")))
 
@@ -381,6 +395,8 @@
 (lemma "ὄξος" (sense vinegar (dative "in") (gloss "vinegar") (why "Sour wine, vinegar (Numbers 6:3 ὄξος ἐξ οἴνου καὶ ὄξος ἐκ σίκερα, forbidden to the vowed man; Matthew 27:48; John 19:29-30, the drink offered on the cross). Traditional \"vinegar\".")))
 
 (lemma "ὀνυχιστήρ" (sense cleft (gloss "cleft" "clefts") (why "(LXX, supplied.) The cleft between the claws of a parted hoof, the noun of ὀνυχίζω \"fork\" (Leviticus 11:3, 4, 26; Deuteronomy 14:6).")))
+
+(lemma "ὀξύγραφος" (sense swift-writing (gloss "swift-writing") (why "(LXX, supplied.) Writing quickly (ὀξύς \"sharp, quick\" + γράφω \"write\"): ἡ γλῶσσά μου κάλαμος γραμματέως ὀξυγράφου (Psalm 44:2), the pen of a swift-writing scribe.")))
 
 (lemma "ὀξύθυμος" (sense quick-tempered (person) (gloss "quick-tempered") (why "(LXX, supplied.) Sharp of temper, hot-tempered (ὀξύς + θυμός \"fury\"): ὀξύθυμος πράσσει μετὰ ἀβουλίας (Proverbs 14:17). Kept apart from μακρόθυμος \"long-suffering\" and πρᾳΰθυμος \"meek-tempered\".")))
 
@@ -430,6 +446,8 @@
 (lemma "ὀπτός" (sense roasted (gloss "roasted") (why "(LXX, supplied.) Roasted, cooked at the fire, the verbal adjective of ὀπτάω (Exodus 12:8-9 ὀπτὰ πυρί, the Passover meat \"roasted by fire\", not raw or boiled). \"Roasted\" keeps it apart from ὀπτάω's \"baked\"; Luke 24:42 has ὀπτοῦ, of fish.")))
 
 (lemma "ὅπου" (sense where (gloss "where") (why "The relative adverb of place, where; with ἐάν or ἄν, \"where ever\" (Ruth 1:16 ὅπου ἐὰν πορευθῇς πορεύσομαι; Matthew 6:19-21; John 14:3). It shares \"where\" with the adverb οὗ and the interrogative ποῦ: English has one word for the three, and the alignment shows which Greek word stands behind it.")))
+
+(lemma "ὀπωροφυλάκιον" (sense fruit-guard-hut (gloss "fruit-guard hut" "fruit-guard huts") (why "(LXX, supplied.) A watchman's hut in an orchard or vineyard (ὀπώρα \"ripe fruit\" + φυλάκιον \"guard post\"): ἔθεντο Ἰερουσαλὴμ εἰς ὀπωροφυλάκιον (Psalm 78:1), Jerusalem left like a shed in a fruit garden. \"Fruit-guard hut\" renders both parts and keeps it apart from φυλακή \"watch\".")))
 
 (lemma "ὅπως" (sense in-order-that (gloss "in order that") (why "Purpose: \"in order that\", kept apart from ἵνα \"so that\".")))
 

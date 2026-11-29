@@ -10,6 +10,8 @@
 (lemma "ψαλμός" (sense psalm (gloss "psalm" "psalms") (why "A song sung to plucked strings, a psalm (ψάλλω \"pluck\"): αὐτὸν εἰδότα ψαλμόν, David knowing psalm (1 Kingdoms 16:18); Luke 20:42 ἐν βίβλῳ ψαλμῶν; Ephesians 5:19. The traditional English word. (LXX form supplied.)")))
 (lemma "ψαλτήριον" (sense psaltery (gloss "psaltery" "psalteries") (why "(LXX, supplied.) A stringed instrument, the psaltery (Genesis 4:21); the word behind \"Psalter\".")))
 
+(lemma "ψαλτός" (sense singable (gloss "singable") (why "(LXX, supplied.) Verbal adjective of ψάλλω, to be sung: ψαλτὰ ἦσάν μοι τὰ δικαιώματά σου (Psalm 118:54). \"Sung\" is a form of ᾄδω's gloss, so singable.")))
+
 (lemma "ψαλτῳδέω" (sense sing-psalms (intransitive) (verb "sing psalms" "sang psalms" "sung psalms") (gloss "sing psalms" "sang psalms" "sung psalms" "sings psalms" "singing psalms") (why "(LXX, supplied.) To sing psalms to the harp, the verb of ψαλτῳδός \"psalm-singer\": ἐν τῷ σαλπίζειν καὶ ἐν τῷ ψαλτῳδεῖν (2 Chronicles 5:13). \"Sing psalms\", as ὑμνῳδέω \"sing hymns\".")))
 
 (lemma "ψαλτῳδός" (sense psalm-singer (person) (gloss "psalm-singer" "psalm-singers") (why "(LXX, supplied.) A singer of psalms (ψάλλω \"pluck\", ᾠδός \"singer\"): Αἱμὰν ὁ ψαλτῳδός, Heman the temple musician (1 Chronicles 6:33), and often of the Levite musicians in Chronicles. \"Psalm-singer\" keeps it apart from ᾠδός \"singer\" and ψαλμός \"psalm\".")))
@@ -25,6 +27,8 @@
 (lemma "ψευδομαρτυρέω" (sense bear-false-witness (gloss "bear false witness" "bore false witness" "bears false witness" "bearing false witness") (why "To bear false witness (Exodus 20:16; Matthew 19:18).")))
 
 (lemma "ψεῦδος" (sense falsehood (gloss "falsehood" "falsehoods") (why "(LXX form supplied.) A lie, untruth: καὶ ἀνέστη ἐν ἐμοὶ τὸ ψεῦδός μου (Job 16:8); John 8:44; Romans 1:25; Ephesians 4:25. \"Falsehood\" because ψεύδομαι and κεῖμαι have \"lie\".")))
+
+(lemma "ψεύστης" (sense liar (person) (gloss "liar" "liars") (why "(LXX form supplied.) A liar (ψεύδομαι): πᾶς ἄνθρωπος ψεύστης (Psalm 115:2, quoted at Romans 3:4); John 8:44; Titus 1:12; 1 John 1:10.")))
 
 (lemma "ψηλαφάω"(sense feel (gloss "feel" "felt" "feels" "feeling") (verb "feel" "felt" "felt") (why "To feel, touch, grope for (Genesis 27:12, 21-22, Isaac feeling Jacob; Luke 24:39; Acts 17:27; 1 John 1:1). Kept apart from ἅπτω. (LXX form supplied.)")))
 

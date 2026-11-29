@@ -13,6 +13,8 @@
 
 (lemma "ἡγεμονία" (sense chiefdom (gloss "chiefdom" "chiefdoms") (why "(LXX form supplied.) The office or domain of a ἡγεμών, here of the Horite chiefs (Genesis 36:30 ἐν ταῖς ἡγεμονίαις αὐτῶν); Luke 3:1, of a governorship. \"Chiefdom\" keeps it with ἡγεμών \"chief\".")))
 
+(lemma "ἡγεμονικός" (sense princely (gloss "princely") (why "(LXX, supplied.) Fit to lead or rule, governing (from ἡγεμών \"chief\", ἡγέομαι \"govern\"): καὶ πνεύματι ἡγεμονικῷ στήρισόν με (Psalm 50:14). \"Princely\" because \"governing\" is a form of ἡγέομαι's gloss and \"chief\" ἡγεμών's own. For the owner: \"leading\" or \"ruling\" are alternatives.")))
+
 (lemma "ἡγεμών" (sense chief (person) (apposition) (gloss "chief" "chiefs") (why "(LXX sense.) A leader, chief: the chiefs (Hebrew alluph) of Edom and of the Horites (Genesis 36:15-43). The New Testament uses it of a Roman governor (Matthew 27:2); a \"governor\" sense may be added when met. Kept apart from ἄρχων \"ruler\".")))
 
 (lemma "ἡγέομαι" (sense govern (genitive "") (gloss "govern" "governed" "governs" "governing") (why "(LXX form supplied.) To lead, be chief over, govern, with the genitive (Genesis 49:10 ἡγούμενος ἐκ τῶν μηρῶν αὐτοῦ, quoted in Matthew 2:6; 49:26 ὧν ἡγήσατο ἀδελφῶν; Hebrews 13:7, 17). \"Govern\" because ἄγω and its compounds have \"lead\". The New Testament's \"consider, regard\" (Philippians 2:3, 6) will be its own sense."))
@@ -110,6 +112,8 @@
 (lemma "ἡμίονος" (sense mule (gloss "mule" "mules") (why "(LXX, supplied.) A mule, half-donkey (Genesis 12:16).")))
 
 (lemma "ἡμίσευμα" (sense half-share (gloss "half share" "half shares") (why "(LXX, supplied.) A half portion, the half into which the spoil was divided (Numbers 31:36 καὶ ἐγενήθη τὸ ἡμίσευμα ἡ μερὶς τῶν ἐκπεπορευμένων εἰς τὸν πόλεμον; 31:42-43, 47). \"Half share\" keeps it apart from ἥμισυς \"half\", which stands beside it in 31:29-30.")))
+
+(lemma "ἡμισεύω" (sense halve (gloss "halve" "halved" "halves" "halving") (why "(LXX, supplied.) To cut in half, live out only half of (ἥμισυς \"half\"): ἄνδρες αἱμάτων καὶ δολιότητος οὐ μὴ ἡμισεύσωσιν τὰς ἡμέρας αὐτῶν (Psalm 54:24).")))
 
 (lemma "ἥμισυς" (sense half (gloss "half" "halves") (why "Half; τὸ ἥμισυ \"the half\" (Exodus 24:6, half the blood; Mark 6:23; Luke 19:8), and in measures καὶ ἡμίσους \"and half\" (Exodus 25:10, two cubits and half). It shares \"half\" with διχοτόμημα, a half cut off: English has one word.")))
 
