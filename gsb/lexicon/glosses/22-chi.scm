@@ -45,11 +45,15 @@
 
 (lemma "Χαλειά" (sense name (person) (gloss "Chalia") (why "(LXX, supplied.) Azariah's mother, ὄνομα τῇ μητρὶ αὐτοῦ Χαλειὰ ἐξ Ἰερουσαλήμ (4 Kingdoms 15:2), where the Hebrew has Jecoliah. Greek Χαλειά, indeclinable, only the end of that name, so it is transliterated, Chalia. For the owner: perhaps Jecoliah.")))
 
+(lemma "χάλιξ" (sense gravel (plural "gravel") (gloss "gravel") (why "(LXX, supplied.) Small stones, pebbles: ἐγλυκάνθησαν αὐτῷ χάλικες χειμάρρου (Job 21:33). \"Gravel\" because ψῆφος has \"pebble\" and λίθος \"stone\"; the plural stays \"gravel\".")))
+
 (lemma "Χαλκά" (sense name (person) (gloss "Calcol") (why "(LXX, supplied.) A son of Zerah, Judah's grandson (1 Chronicles 2:6 καὶ Χαλκά). Greek Χαλκά, indeclinable, for the Hebrew Calcol, the name shortened: traditional English Calcol (as Χαλκάδ, 3 Kingdoms 4:31). Not χαλκοῦς, bronze. For the owner.")))
 
 (lemma "Χαλκάδ" (sense name (person) (gloss "Calcol") (why "(LXX, supplied.) A wise man (3 Kingdoms 4:31), the Hebrew Calcol; read as the same name, traditional English Calcol. Indeclinable. For the owner: a transliteration, Chalcad, could be argued.")))
 
 (lemma "χαλινός" (sense bridle (gloss "bridle" "bridles") (why "(LXX, supplied.) A bridle, bit (James 3:3; Revelation 14:20): χαλινὸν ἐν τοῖς χείλεσίν σου (4 Kingdoms 19:28).")))
+
+(lemma "χαλκεῖον" (sense boiler (gloss "boiler" "boilers") (why "(LXX, supplied.) A bronze vessel for boiling, a cauldron: ἀναζεῖ τὴν ἄβυσσον ὥσπερ χαλκεῖον (Job 41:31). The noun, accented on the penult, not the adjective χάλκειος \"brazen\"; \"boiler\" because λέβης has \"cauldron\" and χύτρα \"kettle\".")))
 
 (lemma "χάλκειος" (sense brazen (gloss "brazen") (why "(LXX, supplied.) Of bronze, a by-form beside χαλκοῦς \"bronze\": ἐν πέδαις χαλκείαις (Judges 16:21). \"Brazen\" keeps the two lemmas apart.")))
 
@@ -68,6 +72,8 @@
 (lemma "Χάμ" (sense name (gloss "Ham") (why "(LXX, supplied.) Noah's son (Genesis 5:32; 6:10), traditional English Ham.")))
 
 (lemma "Χαμαάμ" (sense name (person) (gloss "Chimham") (why "(LXX, supplied.) Barzillai's servant, or son, who went across the Jordan with David in his place (2 Kingdoms 19:37-40). Greek Χαμαάμ, indeclinable; the same name as the Hebrew, so traditional English Chimham.")))
+
+(lemma "χαμαί" (sense groundward (gloss "groundward") (why "On or to the ground: πεσὼν χαμαὶ προσεκύνησεν (Job 1:20); John 9:6 ἔπτυσεν χαμαί, 18:6 ἔπεσαν χαμαί. A gloss may not carry an unbracketed \"the\", so not \"to the ground\"; groundward keeps it one word and apart from γῆ \"earth\" and ἔδαφος.")))
 
 (lemma "χαμαιλέων" (sense chameleon (gloss "chameleon" "chameleons") (why "(LXX, supplied.) The chameleon, \"ground-lion\" (χαμαί + λέων), among the unclean creeping things (Leviticus 11:30); Swete spells it χαμηλέων.")))
 
@@ -116,6 +122,8 @@
 (lemma "χάρις" (sense grace (gloss "grace" "graces") (why "Favor, grace (Genesis 6:8, Noah found grace; Luke 1:30; John 1:14-17). \"Grace\" in both testaments so \"found grace\" (Genesis 6:8; Luke 1:30) stays recognizable.")))
 
 (lemma "Χαρμαδαί" (sense name (gloss "Carmelite") (why "(LXX, supplied.) The clan name of Hezro (1 Chronicles 11:37 Ἡσερὲ ὁ Χαρμαδαί), the Hebrew Carmelite with δ for λ; read as the same name, traditional English Carmelite (as Καρμήλιος, 2 Kingdoms 23:35, the same man). For the owner.")))
+(lemma "χαρμονή" (sense merriment (gloss "merriment") (why "(LXX, supplied.) Joy, delight: μηδὲ ἔλθοι ἐπ’ αὐτὴν εὐφροσύνη μηδὲ χαρμονή (Job 3:7). Merriment, kept apart from χαρά \"joy\", χαρμοσύνη \"joyfulness\", εὐφροσύνη \"gladness\" and τρυφή \"delight\".")))
+
 (lemma "χαρμοσύνη" (sense joyfulness (gloss "joyfulness") (why "(LXX, supplied.) Joy, rejoicing, a feast of joy (χάρμα, from χαίρω \"rejoice\"): θυσίαν εὐχὴν χαρμοσύνης, \"sacrifice, vow of joyfulness\" (Leviticus 22:29). \"Joyfulness\" leaves \"joy\" for χαρά and \"gladness\" for εὐφροσύνη.")))
 
 (lemma "χαροποιός" (sense gladdening (gloss "gladdening") (why "(LXX, supplied.) Making glad, gladdening, bright (Genesis 49:12 χαροποιοὶ οἱ ὀφθαλμοὶ αὐτοῦ ὑπὲρ οἶνον).")))
@@ -164,6 +172,8 @@
 
 (lemma "χεῖλος" (sense lip (dative "with") (gloss "lip" "lips") (why "Lip, and so speech, language (Genesis 11:1, 6, 9, \"one lip\"; Matthew 15:8; Romans 3:13). \"Lip\" kept word for word; γλῶσσα is \"tongue\".")))
 
+(lemma "χειμάζω" (sense storm-toss (gloss "storm-toss" "storm-tossed" "storm-tosses" "storm-tossing") (why "(LXX, supplied.) To expose to winter storm (χειμών); passive, to be storm-tossed (as Acts 27:18 χειμαζομένων): πολλὰ χειμάζεται πᾶσα σὰρξ ἀφρόνων (Proverbs 26:10).")))
+
 (lemma "χείμαρρος" (sense torrent (gloss "torrent" "torrents") (why "A winter-flowing stream, torrent, wadi (Genesis 32:23 διέβη τὸν χειμάρρουν, the Jabbok; John 18:1 πέραν τοῦ χειμάρρου τῶν Κέδρων). Swete's accusative χειμάρρουν is the contracted form.")))
 
 (lemma "χειμερινός" (sense wintry (gloss "wintry") (why "(LXX, supplied.) Of winter, wintry, stormy (χειμών \"winter\"): καὶ ὁ καιρὸς χειμερινός (2 Esdras 10:13, Ezra 10:13), the season of rains.")))
@@ -182,7 +192,11 @@
 
 (lemma "χειρίζω" (sense manage (gloss "manage" "managed" "manages" "managing") (why "(LXX, supplied.) To handle, administer (χείρ \"hand\"): τῶν πιστευθέντων χειρίζειν φίλων τὰ πράγματα (Esther E:5).")))
 
+(lemma "χειροπέδη" (sense manacle (gloss "manacle" "manacles") (why "(LXX, supplied.) A handcuff, fetter for the hands: οἱ πεπεδημένοι ἐν χειροπέδαις (Job 36:8). Kept apart from πέδη \"fetter\".")))
+
 (lemma "χειροποίητος" (sense handmade (gloss "handmade") (why "Made by hands, of idols: οὐ ποιήσετε ὑμῖν αὐτοῖς χειροποίητα (Leviticus 26:1; 26:30 τὰ ξύλινα χειροποίητα ὑμῶν); Mark 14:58; Acts 7:48; 17:24. (LXX form supplied.)")))
+
+(lemma "χειρόω" (sense subdue (gloss "subdue" "subdued" "subdues" "subduing") (why "(LXX, supplied.) Middle, to get into one's hands, master: ὁ μέλλων τὸ μέγα κῆτος χειρώσασθαι (Job 3:8); ἐάν με χειρώσηται ὁ δυνάστης (Job 13:15). Subdue; the middle is rendered active.")))
 
 (lemma "χείρων" (sense worse (comparative "worse") (gloss "worse") (why "Worse, the comparative of κακός \"bad\": Οὐχί, ἀλλ’ ἢ χείρω κυνός \"No, but rather worse than dog\" (1 Kingdoms 17:43, David to Goliath); Matthew 9:16; 12:45; 1 Timothy 5:8. (LXX form supplied.)")))
 
@@ -225,6 +239,8 @@
 
 (lemma "χερσαῖος" (sense land-dwelling (gloss "land-dwelling") (why "(LXX, supplied.) Of dry land (χέρσος), living on land: ὁ κροκόδειλος ὁ χερσαῖος, the land-dwelling crocodile (Leviticus 11:29). \"Land-dwelling\" keeps it apart from γῆ \"land\".")))
 
+(lemma "χερσόω" (sense make-waste (verb "make waste" "made waste" "made waste") (gloss "make waste" "made waste" "makes waste" "making waste") (why "(LXX, supplied.) To turn into dry waste land: ἐὰν ἀφῇς αὐτόν, χερσωθήσεται (Proverbs 24:31), the sluggard's field. From χέρσος \"dry land\"; kept apart from ἐρημόω \"lay waste\" and ξηραίνω \"dry up\".")))
+
 (lemma "Χέσλης" (sense name (person) (gloss "Helez") (why "(LXX, supplied.) Over the division of the seventh month (1 Chronicles 27:10 Χέσλης ὁ ἐκ Φαλλούς), the Hebrew Helez the Pelonite, recognizably the same name with the letters moved. Declined (-ης); traditional English Helez. For the owner.")))
 
 (lemma "Χέτ"(sense name (gloss "Heth") (why "(LXX, supplied.) The ancestor of the Hittites, Canaan's son (Genesis 10:15; 23:3-20 οἱ υἱοὶ Χέτ; 27:46 αἱ θυγατέρες τῶν υἱῶν Χέτ); traditional English Heth.")))
@@ -241,6 +257,9 @@
 
 (lemma "Χεττούρα" (sense name (gloss "Keturah") (why "(LXX, supplied.) Abraham's wife after Sarah (Genesis 25:1, 4), declined in the Greek (Χεττούρας); traditional English Keturah.")))
 
+(lemma "χέω" (sense drench (dative "with") (gloss "drench" "drenched" "drenches" "drenching") (why "(LXX, supplied.) To pour; passive, to be poured over, run with, with the dative of what flows: ὅτε ἐχέοντο αἱ ὁδοί μου βουτύρῳ, τὰ δὲ ὄρη μου ἐχέοντο γάλακτι (Job 29:6), \"my ways were being drenched with butter\". \"Drench\" because προσχέω has \"pour\" and ἐκχέω, καταχέω and the other compounds \"pour\" phrases; it says what the passive says of the ways and mountains."))
+  (sense spill (gloss "spill" "spilled" "spills" "spilling") (why "To pour; passive, to be poured out, lie spread, without a dative of what flows: κέχυται δὲ ὥσπερ γῆ κονία (Job 38:38), \"and dust has been spilled like earth\". Not \"drench\", which wants that dative; \"spill\" because προσχέω has \"pour\" and the compounds have \"pour\" phrases (ἐκχέω \"pour out\", ἐπιχέω \"pour on\", καταχέω \"pour down\"). For the owner: the simple verb would naturally take plain \"pour\" if προσχέω gave it up.")))
+
 (lemma "Χηζείν" (sense name (person) (gloss "Chezin") (why "(LXX, supplied.) The priest who drew the sixteenth lot in the Greek (1 Chronicles 24:14), where the Hebrew has Hezir (seventeenth): the Greek ends in ν for ρ, a different form, so the English follows it (rule 8), transliterated (ει as i). Indeclinable. For the owner.")))
 
 (lemma "χηλή" (sense claw (gloss "claw" "claws") (why "(LXX, supplied.) A claw, one of the two halves of a cleft hoof: ὀνυχιστῆρας ὀνυχίζον δύο χηλῶν, \"forking clefts of two claws\" (Leviticus 11:3; Deuteronomy 14:6). \"Claw\" keeps it apart from ὁπλή \"hoof\" and ὄνυξ \"nail\".")))
@@ -252,6 +271,8 @@
 (lemma "χῆρος" (sense widow (person) (gloss "widow" "widows") (why "Bereaved; as a noun χήρα, a widow (Genesis 38:11, Κάθου χήρα, Judah to Tamar; Mark 12:42; Acts 6:1). The New Testament table lemmatizes χήρα under χῆρος.")))
 
 (lemma "Χθάοδ" (sense name (person) (gloss "Chthaod") (why "(LXX, supplied.) One of David's thirty (1 Chronicles 11:30 Χθάοδ υἱὸς Νοοζά), where the Hebrew has Heled. The Greek gives a different name, so the English follows the Greek: Chthaod. Indeclinable. For the owner.")))
+(lemma "χθιζός" (sense yesterdays (gloss "yesterday's") (why "(LXX, supplied.) Of yesterday: χθιζοὶ γάρ ἐσμεν καὶ οὐκ οἴδαμεν (Job 8:9). Yesterday's, the adjective, kept apart from the adverb ἐχθές \"yesterday\".")))
+
 (lemma "χίδρον" (sense grits (gloss "grits") (plural "grits") (why "(LXX, supplied.) Coarse-ground grain from fresh ears, groats, used in the plural (Leviticus 2:14 νέα πεφρυγμένα χίδρα ἐρικτά, \"new parched grits bruised\"; 2:16). \"Grits\" keeps it apart from χονδρίτης \"groat cake\".")))
 
 (lemma "χιλιαρχία" (sense regiment (gloss "regiment" "regiments") (why "(LXX, supplied.) A unit of a thousand men under a χιλίαρχος (Numbers 31:48 οἱ καθεσταμένοι εἰς τὰς χιλιαρχίας τῆς δυνάμεως). \"Regiment\" keeps it apart from χιλιάς \"thousand\".")))
@@ -276,6 +297,10 @@
     (why "The tunic, the garment worn next to the skin (Genesis 3:21; John 19:23). Against ἱμάτιον, which will take \"garment\" or \"cloak\".")))
 
 (lemma "χιών" (sense snow (gloss "snow") (why "Snow (Exodus 4:6, Moses' hand ὡσεὶ χιών; Matthew 28:3; Revelation 1:14).")))
+
+(lemma "χλαῖνα" (sense cape (gloss "cape" "capes") (why "(LXX, supplied.) A thick woolen outer garment: δισσὰς χλαίνας ἐποίησεν τῷ ἀνδρὶ αὐτῆς (Proverbs 31:22). \"Cape\" because μανδύας has \"cloak\" and περίβλημα \"mantle\".")))
+
+(lemma "χλεύασμα" (sense mockery (gloss "mockery") (why "(LXX, supplied.) A thing mocked: δίκαιος γὰρ ἀνὴρ καὶ ἄμεμπτος ἐγενήθη εἰς χλεύασμα (Job 12:4). \"Mockery\" because μυκτηρισμός has \"derision\".")))
 
 (lemma "χλιδών" (sense bangle (gloss "bangle" "bangles") (why "(LXX, supplied.) An ornament worn on the arm or ankle (χλιδή \"luxury\"): Numbers 31:50, among the gold the commanders brought, χλίδωνα καὶ ψέλιον καὶ δακτύλιον. \"Bangle\" keeps it apart from ψέλιον \"bracelet\" and περιδέξιον \"armlet\".")))
 
@@ -316,6 +341,8 @@
 
 (lemma "χολή" (sense gall (gloss "gall") (why "Gall, bile, so anything bitter: ῥίζα ἄνω φύουσα ἐν χολῇ καὶ πικρίᾳ (Deuteronomy 29:18); Matthew 27:34 οἶνον μετὰ χολῆς; Acts 8:23 εἰς χολὴν πικρίας. (LXX form supplied.)")))
 
+(lemma "χόλος" (sense bile (gloss "bile") (why "(LXX, supplied.) Bile, and so bitter anger: ἐν πένθει καὶ θυμῷ πολλῷ καὶ ἀρρωστίᾳ καὶ χόλῳ (Ecclesiastes 5:17). \"Bile\" because χολή has \"gall\", θυμός \"fury\" and ὀργή \"wrath\".")))
+
 (lemma "χονδρίτης" (sense groat-cake (gloss "groat cake" "groat cakes") (why "(LXX, supplied.) Bread or cake of groats, coarse-ground grain (χόνδρος), Genesis 40:16, the baker's three baskets of them.")))
 
 (lemma "χορηγέω" (sense provide (gloss "provide" "provided" "provides" "providing") (why "To supply, provide (properly to bear the cost of a chorus): the twelve officers χορηγεῖν τῷ βασιλεῖ (3 Kingdoms 4:7, 27); 2 Corinthians 9:10; 1 Peter 4:11. \"Provide\" because ἐφοδιάζω has \"supply\".")))
@@ -336,7 +363,13 @@
 (lemma "Χορρεί" (sense name (gloss "Hori") (why "(LXX, supplied.) Hori, a son of Lotan (Genesis 36:22); at 36:29-30 ἡγεμόνες Χορρεί, where the Hebrew has \"the Horite\", the Greek gives the same name, so \"chiefs of Hori\". Traditional English Hori; the people are Χορραῖος \"Horite\"."))
   (sense carites (gloss "Carites") (why "(LXX, supplied.) With the commanders of hundreds, τὸν Χορρεὶ καὶ τὸν Ῥασείν (4 Kingdoms 11:4, 19), where the Hebrew has \"the Carites and the runners\", the royal guard: the Greek spells the Hebrew word for the Carites like the name Hori, but no son of Lotan is meant. Traditional English Carites. Chosen by word override. For the owner: Ῥασείν beside it is transliterated \"Rasin\".")))
 
+(lemma "χορτάζω" (sense satiate (gloss "satiate" "satiated" "satiates" "satiating") (why "To feed to the full, satisfy (χόρτος \"fodder\"): τοῦ χορτάσαι ἄβατον καὶ ἀοίκητον (Job 38:27); Matthew 5:6, 14:20. \"Satiate\" because αὐταρκέω has \"satisfy\", κορέννυμι \"be sated\" and ἐμπίπλημι \"fill full\".")))
+
+(lemma "χορτασία" (sense satiation (gloss "satiation") (why "(LXX, supplied.) A being filled with food: μηδὲ ἀπατηθῇς χορτασίᾳ κοιλίας (Proverbs 24:15). From χορτάζω; \"satiation\" keeps it apart from πλησμονή \"satiety\" and κόρος \"surfeit\".")))
+
 (lemma "χόρτασμα"(sense fodder (gloss "fodder" "fodders") (why "Food for animals, fodder (Genesis 24:25, 32; Acts 7:11, the food the fathers could not find). Kept apart from χόρτος \"grass\".")))
+
+(lemma "χορτομανέω" (sense run-to-weeds (intransitive) (verb "run to weeds" "ran to weeds" "run to weeds") (gloss "run to weeds" "ran to weeds" "runs to weeds" "running to weeds") (why "(LXX, supplied.) To run riot with grass and weeds: χερσωθήσεται καὶ χορτομανήσει ὅλος (Proverbs 24:31). From χόρτος \"grass\" and μαίνομαι.")))
 
 (lemma "χόρτος"
   (sense grass
@@ -369,15 +402,23 @@
 
 (lemma "χρέος"(sense debt (gloss "debt" "debts") (why "(LXX, supplied.) A debt, what is owed (Deuteronomy 15:2-3 ἀφήσεις πᾶν χρέος ἴδιον, the debts let go in the year of remission). Its verb is ὀφείλω \"owe\".")))
 
+(lemma "χρεοφειλέτης" (sense debtor (person) (gloss "debtor" "debtors") (why "One owing a debt (χρέος + ὀφειλέτης): δανιστοῦ καὶ χρεοφιλέτου ἀλλήλοις συνελθόντων (Proverbs 29:13, Swete's spelling -φιλ-); Luke 7:41; 16:5. (LXX form supplied.)")))
+
+(lemma "χρή" (sense be-proper (subject "it") (verb "be proper" "was proper" "been proper") (gloss "be proper" "is proper" "was proper" "been proper") (why "Impersonal, \"it is proper, one ought\": τιμᾷν δὲ χρὴ λόγους ἐνδόξους (Proverbs 25:27); James 3:10 οὐ χρή ... ταῦτα οὕτως γίνεσθαι. A true impersonal, so (subject \"it\") as δεῖ; \"be proper\" because δεῖ has \"be needful\" and καθήκω \"be fitting\". (LXX form supplied.)")))
+
 (lemma "χρῄζω" (sense need (gloss "need" "needed" "needs" "needing") (why "To have need of, want: ἡνίκα χρῄζετε (Judges 11:7), Jephthah to the elders of Gilead, \"when you need\"; Matthew 6:32; Luke 11:8. (LXX form supplied.)")))
 
 (lemma "χρῆμα" (sense goods (gloss "goods") (plural "goods") (why "A thing one uses or needs (χράομαι \"use\"), and in the plural goods, property, money (Mark 10:23; Acts 4:37; 8:18): καὶ ἐν χρήμασιν πολλοῖς ἀπήλθοσαν (Joshua 22:8). \"Goods\" keeps it apart from πλοῦτος \"wealth\".")))
 
 (lemma "χρηματίζω" (sense do-business (verb "do business" "did business" "done business") (gloss "do business" "did business" "does business" "doing business" "done business") (why "To transact business, deal (χρῆμα \"affair, thing\"): Elijah mocking Baal, μή ποτε χρηματίζει αὐτός (3 Kingdoms 18:27), lest he is busy at business. The New Testament's \"warn\" and \"be called\" (Matthew 2:12; Acts 11:26) will be their own senses. For the owner: the sense here is uncertain (perhaps \"gives oracles\"). (LXX form supplied.)")))
 
+(lemma "χρηματισμός" (sense divine-answer (gloss "divine answer" "divine answers") (why "A divine response, an oracle (χρηματίζω \"warn by revelation\"): βασιλέως χρηματισμός (Proverbs 31:1); Romans 11:4 ὁ χρηματισμός. \"Divine answer\" because λόγιον has \"oracle\" and ἀπόφθεγμα \"pronouncement\". (LXX form supplied.)")))
+
 (lemma "χρήσιμος"(sense useful (gloss "useful") (why "Useful, profitable (Genesis 37:26, Judah: Τί χρήσιμον ἐὰν ἀποκτείνωμεν τὸν ἀδελφὸν ἡμῶν; 2 Timothy 2:14).")))
 
 (lemma "χρῆσις" (sense lending (gloss "lending" "lendings") (why "(LXX, supplied.) A lending, a loan, the noun of κίχρημι \"lend\", whose participle it shares: κἀγὼ κιχρῶ αὐτὸν τῷ κυρίῳ ..., χρῆσιν τῷ κυρίῳ, Hannah's son \"lending to the Lord\" (1 Kingdoms 1:28). \"Loan\" is δάνειον's.")))
+
+(lemma "χρηστός" (sense kindhearted (gloss "kindhearted") (why "Good, kind, useful: λίαν μου χρηστοῦ ὄντος (Job 31:31); Luke 6:35 χρηστός ἐστιν ἐπὶ τοὺς ἀχαρίστους; Ephesians 4:32. \"Kindhearted\" because γένος has \"kind\" (a different word spelled alike), ἐπιεικῶς \"kindly\", ἀγαθός \"good\" and χρηστότης \"kindliness\". For the owner. (LXX form supplied.)")))
 
 (lemma "χρηστότης" (sense kindliness (gloss "kindliness") (why "Goodness, kindness: τῇ πλείστῃ τῶν εὐεργετούντων χρηστότητι (Esther E:2; E:10); Romans 2:4; Galatians 5:22. \"Kindliness\" because \"kindness\" is ἐλεημοσύνη's and \"goodness\" ἀγαθωσύνη's.")))
 
@@ -394,6 +435,8 @@
 (lemma "χρονίζω" (sense delay (gloss "delay" "delayed" "delays" "delaying") (why "To spend time, delay, linger (Genesis 34:19, the young man did not delay to do the thing; Matthew 24:48; 25:5; Hebrews 10:37). The verb of χρόνος \"time\".")))
 
 (lemma "χρόνος" (sense time (gloss "time" "times") (why "Time, a stretch of time (Genesis 26:1, 15 ἐν τῷ χρόνῳ τοῦ Ἀβραάμ, \"in the time of Abraham\"; Luke 1:57; Galatians 4:4). Kept apart from καιρός \"season\".")))
+
+(lemma "χρυσαυγέω" (sense glow-golden (intransitive) (verb "glow golden" "glowed golden" "glowed golden") (gloss "glow golden" "glowed golden" "glows golden" "glowing golden") (why "(LXX, supplied.) To shine like gold (χρυσός + αὐγή): ἀπὸ βορρᾶ νέφη χρυσαυγοῦντα (Job 37:22). \"Glow golden\" because αὐγάζω has \"gleam\".")))
 
 (lemma "χρυσίον"
   (sense gold

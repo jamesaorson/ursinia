@@ -36,6 +36,8 @@
 (lemma "Ὤδηδ" (sense name (person) (gloss "Oded") (why "(LXX, supplied.) A Benjaminite, son of Beriah (1 Chronicles 8:15), where the Hebrew has Ader. The Greek gives a different name, so the English follows the Greek; its letters give Oded, the traditional English of that name. Indeclinable. For the owner.")))
 (lemma "ὠδίν"(sense pang (gloss "pang" "pangs") (why "A birth pang, and so any sharp anguish (Exodus 15:14, pangs took the inhabitants of Philistia; Matthew 24:8; 1 Thessalonians 5:3).")))
 
+(lemma "ὠδίνω" (sense travail (gloss "travail" "travailed" "travails" "travailing") (why "To be in labor, suffer birth pangs (ὠδίν \"pang\"): ἐκεῖ ὠδίνησέν σε ἡ μήτηρ σου (Song 8:5, twice); Galatians 4:27 ἡ οὐκ ὠδίνουσα; Revelation 12:2. \"Travail\" keeps it apart from τίκτω \"bear\". (LXX form supplied.)")))
+
 (lemma "ᾠδός" (sense singer (person) (gloss "singer" "singers") (why "(LXX, supplied.) A singer (ᾠδή \"song\"): νάβλας καὶ κινύρας τοῖς ᾠδοῖς (3 Kingdoms 10:12).")))
 
 (lemma "Ὠδούθ" (sense name (person) (gloss "Oduth") (why "(LXX, supplied.) A gatekeeper (2 Esdras 10:24, Ezra 10:24), where the Hebrew has Uri. The Greek gives a different name, so the English follows the Greek: Oduth (ου as u). Indeclinable. For the owner.")))
@@ -67,6 +69,8 @@
 
 (lemma "ὠμός" (sense raw (gloss "raw") (why "(LXX, supplied.) Raw, uncooked (Exodus 12:9 οὐκ ἔδεσθε ἀπ’ αὐτῶν ὠμόν, the Passover meat not eaten raw).")))
 
+(lemma "ὠμοτοκέω" (sense miscarry (intransitive) (gloss "miscarry" "miscarried" "miscarries" "miscarrying") (why "(LXX, supplied.) To bring forth untimely (ὠμός \"raw\" + τίκτω): ἡ βοῦς αὐτῶν οὐκ ὠμοτόκησεν (Job 21:10).")))
+
 (lemma "Ὤν" (sense name (gloss "On") (why "(LXX, supplied.) On, the Egyptian city the Greek elsewhere calls Ἡλίου πόλις (Exodus 1:11 Ὤν, ἥ ἐστιν Ἡλίου πόλις). Swete prints Ὢν with a capital in Genesis 41:48, the city named; his transcription decision notes it as possibly a misprint.")))
 
 (lemma "Ὠνάν" (sense name (gloss "Onan") (why "Genesis 36:24, a son of Zibeon (Ὠνάν, then ὁ Ὠνᾶς), where the Hebrew has Anah; the Greek gives the name of Judah's son Onan (Genesis 38:4-9), so the English follows the Greek name. Traditional English Onan."))
@@ -95,6 +99,10 @@
 (lemma "ὡραιόω" (sense make-beautiful (verb "make beautiful" "made beautiful" "made beautiful") (gloss "make beautiful" "made beautiful" "makes beautiful" "making beautiful") (why "(LXX, supplied.) To make beautiful (ὡραῖος \"beautiful\"); passive, to be made beautiful, be lovely: ὡραιώθης μοι σφόδρα (2 Kingdoms 1:26, David to Jonathan). Kept apart from καλλωπίζω \"beautify\".")))
 
 (lemma "Ὠρήρ" (sense name (person) (gloss "Orer") (why "(LXX, supplied.) A Benjaminite, son of Beriah (1 Chronicles 8:15), where the Hebrew has Arad. The Greek gives a different name, so the English follows the Greek: Orer. Indeclinable. For the owner.")))
+(lemma "ὥριμος" (sense timely (gloss "timely") (why "(LXX, supplied.) In season, ripe: ὥσπερ σῖτος ὥριμος κατὰ καιρὸν θεριζόμενος (Job 5:26). Timely, from ὥρα \"season\", kept apart from πέπειρος \"ripe\".")))
+
+(lemma "Ὠρίων" (sense name (gloss "Orion") (why "(LXX, supplied.) The constellation: καὶ φραγμὸν Ὠρίωνος ἤνοιξας; (Job 38:31), genitive. The English form of the Greek name, as in English Old Testaments.")))
+
 (lemma "Ὡρωνείν" (sense name (gloss "Horonin") (why "(LXX, supplied.) The pass down which the kings fled, ὁδὸν ἀναβάσεως Ὡρωνείν and ἐπὶ τῆς καταβάσεως Ὡρωνείν, \"ascent\" and \"descent of Horonin\" (Joshua 10:10-11). The Hebrew has Beth-horon; the Greek gives the name without its \"Beth\" and with another ending, so the English follows the Greek, Horonin. For the owner.")))
 
 (lemma "Ὠρήβ" (sense name (person) (gloss "Oreb") (why "(LXX, supplied.) A ruler of Midian, taken with Zeeb and killed ἐν Σούρ (Judges 7:25; 8:3). Greek Ὠρήβ, indeclinable; traditional English Oreb.")))
@@ -107,7 +115,8 @@
   (sense as
     (gloss "as")
     (why "Comparison: \"as\" (Genesis 3:5, 22). ὅμοιος takes \"like\"."))
-  (sense how (gloss "how") (why "Exclamation before an adjective: \"how\" (Numbers 24:5 ὡς καλοί σου οἱ οἶκοι, Ἰακώβ, \"How good [are] your houses, Jacob\"; Romans 10:15 ὡς ὡραῖοι οἱ πόδες, quoting Isaiah 52:7). No comparison is made, so \"as\" would not read. Shares \"how\" with the interrogative πῶς unavoidably. Chosen by word override.")))
+  (sense how (gloss "how") (why "Exclamation before an adjective: \"how\" (Numbers 24:5 ὡς καλοί σου οἱ οἶκοι, Ἰακώβ, \"How good [are] your houses, Jacob\"; Romans 10:15 ὡς ὡραῖοι οἱ πόδες, quoting Isaiah 52:7). No comparison is made, so \"as\" would not read. Shares \"how\" with the interrogative πῶς unavoidably. Chosen by word override."))
+  (sense thus (gloss "thus") (why "The accented demonstrative adverb ὥς, \"thus, so\", in οὐδ’ ὥς \"not even thus\" (Job 9:11 ἐὰν παρέλθῃ με, οὐδ’ ὣς ἔγνων): no comparison, and \"as\" would make a clause of the verb after it. \"Thus\" keeps it apart from οὕτως \"so\". Chosen by word override.")))
 
 (lemma "Ὠσά" (sense name (person) (gloss "Osa") (why "(LXX, supplied.) The steward in whose house Elah was drunk (3 Kingdoms 16:9 ἐν τῷ οἴκῳ Ὠσὰ τοῦ οἰκονόμου), where the Hebrew has Arza. The Greek gives a different name, so it is transliterated. Indeclinable. For the owner.")))
 
@@ -149,6 +158,8 @@
 (lemma "ὠτότμητος" (sense ear-cut (gloss "ear-cut") (why "(LXX, supplied.) With the ear cut (οὖς, ὠτός \"ear\" + τέμνω \"cut\"), a blemish of a priest (Leviticus 21:18) or a beast (22:23). Made as γλωσσότμητος \"tongue-cut\" is.")))
 
 (lemma "ὠφέλεια" (sense benefit (gloss "benefit" "benefits") (why "(LXX form supplied.) Use, advantage, benefit: οὐκ ἔστιν σοι εὐαγγελία εἰς ὠφελίαν (2 Kingdoms 18:22, Swete's spelling ὠφελία), Joab to Ahimaaz; Romans 3:1 τίς ἡ ὠφέλεια τῆς περιτομῆς; Jude 16. \"Benefit\" keeps it apart from συμφέρω \"profit\".")))
+
+(lemma "ὠφελέω" (sense avail (gloss "avail" "availed" "avails" "availing") (why "To help, be of use: οὐκ ὠφελήσουσιν θησαυροὶ ἀνόμους (Proverbs 10:2); Matthew 16:26 τί γὰρ ὠφεληθήσεται ἄνθρωπος, John 6:63. \"Avail\" because \"profit\" is συμφέρω's and \"benefit\" ὠφέλεια's. (LXX form supplied.)")))
 
 (lemma "Ὠχαιά" (sense name (person) (gloss "Ochaia") (why "(LXX, supplied.) A son of Ashhur (1 Chronicles 4:6 τὸν Ὠχαιὰ), where the Hebrew has Ahuzzam. The Greek gives a different name, so it is transliterated, Ochaia. Indeclinable. For the owner.")))
 

@@ -39,6 +39,7 @@ form	lemma	tag	sense	note
 ἀποκαλύψῃς	ἀποκαλύπτω	V-AAS-2S
 βοὸς	βοῦς	N-GSM		the table guessed Βόες (Boaz)
 βοῦς	βοῦς	N-NSM
+βοῦς	βοῦς	N-NSF		ἡ βοῦς, the cow (Job 21:10 ἡ βοῦς αὐτῶν οὐκ ὠμοτόκησεν); the article chooses
 ἐρεῖς	λέγω	V-FAI-2S		future of λέγω
 φυλάσσουσιν	φυλάσσω	V-PAP-DPM		the participle; the New Testament has only the indicative
 φυλάσσουσιν	φυλάσσω	V-PAI-3P
@@ -79,6 +80,7 @@ form	lemma	tag	sense	note
 συνετελέσατε	συντελέω	V-AAI-2P
 κατεβόησαν	καταβοάω	V-AAI-3P
 σοῖς	σός	S-2SDPM
+σοῖς	σός	S-2SDPN		neuter, agreeing with a neuter noun (σοῖς ὄμμασιν Proverbs 6:4)
 οἰκέταις	οἰκέτης	N-DPM
 πλίνθον	πλίνθος	N-ASF
 μεμαστίγωνται	μαστιγόω	V-RPI-3P

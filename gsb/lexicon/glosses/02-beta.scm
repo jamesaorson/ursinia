@@ -50,6 +50,8 @@
 (lemma "Βαανά" (sense name (person) (gloss "Baanah") (why "(LXX, supplied.) Baanah son of Rimmon the Beerothite, a band leader of Mephibosheth (Swete's name for Saul's son), who with his brother Rechab killed him (2 Kingdoms 4:2-12). Greek Βαανά, indeclinable; traditional English Baanah. For the owner: Swete prints Βαανά at 4:2 but Βαάμ at 4:5, 9 and Βαμμά at 4:6; the form rows read all three as this man."))
   (sense binea (person) (gloss "Binea") (why "(LXX sense.) Son of Moza in Saul's line, τὸν Βαανά (1 Chronicles 9:43), the Hebrew Binea; the same man is Βανά \"Binea\" at 8:37. Not Baanah the Beerothite. Chosen by word override.")))
 
+(lemma "βάθος" (sense deepness (gloss "deepness" "deepnesses") (why "(LXX form supplied.) Depth, the deep: ὅταν ἔλθῃ ἀσεβὴς εἰς βάθος κακῶν (Proverbs 18:3), βαθὺ βάθος (Ecclesiastes 7:24); Romans 11:33; Matthew 13:5. \"Deepness\" because βυθός has \"depth\"; it pairs with βαθύς \"deep\". For the owner: \"depth\" if βυθός takes another word.")))
+
 (lemma "Βαθουήλ" (sense name (gloss "Bethuel") (why "(LXX, supplied.) Rebekah's father, son of Nahor (Genesis 22:22-23; 24:15; 28:2, 5); Greek Βαθουήλ, traditional English Bethuel.")))
 
 (lemma "Βαθούν" (sense name (gloss "Bathun") (why "(LXX, supplied.) A town of Simeon (1 Chronicles 4:30), where the Hebrew has Bethuel. The Greek ends in ν, not plainly the same name, so it is transliterated with ου written u, Bathun. Indeclinable. For the owner.")))
@@ -57,6 +59,8 @@
 (lemma "Βαθραίας" (sense name (person) (gloss "Bathraias") (why "(LXX, supplied.) Son of Mehir, τὸν Βαθραίαν (1 Chronicles 4:12, accusative), where the Hebrew has Beth-rapha. Not plainly the same name, so it is transliterated from the nominative its accusative implies, Bathraias. For the owner.")))
 
 (lemma "Βαζές" (sense name (gloss "Bozez") (why "(LXX, supplied.) One of the two crags at the pass Jonathan crossed: ὄνομα τῷ ἑνὶ Βαζές (1 Kingdoms 14:4), indeclinable; the same crag as the Hebrew Bozez, with α for ο, so traditional English Bozez.")))
+
+(lemma "βαθύς" (sense deep (comparative "deeper") (gloss "deep" "deeper") (why "(LXX form supplied.) Deep: ὕδωρ βαθὺ λόγος ἐν καρδίᾳ ἀνδρός (Proverbs 18:4; 20:5); Ecclesiastes 7:24; John 4:11; Luke 24:1 ὄρθρου βαθέος.")))
 
 (lemma "Βαία" (sense name (person) (gloss "Baia") (why "(LXX, supplied.) A wife of Rehoboam, Βαίαν θυγατέρα Ἐλιὰν τοῦ Ἰεσσαί (2 Chronicles 11:18), accusative in apposition to γυναῖκα, where the Hebrew has Abihail daughter of Eliab. The Greek gives a different name, so it is transliterated from the nominative taken as Βαία. Declined. For the owner: perhaps Abihail; the nominative is inferred.")))
 
@@ -215,6 +219,9 @@
 (lemma "Βάλατ" (sense name (gloss "Baalath") (why "(LXX, supplied.) ἕως Βάλατ (1 Chronicles 4:33), where the Hebrew has Baal (Joshua 19:8 Baalath-beer). Greek Βάλατ is the name Baalath; traditional English Baalath, as Βαλλάθ. Indeclinable. For the owner.")))
 
 (lemma "βαλγάμ" (sense balgam (gloss "balgam") (why "(LXX, supplied.) An Aramaic title kept in Greek letters, lowercase in Swete: πρὸς Ῥαοὺμ βαλγάμ (2 Esdras 4:17), the Aramaic be'el-teem, \"master of decree\", a commander. Indeclinable. Transliterated by its sound, as the Greek has it (like βαδαταμέν at 4:8).")))
+
+(lemma "Βαλδάδ" (sense name (person) (gloss "Bildad") (why "(LXX, supplied.) Job's friend, Βαλδὰδ ὁ Σαυχαίων τύραννος (Job 2:11), the Hebrew Bildad. Greek Βαλδάδ, indeclinable, recognizably the same name; traditional English Bildad.")))
+
 (lemma "Βαλεγδᾶε" (sense name (person) (gloss "Beeliada") (why "(LXX, supplied.) A son born to David in Jerusalem (1 Chronicles 14:7), the Hebrew Beeliada. Greek Βαλεγδᾶε, indeclinable, with γ inside, but recognizably Baal-yada: traditional English Beeliada. For the owner.")))
 
 (lemma "Βαλεεί" (sense name (gloss "Belaite") (why "(LXX, supplied.) The clan of Bela (Swete's Βάλε here, Βάλα at Genesis 46:21), δῆμος ὁ Βαλεεί (Numbers 26:38); traditional English Belaites.")))
@@ -225,6 +232,8 @@
   (sense bilhah (person) (gloss "Bilhah") (why "(LXX, supplied.) Rachel's slave girl, given to Jacob (Genesis 29:29; 30:3-7; 35:22, 25), Greek Βάλλα (accusative Βάλλαν) for the Hebrew Bilhah. The same Greek spelling as the king of Sodom, a different person and Hebrew name: her own sense, traditional English Bilhah.")))
 
 (lemma "Βαλλάθ" (sense name (gloss "Baalath") (why "(LXX, supplied.) A city Solomon built, τὰ Βαλλάθ (3 Kingdoms 2:35i), the Hebrew Baalath (1 Kings 9:18); traditional English Baalath. Indeclinable, here with a neuter plural article.")))
+
+(lemma "βαλλάντιον" (sense moneybag (gloss "moneybag" "moneybags") (why "(LXX form supplied.) A bag for money (Proverbs 1:14 κοινὸν δὲ βαλλάντιον κτησώμεθα πάντες; Luke 10:4; 12:33). \"Moneybag\" because θύλακος has \"purse\", κάδιον \"pouch\" and σάκκος \"bag\".")))
 
 (lemma "Βαλλειά" (sense name (person) (gloss "Ballia") (why "(LXX, supplied.) The last of the leaders who came with Zerubbabel (2 Esdras 2:2), where the Hebrew has Rehum and Baanah. The Greek gives a different name, so it is transliterated, Ballia. Indeclinable. For the owner.")))
 (lemma "βάλλω" (sense cast (verb "cast" "cast" "cast") (gloss "cast" "casts" "casting") (why "To throw, cast (Exodus 10:19 ἔβαλεν αὐτὴν εἰς τὴν ἐρυθρὰν θάλασσαν, the wind casting the locust into the Red Sea; Matthew 3:10; 5:29). \"Cast\" as ἐπιβάλλω's note foresaw: the compound adds ἐπί; ῥίπτω keeps \"throw\".")))
@@ -281,6 +290,9 @@
 (lemma "Βαραχιά" (sense name (person) (gloss "Berechiah") (why "(LXX, supplied.) Asaph's father, Ἀσὰφ υἱὸς Βαραχιά (1 Chronicles 6:39), the Hebrew Berechiah. Greek Βαραχιά, indeclinable; the same name, traditional English Berechiah.")))
 
 (lemma "Βαραχιαί" (sense name (person) (gloss "Berechiah") (why "(LXX, supplied.) One of five more sons of Zerubbabel's line (1 Chronicles 3:20), the Hebrew Berechiah: traditional English Berechiah. Indeclinable.")))
+
+(lemma "Βαραχιήλ" (sense name (person) (gloss "Barachel") (why "(LXX, supplied.) Elihu's father, Ἐλιοῦς ὁ τοῦ Βαραχιήλ (Job 32:2, 6), the Hebrew Barachel. Indeclinable; traditional English Barachel.")))
+
 (lemma "Βαργαά" (sense name (person) (gloss "Beriah") (why "(LXX, supplied.) The son born to Ephraim after his mourning, ἐκάλεσεν τὸ ὄνομα αὐτοῦ Βαργαά, ὅτι Ἐν κακοῖς ἐγένετο (1 Chronicles 7:23), the Hebrew Beriah. Greek Βαργαά, indeclinable; the same name, traditional English Beriah. The Greek name keeps the γ for the Hebrew guttural.")))
 
 (lemma "Βαρδιαμείτης" (sense name (person) (gloss "Bardiamite" "Bardiamites") (why "(LXX, supplied.) The clan name of one of David's thirty, Ἀσβὼθ ὁ Βαρδιαμείτης (2 Kingdoms 23:31). The Hebrew has the Barhumite; the Greek gives a different name, so the English follows the Greek: Bardiamite. For the owner.")))
@@ -343,6 +355,8 @@
 (lemma "Βασηζά" (sense name (person) (gloss "Baseza") (why "(LXX, supplied.) Father of Pethahiah, the king's agent (2 Esdras 21:24 Παθαιὰ υἱὸς Βασηζά), where the Hebrew has Meshezabel. The Greek gives a different name, so the English follows the Greek: Baseza. Indeclinable. For the owner.")))
 (lemma "βασίλισσα" (sense queen (person) (gloss "queen" "queens") (why "A queen, the feminine of βασιλεύς \"king\": βασίλισσα Σαβά (3 Kingdoms 10:1-13), recalled as βασίλισσα νότου in Matthew 12:42 and Luke 11:31; Acts 8:27.")))
 
+(lemma "βάσκανος" (sense grudging (gloss "grudging") (why "(LXX, supplied.) Envious, with the evil eye, begrudging: μὴ συνδείπνει ἀνδρὶ βασκάνῳ (Proverbs 23:6). Galatians 3:1 has the verb βασκαίνω \"bewitch\". \"Grudging\" says the meaning; kept apart from ζηλόω \"envy\".")))
+
 (lemma "Βασού" (sense name (person) (gloss "Bezai") (why "(LXX, supplied.) A family of the returning exiles (2 Esdras 2:17; Βεσεί at 17:23). Greek Βασού, indeclinable, recognizably the Hebrew Bezai; traditional English Bezai.")))
 (lemma "Βασούθ" (sense name (person) (gloss "Basuth") (why "(LXX, supplied.) A Levite wall builder, son of Bani (2 Esdras 13:17, Nehemiah 3:17), where the Hebrew has Rehum. The Greek gives a different name, so the English transliterates it, Basuth. For the owner.")))
 (lemma "Βασουρώθ" (sense name (gloss "Basuroth") (why "(LXX, supplied.) Home of Josiah's mother's father, ἐκ Βασουρώθ (4 Kingdoms 22:1), where the Hebrew has Bozkath (Joshua 15:39 Βασηδώθ); the Greek gives another name, so the English follows the Greek: Basuroth (ου written u). Indeclinable. For the owner.")))
@@ -382,9 +396,13 @@
 
 (lemma "Βαχεί" (sense name (gloss "Becorath") (why "(LXX, supplied.) An ancestor of Saul, υἱοῦ Βαχεί (1 Kingdoms 9:1), Hebrew Becorath. Swete's Βαχεί keeps the name's first letters (B-ch for B-k-r), so it is taken as a shortened spelling of the same name: traditional English Becorath. For the owner: if the Greek is judged a different name, \"Bachei\".")))
 
+(lemma "βδέλλα" (sense leech (gloss "leech" "leeches") (why "(LXX, supplied.) A leech: τῇ βδέλλῃ τρεῖς θυγατέρες ἦσαν (Proverbs 30:15).")))
+
 (lemma "βδέλυγμα"(sense abomination (dative "with") (gloss "abomination" "abominations") (why "(LXX form supplied.) A thing abhorred, an abomination (Genesis 43:32 βδέλυγμα γάρ ἐστιν τοῖς Αἰγυπτίοις, of eating with Hebrews; Matthew 24:15; Luke 16:15). The noun of βδελύσσομαι \"abhor\".")))
 
 (lemma "βδελυγμός" (sense abhorrence (gloss "abhorrence" "abhorrences") (why "(LXX, supplied.) Loathing, a thing that causes disgust: οὐκ ἔσται σοι τοῦτο βδελυγμὸς καὶ σκάνδαλον (1 Kingdoms 25:31), Abigail's word for the bloodguilt David would carry. \"Abhorrence\" ties it to βδελύσσομαι \"abhor\" and keeps it apart from βδέλυγμα \"abomination\".")))
+
+(lemma "βδελυκτός" (sense abominable (gloss "abominable") (why "(LXX form supplied.) Detestable, abominable (βδέλυγμα \"abomination\"): ἀκάθαρτος καὶ βδελυκτὸς παρὰ θεῷ (Proverbs 17:15); Titus 1:16.")))
 
 (lemma "βδελύσσομαι" (sense abhor (gloss "abhor" "abhorred" "abhors" "abhorring") (why "To feel loathing for, abhor (Genesis 26:29 οὐκ ἐβδελυξάμεθα, \"we did not abhor you\"; Romans 2:22). Kept with βδέλυγμα \"abomination\" in the readable layer's choices.")))
 
@@ -409,6 +427,8 @@
 
 (lemma "Βεδεί" (sense name (person) (gloss "Bedi") (why "(LXX, supplied.) Son of Henadad, a wall builder (2 Esdras 13:18, Nehemiah 3:18), where the Hebrew has Bavvai. The Greek gives a different name, so the English transliterates it, Bedi (Greek ει as i). For the owner.")))
 (lemma "βέδεκ" (sense bedek (gloss "bedek") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: καὶ αὐτοὶ κρατήσουσιν τὸ βέδεκ τοῦ οἴκου (4 Kingdoms 12:5-12), the repair of the temple paid for by the silver; the Hebrew word is usually taken as \"breach\". The Greek does not translate it, so the English transliterates it.")))
+
+(lemma "Βεεθλαμών" (sense name (gloss "Beethlamon") (why "(LXX, supplied.) Where Solomon had a vineyard: ἀμπελὼν ἐγενήθη τῷ Σαλωμὼν ἐν Βεεθλαμών (Song 8:11), where the Hebrew has Baal-hamon. Greek Βεεθλαμών, indeclinable; the Greek gives a different name (Beth- for Baal-), so it is transliterated, Beethlamon. For the owner: \"Baal-hamon\" if the Greek is held to give the same name.")))
 
 (lemma "Βεελμασσών" (sense name (gloss "Baal-meon") (why "(LXX, supplied.) ἐπὶ Ναβαὺ καὶ Βεελμασσών (1 Chronicles 5:8), the Hebrew Baal-meon. Greek Βεελμασσών, indeclinable; traditional English Baal-meon, as Βεελμεών.")))
 
@@ -436,7 +456,7 @@
 
 (lemma "Βελελεήλ" (sense name (person) (gloss "Beleleel") (why "(LXX, supplied.) Benjamin's firstborn, Βελελεὴλ πρωτότοκον αὐτοῦ (1 Chronicles 8:1), where the Hebrew has Bela. Greek Βελελεήλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Beleleel. For the owner.")))
 
-(lemma "βέλος" (sense shaft (gloss "shaft" "shafts") (why "A missile, an arrow or dart: τὰ βέλη μου (Deuteronomy 32:23, 42); Ephesians 6:16 τὰ βέλη τοῦ πονηροῦ. \"Shaft\" keeps it apart from τόξευμα \"arrow\" and βολίς \"dart\". (LXX form supplied.)")))
+(lemma "βέλος" (sense shaft (dative "with") (gloss "shaft" "shafts") (why "A missile, an arrow or dart: τὰ βέλη μου (Deuteronomy 32:23, 42); Ephesians 6:16 τὰ βέλη τοῦ πονηροῦ. \"Shaft\" keeps it apart from τόξευμα \"arrow\" and βολίς \"dart\". (LXX form supplied.)")))
 
 (lemma "Βελσά" (sense name (gloss "Belsa") (why "(LXX, supplied.) The other end of the last camp by the Jordan (Numbers 33:49 ἀνὰ μέσον Αἱσιμὼθ ἕως Βελσά). The Hebrew has Abel-shittim; the Greek gives a different, shortened name, so the English follows the Greek: Belsa. Indeclinable.")))
 
@@ -535,7 +555,17 @@
 
 (lemma "βιβρώσκω" (sense eat (gloss "eat" "ate" "eaten" "eats" "eating") (why "To eat; in Exodus the passive (13:3, οὐ βρωθήσεται ζύμη, \"leaven will not be eaten\"; John 6:13 τοῖς βεβρωκόσιν). It shares \"eat\" with ἐσθίω: English has no other plain verb for eating, and \"consume\" is ἀναλίσκω.")))
 
-(lemma "βίος" (sense livelihood (gloss "livelihood" "livelihoods") (why "Life as lived, its course, and what one lives on: livelihood, means (Mark 12:44 ὅλον τὸν βίον αὐτῆς; Luke 8:14, 43; 1 John 2:16): εἰς ζημίαν βίου, \"for damage of livelihood\", a fine on goods (2 Esdras 7:26); τοὺς ... ἀκυμάτους ... καταστῆσαι βίους (Esther B:2). \"Livelihood\" keeps it apart from ζωή \"life\".")))
+(lemma "βίος" (sense livelihood (gloss "livelihood" "livelihoods") (why "Life as lived, its course, and what one lives on: livelihood, means (Mark 12:44 ὅλον τὸν βίον αὐτῆς; Luke 8:14, 43; 1 John 2:16): εἰς ζημίαν βίου, \"for damage of livelihood\", a fine on goods (2 Esdras 7:26); τοὺς ... ἀκυμάτους ... καταστῆσαι βίους (Esther B:2). \"Livelihood\" keeps it apart from ζωή \"life\"."))
+  (sense lifetime (gloss "lifetime" "lifetimes") (why "(LXX sense.) A man's life as the span he lives, not his means: πειρατήριόν ἐστιν ὁ βίος ἀνθρώπου ἐπὶ τῆς γῆς (Job 7:1), ὁ δὲ βίος μού ἐστιν ἐλαφρότερος λαλιᾶς (7:6); Job has βίος nine times, always so. Kept apart from ζωή \"life\" and from the sense livelihood.")))
+
+(lemma "βιότης" (sense sustenance (gloss "sustenance") (why "(LXX, supplied.) Means of living, substance: ἐκ δὲ πλήθους τῆς ἑαυτοῦ βιότητος ἐξερίφη (Proverbs 5:23). \"Sustenance\" because βίος has \"livelihood\".")))
+
+(lemma "βιόω" (sense live-out (verb "live out" "lived out" "lived out") (gloss "live out" "lived out" "lives out" "living out") (why "(LXX, supplied.) To pass one's life, with an accusative of the time: ὥσπερ στέλεχος φοίνικος, πολὺν χρόνον βιώσω (Job 29:18), \"I will live out much time\"; 1 Peter 4:2 τὸν ἐπίλοιπον ἐν σαρκὶ βιῶσαι χρόνον. \"Live out\" because ζάω has \"live\".")))
+
+(lemma "βλαβερός" (sense harmful (gloss "harmful") (why "Hurtful, harmful (βλάπτω \"harm\"): ὥσπερ ὄμφαξ ὀδοῦσι βλαβερὸν (Proverbs 10:26); 1 Timothy 6:9 ἐπιθυμίας ... βλαβεράς. (LXX form supplied.)")))
+
+(lemma "βλάπτω" (sense hurt (gloss "hurt" "hurt" "hurts" "hurting") (verb "hurt" "hurt" "hurt") (why "To harm, damage: σὴς ἱματίῳ ... οὕτως λύπη ἀνδρὸς βλάπτει καρδίαν (Proverbs 25:20a); Mark 16:18; Luke 4:35. \"Hurt\" because κακοποιέω has \"harm\" and τραυματίζω \"injure\". (LXX form supplied.)")))
+
 (lemma "βλαστάνω"
   (sense sprout
     (gloss "sprout" "sprouts" "sprouted" "sprouting")
@@ -546,6 +576,8 @@
 (lemma "βλέπω" (sense see (verb "see" "saw" "seen") (gloss "see" "saw" "seen" "sees" "seeing") (why "To see, have sight, look (Genesis 48:10 οὐκ ἠδύνατο βλέπειν, Israel was not able to see; Matthew 13:13-16; John 9:7). It shares \"see\" with ὁράω until the two are separated (ἀναβλέπω \"look up\" already says \"Kept apart from βλέπω 'see'\"); the alignment shows which Greek word stands behind it.")))
 
 (lemma "βλαστός" (sense shoot (gloss "shoot" "shoots") (why "(LXX, supplied.) A shoot, sprout (Genesis 40:10, the vine bringing up shoots); the noun of βλαστάνω \"sprout\".")))
+
+(lemma "βλέφαρον" (sense eyelid (owner body) (gloss "eyelid" "eyelids") (why "(LXX, supplied.) The eyelid (Proverbs 4:25 τὰ δὲ βλέφαρά σου νευέτω δίκαια; 6:4, 25; 30:13; Job 16:16).")))
 
 (lemma "βοάω" (sense cry-out (gloss "cry out" "cried out" "cries out" "crying out") (why "To cry out, shout (Genesis 4:10, the voice of blood crying out).")))
 
@@ -576,6 +608,10 @@
 
 (lemma "Βοόσαλ" (sense name (gloss "Boosal") (why "(LXX, supplied.) A town of Simeon (1 Chronicles 4:29), where the Hebrew has Ezem. The Greek gives a different name, so it is transliterated, Boosal. Indeclinable. For the owner.")))
 
+(lemma "βορά" (sense provender (gloss "provender") (why "(LXX, supplied.) Food, the meat of beasts: παρὰ τὸ μὴ ἔχειν βοράν (Job 4:11). Provender, because food and fodder belong to βρῶμα, κατάβρωμα and χόρτασμα, and prey to διαρπαγή.")))
+
+(lemma "βορέας" (sense north-wind (gloss "north wind" "north winds") (why "(LXX, supplied.) The north wind, Boreas: ἄνεμος βορέας ἐξεγείρει νέφη (Proverbs 25:23), βορέας σκληρὸς ἄνεμος (27:16). \"North wind\" because βορρᾶς has \"north\", the quarter; the noun ἄνεμος beside it makes 25:23 stiff (\"wind north wind\").")))
+
 (lemma "βορρᾶς"(sense north (gloss "north") (why "The north wind, the north (Genesis 13:14 πρὸς βορρᾶν; Luke 13:29).")))
 
 (lemma "βόσκω" (sense pasture (gloss "pasture" "pastured" "pastures" "pasturing") (why "To feed, graze, pasture a flock (Genesis 29:6-9, Rachel ἔβοσκεν her father's sheep; Luke 15:15; John 21:15). \"Pasture\" keeps it apart from ποιμαίνω \"tend\" and the \"feed\" of other verbs.")))
@@ -587,6 +623,8 @@
 (lemma "Βοσοράν" (sense name (gloss "Bosoran") (why "(LXX, supplied.) A Levite town of half Manasseh in Bashan, after Golan (Joshua 21:27 τὴν Βοσορὰν καὶ τὰ ἀφωρισμένα αὐτῇ), where the Hebrew has Be-eshterah. The Greek gives a different name, so the English follows it (rule 8). Not Βόσορ \"Bezer\" nor Βοσόρρα \"Bozrah\". Indeclinable.")))
 
 (lemma "Βοσόρρα"(sense name (gloss "Bozrah") (why "(LXX, supplied.) The Edomite city (Genesis 36:33 ἐκ Βοσόρρας), traditional English Bozrah.")))
+
+(lemma "βόστρυχος" (sense curl (gloss "curl" "curls") (why "(LXX, supplied.) A curl or lock of hair: κεφαλή μου ἐπλήσθη δρόσου, καὶ οἱ βόστρυχοί μου ψεκάδων νυκτός (Song 5:2; 5:11). \"Curl\" because \"lock\" is σειρά's and \"hair\" θρίξ's.")))
 
 (lemma "βοτάνη"
   (sense vegetation
@@ -600,13 +638,22 @@
 (lemma "Βουά" (sense name (person) (gloss "Bua") (why "(LXX, supplied.) υἱοὶ Βουά (2 Esdras 2:60), a family the Hebrew list does not have. Transliterated, Bua. Indeclinable. For the owner.")))
 (lemma "Βουγαθάν" (sense name (person) (gloss "Bugathan") (why "(LXX, supplied.) One of the king's eunuchs (Esther 7:9), where the Hebrew has Harbonah. The Greek name is not the Hebrew one, so the English follows the Greek (rule 8), transliterated (ου as u, as Βουθάν Buthan): Bugathan. Indeclinable here. For the owner: not to be confused with Βουγαῖος, Haman's gentilic (A.17, 3:1).")))
 (lemma "Βουγαῖος" (sense name (person) (gloss "Bugaean" "Bugaeans") (why "(LXX, supplied.) Haman's gentilic: Ἁμὰν Ἁμαδάθου Βουγαῖος (Esther A:17; 3:1; 9:10 Βουγαίου), where the Hebrew has the Agagite. Declined. The Greek gives a different name, so the English transliterates it (ου as u), Bugaean. For the owner.")))
+
+(lemma "Βουζείτης" (sense name (person) (gloss "Buzite" "Buzites") (why "(LXX, supplied.) A man of Buz: Ἐλιοῦς ὁ τοῦ Βαραχιὴλ ὁ Βουζείτης (Job 32:2, 6), the Hebrew Buzite. Greek Βουζείτης, Swete's ει, declined; traditional English Buzite.")))
+
 (lemma "Βουθάν" (sense name (gloss "Buthan") (why "(LXX, supplied.) The second camp, at the edge of the wilderness (Numbers 33:6-7, εἰς Βουθάν, ὅ ἐστιν μέρος τῆς ἐρήμου). The Hebrew has Etham, which Exodus 13:20 gives as Ὀθόμ \"Etham\"; Βουθάν is a different name, so the English follows the Greek: Buthan. Indeclinable.")))
 
 (lemma "Βουκείας" (sense name (person) (gloss "Bukkiah") (why "(LXX, supplied.) Bukkiah son of Heman (1 Chronicles 25:4). Greek Βουκείας, declined (nominative in -ας), the Hebrew name (ει for long ι); traditional English Bukkiah.")))
 
+(lemma "βούκεντρον" (sense ox-goad (gloss "ox-goad" "ox-goads") (why "(LXX, supplied.) An ox goad (βοῦς + κέντρον): λόγοι σοφῶν ὡς τὰ βούκεντρα (Ecclesiastes 12:11).")))
+
 (lemma "βουκόλιον" (sense herd (gloss "herd" "herds") (why "(LXX, supplied.) A herd of cattle (Exodus 13:12, ἐκ τῶν βουκολίων). From βουκόλος, a cowherd.")))
 
 (lemma "Βουλά" (sense name (gloss "Bula") (why "(LXX, supplied.) A town of Simeon (Joshua 19:4), where the Hebrew has Bethul. The Greek lacks the -th-, so it is transliterated, Bula. Indeclinable. For the owner: perhaps Bethul.")))
+
+(lemma "βουλευτής" (sense council-member (person) (gloss "council member" "council members") (why "(LXX form supplied.) A member of a council (βουλή): διάγων βουλευτὰς αἰχμαλώτους (Job 12:17); Mark 15:43 and Luke 23:50, Joseph of Arimathea. \"Council member\" because σύμβουλος has \"counselor\" and σύνεδρος \"councilor\".")))
+
+(lemma "βουλευτικός" (sense deliberative (gloss "deliberative") (why "(LXX, supplied.) Given to counsel, deliberating: βοήθεια δὲ μετὰ καρδίας βουλευτικῆς (Proverbs 24:6). From βουλεύω; kept apart from βουλή \"counsel\" and συμβουλεύω \"advise\".")))
 
 (lemma "βουλεύω" (sense plan (gloss "plan" "planned" "plans" "planning") (why "(LXX form supplied.) To take counsel, plan, resolve; mostly middle (Genesis 50:20, you planned against me for evil, but God planned for good; John 11:53; 12:10; Acts 27:39). The verb of βουλή \"counsel\".")))
 
@@ -622,6 +669,8 @@
 (lemma "Βουρείμ" (sense name (gloss "Bahurim") (why "(LXX, supplied.) The village on the road east from Jerusalem where Shimei came out cursing David: ἦλθεν ὁ βασιλεὺς Δαυεὶδ ἕως Βουρείμ (2 Kingdoms 16:5). Greek Βουρείμ, indeclinable, a shortened spelling of the Hebrew Bahurim (the -ρειμ ending and the B kept), so taken as the same place: traditional English Bahurim. For the owner: the Greek drops the Hebrew's second syllable.")))
 
 (lemma "βοῦς" (sense ox (gloss "ox" "oxen") (plural "oxen") (why "Ox (Exodus 20:17; 1 Corinthians 9:9).")))
+
+(lemma "βούτομον" (sense bulrush (gloss "bulrush" "bulrushes") (why "(LXX, supplied.) A marsh plant, flowering rush: ἢ ὑψωθήσεται βούτομον ἄνευ ποτοῦ (Job 8:11; 40:21). Bulrush, kept apart from ἄχει \"sedge\", πάπυρος and κάλαμος \"reed\".")))
 
 (lemma "βούτυρον" (sense butter (gloss "butter") (why "(LXX, supplied.) Butter or curdled milk (Genesis 18:8, set before the three men with milk). \"Butter\" is the word's own sense in Greek; the readable layer may say \"curds\".")))
 
@@ -642,10 +691,21 @@
     (gloss "rain" "rained" "rains" "raining")
     (why "To rain, send rain (Genesis 2:5; Matthew 5:45). The sense \"wet\" (Luke 7:38) becomes its own sense.")))
 
+(lemma "βρόμος" (sense stench (gloss "stench") (why "(LXX, supplied.) A foul smell: βρόμον γὰρ ὁρῶ τὰ σῖτά μου ὥσπερ ὀσμὴν λέοντος (Job 6:7), set beside the smell of a lion; αἱ ἡμέραι μου παρῆλθον ἐν βρόμῳ (17:11). Unsure: the word is spelled as βρόμος \"noise, roar\"; Job 6:7 decides for the smell (as βρῶμος). For the owner.")))
+
 (lemma "βροντάω" (sense thunder (intransitive) (gloss "thunder" "thundered" "thunders" "thundering") (why "(LXX, supplied.) To thunder (1 Kingdoms 7:10 καὶ ἐβρόντησεν Κύριος ἐν φωνῇ μεγάλῃ, the Lord against the Philistines); the verb of βροντή \"thunder\" (John 12:29 βροντὴν γεγονέναι). For the owner: the verb shares its English with the noun βροντή.")))
 
 (lemma "βροντή" (sense thunder (gloss "thunder" "thunders") (why "Thunder (Mark 3:17 υἱοὶ βροντῆς; Revelation 4:5): φωναὶ καὶ θόρυβος, βρονταὶ καὶ σεισμός (Esther A:4). It shares \"thunder\" with the verb βροντάω; the alignment shows which word is behind it.")))
+
+(lemma "βροτός" (sense mortal-one (person) (gloss "mortal one" "mortal ones") (why "(LXX, supplied.) A mortal, a man as one who dies, a poetic word frequent in Job: πνεῦμά ἐστιν ἐν βροτοῖς (Job 32:8); οὐδὲ βροτὸν οὐ μὴ ἐντραπῶ (32:21). A noun here, so \"mortal one\", kept apart from the adjective θνητός \"mortal\", ἄνθρωπος \"human\" and ἀνήρ. For the owner: the two words share \"mortal\"; another English word for βροτός may be preferred.")))
+
 (lemma "βροῦχος"(sense grasshopper (gloss "grasshopper" "grasshoppers") (why "(LXX, supplied.) A wingless locust, a grasshopper, of the leaping kinds that may be eaten (Leviticus 11:22). \"Grasshopper\" keeps it apart from ἀκρίς \"locust\".")))
+
+(lemma "βρόχος" (sense noose (gloss "noose" "nooses") (why "(LXX form supplied.) A noose, snare-loop: ἵνα σώζῃ ὥσπερ δορκὰς ἐκ βρόχων (Proverbs 6:5; 1 Corinthians 7:35). \"Noose\" because παγίς has \"trap\" and σκάνδαλον \"snare\".")))
+
+(lemma "βρυγμός" (sense gnashing (gloss "gnashing" "gnashings") (why "A grinding of teeth, a snarl: βασιλέως ἀπειλὴ ὁμοία βρυγμῷ λέοντος (Proverbs 19:12), a lion's gnashing; Matthew 8:12 ὁ βρυγμὸς τῶν ὀδόντων. \"Gnashing\" as in the New Testament; kept apart from ὠρύομαι \"roar\" and γρύζω \"growl\".")))
+
+(lemma "βρύχω" (sense gnash (gloss "gnash" "gnashed" "gnashes" "gnashing") (why "(LXX form supplied.) To grind the teeth: ἔβρυξεν ἐπ’ ἐμὲ τοὺς ὀδόντας (Job 16:9); Acts 7:54 ἔβρυχον τοὺς ὀδόντας ἐπ’ αὐτόν. Its noun is βρυγμός.")))
 
 (lemma "βρῶμα" (sense food (gloss "food" "foods") (why "Food, what is eaten (Genesis 6:21; Mark 7:19; 1 Corinthians 8:8). Kept apart from βρῶσις \"eating\".")))
 
@@ -673,6 +733,10 @@
 (lemma "Βωκαί" (sense name (person) (gloss "Bukki") (why "(LXX, supplied.) A high priest of Aaron's line, Βωκαὶ υἱὸς αὐτοῦ (1 Chronicles 6:51), the Hebrew Bukki. Greek Βωκαί, indeclinable; the same name, traditional English Bukki.")))
 
 (lemma "Βωλά" (sense name (gloss "Balah") (why "(LXX, supplied.) A town of Simeon (Joshua 19:3), the Hebrew Balah; the same name, so traditional English Balah. Indeclinable.")))
+
+(lemma "βῶλαξ" (sense clod (gloss "clod" "clods") (why "(LXX, supplied.) A lump of earth: τήκω δὲ βώλακας γῆς (Job 7:5). Clod. Feminine; the tag follows that (unsure).")))
+
+(lemma "βῶλος" (sense clod (gloss "clod" "clods") (why "(LXX, supplied.) A lump, clod: ὁ τετοκὼς βώλους δρόσου (Job 38:28), \"clods of dew\".")))
 
 (lemma "βωμός" (sense raised-altar (gloss "raised altar" "raised altars") (plural "raised altars") (why "(LXX, supplied.) A raised place, a platform, and so an altar (Exodus 34:13 τοὺς βωμοὺς αὐτῶν καθελεῖτε, the Canaanites' altars; Acts 17:23, the Athenian altar to an unknown god). The Septuagint keeps θυσιαστήριον \"altar\" for the Lord's altar and uses βωμός for others; \"raised altar\" keeps the two words apart in English.")))
 (lemma "Βωναί" (sense name (person) (gloss "Bonai") (why "(LXX, supplied.) A chief among the sealers (2 Esdras 20:19), where the Hebrew has Nebai. The Greek gives a different name, so the English follows the Greek: Bonai. Indeclinable. For the owner.")))

@@ -1161,3 +1161,4 @@
 (word "gen.35.18#11" (subject "he/she/it") (why "ἐκάλεσεν τὸ ὄνομα αὐτοῦ Υἱὸς ὀδύνης μου: the nominative is the name given, not the subject (fourth round review)."))
 (word "gen.3.23#14" (sense earth) (why "τὴν γῆν ἐξ ἧς ἐλήμφθη: the ground Adam was taken from, as 3:19, not a land (the relative rule)."))
 (word "gen.5.29#25" (sense earth) (why "τῆς γῆς ἧς κατηράσατο: the cursed ground of 3:17, not a land."))
+(word "gen.14.23#11" (tag "S-2SGPN") (why "ἀπὸ πάντων τῶν σῶν: your things, neuter; the masculine σῶν row added for Prov 3:9 was picked by agreement with πάντων τῶν and gave \"your [ones]\"."))

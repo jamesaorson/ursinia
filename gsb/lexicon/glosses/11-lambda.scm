@@ -24,6 +24,8 @@
 
 (lemma "λαβίς" (sense tongs (plural "tongs") (gloss "tongs") (why "(LXX, supplied.) A grip, tongs (λαμβάνω \"take\"): the lampstand's golden tongs, τὰς λαβίδας αὐτῆς χρυσᾶς (Exodus 37:23), for trimming the lamps. English \"tongs\" serves for singular and plural. Tabernacle term.")))
 
+(lemma "λάβρος" (sense raging (gloss "raging") (why "(LXX, supplied.) Violent, furious, of rain or wind: ὥσπερ ὑετὸς λάβρος καὶ ἀνωφελής (Proverbs 28:3). \"Raging\" because βίαιος has \"violent\" and θυμός \"fury\".")))
+
 (lemma "Λαβώ" (sense name (gloss "Lebo") (why "(LXX, supplied.) The northern limit ἕως Λαβὼ Ἑμάθ (Judges 3:3), the Hebrew Lebo-hamath, \"the entrance of Hamath\". The Greek writes Λαβώ as a name, not a word for \"entrance\", so the English gives the name, Lebo (with Ἑμάθ \"Hamath\"). Indeclinable; not λαμβάνω.")))
 
 (lemma "Λαβώς" (sense name (gloss "Lebaoth") (why "(LXX, supplied.) A town of Judah's south (Joshua 15:32), the Hebrew Lebaoth. Greek Λαβώς, indeclinable, the spelling differs a little; traditional English Lebaoth.")))
@@ -44,7 +46,11 @@
 
 (lemma "λαθραίως" (sense stealthily (gloss "stealthily") (why "(LXX, supplied.) In secret, unnoticed, the adverb of λαθραῖος (from λανθάνω \"escape notice\"): David cut off the wing of Saul's doublet λαθραίως (1 Kingdoms 24:4). \"Stealthily\" keeps it apart from λάθρᾳ \"covertly\" and κρυφῇ \"secretly\".")))
 
+(lemma "λάθριος" (sense covert (gloss "covert") (why "(LXX, supplied.) Secret, done unseen: δόσις λάθριος ἀνατρέπει ὀργάς (Proverbs 21:14). Two endings. \"Covert\" keeps it apart from κρυφαῖος and κρύφιος \"secret\" and κρυπτός \"hidden\".")))
+
 (lemma "Λαιβαζάθ" (sense name (person) (gloss "Laibazath") (why "(LXX, supplied.) Son of Benaiah, over his division (1 Chronicles 27:6 Λαιβαζὰθ υἱὸς αὐτοῦ), where the Hebrew has Ammizabad. The Greek gives a different name, so it is transliterated: Laibazath. Indeclinable. For the owner.")))
+
+(lemma "λαῖλαψ" (sense whirlwind (gloss "whirlwind" "whirlwinds") (why "A violent storm of wind: ὥσπερ κονιορτὸς ὃν ὑφείλατο λαῖλαψ (Job 21:18); the Lord answering διὰ λαίλαπος καὶ νεφῶν (38:1); Mark 4:37 λαῖλαψ μεγάλη ἀνέμου; Luke 8:23; 2 Peter 2:17. \"Whirlwind\" because καταιγίς has \"squall\" and θύελλα \"tempest\".")))
 
 (lemma "Λακεείμ"(sense name (person) (gloss "Lakeim") (why "(LXX, supplied.) A son of Shemida, of Manasseh (1 Chronicles 7:19), where the Hebrew has Likhi. Greek Λακεείμ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Lakeim. For the owner.")))
 
@@ -53,6 +59,10 @@
 (lemma "λαλέω" (sense speak (actor person) (gloss "speak" "spoke" "spoken" "speaks" "speaking") (why "To speak; kept apart from λέγω \"say\".")))
 
 (lemma "λάλημα" (sense byword (gloss "byword" "bywords") (why "(LXX, supplied.) A thing talked of, a byword (λαλέω \"speak\"): ἔσται Ἰσραὴλ εἰς ἀφανισμὸν καὶ εἰς λάλημα εἰς πάντας τοὺς λαούς (3 Kingdoms 9:7).")))
+
+(lemma "λαλητός" (sense vocal (gloss "vocal") (why "(LXX, supplied.) Able to speak: καὶ λαλητὸν αὐτὸν ἔθου ἐπὶ γῆς; (Job 38:14). An adjective of λαλέω \"speak\"; \"vocal\" so it is not read as that verb's \"speaking\".")))
+
+(lemma "λαλιά" (sense talk (gloss "talk" "talks") (why "Speech, talk, the noun of λαλέω \"speak\": περὶ λαλιᾶς υἱῶν τοῦ ἀνθρώπου (Ecclesiastes 3:18); Matthew 26:73; John 4:42. \"Talk\" because λόγος has \"word\" and λαλέω \"speak\".")))
 
 (lemma "λαμβάνω"
   (sense take (actor person)
@@ -73,6 +83,10 @@
 
 (lemma "λαμπηνικός" (sense covered (gloss "covered") (why "(LXX, supplied.) Of a λαμπήνη, a covered carriage: ἁμάξας λαμπηνικάς \"covered wagons\" (Numbers 7:3). \"Covered\" names what the word adds to ἅμαξα \"wagon\"; it is no form of a verb of covering.")))
 
+(lemma "λαμπτήρ" (sense lantern (gloss "lantern" "lanterns") (why "(LXX, supplied.) A lantern, light, beacon (λάμπω \"shine\"): λαμπτῆρα δόλου πυρσεύσει κακοῖς (Proverbs 16:28), λαμπτὴρ δὲ ἀσεβῶν (21:4). \"Lantern\" because λαμπάς has \"torch\" and λύχνος \"lamp\".")))
+
+(lemma "λάμπω" (sense shine (intransitive) (gloss "shine" "shone" "shines" "shining") (why "(LXX form supplied.) To give light, shine: αἱ δὲ ὁδοὶ τῶν δικαίων ὁμοίως φωτὶ λάμπουσιν (Proverbs 4:18; Matthew 5:15-16; 2 Corinthians 4:6). The simple verb of ἐκλάμπω \"shine out\" and διαφωτίζω \"shine through\".")))
+
 (lemma "λανθάνω" (sense escape-notice (intransitive) (verb "escape notice" "escaped notice" "escaped notice") (gloss "escape notice" "escaped notice" "escapes notice" "escaping notice") (why "To escape notice, be unseen: καὶ λάθῃ ῥῆμα ἐξ ὀφθαλμῶν τῆς συναγωγῆς \"and a matter escape notice from eyes of the congregation\" (Leviticus 4:13); Mark 7:24; Luke 8:47; Hebrews 13:2. \"Escape notice\" keeps it apart from κρύπτω \"hide\".")))
 
 (lemma "λαξευτός" (sense chisel-cut (gloss "chisel-cut") (why "(LXX, supplied.) Cut in stone, hewn (λαξεύω \"chisel\"): ἀπὸ Ἀσηδὼθ τὴν λαξευτήν (Deuteronomy 4:49), the Greek rendering the name Pisgah as \"the hewn [one]\"; Luke 23:53 ἐν μνήματι λαξευτῷ. \"Chisel-cut\" keeps the link with λαξεύω and stays apart from τμητός \"hewn\".")))
@@ -86,6 +100,8 @@
 (lemma "λάρος" (sense gull (gloss "gull" "gulls") (why "(LXX, supplied.) The gull, a sea bird, among the birds not to be eaten (Leviticus 11:15; Deuteronomy 14:14).")))
 
 (lemma "Λάισα" (sense name (gloss "Laish") (why "(LXX, supplied.) The quiet city the Danites took and renamed Dan (Judges 18:7, 14, 27), indeclinable. The Greek -α transliterates the Hebrew form with the ending of direction (Laishah); the name is the same, so traditional English Laish.")))
+
+(lemma "λάρυγξ" (sense gullet (gloss "gullet" "gullets") (why "The throat, gullet: ἐν λάρυγγί μου (Song 2:3); λάρυγξ σου ὡς οἶνος ὁ ἀγαθός (7:9); Job 6:30; 12:11 λάρυγξ δὲ σῖτα γεύεται; Romans 3:13 τάφος ἀνεῳγμένος ὁ λάρυγξ αὐτῶν. \"Gullet\" because \"throat\" is φάρυγξ's.")))
 
 (lemma "Λασεννδάκ" (sense name (gloss "Lasenndak") (why "(LXX, supplied.) The name the sons of Judah gave Lachish (Joshua 19:47), where the Hebrew has the Danites naming Leshem \"Dan\". The Greek gives another name, so it is transliterated, Lasenndak. Indeclinable. For the owner: perhaps Leshem-dan run together.")))
 
@@ -103,6 +119,8 @@
 
 (lemma "λατρεύω" (sense serve (gloss "serve" "served" "serves" "serving") (dative "") (why "To serve (in worship), Exodus 20:5; Matthew 4:10.")))
 
+(lemma "λάτρις" (sense menial (person) (gloss "menial" "menials") (why "(LXX, supplied.) A hired servant, a drudge: κἀγὼ πλανωμένη καὶ λάτρις (Job 2:9a), Job's wife. Menial, kept apart from δούλη \"bondwoman\", ἅβρα \"maid\", οἰκέτης and παῖς \"servant\".")))
+
 (lemma "Λαφειδώθ" (sense name (person) (gloss "Lappidoth") (why "(LXX, supplied.) Deborah is γυνὴ Λαφειδώθ (Judges 4:4), \"woman of Lappidoth\". Greek Λαφειδώθ, indeclinable, Swete's ει for ι; the same name, traditional English Lappidoth.")))
 
 (lemma "λάφυρον" (sense plunder (gloss "plunder" "plunders") (why "(LXX, supplied.) What is taken in war, plunder: ἐκ τῶν λαφύρων (1 Chronicles 26:27), from which David dedicated gifts for the house. The noun \"plunder\" is also the English of the verb διαρπάζω; σκῦλον has \"spoil\" and προνομή \"booty\", so no other plain noun is left.")))
@@ -114,6 +132,8 @@
 (lemma "Λαχεά" (sense name (person) (gloss "Lachea") (why "(LXX, supplied.) A family without a record (2 Esdras 2:60), where the Hebrew has Delaiah (Δαλεά at 17:62). The Greek gives a different name, so it is transliterated, Lachea. Indeclinable. For the owner.")))
 
 (lemma "Λαχείς" (sense name (gloss "Lachish") (why "(LXX, supplied.) A Canaanite city of the lowland, whose king joined Adonizedek and which Joshua took on the second day (Joshua 10:3, 5, 23, 31-35). Indeclinable; the Greek gives the Hebrew Lachish, so the traditional English Lachish.")))
+
+(lemma "λέαινα" (sense lioness (gloss "lioness" "lionesses") (why "(LXX, supplied.) A she-lion: φωνὴ δὲ λεαίνης (Job 4:10).")))
 
 (lemma "Λέβ" (sense name (gloss "Leb") (why "(LXX, supplied.) ἀπὸ Λὲβ καὶ Ἐχοζόβ (Joshua 19:29), where the Hebrew has \"from Hebel to Achzib\": the Greek gives a short name, so it is transliterated, Leb. Indeclinable. For the owner.")))
 
@@ -141,6 +161,8 @@
 (lemma "λεῖμμα" (sense remnant (gloss "remnant" "remnants") (why "What is left over, a remnant (λείπω \"leave\"): περὶ τοῦ λήμματος τοῦ εὑρισκομένου (4 Kingdoms 19:4, Swete's η for ει, the remnant being found; Romans 11:5 λεῖμμα κατ’ ἐκλογὴν χάριτος). Shares \"remnant\" with κατάλειμμα: English has one plain word for both, and κατάλειμμα stands in the same chapter (19:31). (LXX form supplied.)")))
 
 (lemma "λεῖος" (sense smooth (gloss "smooth") (why "Smooth (Genesis 27:11, Jacob ἀνὴρ λεῖος against Esau ἀνὴρ δασύς; Luke 3:5 quoting Isaiah 40:4). (LXX form supplied.)")))
+
+(lemma "λείπω" (sense leave (gloss "leave" "left" "leaves" "leaving") (why "To leave, leave behind: ἀποθανὼν δίκαιος ἔλιπεν μετάμελον (Proverbs 11:3). The simple verb of καταλείπω (also \"leave\", and καταλιμπάνω): one English for the one verb. In the New Testament mostly middle/passive, to lack (James 1:4-5, Luke 18:22), which will be its own sense. (LXX form supplied.)")))
 
 (lemma "λειτουργέω" (sense minister (intransitive) (gloss "minister" "ministered" "ministers" "ministering") (why "To perform a public or sacred service, minister (Hebrews 10:11, every priest stands λειτουργῶν; Acts 13:2; Romans 15:27): Aaron ἐν τῷ λειτουργεῖν \"in ministering\" (Exodus 28:35, 43; 29:30; 30:20). \"Minister\" keeps it apart from λατρεύω \"serve\" and διακονέω. Use this English in every tabernacle chapter.")))
 
@@ -182,6 +204,10 @@
 
 (lemma "λεπτύνω" (sense make-fine (verb "make fine" "made fine" "made fine") (gloss "make fine" "made fine" "makes fine" "making fine") (why "(LXX, supplied.) To make thin, crush fine, from λεπτός \"thin\": ὡς πηλὸν ἐξόδων ἐλέπτυνα αὐτούς (2 Kingdoms 22:43).")))
 
+(lemma "λέπυρον" (sense rind (gloss "rind" "rinds") (why "(LXX, supplied.) The rind, husk of a fruit: ὡς λέπυρον τῆς ῥόας (Song 4:3; 6:7). \"Rind\" because \"husk\" is in στέμφυλον's \"grape husk\".")))
+
+(lemma "λέσχη" (sense chatter (gloss "chatter" "chatters") (why "(LXX, supplied.) Idle talk, gossip: τίνι λέσχαι; (Proverbs 23:29). Kept apart from λαλιά and λόγος.")))
+
 (lemma "Λεύει" (sense name (gloss "Lehi") (why "(LXX, supplied.) The place in Judah where the Philistines spread out against Samson, ἐν Λεύει (Judges 15:9), the Hebrew Lehi (\"jaw\"), which the Greek elsewhere in the chapter translates, Σιαγών \"Jawbone\" (15:14, 19). Indeclinable; traditional English Lehi. Not Λευί, Levi.")))
 
 (lemma "Λευί"(sense name (gloss "Levi") (why "Jacob's third son by Leah (Genesis 29:34; 34:25; 49:5); Hebrews 7:5, 9 and Revelation 7:7 Λευί (Nestle spells Λευεί), the same name as the tax collector Levi (Mark 2:14). Traditional English Levi.")))
@@ -201,6 +227,8 @@
 (lemma "λῆμμα" (sense burden (gloss "burden" "burdens") (why "(LXX, supplied.) A thing taken up (λαμβάνω), a burden laid on someone, and in the prophets a burden-oracle: καὶ Κύριος ἔλαβεν ἐπ’ αὐτὸν τὸ λῆμμα τοῦτο (4 Kingdoms 9:25), the word against Ahab's house. \"Burden\" is shared with γόμος (a beast's load) because the other words are taken: φορτίον \"load\", λόγιον \"oracle\", αἰτία \"charge\". For the owner: the prophets' λῆμμα will use this gloss.")))
 
 (lemma "Λημνά" (sense name (gloss "Libnah") (why "(LXX, supplied.) Home of Jehoahaz's mother, ἐκ Λημνά (4 Kingdoms 23:31), the Hebrew Libnah (Joshua 21:13 Λεμνά); traditional English Libnah. Indeclinable.")))
+
+(lemma "λῆμψις" (sense receipt (gloss "receipt" "receipts") (why "(LXX, supplied.) A taking, receiving, and what is received, income: δώρων λήμψεις (Proverbs 15:27), κρείσσων ὀλίγη λῆμψις (16:8); Philippians 4:15 has it in δόσεως καὶ λήμψεως. \"Receipt\" because λαμβάνω's own forms include \"taking\".")))
 
 (lemma "ληνός"(sense vat (gloss "vat" "vats") (why "A trough or tub; the winepress vat (Revelation 14:19-20; Matthew 21:33). Genesis 30:38, 41 ἐν ταῖς ληνοῖς τῶν ποτιστηρίων, the vats of the watering troughs. \"Vat\" keeps it apart from ποτιστήριον \"trough\".")))
 
@@ -242,7 +270,13 @@
 
 (lemma "λικμάω" (sense winnow (gloss "winnow" "winnowed" "winnows" "winnowing") (why "(LXX form supplied.) To winnow, toss threshed grain so the wind takes the chaff: αὐτὸς λικμᾷ τὸν ἅλωνα τῶν κριθῶν (Ruth 3:2); Matthew 21:44 and Luke 20:18, the stone that will winnow (scatter) the one it falls on.")))
 
+(lemma "λικμήτωρ" (sense winnower (person) (gloss "winnower" "winnowers") (why "(LXX, supplied.) One who winnows: λικμήτωρ ἀσεβῶν βασιλεὺς σοφός (Proverbs 20:26). The agent noun of λικμάω \"winnow\".")))
+
 (lemma "λιμαγχονέω" (sense starve (gloss "starve" "starved" "starves" "starving") (why "(LXX, supplied.) To starve, afflict with hunger (Deuteronomy 8:3, καὶ ἐκάκωσέν σε καὶ ἐλιμαγχόνησέν σε, before the manna). Beside λιμός \"famine\".")))
+
+(lemma "λίμνη" (sense lake (gloss "lake" "lakes") (why "A pool, lake: ὀφθαλμοί σου ὡς λίμναι ἐν Ἐσεβών (Song 7:4); Luke 5:1 τὴν λίμνην Γεννησαρέτ; Revelation 19:20. \"Lake\" because \"pool\" is κολυμβήθρα's. (LXX form supplied.)")))
+
+(lemma "λιμοκτονέω" (sense famish (gloss "famish" "famished" "famishes" "famishing") (why "(LXX, supplied.) To kill with hunger (λιμός + κτείνω): οὐ λιμοκτονήσει Κύριος ψυχὴν δικαίαν (Proverbs 10:3). \"Famish\" because \"starve\" is λιμαγχονέω's.")))
 
 (lemma "λιμός" (sense famine (gloss "famine" "famines") (why "Hunger, famine (Genesis 12:10; Luke 4:25; 15:14).")))
 
@@ -257,6 +291,8 @@
 (lemma "λιπαρός" (sense sleek (gloss "sleek") (why "(LXX form supplied.) Oily, fat, sleek, and so well-fed and stout: of the Moabites struck down, πᾶν λιπαρὸν καὶ πάντα ἄνδρα δυνάμεως (Judges 3:29). \"Sleek\" keeps it with its verb λιπαίνω \"make sleek\" and apart from πίων and στέαρ \"fat\"; Revelation 18:14 τὰ λιπαρά.")))
 
 (lemma "λίπασμα" (sense fat-thing (gloss "fat thing" "fat things") (why "(LXX, supplied.) Something fat or rich, rich food (λίπος \"fat\", λιπαίνω \"make sleek\"): φάγετε λιπάσματα καὶ πίετε γλυκάσματα (2 Esdras 18:10). \"Fat thing\" keeps it apart from στέαρ and πιότης \"fatness\"; paired with γλύκασμα \"sweet thing\".")))
+
+(lemma "λίσσομαι" (sense supplicate (gloss "supplicate" "supplicated" "supplicates" "supplicating") (why "(LXX, supplied.) To beg, pray: λίσσομαι κάμνων (Job 17:2). \"Supplicate\" because παραιτέομαι has \"implore\", καταδέομαι \"entreat\", ἀξιόω \"beseech\" and δικάζω \"plead\".")))
 
 (lemma "λιχήν" (sense lichen (gloss "lichen" "lichens") (why "(LXX, supplied.) A scaly eruption on the skin, tetter (Leviticus 21:20 of a man, 22:22 of a beast; Swete spells λιχ-). The English medical word \"lichen\" comes from this Greek word; the readable layer may want a plainer one.")))
 
@@ -295,6 +331,10 @@
 
 (lemma "λοιδορία" (sense abuse (gloss "abuse" "abuses") (why "(LXX form supplied.) Abusive speech, railing (Exodus 17:7, διὰ τὴν λοιδορίαν τῶν υἱῶν Ἰσραήλ; 1 Timothy 5:14; 1 Peter 3:9). \"Abuse\" keeps it apart from λοιδόρησις \"revilement\" in the same verse.")))
 
+(lemma "λοίδορος" (sense reviling (person) (gloss "reviling") (why "Abusive, railing (λοιδορέω \"revile\"): μετὰ γυναικὸς λοιδόρου (Proverbs 25:24), ἀνὴρ δὲ λοίδορος (26:21); as a noun, 1 Corinthians 5:11; 6:10 \"reviler\". \"Reviling\" keeps it with λοιδορέω and serves as adjective; as a noun the generator gives \"[the] reviling [one]\". (LXX form supplied.)")))
+
+(lemma "λοιμεύομαι" (sense be-pestilent (verb "be pestilent" "was pestilent" "been pestilent") (gloss "be pestilent" "is pestilent" "was pestilent" "were pestilent" "been pestilent" "being pestilent" "are pestilent") (why "(LXX, supplied.) To act as a pest, behave pestilently: ἐὰν δὲ λοιμεύηται, καὶ τὴν ψυχὴν αὐτοῦ προσθήσει (Proverbs 19:19). The verb of λοιμός \"pestilent\", so the same English. Deponent. Unsure: a rare verb.")))
+
 (lemma "λοιμός" (sense pestilent (gloss "pestilent") (why "As an adjective, pestilent, a plague of a man: υἱοὶ λοιμοί, the worthless men who despised Saul (1 Kingdoms 10:27); the noun \"plague\" (Luke 21:11) and Acts 24:5 εὑρόντες τὸν ἄνδρα τοῦτον λοιμόν will be their own senses. Lemma λοιμός, the table's λοιμός (II).")))
 
 (lemma "λοιμότης" (sense pestilence (gloss "pestilence") (why "(LXX, supplied.) Pestilent character, villainy (λοιμός \"plague, pest\"): τῇ τῶν ἀνάξια δυναστευόντων λοιμότητι (Esther E:7).")))
@@ -312,6 +352,8 @@
 (lemma "Λουκάμ" (sense name (gloss "Lukam") (why "(LXX, supplied.) ἕως Μαέβερ Λουκάμ (3 Kingdoms 4:12), where the Hebrew has Jokmeam. The Greek gives a different name, so it is transliterated, Lukam. Indeclinable. For the owner.")))
 
 (lemma "λουτήρ" (sense laver (gloss "laver" "lavers") (why "(LXX, supplied.) A washing basin (from λούω \"bathe\"): the bronze laver between the tent and the altar where the priests wash hands and feet (Exodus 30:18, 28; 31:9; 35:16; 38:8; 40). Tabernacle term: always \"laver\", the traditional English word for this basin, which keeps the washing root (Latin lavare) as the Greek keeps λούω.")))
+
+(lemma "λουτρόν" (sense bath (gloss "bath" "baths") (why "A bath, washing, place for washing: αἳ ἀνέβησαν ἀπὸ τοῦ λουτροῦ (Song 4:2; 6:6), the shorn ewes; Ephesians 5:26 τῷ λουτρῷ τοῦ ὕδατος; Titus 3:5. \"Bath\" because \"washing\" is νίπτω's participle; it is the noun of λούω \"bathe\", whose English it shares. (LXX form supplied.)")))
 
 (lemma "λούω" (sense bathe (voice middle) (gloss "bathe" "bathed" "bathes" "bathing") (why "To wash the whole body, bathe; middle, to bathe oneself (Exodus 2:5 κατέβη δὲ ἡ θυγάτηρ Φαραὼ λούσασθαι ἐπὶ τὸν ποταμόν; John 13:10 ὁ λελουμένος; Acts 9:37). \"Bathe\" keeps it apart from νίπτω \"wash\", washing a part of the body.")))
 
@@ -335,6 +377,8 @@
 (lemma "λυπηρός" (sense grievous (gloss "grievous") (why "(LXX, supplied.) Painful, grievous (Genesis 34:7, λυπηρὸν ἦν αὐτοῖς σφόδρα, it was grievous to them exceedingly). The adjective of λύπη \"grief\".")))
 
 (lemma "Λυσίμαχος" (sense name (person) (gloss "Lysimachus") (why "(LXX, supplied.) Lysimachus son of Ptolemy, of those in Jerusalem, said to have translated the letter of Purim (Esther F:11 ἑρμηνευκέναι Λυσίμαχον Πτολεμαίου). Usual English form of the Greek name. Declined.")))
+
+(lemma "λύσις" (sense untying (gloss "untying" "untyings") (why "A loosing, release, and so the solving of a riddle: τίς οἶδεν λύσιν ῥήματος (Ecclesiastes 8:1); 1 Corinthians 7:27 μὴ ζήτει λύσιν. The noun of λύω \"untie\", whose -ing form it shares, as ἐπιτίμησις \"rebuking\" shares its verb's.")))
 
 (lemma "λύτρον" (sense ransom (owner person) (gloss "ransom" "ransoms") (why "The price of release, ransom, usually plural λύτρα (Exodus 21:30, λύτρα τῆς ψυχῆς αὐτοῦ, for the owner of the goring bull; Matthew 20:28; Mark 10:45). (LXX form supplied.)")))
 

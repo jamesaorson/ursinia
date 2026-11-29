@@ -88,7 +88,11 @@
 
 (lemma "Ναιμάν" (sense name (person) (gloss "Naaman") (why "(LXX, supplied.) The commander of the army of Syria healed of leprosy (4 Kingdoms 5); Luke 4:27 Ναιμὰν ὁ Σύρος. Indeclinable; traditional English Naaman, shared with Νοεμάν, a son of Benjamin's line (Genesis 46:21).")))
 
+(lemma "ναίω" (sense occupy (gloss "occupy" "occupied" "occupies" "occupying") (why "(LXX, supplied.) To dwell in, inhabit (poetic): ὁ τὰ ὑψηλὰ ναίων (Job 22:12). \"Occupy\" because οἰκέω has \"dwell\", κατοικέω \"inhabit\" and \"reside\", and παραμένω \"abide\".")))
+
 (lemma "Νακάν"(sense name (gloss "Nakan") (why "(LXX, supplied.) A town of Benjamin (Joshua 18:27), in a list where the Hebrew has Rekem, Irpeel and Taralah; indeclinable, so the Greek is transliterated, Nakan. For the owner.")))
+
+(lemma "νᾶμα" (sense stream (gloss "stream" "streams") (why "(LXX, supplied.) Anything flowing, spring water, a stream (νάω \"flow\"): ἀπὸ νάματος ῥοῶν μου (Song 8:2), the juice of pomegranates. \"Stream\" keeps the flowing of the Greek; it is free of ποταμός \"river\" and πηγή \"spring\".")))
 
 (lemma "Ναμβρά" (sense name (gloss "Nimrah") (why "(LXX, supplied.) A town east of the Jordan asked for by Reuben and Gad (Numbers 32:3), Greek Ναμβρά; traditional English Nimrah. Indeclinable.")))
 
@@ -106,6 +110,8 @@
 (lemma "Ναούμ" (sense name (person) (gloss "Nehum") (why "Nehum, a leader of the return (2 Esdras 17:7; Ezra 2:2 has Rehum). Greek Ναούμ, indeclinable, as Luke 3:25 Ναούμ; traditional English of this man Nehum. For the owner: the prophet Nahum and Luke's Naum will need a sense of their own.")))
 
 (lemma "νάπη" (sense glen (gloss "glen" "glens") (why "(LXX, supplied.) A wooded valley, glen: καὶ ἐνεκαθήμεθα ἐν νάπῃ σύνεγγυς οἴκου Φογώρ (Deuteronomy 3:29). \"Glen\" keeps it apart from φάραγξ \"ravine\" and κοιλάς \"valley\".")))
+
+(lemma "νάρδος" (sense nard (gloss "nard" "nards") (why "Nard, spikenard, the fragrant oil: νάρδος μου ἔδωκεν ὀσμὴν αὐτοῦ (Song 1:12; 4:13-14); Mark 14:3; John 12:3 μύρου νάρδου πιστικῆς. Feminine. (LXX form supplied.)")))
 
 (lemma "ναρκάω" (sense grow-numb (verb "grow numb" "grew numb" "grown numb") (gloss "grow numb" "grew numb" "grows numb" "growing numb" "grown numb") (why "(LXX, supplied.) To grow numb, stiff (Genesis 32:25, 32 ἐνάρκησεν τὸ πλάτος τοῦ μηροῦ Ἰακώβ, after the wrestling).")))
 
@@ -148,6 +154,8 @@
 
 (lemma "νέβελ" (sense nebel (gloss "nebel") (why "(LXX, supplied.) A Hebrew word for a skin or jar of wine, transliterated, indeclinable: νέβελ οἴνου, brought by Hannah with the calf and the flour (1 Kingdoms 1:24). Kept as the Greek gives it, \"nebel\", as οἰφί is \"ephah\".")))
 
+(lemma "νεβρός" (sense fawn (gloss "fawn" "fawns") (why "(LXX, supplied.) A fawn, a young deer: ὅμοιός ἐστιν ἀδελφιδός μου τῇ δορκάδι ἢ νεβρῷ ἐλάφων (Song 2:9, 17; 8:14); οἱ δύο μαστοί σου ὡς δύο νεβροὶ δίδυμοι (4:5; 7:3). Kept apart from ἔλαφος, the grown deer.")))
+
 (lemma "Νεβρώδ" (sense name (gloss "Nimrod") (why "(LXX, supplied.) Cush's son, the giant hunter (Genesis 10:8-9), Greek Νεβρώδ; traditional English Nimrod.")))
 
 (lemma "Νεεμίας" (sense name (person) (gloss "Nehemiah") (why "(LXX, supplied.) Nehemiah son of Hachaliah, the governor: Λόγοι Νεεμία υἱοῦ Χελκειά (2 Esdras 11:1, Nehemiah 1:1), and in the lists (17:7, 70; 18:9; 22:26); also Nehemiah son of Azbuk (13:16, Nehemiah 3:16). Greek Νεεμίας, declined, genitive Νεεμία; traditional English Nehemiah. Not the leader who came with Zerubbabel, whom the Greek calls Νεέμιος (2:2).")))
@@ -155,6 +163,8 @@
 (lemma "Νεέμιος" (sense name (person) (gloss "Nehemiah") (why "(LXX, supplied.) One of the leaders who came with Zerubbabel (2 Esdras 2:2), the Hebrew Nehemiah. Greek Νεέμιος, declined; the same name, traditional English Nehemiah. Not the governor, whom the Greek calls Νεεμίας.")))
 
 (lemma "Νεεσσαράν" (sense name (gloss "Neessaran") (why "(LXX, supplied.) συνεχόμενος Νεεσσαρὰν ἐνώπιον Κυρίου, of Doeg at Nob (1 Kingdoms 21:7). The Hebrew has a verb here (detained); the Greek transliterates it, and a Greek reader meets it as a name, so the English transliterates: Neessaran. For the owner, with Νεσσαρά (23:19), from the same Hebrew root. Indeclinable.")))
+
+(lemma "νεῖκος" (sense strife (gloss "strife" "strifes") (why "(LXX, supplied.) Strife, a quarrel: μῖσος ἐγείρει νεῖκος (Proverbs 10:12). \"Strife\" because \"quarrel\" is μάχη's; ἔρις has its own word. Its compound φιλονεικέω is \"love strife\".")))
 
 (lemma "Νεισά" (sense name (gloss "Nisan") (why "(LXX, supplied.) The first month: τῇ μιᾷ τοῦ Νεισά (Esther A:1). Indeclinable; Swete prints it without the final ν (ει for ι). Recognizably the Hebrew Nisan; traditional English Nisan.")))
 
@@ -175,9 +185,13 @@
 
 (lemma "νεότης" (sense youth (gloss "youth") (why "Youth, the time of being young (Genesis 8:21, ἐκ νεότητος, from youth; Mark 10:20, from my youth). It shares \"youth\" with νεανίσκος (a young man, a person, plural \"youths\"); English has no other plain noun for the age, and the article and context keep them apart.")))
 
+(lemma "νεόφυτος" (sense newly-planted (gloss "newly planted") (why "(LXX form supplied.) Newly planted: ποιήσει θερισμὸν ὥσπερ νεόφυτον (Job 14:9); 1 Timothy 3:6 μὴ νεόφυτον, of a new convert, a newly planted [one].")))
+
 (lemma "Νεσθά" (sense name (person) (gloss "Nehushta") (why "(LXX, supplied.) Jehoiachin's mother (4 Kingdoms 24:8), the Hebrew Nehushta; recognizably the same name, traditional English. Indeclinable.")))
 
 (lemma "Νεσθαλεί" (sense name (gloss "Nehushtan") (why "(LXX, supplied.) The name Hezekiah gave Moses' bronze serpent, ἐκάλεσεν αὐτὸν Νεσθαλεί (4 Kingdoms 18:4). Greek Νεσθαλεί, indeclinable, recognizably the Hebrew Nehushtan with another ending; traditional English Nehushtan. For the owner: perhaps transliterate, Nesthali.")))
+
+(lemma "νεσσά" (sense nessa (gloss "nessa") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: ἐὰν συλλάβῃ ἁσιδὰ καὶ νεσσά (Job 39:13), the Hebrew notsah \"plumage\" (or netz \"hawk\"). The Greek does not translate it, so the English transliterates it. Kept apart from the name Νεσσαρά.")))
 
 (lemma "Νεσσαρά" (sense name (gloss "Nessara") (why "(LXX, supplied.) Where the Ziphites said David was hiding, ἐν Νεσσαρὰ ἐν τοῖς στενοῖς (1 Kingdoms 23:19). The Hebrew has a common noun here (in the strongholds); the Greek gives a name, so the English follows the Greek: Nessara. For the owner, with Μασερέμ (23:14) and Μεσσαρά (24:22), the same Hebrew word read three ways. Indeclinable.")))
 
@@ -192,11 +206,15 @@
 
 (lemma "νεῦρον" (sense sinew (gloss "sinew" "sinews") (why "(LXX, supplied.) A sinew, tendon; of a bow, its string (Genesis 49:24 τὰ νεῦρα βραχιόνων χειρὸς αὐτῶν, \"the sinews of arms of their hand\").")))
 
+(lemma "νεύω" (sense nod (gloss "nod" "nodded" "nods" "nodding") (why "(LXX form supplied.) To nod, incline: τὰ δὲ βλέφαρά σου νευέτω δίκαια (Proverbs 4:25); John 13:24, Acts 24:10, of signing with a nod. \"Nod\" because νυστάζω has \"doze\" and ἐννεύω \"wink\".")))
+
 (lemma "νεφέλη" (sense cloud (gloss "cloud" "clouds") (why "A cloud (Genesis 9:13-16, the bow in the cloud; Matthew 17:5; Acts 1:9).")))
 
 (lemma "Νεφθαλεί" (sense name (gloss "Naphtali") (why "(LXX, supplied form.) Jacob's son by Bilhah (Genesis 30:8), Swete's Νεφθαλεί; Matthew 4:13, 15 and Revelation 7:6 spell it Νεφθαλίμ. Traditional English Naphtali. Not the people Νεφθαλιείμ (Genesis 10:13, Naphtuhim).")))
 
 (lemma "Νεφθαλιείμ" (sense name (person) (plural "Naphtuhim") (gloss "Naphtuhim") (why "(LXX, supplied.) A people descended from Mizraim (Genesis 10:13), Greek Νεφθαλιείμ; traditional English Naphtuhim. The Greek spelling recalls Naphtali, but it is not that name.")))
+
+(lemma "νέφος" (sense cloudbank (gloss "cloudbank" "cloudbanks") (why "(LXX form supplied.) A mass of cloud (Proverbs 3:20 νέφη δὲ ἐρρύησαν δρόσους; 8:28; Ecclesiastes 11:3; Job 35:5; Hebrews 12:1 τοσοῦτον ... νέφος μαρτύρων). \"Cloudbank\" because νεφέλη has \"cloud\". For the owner: plain \"cloud\" would need νεφέλη to give it up.")))
 
 (lemma "νεφρός" (sense kidney (gloss "kidney" "kidneys") (why "A kidney (Revelation 2:23, where the kidneys stand for the inner self): τοὺς δύο νεφροὺς καὶ τὸ στέαρ τὸ ἐπ’ αὐτῶν \"the two kidneys and the fat upon them\" (Exodus 29:13, 22; Leviticus passim). The literal layer keeps \"kidneys\" in both testaments.")))
 
@@ -226,7 +244,11 @@
 
 (lemma "νηστός" (sense spun (gloss "spun") (why "(LXX, supplied.) Spun, of thread (Exodus 31:4 τὸ κόκκινον τὸ νηστόν, \"the spun scarlet\"; 35:6 κόκκινον διπλοῦν νηστόν, from νέω \"spin\"). Shares the English participle \"spun\" with διανήθω \"spin through\" only inside that verb's phrase.")))
 
+(lemma "νήχομαι" (sense swim (gloss "swim" "swam" "swum" "swims" "swimming") (verb "swim" "swam" "swum") (why "(LXX, supplied.) To swim, float: ἄνθρωπος δὲ ἄλλως νήχεται λόγοις (Job 11:12), a man swims otherwise in words.")))
+
 (lemma "Νιανά" (sense name (person) (gloss "Niana") (why "(LXX, supplied.) Of the sons of Bebai (2 Esdras 10:28, Ezra 10:28), where the Hebrew has Hananiah. The Greek gives a different name, so the English follows the Greek: Niana. Indeclinable. For the owner.")))
+
+(lemma "νικάω" (sense conquer (gloss "conquer" "conquered" "conquers" "conquering") (why "(LXX form supplied.) To prevail, conquer: μή σε νικήσῃ κάλλους ἐπιθυμία (Proverbs 6:25; John 16:33; Romans 12:21). \"Conquer\" because κατακρατέω has \"overcome\"; it keeps the tie to νίκη \"victory\" in sense.")))
 
 (lemma "νίκη" (sense victory (gloss "victory" "victories") (why "Victory (1 John 5:4): σύ, Κύριε, ... ἡ νίκη καὶ ἡ ἰσχύς (1 Chronicles 29:11). Shares \"victory\" with νῖκος (1 Corinthians 15:54-57), the same word in another form; English has no second plain word.")))
 
@@ -253,6 +275,10 @@
 (lemma "νοέω" (sense perceive (gloss "perceive" "perceived" "perceives" "perceiving") (why "To take in with the mind (νοῦς), perceive, understand: καὶ οὐκ ἐνόησεν ἡ καρδία αὐτῆς, of the dying mother who did not take in the news (1 Kingdoms 4:20); Matthew 15:17; Romans 1:20; Hebrews 11:3. \"Perceive\" keeps it apart from κατανοέω, προσνοέω \"notice\" and συνίημι."))
   (sense intend (gloss "intend" "intended" "intends" "intending") (why "With an infinitive: to have in mind to do, intend: πᾶς ὁ λαὸς ὁ μετὰ Ἰωὰβ ἐνοοῦσαν καταβαλεῖν τὸ τεῖχος (2 Kingdoms 20:15). \"Perceive to cast down\" does not read; the mind's purpose is the same verb's other use. Chosen by word override.")))
 
+(lemma "νοήμων" (sense thoughtful (gloss "thoughtful") (why "(LXX, supplied.) Thoughtful, understanding, the adjective of νοέω (Proverbs 1:5 ὁ δὲ νοήμων κυβέρνησιν κτήσεται; 10:5, 19; 14:35; 17:2; 28:11). \"Thoughtful\" because φρόνιμος, συνετός and σοφός (\"intelligent\", \"wise\") are taken, and ἔννοια has \"insight\".")))
+
+(lemma "νοητῶς" (sense intelligently (gloss "intelligently") (why "(LXX, supplied.) With understanding: νοητῶς νόει τὰ παρατιθέμενά σοι (Proverbs 23:1). The adverb of νοητός, from νοέω \"perceive\"; kept apart from ὁρατικός \"perceptive\".")))
+
 (lemma "Νόμβα" (sense name (gloss "Nob") (why "(LXX, supplied.) The city of the priests where Ahimelech gave David the holy bread (1 Kingdoms 21:1; 22:9, 19 τὴν Νόμβα τὴν πόλιν τῶν ἱερέων). Indeclinable; Swete prints Νόμμα once (22:11). The Greek Νόμβα differs a little from the Hebrew Nob; traditional English Nob.")))
 
 (lemma "νόμιμος" (sense lawful (gloss "lawful") (why "Lawful, according to law; the neuter plural τὰ νόμιμα, \"the lawful [things]\", statutes, customs (Genesis 26:5, Abraham kept God's νόμιμα; Leviticus passim). (LXX, supplied.) The adjective of νόμος \"law\"; kept apart from δικαίωμα \"statute\" and πρόσταγμα \"ordinance\".")))
@@ -262,6 +288,8 @@
 (lemma "νομάς" (sense grazing (gloss "grazing") (why "(LXX, supplied.) Roaming at pasture, grazing (νέμω \"graze\", νομή \"pasture\"): δάμαλις νομάς (1 Kingdoms 28:24), the woman's grazing heifer. Shares \"grazing\" with the participle of νέμω, the verb it is formed from; the alignment shows which Greek word stands behind it.")))
 
 (lemma "νομή" (sense pasture (gloss "pasture" "pastures") (why "Pasture, grazing ground (Genesis 47:4 οὐ γάρ ἐστιν νομὴ τοῖς κτήνεσιν, \"for there is not pasture for the livestock\"; John 10:9). The spreading of a sore (2 Timothy 2:17) will be its own sense. (LXX form supplied.)")))
+
+(lemma "νομοθέσμως" (sense by-statute (gloss "by statute") (why "(LXX, supplied.) According to ordinance (νόμος + θεσμός): τὸ στόμα δὲ ἀνοίγει σοφοῖς νομοθέσμως (Proverbs 31:27 as Swete prints it). \"By statute\" keeps it apart from ἐννόμως \"lawfully\".")))
 
 (lemma "νομοθετέω" (sense legislate (gloss "legislate" "legislated" "legislates" "legislating") (why "(LXX, supplied.) To lay down law (νόμος + τίθημι), legislate: the stone tablets, the law and the commandments ἃς ἔγραψα νομοθετῆσαι αὐτοῖς, \"which I wrote to legislate to them\" (Exodus 24:12); Hebrews 7:11; 8:6.")))
 
@@ -284,6 +312,10 @@
 
 (lemma "νουθετέω" (sense admonish (object person) (gloss "admonish" "admonished" "admonishes" "admonishing") (why "To put in mind (νοῦς, τίθημι), admonish, warn: καὶ οὐκ ἐνουθέτει αὐτούς, Eli not admonishing his sons (1 Kingdoms 3:13); Acts 20:31; Romans 15:14; Colossians 1:28.")))
 
+(lemma "νουθέτημα" (sense admonition (gloss "admonition" "admonitions") (why "(LXX, supplied.) A warning, the thing said in admonishing: νουθέτημα δὲ Παντοκράτορος μὴ ἀπαναίνου (Job 5:17), from νουθετέω \"admonish\". Admonition.")))
+
+(lemma "νουθέτησις" (sense admonition (gloss "admonition" "admonitions") (why "(LXX, supplied.) Admonition, the noun of νουθετέω \"admonish\": παραβαλεῖς δὲ αὐτὴν ἐπὶ νουθέτησιν τῷ υἱῷ σου (Proverbs 2:2). The New Testament has νουθεσία.")))
+
 (lemma "νοῦς" (sense intellect (gloss "intellect" "intellects") (why "The mind as the faculty of perceiving and judging, intellect (Exodus 7:23, Pharaoh did not apply his intellect even to this; Luke 24:45; Romans 12:2; 1 Corinthians 2:16). \"Intellect\" because \"mind\" is διάνοια's, as διάνοια's entry foresaw.")))
 
 (lemma "Νοό" (sense name (gloss "Noo") (why "(LXX, supplied.) One of the towns David sends spoil to, τοῖς ἐν Νοό (1 Kingdoms 30:30), where the Hebrew has Athach. The Greek gives a different name, so it is transliterated, Noo. Indeclinable. For the owner.")))
@@ -292,11 +324,15 @@
 
 (lemma "Νουά" (sense name (gloss "Noah") (why "(LXX, supplied.) The second of Zelophehad's daughters (Numbers 26:33; 27:1; 36:11), Hebrew Noa. Greek Νουά, indeclinable; traditional English Noah. Unavoidably the same English as Νῶε (Noah of the flood), a different Greek and Hebrew name; the Greek on hover tells them apart.")))
 
+(lemma "νυκτερινός" (sense nightly (gloss "nightly") (why "(LXX, supplied.) Of the night (νύξ): ἐν μελέτῃ νυκτερινῇ (Job 33:15).")))
+
 (lemma "νυκτερίς" (sense bat (gloss "bat" "bats") (why "(LXX, supplied.) The bat, the night creature (νύξ \"night\"), last of the flying things not to be eaten (Leviticus 11:19; Deuteronomy 14:18).")))
 
 (lemma "νυκτικόραξ" (sense night-raven (gloss "night raven" "night ravens") (plural "night ravens") (why "(LXX, supplied.) The \"night raven\" (νύξ + κόραξ \"raven\"), a night bird, perhaps an owl, among the birds not to be eaten (Leviticus 11:17; Deuteronomy 14:16). The English keeps the Greek compound.")))
 
 (lemma "νυμφαγωγός" (sense groomsman (person) (gloss "groomsman" "groomsmen") (why "(LXX, supplied.) The one who leads the bride (νύμφη) to the groom: the bridegroom's friend, a groomsman (Genesis 21:22, 32; 26:26), where the Hebrew has \"friend\".")))
+
+(lemma "νύμφευσις" (sense espousal (gloss "espousal" "espousals") (why "(LXX, supplied.) A betrothal, wedding (νυμφεύω, νύμφη \"bride\"): ἐν ἡμέρᾳ νυμφεύσεως αὐτοῦ (Song 3:11). \"Espousal\" because \"wedding\" is γάμος's.")))
 
 (lemma "νυμφίος" (sense bridegroom (person) (gloss "bridegroom" "bridegrooms") (why "(LXX, supplied as to this form.) The bridegroom, and so a daughter's husband to her father: ὁ πατὴρ τῆς νεάνιδος πρὸς τὸν νυμφίον αὐτοῦ (Judges 19:5), the young woman's father to the Levite; Matthew 9:15; 25:1-10; John 3:29. \"Bridegroom\" as in the New Testament; γαμβρός keeps its own word.")))
 
@@ -320,8 +356,11 @@
 
 (lemma "νύξ"
   (sense night
+    (dative "by")
     (gloss "night" "nights")
     (why "Night.")))
+
+(lemma "νύσταγμα" (sense slumber (gloss "slumber" "slumbers") (why "(LXX, supplied.) Drowsiness, a dozing (νυστάζω \"doze\"): ἐπὶ νυσταγμάτων ἐπὶ κοίτης (Job 33:15). \"Slumber\" keeps it apart from ὕπνος \"sleep\" and the verb's \"doze\".")))
 
 (lemma "νυστάζω" (sense doze (actor person) (intransitive) (gloss "doze" "dozed" "dozes" "dozing") (why "To nod, doze, fall half asleep: the doorkeeper ἐνύσταξεν καὶ ἐκάθευδεν, \"dozed and was asleep\" (2 Kingdoms 4:6); Matthew 25:5. \"Doze\" keeps it apart from καθεύδω \"be asleep\" and ὑπνόω \"sleep\".")))
 
@@ -332,6 +371,10 @@
 (lemma "Νῶε" (sense name (gloss "Noah") (why "Traditional English form (Genesis 5:29 on; Matthew 24:37; Hebrews 11:7); the Greek is Νῶε, Noe.")))
 
 (lemma "Νωεμείν" (sense name (gloss "Naomi") (why "(LXX, supplied.) Elimelech's wife, Ruth's mother-in-law (Ruth 1-4), Swete's indeclinable Νωεμείν for the Hebrew Naomi: the same name with a Greek final -ν, so traditional English Naomi. She plays on the name in 1:20, Μὴ δὴ καλεῖτέ με Νωεμείν, καλέσατέ με Πικράν.")))
+
+(lemma "νωθροκάρδιος" (sense dull-hearted (gloss "dull-hearted") (why "(LXX, supplied.) Slow of heart (νωθρός \"sluggish\", Hebrews 5:11, + καρδία): ὁ δὲ νωθροκάρδιος μυκτηρίζεται (Proverbs 12:8).")))
+
+(lemma "νωθρός" (sense sluggish (gloss "sluggish") (why "Slow, sluggish, dull: οὐ ... παρὰ ἀνδράσιν νωθροῖς (Proverbs 22:29); Hebrews 5:11 νωθροὶ γεγόνατε ταῖς ἀκοαῖς, 6:12. Kept apart from ὀκνηρός \"slothful\" and ἀεργός \"workless\".")))
 
 (lemma "νωκήθ" (sense noketh (gloss "noketh") (why "(LXX, supplied.) A Hebrew word the Greek keeps in its own letters, lowercase in Swete: Μωσὰ βασιλεὺς Μωὰβ ἦν νωκήθ (4 Kingdoms 3:4), the Hebrew noqed, sheep-breeder. Indeclinable. Transliterated, since the Greek does not translate it.")))
 

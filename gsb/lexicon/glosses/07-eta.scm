@@ -16,7 +16,10 @@
 (lemma "ἡγεμών" (sense chief (person) (apposition) (gloss "chief" "chiefs") (why "(LXX sense.) A leader, chief: the chiefs (Hebrew alluph) of Edom and of the Horites (Genesis 36:15-43). The New Testament uses it of a Roman governor (Matthew 27:2); a \"governor\" sense may be added when met. Kept apart from ἄρχων \"ruler\".")))
 
 (lemma "ἡγέομαι" (sense govern (genitive "") (gloss "govern" "governed" "governs" "governing") (why "(LXX form supplied.) To lead, be chief over, govern, with the genitive (Genesis 49:10 ἡγούμενος ἐκ τῶν μηρῶν αὐτοῦ, quoted in Matthew 2:6; 49:26 ὧν ἡγήσατο ἀδελφῶν; Hebrews 13:7, 17). \"Govern\" because ἄγω and its compounds have \"lead\". The New Testament's \"consider, regard\" (Philippians 2:3, 6) will be its own sense."))
-  (sense go-ahead (genitive "of") (verb "go ahead" "went ahead" "gone ahead") (gloss "go ahead" "went ahead" "gone ahead" "goes ahead" "going ahead") (why "(LXX, supplied.) The root sense, to go ahead of, lead the way for, with the genitive (Exodus 13:21, ὁ δὲ θεὸς ἡγεῖτο αὐτῶν, in the column of cloud by day and of fire by night). \"Lead\" is ἄγω's. Chosen by the form row.")))
+  (sense go-ahead (genitive "of") (verb "go ahead" "went ahead" "gone ahead") (gloss "go ahead" "went ahead" "gone ahead" "goes ahead" "going ahead") (why "(LXX, supplied.) The root sense, to go ahead of, lead the way for, with the genitive (Exodus 13:21, ὁ δὲ θεὸς ἡγεῖτο αὐτῶν, in the column of cloud by day and of fire by night). \"Lead\" is ἄγω's. Chosen by the form row."))
+  (sense account (verb "account" "accounted" "accounted") (gloss "account" "accounted" "accounts" "accounting") (why "To hold, consider, count someone as something, with an accusative and ὡς/ὥσπερ (Job 33:10 ἥγηται δέ με ὥσπερ ὑπεναντίον; 41:27-31, the dragon ἥγηται σίδηρον ἄχυρα, of iron as chaff; Philippians 2:3, 6; Hebrews 11:26). \"Account\" because σκοπέω has \"regard\", δοκέω \"deem\", λογίζομαι \"reckon\" and ἐξαριθμέω \"count\". The perfect ἥγηται has present sense; the generator writes \"has accounted\". Chosen by the form row.")))
+
+(lemma "ἡγητέος" (sense to-be-regarded (gloss "to be regarded") (why "(LXX, supplied.) The verbal adjective of ἡγέομαι in its sense \"consider\": ὥσπερ ὄστρακον ἡγητέον (Proverbs 26:23), silver given with guile \"to be regarded as potsherd\". Read as a neuter adjective; unsure how the generator places it.")))
 
 (lemma "Ἠδάν" (sense name (gloss "Addan") (why "(LXX, supplied.) A place the unregistered families came up from (2 Esdras 2:59). Greek Ἠδάν, indeclinable, recognizably the Hebrew Addan; traditional English Addan.")))
 
@@ -27,6 +30,8 @@
 (lemma "ἤδη"(sense already (gloss "already") (why "Already, now by this time (Genesis 27:36 ἤδη δεύτερον τοῦτο; John 4:35). (LXX form supplied.)")))
 
 (lemma "ἡδονή" (sense pleasure (gloss "pleasure" "pleasures") (why "(LXX, supplied.) Pleasure, delight, and of food its pleasant taste: ἦν ἡ ἡδονὴ αὐτοῦ ὡσεὶ γεῦμα ἐνκρὶς ἐξ ἐλαίου (Numbers 11:8); Luke 8:14; Titus 3:3; James 4:1.")))
+
+(lemma "ἡδύνω" (sense gratify (gloss "gratify" "gratified" "gratifies" "gratifying") (why "(LXX, supplied.) To make pleasant, delight (ἡδύς \"pleasant\", ἡδονή \"pleasure\"): ἐπιθυμίαι εὐσεβῶν ἡδύνουσιν ψυχήν (Proverbs 13:19). \"Gratify\" because γλυκαίνω has \"sweeten\" and ἀρέσκω \"please\".")))
 
 (lemma "ἡδύς" (sense pleasant (gloss "pleasant") (why "(LXX, supplied.) Pleasant to the senses, sweet: οἶνος πολὺς καὶ ἡδύς (Esther 1:7). \"Sweet\" is γλυκύς's.")))
 
@@ -69,6 +74,8 @@
 (lemma "Ἠλιαθάθ" (sense name (person) (gloss "Eliathah") (why "(LXX, supplied.) Eliathah son of Heman (1 Chronicles 25:4). Greek Ἠλιαθάθ, indeclinable, the Hebrew name with a final θ; read as the same name, traditional English Eliathah.")))
 
 (lemma "Ἠλίας" (sense name (person) (gloss "Elijah") (why "Elijah the Tishbite (3 Kingdoms 17-19, 21; 4 Kingdoms 1-2), Swete's indeclinable Ἠλειού; the New Testament's Ἠλίας (Matthew 11:14; 17:3; Luke 4:25-26; James 5:17). Traditional English Elijah in both testaments (rule 8), not the KJV's New Testament Elias. (LXX form supplied.)")))
+
+(lemma "ἡλικία" (sense lifespan (gloss "lifespan" "lifespans") (why "The time of life, age: εἶπα δέ Ἡ ἡλικία μου γηράσει (Job 29:18); Matthew 6:27; John 9:21 ἡλικίαν ἔχει. \"Lifespan\" because αἰών has \"age\", γενεά \"generation\" and βίος \"lifetime\". The New Testament's \"stature\" (Luke 2:52; 19:3) will be its own sense. (LXX form supplied.)")))
 
 (lemma "ἥλιος"(sense sun (gloss "sun" "suns") (why "The sun (Genesis 15:12, 17; Matthew 5:45). Genesis 1:16 calls it the \"great luminary\" (φωστήρ) without naming it.")))
 
@@ -150,7 +157,7 @@
 
 (lemma "ἥσσων" (sense less (comparative "less") (gloss "less") (why "(LXX, supplied.) Less, inferior, the comparative used with κακός; Attic ἥττων: ὅτι οὐχ ἧττον ὑμῶν εἰσιν \"that they are not less than you\" (1 Kingdoms 30:24); 2 Corinthians 12:15 ἧσσον. \"Less\" is itself the comparative English.")))
 
-(lemma "ἡσυχάζω" (sense be-still (gloss "be still" "was still" "were still" "is still" "are still" "being still" "been still") (why "To be quiet, be still, rest (Luke 23:56). Genesis 4:7 ἡσύχασον, \"be still\".")))
+(lemma "ἡσυχάζω" (sense be-still (gloss "be still" "was still" "were still" "is still" "are still" "being still" "been still" "is not still" "are not still" "was not still" "were not still") (why "To be quiet, be still, rest (Luke 23:56). Genesis 4:7 ἡσύχασον, \"be still\".")))
 
 (lemma "ἡσυχία" (sense quiet (gloss "quiet") (why "Quiet, rest, stillness, the noun of ἡσυχάζω (Joshua 5:8 περιτμηθέντες δὲ ἡσυχίαν εἶχον, the circumcised keeping still while they healed; Acts 22:2; 2 Thessalonians 3:12; 1 Timothy 2:11). \"Quiet\" keeps it apart from the verb's \"be still\" and from ἀνάπαυσις \"rest\".")))
 
@@ -167,3 +174,5 @@
 (lemma "ἠχέω"(sense resound (intransitive) (gloss "resound" "resounded" "resounds" "resounding") (why "To sound, ring out, resound (Exodus 19:16, φωνὴ τῆς σάλπιγγος ἤχει μέγα, \"[the] voice of the trumpet was resounding great\"; 1 Corinthians 13:1, χαλκὸς ἠχῶν). (LXX form supplied.)")))
 
 (lemma "ἦχος" (sense sound (gloss "sound" "sounds") (why "A sound, noise, roar (the noun of ἠχέω \"resound\"): Τίς ἡ φωνὴ τοῦ ἤχους τούτου; \"What [is] the voice of this sound?\" (1 Kingdoms 4:15); Luke 21:25; Acts 2:2; Hebrews 12:19. \"Sound\" keeps it apart from φωνή \"voice\".")))
+
+(lemma "ἠχώ" (sense echo (plural "echoes") (gloss "echo" "echoes") (why "(LXX, supplied.) A sound, echo: φόβος δὲ καὶ ἠχὼ νυκτερινή (Job 4:13). Echo, kept apart from ἦχος \"sound\".")))

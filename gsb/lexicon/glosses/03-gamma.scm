@@ -35,6 +35,8 @@
 
 (lemma "Γαβεέ" (sense name (gloss "Geba") (why "(LXX, supplied.) A town of Benjamin where Jonathan and then Saul held the line against the Philistines at Michmash: ἐν Γαβεὲ τοῦ Βενιαμείν (1 Kingdoms 13:2), 13:16, 18; 14:16; Γαβαέ 14:5. Indeclinable. The Greek keeps it apart from Γαβαά \"Gibeah\" (13:15), so the English does too; Γαβεέ is the town traditional English calls Geba. For the owner: some of these places are Gibeah in traditional English Bibles.")))
 
+(lemma "γαβείς" (sense gabis (gloss "gabis") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: μετέωρα καὶ γαβεὶς οὐ μνησθήσεται (Job 28:18), the Hebrew gabish, perhaps crystal, among the precious things not to be compared with wisdom. Unsure of the Hebrew behind it. The Greek does not translate it, so the English transliterates it, ει as i: gabis.")))
+
 (lemma "Γάβερ" (sense name (gloss "Geber") (why "(LXX, supplied.) The second part of the port name Ezion-geber, printed as two words: Deuteronomy 2:8 ἀπὸ Γασιὼν Γάβερ. Traditional English Geber (with Γασιών \"Ezion\"). Not Γάθερ (Gether). Indeclinable.")))
 
 (lemma "γάβης" (sense gabes (gloss "gabes") (why "(LXX, supplied.) Ἔτεκον ὡς γάβης, I bore as gabes (1 Chronicles 4:9): where the Hebrew has in pain (otseb), on which the name Jabez plays. The Greek keeps a Hebrew-sounding word, lowercase, echoing the name Ἰγαβής. Transliterated by its sound, as γαβαχά.")))
@@ -196,9 +198,12 @@
 
 (lemma "Γασιών" (sense name (gloss "Ezion") (why "(LXX, supplied.) The first part of the port name Ezion-geber, printed as two words: Deuteronomy 2:8 ἀπὸ Γασιὼν Γάβερ. Traditional English Ezion; with Γάβερ \"Geber\" the two words render the traditional Ezion-geber. Indeclinable.")))
 
-(lemma "γαστήρ" (sense womb (gloss "womb") (why "Belly, womb; ἐν γαστρὶ ἔχειν, \"to have in womb\", to be pregnant (Genesis 16:4-5, 11; Matthew 1:18). \"Womb\" because κοιλία has \"belly\".")))
+(lemma "γαστήρ" (sense womb (gloss "womb") (why "Belly, womb; ἐν γαστρὶ ἔχειν, \"to have in womb\", to be pregnant (Genesis 16:4-5, 11; Matthew 1:18). \"Womb\" because κοιλία has \"belly\"."))
+  (sense stomach (gloss "stomach" "stomachs") (why "The belly of anyone, not the womb: ἡ γαστήρ μου συνκέκαυται ἀπὸ κλαυθμοῦ (Job 16:16), Job's; 32:19 ἡ δὲ γαστήρ μου ὥσπερ ἀσκός, Elihu's; 20:14 χολὴ ἀσπίδος ἐν γαστρὶ αὐτοῦ; Titus 1:12 γαστέρες ἀργαί. \"Stomach\" because κοιλία has \"belly\". Chosen by the form row γαστήρ; the dative γαστρί stays womb by default and needs an override at Job 20:14.")))
 
 (lemma "Γαυλών" (sense name (gloss "Golan") (why "(LXX, supplied.) Golan in Bashan, the city of refuge of Manasseh (Deuteronomy 4:43 τὴν Γαυλὼν ἐν Βασὰν τῷ Μανασσή). Greek Γαυλών, indeclinable; traditional English Golan.")))
+
+(lemma "γαυρίαμα" (sense swagger (gloss "swagger") (why "(LXX, supplied.) Proud bearing, exultation: γαυρίαμα δὲ δρακόντων ἐσβέσθη (Job 4:10), from γαυριόω \"exult\". Swagger, because exultation belongs to ἀγαλλίαμα.")))
 
 (lemma "γαυριόω" (sense exult (voice active) (gloss "exult" "exulted" "exults" "exulting") (why "(LXX, supplied.) To carry oneself proudly, prance, exult; only middle/passive (Numbers 23:24 ὡς λέων γαυριωθήσεται, \"as lion he/she/it will exult\"), so rendered active.")))
 
@@ -280,6 +285,8 @@
 
 (lemma "γελοιάζω" (sense jest (gloss "jest" "jested" "jests" "jesting") (why "(LXX, supplied.) To joke, jest (Genesis 19:14, Lot seemed to his sons-in-law to be jesting). Kept apart from γελάω \"laugh\".")))
 
+(lemma "γελοιαστής" (sense jester (person) (gloss "jester" "jesters") (why "(LXX, supplied.) A jester, a mocker (γελοιάζω \"jest\"): εἰ δὲ ἤμην πεπορευμένος μετὰ γελοιαστῶν (Job 31:5). \"Jester\" keeps the link with γελοιάζω.")))
+
 (lemma "Γελωνείτης" (sense name (person) (gloss "Gilonite" "Gilonites") (why "(LXX, supplied.) A man of Giloh: Ἐλιὰβ υἱὸς Ἀχειτόφελ τοῦ Γελωνείτου (2 Kingdoms 23:34). Greek Γελωνείτης (ει for ι), the same name as the Hebrew; traditional English Gilonite. At 15:12 the Greek calls Ahithophel Θεκωνεί instead.")))
 
 (lemma "Γελωρέ" (sense name (person) (gloss "Gelore") (why "(LXX, supplied.) Joab's armor-bearer among David's thirty, Γελωρὲ ὁ Βηθωραῖος (2 Kingdoms 23:37), where the Hebrew has Naharai; the Greek gives a different name, so the English follows the Greek: Gelore. Indeclinable. For the owner.")))
@@ -314,6 +321,8 @@
 
 (lemma "γέννησις" (sense begetting (gloss "begetting" "begettings") (why "(LXX, supplied.) A begetting, birth (γεννάω \"beget\"): καὶ γεννήσεις ἀδελφοῦ Ῥηχάβ (1 Chronicles 4:8), where the Hebrew has \"the families of\"; Matthew 1:18 and Luke 1:14 in some texts. \"Birth\" is γενετή's, so the noun takes \"begetting\", which it shares with the -ing form of γεννάω; the alignment shows the Greek word.")))
 
+(lemma "γεννητός" (sense born (gloss "born") (why "(LXX form supplied.) Begotten, born: γεννητὸς γυναικὸς ὀλιγόβιος (Job 11:3; 14:1); Matthew 11:11 and Luke 7:28 ἐν γεννητοῖς γυναικῶν. Built on γεννάω \"beget\".")))
+
 (lemma "γένος"
   (sense kind
     (gloss "kind" "kinds")
@@ -335,6 +344,8 @@
 (lemma "γέρας"(sense privilege (gloss "privilege" "privileges") (why "(LXX, supplied.) A gift of honor, a privilege or prerogative given to someone by right of rank: the priests' share of the holy things given to Aaron εἰς γέρας (Numbers 18:8). \"Privilege\" because τιμή has \"honor\" and μερίς \"portion\".")))
 
 (lemma "γερουσία" (sense senate (gloss "senate" "senates") (why "(LXX, supplied.) The body of elders, council of old men (γέρων): Exodus 3:16, 18; 4:29, ἡ γερουσία (τῶν υἱῶν) Ἰσραήλ. \"Senate\" (Latin senex, old man) is made the same way and is the English of Acts 5:21, which uses the very phrase πᾶσαν τὴν γερουσίαν τῶν υἱῶν Ἰσραήλ.")))
+
+(lemma "γέρων" (sense aged-man (person) (plural "aged men") (gloss "aged man" "aged men") (why "(LXX form supplied.) An old man: στέφανος γερόντων τέκνα τέκνων (Proverbs 17:6), μετὰ τῶν γερόντων (31:23); John 3:4 πῶς δύναται ἄνθρωπος γεννηθῆναι γέρων ὤν. \"Aged man\" because πρεσβύτης has \"old man\" and πρεσβύτερος \"elder\".")))
 
 (lemma "Γεσεήλ" (sense name (person) (gloss "Geseel") (why "(LXX, supplied.) καὶ υἱὸς αὐτοῦ Γεσεήλ (1 Chronicles 4:16), where the Hebrew has the sons of Jehallelel. The Greek gives a different name, so it is transliterated, Geseel. Indeclinable. For the owner.")))
 
@@ -367,6 +378,9 @@
     (why "A particular land or region: \"the land of Havilah\", \"the land of Ethiopia\" (Genesis 2:11-13), \"the land of Judah\" (Matthew 2:6).")))
 
 (lemma "Γηβή" (sense name (person) (gloss "Gabbai") (why "(LXX, supplied.) A Benjaminite in Jerusalem (2 Esdras 21:8), the Hebrew Gabbai. Greek Γηβή, indeclinable, the same name with other vowels; traditional English Gabbai.")))
+
+(lemma "γηγενής" (sense earthborn (gloss "earthborn") (why "(LXX, supplied.) Born of the earth; as a noun, the earthborn, the shades of the dead or the giants of old: παρὰ τῷ ᾅδῃ μετὰ τῶν γηγενῶν (Proverbs 2:18). Rendered by its parts.")))
+
 (lemma "Γηζάμ" (sense name (person) (gloss "Gazzam") (why "(LXX, supplied.) Temple servants (2 Esdras 17:51; 2:48 Γαζέμ), the Hebrew Gazzam. Greek Γηζάμ, indeclinable; traditional English Gazzam.")))
 (lemma "Γηρά" (sense name (gloss "Gera") (why "(LXX, supplied.) A son of Bela in Benjamin's line (Genesis 46:21), Greek Γηρά; traditional English Gera. The table guessed γῆρας \"old age\".")))
 
@@ -410,9 +424,16 @@
 
 (lemma "γλαύξ" (sense owl (gloss "owl" "owls") (why "(LXX, supplied.) The owl, the little owl of Athena, among the unclean birds (Deuteronomy 14:15; Leviticus 11:16). Kept apart from νυκτικόραξ \"night raven\".")))
 
+(lemma "γλεῦκος" (sense sweet-wine (gloss "sweet wine") (why "New wine still fermenting, must: ὥσπερ ἀσκὸς γλεύκους ζέων (Job 32:19); Acts 2:13 γλεύκους μεμεστωμένοι εἰσίν. \"Sweet wine\" keeps it apart from οἶνος \"wine\". (LXX form supplied.)")))
+
 (lemma "γλυκαίνω" (sense sweeten (gloss "sweeten" "sweetened" "sweetens" "sweetening") (why "(LXX, supplied.) To make sweet; passive, to become sweet (Exodus 15:25 ἐγλυκάνθη τὸ ὕδωρ, \"the water was sweetened\"); from γλυκύς \"sweet\" (James 3:11).")))
 
 (lemma "γλύκασμα" (sense sweet-thing (gloss "sweet thing" "sweet things") (why "(LXX, supplied.) Something sweet, a sweet drink (γλυκύς \"sweet\"): πίετε γλυκάσματα (2 Esdras 18:10), beside λιπάσματα \"fat things\". It shares \"sweet\" with the adjective γλυκύς, its root; \"sweetness\" is γλυκύτης's.")))
+
+(lemma "γλυκασμός" (sense sweetmeat (gloss "sweetmeat" "sweetmeats") (why "(LXX, supplied.) Sweetness, a sweet thing (γλυκύς \"sweet\"): φάρυγξ αὐτοῦ γλυκασμοί (Song 5:16), in the plural. \"Sweetmeat\" because \"sweetness\" is γλυκύτης's and \"sweetening\" γλυκαίνω's and ἡδυσμός's. For the owner.")))
+
+(lemma "γλυκερός" (sense luscious (gloss "luscious") (why "(LXX, supplied.) Sweet, the poetic by-form of γλυκύς: ὕδατος κλοπῆς γλυκεροῦ (Proverbs 9:17). \"Luscious\" keeps it apart from γλυκύς \"sweet\".")))
+
 (lemma "γλυκύτης" (sense sweetness (gloss "sweetness") (why "(LXX, supplied.) Sweetness (γλυκύς \"sweet\"): the fig tree in Jotham's fable, Μὴ ἀπολείψασα ἐγὼ τὴν γλυκύτητά μου (Judges 9:11).")))
 
 (lemma "γλυκύς" (sense sweet (comparative "sweeter") (gloss "sweet" "sweeter") (why "Sweet (James 3:11-12; Revelation 10:9-10): Samson's riddle, ἀπὸ ἰσχυροῦ γλυκύ, and its answer, Τί γλυκύτερον μέλιτος (Judges 14:14, 18). The adjective of γλυκύτης \"sweetness\" and γλυκαίνω \"sweeten\".")))
@@ -431,7 +452,13 @@
 
 (lemma "γλωσσότμητος" (sense tongue-cut (gloss "tongue-cut") (why "(LXX, supplied.) With the tongue cut (γλῶσσα \"tongue\" + τέμνω \"cut\"), of an animal unfit for the altar (Leviticus 22:22). Made as ὠτότμητος \"ear-cut\" is.")))
 
+(lemma "γλωσσοχαριτέω" (sense tongue-please (gloss "tongue-please" "tongue-pleased" "tongue-pleases" "tongue-pleasing") (why "(LXX, supplied.) To curry favor with the tongue, flatter (γλῶσσα + χαρίζομαι): χάριτας ἕξει μᾶλλον τοῦ γλωσσοχαριτοῦντος (Proverbs 28:23). \"Tongue-please\" keeps both halves of the compound.")))
+
+(lemma "γλωσσώδης" (sense talkative (gloss "talkative") (why "(LXX, supplied.) Full of tongue, talkative: μετὰ γυναικὸς μαχίμου καὶ γλωσσώδους καὶ ὀργίλου (Proverbs 21:19). From γλῶσσα.")))
+
 (lemma "γναφεύς" (sense fuller (person) (gloss "fuller" "fullers") (why "One who cleans and thickens cloth (Mark 9:3): τοῦ ἀγροῦ τοῦ γναφέως (4 Kingdoms 18:17), \"the field of the fuller\".")))
+
+(lemma "γνοφερός" (sense dusky (gloss "dusky") (why "(LXX, supplied.) Dark, gloomy (γνόφος): εἰς γῆν σκοτινὴν καὶ γνοφεράν (Job 10:21). \"Dusky\" because σκοτεινός has \"dark\", γνοφώδης \"murky\" and σκυθρωπός \"gloomy\".")))
 
 (lemma "γνόφος" (sense gloom (gloss "gloom") (why "(LXX.) Thick darkness, gloom (Exodus 20:21; Hebrews 12:18). Kept apart from σκότος \"darkness\".")))
 
@@ -516,6 +543,8 @@
 
 (lemma "γραπτός" (sense document (gloss "document" "documents") (why "(LXX, supplied.) Written; as a noun, a written thing: Cyrus proclaimed ἐν πάσῃ τῇ βασιλείᾳ αὐτοῦ ἐν γραπτῷ (2 Chronicles 36:22), in writing. \"Document\" because \"written\" is γράφω's and \"writing\" γραφή's.")))
 
+(lemma "γραφεῖον" (sense pen (gloss "pen" "pens") (why "(LXX, supplied.) A writing tool, a pen or graving tool: ἐν γραφίῳ σιδηρῷ καὶ μολίβῳ (Job 19:24, Swete's ι for ει), Job's wish that his words were cut with an iron pen and lead. \"Pen\" because γραφίς has \"stylus\".")))
+
 (lemma "γραφή" (sense writing (gloss "writing" "writings") (why "A writing, what is written (Exodus 32:16, ἡ γραφὴ γραφὴ θεοῦ, the writing on the tablets). In the New Testament \"the writing\" is Scripture (John 2:22; 2 Timothy 3:16); one English word, \"writing\", shared with γράφω's -ing form, its verb.")))
 
 (lemma "γραφίς" (sense stylus (dative "with") (gloss "stylus" "styluses") (why "(LXX, supplied.) A pointed tool for writing or engraving, stylus, graving tool (Exodus 32:4, ἔπλασεν αὐτὰ ἐν τῇ γραφίδι, Aaron shaping the gold). From γράφω \"write\".")))
@@ -529,6 +558,7 @@
 
 (lemma "γυμνός"
   (sense naked
+    (comparative "more naked")
     (gloss "naked")
     (why "Naked, without the outer garment (Genesis 2:25; 3:7-11; Matthew 25:36).")))
 
@@ -544,6 +574,10 @@
     (person) (owner person)
     (gloss "woman" "women")
     (why "A woman, and so also a wife. One gloss, \"woman\", in the literal layer (\"his woman\", Genesis 2:24) because the Greek has one word; the readable layer says \"wife\" where English needs it. This also keeps Genesis 2:22-23 (\"built ... into [a] woman\", \"this [one] will be called Woman\") continuous with \"his woman\" in 2:24-25.")))
+
+(lemma "γῦρος" (sense compass (gloss "compass" "compasses") (why "(LXX, supplied.) A ring, circuit: γῦρον οὐρανοῦ διαπορεύεται (Job 22:14), the round of heaven. \"Compass\" in its old sense of a circle (as Proverbs 8:27 in English Bibles); \"circle\" is κύκλος's and \"circuit\" περίοδος's.")))
+
+(lemma "γυρόω" (sense draw-round (verb "draw round" "drew round" "drawn round") (gloss "draw round" "drew round" "drawn round" "draws round" "drawing round") (why "(LXX, supplied.) To make round, mark out in a circle (γῦρος \"compass\"): πρόσταγμα ἐγύρωσεν ἐπὶ πρόσωπον ὕδατος (Job 26:10), the boundary drawn round on the face of the water. \"Draw round\" because κυκλόω has \"encircle\" and κυκλεύω \"circle\".")))
 
 (lemma "γύψ" (sense vulture (gloss "vulture" "vultures") (why "(LXX, supplied.) The vulture, among the unclean birds (Deuteronomy 14:13; Leviticus 11:14).")))
 
@@ -565,5 +599,7 @@
 (lemma "Γωνάθ" (sense name (person) (gloss "Ginath") (why "(LXX, supplied.) Father of Tibni (3 Kingdoms 16:21-22 Θαμνεὶ υἱοῦ Γωνάθ). Greek Γωνάθ, indeclinable; traditional English Ginath.")))
 
 (lemma "γωνία" (sense corner (gloss "corner" "corners") (why "A corner, angle (Exodus 26:23-24, the corners of the tabernacle; 27:2, the four corners of the altar; Matthew 21:42, the head of the corner, from Psalm 117:22; Acts 4:11; Revelation 7:1).")))
+
+(lemma "γωνιαῖος" (sense angular (gloss "angular") (why "(LXX, supplied.) Of the corner: ὁ βαλὼν λίθον γωνιαῖον (Job 38:6), \"angular stone\", a corner stone. \"Angular\" because γωνία has \"corner\"; ἀκρογωνιαῖος is the New Testament's word.")))
 
 (lemma "Γωυνί" (sense name (gloss "Guni") (why "(LXX, supplied.) A son of Naphtali (Genesis 46:24), Greek Γωυνί; traditional English Guni.")))

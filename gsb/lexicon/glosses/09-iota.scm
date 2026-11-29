@@ -129,6 +129,8 @@
 
 (lemma "Ἰασήβ" (sense name (gloss "Jaseb") (why "(LXX, supplied.) καὶ ἐπὶ Ἰασὴβ συνάψουσιν (Joshua 17:10), where the Hebrew has Asher; indeclinable, so the Greek is transliterated, Jaseb. For the owner: perhaps the Ἰασσείβ of 17:7.")))
 
+(lemma "ἴασις" (sense cure (gloss "cure" "cures") (why "(LXX form supplied.) Healing, a cure (Proverbs 3:8 τότε ἴασις ἔσται τῷ σώματί σου; 4:22; 15:4; Luke 13:32; Acts 4:22). \"Cure\" because ἰατρεία has \"healing\" and ἰάομαι \"heal\". For the owner: ἰατρεύω has the verb \"cure\".")))
+
 (lemma "Ἰάσον" (sense name (gloss "Iason") (why "(LXX, supplied.) A town of Simeon (Joshua 19:3), where the Hebrew has Ezem (Azem). The Greek gives a different name, so the Greek is transliterated, Iason (not the New Testament Ἰάσων, Jason, a man). Indeclinable. For the owner.")))
 
 (lemma "Ἰασουβεί" (sense name (gloss "Jashubite") (why "(LXX, supplied.) The clan of Jashub (Swete's Ἰασούβ here, Ἰασούφ at Genesis 46:13), δῆμος Ἰασουβεί (Numbers 26:24); traditional English Jashubites.")))
@@ -144,6 +146,8 @@
 (lemma "Ἰάσσα" (sense name (gloss "Jahaz") (why "(LXX, supplied.) Where Sihon met Israel in battle (Deuteronomy 2:32 εἰς πόλεμον Ἰάσσα); the Greek spelling differs a little, traditional English Jahaz. Indeclinable.")))
 
 (lemma "Ἰασσείβ" (sense name (gloss "Jassib") (why "(LXX, supplied.) ἐπὶ Ἱαμεὶν καὶ Ἰασσείβ (Joshua 17:7), where the Hebrew has the inhabitants of En-tappuah; the Greek makes it a name, indeclinable, so the Greek is transliterated, Jassib. For the owner.")))
+
+(lemma "ἰατής" (sense healer (person) (gloss "healer" "healers") (why "(LXX, supplied.) One who heals: ὑμεῖς δέ ἐστε ἰατροὶ ἄδικοι καὶ ἰαταὶ κακῶν πάντες (Job 13:4), healers of evils, beside ἰατρός \"physician\". Unsure of the lemma: ἰαταί is taken as the plural of a noun ἰατής (from ἰάομαι \"heal\"). \"Healer\" keeps it apart from ἰατρός. For the owner.")))
 
 (lemma "ἰατρεία" (sense healing (gloss "healing" "healings") (why "(LXX, supplied.) Healing, cure (ἰατρεύω \"cure\"): Joram struck ἐν μαλακίᾳ ᾗ οὐκ ἔστιν ἰατρεία (2 Chronicles 21:18), a sickness with no healing.")))
 
@@ -193,7 +197,8 @@
 
 (lemma "ἰδιοποιέομαι" (sense make-own (actor person) (verb "make own" "made own" "made own") (gloss "make own" "made own" "makes own" "making own") (why "(LXX, supplied.) To make one's own, appropriate (ἴδιος \"own\" + ποιέω \"make\"): καὶ ἰδιοποιεῖτο Ἀβεσσαλὼμ τὴν καρδίαν ἀνδρῶν Ἰσραήλ, \"Absalom was making own the heart of men of Israel\" (2 Kingdoms 15:6). Deponent, rendered active.")))
 
-(lemma "ἴδιος" (sense own (gloss "own") (why "One's own (Genesis 14:14, his own home-born; John 1:11).")))
+(lemma "ἴδιος" (sense own (gloss "own") (why "One's own (Genesis 14:14, his own home-born; John 1:11)."))
+  (sense privately (gloss "privately") (why "(LXX sense.) The feminine dative ἰδίᾳ used as an adverb, on one's own, privately: ἀνοίσω δὲ πρὸς ἐμαυτὸν ἰδίᾳ λόγον (Job 7:13). \"Own\" would read as an adjective on the next noun; the New Testament says κατ’ ἰδίαν for the same (Mark 4:34).")))
 
 (lemma "Ἰδεδεί" (sense name (gloss "Jedidiah") (why "(LXX, supplied.) The name given Solomon through Nathan, ἐκάλεσεν τὸ ὄνομα αὐτοῦ Ἰδεδεί, ἕνεκεν Κυρίου (2 Kingdoms 12:25), the Hebrew Jedidiah, \"beloved of the Lord\". Greek Ἰδεδεί, indeclinable, without the Hebrew's final -iah; taken as the same name, traditional English Jedidiah. For the owner: whether the shorter Greek form is a different name to follow.")))
 
@@ -202,6 +207,8 @@
 (lemma "Ἰδιά" (sense name (person) (gloss "Jedaiah") (why "(LXX, supplied.) υἱοῦ Ἰδιὰ (1 Chronicles 4:37), the Hebrew Jedaiah; not ἴδιος (the table's guess). Greek Ἰδιά, indeclinable; traditional English Jedaiah.")))
 
 (lemma "ἰδίως" (sense peculiarly (gloss "peculiarly") (why "(LXX, supplied.) The adverb of ἴδιος \"own\": in one's own way, peculiarly: οὐκ ἔστιν ἡμῖν ἰδίως ξύλα κόπτειν καθὼς οἱ Σιδώνιοι (3 Kingdoms 5:6), the skill of cutting timber that was the Sidonians' own. For the owner: \"peculiarly\" is a guess at the shade here; \"privately\" and \"skillfully\" were weighed.")))
+
+(lemma "ἰδιώτης" (sense commoner (person) (gloss "commoner" "commoners") (why "(LXX form supplied.) A private person, not a ruler or expert: βασιλεῖς καὶ ἰδιῶται (Proverbs 6:8b, kings and private people alike); Acts 4:13; 1 Corinthians 14:16. \"Commoner\" fits the contrast with kings.")))
 
 (lemma "Ἰδούδ" (sense name (person) (gloss "Idud") (why "(LXX, supplied.) The chief of the sons of Hebron (1 Chronicles 23:19 υἱῶν Χεβρών· Ἰδοὺδ ὁ ἄρχων), where the Hebrew has Jeriah: the Greek has δ for ρ and another ending, a different form, so the English follows it (rule 8), transliterated. Indeclinable. For the owner.")))
 
@@ -495,9 +502,17 @@
 
 (lemma "ἱκανόω" (sense make-sufficient (verb "make sufficient" "made sufficient" "made sufficient") (gloss "make sufficient" "made sufficient" "makes sufficient" "making sufficient") (why "To make sufficient, qualify (2 Corinthians 3:6; Colossians 1:12). Genesis 32:10, as Swete is transcribed, ἱκανοῦσαί μοι, taken as the passive ἱκανοῦταί, \"it is made sufficient to me\", Jacob's \"enough for me of all the righteousness\". The reading is unsure.")))
 
+(lemma "ἱκανῶς" (sense sufficiently (gloss "sufficiently") (why "(LXX, supplied.) Enough, thoroughly: ἱκανῶς ἐν ῥύπῳ με ἔβαψας (Job 9:31), the adverb of ἱκανός. Sufficiently.")))
+
 (lemma "Ἱκασμών" (sense name (gloss "Hikasmon") (why "(LXX, supplied.) εἰς Ἱκασμὼν ἀπὸ βορρᾶ (Joshua 16:6), where the Hebrew has Michmethath on the north. Greek Ἱκασμών, indeclinable, not plainly Michmethath, so the Greek is transliterated, Hikasmon. For the owner.")))
 
 (lemma "Ἰκεμίας" (sense name (person) (gloss "Jekameam") (why "(LXX, supplied.) The fourth son of Hebron (1 Chronicles 23:19 Ἰκεμίας ὁ τέταρτος), the Hebrew Jekameam with a Greek ending in -ίας; read as the same name, traditional English Jekameam. Declined (nominative in -ας). For the owner.")))
+
+(lemma "ἱκετεύω" (sense supplicate (gloss "supplicate" "supplicated" "supplicates" "supplicating") (why "(LXX, supplied.) To come as a suppliant, entreat: καὶ ἱκέτευον τὴν γυναῖκά μου (Job 19:17). \"Supplicate\" because καταδέομαι has \"entreat\" and δέομαι \"beg\".")))
+
+(lemma "ἱκετηρία" (sense entreaty (gloss "entreaty" "entreaties") (why "(LXX, supplied.) An entreaty, a suppliant's plea: λαλήσει δέ σοι δεήσει, ἱκετηρίᾳ μαλακῶς; (Job 41:3); Hebrews 5:7 δεήσεις τε καὶ ἱκετηρίας. \"Entreaty\" because δέησις has \"supplication\" (καταδέομαι \"entreat\" is the verb).")))
+
+(lemma "ἰκμάς" (sense moisture (gloss "moisture" "moistures") (why "Moisture, a drop: καὶ ἐπὶ ἰκμάδα λόγου ἀκουσόμεθα ἐν αὐτῷ (Job 26:14), only a drop of his word; Luke 8:6 διὰ τὸ μὴ ἔχειν ἰκμάδα.")))
 
 (lemma "ἴκτερος" (sense jaundice (gloss "jaundice") (why "(LXX, supplied.) Jaundice, a yellowing disease, among the plagues of Leviticus 26:16 (τὸν ἴκτερα, as Swete prints it).")))
 
@@ -506,6 +521,10 @@
 (lemma "Ἰλαάλ" (sense name (gloss "Igal") (why "(LXX, supplied.) Igal son of Joseph, the spy from Issachar (Numbers 13:7). Swete's Ἰλαάλ, indeclinable, likely the same name with Γ read as Λ (ΙΓΑΑΛ/ΙΛΑΑΛ); not another known name, so traditional English Igal (rule 8, as Ναυή is Nun). Open question for the owner.")))
 
 (lemma "ἱλαρός" (sense cheerful (gloss "cheerful") (why "Glad, cheerful: τὸ πρόσωπον αὐτῆς ἱλαρόν (Esther D.5); 2 Corinthians 9:7 ἱλαρὸν γὰρ δότην ἀγαπᾷ ὁ θεός, \"God loves a cheerful giver\".")))
+
+(lemma "ἱλαρότης" (sense cheerfulness (gloss "cheerfulness") (why "(LXX, supplied.) Cheerfulness, gladness (ἱλαρός \"cheerful\", 2 Corinthians 9:7; ἱλαρότητι, Romans 12:8): ἔλαβεν δὲ παρὰ θεοῦ ἱλαρότητα (Proverbs 18:22).")))
+
+(lemma "ἱλαρῶς" (sense cheerfully (gloss "cheerfully") (why "(LXX, supplied.) Gladly, with a bright face: ἀναβλέψας εἰς τὸν οὐρανὸν ἱλαρῶς (Job 22:26). The adverb of ἱλαρός \"cheerful\".")))
 
 (lemma "ἱλάσκομαι" (sense propitiate (gloss "propitiate" "propitiated" "propitiates" "propitiating") (why "To make propitious, propitiate; passive, to be propitiated, become gracious (Exodus 32:14, ἱλάσθη Κύριος, the Lord relenting at Moses' plea; Luke 18:13 ἱλάσθητί μοι; Hebrews 2:17). \"Propitiate\" ties it to ἱλαστήριος \"propitiatory\" and keeps it apart from the compound ἐξιλάσκομαι \"appease\"."))
   (sense be-gracious (dative "to") (verb "be gracious" "was gracious" "been gracious") (gloss "be gracious" "is gracious" "was gracious" "were gracious" "been gracious" "being gracious" "are gracious") (why "(LXX, supplied.) The middle with God as subject and a dative of the one pardoned, to be gracious to, pardon: καὶ ἱλάσεται Κύριος τῷ δούλῳ σου (4 Kingdoms 5:18, Naaman asking pardon for bowing in the house of Rimmon). \"Propitiate\" here would make the Lord appease the servant, the reverse of the sense. \"Gracious\" is shared with the cognate adjective ἵλεως \"gracious\", the state this verb names; εὐιλατεύω is \"be propitious\".")))
@@ -525,6 +544,8 @@
 (lemma "Ἰμανά" (sense name (person) (gloss "Imna") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:35), the Hebrew Imna. Greek Ἰμανά, indeclinable; the same name, traditional English Imna.")))
 
 (lemma "Ἰμαρή" (sense name (person) (gloss "Imrah") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:36), the Hebrew Imrah. Greek Ἰμαρή, indeclinable; the same name, traditional English Imrah.")))
+
+(lemma "ἱμάς" (sense latchet (gloss "latchet" "latchets") (why "(LXX, supplied.) A leather strap, thong: δήσεις δὲ ἐν ἱμᾶσι ζυγὸν αὐτοῦ; (Job 39:10); Mark 1:7, Acts 22:25. \"Latchet\" (the old English of Mark 1:7) because ἀρτήρ has \"strap\" and σφαιρωτήρ \"thong\"; the readable layer will say \"strap\".")))
 
 (lemma "ἱμάτιον" (sense garment (owner person) (gloss "garment" "garments") (why "A garment, the outer cloak (Genesis 9:23, Shem and Japheth took τὸ ἱμάτιον; Matthew 5:40; John 19:23-24). \"Garment\" against χιτών \"tunic\".")))
 
@@ -559,6 +580,8 @@
 (lemma "Ἰόππη" (sense name (gloss "Joppa") (why "Joppa, the port on the coast, ὅριον πλησίον Ἰόππης (Joshua 19:46); Acts 9:36-43 ἐν Ἰόππῃ. Traditional English Joppa.")))
 
 (lemma "Ἰορδάνης" (sense name (gloss "Jordan") (why "The river Jordan (Genesis 13:10-11; Matthew 3:6).")))
+
+(lemma "ἰός" (sense venom (gloss "venom" "venoms") (why "Venom: ὥσπερ ὑπὸ κεράστου διαχεῖται αὐτῷ ὁ ἰός (Proverbs 23:32); Romans 3:13 ἰὸς ἀσπίδων, James 3:8. James 5:3 ὁ ἰὸς αὐτῶν (rust) will need its own sense.")))
 
 (lemma "Ἰοσειά" (sense name (person) (gloss "Jeshaiah") (why "(LXX, supplied.) Of the sons of Elam, Ἰοσειὰ υἱὸς Ἀθελεί (2 Esdras 8:7), the Hebrew Jeshaiah, its guttural lost; read as the same name, traditional English Jeshaiah (as Ἰσαβά, 1 Chronicles 3:21). Not Ἰωσίας, Josiah. Indeclinable. For the owner.")))
 
@@ -635,7 +658,11 @@
 
 (lemma "ἴσος" (sense equal (gloss "equal") (why "Equal, the same (Exodus 26:24, ἐξ ἴσου \"from equal\", level, and ἴσοι, the corner columns equal; Matthew 20:12; John 5:18; Philippians 2:6).")))
 
+(lemma "ἰσότης" (sense equality (gloss "equality") (why "Equality, evenness: ἰσότητα σκηνῆς αὐτοῦ (Job 36:29); 2 Corinthians 8:13-14, Colossians 4:1. The noun of ἴσος \"equal\".")))
+
 (lemma "Ἰσουά" (sense name (person) (gloss "Ishvah") (why "(LXX, supplied.) A son of Asher (1 Chronicles 7:30), the Hebrew Ishvah. Greek Ἰσουά, indeclinable; the same name, traditional English Ishvah. Genesis 46:17 has Ἰεσσαί in his place.")))
+
+(lemma "ἰσόω" (sense equalize (gloss "equalize" "equalized" "equalizes" "equalizing") (why "(LXX, supplied.) To make equal (ἴσος); passive, to be equal to, with the dative: οὐκ ἰσωθήσεται αὐτῇ χρυσίον καὶ ὕαλος (Job 28:17, 19), of wisdom. \"Equalize\" because ἐξισόω has \"make equal\".")))
 
 (lemma "Ἰσραήλ" (sense name (gloss "Israel") (why "Traditional English form.")))
 
@@ -677,7 +704,7 @@
 
 (lemma "ἰσχυρῶς" (sense strongly (gloss "strongly") (why "(LXX, supplied.) Strongly, firmly, the adverb of ἰσχυρός \"strong\" (Deuteronomy 12:23, πρόσεχε ἰσχυρῶς τοῦ μὴ φαγεῖν αἷμα, \"take heed strongly\").")))
 
-(lemma "ἰσχύς" (sense strength (dative "by") (gloss "strength") (why "Strength.")))
+(lemma "ἰσχύς" (sense strength (dative "by") (gloss "strength" "strengths") (why "Strength.")))
 
 (lemma "ἰσχύω" (sense have-strength (verb "have strength" "had strength" "had strength") (gloss "have strength" "had strength" "has strength" "having strength") (why "To be strong, have strength, be able (Genesis 31:29 ἰσχύει ἡ χείρ μου κακοποιῆσαί σε; Matthew 8:28; Philippians 4:13). \"Have strength\" keeps it apart from δύναμαι, with the noun ἰσχύς \"strength\" visible in it.")))
 
@@ -698,7 +725,11 @@
     (gloss "fish")
     (why "Fish (Genesis 1:26, 28; Matthew 7:10).")))
 
+(lemma "ἰχνεύω" (sense hunt-out (verb "hunt out" "hunted out" "hunted out") (gloss "hunt out" "hunted out" "hunts out" "hunting out") (why "(LXX, supplied.) To track, search out by the trail: τῶν ἰχνευόντων ποῦ πότοι γίνονται (Proverbs 23:30). The verb of ἴχνος \"track\"; \"hunt out\" because \"track\" is the noun's gloss.")))
+
 (lemma "ἴχνος" (sense track (gloss "track" "tracks") (why "A footprint, track, trace (Genesis 42:9, 12 κατανοῆσαι τὰ ἴχνη τῆς χώρας, spies come to observe the land's tracks, its ways in and weak places; Romans 4:12; 1 Peter 2:21 \"steps\").")))
+
+(lemma "ἰχώρ" (sense ooze (gloss "ooze") (why "(LXX, supplied.) The fluid running from sores: ἵνα τὸν ἰχῶρα ξύῃ (Job 2:8), βώλακας γῆς ἀπὸ ἰχῶρος ξύων (7:5). Ooze, the plain English for the matter that runs out.")))
 
 (lemma "Ἰωά" (sense name (person) (gloss "Joa") (why "(LXX, supplied.) Father of Dan, one of the descendants of the giants, in a sentence the Greek has and the Hebrew lacks (2 Kingdoms 21:11 Δὰν υἱὸς Ἰωὰ ἐκ τῶν ἀπογόνων τῶν γιγάντων). Greek Ἰωά, indeclinable, with no Hebrew counterpart, so the English transcribes the Greek: Joa. For the owner.")))
 
@@ -741,6 +772,8 @@
 (lemma "Ἰωαχάς" (sense name (person) (gloss "Jehoahaz") (why "(LXX, supplied.) Jehoahaz son of Jehu, king of Israel: καὶ ἐβασίλευσεν Ἰωαχὰς υἱὸς αὐτοῦ ἀντ’ αὐτοῦ (4 Kingdoms 10:35). Greek Ἰωαχάς, indeclinable, the Hebrew Jehoahaz; traditional English Jehoahaz.")))
 
 (lemma "Ἰώας" (sense name (person) (gloss "Joah") (why "(LXX, supplied.) Joah, Hezekiah's recorder, with Eliakim and Shebna (4 Kingdoms 18:26 καὶ Ἰώας πρὸς Ῥαψάκην). Greek Ἰώας, accented on ω, indeclinable; traditional English Joah, kept apart from Ἰωάς, Joash. For the owner.")))
+
+(lemma "Ἰώβ" (sense name (person) (gloss "Job") (why "(LXX, supplied.) The man of the book, ᾧ ὄνομα Ἰώβ (Job 1:1); James 5:11 τὴν ὑπομονὴν Ἰὼβ ἠκούσατε. Greek Ἰώβ, indeclinable; traditional English Job.")))
 
 (lemma "Ἰωβάβ"(sense name (gloss "Jobab") (why "(LXX, supplied.) A son of Joktan (Genesis 10:29), traditional English Jobab.")))
 

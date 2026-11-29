@@ -148,6 +148,8 @@
 
 (lemma "Ζεχωρά" (sense name (person) (gloss "Zechora") (why "(LXX, supplied.) Mother of Jehoiakim (2 Chronicles 36:5, ὄνομα τῆς μητρὸς αὐτοῦ Ζεχωρὰ θυγάτηρ Νηρείου ἐκ Ῥαμά), in a verse the Greek has and the Hebrew of Chronicles lacks; 4 Kingdoms 23:36 calls her Ἰελλά (Hebrew Zebidah). The Greek gives another name, so the English follows the Greek, transliterated: Zechora. Indeclinable. For the owner.")))
 
+(lemma "ζέω" (sense bubble (intransitive) (gloss "bubble" "bubbled" "bubbles" "bubbling") (why "To boil, seethe, of liquid working: ὥσπερ ἀσκὸς γλεύκους ζέων δεδεμένος (Job 32:19), a bound skin of sweet wine bubbling; Acts 18:25 and Romans 12:11 ζέοντες τῷ πνεύματι. \"Bubble\" because ἕψω has \"boil\", ἐκζέω \"seethe\" and ζυμόω \"ferment\"; the readable layer may prefer \"fervent\" in the New Testament. (LXX form supplied.)")))
+
 (lemma "Ζήβ" (sense name (person) (gloss "Zeeb") (why "(LXX, supplied.) A ruler of Midian, taken with Oreb (Judges 7:25 τὸν Ὠρὴβ καὶ τὸν Ζήβ; 8:3). Greek Ζήβ, indeclinable; traditional English Zeeb.")))
 
 (lemma "ζῆλος" (sense zeal (dative "in") (gloss "zeal" "zeals") (why "Zeal, jealous ardor, the noun of ζηλόω: God's ἐν τῷ ζήλῳ μου, and τὸν ζῆλον that Phinehas showed for him (Numbers 25:11); John 2:17; Romans 10:2. \"Zeal\" keeps it apart from ζηλοτυπία \"jealousy\" and ζήλωσις \"jealousness\".")))

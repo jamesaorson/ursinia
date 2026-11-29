@@ -28,6 +28,8 @@
 
 (lemma "Φαδών" (sense name (person) (gloss "Padon") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:44; 17:47). Greek Φαδών, indeclinable, the Hebrew name; traditional English Padon.")))
 
+(lemma "φάζ" (sense phaz (gloss "phaz") (why "(LXX, supplied.) A Hebrew word (paz, fine gold) kept in Greek letters, indeclinable: κεφαλὴ αὐτοῦ χρυσίον καὶ φάζ (Song 5:11). The Greek does not translate it, so the English transliterates it, as μαασαναί \"maasanai\". For the owner: \"fine gold\" if the transliteration is to be translated.")))
+
 (lemma "Φαθεί" (sense name (gloss "Phathi") (why "(LXX, supplied.) ἀνὰ Φαθεί (3 Kingdoms 4:11), where the Hebrew has Naphath-dor. The Greek gives a different name, so it is transliterated with ει as i, Phathi. Indeclinable. For the owner.")))
 
 (lemma "Φαθούρα" (sense name (gloss "Pethor") (why "(LXX, supplied.) Balaam's home on the river, πρὸς Βαλαὰμ υἱὸν Βεὼρ Φαθούρα (Numbers 22:5); the Greek keeps the ending of the Hebrew \"to Pethor\". Traditional English Pethor. Indeclinable.")))
@@ -161,7 +163,11 @@
 
 (lemma "φατνόω" (sense coffer (verb "coffer" "coffered" "coffered") (gloss "coffer" "coffered" "coffers" "coffering") (why "(LXX, supplied.) To panel a ceiling in sunk compartments like mangers (φάτνη \"manger\"), coffer: ἐφάτνωσεν τὸν οἶκον ἄνωθεν (3 Kingdoms 7:3). Kept apart from κοιλοσταθμέω \"ceil\".")))
 
+(lemma "φάτνωμα" (sense rafter (gloss "rafter" "rafters") (why "(LXX, supplied.) A sunk panel of a ceiling, coffer (φάτνη \"manger\"): φατνώματα ἡμῶν κυπάρισσοι (Song 1:17). \"Rafter\" because \"coffer\" and its forms are φατνόω's, \"panel\" πτυχή's and \"beam\" δοκός's; it loses the coffering. For the owner.")))
+
 (lemma "φαυλίζω" (sense slight (gloss "slight" "slighted" "slights" "slighting") (why "(LXX, supplied.) To think little of, make light of, slight (Genesis 25:34 ἐφαύλισεν Ἠσαὺ τὰ πρωτοτοκεῖα; compare Hebrews 12:16). From φαῦλος \"worthless\"; kept apart from καταφρονέω.")))
+
+(lemma "φαῦλος" (sense worthless (gloss "worthless") (why "(LXX form supplied.) Paltry, base, bad: μὴ πρόσεχε φαύλῃ γυναικί (Proverbs 5:3); John 3:20; 5:29; James 3:16. \"Worthless\" keeps it apart from κακός \"bad\" and πονηρός \"evil\".")))
 
 (lemma "φαῦσις"
   (sense illumination
@@ -219,6 +225,8 @@
 
 (lemma "φεύγω" (sense flee (intransitive) (verb "flee" "fled" "fled") (gloss "flee" "fled" "flees" "fleeing") (why "To flee, run away (Genesis 14:10, the king of Sodom fled; Matthew 2:13).")))
 
+(lemma "φήμη" (sense fame (gloss "fame") (why "(LXX form supplied.) What is said of someone, report, fame: φήμη δὲ ἀγαθὴ πιαίνει ὀστᾶ (Proverbs 15:30); Matthew 9:26; Luke 4:14. \"Fame\" because ἀπαγγέλλω has \"report\".")))
+
 (lemma "φημί" (sense affirm (gloss "affirm" "affirmed" "affirms" "affirming") (why "To declare, say (Genesis 24:47, ἡ δὲ ἔφη; Matthew 4:7; Acts 26:24). \"Affirm\" keeps it apart from λέγω \"say\", λαλέω \"speak\" and ἀναγγέλλω \"declare\"; the readable layer may say \"said\".")))
 
 (lemma "Φθαιήλ" (sense name (gloss "Iphtah-el") (why "(LXX, supplied.) On Asher's border, ἐκ Γαὶ καὶ Φθαιήλ (Joshua 19:27), where the Hebrew has \"the valley of Iphtah-el\": the Greek makes the valley (Γαί) a name and keeps Iphtah-el without its first vowel; the same name, traditional English Iphtah-el. Indeclinable.")))
@@ -227,7 +235,13 @@
 
 (lemma "φθαρτός" (sense corruptible (gloss "corruptible") (why "Liable to decay, corruptible, the adjective of φθείρω \"corrupt\" (1 Corinthians 15:53-54; 1 Peter 1:18, 23): ὅτι φθαρτά ἐστιν ἐν αὐτοῖς, of blemished offerings from an alien's hand (Leviticus 22:25). (LXX form supplied.)")))
 
+(lemma "φθέγγομαι" (sense speak-forth (verb "speak forth" "spoke forth" "spoken forth") (gloss "speak forth" "spoke forth" "spoken forth" "speaks forth" "speaking forth") (why "(LXX form supplied.) To utter a sound, speak: ἔναντι δὲ αὐτοῦ φθέγγεσθε δόλον; (Job 13:7); Acts 4:18; 2 Peter 2:16, 18. \"Speak forth\" because ἀποφθέγγομαι has \"utter\", ἐπιφημίζω \"pronounce\" and κατεῖπον \"speak out\".")))
+
+(lemma "φθέγμα" (sense voicing (gloss "voicing" "voicings") (why "(LXX, supplied.) A sound uttered, an utterance: οὐδὲ γὰρ ὑμῶν φθέγμα ῥήματος ἀνέξομαι (Job 6:26). Voicing, because utterance belongs to ῥῆμα and voice to φωνή.")))
+
 (lemma "φθείρω" (sense corrupt (gloss "corrupt" "corrupted" "corrupts" "corrupting") (why "To corrupt, spoil, ruin (Genesis 6:11, the earth was corrupted; 1 Corinthians 15:33; 2 Corinthians 11:3). Kept apart from καταφθείρω \"ruin\" (6:12-17).")))
+
+(lemma "φθίνω" (sense wane (intransitive) (gloss "wane" "waned" "wanes" "waning") (why "(LXX, supplied.) To waste away, decline, of the moon: σελήνην δὲ φθίνουσαν (Job 31:26).")))
 
 (lemma "φθορά" (sense destruction (dative "with") (gloss "destruction") (why "Ruin, destruction, decay (Exodus 18:18, φθορᾷ καταφθαρήσῃ, \"with destruction you will be ruined\", the noun beside its verb; Romans 8:21; Galatians 6:8 \"corruption\"). \"Destruction\" because καταφθείρω has \"ruin\" and φθείρω \"corrupt\".")))
 
@@ -236,7 +250,11 @@
 (lemma "Φιθών" (sense name (person) (gloss "Pithon") (why "(LXX, supplied.) Son of Mica, of Saul's line (1 Chronicles 8:35; Φαιθών at 9:41). Greek Φιθών, indeclinable, the same name as the Hebrew; traditional English Pithon.")))
 (lemma "Φικόλ" (sense name (gloss "Phicol") (why "(LXX, supplied.) Abimelech's army commander (Genesis 21:22, 32; 26:26); traditional English Phicol.")))
 
+(lemma "φιλαμαρτήμων" (sense sin-loving (person) (gloss "sin-loving") (why "(LXX, supplied.) Fond of sin (φίλος + ἁμάρτημα): φιλαμαρτήμων χαίρει μάχαις (Proverbs 17:19b).")))
+
 (lemma "φιλανθρωπία" (sense love-for-mankind (gloss "love for mankind") (why "Love of man, kindness: ἧς ἔχομεν πρὸς πᾶν ἔθνος φιλανθρωπίας (Esther E:11); Acts 28:2; Titus 3:4. Rendered as a phrase to keep φίλος + ἄνθρωπος visible.")))
+
+(lemma "φιλεχθρέω" (sense love-enmity (intransitive) (gloss "love enmity" "loved enmity" "loves enmity" "loving enmity") (why "(LXX, supplied.) To be fond of quarreling: μὴ φιλεχθρήσῃς πρὸς ἄνθρωπον μάτην (Proverbs 3:30). φίλος + ἔχθρα, rendered by its parts; \"be hostile\" is ἐχθραίνω's.")))
 
 (lemma "φιλέω"
   (sense like
@@ -246,9 +264,17 @@
     (gloss "kiss" "kissed" "kisses" "kissing")
     (why "To kiss (Genesis 27:26-27, Isaac kissing Jacob; Matthew 26:48; Luke 22:47). The aorist forms of Genesis 27 carry this sense in the form rows.")))
 
+(lemma "φίλημα" (sense kiss (gloss "kiss" "kisses") (why "A kiss (φιλέω \"kiss\"): φιλησάτω με ἀπὸ φιλημάτων στόματος αὐτοῦ (Song 1:2); Luke 7:45; Romans 16:16 ἐν φιλήματι ἁγίῳ. It shares \"kiss\" with its verb φιλέω (and καταφιλέω), the part of speech telling them apart. (LXX form supplied.)")))
+
+(lemma "φιλία" (sense friendship (gloss "friendship" "friendships") (why "(LXX form supplied.) Friendship, love: ἔλαφος φιλίας (Proverbs 5:19); ἀπολαύσωμεν φιλίας (7:18); 19:7; 27:5; James 4:4. The noun of φίλος, φιλέω.")))
+
 (lemma "φιλογύνης" (sense lover-of-women (person) (plural "lovers of women") (gloss "lover of women" "lovers of women") (why "(LXX, supplied.) Fond of women (φίλος + γυνή): Καὶ ὁ βασιλεὺς Σαλωμὼν ἦν φιλογύνης (3 Kingdoms 11:1a). One Greek word rendered by the English phrase.")))
 
+(lemma "φιλονεικέω" (sense love-strife (verb "love strife" "loved strife" "loved strife") (gloss "love strife" "loved strife" "loves strife" "loving strife") (why "(LXX, supplied.) To love strife, be contentious (φίλος + νεῖκος \"strife\"): πάντας δὲ τοὺς μὴ φιλονεικοῦντας καλύπτει φιλία (Proverbs 10:12). The verb of φιλόνεικος (1 Corinthians 11:16).")))
+
 (lemma "φίλος" (sense friend (person) (gloss "friend" "friends") (why "A friend, one loved (Exodus 33:11, as anyone will speak πρὸς τὸν ἑαυτοῦ φίλον; Luke 11:5; John 15:13-15; James 2:23, Abraham the friend of God). The noun of φιλέω \"like\". (LXX form supplied.)")))
+
+(lemma "φιμός" (sense muzzle (gloss "muzzle" "muzzles") (why "(LXX, supplied.) A muzzle, a noose or curb: στένων πεπόρευμαι ἄνευ φιμοῦ (Job 30:28). It shares \"muzzle\" with its verb φιμόω, as the Greek noun and verb share a root; for the owner.")))
 
 (lemma "Φινεές"(sense name (gloss "Phinehas") (why "(LXX, supplied.) Eleazar's son by a daughter of Putiel (Exodus 6:25), Greek Φινεές; traditional English Phinehas.")))
 
@@ -307,6 +333,10 @@
 
 (lemma "φόνος" (sense killing (gloss "killing" "killings") (why "Killing, slaughter, murder (Exodus 5:3 θάνατος ἢ φόνος, \"death or killing\"; Mark 15:7; Romans 1:29). \"Killing\" keeps it apart from φονεύω \"murder\" and σφάζω \"slaughter\".")))
 
+(lemma "φορβεά" (sense halter (gloss "halter" "halters") (why "(LXX, supplied.) A halter, a feeding-bag strap: περιθήσεις δὲ φορβεὰν περὶ ῥῖνα αὐτοῦ; (Job 41:1).")))
+
+(lemma "φορεῖον" (sense litter (gloss "litter" "litters") (why "(LXX, supplied.) A litter, a carried couch (φέρω \"carry\"): φορεῖον ἐποίησεν ἑαυτῷ ὁ βασιλεὺς Σαλωμών (Song 3:9).")))
+
 (lemma "φορεύς" (sense carrier (gloss "carrier" "carriers") (why "(LXX, supplied.) A bearer, carrier (φέρω \"carry\"): the poles for carrying the altar (Exodus 27:6-7; 38). \"Carrier\" keeps it apart from ἀναφορεύς \"carrying pole\" (the ark's and the table's, 25) and μοχλός \"bar\". Tabernacle term.")))
 
 (lemma "φορέω" (sense wear (verb "wear" "wore" "worn") (gloss "wear" "wore" "worn" "wears" "wearing") (why "To bear regularly, wear (clothing): οὐ φορῶ αὐτό, I do not wear it, Esther of the crown (Esther C.27); Matthew 11:8; John 19:5; 1 Corinthians 15:49 (\"bear the image\"); James 2:3.")))
@@ -329,6 +359,11 @@
 
 (lemma "φραγμός" (sense fence (gloss "fence" "fences") (why "A fence, hedge, partition (Genesis 38:29, Τί διεκόπη διὰ σὲ φραγμός; at Perez's birth; Matthew 21:33; Ephesians 2:14).")))
 
+(lemma "φράζω" (sense explain (gloss "explain" "explained" "explains" "explaining") (why "(LXX form supplied.) To point out, tell plainly: ἐκδιήγησαι δὲ γῇ, ἐάν σοι φράσῃ (Job 12:8); Matthew 15:15 φράσον ἡμῖν τὴν παραβολήν.")))
+
+(lemma "φράσσω" (sense fence (gloss "fence" "fenced" "fences" "fencing") (why "To fence in, stop up: πεφραγμένη ἐν κρίνοις (Song 7:2); Romans 3:19 ἵνα πᾶν στόμα φραγῇ; Hebrews 11:33. It shares \"fence\" with its noun φραγμός and its compounds περιφράσσω, ἀναφράσσω. (LXX form supplied.)"))
+  (sense plug (gloss "plug" "plugged" "plugs" "plugging") (why "(LXX sense.) To stop up an opening: ὃς φράσσει τὰ ὦτα τοῦ μὴ ἐπακοῦσαι ἀσθενοῦς (Proverbs 21:13), of one plugging the ears; ὥσπερ εἴ τις πηγὴν φράσσοι (25:26), of a spring. \"Fence\" does not fit ears or a spring; \"plug\" because ἐμφράσσω has \"stop up\". Chosen by the form rows φράσσει and φράσσοι.")))
+
 (lemma "φρέαρ" (sense well (gloss "well" "wells") (why "A well, a dug water-pit (Genesis 16:14; 21:19; John 4:11-12). It shares the spelling \"well\" with the adverb εὖ; the alignment shows which.")))
 
 (lemma "Φουά" (sense name (gloss "Puvah") (why "(LXX, supplied.) A son of Issachar (Genesis 46:13), Greek Φουά; traditional English of Genesis, Puvah."))
@@ -339,6 +374,12 @@
 
 (lemma "Φούδ" (sense name (gloss "Put") (why "(LXX, supplied.) Ham's son (Genesis 10:6), Greek Φούδ; traditional English Put.")))
 
+(lemma "φρήν" (sense wit (gloss "wit" "wits") (why "(LXX form supplied.) The mind, sense, mostly plural: ὁ δὲ μοιχὸς δι’ ἔνδειαν φρενῶν (Proverbs 6:32), ἐνδεὴς φρενῶν \"lacking wits\" throughout Proverbs; 1 Corinthians 14:20. \"Wits\" keeps the tie to ἄφρων \"witless\"; διάνοια and νοῦς have \"mind\".")))
+
+(lemma "φρίκη" (sense horror (gloss "horror" "horrors") (why "(LXX, supplied.) A shuddering: φρίκη δέ μοι συνήντησεν καὶ τρόμος (Job 4:14). Horror, kept apart from φόβος \"fear\", τρόμος and the verb φρίσσω \"bristle\".")))
+
+(lemma "φρίσσω" (sense bristle (gloss "bristle" "bristled" "bristles" "bristling") (why "To bristle, shudder: ἔφριξαν δέ μου τρίχες καὶ σάρκες (Job 4:15), of hair standing; James 2:19 φρίσσουσιν. Bristle, because shudder belongs to πάλλω.")))
+
 (lemma "φρονέω" (sense think (verb "think" "thought" "thought") (gloss "think" "thought" "thinks" "thinking") (why "To have understanding, think, be minded: οὐκ ἐφρόνησαν συνιέναι (Deuteronomy 32:29); Matthew 16:23; Romans 8:5; 12:3; Philippians 2:5. Beside φρόνιμος. (LXX form supplied.)")))
 
 (lemma "φρόνησις" (sense prudence (gloss "prudence") (why "Practical wisdom, prudence, presence of mind (φρονέω): οὐκ ἦν ἐν αὐτοῖς φρόνησις οὐδεμία (Joshua 5:1), the kings left without a plan; Luke 1:17; Ephesians 1:8. \"Prudence\" keeps it apart from σοφία \"wisdom\" and σύνεσις \"understanding\".")))
@@ -348,11 +389,15 @@
     (gloss "prudent")
     (why "(Supplied in Genesis 3:1, a superlative.) Prudent, sensible, shrewd. Genesis 3:1 calls the serpent φρονιμώτατος, \"most prudent\", where translations from the Hebrew have \"crafty\"; Matthew 10:16 (\"be prudent as the serpents\") uses the same word. One gloss keeps the echo.")))
 
+(lemma "φροντίς" (sense concern (gloss "concern" "concerns") (why "(LXX, supplied.) Thought, care: ἐκ δὲ μερίμνης καὶ φροντίδος ἀναφανεῖταί σοι εἰρήνη (Job 11:18); ἐν φροντίδι (15:20). \"Concern\" because μέριμνα has \"anxiety\" and ἐπιμέλεια \"care\".")))
+
 (lemma "φρουρά" (sense garrison (gloss "garrison" "garrisons") (why "(LXX, supplied.) A guard, a garrison (φρουρέω \"guard\", 2 Corinthians 11:32): καὶ ἔθετο Δαυεὶδ φρουρὰν ἐν Συρίᾳ (2 Kingdoms 8:6, 14). \"Garrison\" keeps it apart from φύλαξ \"guard\" and φυλακή.")))
 
 (lemma "φροντίζω" (sense worry (gloss "worry" "worried" "worries" "worrying") (why "(LXX, supplied.) To think about, be anxious, take care (φροντίς \"thought\"): μὴ ... φροντίζει περὶ ἡμῶν, lest Saul's father worry about them (1 Kingdoms 9:5); Titus 3:8, \"take care to\". \"Worry\" keeps it apart from μεριμνάω and φρονέω.")))
 
 (lemma "Φρουραί" (sense name (gloss "Purim") (why "(LXX, supplied.) The name of the feast of the lots: ἐπεκλήθησαν αἱ ἡμέραι αὗται Φρουραὶ διὰ τοὺς κλήρους, ὅτι τῇ διαλέκτῳ αὐτῶν καλοῦνται Φρουραί (Esther 9:26; 9:28-29; F:11). Swete's text spells it Φρουραί (like the Greek word for guards), but the verse says it is the name in their own language for the lots, the Hebrew Purim; so the traditional English Purim. Indeclinable (τῶν Φρουραί). For the owner: a transliteration, Phrourai, is the alternative.")))
+
+(lemma "φρύγανον" (sense dry-stick (gloss "dry stick" "dry sticks") (why "(LXX, supplied.) Dry sticks, brushwood: οἱ ὑπὸ φρύγανα ἄγρια διῃτῶντο (Job 30:7); Acts 28:3 φρυγάνων πλῆθος. \"Dry stick\" because ξύλον has \"tree\" and \"timber\".")))
 
 (lemma "φρύγω" (sense parch (gloss "parch" "parched" "parches" "parching") (why "(LXX, supplied.) To roast, parch grain at the fire (Leviticus 2:14 νέα πεφρυγμένα χίδρα, \"new parched grits\"). \"Parch\" keeps it apart from ὀπτάω \"bake\" and ὀπτός \"roasted\".")))
 
@@ -370,9 +415,11 @@
 
 (lemma "φύλαγμα" (sense observance (gloss "observance" "observances") (why "(LXX, supplied.) A thing to be guarded, kept (φυλάσσω \"guard\"): φυλάξεσθε τὰ φυλάγματα Κυρίου, \"you will guard the observances of [the] Lord\" (Leviticus 8:35). \"Observance\" keeps it apart from φυλακή \"custody\" and from ἐντολή, πρόσταγμα and δικαίωμα.")))
 
-(lemma "φυλακή" (sense custody (gloss "custody") (why "Guarding, custody, and the place of it (Genesis 40:3-7; 41:10 ἐν φυλακῇ; Matthew 14:3; Acts 12:4). \"Custody\" keeps it apart from δεσμωτήριον \"prison\" and φύλαξ \"guard\"; a watch of the night (Matthew 14:25) will be its own sense."))
+(lemma "φυλακή" (sense custody (gloss "custody" "custodies")(why "Guarding, custody, and the place of it (Genesis 40:3-7; 41:10 ἐν φυλακῇ; Matthew 14:3; Acts 12:4). \"Custody\" keeps it apart from δεσμωτήριον \"prison\" and φύλαξ \"guard\"; a watch of the night (Matthew 14:25) will be its own sense."))
   (sense watch (gloss "watch" "watches") (why "A watch of the night, one of its guarded divisions (Exodus 14:24, ἐν τῇ φυλακῇ τῇ ἑωθινῇ, the daybreak watch; Matthew 14:25, the fourth watch of the night; Luke 12:38). The noun \"watch\"; τηρέω has the verb. Chosen by word override."))
   (sense duty (gloss "duty" "duties") (why "A charge kept, a duty of guarding: the Levites φυλάξουσιν τὰς φυλακὰς αὐτοῦ, \"will guard his duties\" (Numbers 3:7-8, 28, 32, 38), and ἡ φυλακὴ υἱῶν Γεδσών, the things in the Gershonites' charge (3:25, 31, 36; 4:28, 32; Leviticus 8:35; Numbers 1:53). \"Custody\" would read as imprisonment; \"charge\" is αἰτία's. Chosen by word override.")))
+
+(lemma "φυλάκισσα" (sense keeper (person) (gloss "keeper" "keepers") (why "(LXX, supplied.) A woman who keeps watch, a keeper (φύλαξ \"guard\"): ἔθεντό με φυλάκισσαν ἐν ἀμπελῶσιν (Song 1:6). \"Keeper\" because \"guard\" is φύλαξ's; the feminine shows only in the Greek.")))
 
 (lemma "φύλαξ" (sense guard (person) (gloss "guard" "guards") (why "A guard, keeper (Acts 5:23): the noun of φυλάσσω \"guard\". Genesis 4:9 \"Am I the guard of my brother?\".")))
 
@@ -401,6 +448,8 @@
 (lemma "φυράω" (sense knead (gloss "knead" "kneaded" "kneads" "kneading") (why "(LXX, supplied.) To mix, knead dough (Genesis 18:6 φύρασον τρία μέτρα σεμιδάλεως). The noun φύραμα \"lump\" (Romans 9:21; 1 Corinthians 5:6-7) is from the same root.")))
 
 (lemma "φύρω" (sense smear (gloss "smear" "smeared" "smears" "smearing") (why "(LXX, supplied.) To mix up, mix something wet with something, and so to soil, smear: Ἀμεσσαεὶ πεφυρμένος ἐν τῷ αἵματι (2 Kingdoms 20:12), Amasa lying in his blood. \"Smear\" keeps it apart from φυράω \"knead\" and μολύνω \"stain\".")))
+
+(lemma "φυσητήρ" (sense bellows (plural "bellows") (gloss "bellows") (why "(LXX, supplied.) A bellows (φυσάω \"blow\"): ἢ ὥσπερ φυσητὴρ χαλκέως ἐρρηγώς (Job 32:19), a smith's bellows burst. The English is singular and plural alike.")))
 
 (lemma "φυτεία" (sense planting (gloss "planting" "plantings") (why "A planting, a plant (Matthew 15:13 πᾶσα φυτεία): φυτεία ἀμπελώνων (4 Kingdoms 19:29). Kept apart from φυτεύω \"plant\" by the noun ending.")))
 
@@ -431,3 +480,5 @@
   (sense luminary
     (gloss "luminary" "luminaries")
     (why "(Some forms supplied.) A light-giver, a luminary (Genesis 1:14-16; Philippians 2:15, \"you shine as luminaries in the world\"). Kept apart from φῶς \"light\" in both layers.")))
+
+(lemma "φωτισμός" (sense enlightenment (gloss "enlightenment") (why "A lighting up, illumination: εἰς φωτισμὸν μὴ ἔλθοι (Job 3:9); 2 Corinthians 4:4, 6 τὸν φωτισμὸν τοῦ εὐαγγελίου. Enlightenment, because illumination belongs to φαῦσις and the verb φωτίζω is \"illuminate\".")))

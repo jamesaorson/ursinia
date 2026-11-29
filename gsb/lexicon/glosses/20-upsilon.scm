@@ -6,9 +6,15 @@
 
 (lemma "ὑάκινθος" (sense blue (gloss "blue") (why "(LXX, supplied.) Hyacinth, the flower and its color: in the tabernacle and priestly chapters the blue-violet dyed yarn or cloth, named with πορφύρα \"purple\", κόκκινος \"scarlet\" and βύσσος \"fine linen\" (Exodus 25:4; 26:1; 28:5 τὸν ὑάκινθον καὶ τὴν πορφύραν; 28:8, 33, 37). \"Blue\" used as a noun (\"the blue\", \"of blue\"), like \"the purple\" and \"the scarlet\"; the adjective ὑακίνθινος shares it. Use this English in every tabernacle chapter (Exodus 25-31, 35-40). The gem (Revelation 21:20, jacinth) will be its own sense.")))
 
+(lemma "ὕαλος" (sense glass (gloss "glass") (why "Glass, a costly thing in antiquity: οὐκ ἰσωθήσεται αὐτῇ χρυσίον καὶ ὕαλος (Job 28:17); Revelation 21:18, 21 ὕαλος καθαρός. (LXX form supplied.)")))
+
 (lemma "ὑβρίζω" (sense insult (gloss "insult" "insulted" "insults" "insulting") (why "To treat with insolence (ὕβρις), outrage, insult (Matthew 22:6; Luke 18:32; 1 Thessalonians 2:2): Israel to Judah, ἵνα τί τοῦτο ὕβρισάς με (2 Kingdoms 19:43). \"Insult\" keeps it apart from the noun's \"insolence\" and from ἀτιμάζω \"dishonor\".")))
 
 (lemma "ὕβρις" (sense insolence (gloss "insolence") (why "Insolence, outrage (Leviticus 26:19 συντρίψω τὴν ὕβριν τῆς ὑπερηφανίας ὑμῶν; Acts 27:10, 21, of damage; 2 Corinthians 12:10). \"Insolence\" because ὑπερηφανία has \"arrogance\". (LXX form supplied.)")))
+
+(lemma "ὑβριστής" (sense insulter (person) (gloss "insulter" "insulters") (why "(LXX form supplied.) An insolent, violent man: ὀφθαλμὸς ὑβριστοῦ (Proverbs 6:17; Romans 1:30; 1 Timothy 1:13). The agent noun of ὑβρίζω \"insult\", so \"insulter\"; \"insolent\" is the adjective ὑβριστικός's.")))
+
+(lemma "ὑβριστικός" (sense insolent (gloss "insolent") (why "(LXX, supplied.) Given to insolence: ὑβριστικὸν μέθη (Proverbs 20:1). The adjective of ὕβρις \"insolence\", so the same English stem; kept apart from ὑπερήφανος \"arrogant\".")))
 
 (lemma "ὑγιάζω" (sense make-healthy (verb "make healthy" "made healthy" "made healthy") (gloss "make healthy" "made healthy" "makes healthy" "making healthy") (why "(LXX, supplied.) To make sound, heal; passive, to be made healthy, of a sore or burn that has healed over (Leviticus 13:18 ἕλκος, καὶ ὑγιασθῇ; 13:24 τὸ ὑγιασθέν). It shares \"healthy\" with ὑγιαίνω \"be healthy\" and ὑγιής, its kin; \"heal\" is ἰάομαι's."))
   (sense become-healthy (intransitive) (verb "become healthy" "became healthy" "become healthy") (gloss "become healthy" "became healthy" "becomes healthy" "becoming healthy") (why "(LXX, supplied.) The intransitive perfect: ὑγίακεν τὸ θραῦσμα, \"the fracture has become healthy\" (Leviticus 13:37).")))
@@ -18,6 +24,10 @@
 (lemma "ὑγίεια" (sense health (gloss "health") (why "(LXX, supplied.) Health, soundness (Genesis 42:15-16 νὴ τὴν ὑγίαν Φαραώ, Joseph swearing by Pharaoh's health; Swete spells ὑγίαν). The noun of ὑγιαίνω.")))
 
 (lemma "ὑγιής" (sense healthy (gloss "healthy") (why "Sound, healthy, whole: ὁ χρὼς ὁ ὑγιής \"the healthy skin\" (Leviticus 13:10, 15-16; Matthew 12:13; John 5:6-15). It shares \"healthy\" with ὑγιαίνω \"be healthy\", its verb.")))
+
+(lemma "ὑγιῶς" (sense soundly (gloss "soundly") (why "(LXX, supplied.) Soundly, healthily (ὑγιής \"whole\"): κρῖνε πάντας ὑγιῶς (Proverbs 31:8).")))
+
+(lemma "ὑγραίνω" (sense make-wet (verb "make wet" "made wet" "made wet") (gloss "make wet" "made wet" "makes wet" "making wet") (why "(LXX, supplied.) To wet, moisten: ἀπὸ ψεκάδων ὀρέων ὑγραίνονται (Job 24:8), they are made wet by the mountain showers.")))
 
 (lemma "ὑγρός" (sense moist (gloss "moist") (why "Moist, green, still full of sap (Luke 23:31 ἐν ὑγρῷ ξύλῳ, \"in the green wood\"): νευραὶ ὑγραί, bowstrings not yet dried (Judges 16:7-8). (LXX form supplied.)")))
 
@@ -38,9 +48,15 @@
     (gloss "water" "waters")
     (why "Water. The Greek number is kept: singular \"water\" in Genesis 1:2-9, plural \"waters\" from 1:10.")))
 
+(lemma "ὑετίζω" (sense send-rain (verb "send rain" "sent rain" "sent rain") (gloss "send rain" "sent rain" "sends rain" "sending rain") (why "(LXX, supplied.) To rain, make rain: τοῦ ὑετίσαι ἐπὶ γῆν (Job 38:26). The verb of ὑετός \"rain\"; \"send rain\" because βρέχω has \"rain\".")))
+
 (lemma "ὑετός" (sense rain (gloss "rain" "rains") (why "Rain (Genesis 7:4, 12; 8:2; Acts 14:17; James 5:7, 18). The noun shares \"rain\" with the verb βρέχω (Genesis 2:5); English has one word for both.")))
 
 (lemma "υἱός" (sense son (person) (owner person) (gloss "son" "sons") (why "Son.")))
+
+(lemma "ὕλη" (sense brushwood (plural "brushwood") (gloss "brushwood") (why "Wood, timber, material for fire: καὶ τότε γνώσονται ποῦ ἔστιν αὐτῶν ἡ ὕλη (Job 19:29), where wrath comes like fire; James 3:5 ἡλίκον πῦρ ἡλίκην ὕλην ἀνάπτει. \"Brushwood\" keeps the fuel of the image in both places; ξύλον has \"wood\". For the owner.")))
+
+(lemma "ὑλώδης" (sense wooded (gloss "wooded") (why "(LXX, supplied.) Woody, overgrown with wood (ὕλη): ὅτε ἤμην ὑλώδης λίαν (Job 29:5), Job remembering his prosperity. Unsure of the figure (luxuriant, thriving); the word is rendered as it stands.")))
 
 (lemma "ὑμέτερος" (sense your (gloss "your") (why "The possessive adjective of ὑμεῖς, \"your\" (Genesis 9:5, τὸ ὑμέτερον αἷμα; John 7:6; 15:20). It shares \"your\" with the genitive ὑμῶν, as English has one word for both.")))
 
@@ -51,6 +67,8 @@
 (lemma "ὑμνῳδέω" (sense sing-hymns (intransitive) (verb "sing hymns" "sang hymns" "sung hymns") (gloss "sing hymns" "sang hymns" "sung hymns" "sings hymns" "singing hymns") (why "(LXX, supplied.) To sing hymns (ὕμνος + ᾠδή): πάντες οὗτοι ... ὑμνῳδοῦντες ἐν οἴκῳ θεοῦ (1 Chronicles 25:6). Kept apart from ὑμνέω \"hymn\" and ᾄδω \"sing\"; the phrase shares \"sing\" with ᾄδω, unavoidably.")))
 
 (lemma "ὑπάγω"(sense draw-back (verb "draw back" "drew back" "drawn back") (gloss "draw back" "drew back" "drawn back" "draws back" "drawing back") (why "To lead under, draw away; transitive in Exodus 14:21 (ὑπήγαγεν Κύριος τὴν θάλασσαν ἐν ἀνέμῳ νότῳ βιαίῳ, the Lord drew the sea back with the wind). The New Testament's intransitive \"go away\" (John 7:33) will be its own sense.")))
+
+(lemma "ὕπαιθρος" (sense open-air (gloss "open-air") (why "(LXX, supplied.) Under the open sky: κρεῖσσον οἰκεῖν ἐπὶ γωνίας ὑπαίθρου (Proverbs 21:9). Two endings (feminine γωνίας).")))
 
 (lemma "ὑπακοή" (sense obedience (gloss "obedience" "obediences") (why "A listening under, obedience, the noun of ὑπακούω \"obey\" (Romans 5:19; 2 Corinthians 10:5). In 2 Kingdoms 22:36 ἡ ὑπακοή σου ἐπλήθυνέν με is God's hearkening to David; the gloss keeps the noun with its verb. (LXX form supplied.)")))
 
@@ -86,7 +104,15 @@
 
 (lemma "ὑπερβαίνω" (sense step-over (verb "step over" "stepped over" "stepped over") (gloss "step over" "stepped over" "steps over" "stepping over") (why "(LXX, supplied.) To step over, go beyond (1 Thessalonians 4:6, of wronging a brother): ὑπερβαίνοντες ὑπερβαίνουσιν (1 Kingdoms 5:5), the priests of Dagon stepping over the threshold step.")) (sense go-beyond (verb "go beyond" "went beyond" "gone beyond") (gloss "go beyond" "went beyond" "goes beyond" "going beyond" "gone beyond") (why "(LXX, supplied.) Of a runner, to pass beyond another, outrun: ἔδραμεν Ἀχειμάας ... καὶ ὑπερέβη τὸν Χουσεί (2 Kingdoms 18:23). \"Step over\" would say he stepped over Hushai; \"go beyond\" is the verb's other plain sense (1 Thessalonians 4:6).")))
 
+(lemma "ὑπερβαλλόντως" (sense surpassingly (gloss "surpassingly") (why "(LXX form supplied.) Beyond measure: ὀλίγα ὧν ἡμάρτηκας μεμαστίγωσαι, μεγάλως ὑπερβαλλόντως λελάληκας (Job 15:11); 2 Corinthians 11:23 ἐν πληγαῖς ὑπερβαλλόντως. The adverb of ὑπερβάλλω.")))
+
+(lemma "ὑπερείδω" (sense underprop (verb "underprop" "underpropped" "underpropped") (gloss "underprop" "underpropped" "underprops" "underpropping") (why "(LXX, supplied.) To set under as a support, prop up (ὑπό + ἐρείδω \"fix\"): ἡ σοφία ᾠκοδόμησεν ἑαυτῇ οἶκον καὶ ὑπήρεισεν στύλους ἑπτά (Proverbs 9:1). \"Underprop\" because \"prop\" is στήριγμα's.")))
+
+(lemma "ὑπερεκχέω" (sense pour-out-over (verb "pour out over" "poured out over" "poured out over") (gloss "pour out over" "poured out over" "pours out over" "pouring out over") (why "(LXX, supplied.) To pour out so as to overflow: μὴ ὑπερεκχείσθω σοι ὕδατα ἐκ τῆς σῆς πηγῆς (Proverbs 5:16). ἐκχέω \"pour out\" with \"over\" for ὑπέρ; Luke 6:38 has ὑπερεκχυννόμενον.")))
+
 (lemma "ὑπερέχω" (sense surpass (genitive "") (gloss "surpass" "surpassed" "surpasses" "surpassing") (why "To hold above, rise above, surpass, with the genitive (Genesis 25:23 λαὸς λαοῦ ὑπερέξει, \"people will surpass people\"; Philippians 2:3; 4:7; Romans 13:1).")))
+
+(lemma "ὑπερηφανεύομαι" (sense act-haughtily (intransitive) (verb "act haughtily" "acted haughtily" "acted haughtily") (gloss "act haughtily" "acted haughtily" "acts haughtily" "acting haughtily") (why "(LXX, supplied.) To be proud, carry oneself above others: καὶ ἐρεῖς Ὑπερηφανεύσατο (Job 22:29). \"Act haughtily\" because ὑπερήφανος has \"arrogant\".")))
 
 (lemma "ὑπερηφανέω" (sense act-arrogantly (verb "act arrogantly" "acted arrogantly" "acted arrogantly") (gloss "act arrogantly" "acted arrogantly" "acts arrogantly" "acting arrogantly") (why "(LXX, supplied.) To be overweening, behave arrogantly (ὑπερήφανος \"arrogant\"): ὅτι ὑπερηφάνησαν ἐπ’ αὐτούς (2 Esdras 19:10), the Egyptians against Israel.")))
 
@@ -96,6 +122,8 @@
 
 (lemma "ὑπερισχύω" (sense overpower (genitive "") (gloss "overpower" "overpowered" "overpowers" "overpowering") (why "(LXX, supplied.) To be stronger, prevail over (Genesis 49:26, the blessings of your father ὑπερίσχυσεν above the blessings of lasting mountains). \"Overpower\" because ὑπερέχω has \"surpass\" and ἐπικρατέω \"prevail\".")))
 
+(lemma "ὑπέρκειμαι" (sense lie-above (intransitive) (verb "lie above" "lay above" "lain above") (gloss "lie above" "lay above" "lain above" "lies above" "lying above") (why "(LXX, supplied.) To lie above, and so to surpass (ὑπέρ + κεῖμαι \"lie\"): σὺ δὲ ὑπέρκεισαι καὶ ὑπερῆρας πάσας (Proverbs 31:29). The literal \"lie above\" keeps κεῖμαι's English.")))
+
 (lemma "ὑπερμεγέθης" (sense huge (gloss "huge") (why "(LXX, supplied.) Exceedingly great in size (ὑπέρ + μέγεθος): ἦν ἀνὴρ ὑπερμεγέθης (1 Chronicles 20:6), the man of Gath with six fingers on each hand, where the Hebrew has \"a man of stature\". One English word for the compound, kept apart from μέγας \"great\".")))
 
 (lemma "ὑπέρογκος" (sense excessive (gloss "excessive") (why "Of excessive size, too great, too weighty (Exodus 18:22, 26, τὸ ῥῆμα τὸ ὑπέρογκον, the cases too hard for the lower judges; 2 Peter 2:18; Jude 16, \"swelling\" words).")))
@@ -104,9 +132,13 @@
 
 (lemma "ὑπερόρασις" (sense disdain (gloss "disdain") (why "(LXX, supplied.) An overlooking, a looking down on (ὑπεροράω \"overlook\"): μὴ ὑπεροράσει ὑπεριδοῦσα ἐποίησά σοι οὕτως; (Numbers 22:30), the donkey to Balaam, the noun beside its own verb. \"Disdain\", since \"overlooking\" is already the verb's participle.")))
 
+(lemma "ὕπερος" (sense pestle (gloss "pestle" "pestles") (why "(LXX, supplied.) A pestle: ὕστερον περιπατήσεις γυμνότερος ὑπέρου (Proverbs 23:31), more naked than a pestle. For the owner: κοπανίζω's gloss \"pestle\" is the verb (to pound), this is the noun; English has no other plain word.")))
+
 (lemma "ὑπέροψις" (sense contempt (dative "with") (gloss "contempt") (why "(LXX, supplied.) Contempt, a looking past: ἐὰν δὲ ὑπερόψει ὑπερίδωσιν, the noun beside its own verb ὑπεροράω \"overlook\" (Leviticus 20:4). \"Contempt\" because \"disdain\" is the like noun ὑπερόρασις's (Numbers 22:30) and \"overlooking\" the verb's participle.")))
 
 (lemma "ὑπεροράω" (sense overlook (gloss "overlook" "overlooked" "overlooks" "overlooking") (why "To look past, disregard, overlook (Genesis 42:21 ὑπερίδομεν τὴν θλίψιν τῆς ψυχῆς αὐτοῦ; Acts 17:30).")))
+
+(lemma "ὑπερτίθημι" (sense put-off (verb "put off" "put off" "put off") (gloss "put off" "puts off" "putting off") (why "(LXX, supplied.) Middle, to put off, postpone, set aside: ὑπερτίθενται λογισμοὺς οἱ μὴ τιμῶντες συνέδρια (Proverbs 15:22).")))
 
 (lemma "ὑπερχαρής" (sense overjoyed (gloss "overjoyed") (why "(LXX, supplied.) Exceedingly glad (ὑπέρ + χαίρω): Haman went out ὑπερχαρὴς εὐφραινόμενος (Esther 5:9).")))
 
@@ -114,7 +146,13 @@
 
 (lemma "ὑπερῷον" (sense upper-room (gloss "upper room" "upper rooms") (why "The upper story, a room on the roof (ὑπέρ \"above\"): Eglon sat ἐν τῷ ὑπερῴῳ τῷ θερινῷ (Judges 3:20, 23-25); Acts 1:13; 9:37, 39; 20:8. Traditional English \"upper room\". (LXX form supplied.)")))
 
+(lemma "ὑπεύθυνος" (sense accountable (gloss "accountable") (why "(LXX, supplied.) Answerable, liable to: καὶ ὑπεύθυνοι ἐγένοντο ἐλέγχοις (Proverbs 1:23). \"Accountable\" because ἔνοχος has \"liable\".")))
+
 (lemma "ὑπήκοος" (sense obedient (genitive "to") (gloss "obedient") (why "Listening under, obedient, subject (ὑπακούω \"obey\"): a city that opens to Israel ἔσονταί σοι φορολόγητοι καὶ ὑπήκοοί σου (Deuteronomy 20:11); Acts 7:39; 2 Corinthians 2:9; Philippians 2:8. Its opposite ἀνήκοος is \"disobedient\".")))
+
+(lemma "ὑπηρεσία" (sense servantry (gloss "servantry") (why "(LXX, supplied.) Service, and so the body of servants who give it: καὶ ὑπηρεσία πολλὴ σφόδρα (Job 1:3). Servantry, the collective noun, keeps it apart from λατρεία \"service\", θεραπεία \"retinue\" and οἰκεσία \"household\".")))
+
+(lemma "ὑπηρέτης" (sense underling (person) (gloss "underling" "underlings") (why "(LXX form supplied.) An under-rower, and so a subordinate, servant, attendant, officer: δεκτὸς βασιλεῖ ὑπηρέτης νοήμων (Proverbs 14:35); Matthew 5:25; John 18:3; Acts 13:5. \"Underling\" (one under another) because θεράπων has \"attendant\", ὑπουργός \"assistant\", διάκονος \"aide\" and δοῦλος, οἰκέτης the words for slave and servant. For the owner: \"underling\" can sound disparaging.")))
 
 (lemma "ὑπνόω"
   (sense sleep
@@ -122,6 +160,8 @@
     (why "(LXX, supplied.) To fall asleep, sleep (Genesis 2:21). Not in the New Testament, which uses καθεύδω and κοιμάομαι; those will need distinct glosses.")))
 
 (lemma "ὕπνος" (sense sleep (gloss "sleep") (why "Sleep (Genesis 28:16 ἐξηγέρθη Ἰακὼβ ἀπὸ τοῦ ὕπνου αὐτοῦ; Matthew 1:24; Romans 13:11). It shares \"sleep\" with its verb ὑπνόω, as the Greek shares the root. (LXX form supplied.)")))
+
+(lemma "ὑπνώδης" (sense drowsy (gloss "drowsy") (why "(LXX, supplied.) Sleepy: πᾶς ὑπνώδης (Proverbs 23:21). From ὕπνος \"sleep\"; kept apart from νυστάζω \"doze\".")))
 
 (lemma "ὑπό" (sense under (gloss "under") (why "With the accusative: under, beneath (Genesis 18:4, 8 ὑπὸ τὸ δένδρον; John 1:48, under the fig tree). With the genitive of the agent (\"by\") it will take its own sense."))
   (sense by (object-case "G") (gloss "by") (why "With the genitive: the agent, \"by\" (Genesis 26:29 εὐλογητὸς ὑπὸ Κυρίου, \"blessed by [the] Lord\"; Matthew 1:22; 4:1). The generator picks it for a genitive object. It shares \"by\" with κατά of place (Genesis 21:14); English has no other word for the agent.")))
@@ -151,7 +191,12 @@
 
 (lemma "ὑποκάτωθεν" (sense from-under (gloss "from under") (why "(LXX, supplied.) From beneath, from under, with the genitive (Deuteronomy 9:14, ἐξαλείψω τὸ ὄνομα αὐτῶν ὑποκάτωθεν τοῦ οὐρανοῦ). ὑποκάτω \"under\" with -θεν \"from\".")))
 
-(lemma "ὑπολαμβάνω" (sense think (verb "think" "thought" "thought") (gloss "think" "thought" "thinks" "thinking") (why "To take up; to take a thing as so, suppose, think: ὅτι ἐὰν ὑπολάβῃς κατισχῦσαι ἐν τούτοις (2 Chronicles 25:8); Luke 7:43 Ὑπολαμβάνω ὅτι ᾧ τὸ πλεῖον. \"Think\" keeps it apart from οἴομαι \"suppose\"; the New Testament's \"take up\" (Acts 1:9) and \"reply\" (Luke 10:30) will be their own senses. (LXX form supplied.)")))
+(lemma "ὑπόκειμαι" (sense lie-under (verb "lie under" "lay under" "lain under") (gloss "lie under" "lay under" "lain under" "lies under" "lying under") (why "(LXX, supplied.) To lie under, be put in place of: εἰ ὑπέκειτό γε ἡ ψυχὴ ὑμῶν ἀντὶ τῆς ἐμῆς (Job 16:4). Built on κεῖμαι \"lie\", as πρόκειμαι \"lie forth\".")))
+
+(lemma "ὑποκριτής" (sense hypocrite (person) (gloss "hypocrite" "hypocrites") (why "A stage actor, a pretender: βασιλεύων ἄνθρωπον ὑποκριτήν (Job 34:30; ὑποκριταὶ καρδίᾳ 36:13); Matthew 6:2, 5, 16; 23:13-29. \"Hypocrite\", the traditional English of the Gospels, which transliterates the Greek. (LXX form supplied.)")))
+
+(lemma "ὑπολαμβάνω" (sense think (verb "think" "thought" "thought") (gloss "think" "thought" "thinks" "thinking") (why "To take up; to take a thing as so, suppose, think: ὅτι ἐὰν ὑπολάβῃς κατισχῦσαι ἐν τούτοις (2 Chronicles 25:8); Luke 7:43 Ὑπολαμβάνω ὅτι ᾧ τὸ πλεῖον. \"Think\" keeps it apart from οἴομαι \"suppose\"; the New Testament's \"take up\" (Acts 1:9) and \"reply\" (Luke 10:30) will be their own senses. (LXX form supplied.)"))
+  (sense respond (gloss "respond" "responded" "responds" "responding") (why "(LXX sense.) To take up the word, respond: the opening of every speech in Job, Ὑπολαβὼν δὲ ὁ διάβολος εἶπεν (Job 2:4), Ὑπολαβὼν δὲ Ἐλιφάς ... λέγει (4:1); Luke 10:30 ὑπολαβὼν ὁ Ἰησοῦς εἶπεν. \"Having thought said\" misreads it. \"Respond\" because \"reply\" is ἀντερῶ's (ἀντιλέγω) and \"answer\" ἀποκρίνομαι's; \"take up\" is ἀναλαμβάνω's.")))
 
 (lemma "ὑπόλειμμα" (sense residue (gloss "residue" "residues") (why "What is left over, a residue (ὑπολείπω \"leave remaining\"): Ἰδοὺ ὑπόλιμμα, the portion kept back for Saul (1 Kingdoms 9:24, Swete ὑπόλιμμα, ι for ει); Romans 9:27 τὸ ὑπόλειμμα σωθήσεται. \"Residue\" keeps it apart from κατάλειμμα \"remnant\", κατάλειψις \"remainder\" and ἐπίλοιπος \"leftover\".")))
 
@@ -172,7 +217,13 @@
 
 (lemma "ὑπομονή" (sense endurance (gloss "endurance") (why "Steadfast remaining, endurance (Luke 21:19; Romans 5:3-4; Hebrews 12:1): ὡς σκιὰ αἱ ἡμέραι ἡμῶν ἐπὶ γῆς καὶ οὐκ ἔστιν ὑπομονή (1 Chronicles 29:15), our days have no abiding.")))
 
+(lemma "ὑποπίπτω" (sense fall-under (verb "fall under" "fell under" "fallen under") (gloss "fall under" "fell under" "fallen under" "falls under" "falling under") (why "(LXX, supplied.) To fall under, and so to be submissive, yield: ἀπόκρισις δὲ ὑποπίπτουσα ἀποστρέφει θυμόν (Proverbs 15:1), the soft answer. The literal \"fall under\" keeps the image; ἐπιδίδωμι has \"yield\".")))
+
 (lemma "ὑποπυρρίζω"(sense turn-reddish (intransitive) (verb "turn reddish" "turned reddish" "turned reddish") (gloss "turn reddish" "turned reddish" "turns reddish" "turning reddish") (why "(LXX, supplied.) To be slightly red (ὑπο- \"somewhat\" + πυρρίζω \"turn red\"), of a healed burn: ὑποπυρρίζον ἢ ἔκλευκον (Leviticus 13:24).")))
+
+(lemma "ὑποσκελίζω" (sense trip-up (verb "trip up" "tripped up" "tripped up") (gloss "trip up" "tripped up" "trips up" "tripping up") (why "(LXX, supplied.) To trip by the legs (ὑπό + σκέλος \"leg\"), overthrow: ὁ δὲ ... σκολιάζων ὑποσκελισθήσεται (Proverbs 10:8).")))
+
+(lemma "ὑποσκέλισμα" (sense tripping (gloss "tripping" "trippings") (why "(LXX, supplied.) A tripping up, a fall: ἐν δὲ τῷ ὑποσκελίσματι αὐτοῦ μὴ ἐπαίρου (Proverbs 24:17). From ὑποσκελίζω.")))
 
 (lemma "ὑπόστασις" (sense substance (gloss "substance" "substances") (why "What stands under, a foundation, substance; and so what one must bear up under: Deuteronomy 1:12 πῶς δυνήσομαι μόνος φέρειν τὸν κόπον ὑμῶν καὶ τὴν ὑπόστασιν ὑμῶν; Hebrews 1:3; 11:1; 2 Corinthians 9:4. \"Substance\" keeps the word's own image in both testaments.")))
 
@@ -200,16 +251,27 @@
 
 (lemma "ὑποχωρέω" (sense give-ground (intransitive) (verb "give ground" "gave ground" "given ground") (gloss "give ground" "gave ground" "given ground" "gives ground" "giving ground") (why "(LXX, supplied.) To go back, retire before an enemy (ὑπό + χωρέω \"make room\"): ἐν τῷ αὐτοὺς ὑποχωρῆσαι (Judges 20:37), Israel's feigned retreat before Gibeah; Luke 5:16; 9:10, withdrawing. \"Give ground\" keeps it apart from ἀναχωρέω \"retreat\" and ἀφίστημι \"withdraw\".")))
 
+(lemma "ὑπτιάζω" (sense turn-upward (verb "turn upward" "turned upward" "turned upward") (gloss "turn upward" "turned upward" "turns upward" "turning upward") (why "(LXX, supplied.) To lay on the back, turn palm up: ὑπτιάζεις δὲ χεῖρας πρὸς αὐτόν (Job 11:13), the hands spread in prayer. \"Turn upward\" because ἐκτείνω is \"stretch out\".")))
+
+(lemma "ὕπτιος" (sense flat (gloss "flat") (why "(LXX, supplied.) Lying on the back, turned up, level: κατέκλυσεν ὕδατα ὕπτια τοῦ χώματος τῆς γῆς (Job 14:19), the flat [parts] of the soil. Its verb is ὑπτιάζω.")))
+
+(lemma "ὑπώπιον" (sense black-eye (gloss "black eye" "black eyes") (why "(LXX, supplied.) The part under the eye, so a bruise there: ὑπώπια καὶ συντρίμματα συναντᾷ κακοῖς (Proverbs 20:30); 1 Corinthians 9:27 has the verb ὑπωπιάζω. \"Black eye\" says what the word says and stays apart from θλάω \"bruise\".")))
+
 (lemma "ὗς" (sense swine (gloss "swine") (plural "swine") (why "(LXX, supplied.) The pig, swine: it cleaves the hoof but does not bring up cud (Leviticus 11:7; Deuteronomy 14:8); 2 Peter 2:22 ὗς λουσαμένη. \"Swine\" keeps it apart from χοῖρος.")))
 
 (lemma "ὕσσωπος" (sense hyssop (gloss "hyssop") (why "Hyssop, a small bushy plant used for sprinkling (Exodus 12:22 δέσμην ὑσσώπου, dipped in the Passover blood; John 19:29; Hebrews 9:19). Traditional English hyssop.")))
 
-(lemma "ὑστερέω" (sense lag-behind (verb "lag behind" "lagged behind" "lagged behind") (gloss "lag behind" "lagged behind" "lags behind" "lagging behind") (why "To come later, be behind, fall behind (ὕστερος \"later\"): the unclean men μὴ οὖν ὑστερήσωμεν προσενέγκαι τὸ δῶρον, \"shall we then lag behind to bring near the gift?\" (Numbers 9:7, 13). \"Lag behind\" keeps it apart from ἀπολείπω \"fall short\"; the New Testament's \"lack\" (Matthew 19:20; Romans 3:23) may become its own sense. (LXX form supplied.)")))
+(lemma "ὑστερέω" (sense lag-behind (verb "lag behind" "lagged behind" "lagged behind") (gloss "lag behind" "lagged behind" "lags behind" "lagging behind") (why "To come later, be behind, fall behind (ὕστερος \"later\"): the unclean men μὴ οὖν ὑστερήσωμεν προσενέγκαι τὸ δῶρον, \"shall we then lag behind to bring near the gift?\" (Numbers 9:7, 13). \"Lag behind\" keeps it apart from ἀπολείπω \"fall short\"; the New Testament's \"lack\" (Matthew 19:20; Romans 3:23) may become its own sense. (LXX form supplied.)"))
+  (sense run-short (voice active) (verb "run short of" "ran short of" "run short of") (gloss "run short of" "ran short of" "runs short of" "running short of") (why "Middle/passive with a genitive or accusative of the thing, to lack: κρατὴρ τορευτὸς μὴ ὑστερούμενος κρᾶμα (Song 7:2), \"not running short of mixture\"; the New Testament's \"lack\" (Matthew 19:20; Romans 3:23). \"Run short of\" because \"lack\" is ἐνδέομαι's and \"fall short\" ἀπολείπω's. Chosen by the form row.")))
 
 (lemma "ὑστέρημα" (sense deficiency (gloss "deficiency" "deficiencies") (why "What is lacking, a shortfall (ὑστερέω): of the land of Laish, τόπος ὅπου οὐκ ἔστιν ἐκεῖ ὑστέρημα παντὸς ῥήματος (Judges 18:10); Luke 21:4; Colossians 1:24. \"Deficiency\" because ἔνδεια has \"want\" and the verbs ἐνδέομαι, ἐπιδέομαι \"lack\".")))
-(lemma "ὕστερος" (sense latter (gloss "latter") (why "Later, last of two (Matthew 21:31; 1 Timothy 4:1): οἱ λόγοι ... οἱ πρότεροι καὶ οἱ ὕστεροι (1 Chronicles 29:29), the former and the latter, against πρότερος \"former\".")))
+(lemma "ὑστεροβουλία" (sense afterthought (gloss "afterthought" "afterthoughts") (why "(LXX, supplied.) Counsel that comes too late, regret (ὕστερος \"later\" + βουλή \"counsel\"): τὸν σὸν νοῦν καὶ βίον εἰς ὑστεροβουλίαν (Proverbs 31:3). \"Afterthought\" keeps the later-thinking compound; μεταμέλομαι has \"regret\".")))
+
+(lemma "ὕστερος" (sense latter (gloss "latter") (why "Later, last of two (Matthew 21:31; 1 Timothy 4:1): οἱ λόγοι ... οἱ πρότεροι καὶ οἱ ὕστεροι (1 Chronicles 29:29), the former and the latter, against πρότερος \"former\".")) (sense later (gloss "later") (why "The neuter ὕστερον as an adverb of time, afterward, later: ὕστερον ἐγὼ μετενόησα (Proverbs 24:32); Matthew 4:2, ὕστερον ἐπείνασεν. \"Later\", the adverb beside the adjective's \"latter\"; μετέπειτα has \"afterward\".")))
 
 (lemma "ὑφαίνω"(sense weave (verb "weave" "wove" "woven") (gloss "weave" "wove" "woven" "weaves" "weaving") (why "(LXX, supplied.) To weave (Exodus 35:35 τὰ ὑφαντὰ καὶ ποικιλτὰ ὑφᾶναι, Bezalel and Oholiab; compare Luke 12:27 in some texts). The simple verb of καθυφαίνω \"weave in\" and συνυφαίνω \"weave together\", and of ὑφάντης \"weaver\"; its participle \"woven\" is also the English of the verbal adjective ὑφαντός, unavoidably, and \"weaving\" that of ὕφασμα. Tabernacle term.")))
+
+(lemma "ὑφαιρέω" (sense filch (gloss "filch" "filched" "filches" "filching") (why "(LXX, supplied.) To take away from under, steal away: ὥσπερ κονιορτὸς ὃν ὑφείλατο λαῖλαψ (Job 21:18); νυκτὶ δὲ ὑφείλατο αὐτὸν γνόφος (27:20). \"Filch\" because ἀφαιρέω has \"remove\", ἀναιρέω \"take away\" and διακλέπτω \"steal away\".")))
 
 (lemma "ὑφάντης" (sense weaver (person) (gloss "weaver" "weavers") (why "(LXX, supplied.) A weaver: ἔργον ὑφάντου \"work of weaver\" (Exodus 26:1, 31; 28:6, 32), and with ποικιλτής ἔργον ὑφάντου ποικιλτοῦ \"work of weaver, of embroiderer\" (28:6). The agent noun of ὑφαίνω \"weave\"; ὕφασμα is \"weaving\". Use this English in every tabernacle chapter.")))
 
@@ -219,7 +281,10 @@
 
 (lemma "ὑφίστημι" (sense stand-fast (intransitive) (verb "stand fast" "stood fast" "stood fast") (gloss "stand fast" "stood fast" "stands fast" "standing fast") (why "(LXX, supplied.) To place oneself under or against, take a stand: ἀπελθὼν ὑπέστη ἐν τόπῳ στενῷ (Numbers 22:26), the angel blocking the road. Kept apart from ἵστημι \"stand\" and ἀνθίστημι \"withstand\"."))
   (sense stand-under (intransitive) (verb "stand under" "stood under" "stood under") (gloss "stand under" "stood under" "stands under" "standing under") (why "To stand under, take shelter beneath: the bramble to the trees, δεῦτε ὑπόστητε ἐν τῇ σκιᾷ μου, \"come, stand under in my shadow\" (Judges 9:15). The prefix ὑπό read as place. Chosen by form row."))
-  (sense stand-back (intransitive) (verb "stand back" "stood back" "stood back") (gloss "stand back" "stood back" "stands back" "standing back") (why "(LXX, supplied.) To hold back, stay behind: ὑπέστησαν δὲ διακόσιοι ἄνδρες οἵτινες ἐκάθισαν πέραν τοῦ χειμάρρου (1 Kingdoms 30:10), the two hundred too faint to go on. \"Stand back\" keeps the link with ἵστημι \"stand\" and avoids μένω \"stay\". Chosen by form row.")))
+  (sense stand-back (intransitive) (verb "stand back" "stood back" "stood back") (gloss "stand back" "stood back" "stands back" "standing back") (why "(LXX, supplied.) To hold back, stay behind: ὑπέστησαν δὲ διακόσιοι ἄνδρες οἵτινες ἐκάθισαν πέραν τοῦ χειμάρρου (1 Kingdoms 30:10), the two hundred too faint to go on. \"Stand back\" keeps the link with ἵστημι \"stand\" and avoids μένω \"stay\". Chosen by form row."))
+  (sense stand-up-to (verb "stand up to" "stood up to" "stood up to") (gloss "stand up to" "stood up to" "stands up to" "standing up to") (why "(LXX sense.) The middle with an object, to face and hold out against: πτωχὸς δὲ οὐχ ὑφίσταται ἀπειλήν (Proverbs 13:8), ἀναιδῶς ὑφίσταται προσώπῳ (21:29), οὐδένα ὑφίσταται ζῆλος (27:4). \"Stand up to\" keeps the ἵστημι family's \"stand\" and stays apart from ἀνθίστημι \"withstand\" and ὑποφέρω \"endure\".")))
+
+(lemma "ὑψηλοκάρδιος" (sense high-hearted (person) (gloss "high-hearted") (why "(LXX, supplied.) Proud of heart (ὑψηλός + καρδία): ἀκάθαρτος παρὰ θεῷ πᾶς ὑψηλοκάρδιος (Proverbs 16:5). The compound keeps both parts, as θρασυκάρδιος \"bold-hearted\".")))
 
 (lemma "ὑψηλός" (sense high (gloss "high") (why "High, lofty (Genesis 7:19-20, all the high mountains; Matthew 4:8; 17:1, a high mountain).")))
 
@@ -228,5 +293,7 @@
 (lemma "ὕψος" (sense height (gloss "height" "heights") (why "Height (Genesis 6:15; Ephesians 3:18); \"on high\" (Luke 1:78) may become its own sense.")))
 
 (lemma "ὑψόω" (sense raise-high (gloss "raise high" "raised high" "raises high" "raising high") (why "To lift high, raise up; of the flood, to rise high (Genesis 7:17, 20, 24, the ark and the water were raised high). In the New Testament it is \"exalt\" (Luke 14:11; John 3:14, the Son of Man must be lifted up), which may become its own sense; \"raise high\" here keeps the physical height (ὕψος) and is kept apart from ἐπαίρω \"lift up\".")))
+
+(lemma "ὕψωμα" (sense loftiness (gloss "loftiness" "loftinesses") (why "A height, an exalted thing: πολλοὺς γὰρ ἐκάκωσεν τὸ ὕψωμα αὐτοῦ (Job 24:24); Romans 8:39 οὔτε ὕψωμα οὔτε βάθος; 2 Corinthians 10:5. \"Loftiness\" because ὕψος has \"height\".")))
 
 (lemma "ὕω" (sense rain-down (verb "rain down" "rained down" "rained down") (gloss "rain down" "rained down" "rains down" "raining down") (why "(LXX, supplied.) To rain, send down as rain (Exodus 9:18 ἰδοὺ ἐγὼ ὕω ... χάλαζαν, God raining hail). \"Rain down\" keeps it apart from βρέχω \"rain\" and the noun ὑετός \"rain\".")))

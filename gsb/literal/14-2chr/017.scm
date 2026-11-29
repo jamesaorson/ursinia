@@ -106,11 +106,11 @@
     ("to Jehoshaphat," (14 unrendered) 15)
     ("and" 16)
     ("wealth" 19)
-    ("came to be" 17)
-    ("to him" 18)
     ("and" 20)
     ("many" 22)
-    ("glory." 21)))
+    ("glory" 21)
+    ("came to be" 17)
+    ("to him." 18)))
 
 (verse 6
   (status draft)

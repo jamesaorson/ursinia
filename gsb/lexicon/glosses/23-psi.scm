@@ -14,7 +14,9 @@
 
 (lemma "ψαλτῳδός" (sense psalm-singer (person) (gloss "psalm-singer" "psalm-singers") (why "(LXX, supplied.) A singer of psalms (ψάλλω \"pluck\", ᾠδός \"singer\"): Αἱμὰν ὁ ψαλτῳδός, Heman the temple musician (1 Chronicles 6:33), and often of the Levite musicians in Chronicles. \"Psalm-singer\" keeps it apart from ᾠδός \"singer\" and ψαλμός \"psalm\".")))
 
-(lemma "ψέλιον" (sense bracelet (gloss "bracelet" "bracelets") (why "(LXX, supplied.) A bracelet, armlet (Genesis 24:22, 30, 47, two bracelets for Rebekah's hands).")))
+(lemma "ψεκάς" (sense droplet (gloss "droplet" "droplets") (why "(LXX, supplied.) A drop, a fine drop of rain or dew: οἱ βόστρυχοί μου ψεκάδων νυκτός (Song 5:2); Job 24:8 ἀπὸ ψεκάδων ὀρέων. \"Droplet\" because \"drop\" is in ἐκρέω's \"drop off\".")))
+
+(lemma "ψέλιον"(sense bracelet (gloss "bracelet" "bracelets") (why "(LXX, supplied.) A bracelet, armlet (Genesis 24:22, 30, 47, two bracelets for Rebekah's hands).")))
 
 (lemma "ψευδής" (sense false (gloss "false") (why "False.")))
 
@@ -22,7 +24,9 @@
 
 (lemma "ψευδομαρτυρέω" (sense bear-false-witness (gloss "bear false witness" "bore false witness" "bears false witness" "bearing false witness") (why "To bear false witness (Exodus 20:16; Matthew 19:18).")))
 
-(lemma "ψηλαφάω" (sense feel (gloss "feel" "felt" "feels" "feeling") (verb "feel" "felt" "felt") (why "To feel, touch, grope for (Genesis 27:12, 21-22, Isaac feeling Jacob; Luke 24:39; Acts 17:27; 1 John 1:1). Kept apart from ἅπτω. (LXX form supplied.)")))
+(lemma "ψεῦδος" (sense falsehood (gloss "falsehood" "falsehoods") (why "(LXX form supplied.) A lie, untruth: καὶ ἀνέστη ἐν ἐμοὶ τὸ ψεῦδός μου (Job 16:8); John 8:44; Romans 1:25; Ephesians 4:25. \"Falsehood\" because ψεύδομαι and κεῖμαι have \"lie\".")))
+
+(lemma "ψηλαφάω"(sense feel (gloss "feel" "felt" "feels" "feeling") (verb "feel" "felt" "felt") (why "To feel, touch, grope for (Genesis 27:12, 21-22, Isaac feeling Jacob; Luke 24:39; Acts 17:27; 1 John 1:1). Kept apart from ἅπτω. (LXX form supplied.)")))
 
 (lemma "ψηλαφητός" (sense palpable (gloss "palpable") (why "(LXX, supplied.) That can be touched or felt, palpable (Exodus 10:21 ψηλαφητὸν σκότος, darkness to be felt; compare Hebrews 12:18 ψηλαφωμένῳ). The adjective of ψηλαφάω \"feel\".")))
 
@@ -32,7 +36,9 @@
 
 (lemma "ψιθυρίζω" (sense whisper (intransitive) (gloss "whisper" "whispered" "whispers" "whispering") (why "(LXX, supplied.) To whisper: David saw ὅτι οἱ παῖδες αὐτοῦ ψιθυρίζουσιν (2 Kingdoms 12:19). The noun ψιθυρισμός (2 Corinthians 12:20) and ψιθυριστής (Romans 1:29) are whispering, whisperer.")))
 
-(lemma "ψιλή" (sense rug (owner person) (gloss "rug" "rugs") (why "(LXX, supplied.) The feminine of ψιλός \"bare, smooth\" used as a noun: a smooth cloth without nap, a rug or coverlet; Achar saw ψιλὴν ποικίλην \"many-colored rug\" in the spoil (Joshua 7:21). The exact article is uncertain; \"rug\" follows the word's sense of a smooth spread cloth.")))
+(lemma "ψιθυρισμός" (sense whispering (gloss "whispering" "whisperings") (why "A whispering, the noun of ψιθυρίζω \"whisper\", whose -ing form it shares: ἐὰν δάκῃ ὄφις ἐν οὐ ψιθυρισμῷ (Ecclesiastes 10:11), of a snake charmer; 2 Corinthians 12:20 ψιθυρισμοί.")))
+
+(lemma "ψιλή"(sense rug (owner person) (gloss "rug" "rugs") (why "(LXX, supplied.) The feminine of ψιλός \"bare, smooth\" used as a noun: a smooth cloth without nap, a rug or coverlet; Achar saw ψιλὴν ποικίλην \"many-colored rug\" in the spoil (Joshua 7:21). The exact article is uncertain; \"rug\" follows the word's sense of a smooth spread cloth.")))
 
 (lemma "ψόα"(sense loin-muscle (gloss "loin muscle" "loin muscles") (why "(LXX, supplied.) In the plural the muscles of the loins, along the backbone: σὺν ταῖς ψόαις περιελεῖ αὐτό \"with the loin muscles he will take it off\" (Leviticus 3:9). \"Loin muscle\" keeps it apart from ὀσφῦς \"loin\".")))
 
@@ -51,7 +57,9 @@
 
 (lemma "ψῦχος" (sense cold (gloss "cold") (why "Cold (Genesis 8:22, cold and heat; John 18:18; 2 Corinthians 11:27).")))
 
-(lemma "ψύχω" (sense cool (gloss "cool" "cooled" "cools" "cooling") (why "(LXX, supplied.) To blow on, cool, and so to spread out to air and dry (ψῦχος \"cold\"; ψυγμός \"drying-place\"): ἔψυξεν ἐπ’ αὐτῷ ἀραφώθ, the woman spreading grain over the pit's covering (2 Kingdoms 17:19); Matthew 24:12 ψυγήσεται, love growing cold. \"Cool\" keeps it apart from καταψύχω \"cool off\" and ξηραίνω \"dry\".")))
+(lemma "ψυχρός" (sense cold (gloss "cold" "colder") (why "Cold, cool: ὕδωρ ψυχρὸν ψυχῇ διψώσῃ (Proverbs 25:25); Matthew 10:42; Revelation 3:15-16. It shares \"cold\" with its noun ψῦχος: English has no second plain word; the alignment shows which stands behind it. (LXX form supplied.)")))
+
+(lemma "ψύχω"(sense cool (gloss "cool" "cooled" "cools" "cooling") (why "(LXX, supplied.) To blow on, cool, and so to spread out to air and dry (ψῦχος \"cold\"; ψυγμός \"drying-place\"): ἔψυξεν ἐπ’ αὐτῷ ἀραφώθ, the woman spreading grain over the pit's covering (2 Kingdoms 17:19); Matthew 24:12 ψυγήσεται, love growing cold. \"Cool\" keeps it apart from καταψύχω \"cool off\" and ξηραίνω \"dry\".")))
 
 (lemma "ψωμίζω" (sense feed (gloss "feed" "fed" "feeds" "feeding") (why "To feed with morsels, feed (Deuteronomy 8:3, 16, ἐψώμισέν σε τὸ μάννα, \"fed you the manna\", the person and the food both accusative; Romans 12:20 ψώμιζε αὐτόν; 1 Corinthians 13:3). It shares \"feed\" with γεύω, which took it only because English \"taste\" cannot take the person; ψωμίζω is the plain \"feed\" of the New Testament.")))
 

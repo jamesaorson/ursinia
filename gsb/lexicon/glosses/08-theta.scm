@@ -18,6 +18,10 @@
 
 (lemma "Θαιμάν" (sense name (gloss "Teman") (why "(LXX, supplied.) Genesis 25:3, a son of Jokshan the Greek adds, and 25:15, a son of Ishmael, where the Hebrew has Tema; elsewhere Θαιμάν is Teman (Genesis 36:11, 15). One Greek name, one English: Teman. Whether 25:15 should read Tema is a question for the owner.")))
 
+(lemma "Θαιμανίτης" (sense name (person) (gloss "Temanite" "Temanites") (why "(LXX, supplied.) Ἐλειφὰς ὁ Θαιμανείτης (Job 4:1, Swete spells -είτης), a man of Teman (Θαιμάν). Traditional English Temanite, shared with Θαιμανός, another Greek form for the same people (Genesis 36:34, Job 6:19).")))
+
+(lemma "Θαιμανῖτις" (sense name (gloss "Temanite") (why "(LXX, supplied.) The feminine of the gentilic of Teman (Θαιμάν): ἐκ τῆς Θαιμανείτιδος χώρας (Job 42:17d), Swete's spelling, \"from the Temanite land\". The same English as Θαιμανός \"Temanite\": one name, one English (rule 8).")))
+
 (lemma "Θαιμανός" (sense name (person) (gloss "Temanite" "Temanites") (why "(LXX, supplied.) One of the people of Teman (Θαιμάν): Genesis 36:34 γῆ Θεμανῶν, Swete's spelling, \"land of [the] Temanites\"; Job 2:11 Eliphaz the Temanite. Traditional English Temanite.")))
 
 (lemma "θάλασσα"
@@ -39,6 +43,8 @@
 (lemma "θάλλω" (sense flourish (gloss "flourish" "flourished" "flourishes" "flourishing") (why "(LXX, supplied.) To bloom, thrive, flourish (Genesis 40:10, the vine flourishing).")))
 
 (lemma "Θαλμή" (sense name (gloss "Thalme") (why "(LXX, supplied.) A town of Manasseh (1 Chronicles 7:29), where the Hebrew has Taanach. Greek Θαλμή, indeclinable, not plainly the same name, so it is transliterated (ει as i): Thalme. For the owner.")))
+
+(lemma "Θαλπιώθ" (sense name (gloss "Thalpioth") (why "(LXX, supplied.) ὡς πύργος Δαυεὶδ ... ᾠκοδομημένος εἰς Θαλπιώθ (Song 4:4), where the Hebrew talpiyyot is a rare word English Bibles translate (armory, courses of stone). The Greek keeps it as a name, indeclinable, so it is transliterated, Thalpioth. For the owner.")))
 
 (lemma "θάλπω" (sense warm (gloss "warm" "warmed" "warms" "warming") (why "To warm, keep warm, of a bird on its nest: ἡ μήτηρ θάλπῃ ἐπὶ τῶν νοσσῶν (Deuteronomy 22:6); figuratively, to cherish, as a nurse her children (1 Thessalonians 2:7; Ephesians 5:29). \"Warm\", the plain sense, for both.")))
 
@@ -80,7 +86,7 @@
 (lemma "θαμβέω" (sense be-awestruck (verb "be awestruck" "was awestruck" "been awestruck") (voice active) (intransitive) (gloss "be awestruck" "was awestruck" "were awestruck" "is awestruck" "been awestruck" "being awestruck") (why "To be struck with awe, astounded; here active and intransitive: ἐθάμβησεν ἡ γῆ (1 Kingdoms 14:15), the earth in the panic Jonathan's attack began; Mark 1:27 ἐθαμβήθησαν, 10:24. \"Be awestruck\" keeps it apart from ἐξίστημι \"be amazed\" and ἔκστασις \"trance\", \"astonishment\"."))
   (sense awe (verb "awe" "awed" "awed") (gloss "awe" "awed" "awes" "awing") (why "(LXX sense.) Active with an object, to strike with awe, terrify: χείμαρροι ἀνομίας ἐθάμβησάν με (2 Kingdoms 22:5). Chosen by word override.")))
 
-(lemma "θάμβος" (sense amazement (gloss "amazement") (why "Astonishment, stupor, awe: θάμβος Κυρίου ἐπέσεν ἐπ’ αὐτούς (1 Kingdoms 26:12), the deep sleep on Saul's camp; Luke 4:36; 5:9; Acts 3:10. The noun of θαμβέω \"be awestruck\"; \"amazement\" (not \"awe\", a sense of θαμβέω) for the New Testament's usual sense.")))
+(lemma "θάμβος" (sense amazement (gloss "amazement" "amazements") (why "Astonishment, stupor, awe: θάμβος Κυρίου ἐπέσεν ἐπ’ αὐτούς (1 Kingdoms 26:12), the deep sleep on Saul's camp; Luke 4:36; 5:9; Acts 3:10. The noun of θαμβέω \"be awestruck\"; \"amazement\" (not \"awe\", a sense of θαμβέω) for the New Testament's usual sense.")))
 
 (lemma "θάνατος"
   (sense death
@@ -118,6 +124,8 @@
 
 (lemma "Θαρρά" (sense name (person) (gloss "Tharra") (why "(LXX, supplied.) A eunuch of the king: with Gabatha the plotter (Esther A:12, where the Hebrew of 2:21 has Teresh), and one of the seven (1:10). Indeclinable; one Greek name, one lemma. The Greek gives a different name from the Hebrew, so the English transliterates it.")))
 
+(lemma "θαρρέω" (sense be-confident (intransitive) (verb "be confident" "was confident" "been confident") (gloss "be confident" "is confident" "are confident" "was confident" "were confident" "been confident" "being confident") (why "(LXX form supplied.) To be of good courage, confident: ἐπὶ δὲ πύλαις πόλεως θαρροῦσα λέγει (Proverbs 1:21, of wisdom; 2 Corinthians 5:6, 8; Hebrews 13:6).")))
+
 (lemma "Θαρσά" (sense name (gloss "Tirzah") (why "(LXX, supplied.) Tirzah, the last of the kings Joshua struck, βασιλέα Θαρσά (Joshua 12:24); spelled Θερσά for Zelophehad's daughter (Numbers 26:33). Indeclinable; traditional English Tirzah.")))
 
 (lemma "Θαρσειλά" (sense name (gloss "Tirzah") (why "(LXX, supplied.) Menahem came up ἐκ Θαρσειλά (4 Kingdoms 15:14, also 15:16), the Hebrew Tirzah (Θαρσά, Joshua 12:24). Greek Θαρσειλά, indeclinable, a longer spelling of the name; traditional English Tirzah. For the owner.")))
@@ -127,6 +135,8 @@
 (lemma "Θασοβάν" (sense name (gloss "Ezbon") (why "(LXX, supplied.) A son of Gad (Genesis 46:16), Greek Θασοβάν for the Hebrew Ezbon (the same consonants, with a θ before them): traditional English Ezbon. The owner may prefer Thasoban.")))
 
 (lemma "Θασειρεί" (sense name (gloss "Thasiri") (why "(LXX, supplied.) One of the peoples or districts Abner made Ish-bosheth king over, ἐπὶ τὸν Θασειρεί (2 Kingdoms 2:9), between Gilead and Israel. Indeclinable. The Hebrew has a different name (the Ashurites); the Greek gives its own, so the English follows the Greek: Thasiri. For the owner.")))
+
+(lemma "θαῦμα" (sense marvel (gloss "marvel" "marvels") (why "(LXX form supplied.) A thing wondered at, wonder: θαῦμα ἔσχεν ἀληθινοὺς ἐπὶ τούτῳ (Job 17:8); 2 Corinthians 11:14; Revelation 17:6 ἐθαύμασα ... θαῦμα μέγα. The noun of θαυμάζω \"marvel at\"; \"marvel\" because τέρας has \"wonder\", ἔκστασις \"astonishment\" and θάμβος \"amazement\".")))
 
 (lemma "θαυμάζω" (sense marvel-at (verb "marvel at" "marveled at" "marveled at") (gloss "marvel at" "marveled at" "marvels at" "marveling at") (why "To wonder, marvel at (Matthew 8:10; Luke 7:9). Genesis 19:21 ἐθαύμασά σου τὸ πρόσωπον, \"I marveled at your face\", is the Hebrew idiom of lifting up the face, showing favor; the literal layer keeps the Greek verb.")))
 
@@ -141,6 +151,8 @@
 (lemma "Θαχχειά" (sense name (gloss "Thacchia") (why "(LXX, supplied.) A Levite town of Zebulun (1 Chronicles 6:77), where the Hebrew has Tabor. Greek Θαχχειά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Thacchia. For the owner.")))
 
 (lemma "θεάομαι" (sense behold (verb "behold" "beheld" "beheld") (gloss "behold" "beheld" "beholds" "beholding") (why "To look at, view attentively: Ahaziah went down θεᾶσθαι τὸν Ἰωράμ (2 Chronicles 22:6), to see Joram in his sickness; John 1:14 ἐθεασάμεθα τὴν δόξαν αὐτοῦ; Matthew 6:1. \"Behold\" keeps it apart from ὁράω \"see\" and θεωρέω \"view\". (LXX form supplied.)")))
+
+(lemma "θεεβουλαθώθ" (sense theebulathoth (gloss "theebulathoth") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: ἐν θεεβουλαθὼθ εἰς ἔργα αὐτῶν (Job 37:12), the Hebrew tachbulot, \"steering, guidance\". The Greek does not translate it, so the English transliterates it.")))
 
 (lemma "Θεησοῦς"(sense name (gloss "Theesus") (why "(LXX, supplied.) A son born to David in Jerusalem, in the Greek's second list of names (2 Kingdoms 5:16). Greek Θεησοῦς, indeclinable here. For the owner: the English transcribes the Greek, Theesus; it may answer to Ἐλεισοῦς \"Elishua\" of the first list, but the Greek name differs clearly.")))
 
@@ -242,6 +254,8 @@
 
 (lemma "Θερμέλεθ" (sense name (gloss "Tel-melah") (why "(LXX, supplied.) A place the unregistered families came up from (2 Esdras 2:59; Θελμέλεθ at 17:61). Greek Θερμέλεθ, indeclinable, recognizably the Hebrew Tel-melah; traditional English Tel-melah.")))
 
+(lemma "θέρμη" (sense warmth (gloss "warmth") (why "Heat, warmth: ἐὰν κοιμηθῶσιν δύο, καὶ θέρμη αὐτοῖς (Ecclesiastes 4:11); Acts 28:3 ἀπὸ τῆς θέρμης. \"Warmth\" because καῦμα has \"heat\" and θερμός \"hot\".")))
+
 (lemma "Θερσά" (sense name (gloss "Tirzah") (why "(LXX, supplied.) The fifth of Zelophehad's daughters (Numbers 26:33; 27:1; 36:11). Greek Θερσά, indeclinable; traditional English Tirzah.")))
 
 (lemma "θερίζω" (sense harvest (gloss "harvest" "harvested" "harvests" "harvesting") (why "To reap, gather the harvest (Leviticus 23:10, 22 θερίζητε τὸν θερισμόν; Matthew 6:26; John 4:36-38; Galatians 6:7). \"Harvest\" because ἀμάω has \"reap\" and ἐκθερίζω \"reap out\"; it shares the English with its noun θερισμός \"harvest\", as the Greek shares the root, so θερίζητε τὸν θερισμόν reads \"harvest the harvest\".")))
@@ -262,6 +276,8 @@
 
 (lemma "θέσις" (sense placing (gloss "placing" "placings") (why "(LXX, supplied.) A placing, setting (τίθημι \"put\"): the tribes left to Solomon's son ὅπως ᾖ θέσις τῷ δούλῳ μου Δαυείδ (3 Kingdoms 11:36), where the Hebrew has a lamp. \"Placing\" keeps the root and stays apart from δυσμή \"setting\".")))
 
+(lemma "θεσμός" (sense precept (gloss "precept" "precepts") (why "(LXX, supplied.) What is laid down, a rule, ordinance: καὶ μὴ ἀπώσῃ θεσμοὺς μητρός σου (Proverbs 1:8; 6:20). \"Precept\" because πρόσταγμα has \"ordinance\" and δικαίωμα \"statute\".")))
+
 (lemma "Θεσσάμυς" (sense name (gloss "Thessamys") (why "(LXX, supplied.) A town of Naphtali (Joshua 19:38), where the Hebrew has Beth-shemesh (Βαιθσάμυς, 19:22). The Greek lacks the Beth-, so it is transliterated, Thessamys. Indeclinable. For the owner.")))
 
 (lemma "θεωρέω" (sense view (gloss "view" "viewed" "views" "viewing") (why "To look at, watch as a spectator, view (Matthew 27:55 θεωροῦσαι, the women viewing from far off; John 6:19; Acts 7:56): the men of Gai ἐθεώρουν καπνὸν ἀναβαίνοντα (Joshua 8:20). \"View\" keeps it apart from ὁράω \"see\", βλέπω \"look\" and ἐπιβλέπω \"gaze\". (LXX form supplied.)")))
@@ -278,12 +294,14 @@
 
 (lemma "θῆλυς"
   (sense female
-    (gloss "female")
+    (gloss "female" "females")
     (why "Female (Genesis 1:27; Matthew 19:4; Galatians 3:28).")))
 
 (lemma "Θημάρ" (sense name (person) (gloss "Tamar") (why "(LXX, supplied.) Tamar, Absalom's sister (2 Kingdoms 13), and Absalom's daughter named after her (14:27). Swete prints Θημάρ, a spelling of the name Θαμάρ (Genesis 38; Matthew 1:3); traditional English Tamar.")))
 
 (lemma "Θηνασά" (sense name (gloss "Taanath") (why "(LXX, supplied.) εἰς Θηνασὰ καὶ Σελλησά (Joshua 16:6), the Hebrew Taanath-shiloh in two names. Greek Θηνασά, indeclinable; traditional English Taanath. For the owner.")))
+
+(lemma "θήρ" (sense brute (gloss "brute" "brutes") (why "(LXX, supplied.) A wild beast: θῆρες γὰρ ἄγριοι εἰρηνεύσουσίν σοι (Job 5:23). Brute, kept apart from θηρίον \"beast\".")))
 
 (lemma "θήρα" (sense game (gloss "game") (why "(LXX, supplied.) Hunting, and what is hunted, game (Genesis 27:3-33, Esau's θήρα; Romans 11:9 has it as \"trap\" in a quotation of Psalm 69, a separate sense). \"Game\" beside θηρεύω \"hunt\".")))
 
@@ -301,6 +319,8 @@
     (why "A wild animal, beast (Genesis 1:24-25; 2:19-20; 3:1, 14; Mark 1:13). \"Beast\" so the same word stays recognizable in Revelation 13 (the beast). κτῆνος takes \"livestock\" and ζῷον \"animal\".")))
 
 (lemma "θησαυρίζω" (sense treasure-up (verb "treasure up" "treasured up" "treasured up") (gloss "treasure up" "treasured up" "treasures up" "treasuring up") (why "To store up as treasure (Matthew 6:19-20; θησαυρός \"treasure\"): ὅσα ἐθησαύρισαν οἱ πατέρες σου (4 Kingdoms 20:17).")))
+
+(lemma "θησαύρισμα" (sense stored-treasure (gloss "stored treasure" "stored treasures") (why "(LXX, supplied.) What is laid up, a store: ὁ ἐνεργῶν θησαυρίσματα γλώσσῃ ψευδεῖ (Proverbs 21:6). The result noun of θησαυρίζω; kept apart from θησαυρός \"treasure\" and γάζα \"hoard\".")))
 
 (lemma "θησαυρός" (sense treasure (gloss "treasure" "treasures") (why "A store, treasure (Genesis 43:23 ἔδωκεν ὑμῖν θησαυροὺς ἐν τοῖς μαρσίπποις ὑμῶν; Matthew 6:19-21; 13:44). (LXX form supplied.)")))
 
@@ -327,6 +347,8 @@
 (lemma "θνησιμαῖος" (sense carrion (gloss "carrion") (why "(LXX, supplied.) Dead of itself, not slaughtered (θνῄσκω \"die\"); as a noun, a carcass that died so: στέαρ θνησιμαίων \"fat of carrion\" (Leviticus 7:24; also 5:2; 11). \"Carrion\" serves as adjective and noun alike and keeps it apart from νεκρός \"dead\" and πτῶμα.")))
 
 (lemma "θνῄσκω" (sense die (intransitive) (gloss "die" "died" "dies" "dying") (why "To die; in the perfect, to be dead (Genesis 50:15 τέθνηκεν ὁ πατὴρ αὐτῶν, \"their father has died\"; Matthew 2:20; Luke 8:49; John 11:44). The simple verb of ἀποθνῄσκω, which also has \"die\": the English cannot tell the two apart, and the Greek difference is slight. (LXX form supplied.)")))
+
+(lemma "θνητός" (sense mortal (gloss "mortal" "mortals") (why "(LXX form supplied.) Subject to death; as a noun, a mortal: καὶ θνητὸς ὃς εἶδεν φρόνησιν (Proverbs 3:13; 20:24; Romans 6:12; 2 Corinthians 4:11).")))
 
 (lemma "Θοαδά" (sense name (person) (gloss "Thoada") (why "(LXX, supplied.) A wife of Ashhur (1 Chronicles 4:5), where the Hebrew has Naarah. The Greek gives a different name, so it is transliterated, Thoada. Indeclinable. For the owner.")))
 
@@ -360,6 +382,8 @@
 
 (lemma "θράσος" (sense audacity (gloss "audacity") (why "(LXX, supplied.) Boldness in a bad sense, overconfidence, audacity: μὴ τῷ θράσει τῆς ἐξουσίας ἐπαιρόμενος (Esther B:2). \"Boldness\" is παρρησία's.")))
 
+(lemma "θρασυκάρδιος" (sense bold-hearted (person) (gloss "bold-hearted") (why "(LXX, supplied.) Bold of heart, overconfident (θρασύς \"bold\" + καρδία): τῶν ἑαυτοῦ ὁδῶν πλησθήσεται θρασυκάρδιος (Proverbs 14:14; 21:4). The compound keeps both parts, as σκληροκάρδιος \"hard-hearted\" and ὑψηλοκάρδιος \"high-hearted\".")))
+
 (lemma "θρασύς" (sense bold (gloss "bold") (why "(LXX, supplied.) Bold, daring, overbold (Numbers 13:28 θρασὺ τὸ ἔθνος, the spies' report of the people of Canaan). \"Bold\" keeps it apart from τολμάω \"dare\" and θαρσέω.")))
 
 (lemma "θραῦσις" (sense shattering (gloss "shattering" "shatterings") (why "(LXX, supplied.) A breaking, shattering, and so a stroke that breaks a people, a slaughter (Numbers 16:47-50 ἐνῆρκται ἡ θραῦσις ἐν τῷ λαῷ ... ἐκόπασεν ἡ θραῦσις, the shattering in the people commenced ... ceased). The noun of θραύω \"shatter\" (Numbers 16:46 ἦρκται θραύειν τὸν λαόν), so \"shattering\"; θραῦσμα, the broken patch, is \"fracture\".")))
@@ -376,9 +400,15 @@
 
 (lemma "θρίξ" (sense hair (gloss "hair" "hairs") (why "A hair; plural, hair (Matthew 5:36; 10:30; Revelation 1:14). Exodus 25:4 τρίχας αἰγίας, \"goat's hairs\", given for the tent; the plural is kept.")))
 
+(lemma "θροέω" (sense alarm (gloss "alarm" "alarmed" "alarms" "alarming") (why "To cry aloud; passive, to be disturbed, alarmed: κοιλία μου ἐθροήθη ἐπ᾽ αὐτόν (Song 5:4); Matthew 24:6 ὁρᾶτε, μὴ θροεῖσθε. \"Alarm\" keeps it apart from ταράσσω. (LXX form supplied.)")))
+
 (lemma "θρονίζω" (sense enthrone (gloss "enthrone" "enthroned" "enthrones" "enthroning") (why "(LXX, supplied.) To set on a throne (θρόνος); passive, to be enthroned: ὅτε ἐθρονίσθη ὁ βασιλεὺς Ἀρταξέρξης (Esther 1:2).")))
 
 (lemma "θρόνος" (sense throne (gloss "throne" "thrones") (why "A seat of state, a throne (Genesis 41:40 πλὴν τὸν θρόνον ὑπερέξω σου ἐγώ, Pharaoh above Joseph only in the throne; Matthew 5:34; Revelation 4:2).")))
+
+(lemma "θρυλέω" (sense rumor (verb "rumor" "rumored" "rumored") (gloss "rumor" "rumored" "rumors" "rumoring") (why "(LXX, supplied.) To chatter about, make a common talk of; passive, to be talked about: θρυληθείην δὲ ἄρα ὑπὸ λαοῦ μου κακούμενος (Job 31:30). \"Rumor\" because διαβοάω has \"noise abroad\" and λάλημα \"byword\".")))
+
+(lemma "θρύλημα" (sense gossip (gloss "gossip") (why "(LXX, supplied.) Common talk, a byword: ἔθου δέ με θρύλημα ἐν ἔθνεσιν (Job 17:6). \"Gossip\" because λάλημα has \"byword\".")))
 
 (lemma "θυγάτηρ" (sense daughter (person) (owner person) (gloss "daughter" "daughters") (why "Daughter.")))
 
@@ -402,6 +432,8 @@
 (lemma "θυμός" (sense fury (gloss "fury") (why "Passion, hot anger, fury (Genesis 27:45 τὸν θυμὸν καὶ τὴν ὀργὴν τοῦ ἀδελφοῦ σου; Romans 2:8 θυμὸς καὶ ὀργή; Revelation 14:10). \"Fury\" keeps it apart from ὀργή \"wrath\" where the two stand together.")))
 
 (lemma "θυμόω" (sense anger (gloss "anger" "angered" "angers" "angering") (why "Active: to make angry; passive: to be angered, become angry (Genesis 6:7, ἐθυμώθην \"I was angered\"; Matthew 2:16). The passive is kept passive in the literal layer.")))
+
+(lemma "θυμώδης" (sense hot-tempered (gloss "hot-tempered") (why "(LXX, supplied.) Full of θυμός \"wrath\", quick to anger: ἀνὴρ δὲ θυμώδης οὐκ εὐσχήμων (Proverbs 11:25; 15:18; 29:22).")))
 
 (lemma "θύρα" (sense door (gloss "door" "doors") (why "Door (Genesis 6:16; John 10:7-9).")))
 

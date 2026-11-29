@@ -1131,6 +1131,7 @@ form	lemma	tag	sense	note
 ἐξαρθήσεσθε	ἐξαίρω	V-FPI-2P
 ἠπίστω	ἐπίσταμαι	V-IDI-2S
 ἀναπαύσει	ἀναπαύω	V-FAI-3S
+ἀναπαύσει	ἀνάπαυσις	N-DSF		the noun after a preposition: ἐν δὲ ἀναπαύσει ᾅδου (Job 21:13)
 ἴχνει	ἴχνος	N-DSN
 ἀπειθοῦσαν	ἀπειθέω	V-PAP-ASF
 ἐκλιπόντας	ἐκλείπω	V-2AAP-APM
@@ -1241,6 +1242,7 @@ form	lemma	tag	sense	note
 συνπορευόμενος	συμπορεύομαι	V-PNP-NSM		Swete spells συν- unassimilated
 ἀνήσει	ἀνίημι	V-FAI-3S
 δειλία	δειλιάω	V-PAM-2S		contracted imperative (δειλίαε)
+δειλία	δειλία	N-NSF		the noun timidity (Proverbs 19:15 δειλία κατέχει); chosen there by tag override
 συνπορεύεσθαι	συμπορεύομαι	V-PNN		Swete spells συν- unassimilated
 ἀναγνώσεσθε	ἀναγινώσκω	V-FDI-2P
 ἐκκλησιάσας	ἐκκλησιάζω	V-AAP-NSM

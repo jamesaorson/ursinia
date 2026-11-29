@@ -8,6 +8,8 @@
 
 (lemma "ξενίζω" (sense be-strange (intransitive) (verb "be strange" "was strange" "been strange") (gloss "be strange" "was strange" "were strange" "is strange" "are strange" "being strange" "been strange") (why "To be foreign, strange (ξένος); in the NT also to lodge a guest (Acts 10:6; Hebrews 13:2), and passive \"be surprised\" (1 Peter 4:4, 12), senses to add when used: διαγωγὴν νόμων ξενίζουσαν, a conduct of laws being strange (Esther B.5).")))
 
+(lemma "ξενισμός" (sense hospitality (gloss "hospitality") (why "(LXX, supplied.) Entertainment of guests, a meal given as host (ξενίζω, here \"entertain as guest\"): κρείσσων ξενισμὸς μετὰ λαχάνων (Proverbs 15:17).")))
+
 (lemma "ξένος" (sense guest (person) (gloss "guest" "guests") (why "A stranger received as a guest, one invited: μετὰ ταῦτα ἐσθίουσιν οἱ ξένοι, the invited eat after the blessing (1 Kingdoms 9:13); Romans 16:23 ὁ ξένος μου, \"my host\". The sense \"stranger, foreigner\" (Matthew 25:35) will be its own; γιώρας has \"stranger\"."))
   (sense outsider (person) (gloss "outsider" "outsiders") (why "One from outside, a foreigner among a people not his own: Ruth to Boaz, καὶ ἐγώ εἰμι ξένη, \"and I am outsider\" (Ruth 2:10); Matthew 25:35; Ephesians 2:19. \"Outsider\" because γιώρας has \"stranger\", ἀλλόφυλος \"foreigner\" and ἀλλογενής \"alien\". Chosen by form row or override.")))
 
@@ -48,3 +50,5 @@
 (lemma "ξυρόν" (sense razor (gloss "razor" "razors") (why "(LXX, supplied.) A razor (Numbers 8:7 ἐπελεύσεται ξυρὸν ἐπὶ πᾶν τὸ σῶμα αὐτῶν, the shaving of the Levites; Numbers 6:5), the tool of ξυρέω \"shave\".")))
 
 (lemma "ξυστός" (sense polished (gloss "polished") (why "(LXX, supplied.) Scraped, smoothed, polished (ξύω \"scrape\"), of dressed stone: λατομῆσαι λίθους ξυστούς (1 Chronicles 22:2), to quarry polished stones. Kept apart from τμητός \"hewn\".")))
+
+(lemma "ξύω" (sense scratch (gloss "scratch" "scratched" "scratches" "scratching") (why "(LXX, supplied.) To scrape, scratch: ὄστρακον ἵνα τὸν ἰχῶρα ξύῃ (Job 2:8; 7:5). Scratch, kept apart from the compound ἀποξύω \"scrape\".")))
