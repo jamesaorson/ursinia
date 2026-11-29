@@ -410,7 +410,7 @@
     ("but" 8)
     ("these" 7)
     ("are" 9)
-    ("more wise" (10 wise "σοφός"))
+    ("wiser" (10 wise "σοφός"))
     ("than the wise;" 11 12)))
 
 (verse 25

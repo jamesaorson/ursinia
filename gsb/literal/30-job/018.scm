@@ -272,7 +272,7 @@
     ("in" 17)
     ("the [ones] of him" 18 19)
     ("will live" 20)
-    ("other." 21)))
+    ("others." 21)))
 
 (verse 20
   (status draft)

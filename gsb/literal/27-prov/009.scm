@@ -126,7 +126,7 @@
     ("to wise" 2)
     ("occasion," 3)
     ("and" 4)
-    ("more wise" (5 wise "σοφός"))
+    ("wiser" (5 wise "σοφός"))
     ("he will be;" 6)
     ("make known" (7 make-known "γνωρίζω"))
     ("to righteous," 8)

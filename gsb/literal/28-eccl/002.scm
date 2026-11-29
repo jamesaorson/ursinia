@@ -422,7 +422,7 @@
     ("upon" 8)
     ("me" 9)
     ("the doing" 10 11)
-    ("the [thing] made" 12 (13 make "ποιέω"))
+    ("made" (12 attributive) (13 make "ποιέω"))
     ("under" 14)
     ("the sun," 15 16)
     ("because" (17 because))

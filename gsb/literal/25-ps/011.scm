@@ -36,7 +36,7 @@
     ("each" 3)
     ("spoke" 2)
     ("to" (4 to))
-    ("his/its" 7)
+    ("his" 7)
     ("neighbor," (5 absorbed) 6)
     ("deceitful" (9 deceitful "δόλιος"))
     ("lips" 8)

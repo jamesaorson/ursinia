@@ -146,8 +146,8 @@
   (status draft)
   (literal
     ("and" 1)
-    ("the sedge" 2 (3 sedge "ἄχει"))
-    ("the green" 4 5)
+    ("the green" 2 (4 attributive) 5)
+    ("sedge" (3 sedge "ἄχει"))
     ("all" 6)
     ("the round about" 7 8)
     ("of the river" 9 10)

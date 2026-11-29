@@ -401,7 +401,7 @@
     ("even" 14)
     ("you" 15)
     ("cursed" 16)
-    ("other." 17)))
+    ("others." 17)))
 
 (verse 23
   (status draft)

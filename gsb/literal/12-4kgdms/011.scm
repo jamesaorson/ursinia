@@ -82,8 +82,8 @@
   (literal
     ("And" 1)
     ("in" 2)
-    ("the year" 3 4)
-    ("on the seventh" 5 (6 seventh "ἕβδομος"))
+    ("the seventh" 3 (5 attributive) (6 seventh "ἕβδομος"))
+    ("year" 4)
     ("Jehoiada" (8 name "Ἰωδᾶε"))
     ("sent" 7)
     ("and" 9)

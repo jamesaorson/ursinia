@@ -105,7 +105,7 @@
     ("and" 13)
     ("come to be" (14 come-to-be "γίνομαι"))
     ("than that" 15)
-    ("more wise;" (16 wise "σοφός"))))
+    ("wiser;" (16 wise "σοφός"))))
 
 (verse 7
   (status draft)

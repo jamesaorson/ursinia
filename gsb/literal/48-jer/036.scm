@@ -417,7 +417,7 @@
     ("they advised" 8)
     ("each" 9)
     ("to" (10 to))
-    ("his/its" 13)
+    ("his" 13)
     ("neighbor" (11 absorbed) 12)
     ("and" 14)
     ("said," 15)

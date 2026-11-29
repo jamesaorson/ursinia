@@ -399,7 +399,7 @@
     ("to find" 13)
     ("with" 14)
     ("the doing" 15 16)
-    ("the [thing] made" 17 (18 make "ποιέω"))
+    ("made" (17 attributive) (18 make "ποιέω"))
     ("under" 19)
     ("the sun;" 20 21)
     ("as many as" 22)

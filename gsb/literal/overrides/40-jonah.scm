@@ -20,7 +20,6 @@
 
 ;; Jonah 2
 (verse "jonah.2.1" (why "πρὸς Κύριον τὸν θεὸν αὐτοῦ: \"to [the] Lord his God\"; the rules gave \"to his the Lord God\" (rule fault: Κύριος ὁ θεός + αὐτοῦ, as Psalms and 2 Chronicles pins).") (literal ("And" 1) ("Jonah" 3) ("prayed" 2) ("to" (4 to)) ("[the] Lord" 5) ("his" 8) ("God" (6 absorbed) 7) ("out of" 9) ("the belly" 10 11) ("of the sea monster," 12 13)))
-(word "jonah.2.5#7" (sense encircle) (why "ἄβυσσος ἐκύκλωσέν με: the abyss encircled me; the form row's \"lead around\" is for Exodus 13:18."))
 (word "jonah.2.9#11" (sense vow) (why "ὅσα ηὐξάμην ἀποδώσω σοι: what I vowed I will pay, as εὔξαντο εὐχάς (1:16)."))
 (word "jonah.2.10#2" (subject "it") (why "προσετάγη τῷ κήτει: it was commanded to the sea monster, an impersonal passive with the dative."))
 

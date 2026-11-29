@@ -128,7 +128,7 @@
     ("the twentieth" 4 (5 twentieth "εἰκοστός"))
     ("and" 6)
     ("third" (7 third "τρίτος"))
-    ("in year" 8)
+    ("year" 8)
     ("to the king" 9 10)
     ("Joash" (11 name "Ἰωάς"))
     ("the priests" 14 15)

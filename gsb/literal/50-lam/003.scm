@@ -65,7 +65,7 @@
     ("against" (3 against))
     ("me," 4)
     ("and" 5)
-    ("led around" (6 lead-around "κυκλόω"))
+    ("encircled" (6 encircle "κυκλόω"))
     ("my" 8)
     ("head" 7)
     ("and" 9)

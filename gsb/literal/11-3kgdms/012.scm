@@ -153,7 +153,7 @@
     ("he/she/it consulted" (11 consult "συμβουλεύω"))
     ("with" 12)
     ("the lads" 13 (14 lad "παιδάριον"))
-    ("the [ones]" 15)
+    ("the [ones]" (15 attributive))
     ("having been reared" (16 rear "ἐκτρέφω"))
     ("with" 17)
     ("him/it" 18)

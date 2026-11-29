@@ -338,7 +338,7 @@
     ("And" 1)
     ("the balance" 3 (4 balance "σταθμός"))
     ("of the gold" 5 6)
-    ("the [one]" 7)
+    ("the [one]" (7 attributive))
     ("having been carried" (8 carry "φέρω"))
     ("was" 2)
     ("to Solomon" (9 unrendered) (10 name "Σαλωμών"))

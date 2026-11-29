@@ -781,3 +781,5 @@ form	lemma	tag	sense	note
 πρώτους	πρῶτος	A-APM		the plain ordinal "first" (4 Kgdms 1:14 τοὺς δύο πεντηκοντάρχους τοὺς πρώτους), not the New Testament's superlative tag ("most first")
 πεποίθαμεν	πείθω	V-2RAI-1P	rely	perfect active, intransitive: Ἐπὶ Κύριον θεὸν πεποίθαμεν "we have relied" (4 Kgdms 18:22), as πέποιθας 18:19-21
 ἐλαχίστων	ἐλάχιστος	A-GPM		the gloss "least" is already superlative; the New Testament's superlative tag gave "most least" (4 Kgdms 18:24)
+ἐνάτῳ	ἔνατος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+δεκάτῳ	δέκατος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29

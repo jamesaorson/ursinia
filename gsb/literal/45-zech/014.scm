@@ -406,7 +406,7 @@
     ("and" 17)
     ("of all" 18)
     ("the livestock" 19 20)
-    ("of the [ones] being" 21 22)
+    ("being" (21 attributive) 22)
     ("in" 23)
     ("those" 26)
     ("encampments," (24 absorbed) (25 encampment "παρεμβολή"))

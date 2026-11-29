@@ -249,7 +249,7 @@
     ("and" 14)
     ("each" 15)
     ("the fleshes" 16 17)
-    ("of his/its" 20)
+    ("of his" 20)
     ("neighbor" (18 absorbed) 19)
     ("will eat" (21 eat "ἐσθίω"))
     ("in" 22)

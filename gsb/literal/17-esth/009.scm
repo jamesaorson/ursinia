@@ -9,7 +9,7 @@
     ("For" 2)
     ("in" 1)
     ("the twelfth" 3 (4 twelfth "δωδέκατος"))
-    ("to month" (5 month "μήν"))
+    ("month" (5 month "μήν"))
     ("to thirteenth" (6 thirteenth "τρισκαιδέκατος"))
     ("of the month," 7 (8 month "μήν"))
     ("which" 9)

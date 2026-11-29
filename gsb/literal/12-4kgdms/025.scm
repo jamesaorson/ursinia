@@ -641,7 +641,7 @@
     ("of Judah," 14)
     ("in" 15)
     ("the twelfth" 16 (17 twelfth "δωδέκατος"))
-    ("to month" (18 month "μήν"))
+    ("month" (18 month "μήν"))
     ("on seventh" 19)
     ("and" 20)
     ("on twentieth" (21 twentieth "εἰκάς"))

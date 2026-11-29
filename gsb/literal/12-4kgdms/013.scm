@@ -11,7 +11,7 @@
     ("year" 2)
     ("and" 4)
     ("third" (5 third "τρίτος"))
-    ("in year" 6)
+    ("year" 6)
     ("to Joash" (7 unrendered) (8 name "Ἰωάς"))
     ("son" 9)
     ("of Ahaziah" (10 name "Ὀχοζείας"))

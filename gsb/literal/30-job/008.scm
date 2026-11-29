@@ -61,9 +61,7 @@
     ("you," 1)
     ("rise early" (3 rise-early "ὀρθρίζω"))
     ("to" (4 to))
-    ("[the]")
-    ("Lord," 5)
-    ("Almighty" (6 almighty "παντοκράτωρ"))
+    ("[the] Lord Almighty" 5 (6 almighty "παντοκράτωρ"))
     ("begging." 7)))
 
 (verse 6

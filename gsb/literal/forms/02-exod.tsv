@@ -187,7 +187,7 @@ form	lemma	tag	sense	note
 ὡδήγησεν	ὁδηγέω	V-AAI-3S
 μεταμελήσῃ	μεταμέλομαι	V-AAS-3S		impersonal active μεταμελεῖ, "it may be a regret" (to the people, dative)
 ἰδόντι	ὁράω	V-2AAP-DSM	see
-ἐκύκλωσεν	κυκλόω	V-AAI-3S	lead-around	Exodus 13:18, God led the people round by the road
+ἐκύκλωσεν	κυκλόω	V-AAI-3S		Exodus 13:18, God led the people round by the road
 πέμπτῃ	πέμπτος	A-DSF
 Ἐξάραντες	ἐξαίρω	V-AAP-NPM	set-out
 Σοκχὼθ	Σοκχώθ	N-PRI
@@ -2050,3 +2050,4 @@ form	lemma	tag	sense	note
 ἁγίας	ἅγιος	A-APF		στολὰς ἁγίας (Exodus 28:4)
 θυσίας	θυσία	N-APF		ὁλοκαυτώματα καὶ θυσίας (Exodus 10:25); the genitive after its article; Leviticus 1:13 κάρπωμά ἐστιν θυσίας needs a (tag "N-GSF") override
 θυσίας	θυσία	N-GSF
+τετάρτῳ	τέταρτος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29

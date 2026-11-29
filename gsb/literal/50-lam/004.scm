@@ -124,7 +124,7 @@
   (literal
     ("Zayin." (1 name "Ζάιν"))
     ("Her/its" 4)
-    ("Nazirites" (3 nazirite "Ναζειραῖος"))
+    ("Nazirites" (3 nazirite "ναζειραῖος"))
     ("were made pure" (2 make-pure "καθαριόω"))
     ("beyond" 5)
     ("snow," (6 snow "χιών"))

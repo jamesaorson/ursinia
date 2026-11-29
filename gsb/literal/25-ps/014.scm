@@ -46,7 +46,7 @@
     ("tongue," 5)
     ("not even" 7)
     ("he/she/it made" 8)
-    ("to his/its" 11)
+    ("to his" 11)
     ("neighbor" (9 absorbed) 10)
     ("bad," 12)
     ("and" 13)

@@ -50,9 +50,9 @@
   (status draft)
   (literal
     ("And" 1)
-    ("they will go" 2)
     ("many" 4)
     ("nations" 3)
+    ("will go" 2)
     ("and" 5)
     ("will say," (6 say "λέγω"))
     ("Come here" 7)

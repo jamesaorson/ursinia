@@ -75,7 +75,7 @@
 (word "amos.5.22#13" (tag "N-APF") (why "σωτηρίους ἐπιφανείας ὑμῶν: the object, agreeing with σωτηρίους; not the genitive singular."))
 (word "amos.5.23#1" (sense displace) (why "μετάστησον ἀπ’ ἐμοῦ ἦχον ᾠδῶν σου: remove the sound, transitive."))
 (word "amos.5.24#2" (subject "") (why "Its subject is κρίμα after the simile."))
-(verse "amos.5.27" (why "λέγει Κύριος, ὁ θεὸς ὁ παντοκράτωρ ὄνομα αὐτῷ: \"[the] Lord says\", then a verbless clause, the God the Almighty [is] name to him; the phrase for Κύριος ὁ θεὸς ὁ παντοκράτωρ joined across Swete's comma and left \"says name to him\" (rule fault: the phrase should not cross punctuation).") (literal ("and" 1) ("I will resettle" 2) ("you" 3) ("beyond" 4) ("Damascus," (5 name "Δαμασκός")) ("[the]") ("Lord" 7) ("says," 6) ("the God" 8 9) ("the Almighty" 10 11) ("[is]") ("name" 12) ("to him." 13)))
+(verse "amos.5.27" (why "λέγει Κύριος, ὁ θεὸς ὁ παντοκράτωρ ὄνομα αὐτῷ: \"[the] Lord says\", then a verbless clause, the God the Almighty [is] name to him; the phrase for Κύριος ὁ θεὸς ὁ παντοκράτωρ joined across Swete's comma and left \"says name to him\" (rule fault: the phrase should not cross punctuation; fixed in the integration pass, 2026-11-29, but the rules still give \"God the Almighty name to him\", dropping the article of θεός and the verbless [is]).") (literal ("and" 1) ("I will resettle" 2) ("you" 3) ("beyond" 4) ("Damascus," (5 name "Δαμασκός")) ("[the]") ("Lord" 7) ("says," 6) ("the God" 8 9) ("the Almighty" 10 11) ("[is]") ("name" 12) ("to him." 13)))
 
 ;; Amos 6
 (word "amos.6.1#4" (english "Zion") (why "τοῖς ἐξουθενοῦσιν Σειών: Zion is the object (accusative), not \"to Zion\"."))

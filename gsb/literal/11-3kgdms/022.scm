@@ -650,8 +650,8 @@
     ("whenever" 10)
     ("you go in" 11)
     ("inner room" 12)
-    ("of the inner room" 13 (14 inner-room "ταμεῖον"))
-    ("of the secret." 15 (16 secret "κρύφιος"))))
+    ("of the secret" 13 (15 attributive) (16 secret "κρύφιος"))
+    ("inner room." (14 inner-room "ταμεῖον"))))
 
 (verse 26
   (status draft)

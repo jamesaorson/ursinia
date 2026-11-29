@@ -480,8 +480,8 @@
   (literal
     ("That" 1)
     ("you" 2)
-    ("people" 3)
     ("low" (4 low "ταπεινός"))
+    ("people" 3)
     ("will save," 5)
     ("and" 6)
     ("eyes" 7)

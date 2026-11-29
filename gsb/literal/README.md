@@ -82,7 +82,10 @@ the default.
 | `note` | optional reason |
 
 When readings are ambiguous the choice in context is mechanical: the case a
-preceding preposition governs; an article and the next word that agree; an
+preceding preposition governs; an article and the next word that agree (an
+attributive article and its adjective agree with the noun before them when
+no noun of theirs follows: τῷ ἔτει τῷ τετάρτῳ; also past δέ: τῷ δὲ
+τρισκαιδεκάτῳ ἔτει); an
 adjective agreeing with its noun; a subjunctive after ἵνα, ἐάν, μή; ὅ τε
 the article; a neuter nominative/accusative pair is read as accusative unless
 the subject rules need a subject. Anything else is a word override.
@@ -111,7 +114,10 @@ only where the verse does not read without it.
 
 `(phrase (lemmas "ἀνά" "μέσος") (senses meson between) (english "between") [(tag "PREP")] (why ...))`:
 consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ, ἵνα τί,
-Κύριος ὁ θεός [σου]).
+Κύριος ὁ θεός [σου]). A phrase never runs across punctuation (λέγει Κύριος,
+ὁ θεὸς ὁ παντοκράτωρ), and after a rendered Greek article of its case (past
+δέ, γάρ) it drops its own leading "the"/"[the]" (ὁ δὲ κύριος ὁ θεὸς ὁ
+παντοκράτωρ "But the Lord God the Almighty", not "the the Lord").
 
 ### Generator fields in the concordance (all optional; `make gsb/lint` ignores them)
 

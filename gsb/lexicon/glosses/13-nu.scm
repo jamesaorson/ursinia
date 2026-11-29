@@ -79,7 +79,7 @@
 
 (lemma "ναζείρ" (sense nazirite (person) (gloss "Nazirite") (why "(LXX, supplied.) The Hebrew nazir, one separated (vowed) to God, transliterated, not translated: ὅτι ναζεὶρ θεοῦ ἔσται τὸ παιδάριον (Judges 13:5), of Samson. Indeclinable. Kept as a transliteration in English too, the traditional Nazirite (Numbers 6 describes the vow with εὐχή and ἁγνεία, without this word). In 13:7 the Greek says ἅγιον θεοῦ instead.")))
 
-(lemma "Ναζειραῖος" (sense nazirite (person) (gloss "Nazirite" "Nazirites") (why "(LXX, supplied.) One vowed and separated to God: Ἐκαθαριώθησαν Ναζειραῖοι αὐτῆς ὑπὲρ χιόνα (Lamentations 4:7). The Greek adjective form of the transliterated ναζείρ (Judges 13:5), which already has \"Nazirite\"; English has no second word for the same title, so the two share it (rule 8 for a name of office).")))
+(lemma "ναζειραῖος" (sense nazirite (person) (gloss "Nazirite" "Nazirites") (why "(LXX, supplied.) One vowed and separated to God: Ἐκαθαριώθησαν Ναζειραῖοι αὐτῆς ὑπὲρ χιόνα (Lamentations 4:7). The Greek adjective form of the transliterated ναζείρ (Judges 13:5), which already has \"Nazirite\"; English has no second word for the same title, so the two share it (rule 8 for a name of office).")))
 
 (lemma "Ναθαλίας" (sense name (person) (gloss "Nathalias") (why "(LXX, supplied.) A son of Asaph (1 Chronicles 25:2), where the Hebrew has Nethaniah: the Greek has λ for ν, a different form, so the English follows it (rule 8), transliterated. Declined (nominative in -ας). For the owner.")))
 

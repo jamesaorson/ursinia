@@ -77,8 +77,8 @@
   (literal
     ("And" 1)
     ("they overcame" (2 overcome "κατακρατέω"))
-    ("the cities" 3 4)
-    ("of the fortified" 5 (6 fortified "ὀχυρός"))
+    ("the fortified" 3 (5 attributive) (6 fortified "ὀχυρός"))
+    ("cities" 4)
     ("which" 7)
     ("were" 8)
     ("in" 9)

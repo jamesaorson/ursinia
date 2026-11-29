@@ -84,7 +84,7 @@
   (literal
     ("Each" 1)
     ("from" 2)
-    ("his/its" 5)
+    ("his" 5)
     ("neighbor" (3 absorbed) 4)
     ("guard," (6 guard "φυλάσσω"))
     ("and" 7)

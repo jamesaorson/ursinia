@@ -69,7 +69,7 @@
   (literal
     ("The [one] defaming" 1 (2 defame "καταλαλέω"))
     ("covertly" 3)
-    ("of his/its" 6)
+    ("of his" 6)
     ("neighbor," (4 absorbed) 5)
     ("this" 7)
     ("I was pursuing out;" (8 pursue-out "ἐκδιώκω"))

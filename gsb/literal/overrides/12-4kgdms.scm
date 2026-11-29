@@ -557,3 +557,6 @@
 (word "4kgdms.23.26#12" (lemma "ὅς") (tag "R-GSM") (sense which) (why "θυμοῦ τῆς ὀργῆς αὐτοῦ τοῦ μεγάλου, οὗ ἐθυμώθη: the relative of θυμός, \"which\", not the adverb \"where\" (as 2chr.35.19c#11)."))
 (word "4kgdms.24.2#41" (english "the") (why "τῶν δούλων αὐτοῦ τῶν προφητῶν: the prophets are in apposition to his bondmen, \"his bondmen the prophets\"; \"of the prophets\" made them the bondmen's masters (as 2chr.36.5b#35)."))
 (word "4kgdms.24.2#42" (english "prophets") (why "As #41: in apposition, sharing the helper of τῶν δούλων."))
+(word "4kgdms.15.13#11" (tag "A-DSN") (why "ἔτει τριακοστῷ καὶ ἐνάτῳ Ἀζαρίᾳ: ἐνάτῳ is joined to τριακοστῷ with ἔτει, not attributive to Ἀζαρίᾳ; the masculine reading (added for μηνί) dropped \"to\" before Azariah (integration pass 2026-11-29)."))
+(word "4kgdms.15.17#5" (tag "A-DSN") (why "As 15:13 (integration pass 2026-11-29)."))
+(word "4kgdms.18.9#7" (tag "A-DSN") (why "ἐν τῷ ἔτει τῷ τετάρτῳ βασιλεῖ Ἐζεκίᾳ: τετάρτῳ goes with ἔτει, not βασιλεῖ (the adjective is read with the noun after it by rule; integration pass 2026-11-29)."))

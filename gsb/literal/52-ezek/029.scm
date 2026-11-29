@@ -7,8 +7,8 @@
   (status draft)
   (literal
     ("In" 1)
-    ("the year" 2 3)
-    ("to the twelfth" 4 (5 twelfth "δωδέκατος"))
+    ("the twelfth" 2 (4 attributive) (5 twelfth "δωδέκατος"))
+    ("year" 3)
     ("in" 6)
     ("tenth" (7 tenth "δέκατος"))
     ("month" (8 month "μήν"))

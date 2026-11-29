@@ -102,8 +102,8 @@
     ("five" 12)
     ("cubits" (13 cubit "πῆχυς"))
     ("the height" 14 15)
-    ("of the cap" 16 (17 cap "ἐπίθεμα"))
-    ("of the one." 18 19)))
+    ("of the one" 16 (18 attributive) 19)
+    ("cap." (17 cap "ἐπίθεμα"))))
 
 (verse 17
   (status draft)
@@ -117,12 +117,12 @@
     ("of the columns," 8 (9 column "στῦλος"))
     ("and" 10)
     ("net" 11)
-    ("to the cap" 12 (13 cap "ἐπίθεμα"))
-    ("to the one" 14 15)
+    ("to the one" 12 (14 attributive) 15)
+    ("cap" (13 cap "ἐπίθεμα"))
     ("and" 16)
     ("net" 17)
-    ("to the cap" 18 (19 cap "ἐπίθεμα"))
-    ("to the second." 20 21)))
+    ("to the second" 18 (20 attributive) 21)
+    ("cap." (19 cap "ἐπίθεμα"))))
 
 (verse 18
   (status draft)
@@ -143,8 +143,8 @@
     ("and" 14)
     ("so" 15)
     ("he/she/it made" 16)
-    ("to the cap" 17 (18 cap "ἐπίθεμα"))
-    ("to the second." 19 20)))
+    ("to the second" 17 (19 attributive) 20)
+    ("cap." (18 cap "ἐπίθεμα"))))
 
 (verse 21
   (status draft)
@@ -612,8 +612,8 @@
     ("two" 7)
     ("rows" (8 row "στίχος"))
     ("of pomegranates" (9 pomegranate "ῥόα"))
-    ("to the net" 10 (11 net "δίκτυον"))
-    ("to the one" 12 13)
+    ("to the one" 10 (12 attributive) 13)
+    ("net" (11 net "δίκτυον"))
     ("to cover around" 14)
     ("both" 15)
     ("wreathed" (16 attributive) (18 attributive) (19 wreathed "στρεπτός"))

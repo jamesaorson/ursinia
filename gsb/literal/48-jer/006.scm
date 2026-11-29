@@ -255,7 +255,7 @@
     ("houses" (3 absorbed) (4 house "οἰκία"))
     ("will be turned about" (2 turn-about "μεταστρέφω"))
     ("into" 6)
-    ("other," 7)
+    ("others," 7)
     ("fields" (8 field "ἀγρός"))
     ("and" 9)
     ("their" 12)

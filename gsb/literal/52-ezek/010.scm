@@ -149,7 +149,7 @@
     ("into" 6)
     ("midst" (7 midst))
     ("of the fire" 8 9)
-    ("of the [one] being" 10 11)
+    ("being" (10 attributive) 11)
     ("in [the] midst" 12 (13 midst))
     ("of the cherubim," 14 15)
     ("and" 16)

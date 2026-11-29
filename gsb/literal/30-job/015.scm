@@ -364,9 +364,7 @@
     ("the Lord," 5 6)
     ("but" 8)
     ("in front of" 7)
-    ("[the]")
-    ("Lord," 9)
-    ("Almighty" 10)
+    ("[the] Lord Almighty" 9 10)
     ("he/she/it stiffened neck," (11 stiffen-neck "τραχηλιάω"))))
 
 (verse 26

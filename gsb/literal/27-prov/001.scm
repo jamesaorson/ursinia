@@ -64,7 +64,7 @@
     ("of these" (1 this "ὅδε"))
     ("having heard" 3)
     ("wise" 4)
-    ("more wise" (5 wise "σοφός"))
+    ("wiser" (5 wise "σοφός"))
     ("he will be," 6)
     ("but" 8)
     ("the thoughtful" 7 (9 thoughtful "νοήμων"))

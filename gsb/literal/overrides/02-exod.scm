@@ -980,3 +980,5 @@
 (word "exod.22.5#24" (english "his/its") (why "γένημα αὐτοῦ: the field's produce or the owner's (fourth round review)."))
 (word "exod.21.9#6" (english "her") (why "καθομολογήσηται αὐτήν: the slave girl of 21:7-8, a woman (fourth round review)."))
 (word "exod.21.10#13" (english "her") (why "ὁμιλίαν αὐτῆς: the woman's (fourth round review)."))
+(word "exod.13.18#2" (sense lead-around) (why "ἐκύκλωσεν ὁ θεὸς τὸν λαὸν ὁδόν: God led the people round by the road; moved here from the form row, whose sense applied in every book (integration pass, 2026-11-29)."))
+(word "exod.29.40#9" (tag "A-DSN") (why "ἐν ἐλαίῳ κεκομμένῳ τῷ τετάρτῳ τοῦ ιν: the fourth part agrees with ἐλαίῳ; the masculine reading of τετάρτῳ (for μηνί) gave \"to the fourth\" (integration pass 2026-11-29)."))

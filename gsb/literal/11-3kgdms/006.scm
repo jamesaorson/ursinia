@@ -448,8 +448,8 @@
     ("cubit," (7 cubit "πῆχυς"))
     ("and" 8)
     ("so" 9)
-    ("the cherub" 10 11)
-    ("the second." 12 13)))
+    ("the second" 10 (12 attributive) 13)
+    ("cherub." 11)))
 
 (verse 27
   (status draft)

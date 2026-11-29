@@ -129,7 +129,8 @@ person, tense, voice, mood, degree (characters). #f for no tag."
 ;; longer verbs only when the stress is final, which spelling does not show,
 ;; so they are listed. %no-double: one-syllable exceptions.
 (define %double '("permit" "commit" "admit" "submit" "occur" "prefer" "refer" "regret" "beget" "transfer"
-                  "forget" "begin" "compel" "repel" "rebel" "control" "patrol" "equip" "omit" "upset" "abet" "befit" "abhor"))
+                  "forget" "begin" "compel" "repel" "rebel" "control" "patrol" "equip" "omit" "upset" "abet" "befit" "abhor"
+                  "excel" "extol" "allot" "forbid"))
 (define %no-double '())
 ;; Longer verbs ending consonant-vowel-consonant with the stress before the
 ;; end (no doubling): a -ing/-ed form of one not listed here or in %double is
@@ -143,7 +144,14 @@ person, tense, voice, mood, degree (characters). #f for no tag."
     "silver" "shelter" "clamor" "shatter" "sweeten" "embitter" "launder" "murder" "blossom" "minister" "border" "chisel"
     ;; fourth fix round (Leviticus-Deuteronomy beads)
     "whiten" "plaster" "spatter" "gladden" "ransom" "frighten" "thicken" "cohabit" "profit" "unfasten" "widen"
-    "register" "weaken" "threaten" "master" "straighten"))
+    "register" "weaken" "threaten" "master" "straighten"
+    ;; integration pass after the Prophets (2026-11-29): every `spelling` warning
+    "abandon" "alter" "batter" "beckon" "blacken" "bother" "broaden" "butcher" "coffer" "cower" "darken" "deepen"
+    "deflower" "differ" "dismember" "embroider" "empower" "endeavor" "engender" "enlighten" "envelop" "exhibit"
+    "fasten" "fatten" "fester" "filter" "flatter" "flutter" "foster" "garner" "glisten" "glower" "hammer" "hearten"
+    "hinder" "lengthen" "lessen" "lighten" "lower" "madden" "overmaster" "pamper" "parcel" "pilfer" "pummel"
+    "quicken" "rafter" "reason" "rumor" "sever" "shudder" "siphon" "slacken" "slander" "soften" "stammer"
+    "stiffen" "thunder" "timber" "trigger" "usher" "vomit" "whisper" "wither"))
 
 (define (cvc-end? w)
   (let ((n (string-length w)))
@@ -555,8 +563,18 @@ preposition governs and an article/next-word pair that agrees."
                       j)))
              (a (vector-ref cands i)) (b (vector-ref cands j)))
         (when (and (pair? a) (pair? b) (equal? (pos-of a) "T"))
-          (let ((pair (any (lambda (x) (any (lambda (y) (and (readings-agree? x y) (cons x y))) b)) a))
-                (prev (and (> i 0) (pair? (vector-ref cands (- i 1))) (car (vector-ref cands (- i 1))))))
+          (let* ((prev (and (> i 0) (pair? (vector-ref cands (- i 1))) (car (vector-ref cands (- i 1)))))
+                 (pair-of (lambda (x) (any (lambda (y) (and (readings-agree? x y) (cons x y))) b)))
+                 ;; τῷ ἔτει τῷ τετάρτῳ: an attributive article and its adjective
+                 ;; agree with the noun before them when they can
+                 (pair (or (and prev (equal? (pos-of (vector-ref cands (- i 1))) "N")
+                                ;; (not when a noun follows: τοῦ μηνὸς τοῦ δευτέρου ἔτους)
+                                (not (and (< (+ j 1) n) (equal? (pos-of (vector-ref cands (+ j 1))) "N")
+                                          (let ((nn (car (vector-ref cands (+ j 1)))))
+                                            (and (string? (second nn)) (not (string-suffix? "-PRI" (second nn))) (not (string-suffix? "-OI" (second nn)))
+                                                 (any (lambda (y) (readings-agree? y nn)) b)))))
+                                (any (lambda (x) (and (readings-agree? prev x) (pair-of x))) a))
+                           (any pair-of a))))
             (cond
              (pair
               (vector-set! cands i (cons (car pair) (delete (car pair) a)))
@@ -570,7 +588,12 @@ preposition governs and an article/next-word pair that agrees."
     (do ((i 0 (+ i 1))) ((>= i (- n 1)))
       (let ((a (vector-ref cands i)) (b (vector-ref cands (+ i 1))))
         (when (and (pair? a) (pair? b))
-          (cond ((and (equal? (pos-of b) "T") (member (pos-of a) '("A" "D")))
+          (cond ((and (equal? (pos-of b) "T") (member (pos-of a) '("A" "D"))
+                      ;; not an articular adjective: μηνὶ τῷ πρώτῳ τῷ δευτέρῳ ἔτει
+                      (not (and (> i 0) (equal? (pos-of (vector-ref cands (- i 1))) "T")))
+                      ;; nor one agreeing with its noun before: ἐν ἔτει δευτέρῳ τῷ Ἰωσαφάτ
+                      (not (and (> i 0) (equal? (pos-of (vector-ref cands (- i 1))) "N") (not (equal? (first (car a)) "πᾶς"))
+                                (readings-agree? (car (vector-ref cands (- i 1))) (car a)))))
                  (agree-with! i (car b)))
                 ;; adjective + noun: the adjective follows the noun if it can
                 ((and (member (pos-of a) '("A" "D")) (equal? (pos-of b) "N"))
@@ -590,8 +613,12 @@ preposition governs and an article/next-word pair that agrees."
             (vector-set! cands i (append ind (lset-difference equal? cs ind)))))))
     ;; τοῖς ἐκλεκτοῖς μνημείοις, τῷ ἑνὶ κλίτει: the adjective now agrees with
     ;; its noun, so the article before it follows (neuter, not masculine)
+    ;; (also past δέ, γάρ: τῷ δὲ τρισκαιδεκάτῳ ἔτει)
     (do ((i 0 (+ i 1))) ((>= i (- n 2)))
-      (let ((a (vector-ref cands i)) (b (vector-ref cands (+ i 1))) (c (vector-ref cands (+ i 2))))
+      (let* ((j (if (and (< (+ i 3) n)
+                         (member (form-key (word-text* (list-ref words (+ i 1)))) '("δε" "δὲ" "δέ" "γαρ" "γάρ" "μεν" "μέν" "οὖν" "ουν")))
+                    (+ i 2) (+ i 1)))
+             (a (vector-ref cands i)) (b (vector-ref cands j)) (c (vector-ref cands (+ j 1))))
         (when (and (pair? a) (pair? b) (pair? c) (equal? (pos-of a) "T") (equal? (pos-of b) "A") (equal? (pos-of c) "N")
                    (readings-agree? (car b) (car c)) (not (readings-agree? (car a) (car b))))
           (agree-with! i (car b)))))
@@ -790,7 +817,9 @@ every other κύριος is \"Lord\" (gsb/literal/README.md \"κύριος\")."
                            (and (<= (length ls) (length us))
                                 ;; Κύριε ὁ θεός: a vocative is not the name phrase
                                 (not (eqv? (case-of (car us)) #\V))
-                                (every (lambda (l x) (equal? (string-normalize-nfc l) (lemma x))) ls (take us (length ls))))))
+                                (every (lambda (l x) (equal? (string-normalize-nfc l) (lemma x))) ls (take us (length ls)))
+                                ;; λέγει Κύριος, ὁ θεὸς ὁ παντοκράτωρ: never across punctuation
+                                (every (lambda (x) (string-null? (or (u x 'post) ""))) (take us (- (length ls) 1))))))
                        (env-phrases env))))
           (if (not m)
               (loop (cdr us) (cons (car us) acc))
@@ -815,13 +844,26 @@ every other κύριος is \"Lord\" (gsb/literal/README.md \"κύριος\")."
                      (parts (take us k))
                      ;; the grammar of the whole is its last noun's (θεός in Κύριος ὁ θεός σου)
                      (head (or (find (lambda (x) (is? x "N")) (reverse parts)) (last parts)))
-                     (tag (or (and (phrase-field m 'tag) (car (phrase-field m 'tag))) (u head 'tag))))
+                     (tag (or (and (phrase-field m 'tag) (car (phrase-field m 'tag))) (u head 'tag)))
+                     ;; ὁ δὲ κύριος ὁ θεός ..., τῷ κυρίῳ Παντοκράτορι: the Greek
+                     ;; article before the phrase is its "the"; drop the phrase's own
+                     (prev (find (lambda (y) (not (apply lemma-in? y %postpositive))) acc))
+                     (english (let ((e (car (phrase-field m 'english))))
+                                ;; (an article before a name-like phrase, ὁ γὰρ κύριος ὁ θεός,
+                                ;; is unrendered and the phrase keeps its "the")
+                                (if (and prev (is? prev "T") (eqv? (case-of prev) (case-of (car parts)))
+                                         (not (name-like? env (u+ head 'sense (list-ref (phrase-field m 'senses)
+                                                                                        (list-index (lambda (x) (eq? x head)) parts))))))
+                                    (cond ((string-prefix? "the " e) (substring e 4))
+                                          ((string-prefix? "[the] " e) (substring e 6))
+                                          (else e))
+                                    e))))
                 (loop (drop us k)
                       (cons (u+ (car parts)
                                 'refs (map (lambda (x s) (list (u x 'n) s (lemma x))) parts (phrase-field m 'senses))
                                 'lemma (lemma head) 'sense (list-ref (phrase-field m 'senses) (list-index (lambda (x) (eq? x head)) parts))
                                 'tag tag 'tp (parse-tag tag)
-                                'post (u (last parts) 'post) 'fixed (car (phrase-field m 'english))
+                                'post (u (last parts) 'post) 'fixed english
                                 'phrase #t 'phrase-prep (is? (car parts) "PREP"))
                             acc))))))))
 

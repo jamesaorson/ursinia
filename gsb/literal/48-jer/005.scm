@@ -195,7 +195,7 @@
     ("each" 4)
     ("upon" 5)
     ("the woman" 6 7)
-    ("of his/its" 10)
+    ("of his" 10)
     ("neighbor" (8 absorbed) 9)
     ("was neighing." (11 neigh "χρεμετίζω"))))
 

@@ -224,8 +224,7 @@
     ("and" 9)
     ("were magnified" (10 magnify "μεγαλύνω"))
     ("upon" 11)
-    ("the Lord" 12 13)
-    ("the Almighty." 14 (15 almighty "παντοκράτωρ"))))
+    ("the Lord the Almighty." 12 13 14 (15 almighty "παντοκράτωρ"))))
 
 (verse 11
   (status draft)

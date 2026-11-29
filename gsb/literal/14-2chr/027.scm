@@ -130,9 +130,9 @@
     ("the first" 36 37)
     ("year" 38)
     ("and" 39)
-    ("on the second" 40 41)
+    ("the second" 40 41)
     ("and" 42)
-    ("on the third." 43 (44 third "τρίτος"))))
+    ("the third." 43 (44 third "τρίτος"))))
 
 (verse 6
   (status draft)

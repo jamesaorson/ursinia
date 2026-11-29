@@ -494,7 +494,7 @@
     ("voice" 3)
     ("from high above" (4 from-high-above "ὑπεράνωθεν"))
     ("of the firmament" 5 (6 firmament "στερέωμα"))
-    ("of the [one] being" 7 8)
+    ("being" (7 attributive) 8)
     ("above" (9 above))
     ("their" 11)
     ("head;" 10)))

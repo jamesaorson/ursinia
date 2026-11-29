@@ -249,7 +249,7 @@
     ("I will give" 3)
     ("their" 6)
     ("women" (4 absorbed) 5)
-    ("to other," 7)
+    ("to others," 7)
     ("and" 8)
     ("their" 11)
     ("fields" (9 absorbed) 10)

@@ -720,7 +720,7 @@
     ("you will say" (2 say "λέγω"))
     ("each" 3)
     ("to" (4 to))
-    ("his/its" 7)
+    ("his" 7)
     ("neighbor" (5 absorbed) 6)
     ("and" 8)
     ("each" 9)

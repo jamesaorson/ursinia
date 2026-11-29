@@ -139,7 +139,6 @@
 
 ;; Hosea 12
 (word "hos.12.4#14" (lemma "Ὤν") (tag "N-PRI") (why "ἐν τῷ οἴκῳ Ὧν: the town On, as 4:15 (Swete's accent); not the relative \"of which\"."))
-(verse "hos.12.5" (why "ὁ δὲ κύριος ὁ θεὸς ὁ παντοκράτωρ: the phrase for Κύριος ὁ θεὸς ὁ παντοκράτωρ already says \"the\", and the article before κύριος doubled it (\"the the Lord\"; rule fault, as Malachi 2:12). μνημόσυνον αὐτοῦ: the rules gave \"its\" with no thing in the verse; the open form.") (literal ("But" 2) ("the Lord God the Almighty" 1 3 4 5 6 7) ("will be" 8) ("his/its" 10) ("memorial." 9)))
 (word "hos.12.14#11" (subject "") (why "Its subject is τὸ αἷμα αὐτοῦ before it; the rules added \"he/she/it\", a second actor."))
 
 ;; Hosea 13
@@ -166,3 +165,4 @@
 (word "hos.14.9#12" (sense straight) (after "[are]") (why "εὐθεῖαι αἱ ὁδοὶ τοῦ κυρίου: the adjective, straight, not \"at once\"; verbless, \"Since straight the ways\" does not read."))
 (word "hos.14.9#19" (subject "") (why "Its subject is δίκαιοι before it; the rules added \"they\" as well."))
 (verse "hos.5.3" (why "οὐκ ἄπεστιν: the rules put the negation inside the gloss \"is absent\" (\"is not absent\"), which the lint cannot match (rule fault: negation inside a \"be X\" gloss, as Prov 25:10). Otherwise as generated.") (literal ("I" 1) ("knew" 2) ("Ephraim," (3 unrendered) 4) ("and" 5) ("Israel" 6) ("is" (8 be-absent "ἄπειμι (I)")) ("not" 7) ("absent" (cont 8)) ("from" 9) ("me." 10) ("Since" 11) ("now" 12) ("Ephraim" 14) ("committed fornication," (13 commit-fornication "ἐκπορνεύω")) ("Israel" 16) ("was defiled." (15 defile "μιαίνω"))))
+(word "hos.12.5#10" (english "his/its") (why "μνημόσυνον αὐτοῦ: the rules gave \"its\" with no thing in the verse; the open form (was part of a pin for \"the the Lord\", now fixed by rule, integration pass 2026-11-29)."))

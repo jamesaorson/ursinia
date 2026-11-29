@@ -2548,3 +2548,12 @@ form	lemma	tag	sense	note
 ὑγιαίνουσιν	ὑγιαίνω	V-PAP-DPM
 πορεύεσθε	πορεύομαι	V-PNM-2P		the imperative; after οὐ the indicative (Deuteronomy 6:14 οὐ πορεύεσθε)
 πορεύεσθε	πορεύομαι	V-PNI-2P
+πρώτῳ	πρῶτος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29
+δευτέρῳ	δεύτερος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+δευτέρῳ	δεύτερος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29
+ἕκτῳ	ἕκτος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+ἕκτῳ	ἕκτος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29
+τεσσαρεσκαιδεκάτῳ	τεσσαρεσκαιδέκατος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+τρισκαιδεκάτῳ	τρισκαιδέκατος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+πεντεκαιδεκάτῳ	πεντεκαιδέκατος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29
+πεντεκαιδεκάτῳ	πεντεκαιδέκατος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29

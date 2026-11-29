@@ -201,7 +201,7 @@
     ("each" 10)
     ("will say" (9 say "λέγω"))
     ("to" (11 to))
-    ("his/its" 14)
+    ("his" 14)
     ("neighbor," (12 absorbed) 13)
     ("Because of" (15 because-of))
     ("what" 16)
@@ -320,7 +320,7 @@
     ("his/its" 24)
     ("wage" (22 absorbed) 23)
     ("he/she/it will not repay at all" 25 26 27)
-    ("to him/it." 28)))
+    ("to him." 28)))
 
 (verse 14
   (status draft)

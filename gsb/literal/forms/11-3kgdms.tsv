@@ -180,7 +180,7 @@ form	lemma	tag	sense	note
 Χεζράθ	Χεζράθ	N-PRI
 Αἰνακείμ	Αἰνακείμ	N-PRI
 δυναστεία	δυναστεία	N-NSF
-ἐπόνεσεν	πονέω	V-AAI-3S	hurt-in	ἐπόνεσεν τοὺς πόδας αὐτοῦ (15:23), the accusative of the part
+ἐπόνεσεν	πονέω	V-AAI-3S		ἐπόνεσεν τοὺς πόδας αὐτοῦ (15:23), the accusative of the part
 ἐξήμαρτεν	ἐξαμαρτάνω	V-2AAI-3S	cause-to-sin	causative with an object: ἐξήμαρτεν τὸν Ἰσραήλ
 Βελαάν	Βελαάν	N-PRI
 ἐχάραξεν	χαράσσω	V-AAI-3S		uncertain sense (15:27): see the concordance
@@ -998,3 +998,4 @@ form	lemma	tag	sense	note
 ἐκπορευομένης	ἐκπορεύομαι	V-PNP-GSF
 ὑσσώπου	ὕσσωπος	N-GSM		masculine, as the New Testament (John 19:29 ὑσσώπῳ); no article in Exodus 12:22
 ὑσσώπου	ὕσσωπος	N-GSF		feminine with the article, ἕως τῆς ὑσσώπου τῆς ἐκπορευομένης (3 Kingdoms 4:33)
+ὀκτωκαιδεκάτῳ	ὀκτωκαιδέκατος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29

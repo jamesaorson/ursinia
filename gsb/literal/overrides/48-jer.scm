@@ -501,8 +501,6 @@
 (verse "jer.3.23" (why "διὰ Κυρίου θεοῦ ἡμῶν ἡ σωτηρία: the rule gave \"[the] Lord of our God\" (ursinia-vff.66 (9)), and the verbless clause needs [is].")
   (literal ("Really" 1) ("into" 2) ("falsehood" 3) ("the heaps" 5 (6 heap "βουνός")) ("and" 7) ("the power" 8 9) ("of the mountains" 10 11) ("were," 4) ("except" 12) ("through" 13) ("[the]") ("Lord" 14) ("our" 16) ("God" 15) ("[is]") ("the safety" 17 18) ("of Israel." (19 unrendered) 20)))
 ;; Jeremiah 32-34
-(word "jer.32.1#16" (after "[is]") (why "οὗτος ἐνιαυτὸς ὀκτωκαιδέκατος: a verbless clause, unreadable without [is]."))
-(word "jer.32.1#21" (tag "N-DSM") (why "τῷ βασιλεῖ Ναβουχοδονοσόρ: the name in apposition, not \"the king of Nebuchadnezzar\" (rule fault: a name after an articular title noun is read as its genitive)."))
 (word "jer.32.4#11" (sense handing-over) (why "παραδόσει παραδοθήσεται: the cognate dative of the act, \"by handing over\", not \"tradition\"."))
 (word "jer.32.4#19" (tag "N-NSN") (why "λαλήσει στόμα αὐτοῦ πρὸς στόμα αὐτοῦ: the first στόμα is the subject (\"his mouth will speak\"), the rules read it as the object."))
 (word "jer.32.7#21" (after "[is]") (why "ὅτι σοὶ κρίσις παραλαβεῖν: verbless, unreadable without [is]."))
@@ -900,3 +898,4 @@
 (word "jer.27.18#3" (subject "they") (why "εἰ προφῆταί εἰσιν: \"if they are prophets\"; with no pronoun \"If prophets are\" says prophets exist."))
 (word "jer.27.18#6" (subject "[there]") (why "εἰ ἔστιν λόγος Κυρίου: existential."))
 (word "jer.27.19#8" (sense vessel) (why "τῶν ἐπιλοίπων σκευῶν: the temple vessels left behind."))
+(verse "jer.32.1" (why "ἐν τῷ ἐνιαυτῷ τῷ δεκάτῳ βασιλεῖ Σεδεκίᾳ: the tenth year, to king Zedekiah; δεκάτῳ agrees with both ἐνιαυτῷ and βασιλεῖ, and the rules gave \"the year to the tenth king Zedekiah\". Pinned (integration pass 2026-11-29), keeping the two former word overrides: \"[is]\" in the verbless οὗτος ἐνιαυτὸς ὀκτωκαιδέκατος, and τῷ βασιλεῖ Ναβουχοδονοσόρ with the name in apposition.") (literal ("The word" 1 2) ("having come to be" (3 attributive) 4) ("from" (5 from)) ("[the]") ("Lord" 6) ("to" (7 to)) ("Jeremiah" 8) ("in" 9) ("the tenth" 10 (12 attributive) (13 tenth "δέκατος")) ("year" (11 year "ἐνιαυτός")) ("to king" 14) ("Zedekiah," (15 name "Σεδεκίας")) ("this" 16) ("[is]") ("year" (17 year "ἐνιαυτός")) ("eighteenth" (18 eighteenth "ὀκτωκαιδέκατος")) ("to the king" 19 20) ("Nebuchadnezzar" (21 name "Ναβουχοδονοσόρ")) ("king" 22) ("of Babylon." 23)))

@@ -507,7 +507,7 @@
     ("all" 12)
     ("the [one] detaching" 13 (14 detach "χωρίζω"))
     ("into" 15)
-    ("uncleanness" 16)
+    ("uncleannesses" 16)
     ("of nations" 17)
     ("of the earth" 18 19)
     ("to" (20 to))
