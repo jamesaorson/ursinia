@@ -17,10 +17,11 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Install - guile, sqlite3
+      - name: Install - guile, rsync, sqlite3
         run: |
           sudo apt-get install -y \
             guile-3.0 \
+            rsync \
             sqlite3
 
       - name: Test
