@@ -42,6 +42,12 @@
   (unless (and (any (lambda (e) (string-contains e "why")) errs)
                (any (lambda (e) (string-contains e "twice")) errs))
     (fail "FAIL concordance problems not reported: ~s~%" errs)))
+;; A lemma listed twice (compared as NFC) names both files.
+(let ((errs (check-gloss-files `(("a.scm" (lemma "κατοικέω" (sense dwell (gloss "dwell") (why "w"))))
+                                 ("b.scm" (lemma ,(string-normalize-nfd "κατοικέω") (sense live (gloss "live") (why "w"))))))))
+  (unless (equal? errs (list (format #f "lemma ~a is listed twice: a.scm and b.scm; merge its senses into the first entry"
+                                     (string-normalize-nfd "κατοικέω"))))
+    (fail "FAIL duplicate lemma not reported with its files: ~s~%" errs)))
 (let ((errs (check-glosses '((lemma "x" (sense a (gloss "a") (readable 3) (why "w")))))))
   (unless (any (lambda (e) (string-contains e "(readable ...)")) errs)
     (fail "FAIL bad (readable ...) in the concordance not reported: ~s~%" errs)))
@@ -167,6 +173,31 @@
 (expect "readable segment \"Adam was\" says \"Adam\"" '(status draft) good-literal
         '(readable ("Adam was" 1 2) ("in the beginning with God." 3 4 5 6 7)))
 (expect-ok '(status draft) good-literal '(readable "This name was in the beginning with God."))
+;; 2a. A name spelled like an ordinary gloss word (Ὤν "On", ἐπί "on") is that
+;; word when it opens the segment ("On" as a case helper), a name elsewhere.
+(let ((g (parse-glosses (append gloss-forms
+                                '((lemma "Ὤν" (sense name (gloss "On") (why "w")))
+                                  (lemma "ἐπί" (sense on (gloss "on") (why "w"))))))))
+  (call-with-values
+      (lambda () (check '((status draft) (literal ("This" 1) ("[one]") ("was" 2) ("in" 3) ("On beginning" 4) ("with" 5) ("God." (6 unrendered) 7)) (readable "x")) g))
+    (lambda (e w) (unless (null? e) (fail "FAIL a segment opening with an ordinary word spelled like a name: ~s~%" e))))
+  (call-with-values
+      (lambda () (check '((status draft) (literal ("This" 1) ("[one]") ("was" 2) ("in" 3) ("beginning On" 4) ("with" 5) ("God." (6 unrendered) 7)) (readable "x")) g))
+    (lambda (e w) (unless (any (lambda (m) (string-contains m "says \"On\"")) e)
+                    (fail "FAIL a name not at a segment's start not reported: ~s~%" e)))))
+;; 2b. A name given by a lemma's second sense (Θαμνά `timnah` "Timnah") is
+;; that lemma's name too, though another lemma's `name` sense spells it alike.
+;; A capitalized gloss of a lowercase lemma (ἐγώ "I") is no name.
+(let* ((g (parse-glosses '((lemma "Θαμνά" (sense name (gloss "Timna") (why "w"))
+                                  (sense timnah (gloss "Timnah") (why "w")))
+                           (lemma "Θαμνᾶθα" (sense name (gloss "Timnah") (why "w")))
+                           (lemma "ἐγώ" (sense i (gloss "I") (why "w")))
+                           (lemma "λαλέω" (sense speak (gloss "speak") (why "w"))))))
+       (vs '(("gen.38.12" (1 "" "Θαμνά" "" "Θαμνά" "" "N-PRI" ()) (2 "" "λαλήσω" "" "λαλέω" "" "V-FAI-1S" ()))))
+       (e (check-chapter "t.scm" "gen" 38
+                         '((verse 12 (status draft) (literal ("Timnah" (1 timnah)) ("I will speak" 2)) (readable "x")))
+                         vs g #:avoid avoid)))
+  (unless (null? e) (fail "FAIL a name from a name's second sense, or \"I\", rejected: ~s~%" e)))
 ;; 3. A plain readable layer: more names than the literal; a lost demonstrative.
 (expect "readable layer says \"God\" 2 times, the literal layer 1" '(status draft) good-literal
         '(readable "This one was in the beginning with God, God."))

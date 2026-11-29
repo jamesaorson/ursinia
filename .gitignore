@@ -24,3 +24,6 @@ wwwroot/*
 *.db
 .beads-credential-key
 .beads/proxieddb/
+
+# Greek Source Bible database build (make gsb/db; published copies go to wwwroot)
+/build/

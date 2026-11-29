@@ -19,8 +19,11 @@
             read-greek-table
             word-n word-pre* word-text* word-post* word-lemma* word-strong* word-morph* word-flags*
             read-forms
+            gloss-files
+            read-gloss-forms
             parse-glosses
             check-glosses
+            check-gloss-files
             translation-dir
             chapter-files
             chapter-file-number
@@ -36,7 +39,7 @@
 ;;; Books and Greek tables
 ;;; ---------------------------------------------------------------------------
 
-(define %book-columns '(nn id english greek testament deuterocanonical role source notes))
+(define %book-columns '(nn id english greek testament deuterocanonical role source notes chapters))
 
 (define (read-books)
   "Rows of gsb/books.tsv as alists keyed by column name."
@@ -106,17 +109,45 @@
   (let ((f (find (lambda (x) (and (pair? x) (eq? (car x) key))) (cddr sense))))
     (and f (cdr f))))
 
-(define (check-glosses forms)
-  "Problems with the concordance forms, as strings (empty when it is valid)."
+(define %glosses-dir "gsb/lexicon/glosses")
+
+(define (gloss-files)
+  "The concordance files: gsb/lexicon/glosses/*.scm in name order (one per
+initial letter), or the older single gsb/lexicon/glosses.scm."
+  (if (file-exists? %glosses-dir)
+      (map (lambda (f) (string-append %glosses-dir "/" f))
+           (sort (filter (lambda (f) (string-suffix? ".scm" f))
+                         (let ((d (opendir %glosses-dir)))
+                           (let loop ((acc '()))
+                             (let ((e (readdir d)))
+                               (if (eof-object? e) (begin (closedir d) acc) (loop (cons e acc)))))))
+                 string<?))
+      (if (file-exists? "gsb/lexicon/glosses.scm") (list "gsb/lexicon/glosses.scm") '())))
+
+(define (read-gloss-forms)
+  "Every (lemma ...) form of the concordance, file by file."
+  (append-map read-forms (gloss-files)))
+
+(define (check-gloss-files files)
+  "check-glosses over FILES, a list of (path . forms), naming the files of a
+lemma listed twice."
+  (check-glosses (append-map cdr files)
+                 (append-map (match-lambda ((path . forms) (map (const path) forms))) files)))
+
+(define* (check-glosses forms #:optional paths)
+  "Problems with the concordance forms, as strings (empty when it is valid).
+PATHS, when given, is each form's file, for naming a duplicate's files."
   (let ((seen (make-hash-table)))
     (append-map
-     (lambda (form)
+     (lambda (form path)
        (match form
          (('lemma (? string? lemma) senses ...)
-          (let ((dup (hash-ref seen lemma)))
-            (hash-set! seen lemma #t)
+          (let* ((key (string-normalize-nfc lemma)) (dup (hash-ref seen key)))
+            (unless dup (hash-set! seen key (or path #t)))
             (append
-             (if dup (list (format #f "lemma ~a is listed twice; merge its senses into one (lemma ...) entry" lemma)) '())
+             (cond ((not dup) '())
+                   (path (list (format #f "lemma ~a is listed twice: ~a and ~a; merge its senses into the first entry" lemma dup path)))
+                   (else (list (format #f "lemma ~a is listed twice; merge its senses into the first entry" lemma))))
              (if (null? senses) (list (format #f "lemma ~a has no senses; add (sense <name> (gloss \"...\") (why \"...\"))" lemma)) '())
              (let ((names (filter-map (lambda (s) (and (pair? s) (pair? (cdr s)) (cadr s))) senses)))
                (if (= (length names) (length (delete-duplicates names)))
@@ -141,7 +172,7 @@
                   (_ (list (format #f "lemma ~a: expected (sense <name> (gloss ...) (why ...)), got ~s" lemma s)))))
               senses))))
          (_ (list (format #f "expected (lemma \"<greek>\" (sense ...) ...), got ~s" form)))))
-     forms)))
+     forms (or paths (map (const #f) forms)))))
 
 (define (parse-glosses forms)
   "Hash of lemma -> list of (name glosses why) from already-checked FORMS."
@@ -217,11 +248,17 @@
   (string-join (map segment-text segs) " "))
 
 (define (words-of text)
-  "Lowercased English words of TEXT, padded with spaces for whole-word search."
+  "Lowercased English words of TEXT, padded with spaces for whole-word search;
+a possessive \"'s\" or plural \"'\" is dropped (\"Lot's\" holds the gloss
+\"Lot\", \"shepherds'\" the gloss \"shepherds\")."
   (string-append
    " "
-   (string-join (string-tokenize (string-downcase text)
-                                 (char-set-union char-set:letter (char-set #\' #\-)))
+   ;; (and a plural's bare apostrophe: "shepherds'" holds "shepherds")
+   (string-join (map (lambda (t) (cond ((string-suffix? "'s" t) (substring t 0 (- (string-length t) 2)))
+                                       ((string-suffix? "'" t) (substring t 0 (- (string-length t) 1)))
+                                       (else t)))
+                     (string-tokenize (string-downcase text)
+                                      (char-set-union char-set:letter (char-set #\' #\-))))
                 " ")
    " "))
 
@@ -314,7 +351,9 @@ first sense), ENGLISH the word's segment joined to its (cont n) segments by
 
 (define (name-table glosses)
   "Alist of proper name -> the lemmas that may stand behind it: every
-capitalized gloss of a sense named `name`, plus \"God\" and \"Lord\"."
+capitalized gloss of a sense named `name`, or of any sense of a capitalized
+lemma (a name's second sense, Θαμνά `timnah` \"Timnah\", is still a name;
+ἐγώ \"I\" is not), plus \"God\" and \"Lord\"."
   (let ((pairs (hash-fold
                 (lambda (lemma senses acc)
                   (append (append-map
@@ -322,19 +361,27 @@ capitalized gloss of a sense named `name`, plus \"God\" and \"Lord\"."
                              ((name gs . _)
                               (filter-map (lambda (g)
                                             (and (or (member g '("God" "Lord"))
-                                                     (and (eq? name 'name) (not (string-null? g))
+                                                     (and (or (eq? name 'name)
+                                                              (and (not (string-null? lemma))
+                                                                   (char-upper-case? (string-ref lemma 0))))
+                                                          (not (string-null? g))
                                                           (char-upper-case? (string-ref g 0))))
                                                  (cons g lemma)))
                                           gs)))
                            senses)
                           acc))
                 '() glosses)))
-    (map (lambda (g) (cons g (sort (map cdr (filter (lambda (p) (string=? (car p) g)) pairs)) string<?)))
-         (sort (delete-duplicates (map car pairs)) string<?))))
+    (let ((by-name (make-hash-table)))
+      (for-each (lambda (p) (hash-set! by-name (car p) (cons (cdr p) (hash-ref by-name (car p) '())))) pairs)
+      (map (lambda (g) (cons g (sort (hash-ref by-name g) string<?)))
+           (sort (hash-map->list (lambda (k v) k) by-name) string<?)))))
 
 (define (count-name text name)
   "How often NAME occurs in TEXT as a whole word, case-sensitive."
-  (count (lambda (t) (string=? t name)) (string-tokenize text char-set:letter)))
+  (count (lambda (t) (string=? t name)) (string-tokenize text %name-chars)))
+
+;; A hyphenated name is one word ("Baal-peor" is not "Baal").
+(define %name-chars (char-set-adjoin char-set:letter #\-))
 
 ;;; ---------------------------------------------------------------------------
 ;;; Words the readable layer avoids: gsb/lexicon/readable-avoid.scm
@@ -367,15 +414,40 @@ capitalized gloss of a sense named `name`, plus \"God\" and \"Lord\"."
 ;;; The chapter checker
 ;;; ---------------------------------------------------------------------------
 
+(define (common-gloss-words glosses)
+  "Every word of a gloss that is not a name: a name spelled like one (Ὤν
+\"On\") at the start of a segment is that word capitalized."
+  (let ((h (make-hash-table)))
+    (hash-for-each
+     (lambda (lemma senses)
+       (for-each (match-lambda
+                   ((name gs . _)
+                    (unless (eq? name 'name)
+                      (for-each (lambda (g)
+                                  (for-each (lambda (w) (hash-set! h w #t))
+                                            (string-tokenize g char-set:letter)))
+                                gs))))
+                 senses))
+     glosses)
+    h))
+
+(define %gloss-tables (cons #f #f))
+
 (define* (check-chapter file book-id chapter forms verses glosses #:key (avoid '()) (warn (const #f)))
   "Problems in one chapter file, as strings naming FILE and the verse. FORMS is
 the file's top-level forms, VERSES the book's Greek table (see
 read-greek-table), GLOSSES the parsed concordance, AVOID the parsed
 readable-avoid list. WARN is called with each warning (same form, does not
 fail the check)."
-  (let ((table (make-hash-table))
-        (seen (make-hash-table))
-        (names (name-table glosses)))
+  (let* ((table (make-hash-table))
+         (seen (make-hash-table))
+         ;; (built once per GLOSSES table: `check` lints hundreds of chapters)
+         (cached (if (eq? (car %gloss-tables) glosses) (cdr %gloss-tables)
+                     (let ((v (cons (name-table glosses) (common-gloss-words glosses))))
+                       (set! %gloss-tables (cons glosses v))
+                       v)))
+         (names (car cached))
+         (common-words (cdr cached)))
     (for-each (lambda (v) (hash-set! table (car v) (cdr v))) verses)
     (define (err where fmt . args)
       (string-append file ": " where ": " (apply format #f fmt args)))
@@ -450,7 +522,7 @@ fail the check)."
                  ((string-null? lemma)
                   (list (e "Greek word ~a (~a) has no lemma in the table; write (~a <sense> \"<lemma>\")" n (word-text* w) n)))
                  ((not senses)
-                  (list (e "lemma ~a (word ~a, ~a) is not in gsb/lexicon/glosses.scm; add (lemma \"~a\" (sense <name> (gloss \"...\") (why \"...\")))"
+                  (list (e "lemma ~a (word ~a, ~a) is not in the concordance; add (lemma \"~a\" (sense <name> (gloss \"...\") (why \"...\")))"
                            lemma n (word-text* w) lemma)))
                  (else
                   (let ((sense (if (ref-sense r) (assq (ref-sense r) senses) (car senses))))
@@ -503,7 +575,26 @@ fail the check)."
                          (refs (segment-refs seg))
                          (lemmas (filter-map ref-lemma* refs))
                          (demos (filter (lambda (r) (and (not (cont-ref? r)) (member (ref-lemma* r) %demonstratives))) refs))
-                         (seg-names (filter (lambda (p) (positive? (count-name text (car p)))) names)))
+                         ;; (a capitalized ordinary word is not a name: Θὲς ... "Put"
+                         ;; at the start of speech is the gloss of τίθημι, not Φούδ;
+                         ;; nor an ordinary word opening the segment: "On which" is
+                         ;; ᾗ with its case helper, not Ὤν)
+                         (own-glosses (append-map (lambda (l) (append-map cadr (or (hash-ref glosses l) '()))) lemmas))
+                         (tokens (string-tokenize text %name-chars))
+                         (first-word (and (pair? tokens) (car tokens)))
+                         ;; (the segment's words counted once, not per name: the
+                         ;; name list has thousands of entries)
+                         (token-count (let ((h (make-hash-table)))
+                                        (for-each (lambda (t) (hash-set! h t (+ 1 (hash-ref h t 0)))) tokens)
+                                        (lambda (name) (hash-ref h name 0))))
+                         (seg-names (filter (lambda (p)
+                                              (let ((low (string-downcase (car p))))
+                                                (and (positive? (token-count (car p)))
+                                                     (not (member low own-glosses))
+                                                     (not (and (equal? first-word (car p))
+                                                               (= 1 (token-count (car p)))
+                                                               (hash-ref common-words low #f))))))
+                                            names)))
                     (append
                      ;; A demonstrative's English is its segment plus, in the
                      ;; literal layer, its (cont N) parts.
@@ -538,9 +629,16 @@ fail the check)."
                   (let ((r (find (lambda (r) (member (ref-lemma* r) %demonstratives)) (segment-refs pointer))))
                     (warn (e "warning: the literal layer points with ~s (~a, word ~a) but the readable layer has no this/that/these/those; check that it kept the demonstrative rather than a pronoun or name"
                              (segment-text pointer) (greek (ref-n r)) (ref-n r)))))
+                (define (counter s)
+                  ;; (tokenized once, not once per name)
+                  (let ((h (make-hash-table)))
+                    (for-each (lambda (t) (hash-set! h t (+ 1 (hash-ref h t 0)))) (string-tokenize s %name-chars))
+                    (lambda (name) (hash-ref h name 0))))
+                (define r-count (counter text))
+                (define l-count (counter lit))
                 (filter-map (match-lambda
                               ((name . _)
-                               (let ((r (count-name text name)) (l (count-name lit name)))
+                               (let ((r (r-count name)) (l (l-count name)))
                                  (and (> r l)
                                       (e "readable layer says ~s ~a time~:p, the literal layer ~a; a name the Greek does not say resolves an open referent: use the pronoun or demonstrative the Greek has (gsb/AGENTS.md rule 9)"
                                          name r l)))))

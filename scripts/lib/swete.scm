@@ -18,6 +18,7 @@
             page-lines
             line-items
             book-verses
+            english-numbering
             book-problems
             greek-char?
             hocr-lines
@@ -31,6 +32,9 @@
             reconcile
             indent-hints
             todo?
+            stale-rows
+            rows-revision
+            ocr-line-of
             replace-all))
 
 ;;; ---------------------------------------------------------------------------
@@ -93,18 +97,44 @@ printed lines, n counting from 1."
 (define (page-lines page) (second page))
 
 (define (parse-marker s)
-  "'(chapter n), '(verse n), '(verse n skip) for {52!} (Swete's own numbering
-skips to 52 here, as printed), '(common c v part) with PART \"\" or a half-verse
-letter (\"a\" for {=31:48a}), '(para), '(stich) or #f."
+  "'(chapter n), '(verse n), '(verse n skip) for {52!} (Swete's own number 52
+as printed, out of sequence: a skip or a number printed early or late), '(common c v part) with PART \"\", a half-verse
+letter (\"a\" for {=31:48a}), or the rest of a combined number as printed
+(\"-31\" for {=40:30-31}, \",36\" for {=36:34,36}; ascending), '(para),
+'(stich) or #f."
   (cond
    ((string-match "^C([0-9]+)$" s) => (lambda (m) (list 'chapter (string->number (match:substring m 1)))))
+   ;; {CA}: Swete's lettered section (the Greek additions of Esther, A-F in
+   ;; the margin). Its verses are A:1, A:2 ...; it neither advances nor
+   ;; resets the numbered chapters around it.
+   ((string-match "^C([A-Z])$" s) => (lambda (m) (list 'chapter (match:substring m 1))))
    ((string-match "^([0-9]+)$" s) => (lambda (m) (list 'verse (string->number (match:substring m 1)))))
    ((string-match "^([0-9]+)!$" s) => (lambda (m) (list 'verse (string->number (match:substring m 1)) 'skip)))
-   ((string-match "^=([0-9]+):([0-9]+)([a-z]?)$" s)
-    => (lambda (m) (list 'common (string->number (match:substring m 1)) (string->number (match:substring m 2))
-                         (match:substring m 3))))
+   ;; {31!!}: Swete prints his own number a second time in the chapter
+   ;; (2 Kgdms 23:30-31 again after 39); its common verse needs its own {=c:v}.
+   ((string-match "^([0-9]+)!!$" s) => (lambda (m) (list 'verse (string->number (match:substring m 1)) 'skip 'again)))
+   ;; {42a}: Swete's own lettered verse as printed (Josh 21:42a-d, 24:33a-b):
+   ;; an extra verse after his 42, not a half of it.
+   ((string-match "^([0-9]+)([a-z])$" s)
+    => (lambda (m) (list 'verse (string->number (match:substring m 1)) 'letter (match:substring m 2))))
+   ;; The first verse of a combined number may be a half: (17 b-19) in
+   ;; 3 Kgdms 10:22 is {=9:17b-19}.
+   ((string-match "^=([0-9]+):([0-9]+)([a-z]?|[a-z]?-[0-9]+|[a-z]?(,[0-9]+[a-z]?)+)$" s)
+    => (lambda (m)
+         (let ((c (string->number (match:substring m 1))) (v (string->number (match:substring m 2)))
+               (part (match:substring m 3)))
+           (and (or (not (string-index part char-numeric?))
+                    (apply < v (map (lambda (x) (string->number (string-trim-right x char-alphabetic?)))
+                                    (cdr (string-split (string-map (lambda (ch) (if (char=? ch #\-) #\, ch)) part) #\,)))))
+                (list 'common c v part)))))
    ((string=? s "P") '(para))
-   ((string=? s "S") '(stich))
+   ;; {S} a stich at the poetry's left edge, {S1} one indented, {S2} the
+   ;; turned-over end of the stich above (indented deeper; Psalms).
+   ((member s '("S" "S1" "S2")) '(stich))
+   ;; {T}: a line of a psalm title (Swete's unnumbered superscription in small
+   ;; type). The first {T} after {Cn} starts verse 1 of the psalm; later {T}
+   ;; lines of the same title continue it.
+   ((string=? s "T") '(verse 1 title))
    (else #f)))
 
 (define (line-items line)
@@ -184,29 +214,74 @@ dropped. Returns (values rows problems), problems as for book-problems."
                           (else (string-append text " " s)))
                     #f where rows problems)))))
          (('chapter n) (loop rest n ref text join? where rows problems))
-         (('verse n . _)
+         ;; A title line continuing the title already under way.
+         ;; (A verse already under way in this chapter: the title's first
+         ;; line holds Swete's {2}, Ps 51, and its later lines continue it.)
+         (('verse 1 'title) (=> next)
+          (if (and ch ref (equal? (first ref) ch)) (loop rest ch ref text join? where rows problems) (next)))
+         (('verse n . opts)
           (if ch
-              (loop rest ch (list ch n "") "" #f where (flush) problems)
+              (loop rest ch (list ch n (match opts (('letter l) l) (_ ""))) "" #f where (flush) problems)
               (loop rest ch ref text join? where rows
                     (cons (list (first where) (second where) 'fail (format #f "verse {~a} before any {C<n>} chapter marker" n)) problems))))
          (('common c v part) (loop rest ch (list c v part) "" #f where (flush) problems))
          (_ (loop rest ch ref text join? where rows problems)))))))
 
+(define (english-numbering rows ranges)
+  "ROWS (chapter verse text) with the verses that fall in RANGES renumbered to
+the English chapter division. RANGES: ((chapter from to english-chapter
+english-first) ...), e.g. (7 26 29 8 1) for Exod 7:26-29 = English 8:1-4.
+Every number in a verse (\"48a\", \"4-5\") shifts by the same amount.
+Consecutive rows that land on one English verse are joined when their third
+element is text (Hebrew Num 25:19 + 26:1 = English 26:1); other payloads (the
+database's word locations) are left for the caller."
+  (fold-right
+   (lambda (r acc)
+     (match acc
+       (((c v text) . more) (=> next)
+        (if (and (string? text) (string? (third r)) (equal? (take r 2) (list c v))) (cons (list c v (string-append (third r) " " text)) more) (next)))
+       (_ (cons r acc))))
+   '()
+   (map (lambda (r)
+         (match r
+           ((c v text)
+            (let ((n (if (number? v) v (string->number (match:substring (string-match "^[0-9]+" v))))))
+              (match (find (match-lambda ((rc from to . _) (and (eqv? rc c) (<= from n to)))) ranges)
+                (#f r)
+                ((_ from _ ec ev)
+                 (list ec
+                       (if (number? v)
+                           (+ v (- ev from))
+                           (regexp-substitute/global #f "[0-9]+" v 'pre
+                                                     (lambda (m) (number->string (+ (string->number (match:substring m)) (- ev from))))
+                                                     'post))
+                       text)))))))
+       rows)))
+
 ;;; ---------------------------------------------------------------------------
 ;;; Validation
 ;;; ---------------------------------------------------------------------------
 
-(define %allowed-punct (string->char-set ".,·;:᾽()[]¶§-' "))
+(define %allowed-punct (string->char-set ".,·;:᾽()[]¶§- "))
+
+(define %keraia #\x2B9)  ; what NFC makes of U+0374 GREEK NUMERAL SIGN: ιβʹ = 12
 
 (define (bad-chars s)
-  "Characters of S that are neither Greek letters/diacritics nor allowed punctuation."
+  "Characters of S that are neither Greek letters/diacritics nor allowed
+punctuation. The keraia is allowed only right after a Greek letter."
   (delete-duplicates
-   (filter (lambda (c) (not (or (char-set-contains? %allowed-punct c)
-                                (and (greek-char? c) (not (memv c '(#\; #\·))))
-                                (combining? c))))
-           (string->list s))))
+   (filter-map (lambda (c prev)
+                 (and (not (or (char-set-contains? %allowed-punct c)
+                               ;; not U+0384, a spacing tonos typed for the keraia
+                               (and (greek-char? c) (not (memv c '(#\; #\· #\x384))))
+                               (combining? c)
+                               (and (eqv? c %keraia) prev (greek-char? prev) (char-alphabetic? prev))))
+                      c))
+               (string->list s)
+               (cons #f (string->list s)))))
 
 (define (ref<? a b) (or (< (first a) (first b)) (and (= (first a) (first b)) (< (second a) (second b)))))
+(define (numbered? ref) (number? (first ref)))  ; not in a lettered section (Esther A-F)
 
 (define (book-problems pages first-leaf last-leaf step)
   "Problems in PAGES ((leaf . page), in order) as (leaf line severity message),
@@ -223,10 +298,10 @@ FIRST-LEAF / LAST-LEAF (or #f) say whether the book's opening and end are presen
            (match (bad-chars text)
              (() '())
              (cs (list (list leaf n 'fail
-                             (format #f "non-Greek character~a ~a: read the image again (Latin look-alikes, stray digits?)"
+                             (format #f "non-Greek character~a ~a: read the image again (Latin look-alikes, stray digits?; a numeral's keraia is ʹ U+02B9, right after its letters)"
                                      (if (> (length cs) 1) "s" "")
                                      (string-join (map (lambda (c) (format #f "~a (U+~a)" c (string-upcase (number->string (char->integer c) 16)))) cs) ", "))))))
-           (filter-map (match-lambda (('bad s) (list leaf n 'fail (format #f "unknown marker ~a (use {C3} {7} {7!} {=2:25} {=31:48a} {P} {S})" s)))
+           (filter-map (match-lambda (('bad s) (list leaf n 'fail (format #f "unknown marker ~a (use {C3} {CA} {7} {7!} {7!!} {7a} {=2:25} {=31:48a} {=40:30-31} {=36:34,36} {P} {S} {S1} {S2} {T}; combined numbers ascend)" s)))
                                      (_ #f))
                        (line-items line))))))
      (page-lines page)))
@@ -244,22 +319,53 @@ FIRST-LEAF / LAST-LEAF (or #f) say whether the book's opening and end are presen
     (let* ((opens? (and first-leaf (= (car (first run)) first-leaf)))
            (ends? (and last-leaf (= (car (last run)) last-leaf)))
            ;; (c v) -> ((part leaf line) ...): common references that have text
-           (seen (make-hash-table)))
+           (seen (make-hash-table))
+           ;; (chapter verse) -> (leaf line): Swete's own numbers met
+           (swete-seen (make-hash-table))
+           ;; Lettered sections: the last letter met, and (chapter . last
+           ;; verse) of the numbered chapter a section interrupted.
+           (last-letter #f)
+           (numbered #f)
+           ;; inside a psalm title: {T} lines with no verse line ({S..}) since
+           (in-title #f))
       (define (ref-text ref) (apply format #f "~a:~a" (ref-key ref)))
       (define (duplicate ref where)
-        ;; A message if REF starts a second row for the same common verse (or
-        ;; mixes a whole verse with its halves), else #f; records REF.
+        ;; A message if REF starts a second row for a common verse already
+        ;; given (or mixes a whole verse with its halves), else #f; records
+        ;; REF. A combined reference (40:30-31, 36:34,36) claims each verse.
         (match ref
           ((c v part . _)
-           (let* ((before (hash-ref seen (list c v) '()))
-                  (clash (find (lambda (p) (or (string=? (car p) part) (string-null? (car p)) (string-null? part))) before)))
-             (hash-set! seen (list c v) (cons (cons part where) before))
-             (and clash
-                  (format #f "common reference ~a again (already at leaf ~a line ~a): each common verse or half verse is given once per book; a {=c:v} marker is wrong, or the halves need letters ({=~a:~aa} ... {=~a:~ab})"
-                          (ref-text ref) (second clash) (third clash) c v c v))))))
+           (let* ((lead (string-take part (or (string-skip part char-alphabetic?) (string-length part)))) ; half letter of the first verse, 17b-19
+                  (rest (string-drop part (string-length lead)))
+                  (members   ; ((verse . half-letter) ...)
+                   (cond ((memq 'extra ref) ; Swete's own 42a is a verse of its own, not a half of 42
+                          (list (cons (string-append (number->string v) part) "")))
+                         ((string-prefix? "-" rest)
+                          (cons (cons v lead)
+                                (map (lambda (n) (cons n "")) (iota (- (string->number (string-drop rest 1)) v) (+ v 1)))))
+                         ((string-prefix? "," rest)
+                          (cons (cons v lead)
+                                (map (lambda (x) (let ((n (string-trim-right x char-alphabetic?)))
+                                                   (cons (string->number n) (string-drop x (string-length n)))))
+                                     (cdr (string-split rest #\,)))))
+                         (else (list (cons v part)))))
+                  (clashes (filter-map
+                            (match-lambda
+                              ((m . letter)
+                               (let* ((before (hash-ref seen (list c m) '()))
+                                      (clash (find (lambda (p) (or (string=? (car p) letter) (string-null? (car p)) (string-null? letter))) before)))
+                                 (hash-set! seen (list c m) (cons (cons letter where) before))
+                                 (and clash (cons m clash)))))
+                            members)))
+             (match clashes
+               (() #f)
+               (((m . clash) . _)
+                (format #f "common reference ~a again (~a:~a already at leaf ~a line ~a): each common verse or half verse is given once per book; a {=c:v} marker is wrong, or Swete prints the number twice and the halves need letters ({=~a:~aa} ... {=~a:~ab})"
+                        (ref-text ref) c m (second clash) (third clash) c m c m)))))))
       (let loop ((evs (book-events run)) (where '(0 0)) (ch #f) (v #f) (ref #f) (last-ref #f)
                  (pending-text? #f) (depth (if opens? 0 #f)) (hyphen? #f) (acc '()))
         (define (add sev fmt . args) (cons (list (first where) (second where) sev (apply format #f fmt args)) acc))
+        (define (seq fmt . args) (apply add 'fail fmt args))
         (match evs
           (()
            (reverse
@@ -269,24 +375,97 @@ FIRST-LEAF / LAST-LEAF (or #f) say whether the book's opening and end are presen
           ((ev . rest)
            (match ev
              (('line leaf n) (loop rest (list leaf n) ch v ref last-ref pending-text? depth #f acc))
+             (('stich) (set! in-title #f) (loop rest where ch v ref last-ref pending-text? depth hyphen? acc))
              (('hyphen) (loop rest where ch v ref last-ref pending-text? depth #t acc))
+             (('chapter (? string? l))
+              ;; A lettered section {CA}..{CF}: letters run A, B, C ...; the
+              ;; numbered chapter and its last verse are kept for a resume.
+              (let ((want (cond (last-letter (string (integer->char (+ 1 (char->integer (string-ref last-letter 0))))))
+                                (opens? "A")  ; else a run starting mid-book: unknown
+                                (else l))))
+                (when (number? ch) (set! numbered (cons ch v)))
+                (set! last-letter l)
+                (loop rest where l 'after-chapter ref last-ref pending-text? depth hyphen?
+                      (if (string=? l want) acc
+                          (seq "lettered section {C~a} where {C~a} is expected (Swete's sections run A, B, C ...)" l want)))))
              (('chapter n)
-              (loop rest where n 'after-chapter ref last-ref pending-text? depth hyphen?
-                    (if (and ch (not (= n (+ ch 1)))) (add 'fail "Swete chapter {C~a} after chapter ~a" n ch)
-                        (if (and (not ch) opens? (not (= n 1))) (add 'fail "book opens with {C~a}, expected {C1}" n) acc))))
+              ;; After a lettered section Swete reprints the numeral of the
+              ;; chapter it interrupted (Esth 'III 14' after B 7): {C3}{14}
+              ;; resumes chapter 3 at its last verse.
+              (let ((base (if (string? ch) (and numbered (car numbered)) ch)))
+                (if (or (and (string? ch) numbered (eqv? n (car numbered)))
+                        ;; A run starting mid-book that may be inside a lettered
+                        ;; section: {C8}{13} may resume; judged once the leaf
+                        ;; before is done.
+                        (and (not ch) (not opens?) pending-text?))
+                    (loop rest where n (if ch (cdr numbered) #f) ref last-ref pending-text? depth hyphen? acc)
+                    (loop rest where n 'after-chapter ref last-ref pending-text? depth hyphen?
+                          (cond ((and base (not (= n (+ base 1))))
+                                 (seq "Swete chapter {C~a} after chapter ~a~a" n base
+                                      (if (string? ch) (format #f " (a chapter resumed after section ~a is {C~a})" ch base) "")))
+                                ((and (not base) (not ch) opens? (not (= n 1))) (add 'fail "book opens with {C~a}, expected {C1}" n))
+                                (else acc))))))
+             (('verse 1 'title)
+              ;; {T}, a psalm title: right after {Cn} it starts verse 1 and
+              ;; Swete's first number may be 1 (the title runs on into it)
+              ;; or 2; later lines of the title (or a leaf that starts in
+              ;; one) continue it.
+              (cond ((eq? v 'after-chapter)
+                     (set! in-title #t)
+                     (loop rest where ch 'after-title (list ch 1 "") last-ref pending-text? depth hyphen? acc))
+                    ;; a later title line, also after Swete's {2} printed
+                    ;; inside the title (Ps 50, 51: no verse line between)
+                    ((or (memq v '(after-title #f)) in-title)
+                     (set! in-title #t)
+                     (loop rest where ch v ref last-ref pending-text? depth hyphen? acc))
+                    (else (loop rest where ch v ref last-ref pending-text? depth hyphen?
+                                (seq "{T} (a psalm title) after verse {~a}: a title stands right after its {C~a}" v ch)))))
+             (('verse n 'letter l)
+              ;; Swete's own lettered verse {42a}: only after his {42} (or
+              ;; another letter of it); V stays 42, so {43} runs on.
+              (let* ((key (list ch (string-append (number->string n) l)))
+                     (again (and ch (hash-ref swete-seen key))))
+                (when ch (hash-set! swete-seen key where))
+                (loop rest where ch v (and ch (list ch n l 'explicit 'extra)) last-ref pending-text? depth hyphen?
+                      (cond (again (seq "Swete verse {~a~a} again in chapter ~a (already at leaf ~a line ~a): misread letter?" n l ch (first again) (second again)))
+                            ((and v (not (eqv? v n)))
+                             (seq "Swete verse {~a~a} after {~a}: a lettered verse follows its own number ({~a} ... {~a~a})" n l v n n l))
+                            (else acc)))))
+             (('verse n 'skip 'again)
+              ;; {31!!}: a number Swete prints a second time in this chapter.
+              ;; It must have occurred already; no sequence check.
+              (let ((before (and ch (hash-ref swete-seen (list ch n)))))
+                (loop rest where ch n (and ch (list ch n "" 'explicit)) last-ref pending-text? depth hyphen?
+                      (if (or before (not ch)) acc
+                          (seq "{~a!!} marks a number Swete prints a second time, but chapter ~a has no {~a} before it" n ch n)))))
              (('verse n . skip)
               ;; V is the last Swete verse, 'after-chapter right after {C},
               ;; #f at the start of a run (unknown). Swete's own numbers must
-              ;; run on by one, unless the page marks a printed skip {52!}.
-              (loop rest where ch n (and ch (list ch n "")) last-ref pending-text? depth hyphen?
-                    (cond ((eq? v 'after-chapter)
-                           (if (= n 1) acc (add 'fail "Swete chapter ~a starts with verse {~a}, expected {1}" ch n)))
-                          ((and (number? v) (pair? skip) (<= n (+ v 1)))
-                           (add 'fail "{~a!} marks a skip in Swete's numbers, but it follows {~a}: write {~a}" n v n))
-                          ((and (number? v) (null? skip) (not (= n (+ v 1))))
-                           (add 'fail "Swete verse {~a} after {~a}: misread number or missing marker (if Swete really prints no ~a, write {~a!})"
-                                n v (+ v 1) n))
-                          (else acc))))
+              ;; run on by one, unless the page marks the number as printed
+              ;; out of sequence, {52!} (a skip, Gen 31:52, or a number
+              ;; printed early or late, Num 6:27, 10:34). Either way each
+              ;; Swete number occurs once per chapter. A {n!} reference is
+              ;; explicit: the common-order warnings do not judge it.
+              (let ((again (and ch (hash-ref swete-seen (list ch n))))
+                    ;; after a title, {1} opens the chapter and {2} follows it
+                    (v (if (eq? v 'after-title) (if (= n 1) 'after-chapter 1) v)))
+                (when ch (hash-set! swete-seen (list ch n) where))
+                (loop rest where ch n (and ch (if (pair? skip) (list ch n "" 'explicit) (list ch n ""))) last-ref pending-text? depth hyphen?
+                      (cond (again
+                             (seq "Swete verse {~a} again in chapter ~a (already at leaf ~a line ~a): misread number?" n ch (first again) (second again)))
+                            ((eq? v 'after-chapter)
+                             ;; A chapter may open on a later number when Swete
+                             ;; prints it so (1 Kgdms 18 opens at 6): {6!}.
+                             (cond ((and (= n 1) (pair? skip))
+                                    (seq "{1!} marks Swete's number as out of sequence, but it opens chapter ~a: write {1}" ch))
+                                   ((or (= n 1) (pair? skip)) acc)
+                                   (else (seq "Swete chapter ~a starts with verse {~a}, expected {1} (if Swete really prints ~a first, write {~a!})" ch n n n))))
+                            ((and (number? v) (pair? skip) (= n (+ v 1)))
+                             (seq "{~a!} marks Swete's number as out of sequence, but it follows {~a}: write {~a}" n v n))
+                            ((and (number? v) (null? skip) (not (= n (+ v 1))))
+                             (seq "Swete verse {~a} after {~a}: misread number or missing marker (if Swete really prints ~a here, skipping or out of order, write {~a!})"
+                                  n v n n))
+                            (else acc)))))
              (('common c vv part) (loop rest where ch v (list c vv part 'explicit) last-ref pending-text? depth hyphen? acc))
              (('text s)
               (let* ((s (squeeze (strip-sigla s)))
@@ -296,10 +475,20 @@ FIRST-LEAF / LAST-LEAF (or #f) say whether the book's opening and end are presen
                     (let*-values
                         (((acc2) (cond ((or (not ref) (and last-ref (equal? (take ref 3) (take last-ref 3)))) acc)
                                        ((duplicate ref where) => (lambda (msg) (add 'fail "~a" msg)))
+                                       ;; Into, out of or inside a lettered section: Swete's
+                                       ;; own numbers there are the reference; no order warnings.
+                                       ((not (and (numbered? ref) (or (not last-ref) (numbered? last-ref)))) acc)
                                        ;; An explicit {=c:v} may go anywhere (the LXX
                                        ;; transposes verses); only the references
                                        ;; that follow Swete's own numbers are judged,
                                        ;; against the one before when that did too.
+                                       ;; Except: a Swete verse with no {=c:v}
+                                       ;; that lands in another chapter than the
+                                       ;; common verse before it (Exod 36-39).
+                                       ((and (not (memq 'explicit ref)) last-ref (memq 'explicit last-ref)
+                                             (not (= (first ref) (first last-ref))) (not (eqv? (second ref) 1)))
+                                        (add 'warn "Swete's verse ~a has no {=c:v}, so it falls back to his own number, after common ~a: if the margin prints no parenthesized number beside it, run it on ({=~a})"
+                                             (ref-text ref) (ref-text last-ref) (ref-text last-ref)))
                                        ((or (memq 'explicit ref) (and last-ref (memq 'explicit last-ref))) acc)
                                        ((and last-ref (not (ref<? last-ref ref)))
                                         (add 'warn "common reference ~a comes after ~a: a {=c:v} marker is wrong or missing?"
@@ -326,10 +515,12 @@ FIRST-LEAF / LAST-LEAF (or #f) say whether the book's opening and end are presen
                       (loop rest where ch v ref (or ref last-ref) #t depth hyphen? acc3)))))
              (_ (loop rest where ch v ref last-ref pending-text? depth hyphen? acc))))))))
   (define (runs pages)
-    ;; Split into runs of consecutive leaves (leaf, leaf+step, ...).
+    ;; Split into runs of consecutive leaves (leaf, leaf+step, ...). A leaf
+    ;; not yet done ends its run: its text may be partial (a missing {C}), so
+    ;; chapter and verse context is not carried past it.
     (fold-right (lambda (p acc)
                   (match acc
-                    (((q . more) . others) (if (= (+ (car p) step) (car q))
+                    (((q . more) . others) (if (and (= (+ (car p) step) (car q)) (page-header (cdr p) "done"))
                                                (cons (cons p (cons q more)) others)
                                                (cons (list p) acc)))
                     (() (list (list p)))))
@@ -338,6 +529,12 @@ FIRST-LEAF / LAST-LEAF (or #f) say whether the book's opening and end are presen
    (append
     (append-map (match-lambda ((leaf . page) (append (header-problems leaf page) (line-problems leaf page)))) pages)
     (append-map run-problems (runs pages))
+    ;; Say where the order and duplicate checks were cut short.
+    (filter-map (lambda (p q)
+                  (and (= (+ (car p) step) (car q)) (not (page-header (cdr p) "done"))
+                       (list (car q) 0 'warn
+                             (format #f "order and duplicate checks against earlier leaves skipped: leaf ~a is unfinished (they run once it is done)" (car p)))))
+                (drop-right pages (min 1 (length pages))) (if (null? pages) '() (cdr pages)))
     ;; Text before the first marker is only an error when the book's opening is here.
     (if (and (pair? pages) first-leaf (= (car (first pages)) first-leaf))
         (call-with-values (lambda () (book-verses pages)) (lambda (rows problems) problems))
@@ -492,6 +689,10 @@ which follows the typical line. Always check it by eye."
 ;;; Indentation hints
 ;;; ---------------------------------------------------------------------------
 
+(define (verse-line? line)
+  "A poetry line ({S} {S1} {S2}) or a psalm title line ({T}): set indented."
+  (string-match "\\{(S[12]?|T)\\}" line))
+
 (define (indent-hints lines page)
   "Notes on lines the scan indents (a paragraph) without {P}, or {P} lines it
 does not indent, from OCR main-text LINES, when their count matches PAGE's.
@@ -516,18 +717,31 @@ page of poetry has no flush lines to compare with."
                                 (and c (not (string-null? c)) (not (string-null? o))
                                      (or (string-suffix? c o) (string-suffix? o c)))))))
           (filter-map
-           (lambda (x l pl)
-             (let ((indented? (> (- x left) em))
-                   (para? (string-contains (cdr pl) "{P}"))
-                   (stich? (string-contains (cdr pl) "{S}")))
+           (lambda (x l pl x-above x-below pl-above pl-below)
+             ;; Right of the page's flush edge, and not level with a neighbor: a
+             ;; block set narrower beside a double margin number column
+             ;; (Num 1:24-37, leaf 285) starts right of the flush edge on
+             ;; every line, a paragraph's first line alone.
+             (let* ((indented? (and (> (- x left) em)
+                                    (not (any (lambda (n) (and n (< (abs (- x n)) (/ em 2)))) (list x-above x-below)))))
+                    (para? (string-contains (cdr pl) "{P}"))
+                    (stich? (verse-line? (cdr pl)))
+                    ;; A {P} line is judged against its prose neighbors only, not
+                    ;; the page's edge: a wider margin-number column shifts the
+                    ;; block locally (Deut leaf 437), and poetry lines ({S},
+                    ;; leaves 448-450) are indented themselves.
+                    (prose-nbrs (filter-map (lambda (n p) (and n p (not (verse-line? (cdr p))) n))
+                                            (list x-above x-below) (list pl-above pl-below)))
+                    (flush-p? (and (pair? prose-nbrs) (<= (- x (apply min prose-nbrs)) (/ em 2)))))
                (cond ((and indented? (not (or para? stich?)) (> (car pl) 1) (same-start? l (car pl))
                            ;; a superscript verse number at the line start pushes the word right
                            (not (string-match "^\\{[0-9]+!?\\}" (cdr pl))))
                       (format #f "line ~a looks indented in the scan: a new paragraph? (add {P} at its start, or {S} for a line of poetry)" (car pl)))
-                     ((and para? (not indented?))
+                     ((and para? (not stich?) flush-p?)
                       (format #f "line ~a has {P} but does not look indented: check the image" (car pl)))
                      (else #f))))
-           x0s lines plines)))))
+           x0s lines plines (cons #f (drop-right x0s 1)) (append (cdr x0s) '(#f))
+           (cons #f (drop-right plines 1)) (append (cdr plines) '(#f)))))))
 
 ;;; ---------------------------------------------------------------------------
 ;;; Collation
@@ -820,16 +1034,61 @@ for the crop, or #f) next-word."
 
 (define (todo? d) (string-prefix? "TODO" (ninth d)))
 
+(define (stale-rows decisions orphans toks)
+  "The ORPHANS (indexes into DECISIONS: settled rows and flags no collate row
+matches) whose chosen word is no longer on the page at their line (TOKS from
+page-tokens), unless a later row settles the same letters with a word that is
+on its own line, at most 2 lines away (a correction that supersedes it; a flag
+keeps the line it was logged on, so a line added above leaves it behind and
+the fix is to flag the word again where it now stands)."
+  (define (word d) ; older rows keep markers and witness marks in the word
+    (string-delete (lambda (c) (memv c '(#\¶ #\§)))
+                   (regexp-substitute/global #f "\\{[^}]*\\}" (eighth d) 'pre 'post)))
+  (define (line d) (string->number (fourth d)))
+  (define (present? d) (any (lambda (t) (and (= (second t) (line d)) (string=? (first t) (word d)))) toks))
+  ;; ponytail: "same letters within 2 lines" can take an unrelated later row for
+  ;; a correction; rows carry no word id to tell them apart.
+  (filter (lambda (i)
+            (let ((d (list-ref decisions i)))
+              (not (or (present? d)
+                       (any (lambda (e) (and (<= (abs (- (line e) (line d))) 2) (not (todo? e)) (present? e)
+                                             (string=? (base-letters (word e)) (base-letters (word d)))))
+                            (drop decisions (+ i 1)))))))
+          orphans))
+
+(define (rows-revision decisions)
+  "Short token for the numbering of DECISIONS (rows of strings): it changes
+when collate renumbers or rereads rows, not when decide settles one or flag
+appends one, so `decide ROWS@REV` refuses row numbers from an older listing."
+  (let ((ids (filter-map (lambda (d i)
+                           (and (not (and (string=? (fifth d) "-") (string=? (sixth d) "-")))
+                                (string-join (cons (number->string i) (take d 7)) "\t")))
+                         decisions (iota (length decisions) 1))))
+    (number->string (string-hash (string-join ids "\n") #x1000000) 36)))
+
+(define (ocr-line-of c-toks o-toks n)
+  "0-based index of the OCR line that most tokens of our printed line N
+(C-TOKS from page-tokens) align to in O-TOKS (from ocr-tokens), or #f."
+  (let* ((cv (list->vector c-toks)) (ov (list->vector o-toks))
+         (ks (filter-map (match-lambda
+                           (('= i j) (and (= (second (vector-ref cv i)) n) (third (vector-ref ov j))))
+                           (_ #f))
+                         (lcs-ops (list->vector (map first c-toks)) (list->vector (map first o-toks)) string=?))))
+    (and (pair? ks)
+         (fold (lambda (k best) (if (> (count (lambda (x) (= x k)) ks) (count (lambda (x) (= x best)) ks)) k best))
+               (car ks) ks))))
+
 (define (reconcile rows old)
   "Match collate ROWS to the OLD decision rows. Returns (values matches
 decisions orphans): MATCHES the decision index of each row; DECISIONS the new
 decision list, with #f where a row needs a new decision; ORPHANS the indexes of
-settled decisions no row matches. Matching, in order: the same line and OCR
+settled decisions and flags no row matches. Matching, in order: the same line and OCR
 readings; else a settled decision for the same token (our reading is its first
 or chosen reading) with the same OCR readings on another line (a line was added
 or removed), or on the same line with other OCR readings (the box changed). A
 carried-over decision takes the row's new line and readings and keeps its
-choice and basis. A TODO row that matches nothing is stale and dropped: it
+choice and basis; a carried-over TODO row takes the page's current reading as
+its chosen one (nobody chose it). A TODO row that matches nothing is stale and dropped: it
 settled nothing, and done would otherwise count it while collate did not; a
 settled decision or a flag is never dropped."
   (let* ((ov (list->vector old))
@@ -847,7 +1106,9 @@ settled decision or a flag is never dropped."
             (vector-set! used i #t)
             (vector-set! m k i)
             (let ((d (vector-ref ov i)) (r (vector-ref rv k)))
-              (vector-set! ov i (append (take d 3) (list (line-of r) (assq-ref r 'a) (assq-ref r 'b)) (drop d 6))))))))
+              ;; Nobody chose a TODO row's reading: it follows the page.
+              (vector-set! ov i (append (take d 3) (list (line-of r) (assq-ref r 'a) (assq-ref r 'b))
+                                        (if (todo? d) (list (seventh d) (assq-ref r 'c) (ninth d)) (drop d 6)))))))))
     (define (same-token? d r) (and (settled? d) (not (flag? d)) (member (assq-ref r 'c) (list (seventh d) (eighth d)))))
     (for-each (lambda (k) (claim! k (lambda (d r) (equal? (list (fourth d) (fifth d) (sixth d))
                                                           (list (line-of r) (assq-ref r 'a) (assq-ref r 'b))))))
@@ -866,4 +1127,4 @@ settled decision or a flag is never dropped."
       (values (map (lambda (k) (if (vector-ref m k) (assv-ref pos (vector-ref m k)) (assv-ref new-pos k)))
                    (iota (vector-length rv)))
               (append (map (lambda (i) (vector-ref ov i)) kept) (map (const #f) unmatched))
-              (filter-map (lambda (i) (and (not (vector-ref used i)) (not (flag? (vector-ref ov i))) (assv-ref pos i))) kept)))))
+              (filter-map (lambda (i) (and (not (vector-ref used i)) (assv-ref pos i))) kept)))))
