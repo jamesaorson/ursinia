@@ -8,9 +8,13 @@
 
 (lemma "Ταβάθ" (sense name (gloss "Tabbath") (why "(LXX, supplied.) Where Midian fled from Gideon, ἕως χείλους Ἀβωμεουλὰ ἐπὶ Ταβάθ (Judges 7:22). Greek Ταβάθ, indeclinable, the same name; traditional English Tabbath.")))
 
+(lemma "Ταβεήλ" (sense name (person) (gloss "Tabeel") (why "(LXX, supplied.) An official who wrote against Jerusalem (2 Esdras 4:7). Greek Ταβεήλ, indeclinable, the Hebrew name; traditional English Tabeel.")))
+
 (lemma "ταβείν" (sense tabin (gloss "tabin") (why "(LXX, supplied.) A Hebrew word (for field workers) kept untranslated and lowercase: εἰς ἀμπελουργοὺς καὶ εἰς ταβείν (4 Kingdoms 25:12). Transliterated by its sound, ει written i.")))
 
 (lemma "Τάβεκ" (sense name (gloss "Tebah") (why "(LXX, supplied.) Son of Nahor and Reumah (Genesis 22:24); the Greek form of the Hebrew Tebah. Traditional English Tebah.")))
+
+(lemma "Ταβέρ" (sense name (person) (gloss "Gibbar") (why "(LXX, supplied.) υἱοὶ Ταβέρ (2 Esdras 2:20), the Hebrew Gibbar (Nehemiah 7:25 has Gibeon, Greek Γαβαών). Greek Ταβέρ, indeclinable, Gibbar with τ for the first letter; read as the same name, traditional English Gibbar. Unsure; for the owner.")))
 
 (lemma "Ταβερεμά" (sense name (person) (gloss "Tabrimmon") (why "(LXX, supplied.) Father of Ben-hadad king of Syria (3 Kingdoms 15:18 υἱὸν Ἁδὲρ υἱὸν Ταβερεμὰ υἱοῦ Ἁζείν), the Hebrew Tabrimmon. Greek Ταβερεμά, indeclinable, short of the Hebrew's ending; read as the same name, traditional English Tabrimmon. For the owner: else transliterate Taberema.")))
 
@@ -18,11 +22,15 @@
 
 (lemma "Ταβληθεί"(sense name (person) (gloss "Tablethi") (why "(LXX, supplied.) ἀνὴρ Ταβληθεί, θυγάτηρ Σαλωμὼν ἦν αὐτῷ εἰς γυναῖκα (3 Kingdoms 4:11), the officer's wife, the Hebrew Taphath daughter of Solomon. Not plainly the same name, so it is transliterated with ει as i, Tablethi. Indeclinable. For the owner: Taphath could be argued.")))
 
+(lemma "Ταβώθ" (sense name (person) (gloss "Tabbaoth") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:43). Greek Ταβώθ, indeclinable, recognizably the Hebrew Tabbaoth; traditional English Tabbaoth.")))
+
 (lemma "Ταιβάθα" (sense name (gloss "Jotbathah") (why "(LXX, supplied.) A station of the wandering, a land of torrents of water (Deuteronomy 10:7, ἀπὸ Γαδγὰδ εἰς Ταιβάθα). Greek Ταιβάθα, indeclinable, a spelling of the Hebrew Jotbathah; traditional English Jotbathah.")))
 
 (lemma "τάγμα" (sense division (gloss "division" "divisions") (why "(LXX, supplied.) A body drawn up in order (τάσσω), a division of the camp: κατὰ τάγμα, \"according to division\" (Numbers 2:2); τάγμα παρεμβολῆς Ἰούδα, \"division of encampment of Judah\" (2:3, 10, 18, 25); 1 Corinthians 15:23 ἕκαστος ἐν τῷ ἰδίῳ τάγματι. \"Division\" keeps it apart from τάξις \"rank\".")))
 
 (lemma "τάλαντον" (sense talent (gloss "talent" "talents") (why "A talent, the largest weight and sum of money (Matthew 18:24; 25:15-28): the lampstand and its vessels weigh τάλαντον χρυσίου καθαροῦ, \"talent of pure gold\" (Exodus 25:39; 38:24-27).")))
+
+(lemma "Τάμαλ" (sense name (gloss "Tamal") (why "(LXX, supplied.) ἄνδρες Ἁραμὰ καὶ Τάμαλ (2 Esdras 17:30), where the Hebrew has Geba (2:26 Γάβαα). The Greek gives a different name, so it is transliterated: Tamal. For the owner.")))
 
 (lemma "Ταμμάμ" (sense name (person) (gloss "Tammam") (why "(LXX, supplied.) A gatekeeper (1 Chronicles 9:17), where the Hebrew has Talmon. The Greek gives a different name, so the English follows the Greek: Tammam. Indeclinable. For the owner.")))
 (lemma "Τάναχ" (sense name (gloss "Tahan") (why "(LXX, supplied.) A son of Ephraim (Numbers 26:35), Greek Τάναχ, standing where the Hebrew has Tahan: a spelling of the same name, so traditional English Tahan (not the city Taanach).")))
@@ -47,11 +55,15 @@
 
 (lemma "ταράσσω" (sense trouble (gloss "trouble" "troubled" "troubles" "troubling") (why "To stir up, trouble, disturb; passive, be troubled (Genesis 19:16 καὶ ἐταράχθησαν; Matthew 2:3; John 14:1).")))
 
+(lemma "Ταραφαλλαῖος" (sense name (person) (gloss "Tarpelite" "Tarpelites") (why "(LXX, supplied.) One of the peoples settled in Samaria, Ταραφαλλαῖοι (2 Esdras 4:9), the Aramaic Tarpelites. Traditional English Tarpelite (KJV). Declined; lemma singular as Πέρσης.")))
+
 (lemma "ταραχή" (sense turmoil (dative "with") (gloss "turmoil" "turmoils") (why "(LXX, supplied.) A troubling, turmoil, the noun of ταράσσω \"trouble\": the cognate dative ταραχῇ ἐτάραξάς με (Judges 11:35), \"with turmoil you troubled me\". \"Turmoil\" keeps it apart from τάραχος \"commotion\".")))
 
 (lemma "τάραχος" (sense commotion (gloss "commotion" "commotions") (why "(LXX, supplied.) A disturbance, commotion, the noun of ταράσσω \"trouble\": τάραχος μέγας σφόδρα (1 Kingdoms 5:9); Acts 12:18; 19:23. \"Commotion\" keeps it apart from ταράσσω's \"trouble\".")))
 
 (lemma "τάξις" (sense rank (gloss "rank" "ranks") (why "(LXX form supplied.) An ordering, one's place in it, rank (τάσσω): ἀνὴρ ἐν τῇ ἑαυτοῦ τάξει, \"a man in his own rank\" (Numbers 1:52); Luke 1:8 ἐν τῇ τάξει τῆς ἐφημερίας; Hebrews 5:6 κατὰ τὴν τάξιν Μελχισέδεκ. \"Rank\" keeps it apart from τάγμα \"division\" and σύνταξις \"order\".")))
+
+(lemma "Τασβαρηνός" (sense name (person) (gloss "Tasbarene") (why "(LXX, supplied.) ἐπὶ χεῖρα Μιθραδάτου Τασβαρηνοῦ (2 Esdras 1:8), where the Hebrew has \"Mithredath the treasurer\" (ha-gizbar): the Greek makes the title a second name, with a Greek ending. Transliterated, Tasbarene (as Nazarene). Declined. For the owner.")))
 
 (lemma "τάσσω"
   (sense appoint
@@ -76,7 +88,8 @@
 
 (lemma "ταχύνω" (sense hurry (gloss "hurry" "hurried" "hurries" "hurrying") (why "(LXX, supplied.) To make haste, hurry (Genesis 18:7 ἐτάχυνεν τοῦ ποιῆσαι αὐτό). From ταχύς \"quick\"; kept apart from σπεύδω \"hasten\" (18:6).")))
 
-(lemma "ταχύς" (sense quickly (gloss "quickly") (why "The neuter ταχύ as an adverb, quickly (Genesis 27:20 Τί τοῦτο ὃ ταχὺ εὗρες; Matthew 28:7-8; Revelation 22:7). The adjective \"quick\" (James 1:19) will be its own sense. (LXX form supplied.)")))
+(lemma "ταχύς" (sense quickly (gloss "quickly") (why "The neuter ταχύ as an adverb, quickly (Genesis 27:20 Τί τοῦτο ὃ ταχὺ εὗρες; Matthew 28:7-8; Revelation 22:7). The adjective \"quick\" (James 1:19) will be its own sense. (LXX form supplied.)"))
+  (sense quick (gloss "quick") (why "The adjective, quick, swift, ready (James 1:19 ταχὺς εἰς τὸ ἀκοῦσαι): Ezra γραμματεὺς ταχὺς ἐν νόμῳ Μωυσῆ, \"quick scribe in law of Moses\" (2 Esdras 7:6), the Hebrew \"ready scribe\". Chosen by word override.")))
 
 (lemma "τέ"
   (sense both
@@ -105,6 +118,10 @@
 
 (lemma "τεκτονικός" (sense carpentry (gloss "carpentry") (why "(LXX, supplied.) Of the builder or carpenter (τέκτων, Matthew 13:55): Exodus 31:5 εἰς τὰ ἔργα τὰ τεκτονικὰ τῶν ξύλων, \"into the carpentry works of the timbers\"; 35:33. Rendered by the English noun used as an adjective.")))
 
+(lemma "Τελαμείν" (sense name (person) (gloss "Talmon") (why "(LXX, supplied.) A gatekeeper, οἱ πυλωροὶ Ἀκούβ, Τελαμείν (2 Esdras 21:19; Τελμών 2:42, Τελαμών 17:45), the Hebrew Talmon. Greek Τελαμείν, indeclinable, the same name; traditional English Talmon. 1 Chronicles 9:17 Ταμμάμ \"Tammam\" (the Greek giving another name) is kept apart.")))
+
+(lemma "Τελαμών" (sense name (person) (gloss "Talmon") (why "(LXX, supplied.) The gatekeeper house of Talmon (2 Esdras 17:45; 2:42 Τελμών), the Hebrew Talmon. Greek Τελαμών, indeclinable here, spelled like the noun τελαμών \"bandage\"; traditional English Talmon (1 Chronicles 9:17 gives another name, Ταμμάμ).")))
+
 (lemma "τελαμών" (sense bandage (dative "with") (gloss "bandage" "bandages") (why "(LXX, supplied.) A strap or band, a bandage: the prophet κατεδήσατο τελαμῶνι τοὺς ὀφθαλμοὺς αὐτοῦ (3 Kingdoms 20:38), ἀφεῖλεν τὸν τελαμῶνα (20:41).")))
 (lemma "τέλειος" (sense perfect (gloss "perfect") (why "Complete, whole, perfect (Genesis 6:9, Noah; Matthew 5:48). τελειόω, when it comes, will share \"perfect\" as the verb of this adjective; συντελέω keeps \"complete\".")))
 
@@ -116,6 +133,8 @@
 
 (lemma "τελείωσις" (sense perfection (gloss "perfection" "perfections") (why "Completion, perfection (Luke 1:45; Hebrews 7:11 εἰ μὲν οὖν τελείωσις διὰ τῆς Λευιτικῆς ἱερωσύνης ἦν): in Exodus the ordination of the priests, ὁ κριὸς τῆς τελειώσεως \"the ram of the perfection\" (29:22, 26-27, 31, 34; Leviticus 8:22-33), the ram the English tradition calls the ram of consecration. \"Perfection\" keeps the link with τελειόω \"perfect\" and with Hebrews. Use this English in every tabernacle chapter.")))
 
+(lemma "Τελεμιά" (sense name (person) (gloss "Shelemiah") (why "(LXX, supplied.) Father of Hananiah, a wall builder (2 Esdras 13:30, Nehemiah 3:30), the Hebrew Shelemiah. Greek Τελεμιά, indeclinable, Τ for the Hebrew sh (perhaps a misprint for Σελεμιά), read as the same name; traditional English Shelemiah. For the owner.")))
+
 (lemma "τελεσφόρος" (sense initiate (person) (gloss "initiate" "initiates") (why "(LXX, supplied.) One who performs or is dedicated to (pagan) rites (τέλος, τελετή \"rite\" + φέρω): οὐκ ἔσται τελεσφόρος ἀπὸ θυγατέρων Ἰσραήλ, beside the harlot, of cult service (Deuteronomy 23:17). \"Initiate\" keeps the word's meaning of one admitted to rites, without resolving its sexual sense.")))
 
 (lemma "τελετή" (sense rite (gloss "rite" "rites") (why "(LXX, supplied.) An initiation, a mystery rite (τελέω \"accomplish, initiate\"): Asa ἀφεῖλεν τὰς τελετὰς ἀπὸ τῆς γῆς (3 Kingdoms 15:12), where the Hebrew has the cult prostitutes. The Greek names the rites, so the English follows it.")))
@@ -124,6 +143,10 @@
   (sense initiate (gloss "initiate" "initiated" "initiates" "initiating") (why "(LXX, supplied.) Passive, to be initiated into a cult, consecrated to a god: ἐτελέσθη Ἰσραὴλ τῷ Βεελφεγώρ, τὸν τετελεσμένον τῷ Βεελφεγώρ (Numbers 25:3, 5), where the Hebrew has \"yoked to\"; the Greek word of the mysteries. Chosen by form row.")))
 
 (lemma "τελευτάω" (sense expire (intransitive) (gloss "expire" "expired" "expires" "expiring") (why "To come to the end (τελευτή) of life, die (Genesis 6:17; Matthew 2:19). \"Expire\" to keep it apart from ἀποθνῄσκω \"die\".")))
+
+(lemma "Τέλημ" (sense name (person) (gloss "Telem") (why "(LXX, supplied.) A gatekeeper (2 Esdras 10:24, Ezra 10:24), the Hebrew Telem. Greek Τέλημ, indeclinable; the same name, traditional English Telem.")))
+
+(lemma "Τελμών" (sense name (person) (gloss "Talmon") (why "(LXX, supplied.) A family of gatekeepers (2 Esdras 2:42; Τελαμών at 17:45). Greek Τελμών, indeclinable, the Hebrew name; traditional English Talmon.")))
 
 (lemma "Τεμά" (sense name (gloss "Tema") (why "(LXX, supplied.) A Levite town of Judah (Joshua 21:14 καὶ τὴν Τεμὰ καὶ τὰ ἀφωρισμένα αὐτῇ), where the Hebrew has Eshtemoa. The Greek gives a different, shorter name, so the English follows it (rule 8). Not Θαιμάν \"Teman\". For the owner: perhaps (Esh)temoa shortened. Indeclinable.")))
 
@@ -222,6 +245,8 @@
     (gloss "bear" "bears" "bore" "bearing" "borne")
     (why "To bear, give birth to (Genesis 3:16; Luke 2:7; John 16:21). γεννάω will take \"beget\" / \"be born\".")))
 
+(lemma "τίλλω" (sense pluck-out (verb "pluck out" "plucked out" "plucked out") (gloss "pluck out" "plucked out" "plucks out" "plucking out") (why "To pull, pluck: of grain (Matthew 12:1; Luke 6:1 ἔτιλλον), of hair: καὶ ἔτιλλον ἀπὸ τῶν τριχῶν τῆς κεφαλῆς μου (2 Esdras 9:3, Ezra 9:3). \"Pluck out\" because ψάλλω has \"pluck\".")))
+
 (lemma "τιμάω" (sense honor (gloss "honor" "honored" "honors" "honoring") (why "To honor."))
   (sense value (gloss "value" "valued" "values" "valuing") (why "(LXX sense, supplied.) The middle, to set a price on, value, assess: the priest values a vowed person, beast, house or field, καὶ τιμήσεται αὐτὸν ὁ ἱερεύς (Leviticus 27:8, 12, 14; Matthew 27:9 ὃν ἐτιμήσαντο, \"whom they valued\"). \"Value\" matches τιμή sense price and συντίμησις \"valuation\". Chosen by form row (τιμήσεται) or override.")))
 
@@ -253,7 +278,13 @@
 
 (lemma "τμητός" (sense hewn (gloss "hewn") (why "(LXX, supplied.) Cut, hewn (of stone).")))
 
+(lemma "Τνατόθ" (sense name (person) (gloss "Tnatoth") (why "(LXX, supplied.) A priest among the sealers (2 Esdras 20:6), where the Hebrew has Ginnethon. The Greek gives a different name, so the English follows the Greek: Tnatoth. Indeclinable. For the owner.")))
+
+(lemma "τοβʹ" (sense three-hundred-seventy-two (gloss "three hundred seventy two") (why "Not a word but a numeral written with Greek letters, τ (300) + ο (70) + β (2) with the keraia ʹ: 372 (2 Esdras 2:58, as Swete prints it; the parallel 17:60 spells out τριακόσιοι ἐνενήκοντα δύο, 392). Rendered as the numeral words, like σνʹ \"two hundred fifty\".")))
+
 (lemma "τοίνυν" (sense accordingly (gloss "accordingly") (why "An inferential particle, so then, accordingly (Luke 20:25; 1 Corinthians 9:26; Hebrews 13:13): ἴδε, τοίνυν (1 Chronicles 28:10). \"Accordingly\" keeps it apart from οὖν \"therefore\".")))
+
+(lemma "τοῖος" (sense suchlike (gloss "suchlike") (why "(LXX, supplied.) Of such a kind, the simple form of τοιοῦτος \"such\": καὶ τοῖα εἶπαν αὐτοῖς, \"and suchlike [things] they said to them\" (2 Esdras 5:3). \"Suchlike\" keeps it apart from τοιοῦτος. For the owner: rare in prose; Swete's reading checked only against our transcription.")))
 
 (lemma "τοιοῦτος"(sense such (gloss "such") (why "Of this kind, such (Genesis 39:11 τοιαύτη τις ἡμέρα; Matthew 9:8; John 4:23).")))
 
@@ -262,6 +293,8 @@
 (lemma "τοκάς" (sense breeding (gloss "breeding") (why "(LXX, supplied.) Of female animals, breeding, with young (τίκτω \"bear\"): τεσσεράκοντα χιλιάδες τοκάδες ἵπποι (3 Kingdoms 2:46i), breeding mares.")))
 
 (lemma "τόκος" (sense interest (gloss "interest" "interests") (why "What money brings forth, interest on a loan (Exodus 22:25 οὐκ ἐπιθήσεις αὐτῷ τόκον; Matthew 25:27; Luke 19:23). Kept apart from τοκετός \"childbirth\".")))
+
+(lemma "τολμάω" (sense dare (actor person) (gloss "dare" "dared" "dares" "daring") (why "(LXX form supplied.) To dare, venture, have the courage: τολμήσουσιν ὁμοίως ἀτιμάσαι τοὺς ἄνδρας αὐτῶν (Esther 1:18); ὅστις ἐτόλμησεν ποιῆσαι τὸ πρᾶγμα τοῦτο (7:5); Matthew 22:46; Mark 12:34; Romans 5:7.")))
 
 (lemma "τολύπη" (sense ball (gloss "ball" "balls") (why "(LXX, supplied.) A ball, clew of wool, and so a round clump: συνέλεξεν ἀπ’ αὐτῆς τολύπην ἀγρίαν (4 Kingdoms 4:39), the wild gourds gathered from the vine.")))
 
@@ -295,6 +328,8 @@
 (lemma "Τουνά"(sense name (person) (gloss "Tuna") (why "(LXX, supplied.) The first son of Jeduthun in the Greek (1 Chronicles 25:3), where the Hebrew has Gedaliah: the Greek gives another name, perhaps the end of Jeduthun's, so the English follows it (rule 8), transliterated (ου as u). Indeclinable. For the owner.")))
 
 (lemma "Τουραῖος" (sense name (person) (gloss "Jeturite" "Jeturites") (why "(LXX, supplied.) καὶ Τουραίων (1 Chronicles 5:19), where the Hebrew has Jetur, a son of Ishmael (Genesis 25:15) and his people. The Greek gives a gentilic, so the English makes one from the traditional name: Jeturite. For the owner (Ituraean is the classical form, Luke 3:1 Ἰτουραία).")))
+
+(lemma "Τούς" (sense name (person) (gloss "Hattush") (why "(LXX, supplied.) A priest among the sealers (2 Esdras 20:4, Nehemiah 10:4) and of the sons of David (2 Esdras 8:2, Ezra 8:2), the Hebrew Hattush. Greek Τούς, indeclinable, the name without its first syllable; read as the same name, traditional English Hattush (as Χαττούς, 1 Chronicles 3:22). Not the article τούς. For the owner.")))
 
 (lemma "Τόφολ" (sense name (gloss "Tophel") (why "(LXX, supplied.) A place named in the setting of Moses' words (Deuteronomy 1:1 ἀνὰ μέσον Φαρὰν Τόφολ); traditional English Tophel. Indeclinable.")))
 
@@ -365,9 +400,13 @@
 
 (lemma "τρίς" (sense three-times (gloss "three times") (why "Three times (Matthew 26:34 τρὶς ἀπαρνήσῃ με; 2 Corinthians 11:25): προσεκύνησεν αὐτῷ τρίς (1 Kingdoms 20:41). (LXX form supplied.)")))
 
+(lemma "τρισαλιτήριος" (sense thrice-guilty (gloss "thrice-guilty") (why "(LXX, supplied.) Thrice-sinful, an utter wretch (τρίς + ἀλιτήριος \"sinner\"), Haman: τοὺς ὑπὸ τοῦ τρισαλιτηρίου παραδεδομένους (Esther E:15).")))
+
 (lemma "τρισκαίδεκα" (sense thirteen (gloss "thirteen") (why "(LXX, supplied.) The numeral thirteen, indeclinable (Numbers 29:14, τοῖς τρισκαίδεκα μόσχοις, the thirteen calves of the first day of the feast, counted in 29:13 as τρεῖς καὶ δέκα).")))
 
 (lemma "τρισκαιδέκατος" (sense thirteenth (gloss "thirteenth") (why "(LXX, supplied.) Thirteenth (Genesis 14:4, in the thirteenth year).")))
+
+(lemma "τρισμύριοι" (sense thirty-thousand (gloss "thirty thousand") (why "(LXX, supplied.) The numeral adjective, thirty thousand (τρίς + μύριοι): ἀπὸ ταλάντων τρισμυρίων (Esther 1:7).")))
 
 (lemma "τρισσεύω" (sense do-thrice (verb "do thrice" "did thrice" "done thrice") (gloss "do thrice" "did thrice" "done thrice" "does thrice" "doing thrice") (why "(LXX, supplied.) To do a thing the third time, or on the third day: καὶ τρισσεύσεις (1 Kingdoms 20:19), καὶ ἐγὼ τρισσεύσω ταῖς σχίζαις (20:20). \"Do thrice\" keeps it apart from τρίς \"three times\" and τρισσῶς \"threefold\".")))
 
@@ -420,6 +459,10 @@
 (lemma "τρυμαλιά" (sense crevice (gloss "crevice" "crevices") (why "(LXX, supplied.) A hole, a cleft in rock (τρύω \"wear through\"): τὰς τρυμαλιὰς τὰς ἐν τοῖς ὄρεσιν (Judges 6:2), Israel's refuges from Midian; Mark 10:25 the eye of a needle. \"Crevice\" because \"hole\" is ὀπή's.")))
 (lemma "τρυπάω" (sense bore-through (verb "bore through" "bored through" "bored through") (gloss "bore through" "bored through" "bores through" "boring through") (why "(LXX, supplied.) To bore a hole, pierce (Exodus 21:6, τρυπήσει ὁ κύριος αὐτοῦ τὸ οὖς τῷ ὀπητίῳ). \"Bore through\" keeps it apart from κατανύσσω \"pierce\".")))
 
+(lemma "τρυφάω" (sense luxuriate (intransitive) (gloss "luxuriate" "luxuriated" "luxuriates" "luxuriating") (why "To live in luxury, revel in delight (τρυφή \"delight\"; James 5:5 ἐτρυφήσατε): ἐλιπάνθησαν καὶ ἐτρύφησαν ἐν ἀγαθωσύνῃ σου (2 Esdras 19:25). (LXX form supplied.)")))
+
+(lemma "τρυφερεύομαι" (sense be-dainty (intransitive) (verb "be dainty" "was dainty" "been dainty") (gloss "be dainty" "was dainty" "were dainty" "is dainty" "are dainty" "being dainty" "been dainty") (why "(LXX, supplied.) To behave delicately (τρυφερός \"delicate\", τρυφή \"luxury\"): ἐπηρείδετο ὡς τρυφερευομένη, she was leaning as being dainty (Esther D.3).")))
+
 (lemma "τρυφή"
   (sense delight
     (gloss "delight")
@@ -443,6 +486,10 @@
 
 (lemma "τύπος" (sense pattern (gloss "pattern" "patterns") (why "An impression, figure, and so a pattern to follow: ὅρα ποιήσεις κατὰ τὸν τύπον τὸν δεδειγμένον σοι ἐν τῷ ὄρει (Exodus 25:40), quoted in Acts 7:44 and Hebrews 8:5 \"according to the pattern\". Kept apart from παράδειγμα \"model\" (25:9). Other New Testament senses (a mark, John 20:25; a type, Romans 5:14) may become their own senses.")))
 
+(lemma "τυραννίς" (sense princess (person) (gloss "princess" "princesses") (why "(LXX, supplied.) Properly sovereignty, absolute rule; at Esther 1:18 it names persons, women of rank: αἱ τυραννίδες αἱ λοιπαὶ τῶν ἀρχόντων ... ἀτιμάσαι τοὺς ἄνδρας αὐτῶν, the princes' wives. \"Princess\" for that use; a sense \"sovereignty\" may be needed in other books. Unsure: flagged for the owner.")))
+
+(lemma "τύραννος" (sense tyrant (person) (gloss "tyrant" "tyrants") (why "(LXX, supplied.) An absolute ruler, tyrant: οἱ ἄρχοντες τῶν σατραπῶν καὶ οἱ τύραννοι (Esther 9:3). \"Tyrant\" in its old neutral sense, a sole ruler.")))
+
 (lemma "Τύρος" (sense name (gloss "Tyre") (why "(LXX, supplied.) The Phoenician city on the coast: Χειρὰμ βασιλεὺς Τύρου (2 Kingdoms 5:11); Matthew 11:21-22; Acts 12:20. Declined (Τύρου); traditional English Tyre.")))
 
 (lemma "τυφλός" (sense blind (gloss "blind") (why "Blind (Exodus 4:11, βλέποντα καὶ τυφλόν; Matthew 9:27; John 9:1). (LXX form supplied.)")))
@@ -452,5 +499,9 @@
 (lemma "τύχη" (sense fortune (gloss "fortune") (why "(LXX, supplied.) What befalls one, fortune, luck (Genesis 30:11, Leah at Gad's birth: Ἐν τύχῃ, \"In fortune\"). From τυγχάνω \"happen upon\".")))
 
 (lemma "Τωβαδωβειά" (sense name (person) (gloss "Tobadonijah") (why "(LXX, supplied.) One of the Levites Jehoshaphat sent to teach, καὶ Ἀδωνιὰν καὶ Τωβαδωβειά (2 Chronicles 17:8), the Hebrew Tob-adonijah; recognizably the same name (β for n), traditional English Tobadonijah. Indeclinable.")))
+
+(lemma "Τωβειά" (sense name (person) (gloss "Tobiah") (why "(LXX, supplied.) A family without a record (2 Esdras 2:60; Τωβιά at 17:62). Greek Τωβειά, indeclinable, the Hebrew name; traditional English Tobiah.")))
+
+(lemma "Τωβίας" (sense name (person) (gloss "Tobiah") (why "(LXX, supplied.) Tobiah the Ammonite servant, Nehemiah's opponent (2 Esdras 12:10, 19; 14:3, 7; 16:1-19; 23:4-8, Nehemiah 2-6; 13). Greek Τωβίας, declined (Τωβίᾳ, Τωβίαν, genitive Τωβία), also indeclinable Τωβιά; traditional English Tobiah.")))
 
 (lemma "Τωζαβάθ" (sense name (person) (gloss "Jozabad") (why "(LXX, supplied.) A man of Manasseh who went over to David (1 Chronicles 12:20), the Hebrew Jozabad. Swete prints Τ where Ἰωζαβάθ would be expected (as Τωαδάς, 12:27); read as the same name, traditional English Jozabad. Check the scan.")))

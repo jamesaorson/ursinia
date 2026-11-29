@@ -117,7 +117,7 @@
     ("You" 26)
     ("forsook" (27 forsake "ἐγκαταλείπω"))
     ("me," 28)
-    ("And I" 29)
+    ("and I" 29)
     ("will forsake" (30 forsake "ἐγκαταλείπω"))
     ("you" 31)
     ("in" 32)

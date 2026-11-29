@@ -6,6 +6,8 @@
 
 (lemma "ξανθός" (sense yellow (gloss "yellow") (why "(LXX, supplied.) Yellow, golden, of hair: περὶ τῆς τριχὸς τῆς ξανθῆς (Leviticus 13:36).")))
 
+(lemma "ξενίζω" (sense be-strange (intransitive) (verb "be strange" "was strange" "been strange") (gloss "be strange" "was strange" "were strange" "is strange" "are strange" "being strange" "been strange") (why "To be foreign, strange (ξένος); in the NT also to lodge a guest (Acts 10:6; Hebrews 13:2), and passive \"be surprised\" (1 Peter 4:4, 12), senses to add when used: διαγωγὴν νόμων ξενίζουσαν, a conduct of laws being strange (Esther B.5).")))
+
 (lemma "ξένος" (sense guest (person) (gloss "guest" "guests") (why "A stranger received as a guest, one invited: μετὰ ταῦτα ἐσθίουσιν οἱ ξένοι, the invited eat after the blessing (1 Kingdoms 9:13); Romans 16:23 ὁ ξένος μου, \"my host\". The sense \"stranger, foreigner\" (Matthew 25:35) will be its own; γιώρας has \"stranger\"."))
   (sense outsider (person) (gloss "outsider" "outsiders") (why "One from outside, a foreigner among a people not his own: Ruth to Boaz, καὶ ἐγώ εἰμι ξένη, \"and I am outsider\" (Ruth 2:10); Matthew 25:35; Ephesians 2:19. \"Outsider\" because γιώρας has \"stranger\", ἀλλόφυλος \"foreigner\" and ἀλλογενής \"alien\". Chosen by form row or override.")))
 
@@ -34,6 +36,10 @@
   (sense timber
     (gloss "timber" "timbers")
     (why "Cut wood, timber for building (Genesis 6:14, ξύλων τετραγώνων, \"squared timbers\" for the ark). \"Tree\" would mislead there.")))
+
+(lemma "ξυλοφορία" (sense wood-carrying (gloss "wood carrying" "wood carryings") (why "(LXX, supplied.) The bringing of wood (ξύλον + φέρω) for the altar fire: κλήρους ἐβάλομεν περὶ κλήρου ξυλοφορίας (2 Esdras 20:34), the wood offering of Nehemiah 10:34.")))
+
+(lemma "ξυλοφόρος" (sense wood-carrier (person) (gloss "wood carrier" "wood carriers") (why "(LXX, supplied.) One who carries wood (ξύλον + φέρω): τὸ δῶρον τῶν ξυλοφόρων (2 Esdras 23:31), the wood offering of Nehemiah 13:31; read as the masculine noun (genitive plural), not ξυλοφορία, whose genitive plural would be ξυλοφοριῶν. Unsure: it may be the adjective, \"of the wood-carrying [things]\".")))
 
 (lemma "ξυλόω" (sense timber (dative "with") (gloss "timber" "timbered" "timbers" "timbering") (why "(LXX, supplied.) To fit with wood, panel (ξύλον): καὶ τὸν οἶκον τὸν μέγαν ἐξύλωσεν ξύλοις κεδρίνοις (2 Chronicles 3:5), he timbered the great house with cedar woods. The verb \"timber\" keeps the tie to ξύλον, whose sense timber has the noun; πτυχή has \"panel\".")))
 

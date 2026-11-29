@@ -26,6 +26,8 @@
 
 (lemma "ψηλαφητός" (sense palpable (gloss "palpable") (why "(LXX, supplied.) That can be touched or felt, palpable (Exodus 10:21 ψηλαφητὸν σκότος, darkness to be felt; compare Hebrews 12:18 ψηλαφωμένῳ). The adjective of ψηλαφάω \"feel\".")))
 
+(lemma "ψήφισμα" (sense enactment (gloss "enactment" "enactments") (why "(LXX, supplied.) A measure passed by vote, a decree (ψηφίζω \"vote\", ψῆφος \"pebble, vote\"): καὶ ἐποίησεν ψήφισμα ἐν ἔτει δωδεκάτῳ (Esther 3:7), καθὼς ἔθετο ψήφισμα καὶ κλῆρον ἀφανίσαι αὐτούς (9:24), where the Hebrew has the casting of pur, the lot. \"Enactment\" keeps the voted measure (\"resolution\" is γνώμη's) and leaves \"decree\" free for δόγμα. For the owner.")))
+
 (lemma "ψῆφος" (sense pebble (gloss "pebble" "pebbles") (why "A small smooth stone, pebble, also one used in voting (Acts 26:10; Revelation 2:17); in Exodus 4:25 the stone, a flint, with which Zipporah circumcised her son. \"Pebble\" keeps it apart from λίθος \"stone\".")))
 
 (lemma "ψιθυρίζω" (sense whisper (intransitive) (gloss "whisper" "whispered" "whispers" "whispering") (why "(LXX, supplied.) To whisper: David saw ὅτι οἱ παῖδες αὐτοῦ ψιθυρίζουσιν (2 Kingdoms 12:19). The noun ψιθυρισμός (2 Corinthians 12:20) and ψιθυριστής (Romans 1:29) are whispering, whisperer.")))

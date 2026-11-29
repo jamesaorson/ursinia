@@ -9,7 +9,11 @@
 (lemma "Ὡβάβ" (sense name (person) (gloss "Hobab") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:34), where the Hebrew has Jehubbah. The Greek gives another name, Ὡβάβ (indeclinable), so the English follows it (rule 8) in that name's traditional form, Hobab. For the owner. Hobab is Moses' father-in-law's name (Ὀβάβ, Numbers 10:29).")))
 
 (lemma "Ὤβδη" (sense name (person) (gloss "Obde") (why "(LXX, supplied.) A Benjaminite, son of Shashak (1 Chronicles 8:22), where the Hebrew has Eber. The Greek gives a different name, so the English follows the Greek: Obde. Indeclinable. For the owner.")))
+(lemma "Ὠβήβ" (sense name (person) (gloss "Obeb") (why "(LXX, supplied.) A Levite, Ὠβὴβ υἱὸς Σαμουεί (2 Esdras 21:17), where the Hebrew has Abda (1 Chronicles 9:16 Obadiah, Ἀβδειά). The Greek gives a different name, so the English follows the Greek: Obeb. Indeclinable. For the owner.")))
+
 (lemma "Ὠβήδ" (sense name (gloss "Obed") (why "(LXX, supplied.) The son of Boaz and Ruth, father of Jesse (Ruth 4:17, 21-22), Greek Ὠβήδ; Matthew 1:5 and Luke 3:32 Ἰωβήδ, the same man. Traditional English Obed. Indeclinable.")))
+
+(lemma "Ὠβήθ" (sense name (person) (gloss "Ebed") (why "(LXX, supplied.) Of the sons of Adin, Ὠβὴθ υἱὸς Ἰωναθάν (2 Esdras 8:6), the Hebrew Ebed, its consonants kept (θ for δ); read as the same name, traditional English Ebed. Not Ὠβήδ, Obed. Indeclinable. For the owner.")))
 
 (lemma "Ὠβώθ" (sense name (gloss "Oboth") (why "(LXX, supplied.) A camp of Israel after the bronze serpent, καὶ παρενέβαλον ἐν Ὠβώθ (Numbers 21:10-11); traditional English Oboth. Indeclinable.")))
 
@@ -34,7 +38,11 @@
 
 (lemma "ᾠδός" (sense singer (person) (gloss "singer" "singers") (why "(LXX, supplied.) A singer (ᾠδή \"song\"): νάβλας καὶ κινύρας τοῖς ᾠδοῖς (3 Kingdoms 10:12).")))
 
+(lemma "Ὠδούθ" (sense name (person) (gloss "Oduth") (why "(LXX, supplied.) A gatekeeper (2 Esdras 10:24, Ezra 10:24), where the Hebrew has Uri. The Greek gives a different name, so the English follows the Greek: Oduth (ου as u). Indeclinable. For the owner.")))
+
 (lemma "Ὡδουιά" (sense name (person) (gloss "Hodaviah") (why "(LXX, supplied.) A head of eastern Manasseh (1 Chronicles 5:24), the Hebrew Hodaviah. Greek Ὡδουιά, indeclinable; traditional English Hodaviah.")))
+
+(lemma "Ὡδούμ" (sense name (person) (gloss "Hodum") (why "(LXX, supplied.) A Levite among the sealers (2 Esdras 20:13), where the Hebrew has Hodiah. The Greek gives a different name, so the English follows the Greek: Hodum. Indeclinable. For the owner.")))
 
 (lemma "ὠθέω" (sense thrust (verb "thrust" "thrust" "thrust") (gloss "thrust" "thrusts" "thrusting") (why "(LXX, supplied.) To push, shove, thrust (Numbers 35:20, 22 ἐὰν δὲ δι’ ἔχθραν ὤσῃ αὐτόν, the manslayer who thrusts a man down). The simple verb of ἐξωθέω \"thrust out\", whose English it shares as the Greek shares the root; διαβιάζομαι has \"push through\".")))
 
@@ -67,6 +75,8 @@
 (lemma "Ὠνεί" (sense name (person) (gloss "Unni") (why "(LXX, supplied.) A Levite musician (1 Chronicles 15:20), the Hebrew Unni. Greek Ὠνεί, indeclinable, the same name: traditional English Unni.")))
 
 (lemma "ὠνέομαι"(sense purchase (gloss "purchase" "purchased" "purchases" "purchasing") (why "(LXX, supplied.) To buy, purchase, with its aorist ἐπριάμην (Genesis 43:2 πρίασθε ἡμῖν μικρὰ βρώματα; 43:20 πρίασθαι; Acts 7:16 ὠνήσατο). \"Purchase\" keeps it apart from ἀγοράζω \"buy\".")))
+
+(lemma "Ὠνών" (sense name (gloss "Ono") (why "(LXX, supplied.) The town Ono of Benjamin, beside Lod: υἱοὶ Λοδ, Ἀδιδ καὶ Ὠνών (2 Esdras 2:33, Ezra 2:33); Swete Ἐνώ at 16:2, ἐν πεδίῳ Ἐνώ, the plain of Ono (Nehemiah 6:2), read as the same lemma. Indeclinable, recognizably the Hebrew name; traditional English Ono, shared with Ὠνάν's sense ono (1 Chronicles 8:12, and Ὠνώ at 2 Esdras 17:37, whose form row points there), the same town.")))
 
 (lemma "ὠόν" (sense egg (gloss "egg" "eggs") (why "An egg (Deuteronomy 22:6, the mother bird on the nestlings or the eggs; Luke 11:12). (LXX form supplied.)")))
 
@@ -129,6 +139,10 @@
     (why "Result or purpose with the infinitive: \"so as to\" (Genesis 1:15, 17). \"So that\" is kept for ἵνα.")))
 
 (lemma "ὠρύομαι" (sense roar (intransitive) (gloss "roar" "roared" "roars" "roaring") (why "To roar, howl, as a beast (1 Peter 5:8, ὡς λέων ὠρυόμενος): σκύμνος λέοντος ὠρυόμενος εἰς συνάντησιν αὐτοῦ (Judges 14:5), a lion's whelp roaring to meet Samson. Deponent, rendered active.")))
+
+(lemma "ὡσανεί" (sense as-though (gloss "as though") (why "(LXX, supplied.) As if, as it were (ὡς + ἄν + εἰ): ἐγένετο ὡσανεὶ ἀπὸ μικρᾶς πηγῆς ποταμὸς μέγας (Esther A:9). \"As it were\" is ὡσεί's and \"as if\" ὥσπερ's.")))
+
+(lemma "Ὡσηθά" (sense name (person) (gloss "Hosetha") (why "(LXX, supplied.) A chief among the sealers (2 Esdras 20:23), where the Hebrew has Hoshea. The Greek gives a different name (with -θα), so the English follows the Greek: Hosetha. Indeclinable. For the owner.")))
 
 (lemma "ὠτίον" (sense ear (gloss "ear" "ears") (why "The ear, a diminutive of οὖς that in common Greek means simply the ear (Deuteronomy 15:17 τρυπήσεις τὸ ὠτίον αὐτοῦ, the slave's ear bored at the door; Matthew 26:51; Mark 14:47). It shares \"ear\" with οὖς: English has no plain word for the diminutive.")))
 

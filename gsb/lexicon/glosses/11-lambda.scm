@@ -8,6 +8,12 @@
 
 (lemma "Λαβάν" (sense name (gloss "Laban") (why "(LXX, supplied.) Rebekah's brother, son of Bethuel (Genesis 24:29; 27:43; 28:2, 5; chapters 29-31); traditional English Laban.")))
 
+(lemma "Λαβανά" (sense name (person) (gloss "Lebana") (why "(LXX, supplied.) Temple servants (2 Esdras 17:48; 2:45 Λαβανώ), the Hebrew Lebana. Greek Λαβανά, indeclinable; traditional English Lebana.")))
+
+(lemma "Λαβανώ" (sense name (person) (gloss "Lebanah") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:45; Λαβανά at 17:48). Greek Λαβανώ, indeclinable, the Hebrew name; traditional English Lebanah.")))
+
+(lemma "Λαβειά" (sense name (person) (gloss "Habaiah") (why "(LXX, supplied.) A priestly family without a record (2 Esdras 2:61; Ἑβειά at 17:63), the Hebrew Habaiah. Greek Λαβειά, indeclinable, Habaiah with λ for the first letter; read as the same name, traditional English Habaiah. Unsure; for the owner.")))
+
 (lemma "Λαβέκ" (sense name (gloss "Labek") (why "(LXX, supplied.) καὶ πεδίον Λαβὲκ ἐκ τῆς Γαλαάδ (Joshua 17:5), a plain the Hebrew does not name; indeclinable, so the Greek is transliterated, Labek. For the owner.")))
 
 (lemma "Λαβανάθ" (sense name (gloss "Libnath") (why "(LXX, supplied.) On Asher's border, τῷ Σειὼν καὶ Λαβανάθ (Joshua 19:26), the second part of the Hebrew Shihor-libnath; the same name, traditional English Libnath. Indeclinable.")))
@@ -31,6 +37,8 @@
 (lemma "Λαδάν" (sense name (person) (gloss "Ladan") (why "(LXX, supplied.) A Gershonite, father of a house (1 Chronicles 26:21 τῷ Λαδὰν ... τῷ Λαδὰν τῷ Γηρσωνεί), the Hebrew Ladan. Indeclinable; traditional English Ladan.")))
 
 (lemma "Λαδδάν"(sense name (person) (gloss "Ladan") (why "(LXX, supplied.) Ephraim's line, τῷ Λαδδὰν υἱῷ αὐτοῦ (1 Chronicles 7:26), the Hebrew Ladan. Greek Λαδδάν, indeclinable; the same name, traditional English Ladan.")))
+
+(lemma "Λαζειά" (sense name (person) (gloss "Lazia") (why "(LXX, supplied.) Λαζειὰ υἱὸς Ἑλκειά (2 Esdras 10:15, Ezra 10:15), where the Hebrew has Jahzeiah son of Tikvah. The Greek gives a different name, so the English follows the Greek: Lazia (ει as i). Indeclinable. For the owner.")))
 
 (lemma "λάθρᾳ" (sense covertly (gloss "covertly") (why "(LXX form supplied.) Unseen, by stealth (from λανθάνω \"escape notice\"): the enticer to other gods speaks λάθρα, \"covertly\" (Deuteronomy 13:6, Swete without iota subscript; Matthew 1:19; John 11:28). \"Covertly\" keeps it apart from κρυφῇ \"secretly\".")))
 
@@ -103,6 +111,8 @@
 
 (lemma "λάχανον" (sense vegetable (gloss "vegetable" "vegetables") (why "A garden plant, vegetable, green (Genesis 9:3, ὡς λάχανα χόρτου, \"as vegetables of grass\"; Matthew 13:32; Romans 14:2). \"Vegetable\" against χόρτος \"grass\" and βοτάνη.")))
 
+(lemma "Λαχεά" (sense name (person) (gloss "Lachea") (why "(LXX, supplied.) A family without a record (2 Esdras 2:60), where the Hebrew has Delaiah (Δαλεά at 17:62). The Greek gives a different name, so it is transliterated, Lachea. Indeclinable. For the owner.")))
+
 (lemma "Λαχείς" (sense name (gloss "Lachish") (why "(LXX, supplied.) A Canaanite city of the lowland, whose king joined Adonizedek and which Joshua took on the second day (Joshua 10:3, 5, 23, 31-35). Indeclinable; the Greek gives the Hebrew Lachish, so the traditional English Lachish.")))
 
 (lemma "Λέβ" (sense name (gloss "Leb") (why "(LXX, supplied.) ἀπὸ Λὲβ καὶ Ἐχοζόβ (Joshua 19:29), where the Hebrew has \"from Hebel to Achzib\": the Greek gives a short name, so it is transliterated, Leb. Indeclinable. For the owner.")))
@@ -149,6 +159,8 @@
 (lemma "Λεμνά" (sense name (gloss "Libnah") (why "(LXX, supplied.) Libnah, a Levite town of Judah after Hebron (Joshua 21:13 καὶ τὴν Λεμνὰ καὶ τὰ ἀφωρισμένα). Indeclinable; another Greek spelling of Λεβνά (Joshua 10:29) and Λεμωνά (Numbers 33:20), the same name, so traditional English Libnah.")))
 
 (lemma "Λεμωνά"(sense name (gloss "Libnah") (why "(LXX, supplied.) A camp of the wandering (Numbers 33:20-21). Greek Λεμωνά, the Hebrew Libnah as the Greek heard it; traditional English Libnah (rule 8). Indeclinable.")))
+
+(lemma "λέξις" (sense speech (gloss "speech" "speeches") (why "(LXX, supplied.) A way of speaking, diction, language: κατὰ χώραν, κατὰ τὴν λέξιν αὐτῶν (Esther 1:22; 3:12), each people in its own tongue.")))
 
 (lemma "λεπίζω" (sense peel (gloss "peel" "peeled" "peels" "peeling") (why "(LXX, supplied.) To strip off the bark or rind, peel (Genesis 30:37-38, Jacob peeled the rods in white peelings, λεπίσματα).")))
 
@@ -244,6 +256,8 @@
 
 (lemma "λιπαρός" (sense sleek (gloss "sleek") (why "(LXX form supplied.) Oily, fat, sleek, and so well-fed and stout: of the Moabites struck down, πᾶν λιπαρὸν καὶ πάντα ἄνδρα δυνάμεως (Judges 3:29). \"Sleek\" keeps it with its verb λιπαίνω \"make sleek\" and apart from πίων and στέαρ \"fat\"; Revelation 18:14 τὰ λιπαρά.")))
 
+(lemma "λίπασμα" (sense fat-thing (gloss "fat thing" "fat things") (why "(LXX, supplied.) Something fat or rich, rich food (λίπος \"fat\", λιπαίνω \"make sleek\"): φάγετε λιπάσματα καὶ πίετε γλυκάσματα (2 Esdras 18:10). \"Fat thing\" keeps it apart from στέαρ and πιότης \"fatness\"; paired with γλύκασμα \"sweet thing\".")))
+
 (lemma "λιχήν" (sense lichen (gloss "lichen" "lichens") (why "(LXX, supplied.) A scaly eruption on the skin, tetter (Leviticus 21:20 of a man, 22:22 of a beast; Swete spells λιχ-). The English medical word \"lichen\" comes from this Greek word; the readable layer may want a plainer one.")))
 
 (lemma "λίψ" (sense southwest (gloss "southwest") (why "(LXX, supplied.) The southwest wind, the southwest (Genesis 13:14 πρὸς βορρᾶν καὶ λίβα; Acts 27:12). The Hebrew has \"south\"; we translate the Greek.")))
@@ -262,6 +276,8 @@
 
 (lemma "λόγιον" (sense oracle (gloss "oracle" "oracles") (why "An utterance, oracle (Acts 7:38 λόγια ζῶντα; Romans 3:2; Hebrews 5:12; 1 Peter 4:11). In Exodus the high priest's breast pouch, which the Hebrew calls the breastpiece: λόγιον τῶν κρίσεων \"oracle of the judgments\" (28:15), τὸ λόγιον τῆς κρίσεως (28:29-30), carrying the disclosure and the truth (δήλωσις, ἀλήθεια). The Greek names it for its use, giving God's decision, and the literal layer keeps the Greek word (some texts spell it λογεῖον; Swete prints λόγιον). περιστήθιον is \"breastpiece\". Use this English in every tabernacle chapter (25:7; 29:5; 35-39).")))
 
+(lemma "λογισμός" (sense calculation (gloss "calculation" "calculations") (why "A reckoning, a reasoning, a design (λογίζομαι \"reckon\"; Romans 2:15; 2 Corinthians 10:5): ἤκουσέν τε αὐτῶν τοὺς λογισμούς (Esther A:13), the eunuchs' scheming. \"Reasoning\" is διαλογίζομαι's participle and \"thought\" in φρονέω and ὑπολαμβάνω; \"calculation\" keeps the reckoning. Swete (as transcribed) prints λογισμους unaccented.")))
+
 (lemma "λογιστής" (sense reckoner (person) (gloss "reckoner" "reckoners") (why "(LXX, supplied.) One who calculates, an accountant or engineer (λογίζομαι \"reckon\"): Uzziah made μηχανὰς μεμηχανευμένας λογιστοῦ (2 Chronicles 26:15), engines devised by a reckoner, a skilled designer.")))
 
 (lemma "λόγος"
@@ -271,6 +287,8 @@
 
 (lemma "λόγχη" (sense spearhead (gloss "spearhead" "spearheads") (why "The point or iron head of a spear, and so a spear (1 Kingdoms 17:7 ἡ λόγχη αὐτοῦ ἑξακοσίων σίκλων σιδήρου, weighed in iron; John 19:34 λόγχῃ αὐτοῦ τὴν πλευρὰν ἔνυξεν). \"Spearhead\" keeps it apart from δόρυ \"spear\" and σειρομάστης \"lance\"; John 19:34 may want its own sense later. (LXX form supplied.)")))
 
+(lemma "Λόδ" (sense name (gloss "Lod") (why "(LXX, supplied.) The town Lod (2 Esdras 2:33; 17:37), the later Lydda (Acts 9:32). Greek Λόδ, indeclinable, the Hebrew name; traditional English Lod.")))
+
 (lemma "λοιδορέω" (sense revile (dative "") (gloss "revile" "reviled" "reviles" "reviling") (why "(LXX form supplied.) To abuse with words, revile (Genesis 49:23, the archers ἐλοιδόρουν Joseph; John 9:28; 1 Corinthians 4:12; 1 Peter 2:23).")))
 
 (lemma "λοιδόρησις" (sense revilement (gloss "revilement" "revilements") (why "(LXX, supplied.) A reviling, railing; Exodus 17:7, the second name of the place, Πειρασμός, καὶ Λοιδόρησις (Hebrew Meribah, \"strife\"). The noun of λοιδορέω \"revile\"; \"revilement\" keeps it apart from the participle \"reviling\" and from λοιδορία \"abuse\".")))
@@ -278,6 +296,8 @@
 (lemma "λοιδορία" (sense abuse (gloss "abuse" "abuses") (why "(LXX form supplied.) Abusive speech, railing (Exodus 17:7, διὰ τὴν λοιδορίαν τῶν υἱῶν Ἰσραήλ; 1 Timothy 5:14; 1 Peter 3:9). \"Abuse\" keeps it apart from λοιδόρησις \"revilement\" in the same verse.")))
 
 (lemma "λοιμός" (sense pestilent (gloss "pestilent") (why "As an adjective, pestilent, a plague of a man: υἱοὶ λοιμοί, the worthless men who despised Saul (1 Kingdoms 10:27); the noun \"plague\" (Luke 21:11) and Acts 24:5 εὑρόντες τὸν ἄνδρα τοῦτον λοιμόν will be their own senses. Lemma λοιμός, the table's λοιμός (II).")))
+
+(lemma "λοιμότης" (sense pestilence (gloss "pestilence") (why "(LXX, supplied.) Pestilent character, villainy (λοιμός \"plague, pest\"): τῇ τῶν ἀνάξια δυναστευόντων λοιμότητι (Esther E:7).")))
 
 (lemma "λοιπός" (sense remaining (gloss "remaining") (why "Left, remaining, the rest (Genesis 45:6, further remaining five years; Matthew 22:6; Acts 2:37). It shares \"remaining\" with καταμένω's participle; the alignment shows which Greek word stands behind it.")))
 
@@ -313,6 +333,8 @@
     (why "Grief, sorrow, pain (Genesis 3:16-17; John 16:6, 20-22). John 16:21 (\"the woman, when she gives birth, has sorrow\") echoes Genesis 3:16; one gloss keeps it visible.")))
 
 (lemma "λυπηρός" (sense grievous (gloss "grievous") (why "(LXX, supplied.) Painful, grievous (Genesis 34:7, λυπηρὸν ἦν αὐτοῖς σφόδρα, it was grievous to them exceedingly). The adjective of λύπη \"grief\".")))
+
+(lemma "Λυσίμαχος" (sense name (person) (gloss "Lysimachus") (why "(LXX, supplied.) Lysimachus son of Ptolemy, of those in Jerusalem, said to have translated the letter of Purim (Esther F:11 ἑρμηνευκέναι Λυσίμαχον Πτολεμαίου). Usual English form of the Greek name. Declined.")))
 
 (lemma "λύτρον" (sense ransom (owner person) (gloss "ransom" "ransoms") (why "The price of release, ransom, usually plural λύτρα (Exodus 21:30, λύτρα τῆς ψυχῆς αὐτοῦ, for the owner of the goring bull; Matthew 20:28; Mark 10:45). (LXX form supplied.)")))
 

@@ -2,6 +2,10 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
+(lemma "Φααδμωάβ" (sense name (person) (gloss "Pahath-moab") (why "(LXX, supplied.) The family head: ἀπὸ υἱῶν Φααδμωάβ (2 Esdras 10:30, Ezra 10:30), the Hebrew Pahath-moab (\"governor of Moab\") written as one word. Indeclinable; the same name, traditional English Pahath-moab. Shares the English with Φααθμωάβ and Φαλαβμωάβ.")))
+
+(lemma "Φααθμωάβ" (sense name (person) (gloss "Pahath-moab") (why "(LXX, supplied.) The clan Pahath-moab (\"governor of Moab\"), a family of the return: ἀπὸ υἱῶν Φααθμωάβ (2 Esdras 8:4); Swete Φααβμωάβ at 13:11 (Nehemiah 3:11), read as the same lemma. Greek one word, indeclinable, recognizably the Hebrew name; traditional English Pahath-moab. Shares the English with Φαλαβμωάβ (2:6) and Φααδμωάβ (10:30), the same name in other spellings. For the owner.")))
+
 (lemma "Φααλφαθισείμ" (sense name (gloss "Baal-perazim") (why "(LXX, supplied.) The place where David broke through the Philistines (1 Chronicles 14:11), the Hebrew Baal-perazim. Greek Φααλφαθισείμ, indeclinable, φ for b and θ for r, but recognizably the same name: traditional English Baal-perazim. 2 Kingdoms 5:20 translates the name (Ἐπάνω διακοπῶν). For the owner.")))
 
 (lemma "Φαγαιήλ" (sense name (gloss "Pagiel") (why "(LXX, supplied.) Ocran's son, leader of Asher (Numbers 1:13; 2:27); Swete's Φαγαιήλ for the Hebrew Pagiel; traditional English Pagiel.")))
@@ -10,9 +14,19 @@
 
 (lemma "Φαγώρ" (sense name (gloss "Phagor") (why "(LXX, supplied.) A town of the group the Greek alone gives (Joshua 15:59a); no Hebrew counterpart, so the Greek is transliterated, Phagor. For the owner.")))
 
+(lemma "Φαδαείς" (sense name (person) (gloss "Phadais") (why "(LXX, supplied.) A chief among the sealers (2 Esdras 20:24), where the Hebrew has Pilha. The Greek gives a different name, so the English follows the Greek: Phadais (ει as i). Indeclinable. For the owner.")))
+
 (lemma "Φαδαήλ" (sense name (gloss "Pedahel") (why "(LXX, supplied.) Son of Beniamiud, leader of Naphtali for the dividing of the land (Numbers 34:28). Greek Φαδαήλ, indeclinable; traditional English Pedahel.")))
 
+(lemma "Φαδαιά" (sense name (person) (gloss "Pedaiah") (why "(LXX, supplied.) Pedaiah: a builder of the wall (2 Esdras 13:25, Nehemiah 3:25) and a Levite over the storehouses (23:13, Nehemiah 13:13), the Hebrew Pedaiah. Greek Φαδαιά, indeclinable; traditional English Pedaiah. At 2 Esdras 10:23 (Ezra 10:23) the Hebrew has Pethahiah; the Greek gives the name Pedaiah, so the English follows the Greek. For the owner.")))
+
+(lemma "Φαδαίας" (sense name (person) (gloss "Pedaiah") (why "(LXX, supplied.) One who stood at Ezra's left (2 Esdras 18:4 Φαδαίας καὶ Μεισαήλ), the Hebrew Pedaiah. Greek Φαδαίας, declined; traditional English Pedaiah, as Φαλδαίας. Shared with Φαδαιά, Φαλαιά, Φαλαδαιά.")))
+
 (lemma "Φαδασούρ" (sense name (gloss "Pedahzur") (why "(LXX, supplied.) Father of Gamaliel, leader of Manasseh (Numbers 1:10; Swete spells Φαδασσούρ at 2:20); the Hebrew Pedahzur; traditional English Pedahzur.")))
+
+(lemma "Φαδουρά" (sense name (person) (gloss "Peruda") (why "(LXX, supplied.) A family of the servants of Solomon (2 Esdras 2:55; Φερειδά at 17:57), the Hebrew Peruda. Greek Φαδουρά, indeclinable, the same consonants with two exchanged; traditional English Peruda. Unsure; for the owner.")))
+
+(lemma "Φαδών" (sense name (person) (gloss "Padon") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:44; 17:47). Greek Φαδών, indeclinable, the Hebrew name; traditional English Padon.")))
 
 (lemma "Φαθεί" (sense name (gloss "Phathi") (why "(LXX, supplied.) ἀνὰ Φαθεί (3 Kingdoms 4:11), where the Hebrew has Naphath-dor. The Greek gives a different name, so it is transliterated with ει as i, Phathi. Indeclinable. For the owner.")))
 
@@ -29,6 +43,8 @@
 
 (lemma "φαιός" (sense gray (gloss "gray") (why "(LXX, supplied.) Dusky, gray (Genesis 30:32-35, every φαιὸν among the lambs, Jacob's wage). Kept apart from σποδοειδής \"ash-colored\".")))
 
+(lemma "Φακάραθ" (sense name (person) (gloss "Pochereth") (why "(LXX, supplied.) Sons of Solomon's servants (2 Esdras 17:59; 2:57 Φασράθ), the first part of the Hebrew Pochereth-hazzebaim; the Greek makes two names (Φακάραθ, Σαβαείμ). Greek Φακάραθ, indeclinable; traditional English Pochereth. Shared with Φασράθ.")))
+
 (lemma "Φάκεε" (sense name (person) (gloss "Pekah") (why "(LXX, supplied.) Pekah son of Remaliah, king of Israel (4 Kingdoms 15:25-37; 16:1, 5). Greek Φάκεε, indeclinable; traditional English Pekah.")))
 
 (lemma "Φακεσίας" (sense name (person) (gloss "Pekahiah") (why "(LXX, supplied.) Pekahiah son of Menahem, king of Israel (4 Kingdoms 15:22-26). Greek Φακεσίας, declined; traditional English Pekahiah.")))
@@ -38,9 +54,13 @@
 
 (lemma "Φακουά" (sense name (gloss "Aphekah") (why "(LXX, supplied.) A town of the hill country (Joshua 15:53), the Hebrew Aphekah. Greek Φακουά, indeclinable, the spelling differs a little; traditional English Aphekah.")))
 
+(lemma "Φαλαβμωάβ" (sense name (person) (gloss "Pahath-moab") (why "(LXX, supplied.) A family of the returning exiles (2 Esdras 2:6), the Hebrew Pahath-moab (Φααθμωάβ at 17:11). Greek Φαλαβμωάβ, indeclinable, a slip for the same name; traditional English Pahath-moab. Shares the English with Φααθμωάβ and Φααδμωάβ, the same name. Unsure; for the owner.")))
+
 (lemma "Φαλαδαιά" (sense name (person) (gloss "Pedaiah") (why "(LXX, supplied.) Father of Joel, over half Manasseh (1 Chronicles 27:20 Ἰωὴλ ὁ τοῦ Φαλαδαιά), the Hebrew Pedaiah, read as that name with an added λα. Indeclinable; traditional English Pedaiah. For the owner.")))
 
 (lemma "Φαλαεττειά"(sense name (person) (gloss "Pelatiah") (why "(LXX, supplied.) A Simeonite captain (1 Chronicles 4:42), the Hebrew Pelatiah. Greek Φαλαεττειά, indeclinable; traditional English Pelatiah.")))
+
+(lemma "Φαλαιά" (sense name (person) (gloss "Pedaiah") (why "(LXX, supplied.) A Benjaminite ancestor of Sallu (2 Esdras 21:7), the Hebrew Pedaiah. Greek Φαλαιά, indeclinable, λ for δ as in Φαλαδαιά; read as the same name, traditional English Pedaiah. For the owner.")))
 
 (lemma "Φαλδαίας" (sense name (person) (gloss "Pedaiah") (why "(LXX, supplied.) A son of Jeconiah (1 Chronicles 3:18 καὶ Φαλδαίας). Greek Φαλδαίας, declined, the Hebrew Pedaiah with λ added: read as the same name, traditional English Pedaiah. For the owner.")))
 
@@ -68,6 +88,10 @@
 
 (lemma "φαλάκρωμα" (sense bald-spot (gloss "bald spot" "bald spots") (why "(LXX, supplied.) A bald place, a patch shaved bald (φαλακρός \"bald\"): οὐκ ἐπιθήσετε φαλάκρωμα ἀνὰ μέσον τῶν ὀφθαλμῶν, the mourning rite forbidden (Deuteronomy 14:1).")))
 
+(lemma "Φαλάλ" (sense name (person) (gloss "Palal") (why "(LXX, supplied.) Palal son of Uzai, a wall builder (2 Esdras 13:25, Nehemiah 3:25). Greek Φαλάλ, indeclinable, the same name as the Hebrew; traditional English Palal.")))
+
+(lemma "Φαλτιά" (sense name (person) (gloss "Pelatiah") (why "(LXX, supplied.) A chief among the sealers (2 Esdras 20:22), the Hebrew Pelatiah. Greek Φαλτιά, indeclinable, the same name; traditional English Pelatiah.")))
+
 (lemma "φανερός" (sense apparent (gloss "apparent") (why "Visible, plain, known (Genesis 42:16 ἕως τοῦ φανερὰ γενέσθαι τὰ ῥήματα ὑμῶν; Mark 4:22; Romans 1:19). \"Apparent\" keeps it apart from διάδηλος \"evident\" and the verb ἐμφανίζω.")))
 
 (lemma "Φανουήλ" (sense name (gloss "Penuel") (why "(LXX, supplied.) The town east of the Jordan whose tower Gideon pulled down (Judges 8:8-9, 17 τὸν πύργον Φανουὴλ κατέστρεψεν), the place of Jacob's struggle. Greek Φανουήλ, indeclinable; traditional English Penuel. Luke 2:36 Φανουήλ, Anna's father, is a person of the same Greek name: his English (Phanuel) is a second sense when the New Testament is done.")))
@@ -76,6 +100,8 @@
 
 (lemma "Φαρά" (sense name (person) (gloss "Purah") (why "(LXX, supplied.) Gideon's servant, who went down with him to the camp (Judges 7:10-11 καὶ Φαρὰ τὸ παιδάριόν σου). Greek Φαρά, indeclinable, taken as the same name in another spelling; traditional English Purah. For the owner: the vowels differ (Phara); if read as another name, the English would be Phara."))
   (sense town (gloss "Parah") (why "(LXX, supplied.) A town of Benjamin, καὶ Αἰεὶν καὶ Φαρά (Joshua 18:23), the Hebrew Parah; traditional English Parah. Chosen by override.")))
+
+(lemma "Φαραδάθα" (sense name (person) (gloss "Pharadatha") (why "(LXX, supplied.) One of Haman's ten sons (Esther 9:8), perhaps the Hebrew Aridatha or Poratha. The Greek gives a different name, so it is transliterated, Pharadatha. Indeclinable. For the owner.")))
 
 (lemma "Φαραθώμ" (sense name (gloss "Pirathon") (why "(LXX, supplied.) Abdon's burial town in Ephraim, ἐτάφη ἐν Φαραθώμ (Judges 12:15). The Greek ends in -μ where the gentilic Φαραθωνείτης keeps the -ν; the spelling differs a little, so traditional English Pirathon. Indeclinable.")))
 
@@ -87,6 +113,8 @@
 (lemma "Φαραώ" (sense name (person) (gloss "Pharaoh") (why "The title of Egypt's king, used as a name (Genesis 12:15-20; Acts 7:10; Romans 9:17), traditional English Pharaoh.")))
 
 (lemma "Φάρες" (sense name (gloss "Perez") (why "(LXX, supplied.) Judah's son by Tamar, named at the breach (Genesis 38:29; 46:12); Matthew 1:3 and Luke 3:33 Φαρές. Traditional English Perez (KJV Pharez), indeclinable in Greek.")))
+
+(lemma "Φαρεσθαχαῖος" (sense name (person) (gloss "Apharsathchite" "Apharsathchites") (why "(LXX, supplied.) One of the peoples settled in Samaria, Φαρεσθαχαῖοι (2 Esdras 4:9), the Aramaic Apharsathchites, without the initial a. Recognizably the same; traditional English Apharsathchite (KJV). Declined; lemma singular as Πέρσης. For the owner.")))
 
 (lemma "φαρέτρα" (sense quiver (gloss "quiver") (why "(LXX, supplied.) A quiver for arrows (Genesis 27:3, Esau's hunting gear).")))
 
@@ -108,15 +136,25 @@
 
 (lemma "Φαρουάιμ" (sense name (gloss "Parvaim") (why "(LXX, supplied.) The land of the temple's gold, χρυσίῳ χρυσίου τοῦ ἐκ Φαρουάιμ (2 Chronicles 3:6), the Hebrew Parvaim. Indeclinable; recognizably the same name, traditional English Parvaim.")))
 
+(lemma "Φαρσάν" (sense name (person) (gloss "Pharsan") (why "(LXX, supplied.) First of Haman's sons, τόν τε Φαρσὰν καὶ Νεσταίν (Esther 9:7): the Greek prints two names where the Hebrew has one, Parshandatha. The Greek gives a different name, so it is transliterated, Pharsan. Indeclinable. For the owner.")))
+
 (lemma "Φασγά" (sense name (gloss "Pisgah") (why "(LXX, supplied.) The ridge of Pisgah above the Arabah (Deuteronomy 3:17 ὑπὸ Ἀσηδὼθ τὴν Φασγά). Greek Φασγά, indeclinable; traditional English Pisgah. At 3:27 and 4:49 the Greek translates the name instead (Λελαξευμένου, τὴν λαξευτήν, \"the hewn\").")))
 
+(lemma "Φασγά (II)" (sense name (person) (gloss "Phasga") (why "(LXX, supplied.) One of Haman's ten sons (Esther 9:7 καὶ Δελφὼν καὶ Φασγά), spelled like the ridge Pisgah (Φασγά, Deuteronomy 3:17) but another name, so its own lemma, taken by word override. Where the Hebrew list has Aspatha; the Greek gives a different form, so it is transliterated, Phasga. For the owner.")))
+
 (lemma "φάσεκ" (sense phasek (gloss "phasek") (why "(LXX, supplied.) The Hebrew pesach kept in Greek letters, lowercase in Swete, indeclinable: ποιῆσαι τὸ φάσεκ τῷ κυρίῳ (2 Chronicles 30:1-18); Swete spells φάσεχ in chapter 35. It means the Passover, but the Greek here transliterates the Hebrew instead of using πάσχα (\"Passover\", from the Aramaic), so the English transliterates it, as with the other Hebrew words. For the owner: or \"Passover\", sharing πάσχα's English.")))
+
+(lemma "Φασέκ" (sense name (person) (gloss "Paseah") (why "(LXX, supplied.) Father of Joiada, a builder of the old gate (2 Esdras 13:6, Nehemiah 3:6), the Hebrew Paseach. Greek Φασέκ, indeclinable, the same name; traditional English Paseah. Kept apart from φάσεκ, the transliterated Passover (2 Chronicles 30), which differs in case and accent. Paseah is shared with Φισόν and Φεσή.")))
 
 (lemma "φάσκω" (sense claim (gloss "claim" "claimed" "claims" "claiming") (why "To say, assert, claim (Genesis 26:20 φάσκοντες αὐτῶν εἶναι τὸ ὕδωρ, the herdsmen claiming the water was theirs; Acts 24:9; 25:19; Romans 1:22). \"Claim\" keeps it apart from λέγω \"say\" and φημί.")))
 
 (lemma "φάσμα" (sense apparition (gloss "apparition" "apparitions") (why "(LXX, supplied.) An appearance, a sight shown, apparition (φαίνω \"shine, appear\"): Numbers 16:30 ἀλλ’ ἢ ἐν φάσματι δείξει Κύριος, \"but rather [the] Lord will show in apparition\". \"Apparition\" keeps it apart from ὅραμα \"vision\" and σημεῖον \"sign\".")))
 
 (lemma "Φασοδομή" (sense name (gloss "Pas-dammim") (why "(LXX, supplied.) Where Eleazar stood with David against the Philistines (1 Chronicles 11:13 ἐν Φασοδομή). Greek Φασοδομή, indeclinable, a spelling of the same name as the Hebrew; traditional English Pas-dammim.")))
+(lemma "Φασούρ" (sense name (person) (gloss "Pashhur") (why "(LXX, supplied.) The priestly family head: ἀπὸ υἱῶν Φασούρ (2 Esdras 10:22, Ezra 10:22). Greek Φασούρ, indeclinable; the Hebrew Pashhur, traditional English Pashhur (as Πασχώρ).")))
+
+(lemma "Φασράθ" (sense name (person) (gloss "Pochereth") (why "(LXX, supplied.) υἱοὶ Φασρὰθ υἱοὶ Ἁσεβωείν (2 Esdras 2:57): the Greek splits the Hebrew Pochereth-hazzebaim into two families (Φακάραθ at 17:59). Φασράθ is recognizably Pochereth; traditional English Pochereth. Indeclinable. For the owner. Shared with Φακάραθ.")))
+
 (lemma "Φασφαί" (sense name (person) (gloss "Pispa") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:38), the Hebrew Pispa. Greek Φασφαί, indeclinable; the same name, traditional English Pispa.")))
 
 (lemma "φάτνη" (sense manger (gloss "manger" "mangers") (why "(LXX, supplied.) A feeding trough, stall for cattle: φάτνας παντὸς κτήνους (2 Chronicles 32:28); Luke 2:7, 12, 16.")))
@@ -136,6 +174,8 @@
 (lemma "φείδομαι" (sense spare (genitive "") (gloss "spare" "spared" "spares" "sparing") (why "To spare, hold back (genitive): Genesis 22:12, 16 οὐκ ἐφείσω τοῦ υἱοῦ σου, echoed in Romans 8:32 τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο; 2 Peter 2:4-5.")))
 
 (lemma "Φεγγείθ" (sense name (person) (gloss "Haggith") (why "(LXX, supplied.) A wife of David, mother of his fourth son (2 Kingdoms 3:4 υἱὸς Φεγγείθ). Greek Φεγγείθ, indeclinable. For the owner: the Hebrew is Haggith; read as the same name with φ for the opening breath, so traditional English Haggith.")))
+
+(lemma "φειδώ" (sense sparing (gloss "sparing") (why "(LXX, supplied.) A sparing, mercy (φείδομαι \"spare\"): with no pity καὶ φειδοῦς, and sparing (Esther B.6). The English \"sparing\" is also a form of φείδομαι \"spare\" (as ἀνίημι lists it too); the cognate noun cannot well avoid it.")))
 
 (lemma "Φειδών" (sense name (person) (gloss "Phidon") (why "(LXX, supplied.) King of Jarmuth, called by Adonizedek (Joshua 10:3 πρὸς Φειδὼν βασιλέα Ἰερειμούθ), where the Hebrew names him Piram. Indeclinable here; the Greek gives a different name (a Greek name, Pheidon), so the English follows the Greek, Phidon. For the owner.")))
 
@@ -162,12 +202,18 @@
 
 (lemma "Φερεζαῖος"(sense name (person) (gloss "Perizzite" "Perizzites") (why "(LXX, supplied.) The Perizzites, a people of Canaan (Genesis 13:7; 15:20), by the traditional English name.")))
 
+(lemma "Φερειδά" (sense name (person) (gloss "Perida") (why "(LXX, supplied.) Sons of Solomon's servants (2 Esdras 17:57; 2:55 Φαδουρά), the Hebrew Perida. Greek Φερειδά, indeclinable; traditional English Perida.")))
+
+(lemma "Φερεσθεί" (sense name (gloss "Perizzite") (why "(LXX, supplied.) The gentilic kept as an indeclinable name: ὁ Φερεσθεί (2 Esdras 9:1, Ezra 9:1), the Hebrew ha-Perizzi. Traditional English Perizzite, as Φερεζαῖος.")))
+
 (lemma "φερνή" (sense dowry (gloss "dowry") (why "(LXX, supplied.) The bride-price, dowry (Genesis 34:12, πληθύνατε τὴν φερνήν, multiply the dowry).")))
 
 (lemma "φερνίζω" (sense endow (gloss "endow" "endowed" "endows" "endowing") (why "(LXX, supplied.) To give a bride-price for, endow (Exodus 22:16 φερνῇ φερνιεῖ αὐτὴν αὐτῷ γυναῖκα, \"with dowry he/she/it will endow her\"). The verb of φερνή \"dowry\".")))
 
 (lemma "φέρω" (sense carry (actor person) (gloss "carry" "carried" "carries" "carrying") (why "To carry, bear. \"Carry\" because \"bring\" is ἄγω's and \"bear\" τίκτω's; Genesis 4:3-4, Cain and Abel carried [offerings]."))
   (sense lead (intransitive) (gloss "lead" "led" "leads" "leading") (why "(LXX.) Of a road, gate or ridge, to lead somewhere: ἀπὸ τῆς λοφιᾶς τῆς φερούσης ἐπὶ λίβα (Joshua 15:2), \"the ridge leading toward [the] southwest\"; Acts 12:10 τὴν πύλην ... τὴν φέρουσαν εἰς τὴν πόλιν. The noun \"lead\" (the metal) is μόλιβος.")))
+
+(lemma "Φεσή" (sense name (person) (gloss "Paseah") (why "(LXX, supplied.) Temple servants (2 Esdras 17:51; 2:49 Φισόν), the Hebrew Paseah. Greek Φεσή, indeclinable; traditional English Paseah. Shared with Φισόν and Φασέκ.")))
 
 (lemma "Φεταιά" (sense name (person) (gloss "Pethahiah") (why "(LXX, supplied.) The priest who drew the eighteenth lot in the Greek (1 Chronicles 24:15). Greek Φεταιά, indeclinable, the Hebrew Pethahiah with the guttural lost; traditional English Pethahiah.")))
 
@@ -190,6 +236,8 @@
 (lemma "Φιθών" (sense name (person) (gloss "Pithon") (why "(LXX, supplied.) Son of Mica, of Saul's line (1 Chronicles 8:35; Φαιθών at 9:41). Greek Φιθών, indeclinable, the same name as the Hebrew; traditional English Pithon.")))
 (lemma "Φικόλ" (sense name (gloss "Phicol") (why "(LXX, supplied.) Abimelech's army commander (Genesis 21:22, 32; 26:26); traditional English Phicol.")))
 
+(lemma "φιλανθρωπία" (sense love-for-mankind (gloss "love for mankind") (why "Love of man, kindness: ἧς ἔχομεν πρὸς πᾶν ἔθνος φιλανθρωπίας (Esther E:11); Acts 28:2; Titus 3:4. Rendered as a phrase to keep φίλος + ἄνθρωπος visible.")))
+
 (lemma "φιλέω"
   (sense like
     (gloss "like" "liked" "likes" "liking")
@@ -208,7 +256,11 @@
 
 (lemma "φιλιάζω" (sense befriend (gloss "befriend" "befriended" "befriends" "befriending") (why "(LXX, supplied.) To be a friend, make a friend of (from φίλος \"friend\"): Samson's wife was given ἑνὶ τῶν φίλων αὐτοῦ ὧν ἐφιλίασεν (Judges 14:20), to one of his friends whom he befriended (the relative attracted to the genitive of φίλων). \"Befriend\" keeps it apart from φιλέω.")))
 
+(lemma "φιλοδοξία" (sense love-of-glory (gloss "love of glory") (why "(LXX, supplied.) Love of honor, ambition (φίλος + δόξα): not ἐν φιλοδοξίᾳ did I do this, Mordecai of refusing to bow to Haman (Esther C.5).")))
+
 (lemma "φιμόω" (sense muzzle (gloss "muzzle" "muzzled" "muzzles" "muzzling") (why "To muzzle; passive, to be silenced: Οὐ φιμώσεις βοῦν ἀλοῶντα (Deuteronomy 25:4), quoted in 1 Corinthians 9:9 and 1 Timothy 5:18; Matthew 22:12, 34; Mark 1:25 φιμώθητι. One English verb for the literal and the figurative use, as the Greek has one.")))
+
+(lemma "Φισόν" (sense name (person) (gloss "Paseah") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:49; Φεσή at 17:51), the Hebrew Paseah. Greek Φισόν, indeclinable, read as the same name; traditional English Paseah. Not the river Pishon. Paseah is shared with Φεσή and Φασέκ, the same name. Unsure; for the owner.")))
 
 (lemma "φλέγω" (sense flare (intransitive) (gloss "flare" "flared" "flares" "flaring") (why "(LXX, supplied.) To burn with a flame, blaze: the glory of the Lord ὡσεὶ πῦρ φλέγον, \"as fire flaring\", on the top of the mountain (Exodus 24:17). \"Flare\" because φλογίζω has \"blaze\", φλόξ \"flame\" and καίω \"burn\"."))
   (sense set-aflame (verb "set aflame" "set aflame" "set aflame") (gloss "set aflame" "sets aflame" "setting aflame") (why "Transitive, to set on fire, make blaze: φλέξει θεμέλια ὀρέων, the fire of God's fury that \"will set aflame foundations of mountains\" (Deuteronomy 32:22). Kept apart from ἐμπίμπρημι \"set ablaze\". Chosen by override.")))
@@ -225,6 +277,8 @@
 (lemma "φλόξ" (sense flame (gloss "flame" "flames") (why "A flame (Genesis 15:17 φλὸξ ἐγένετο; Luke 16:24; Acts 7:30). Genesis 3:24 has the flaming sword (φλογίνην).")))
 
 (lemma "φλυκτίς" (sense blister (gloss "blister" "blisters") (why "(LXX, supplied.) A blister, a pustule (Exodus 9:9-10, ἕλκη, φλυκτίδες ἀναζέουσαι, \"sores, blisters boiling up\").")))
+
+(lemma "φοβερίζω" (sense frighten (gloss "frighten" "frightened" "frightens" "frightening") (why "(LXX, supplied.) To make afraid, frighten (φοβερός \"fearful\"): ἀνάστηθι καὶ φοβέρισον αὐτοὺς ἐν ἐντολαῖς θεοῦ ἡμῶν (2 Esdras 10:3, Ezra 10:3); πάντες φοβερίζουσιν ἡμᾶς (16:9), ἦσαν φοβερίζοντές με (16:14), ἐπιστολὰς ἐπέστειλεν Τωβίας φοβερίσαι με (16:19), the threats against Nehemiah. \"Frighten\" keeps it apart from φοβέω \"fear\", πτοέω \"terrify\" and ἐκφοβέω \"frighten away\".")))
 
 (lemma "φοβερός" (sense fearful (gloss "fearful") (why "Fearful, to be feared, dreadful (Genesis 28:17 Ὡς φοβερὸς ὁ τόπος οὗτος; Hebrews 10:27, 31; 12:21). The adjective of φόβος. (LXX form supplied.)")))
 
@@ -255,11 +309,17 @@
 
 (lemma "φορεύς" (sense carrier (gloss "carrier" "carriers") (why "(LXX, supplied.) A bearer, carrier (φέρω \"carry\"): the poles for carrying the altar (Exodus 27:6-7; 38). \"Carrier\" keeps it apart from ἀναφορεύς \"carrying pole\" (the ark's and the table's, 25) and μοχλός \"bar\". Tabernacle term.")))
 
+(lemma "φορέω" (sense wear (verb "wear" "wore" "worn") (gloss "wear" "wore" "worn" "wears" "wearing") (why "To bear regularly, wear (clothing): οὐ φορῶ αὐτό, I do not wear it, Esther of the crown (Esther C.27); Matthew 11:8; John 19:5; 1 Corinthians 15:49 (\"bear the image\"); James 2:3.")))
+
 (lemma "φορολογέω" (sense tax (gloss "tax" "taxed" "taxes" "taxing") (why "(LXX, supplied.) To collect tribute (φόρος) from, tax; passive, to be taxed: τότε ἤρξατο ἡ γῆ φορολογεῖσθαι (2 Chronicles 36:4a).")))
 
 (lemma "φορολόγητος"(sense tributary (gloss "tributary") (why "(LXX, supplied.) Subject to tribute (φόρος \"tribute\" + λογέω): ἔσονταί σοι φορολόγητοι (Deuteronomy 20:11), a city that surrenders.")))
 
+(lemma "φορολόγος" (sense tribute-collector (person) (gloss "tribute collector" "tribute collectors") (plural "tribute collectors") (why "(LXX, supplied.) A collector of tribute (φόρος \"tribute\" + λέγω \"collect\"): ἔγραψεν ὁ φορολόγος γραφὴν Συριστί (2 Esdras 4:7); Ὁ φορολόγος ὃν ἀπεστείλατε (4:18, 23; 5:5), rendering the Aramaic for the letter or its bearer. \"Tribute collector\" keeps φόρος \"tribute\".")))
+
 (lemma "φόρος" (sense tribute (gloss "tribute" "tributes") (why "Tribute, a levy paid by a subject people: ἐποίησεν τὸν Χαναναῖον εἰς φόρον, \"made the Canaanite into tribute\", and ἐγένετο εἰς φόρον, \"came to be for tribute\" (Judges 1:28-35); Luke 20:22; Romans 13:6-7. Its adjective is φορολόγητος \"tributary\".")))
+
+(lemma "Φορός" (sense name (person) (gloss "Parosh") (why "(LXX, supplied.) A family of the return, ἀπὸ υἱῶν Φορός (2 Esdras 8:3; also 10:25 and Nehemiah), the Hebrew Parosh; recognizably the same name, traditional English Parosh. Indeclinable. Not φόρος \"tribute\" (accent on the last syllable).")))
 
 (lemma "φορτίον" (sense load (gloss "load" "loads") (why "A thing carried, a load (φέρω \"carry\"; Matthew 11:30; 23:4; Galatians 6:5): Barzillai, ἵνα τί ἔσται ἔτι ὁ δοῦλός σου εἰς φορτίον ἐπὶ τὸν κύριόν μου (2 Kingdoms 19:35). \"Load\", the noun; γεμίζω uses the verb \"load\", and γόμος has \"burden\".")))
 
@@ -292,7 +352,11 @@
 
 (lemma "φροντίζω" (sense worry (gloss "worry" "worried" "worries" "worrying") (why "(LXX, supplied.) To think about, be anxious, take care (φροντίς \"thought\"): μὴ ... φροντίζει περὶ ἡμῶν, lest Saul's father worry about them (1 Kingdoms 9:5); Titus 3:8, \"take care to\". \"Worry\" keeps it apart from μεριμνάω and φρονέω.")))
 
+(lemma "Φρουραί" (sense name (gloss "Purim") (why "(LXX, supplied.) The name of the feast of the lots: ἐπεκλήθησαν αἱ ἡμέραι αὗται Φρουραὶ διὰ τοὺς κλήρους, ὅτι τῇ διαλέκτῳ αὐτῶν καλοῦνται Φρουραί (Esther 9:26; 9:28-29; F:11). Swete's text spells it Φρουραί (like the Greek word for guards), but the verse says it is the name in their own language for the lots, the Hebrew Purim; so the traditional English Purim. Indeclinable (τῶν Φρουραί). For the owner: a transliteration, Phrourai, is the alternative.")))
+
 (lemma "φρύγω" (sense parch (gloss "parch" "parched" "parches" "parching") (why "(LXX, supplied.) To roast, parch grain at the fire (Leviticus 2:14 νέα πεφρυγμένα χίδρα, \"new parched grits\"). \"Parch\" keeps it apart from ὀπτάω \"bake\" and ὀπτός \"roasted\".")))
+
+(lemma "φυγαδεῖον" (sense hideout (gloss "hideout" "hideouts") (why "(LXX, supplied.) A place where runaways gather (φυγάς \"fugitive\"): φυγαδεῖα δούλων ἐν μέσῳ αὐτῆς (2 Esdras 4:15, 19). \"Hideout\" because καταφυγή has \"refuge\" and φυγαδευτήριον \"asylum\".")))
 
 (lemma "φυγαδευτήριον" (sense asylum (gloss "asylum" "asylums") (why "(LXX, supplied.) A place for fugitives (φυγάς \"fugitive\", φυγαδεύω), where the manslayer flees from the next of kin of the blood: αἱ πόλεις ... φυγαδευτήρια (Numbers 35:6-32; Joshua 20-21), the cities English tradition calls cities of refuge. \"Asylum\" because καταφυγή, which the same chapter uses (35:27-28), has \"refuge\"; φυγάδιον (35:14) is \"haven\".")))
 
@@ -301,6 +365,8 @@
 (lemma "φυγάς" (sense fugitive (person) (gloss "fugitive" "fugitives") (why "(LXX, supplied.) One who flees, a fugitive (Exodus 23:27 δώσω πάντας τοὺς ὑπεναντίους σου φυγάδας, \"I will give all your adversaries [as] fugitives\"). The noun of φεύγω \"flee\".")))
 
 (lemma "φυγή" (sense flight (dative "in") (gloss "flight" "flights") (why "A fleeing, flight (φεύγω \"flee\"): ἐὰν φυγῇ φύγωμεν, \"if in flight we flee\" (2 Kingdoms 18:3), the dative strengthening its own verb; Matthew 24:20. (LXX form supplied.)")))
+
+(lemma "φυή" (sense growth (gloss "growth") (why "(LXX, supplied.) Growth, stature (φύω \"grow\"): ἀνέβη ἡ φυὴ τοῖς τείχεσιν Ἰερουσαλήμ, \"the growth went up to the walls of Jerusalem\" (2 Esdras 14:7, Nehemiah 4:7, where the Hebrew has the repair of the walls going on).")))
 
 (lemma "φύλαγμα" (sense observance (gloss "observance" "observances") (why "(LXX, supplied.) A thing to be guarded, kept (φυλάσσω \"guard\"): φυλάξεσθε τὰ φυλάγματα Κυρίου, \"you will guard the observances of [the] Lord\" (Leviticus 8:35). \"Observance\" keeps it apart from φυλακή \"custody\" and from ἐντολή, πρόσταγμα and δικαίωμα.")))
 

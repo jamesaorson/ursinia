@@ -192,7 +192,7 @@
     ("to be" 22)
     ("my" 23)
     ("son," 24)
-    ("And I" 25)
+    ("and I" 25)
     ("will be" 26)
     ("to him" 27)
     ("into" 28)

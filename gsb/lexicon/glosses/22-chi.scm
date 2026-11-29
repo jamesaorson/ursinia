@@ -13,6 +13,8 @@
 
 (lemma "Χαδάν" (sense name (person) (gloss "Chadan") (why "(LXX, supplied.) υἱοὶ Χαδὰν οὗτοι, Γηρσωνεί (1 Chronicles 26:21), where the Hebrew has Ladan, named again in the same verse as Λαδάν. The Greek here gives a different name, so it is transliterated: Chadan. Indeclinable. For the owner: possibly a scribal slip in the manuscript.")))
 
+(lemma "Χαήλ" (sense name (person) (gloss "Chael") (why "(LXX, supplied.) Of the sons of Pahath-moab (2 Esdras 10:30, Ezra 10:30), where the Hebrew has Chelal. The Greek gives a different name, so the English follows the Greek: Chael. Indeclinable. For the owner.")))
+
 (lemma "Χαιλών"(sense name (gloss "Helon") (why "(LXX, supplied.) Father of Eliab, leader of Zebulun (Numbers 1:9; 2:7); Swete's Χαιλών for the Hebrew Helon; traditional English Helon.")))
 
 (lemma "χαίρω" (sense rejoice (gloss "rejoice" "rejoiced" "rejoices" "rejoicing") (why "To rejoice, be glad (Genesis 45:16, Pharaoh rejoiced; Luke 1:14; John 3:29). The greeting χαῖρε will be its own sense. It shares \"rejoice\" with συγχαίρω \"rejoice with\", which adds \"with\".")))
@@ -36,6 +38,8 @@
 (lemma "Χαλγαεί" (sense name (gloss "Chalgai") (why "(LXX, supplied.) A camp on the edge of Moab, παρενέβαλον ἐν Χαλγαεὶ ἐκ τοῦ πέραν (Numbers 21:11), where the Hebrew has Iye-abarim. The Greek gives a different name, so the English transcribes the Greek (rule 8), ει as i; question for the owner. Indeclinable.")))
 
 (lemma "Χαλδαῖος" (sense name (person) (gloss "Chaldean" "Chaldeans") (why "A Chaldean (Genesis 11:28, 31, \"the country of the Chaldeans\"; Acts 7:4), traditional English.")))
+
+(lemma "Χαλεά" (sense name (person) (gloss "Chalea") (why "(LXX, supplied.) A man of Judah's line (2 Esdras 21:5), where the Hebrew has Col-hozeh. The Greek gives a different name, so the English follows the Greek: Chalea. Indeclinable. For the owner.")))
 
 (lemma "Χαλέβ" (sense name (gloss "Caleb") (why "(LXX, supplied.) Caleb son of Jephunneh, one of the twelve spies (Deuteronomy 1:36 πλὴν Χαλὲβ υἱὸς Ἰεφοννή); traditional English Caleb. Indeclinable.")))
 
@@ -67,6 +71,8 @@
 
 (lemma "χαμαιλέων" (sense chameleon (gloss "chameleon" "chameleons") (why "(LXX, supplied.) The chameleon, \"ground-lion\" (χαμαί + λέων), among the unclean creeping things (Leviticus 11:30); Swete spells it χαμηλέων.")))
 
+(lemma "χαμανείμ" (sense chamanim (gloss "chamanim") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: εἰς τὴν ὁδὸν χαμανεὶμ χίλιοι (2 Esdras 8:27, Ezra 8:27), where the Hebrew has \"of a thousand darics\". The Greek does not translate it, so the English transliterates it (ει as i). For the owner.")))
+
 (lemma "Χαμώθ" (sense name (gloss "Hammoth") (why "(LXX, supplied.) A Levite town of Naphtali (1 Chronicles 6:76), where the Hebrew has Hammon. The Greek gives another name, Χαμώθ (indeclinable), so the English follows it (rule 8) in that name's traditional form, Hammoth. For the owner. The Greek gives the town's other Hebrew name, Hammoth (Hammoth-dor, Joshua 21:32).")))
 
 (lemma "Χαμώς" (sense name (gloss "Chemosh") (why "(LXX, supplied.) The god of Moab, ἀπώλου, λαὸς Χαμώς (Numbers 21:29); traditional English Chemosh. Indeclinable.")))
@@ -75,6 +81,8 @@
   (sense chenaanah (person) (gloss "Chenaanah") (why "(LXX, supplied.) At 3 Kingdoms 22:24 Swete prints Σεδεκιοὺ υἱὸς Χανάαν, the spelling of Canaan, for the father of the prophet Zedekiah, who is Σεδεκίας υἱὸς Χαανά at 22:11: the same man, traditional English Chenaanah as for Χαανά. Chosen by word override.")))
 
 (lemma "Χαναναῖος" (sense name (person) (gloss "Canaanite" "Canaanites") (why "A Canaanite (Genesis 12:6; Matthew 15:22, the feminine), traditional English.")))
+
+(lemma "Χανανεί" (sense name (gloss "Canaanite") (why "(LXX, supplied.) The gentilic kept as an indeclinable name: τῷ Χανανεί (2 Esdras 9:1, Ezra 9:1), first in the list of the peoples of the lands. Traditional English Canaanite, as Χαναναῖος and Ἀμμωνεί. Shares \"Canaanite\" with Χαναναῖος, the same people.")))
 
 (lemma "Χανανείτης" (sense name (person) (gloss "Canaanite" "Canaanites") (why "(LXX, supplied.) τὸν Χανανείτην τὸν κατοικοῦντα ἐν Μεργάβ (3 Kingdoms 9:16): the -ίτης form of the ethnic, in Swete's ει spelling, beside Χαναναῖος, whose traditional English Canaanite it shares.")))
 
@@ -101,9 +109,11 @@
 
 (lemma "Χαρήβ" (sense name (person) (gloss "Chareb") (why "(LXX, supplied.) The priest who drew the third lot (1 Chronicles 24:8), where the Hebrew has Harim: the Greek ends in β for μ, a different form, so the English follows it (rule 8), transliterated. Indeclinable. For the owner.")))
 
+(lemma "χαρίζομαι" (sense give-freely (verb "give freely" "gave freely" "given freely") (gloss "give freely" "gave freely" "given freely" "gives freely" "giving freely") (why "To give as a favor (χάρις), grant freely: πάντα τὰ ὑπάρχοντα Ἁμὰν ἔδωκα καὶ ἐχαρισάμην σοι (Esther 8:7); Luke 7:21; Romans 8:32. The New Testament's \"forgive\" (Colossians 3:13) will be its own sense.")))
+
 (lemma "χάριν" (sense for-sake-of (gloss "for sake of") (why "The accusative of χάρις used as a preposition after its genitive, for the sake of, on account of (Galatians 3:19 τῶν παραβάσεων χάριν; 1 John 3:12): Χάριν τίνος ἐποίησεν Κύριος (2 Chronicles 7:21), \"For sake of what did the Lord do\". \"For sake of\" (no \"the\" in a gloss) keeps it apart from ἕνεκα \"on account of\" and from χάρις \"grace\". Chosen by word override where the form is the preposition.")))
 
-(lemma "χάρις" (sense grace (gloss "grace") (why "Favor, grace (Genesis 6:8, Noah found grace; Luke 1:30; John 1:14-17). \"Grace\" in both testaments so \"found grace\" (Genesis 6:8; Luke 1:30) stays recognizable.")))
+(lemma "χάρις" (sense grace (gloss "grace" "graces") (why "Favor, grace (Genesis 6:8, Noah found grace; Luke 1:30; John 1:14-17). \"Grace\" in both testaments so \"found grace\" (Genesis 6:8; Luke 1:30) stays recognizable.")))
 
 (lemma "Χαρμαδαί" (sense name (gloss "Carmelite") (why "(LXX, supplied.) The clan name of Hezro (1 Chronicles 11:37 Ἡσερὲ ὁ Χαρμαδαί), the Hebrew Carmelite with δ for λ; read as the same name, traditional English Carmelite (as Καρμήλιος, 2 Kingdoms 23:35, the same man). For the owner.")))
 (lemma "χαρμοσύνη" (sense joyfulness (gloss "joyfulness") (why "(LXX, supplied.) Joy, rejoicing, a feast of joy (χάρμα, from χαίρω \"rejoice\"): θυσίαν εὐχὴν χαρμοσύνης, \"sacrifice, vow of joyfulness\" (Leviticus 22:29). \"Joyfulness\" leaves \"joy\" for χαρά and \"gladness\" for εὐφροσύνη.")))
@@ -111,6 +121,10 @@
 (lemma "χαροποιός" (sense gladdening (gloss "gladdening") (why "(LXX, supplied.) Making glad, gladdening, bright (Genesis 49:12 χαροποιοὶ οἱ ὀφθαλμοὶ αὐτοῦ ὑπὲρ οἶνον).")))
 
 (lemma "Χαρμί" (sense name (gloss "Carmi") (why "(LXX, supplied.) A son of Reuben (Genesis 46:9), Greek Χαρμί; traditional English Carmi.")))
+
+(lemma "Χαρούβ" (sense name (gloss "Cherub") (why "(LXX, supplied.) A place the returners came from (2 Esdras 17:61; 2:59 Χαρούς), the Hebrew Cherub. Greek Χαρούβ, indeclinable; traditional English Cherub, shared with Χαρούς (2:59); a place name, not Χερούβ \"cherub\".")))
+
+(lemma "Χαρούς" (sense name (gloss "Cherub") (why "(LXX, supplied.) A place the unregistered families came up from (2 Esdras 2:59; Χαρούβ at 17:61), the Hebrew Cherub. Greek Χαρούς, indeclinable, read as the same name; traditional English Cherub, shared with Χαρούβ (17:61); the place, not Χερούβ \"cherub\". Unsure; for the owner.")))
 
 (lemma "Χαρράν" (sense name (gloss "Haran") (why "The city in Mesopotamia (Genesis 11:31-32; 12:4-5; Acts 7:2, 4, KJV \"Charran\"), traditional English Haran. It shares \"Haran\" with Ἁρράν, Terah's son, as English Bibles do (Hebrew Ḥaran / Haran); the Greek on hover tells them apart.")))
 
@@ -152,6 +166,10 @@
 
 (lemma "χείμαρρος" (sense torrent (gloss "torrent" "torrents") (why "A winter-flowing stream, torrent, wadi (Genesis 32:23 διέβη τὸν χειμάρρουν, the Jabbok; John 18:1 πέραν τοῦ χειμάρρου τῶν Κέδρων). Swete's accusative χειμάρρουν is the contracted form.")))
 
+(lemma "χειμερινός" (sense wintry (gloss "wintry") (why "(LXX, supplied.) Of winter, wintry, stormy (χειμών \"winter\"): καὶ ὁ καιρὸς χειμερινός (2 Esdras 10:13, Ezra 10:13), the season of rains.")))
+
+(lemma "χειμών" (sense winter (gloss "winter" "winters") (why "Winter, the stormy season, a storm (Matthew 24:20; John 10:22; Acts 27:20): καὶ ἀπὸ τοῦ χειμῶνος (2 Esdras 10:9, Ezra 10:9), the people shivering in the rain. \"Winter\" for the season and its weather alike.")))
+
 (lemma "χείρ"
   (sense hand (owner person)
     ;; the dative is mostly the instrument: Ἔκτεινον τῇ χειρί "stretch out
@@ -161,6 +179,8 @@
     (why "Hand. Greek often has the article where English has a possessive (τὴν χεῖρα, Genesis 3:22): the literal layer keeps \"the hand\".")))
 
 (lemma "Χειράμ" (sense name (gloss "Hiram") (why "(LXX, supplied.) Hiram king of Tyre, who sent David cedar and workmen (2 Kingdoms 5:11 Χειρὰμ βασιλεὺς Τύρου). Greek Χειράμ, indeclinable, for the Hebrew Hiram, the same name: traditional English Hiram.")))
+
+(lemma "χειρίζω" (sense manage (gloss "manage" "managed" "manages" "managing") (why "(LXX, supplied.) To handle, administer (χείρ \"hand\"): τῶν πιστευθέντων χειρίζειν φίλων τὰ πράγματα (Esther E:5).")))
 
 (lemma "χειροποίητος" (sense handmade (gloss "handmade") (why "Made by hands, of idols: οὐ ποιήσετε ὑμῖν αὐτοῖς χειροποίητα (Leviticus 26:1; 26:30 τὰ ξύλινα χειροποίητα ὑμῶν); Mark 14:58; Acts 7:48; 17:24. (LXX form supplied.)")))
 
@@ -304,6 +324,8 @@
 
 (lemma "χορεύω" (sense dance-in-chorus (actor person) (intransitive) (verb "dance in chorus" "danced in chorus" "danced in chorus") (gloss "dance in chorus" "danced in chorus" "dances in chorus" "dancing in chorus") (why "(LXX, supplied.) To dance in a chorus, a band of dancers (the verb of χορός \"dance\"): αἱ χορεύουσαι, the women who came out to meet David (1 Kingdoms 18:6). \"In chorus\" keeps it apart from ὀρχέομαι \"dance\", with which it shares that word.")))
 
+(lemma "χορηγία" (sense outfitting (gloss "outfitting" "outfittings") (why "(LXX, supplied.) A supplying at one's own cost, and what is so supplied, the furnishing (χορηγέω \"provide\"): τὴν χορηγίαν ταύτην καταρτίσασθαι (2 Esdras 5:3, 9), the structure being built. \"Outfitting\" because κατασκευή has \"furnishing\", ἐφόδιον \"provision\" and ἐφοδιάζω \"supply\". For the owner.")))
+
 (lemma "χορός" (sense dance (gloss "dance" "dances") (why "A dance, dancing (Exodus 15:20, the women went out with drums and dances; Luke 15:25)."))
   (sense chorus (person) (gloss "chorus" "choruses") (why "A band of dancers and singers, the company that dances: ἦσαν μετ’ αὐτῶν αἴροντες τὴν κιβωτὸν ἑπτὰ χοροί (2 Kingdoms 6:13), bands carrying the ark, which a dance cannot do. \"Chorus\" is the Greek word's own sense. Chosen by word override.")))
 
@@ -356,6 +378,8 @@
 (lemma "χρήσιμος"(sense useful (gloss "useful") (why "Useful, profitable (Genesis 37:26, Judah: Τί χρήσιμον ἐὰν ἀποκτείνωμεν τὸν ἀδελφὸν ἡμῶν; 2 Timothy 2:14).")))
 
 (lemma "χρῆσις" (sense lending (gloss "lending" "lendings") (why "(LXX, supplied.) A lending, a loan, the noun of κίχρημι \"lend\", whose participle it shares: κἀγὼ κιχρῶ αὐτὸν τῷ κυρίῳ ..., χρῆσιν τῷ κυρίῳ, Hannah's son \"lending to the Lord\" (1 Kingdoms 1:28). \"Loan\" is δάνειον's.")))
+
+(lemma "χρηστότης" (sense kindliness (gloss "kindliness") (why "Goodness, kindness: τῇ πλείστῃ τῶν εὐεργετούντων χρηστότητι (Esther E:2; E:10); Romans 2:4; Galatians 5:22. \"Kindliness\" because \"kindness\" is ἐλεημοσύνη's and \"goodness\" ἀγαθωσύνη's.")))
 
 (lemma "χρίσις" (sense anointment (gloss "anointment" "anointments") (why "(LXX, supplied.) The act of anointing: τὸ ἔλαιον τῆς χρίσεως \"the oil of the anointment\" (Exodus 29:21; 30:25; 31:11). \"Anointment\" keeps it apart from χρῖσμα \"anointing\" (29:7 τοῦ ἐλαίου τοῦ χρίσματος), the two nouns of χρίω \"anoint\". Use this English in every tabernacle chapter.")))
 

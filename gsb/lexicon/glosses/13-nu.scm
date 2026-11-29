@@ -2,6 +2,8 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
+(lemma "Νααμιά" (sense name (person) (gloss "Raamiah") (why "(LXX, supplied.) One of the leaders of the return (2 Esdras 17:7), the Hebrew Raamiah (Ezra 2:2 Reelaiah, Greek Ῥεελειά). Greek Νααμιά, indeclinable, the name with Ν for Ρ; read as the same name, traditional English Raamiah. For the owner: Naamiah could be argued.")))
+
 (lemma "Ναανά" (sense name (person) (gloss "Naana") (why "(LXX, supplied.) A Benjaminite, ἐγέννησεν τὸν Ναανά (1 Chronicles 8:7), where the Hebrew has Uzza. Greek Ναανά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Naana. For the owner.")))
 
 (lemma "Ναανάν" (sense name (person) (gloss "Naamah") (why "(LXX, supplied.) Rehoboam's mother, ὄνομα τῆς μητρὸς αὐτοῦ Ναανάν, θυγάτηρ Ἀνὰ υἱοῦ Ναάς (3 Kingdoms 12:24a), the Hebrew Naamah the Ammonitess (14:21). Greek Ναανάν, indeclinable, taken as a spelling of the same name (as Νωμάν, Νοεμά): traditional English Naamah. For the owner.")))
@@ -28,7 +30,11 @@
 
 (lemma "Ναδασαί" (sense name (gloss "Nadasai") (why "(LXX, supplied.) εἰς τὴν Θαβασὼν ἥ ἐστιν Ναδασαί (2 Kingdoms 24:6), where the Hebrew has Hodshi in Tahtim-hodshi; the Greek gives a different name, so the English follows the Greek: Nadasai. Indeclinable. For the owner.")))
 
+(lemma "Ναδειά" (sense name (person) (gloss "Nadia") (why "(LXX, supplied.) A priest among the sealers (2 Esdras 20:8), where the Hebrew has Maaziah. The Greek gives a different name, so the English follows the Greek: Nadia (ει as i). Indeclinable. For the owner.")))
+
 (lemma "Ναεί" (sense name (gloss "Naei") (why "(LXX, supplied.) A town in Asher's list (Judges 1:31 καὶ τὸν Ναεί), standing about where the Hebrew has Aphik; the Greek gives a different name, so the English follows the Greek, Naei. For the owner. Indeclinable.")))
+
+(lemma "Ναεμάνει" (sense name (person) (gloss "Nahamani") (why "(LXX, supplied.) A leader of the return (2 Esdras 17:7), the Hebrew Nahamani. Greek Ναεμάνει, indeclinable; traditional English Nahamani.")))
 
 (lemma "Ναβαί" (sense name (gloss "Nabai") (why "(LXX, supplied.) A region Joshua struck, between the hill country and the plain (Joshua 10:40 τὴν Ναβαί), where the Hebrew has the Negeb, \"the south\". Indeclinable; the Greek gives a different name from the Hebrew, so the English follows the Greek, Nabai. For the owner.")))
 
@@ -37,6 +43,8 @@
 (lemma "Ναβάλ" (sense name (person) (gloss "Nabal") (why "(LXX, supplied.) Nabal of Carmel, Abigail's first husband (1 Kingdoms 25), named in David's dirge for Abner: Εἰ κατὰ τὸν θάνατον Ναβὰλ ἀποθανεῖται Ἀβεννήρ; (2 Kingdoms 3:33-34). Greek Ναβάλ, indeclinable; traditional English Nabal. For the owner: in the dirge the Hebrew has the word nabal, \"a fool\"; the Greek reads the name, so the English follows the Greek.")))
 
 (lemma "Ναβεί" (sense name (gloss "Nahbi") (why "(LXX, supplied.) Nahbi son of Vophsi, the spy from Naphtali (Numbers 13:14). Greek Ναβεί, indeclinable; traditional English Nahbi.")))
+
+(lemma "Ναβιά" (sense name (gloss "Nebo") (why "(LXX, supplied.) ἄνδρες Ναβιὰ ἀάρ (2 Esdras 17:33), the Hebrew \"the other Nebo\" (2:29 Ναβού). Greek Ναβιά, indeclinable, the name with a changed ending; read as the same name, traditional English Nebo (as Ναβαύ). For the owner: Nabia could be argued.")))
 
 (lemma "Ναβαύ" (sense name (gloss "Nebo") (why "(LXX, supplied.) Mount Nebo, from which Moses sees the land (Numbers 27:12 τοῦτο τὸ ὄρος Ναβαύ, where the Hebrew names the range Abarim; Deuteronomy 32:49), and the town of Reuben (Numbers 32:3, 38). Greek Ναβαύ, indeclinable; the Greek gives the name Nebo, so the English follows it: traditional English Nebo.")))
 
@@ -54,6 +62,8 @@
 
 (lemma "νάβλα" (sense lute (gloss "lute" "lutes") (why "(LXX, supplied.) A stringed instrument, the Hebrew nebel taken into Greek; Swete prints it indeclinable, νάβαλ καὶ τύμπανον καὶ αὐλὸς καὶ κινύρα (1 Kingdoms 10:5). \"Lute\" keeps it apart from κιθάρα \"harp\" and κινύρα \"lyre\".")))
 
+(lemma "Ναβού" (sense name (gloss "Nebo") (why "(LXX, supplied.) A town of Judah, υἱοὶ Ναβού (2 Esdras 2:29), the Hebrew Nebo. Greek Ναβού, indeclinable; traditional English Nebo. Not the mountain and town of Moab, Ναβαύ.")))
+
 (lemma "Ναδάβ" (sense name (gloss "Nadab") (why "(LXX, supplied.) Aaron's firstborn (Exodus 6:23), Greek Ναδάβ; traditional English Nadab.")))
 
 (lemma "Ναδαβαῖος" (sense name (person) (gloss "Nodabite" "Nodabites") (why "(LXX, supplied.) καὶ Ναδαβαίων (1 Chronicles 5:19), where the Hebrew has Nodab. The Greek gives a gentilic, so the English makes one from the traditional name: Nodabite. For the owner.")))
@@ -63,6 +73,10 @@
 (lemma "Ναθαλίας" (sense name (person) (gloss "Nathalias") (why "(LXX, supplied.) A son of Asaph (1 Chronicles 25:2), where the Hebrew has Nethaniah: the Greek has λ for ν, a different form, so the English follows it (rule 8), transliterated. Declined (nominative in -ας). For the owner.")))
 
 (lemma "Ναθανίας" (sense name (person) (gloss "Nethaniah") (why "(LXX, supplied.) Father of Ishmael (4 Kingdoms 25:23, 25), the Hebrew Nethaniah; traditional English. Declined, genitive Ναθανίου.")))
+
+(lemma "Ναθεινίμ" (sense name (person) (plural "Nethinim") (gloss "Nethinim") (why "(LXX, supplied.) The temple servants, the Hebrew Nethinim (\"given ones\"), which the Greek keeps in its own letters, with its plural ending, as an indeclinable name: οἱ Ναθεινίμ (2 Esdras 2:43); Swete also spells it Ναθεινίν (2:58), Θανιείμ (2:70), Ναθινείμ (7:7), Ναθεινείμ (7:24) and Καθεινείμ (13:26), all form rows of this lemma. Traditional English (KJV) Nethinim. For the owner: a transliteration of a class, not a person or people, like the other untranslated Hebrew words.")))
+
+(lemma "ναθουρείμ" (sense nathurim (plural "nathurim") (gloss "nathurim") (why "(LXX, supplied.) The Hebrew tannurim, \"ovens\", kept in Greek letters, lowercase in Swete, indeclinable: ἕως πύργου τῶν ναθουρείμ, the Tower of the Ovens (2 Esdras 13:11, Nehemiah 3:11). The Greek transliterates, so the English transliterates it (Greek ει as i). For the owner.")))
 
 (lemma "ναί" (sense yes (gloss "yes") (why "Yes, truly (Genesis 17:19; Matthew 5:37; Revelation 22:20).")))
 
@@ -89,6 +103,8 @@
 
 (lemma "ναός" (sense temple (gloss "temple" "temples") (why "A temple, sanctuary, the dwelling of the god: Samuel sleeping ἐν τῷ ναῷ οὗ ἡ κιβωτὸς τοῦ θεοῦ (1 Kingdoms 3:3; 1:9 of the house at Shiloh); Matthew 23:16-21; John 2:19-21. \"Temple\" keeps it apart from οἶκος \"house\" and σκηνή \"tent\"; ἱερόν, when met, needs its own English.")))
 
+(lemma "Ναούμ" (sense name (person) (gloss "Nehum") (why "Nehum, a leader of the return (2 Esdras 17:7; Ezra 2:2 has Rehum). Greek Ναούμ, indeclinable, as Luke 3:25 Ναούμ; traditional English of this man Nehum. For the owner: the prophet Nahum and Luke's Naum will need a sense of their own.")))
+
 (lemma "νάπη" (sense glen (gloss "glen" "glens") (why "(LXX, supplied.) A wooded valley, glen: καὶ ἐνεκαθήμεθα ἐν νάπῃ σύνεγγυς οἴκου Φογώρ (Deuteronomy 3:29). \"Glen\" keeps it apart from φάραγξ \"ravine\" and κοιλάς \"valley\".")))
 
 (lemma "ναρκάω" (sense grow-numb (verb "grow numb" "grew numb" "grown numb") (gloss "grow numb" "grew numb" "grows numb" "growing numb" "grown numb") (why "(LXX, supplied.) To grow numb, stiff (Genesis 32:25, 32 ἐνάρκησεν τὸ πλάτος τοῦ μηροῦ Ἰακώβ, after the wrestling).")))
@@ -97,6 +113,8 @@
 
 (lemma "νασέφ" (sense nasef (gloss "nasef") (why "(LXX, supplied.) A Hebrew word left untranslated and printed lower case, καὶ νασὲφ εἷς ἐν γῇ Ἰούδα (3 Kingdoms 4:19): the Hebrew netsiv, a governor or garrison (compare Νασείβ, 1 Kingdoms 1:1, taken there as a place). Kept as the Greek gives it, \"nasef\", as νέβελ is \"nebel\". Indeclinable.")))
 
+(lemma "Νασούς" (sense name (person) (gloss "Neziah") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:54), the Hebrew Neziah. Greek Νασούς, indeclinable, recognizably the same name; traditional English Neziah. Unsure; for the owner.")))
+
 (lemma "Ναυή" (sense name (gloss "Nun") (why "(LXX, supplied.) Joshua's father (Exodus 33:11, Ἰησοῦς υἱὸς Ναυή), Greek Ναυή, indeclinable; the Septuagint's form of the Hebrew Nun throughout (likely a scribal ΝΑΥΗ for ΝΑΥΝ). The same man, so the traditional English Nun (rule 8), as Ναΐδ is Nod.")))
 
 (lemma "ναῦς" (sense boat (gloss "boat" "boats") (why "(LXX, supplied.) A ship (Acts 27:41, the only New Testament use): ἐξέζεσεν αὐτοῖς εἰς τὰς ναῦς (1 Kingdoms 5:6), the Greek as Swete prints it. \"Boat\" because πλοῖον has \"ship\" and ἄγγος, σκεῦος \"vessel\".")))
@@ -104,6 +122,8 @@
 (lemma "ναυτικός" (sense seafaring (gloss "seafaring") (why "(LXX, supplied.) Of ships, seafaring (ναῦς \"boat\"): ἄνδρας ναυτικοὺς ἐλαύνειν εἰδότας θάλασσαν (3 Kingdoms 9:27).")))
 
 (lemma "Ναφεισαδαῖος" (sense name (person) (gloss "Naphishite" "Naphishites") (why "(LXX, supplied.) καὶ Ναφεισαδαίων (1 Chronicles 5:19), where the Hebrew has Naphish, a son of Ishmael (Genesis 25:15) and his people. The Greek gives a gentilic, so the English makes one from the traditional name: Naphishite. For the owner.")))
+
+(lemma "Ναφεισών" (sense name (person) (gloss "Nephisim") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:50; Νεφωσασεί at 17:52), the Hebrew Nephisim. Greek Ναφεισών, indeclinable, recognizably the same name; traditional English Nephisim.")))
 
 (lemma "Νάφεκ"(sense name (gloss "Nepheg") (why "(LXX, supplied.) A son of Izhar (Exodus 6:21), Greek Νάφεκ; traditional English Nepheg.")))
 
@@ -130,11 +150,19 @@
 
 (lemma "Νεβρώδ" (sense name (gloss "Nimrod") (why "(LXX, supplied.) Cush's son, the giant hunter (Genesis 10:8-9), Greek Νεβρώδ; traditional English Nimrod.")))
 
+(lemma "Νεεμίας" (sense name (person) (gloss "Nehemiah") (why "(LXX, supplied.) Nehemiah son of Hachaliah, the governor: Λόγοι Νεεμία υἱοῦ Χελκειά (2 Esdras 11:1, Nehemiah 1:1), and in the lists (17:7, 70; 18:9; 22:26); also Nehemiah son of Azbuk (13:16, Nehemiah 3:16). Greek Νεεμίας, declined, genitive Νεεμία; traditional English Nehemiah. Not the leader who came with Zerubbabel, whom the Greek calls Νεέμιος (2:2).")))
+
+(lemma "Νεέμιος" (sense name (person) (gloss "Nehemiah") (why "(LXX, supplied.) One of the leaders who came with Zerubbabel (2 Esdras 2:2), the Hebrew Nehemiah. Greek Νεέμιος, declined; the same name, traditional English Nehemiah. Not the governor, whom the Greek calls Νεεμίας.")))
+
 (lemma "Νεεσσαράν" (sense name (gloss "Neessaran") (why "(LXX, supplied.) συνεχόμενος Νεεσσαρὰν ἐνώπιον Κυρίου, of Doeg at Nob (1 Kingdoms 21:7). The Hebrew has a verb here (detained); the Greek transliterates it, and a Greek reader meets it as a name, so the English transliterates: Neessaran. For the owner, with Νεσσαρά (23:19), from the same Hebrew root. Indeclinable.")))
+
+(lemma "Νεισά" (sense name (gloss "Nisan") (why "(LXX, supplied.) The first month: τῇ μιᾷ τοῦ Νεισά (Esther A:1). Indeclinable; Swete prints it without the final ν (ει for ι). Recognizably the Hebrew Nisan; traditional English Nisan.")))
 
 (lemma "Νεισώ" (sense name (gloss "Niso") (why "(LXX, supplied.) The month in which the foundation of the house was laid, ἐν μηνὶ Νεισῷ καὶ τῷ δευτέρῳ μηνί (3 Kingdoms 6:37), indeclinable (the nominative is not attested; Νεισώ is our reading of the dative). The Hebrew names the second month Ziv; the Greek gives a different name, so the English follows the Greek, with ει written i (rule 8). For the owner: a shaky identification (ursinia-vff.64).")))
 
 (lemma "νεκρός" (sense dead (gloss "dead") (why "Dead; ὁ νεκρός, the dead [one], a corpse (Genesis 23:3-15, \"bury my dead\"; Matthew 8:22; Luke 7:12).")))
+
+(lemma "Νεκωδά" (sense name (person) (gloss "Nekoda") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:48, Swete Νεχωδά; 17:50) and a family without a record (2:60; 17:62). Greek Νεκωδά, indeclinable, the Hebrew name; traditional English Nekoda.")))
 
 (lemma "νέμω" (sense graze (gloss "graze" "grazed" "grazes" "grazing") (why "(LXX, supplied.) To pasture, graze (a flock), transitive (Genesis 36:24 ὅτε ἔνεμεν τὰ ὑποζύγια, \"when he was grazing the beasts of burden\"). Kept apart from βόσκω \"pasture\" and ποιμαίνω.")))
 
@@ -152,6 +180,8 @@
 (lemma "Νεσθαλεί" (sense name (gloss "Nehushtan") (why "(LXX, supplied.) The name Hezekiah gave Moses' bronze serpent, ἐκάλεσεν αὐτὸν Νεσθαλεί (4 Kingdoms 18:4). Greek Νεσθαλεί, indeclinable, recognizably the Hebrew Nehushtan with another ending; traditional English Nehushtan. For the owner: perhaps transliterate, Nesthali.")))
 
 (lemma "Νεσσαρά" (sense name (gloss "Nessara") (why "(LXX, supplied.) Where the Ziphites said David was hiding, ἐν Νεσσαρὰ ἐν τοῖς στενοῖς (1 Kingdoms 23:19). The Hebrew has a common noun here (in the strongholds); the Greek gives a name, so the English follows the Greek: Nessara. For the owner, with Μασερέμ (23:14) and Μεσσαρά (24:22), the same Hebrew word read three ways. Indeclinable.")))
+
+(lemma "Νεσταίν" (sense name (person) (gloss "Nestain") (why "(LXX, supplied.) One of Haman's sons, τόν τε Φαρσὰν καὶ Νεσταίν (Esther 9:7): the Greek prints two names where the Hebrew has one, Parshandatha. The Greek gives a different name, so it is transliterated, Nestain. Indeclinable. For the owner.")))
 
 (lemma "Νετουφάτ" (sense name (gloss "Netophah") (why "(LXX, supplied.) Home of Maharai, Μεηρὰ ὁ ἐκ Νετουφάτ (1 Chronicles 27:13), the Hebrew the Netophathite; the town is Netophah (its gentilic Ἐντωφατείτης, Netophathite). Indeclinable; traditional English Netophah.")))
 
@@ -171,6 +201,8 @@
 (lemma "νεφρός" (sense kidney (gloss "kidney" "kidneys") (why "A kidney (Revelation 2:23, where the kidneys stand for the inner self): τοὺς δύο νεφροὺς καὶ τὸ στέαρ τὸ ἐπ’ αὐτῶν \"the two kidneys and the fat upon them\" (Exodus 29:13, 22; Leviticus passim). The literal layer keeps \"kidneys\" in both testaments.")))
 
 (lemma "Νεφφαθιείτης" (sense name (person) (gloss "Netophathite" "Netophathites") (why "(LXX, supplied.) Σαραίας υἱὸς Θανέμαθ ὁ Νεφφαθιείτης (4 Kingdoms 25:23), a man of Netophah (2 Kingdoms 23:28 Ἐντωφατείτης); traditional English Netophathite.")))
+
+(lemma "Νεφωσασεί" (sense name (person) (gloss "Nephushesim") (why "(LXX, supplied.) Temple servants (2 Esdras 17:52; 2:50 Ναφεισών), the Hebrew Nephushesim. Greek Νεφωσασεί, indeclinable; read as the same name, traditional English Nephushesim.")))
 
 (lemma "Νεχαώ" (sense name (person) (gloss "Necho") (why "(LXX, supplied.) Pharaoh Necho, king of Egypt (4 Kingdoms 23:29-35); traditional English Necho. Indeclinable.")))
 
@@ -194,6 +226,8 @@
 
 (lemma "νηστός" (sense spun (gloss "spun") (why "(LXX, supplied.) Spun, of thread (Exodus 31:4 τὸ κόκκινον τὸ νηστόν, \"the spun scarlet\"; 35:6 κόκκινον διπλοῦν νηστόν, from νέω \"spin\"). Shares the English participle \"spun\" with διανήθω \"spin through\" only inside that verb's phrase.")))
 
+(lemma "Νιανά" (sense name (person) (gloss "Niana") (why "(LXX, supplied.) Of the sons of Bebai (2 Esdras 10:28, Ezra 10:28), where the Hebrew has Hananiah. The Greek gives a different name, so the English follows the Greek: Niana. Indeclinable. For the owner.")))
+
 (lemma "νίκη" (sense victory (gloss "victory" "victories") (why "Victory (1 John 5:4): σύ, Κύριε, ... ἡ νίκη καὶ ἡ ἰσχύς (1 Chronicles 29:11). Shares \"victory\" with νῖκος (1 Corinthians 15:54-57), the same word in another form; English has no second plain word.")))
 
 (lemma "Νινευή"(sense name (gloss "Nineveh") (why "(LXX, supplied.) The city built by Asshur (Genesis 10:11-12), traditional English Nineveh (compare Νινευῖται, Luke 11:30-32).")))
@@ -202,7 +236,13 @@
 
 (lemma "νίπτω" (sense wash (gloss "wash" "washed" "washes" "washing") (why "To wash part of the body, hands or feet (Genesis 18:4 νιψάτω τοὺς πόδας ὑμῶν; John 13:5-14). Kept apart from λούω (the whole body) and πλύνω (clothes).")))
 
+(lemma "Νισάν" (sense name (gloss "Nisan") (why "(LXX, supplied.) The first month: ἐν μηνὶ Νισάν (2 Esdras 12:1, Nehemiah 2:1), and Swete's Νισά at Esther 8:9, where the Hebrew has the third month, Sivan. Greek Νισάν, indeclinable, the Hebrew Nisan; traditional English Nisan. Νεισά (Esther A:1) is its own lemma, with the same English.")))
+
 (lemma "νιφετός" (sense snowfall (gloss "snowfall") (why "(LXX, supplied.) Falling snow, a snowstorm: ὡσεὶ νιφετὸς ἐπὶ χόρτον (Deuteronomy 32:2). Kept apart from χιών \"snow\".")))
+
+(lemma "Νοαδεί" (sense name (person) (gloss "Noadiah") (why "(LXX, supplied.) A Levite with Jozabad at the weighing (2 Esdras 8:33, Ezra 8:33), the Hebrew Noadiah. Greek Νοαδεί, indeclinable, the name without its ending; traditional English Noadiah.")))
+
+(lemma "Νοαδίας" (sense name (person) (gloss "Noadiah") (why "(LXX, supplied.) The prophetess Noadiah of the Hebrew, masculine in the Greek: τῷ Νοαδίᾳ τῷ προφήτῃ (2 Esdras 16:14). Greek Νοαδίας, declined; traditional English Noadiah. For the owner: the Greek makes the prophet a man.")))
 
 (lemma "Νοεμά" (sense name (gloss "Naamah") (why "(LXX, supplied.) Genesis 4:22, traditional English Naamah.")))
 
@@ -216,6 +256,8 @@
 (lemma "Νόμβα" (sense name (gloss "Nob") (why "(LXX, supplied.) The city of the priests where Ahimelech gave David the holy bread (1 Kingdoms 21:1; 22:9, 19 τὴν Νόμβα τὴν πόλιν τῶν ἱερέων). Indeclinable; Swete prints Νόμμα once (22:11). The Greek Νόμβα differs a little from the Hebrew Nob; traditional English Nob.")))
 
 (lemma "νόμιμος" (sense lawful (gloss "lawful") (why "Lawful, according to law; the neuter plural τὰ νόμιμα, \"the lawful [things]\", statutes, customs (Genesis 26:5, Abraham kept God's νόμιμα; Leviticus passim). (LXX, supplied.) The adjective of νόμος \"law\"; kept apart from δικαίωμα \"statute\" and πρόσταγμα \"ordinance\".")))
+
+(lemma "νόμισμα" (sense coin (gloss "coin" "coins") (why "What is in customary use, current money, a coin (Matthew 22:19 τὸ νόμισμα τοῦ κήνσου): καὶ ἔδωκαν τὸ νόμισμα τοῦ βασιλέως τοῖς διοικηταῖς (2 Esdras 8:36, Ezra 8:36), where the Hebrew has the king's decrees; the Greek word may be meant in its older sense, what is established by custom. For the owner.")))
 
 (lemma "νομάς" (sense grazing (gloss "grazing") (why "(LXX, supplied.) Roaming at pasture, grazing (νέμω \"graze\", νομή \"pasture\"): δάμαλις νομάς (1 Kingdoms 28:24), the woman's grazing heifer. Shares \"grazing\" with the participle of νέμω, the verb it is formed from; the alignment shows which Greek word stands behind it.")))
 

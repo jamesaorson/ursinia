@@ -36,6 +36,8 @@
 
 (lemma "ὁδηγέω" (sense guide (gloss "guide" "guided" "guides" "guiding") (why "To lead on the way, guide (Exodus 13:17, οὐχ ὡδήγησεν αὐτοὺς ὁ θεὸς ὁδὸν γῆς Φυλιστιείμ; Matthew 15:14; John 16:13). From ὁδός, way, and ἄγω.")))
 
+(lemma "ὁδηγός" (sense guide (person) (gloss "guide" "guides") (why "A leader of the way, guide (ὁδός + ἄγω; Matthew 15:14; 23:16; Acts 1:16): οἱ ὁδηγοὶ ἀναβαίνοντες μετ’ ἐμοῦ (2 Esdras 8:1). Shares \"guide\" with its verb ὁδηγέω, as φυτόν \"plant\" with φυτεύω: English uses one word for the guide and guiding.")))
+
 (lemma "ὁδοιπόρος" (sense traveler (person) (gloss "traveler" "travelers") (why "(LXX, supplied.) A wayfarer, one going on the road (ὁδός + πορεύομαι): Genesis 37:25, ὁδοιπόροι Ἰσμαηλεῖται, \"Ishmaelite travelers\".")))
 
 (lemma "Ὁδολιά" (sense name (person) (gloss "Hodaviah") (why "(LXX, supplied.) Elioenai's son (1 Chronicles 3:24). Greek Ὁδολιά, indeclinable, the Hebrew Hodaviah with λ for the middle letter: read as the same name, traditional English Hodaviah. For the owner.")))
@@ -76,6 +78,8 @@
 (lemma "Ὄζαρ" (sense name (person) (gloss "Ezer") (why "(LXX, supplied.) A son of Ephraim killed by the men of Gath (1 Chronicles 7:21), the Hebrew Ezer. Greek Ὄζαρ, indeclinable; the same name, traditional English Ezer.")))
 
 (lemma "Ὀζεί" (sense name (person) (gloss "Uzzi") (why "(LXX, supplied.) Uzzi the priest, son of Bukki (1 Chronicles 6:5-6, 51), and sons of Issachar (7:2), Benjamin (7:7) and others (9:8), the Hebrew Uzzi; not ὄζω (the table's guess). Greek Ὀζεί, indeclinable; traditional English Uzzi.")))
+
+(lemma "Ὁζειά" (sense name (person) (gloss "Hazaiah") (why "(LXX, supplied.) A man of Judah's line (2 Esdras 21:5), the Hebrew Hazaiah. Greek Ὁζειά, indeclinable, the same consonants; read as the same name, traditional English Hazaiah (not Uzziah, Ὀζίας). For the owner.")))
 
 (lemma "Ὀζείβ" (sense name (gloss "Ziph") (why "(LXX, supplied.) A town of the hill country (Joshua 15:55), the Hebrew Ziph (Ζείφ). Greek Ὀζείβ, indeclinable; traditional English Ziph.")))
 
@@ -151,6 +155,8 @@
 
 (lemma "οἰκτίρω" (sense pity (gloss "pity" "pitied" "pities" "pitying") (why "To have pity, compassion on (Exodus 33:19, οἰκτειρήσω ὃν ἂν οἰκτείρω, quoted in Romans 9:15). Swete spells it οἰκτείρω, the New Testament table οἰκτίρω. \"Pity\" keeps it apart from ἐλεέω \"have mercy on\", its pair in the same verse.")))
 
+(lemma "οἶκτος" (sense pity (gloss "pity") (why "(LXX, supplied.) Pity, compassion: to destroy them utterly with no οἴκτου καὶ φειδοῦς, pity and sparing (Esther B.6). It shares \"pity\" with its verb οἰκτίρω (οἰκτιρμός keeps \"compassion\"); the alignment shows which.")))
+
 (lemma "οἴμοι" (sense alas (gloss "alas") (why "(LXX, supplied.) οἴ μοι, \"woe [to] me\", a cry of grief: Οἴμοι Κύριε (3 Kingdoms 17:20), Elijah over the widow's son. \"Alas\" keeps it apart from οὐαί \"woe\".")))
 
 (lemma "οἶνος" (sense wine (gloss "wine" "wines") (why "Wine (Genesis 9:21, 24, Noah's wine; John 2:3-10).")))
@@ -197,6 +203,8 @@
 
 (lemma "ὀλεθρεύω" (sense exterminate (gloss "exterminate" "exterminated" "exterminates" "exterminating") (why "(LXX, supplied.) To destroy, bring to ruin (Exodus 22:20 Ὁ θυσιάζων θεοῖς θανάτῳ ὀλεθρευθήσεται; Hebrews 11:28 ὁ ὀλοθρεύων, the destroyer of the firstborn). \"Exterminate\" because ἀπόλλυμι has \"destroy\" and ἐξολεθρεύω \"destroy utterly\".")))
 
+(lemma "ὀλεθρία" (sense perdition (gloss "perdition") (why "(LXX, supplied.) Destruction, ruin, the noun beside ὀλέθριος: ἀντ’ ὀλεθρίας τοῦ ἐκλεκτοῦ γένους (Esther E:21). \"Perdition\" because \"destruction\" is ὄλεθρος's and \"ruin\" καταφθείρω's.")))
+
 (lemma "ὀλέθριος" (sense destructive (gloss "destructive") (why "(LXX, supplied.) Destructive, deadly; of a man, one doomed to destruction: ἐξήνεγκας σὺ ἄνδρα ὀλέθριον ἐκ χειρός σου (3 Kingdoms 20:42), Ben-hadad set free. The adjective of ὄλεθρος \"destruction\".")))
 (lemma "ὄλεθρος" (sense destruction (gloss "destruction") (why "Destruction, ruin, death (ὄλλυμι \"destroy\"): Jeroboam's sin εἰς ὄλεθρον καὶ εἰς ἀφανισμόν (3 Kingdoms 13:34); 1 Corinthians 5:5; 1 Thessalonians 5:3; 1 Timothy 6:9. \"Destruction\" is the plain word, shared unavoidably with φθορά's sense destruction; ἀπώλεια has \"ruin\" and ἀφανισμός \"obliteration\".")))
 
@@ -229,6 +237,8 @@
 (lemma "ὁλόκληρος" (sense intact (gloss "intact") (why "Whole in every part, sound, intact (ὅλος + κλῆρος): the altar of λίθους ὁλοκλήρους on which no iron is lifted, uncut stones (Deuteronomy 27:6); James 1:4, 1 Thessalonians 5:23. \"Intact\" because ὅλος has \"whole\" and ἅπας \"entire\". (LXX form supplied.)")))
 
 (lemma "ὁλοπόρφυρος" (sense all-purple (gloss "all-purple") (why "(LXX, supplied.) Wholly purple (ὅλος + πορφύρα): the ἱμάτιον ὁλοπόρφυρον laid over the table and the altar (Numbers 4:7, 13). One adjective, so one hyphenated word; πορφυροῦς is \"purple\".")))
+
+(lemma "ὁλορριζεί" (sense root-and-all (gloss "root and all") (why "(LXX, supplied.) Roots and all, utterly (ὅλος + ῥίζα): ἀπολέσαι ὁλορριζεί, to destroy root and all (Esther B.6). Swete accents ὁλορριζεὶ; the adverb is kept literal.")))
 
 (lemma "ὅλος" (sense whole (gloss "whole") (why "Whole, entire, all of (Genesis 25:25, Esau came out ὅλος ὡσεὶ δορὰ δασύς, \"whole as if [a] hairy pelt\"; Matthew 4:23; John 4:53). \"Whole\" keeps it apart from πᾶς \"all\".")))
 
@@ -272,6 +282,8 @@
   (sense likeness
     (gloss "likeness")
     (why "Likeness (Genesis 1:26; James 3:9, people \"who have come to be according to [the] likeness of God\"). One gloss keeps James's echo of Genesis visible.")))
+
+(lemma "ὁμολογέω" (sense profess (gloss "profess" "professed" "professes" "professing") (why "To say the same thing, agree, admit, confess openly (Matthew 7:23; 10:32; Romans 10:9; 1 Timothy 6:12): καὶ ὁμολογήσαντες ἀπήχθησαν (Esther A:14), the eunuchs having admitted it. \"Confess\" is ἐξαγορεύω's and \"acknowledge\" ἐξομολογέω's, so \"profess\" (as the KJV at 1 Timothy 6:12 and Titus 1:16); an owner question for the New Testament.")))
 
 (lemma "ὁμολογία" (sense confession (gloss "confession" "confessions") (why "(LXX form supplied.) An agreement, an open avowal, confession (2 Corinthians 9:13; 1 Timothy 6:12-13; Hebrews 3:1; 4:14; 10:23). In Deuteronomy 12:6, 17 (τὰς ὁμολογίας ὑμῶν) it names an offering among the vows and firstfruits, given in avowal; the literal layer keeps \"confession\" so the word matches the New Testament, and the readable layer may say \"freewill offering\". The verb ἐξομολογέω is \"acknowledge\".")))
 
@@ -350,6 +362,8 @@
 (lemma "ὀπτάζομαι" (sense be-seen (intransitive) (verb "be seen" "was seen" "been seen") (gloss "be seen" "was seen" "were seen" "is seen" "are seen" "been seen" "being seen") (why "(LXX, supplied.) To be seen, let oneself be seen, appear (Numbers 14:14 ὀφθαλμοῖς κατ’ ὀφθαλμοὺς ὀπτάζῃ, Κύριε). A deponent of the root of ὄψομαι; \"be seen\" keeps it apart from ὁράω's \"appear\".")))
 
 (lemma "ὀπτάνομαι" (sense be-seen (intransitive) (verb "be seen" "was seen" "been seen") (gloss "be seen" "was seen" "were seen" "is seen" "are seen" "been seen" "being seen" "were not seen" "was not seen") (why "To be seen, let oneself be seen (Acts 1:3 ὀπτανόμενος αὐτοῖς): the poles of the ark, καὶ οὐκ ὠπτάνοντο ἔξω (3 Kingdoms 8:8). A by-form of ὀπτάζομαι, whose \"be seen\" it shares; ὁράω's passive has \"appear\".")))
+
+(lemma "ὀπτασία" (sense appearing (gloss "appearing" "appearings") (why "A sight, appearance; in the NT a vision (Luke 1:22; 24:23; Acts 26:19; 2 Corinthians 12:1): ἐν ἡμέραις ὀπτασίας μου, in days of my appearing (Esther C.27), Esther's public appearance in the crown. \"Appearing\" keeps it apart from ὅραμα \"vision\"; for the owner: the NT verses may want \"vision\" as a second sense.")))
 
 (lemma "ὀπτάω" (sense bake (gloss "bake" "baked" "bakes" "baking") (why "(LXX, supplied.) To roast, bake (Genesis 11:3, \"let us bake them with fire\", of bricks)."))
   (sense roast (gloss "roast" "roasted" "roasts" "roasting") (why "Of meat, to roast over the fire: Δὸς κρέας ὀπτῆσαι τῷ ἱερεῖ (1 Kingdoms 2:15), the priest's lad wanting meat to roast, not boiled. The same Greek act as \"bake\"; English says \"roast\" of meat. Shares \"roasted\" with ὀπτός. Chosen by word override.")))
@@ -578,6 +592,12 @@
 
 (lemma "Οὐεσβεί" (sense name (person) (gloss "Shobi") (why "(LXX, supplied.) Οὐεσβεὶ υἱὸς Ναὰς ἐκ Ῥαβὰθ υἱῶν Ἀμμών (2 Kingdoms 17:27), the Ammonite who brought provisions to David at Mahanaim, the Hebrew Shobi son of Nahash. Swete's Greek Οὐεσβεί is far from the Hebrew but keeps its σ-β consonants, the same man and name as the Greek heard it; traditional English Shobi. For the owner: the Greek form differs enough that \"Ouesbei\" could be argued.")))
 
+(lemma "Οὐήλ" (sense name (person) (gloss "Uel") (why "(LXX, supplied.) Of the sons of Bani (2 Esdras 10:34, Ezra 10:34), the Hebrew Uel. Greek Οὐήλ, indeclinable; the same name, traditional English Uel.")))
+
+(lemma "Οὐθί" (sense name (person) (gloss "Uthai") (why "(LXX, supplied.) Of the sons of Bigvai (2 Esdras 8:14 ἀπὸ υἱῶν Βαγὸ Οὐθί), the Hebrew Uthai. Greek Οὐθί, indeclinable; traditional English Uthai (as Γωθεί, 1 Chronicles 9:4).")))
+
+(lemma "Οὐιεχωά" (sense name (person) (gloss "Uiechoa") (why "(LXX, supplied.) Of the sons of Bani (2 Esdras 10:36, Ezra 10:36), where the Hebrew has Vaniah. The Greek gives a different name, so the English follows the Greek: Uiechoa (ου as u). Indeclinable. For the owner.")))
+
 (lemma "Οὐκάν" (sense name (gloss "Akan") (why "(LXX, supplied.) A son of Ezer, the Horite Σάαρ (Genesis 36:27), Greek Οὐκάν; traditional English Akan. See Ἰωυκάμ.")))
 
 (lemma "οὐκέτι" (sense no-longer (gloss "no longer") (why "No more, no longer (Exodus 5:7 Οὐκέτι προστεθήσεται διδόναι ἄχυρον; 5:10 Οὐκέτι δίδωμι ὑμῖν ἄχυρα; Matthew 19:6; John 15:15)."))
@@ -599,6 +619,8 @@
 
 (lemma "οὐρά" (sense tail (gloss "tail" "tails") (why "The tail: εἰς κεφαλὴν καὶ μὴ εἰς οὐράν, Israel set for head and not for tail (Deuteronomy 28:13, 44); Revelation 9:10, 19; 12:4. \"Tail\" is the only English word; κέρκος (Exodus 4:4) has it too, which is unavoidable.")))
 
+(lemma "Οὐρά" (sense name (person) (gloss "Jorah") (why "(LXX, supplied.) A family of the returning exiles, υἱοὶ Οὐρά (2 Esdras 2:18, Ezra 2:18), the Hebrew Jorah (Nehemiah 7:24 has Hariph). Greek Οὐρά, indeclinable, the Hebrew name without its first letter; taken as recognizably the same, traditional English Jorah. For the owner (else transliterate, Oura). Spelled like the noun οὐρά (tail), so the verse takes it by a (lemma) override, not a form row.")))
+
 (lemma "οὐραγέω" (sense bring-up-rear (intransitive) (verb "bring up rear" "brought up rear" "brought up rear") (gloss "bring up rear" "brought up rear" "brings up rear" "bringing up rear") (why "(LXX, supplied.) To lead the tail of a column, bring up the rear (the verb of οὐραγία \"rear guard\"): οἱ ἱερεῖς οἱ οὐραγοῦντες ὀπίσω τῆς κιβωτοῦ (Joshua 6:9). \"Rear\" is also ἐκτρέφω's English (\"rear\" a child), a different word.")))
 
 (lemma "οὐραγία" (sense rear-guard (gloss "rear guard" "rear guards") (why "(LXX, supplied.) The tail of a marching column, the rear guard (οὐρά \"tail\" + ἄγω): Amalek ἔκοψέν σου τὴν οὐραγίαν, τοὺς κοπιῶντας ὀπίσω σου (Deuteronomy 25:18). \"Rear guard\" keeps it apart from ἐκτρέφω \"rear\" and ὀπίσθιος \"rearward\".")))
@@ -614,6 +636,8 @@
 
 (lemma "Οὑρεί" (sense name (person) (gloss "Huri") (why "(LXX, supplied.) υἱοὶ Οὑρεὶ (1 Chronicles 5:14), the Hebrew Huri. Greek Οὑρεί, indeclinable; traditional English Huri.")))
 
+(lemma "Οὐρεία" (sense name (person) (gloss "Uriah") (why "(LXX, supplied.) Uriah the priest, Meremoth's father: υἱοῦ Οὐρεία τοῦ ἱερέως (2 Esdras 8:33; 13:4, 21, Ezra 8:33; Nehemiah 3:4, 21). Greek Οὐρεία, indeclinable here; the Hebrew Uriah, traditional English Uriah. Kept apart from Οὐρείας \"Uri\" (Bezalel's father, genitive Οὐρείου).")))
+
 (lemma "Οὔρ" (sense name (gloss "Hur") (why "(LXX, supplied.) One of the five kings of Midian killed by Israel (Numbers 31:8 καὶ τὸν Οὓρ καὶ τὸν Ῥόβοκ), Hebrew Hur; traditional English Hur. Another man than Moses' helper Ὤρ (Exodus 17:10), whose English is the same because the Hebrew name is. Indeclinable.")))
 
 (lemma "Οὐρείας" (sense name (gloss "Uri") (why "(LXX, supplied.) Bezalel's father, son of Hur (Exodus 31:2; 35:30; 38:22 ὁ τοῦ Οὐρείου). Only the genitive Οὐρείου occurs; the nominative Οὐρείας is assumed. The Greek adds a declinable ending to the Hebrew Uri; it is the same name, so the traditional English Uri (rule 8), not Uriah (Οὐρίας, Matthew 1:6)."))
@@ -624,6 +648,8 @@
 (lemma "οὖρον" (sense urine (gloss "urine") (why "(LXX, supplied.) πιεῖν τὸ οὖρον αὐτῶν (4 Kingdoms 18:27).")))
 
 (lemma "οὖς" (sense ear (gloss "ear" "ears") (why "The ear (Genesis 20:8 εἰς τὰ ὦτα αὐτῶν; Matthew 11:15; Luke 1:44).")))
+
+(lemma "Οὐσά" (sense name (person) (gloss "Uzza") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:49; Ὀζεί at 17:51). Greek Οὐσά, indeclinable, recognizably the Hebrew Uzza; traditional English Uzza.")))
 
 (lemma "οὔτε" (sense nor (gloss "nor") (why "Neither, nor; shares \"nor\" with οὐδέ.")))
 
@@ -659,6 +685,8 @@
   (sense eye (owner body)
     (gloss "eye" "eyes")
     (why "Eye.")))
+
+(lemma "ὀφθαλμοφανῶς" (sense conspicuously (gloss "conspicuously") (why "(LXX, supplied.) Before the eyes, openly (ὀφθαλμός + φαίνω): τὰ δὲ ἀντίγραφα ἐκτιθέσθωσαν ὀφθαλμοφανῶς (Esther 8:13). Adverb.")))
 
 (lemma "Ὀφιμίν" (sense name (gloss "Huppim") (why "(LXX, supplied.) A son of Benjamin's line (Genesis 46:21), Greek Ὀφιμίν, standing where the Hebrew has Huppim; traditional English Huppim.")))
 

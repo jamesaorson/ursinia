@@ -30,7 +30,11 @@
 
 (lemma "Ἰαδίας" (sense name (person) (gloss "Jehdeiah") (why "(LXX, supplied.) David's officer over the donkeys (1 Chronicles 27:30 Ἰαδίας ὁ ἐκ Μεραθών), the Hebrew Jehdeiah. Declined (-ας); traditional English Jehdeiah.")))
 
+(lemma "Ἰαδού" (sense name (person) (gloss "Jaddua") (why "(LXX, supplied.) Son of Jonathan in the high priests' line (2 Esdras 22:11, 22), the Hebrew Jaddua. Greek Ἰαδού, indeclinable, the same name; traditional English Jaddua.")))
+
 (lemma "Ἰαείρ"(sense name (gloss "Jair") (why "(LXX, supplied.) Jair son of Manasseh, who took the region of Argob and named its villages after himself (Deuteronomy 3:14 Ἰαεὶρ υἱὸς Μανασσή; Αὑὼθ Ἰαείρ). Greek Ἰαείρ, indeclinable; traditional English Jair.")))
+
+(lemma "Ἰάειρος" (sense name (person) (gloss "Jair") (why "(LXX, supplied.) Mordecai's father: Μαρδοχαῖος ὁ τοῦ Ἰαείρου (Esther A:1; 2:5). Declined, genitive Ἰαείρου; a different person from the indeclinable Ἰαείρ of Deuteronomy 3:14 and Judges, so a lemma of its own. The Hebrew Jair; traditional English Jair.")))
 
 (lemma "Ἰαζείζ" (sense name (person) (gloss "Jaziz") (why "(LXX, supplied.) David's officer over the flocks (1 Chronicles 27:31 Ἰαζεὶζ ὁ Γαρείτης), the Hebrew Jaziz. Indeclinable; traditional English Jaziz.")))
 
@@ -40,7 +44,9 @@
 
 (lemma "Ἰαζήρ" (sense name (gloss "Jazer") (why "(LXX, supplied.) Jazer, a town and its land east of the Jordan, good for livestock (Numbers 32:1 τὴν χώραν Ἰαζήρ; 32:3, 35); traditional English Jazer. Indeclinable.")))
 
-(lemma "Ἰαήλ" (sense name (person) (gloss "Jael") (why "(LXX, supplied.) Jael, the woman of Heber the Kenite, who killed Sisera with the tent peg (Judges 4:17-22). Greek Ἰαήλ, indeclinable; traditional English Jael. A woman named only by an indeclinable name: her pronouns stay open (\"her/it\") unless a Greek word gives the gender.")))
+(lemma "Ἰαήλ" (sense name (person) (gloss "Jael") (why "(LXX, supplied.) Jael, the woman of Heber the Kenite, who killed Sisera with the tent peg (Judges 4:17-22). Greek Ἰαήλ, indeclinable; traditional English Jael. A woman named only by an indeclinable name: her pronouns stay open (\"her/it\") unless a Greek word gives the gender."))
+  (sense jehiel (person) (gloss "Jehiel") (why "The same Greek Ἰαήλ for a man, a son of Elam who had taken a foreign woman (2 Esdras 10:26, Ezra 10:26), the Hebrew Jehiel; traditional English Jehiel, as Ἰεήλ in 10:2, 21. Chosen by word override."))
+  (sense jeiel (person) (gloss "Jeiel") (why "The same Greek Ἰαήλ for a man, a son of Nebo who had taken a foreign woman (2 Esdras 10:43, Ezra 10:43), the Hebrew Jeiel; traditional English Jeiel. Chosen by word override.")))
 
 (lemma "Ἱακᾶνα"(sense name (gloss "Iakana") (why "(LXX, supplied.) On Naphtali's border (Joshua 19:34), where the Hebrew has Hukkok. The Greek gives a different name, so it is transliterated, Iakana. Indeclinable. For the owner.")))
 
@@ -105,6 +111,8 @@
 
 (lemma "Ἱαρείμ" (sense name (person) (gloss "Harum") (why "(LXX, supplied.) Ῥηχὰβ υἱοῦ Ἱαρείμ (1 Chronicles 4:8), where the Hebrew has Aharhel son of Harum. Greek Ἱαρείμ has the consonants of Harum; traditional English Harum. Kept apart from Ἰαρείμ, Jearim (Joshua 15:10). Indeclinable. For the owner.")))
 
+(lemma "Ἰαρειμοίθ" (sense name (person) (gloss "Jeremoth") (why "(LXX, supplied.) Of the sons of Elam (2 Esdras 10:26, Ezra 10:26), the Hebrew Jeremoth. Greek Ἰαρειμοίθ, indeclinable; the same name, traditional English Jeremoth (as Ἰαρειμώθ).")))
+
 (lemma "Ἰαρειμώθ" (sense name (person) (gloss "Jeremoth") (why "(LXX, supplied.) A Benjaminite, son of Beriah (1 Chronicles 8:14). Greek Ἰαρειμώθ (ει for ι), indeclinable, the same name as the Hebrew; traditional English Jeremoth.")))
 (lemma "Ἰαρείν" (sense name (gloss "Jearim") (why "(LXX, supplied.) The last of the Gibeonite towns, πόλεις Ἰαρείν, \"cities of Jearim\" (Joshua 9:17): the Greek renders the Hebrew Kiriath-jearim, \"city of forests\", by the common noun πόλεις and the name alone. Indeclinable; the English follows the Greek name, Jearim, since the town's first element is translated, not named. For the owner.")))
 
@@ -124,6 +132,8 @@
 (lemma "Ἰάσον" (sense name (gloss "Iason") (why "(LXX, supplied.) A town of Simeon (Joshua 19:3), where the Hebrew has Ezem (Azem). The Greek gives a different name, so the Greek is transliterated, Iason (not the New Testament Ἰάσων, Jason, a man). Indeclinable. For the owner.")))
 
 (lemma "Ἰασουβεί" (sense name (gloss "Jashubite") (why "(LXX, supplied.) The clan of Jashub (Swete's Ἰασούβ here, Ἰασούφ at Genesis 46:13), δῆμος Ἰασουβεί (Numbers 26:24); traditional English Jashubites.")))
+
+(lemma "Ἰασούδ" (sense name (person) (gloss "Jasud") (why "(LXX, supplied.) Of the sons of Bani (2 Esdras 10:29, Ezra 10:29), where the Hebrew has Jashub. The Greek gives a different name, so the English follows the Greek: Jasud (as Ἰαβάς \"Jabas\"). Indeclinable. For the owner.")))
 
 (lemma "Ἰασουιά" (sense name (person) (gloss "Jeshohaiah") (why "(LXX, supplied.) A Simeonite chief (1 Chronicles 4:36), the Hebrew Jeshohaiah. Greek Ἰασουιά, indeclinable; traditional English Jeshohaiah.")))
 
@@ -220,9 +230,13 @@
 
 (lemma "Ἰεβουσαί" (sense name (gloss "Jebusi") (why "(LXX, supplied.) ἐπὶ νότον Ἰεβουσαί (Joshua 18:16), where the Hebrew has the shoulder of the Jebusite; the Greek gives an indeclinable name; traditional English (King James) Jebusi. Kept apart from the people's name Ἰεβουσαῖος \"Jebusite\".")))
 
+(lemma "Ἰεβουσεί" (sense name (gloss "Jebusite") (why "(LXX, supplied.) The gentilic kept as an indeclinable name: ὁ Ἰεβουσεί (2 Esdras 9:1, Ezra 9:1). Traditional English Jebusite, as Ἰεβουσαῖος and Ἰεβουσείν.")))
+
 (lemma "Ἰεβουσείν" (sense name (gloss "Jebusite") (why "(LXX, supplied.) εἰς πόλιν τοῦ Ἰεβουσείν (Judges 19:11), \"into city of the Jebusite\": an indeclinable transliteration of the Hebrew for the Jebusite people, where other books decline Ἰεβουσαῖος. Traditional English Jebusite; it shares the English with Ἰεβουσαῖος because it names the same people.")))
 
 (lemma "Ἰεβούς" (sense name (gloss "Jebus") (why "(LXX, supplied.) καὶ Ἰεβούς, αὕτη ἐστὶν Ἰερουσαλήμ (Joshua 18:28), the old name of Jerusalem; indeclinable; traditional English Jebus (Judges 19:10).")))
+
+(lemma "Ἰεδαιά" (sense name (person) (gloss "Jedaiah") (why "(LXX, supplied.) Jedaiah son of Harumaph, a wall builder (2 Esdras 13:10, Nehemiah 3:10). Greek Ἰεδαιά, indeclinable, the same name as the Hebrew; traditional English Jedaiah. Kept apart from Ἰδιά.")))
 
 (lemma "Ἰεδειά" (sense name (person) (gloss "Jedidah") (why "(LXX, supplied.) Josiah's mother (4 Kingdoms 22:1), the Hebrew Jedidah; recognizably the same name, traditional English. Indeclinable.")))
 
@@ -238,6 +252,8 @@
 (lemma "Ἰέζει"(sense name (gloss "Iezer") (why "(LXX, supplied.) A son of Gilead whose sons had land in Manasseh, τοῖς υἱοῖς Ἰέζει (Joshua 17:2), where the Hebrew has Abiezer; Numbers 26:30 has Ἀχιέζερ where the Hebrew has Iezer. Greek Ἰέζει, indeclinable, is the short name; traditional English Iezer. For the owner.")))
 
 (lemma "Ἰεζειήλ" (sense name (gloss "Jeziel") (why "(LXX, supplied.) τοῖς υἱοῖς Ἰεζειήλ (Joshua 17:2), where the Hebrew has Asriel (Numbers 26:31 Ἐσριήλ); the Greek name differs, so the Greek is transliterated, Jeziel. For the owner.")))
+
+(lemma "Ἰεηλά" (sense name (person) (gloss "Jaalah") (why "(LXX, supplied.) A family of the servants of Solomon (2 Esdras 2:56). Greek Ἰεηλά, indeclinable, recognizably the Hebrew Jaalah; traditional English Jaalah.")))
 
 (lemma "Ἰέθ" (sense name (person) (gloss "Jahath") (why "(LXX, supplied.) Jahath, the chief of the sons of Shimei (1 Chronicles 23:10-11 Ἰὲθ καὶ Ζιζά; καὶ ἦν Ἰεθ ὁ ἄρχων). Greek Ἰέθ, indeclinable, the Hebrew name with the guttural lost; traditional English Jahath. Kept apart from Ἰνάθ (24:22).")))
 
@@ -271,18 +287,30 @@
 
 (lemma "Ἰεκμάν"(sense name(gloss "Jokneam") (why "(LXX, supplied.) The ravine κατὰ πρόσωπον Ἰεκμάν (Joshua 19:11), Jokneam; another Greek spelling of Ἰεκόμ (Joshua 12:22), the same name, traditional English Jokneam. Indeclinable.")))
 
+(lemma "Ἰελήλ" (sense name (person) (gloss "Jaala") (why "(LXX, supplied.) Sons of Solomon's servants (2 Esdras 17:58; 2:56 Ἰεηλά), the Hebrew Jaala. Greek Ἰελήλ, indeclinable; read as the same name, traditional English Jaala.")))
+
 (lemma "Ἰελλά" (sense name (person) (gloss "Iella") (why "(LXX, supplied.) Jehoiakim's mother (4 Kingdoms 23:36), where the Hebrew has Zebidah; the Greek gives another name, so the English follows the Greek: Iella. Indeclinable. For the owner.")))
+
+(lemma "Ἰεμά" (sense name (person) (gloss "Jema") (why "(LXX, supplied.) Father of Adia, of the sons of Joab (2 Esdras 8:9 Ἀδειὰ υἱὸς Ἰεμά), where the Hebrew has Jehiel. The Greek gives a different name, so it is transliterated: Jema. Indeclinable. For the owner.")))
+
+(lemma "Ἰεμήρ" (sense name (gloss "Immer") (why "(LXX, supplied.) A place the returners came from (2 Esdras 17:61; 2:59 Ἐμήρ), the Hebrew Immer. Greek Ἰεμήρ, indeclinable; traditional English Immer (as Ἐμήρ and Ἐμμήρ, the priestly house).")))
 
 (lemma "Ἰεμιάς" (sense name (person) (gloss "Imlah") (why "(LXX, supplied.) Father of the prophet Micaiah, Μειχαίας υἱὸς Ἰεμιάς (3 Kingdoms 22:8; Ἰεμιά 22:9). Greek Ἰεμιάς for the Hebrew Imlah (the λ lost): taken as recognizably the same name, traditional English Imlah. Question for the owner, who may prefer the Greek's Jemias. Indeclinable as printed.")))
 (lemma "Ἰεμουάθ" (sense name (person) (gloss "Iemuath") (why "(LXX, supplied.) Father of Ἰεζειχάρ \"Jozacar\": υἱὸς Ἰεμουάθ (4 Kingdoms 12:21), where the Hebrew has Shimeath. Greek Ἰεμουάθ, indeclinable, is not plainly Shimeath, so the Greek is transliterated, Iemuath (as Ἰερακών \"Ierakon\"). For the owner.")))
 
 (lemma "Ἰενουήλ" (sense name (person) (gloss "Jenuel") (why "(LXX, supplied.) A son of Meshelemiah (1 Chronicles 26:2), where the Hebrew has Jathniel: the Greek lacks the θ, a different form, so the English follows it (rule 8), transliterated (ου as u). Indeclinable. For the owner.")))
 
+(lemma "Ἰεουδά" (sense name (person) (gloss "Jedaiah") (why "(LXX, supplied.) The priests, υἱοὶ Ἰεουδὰ τῷ οἴκῳ Ἰησοῖ (2 Esdras 2:36), the Hebrew Jedaiah (Ἰωδᾶε at 17:39). Greek Ἰεουδά, indeclinable; it looks like a spelling of Judah, but stands for the priestly house of Jedaiah; read as that name, traditional English Jedaiah. Not Ἰδιά (the Simeonite Jedaiah). Unsure; for the owner.")))
+
 (lemma "Ἰερακών"(sense name (gloss "Ierakon") (why "(LXX, supplied.) ἀπὸ θαλάσσης Ἰερακών (Joshua 19:46), where the Hebrew has Me-jarkon and Rakkon. The Greek gives one name, so it is transliterated, Ierakon. Indeclinable. For the owner.")))
 
 (lemma "Ἰεθέρ" (sense name (gloss "Jattir") (why "(LXX, supplied.) A town of the hill country (Joshua 15:48), the Hebrew Jattir. Greek Ἰεθέρ, indeclinable; traditional English Jattir. Not Ἰέθερ \"Jether\", the man.")))
 
 (lemma "Ἰεμάειν" (sense name (gloss "Janim") (why "(LXX, supplied.) A town of the hill country (Joshua 15:53), the Hebrew Janim. Greek Ἰεμάειν, indeclinable, the spelling differs; traditional English Janim. For the owner.")))
+
+(lemma "Ἰεραμείμ" (sense name (person) (gloss "Ieramim") (why "(LXX, supplied.) Of the sons of Hashum (2 Esdras 10:33, Ezra 10:33), where the Hebrew has Jeremai. The Greek gives a different name, so the English follows the Greek: Ieramim (ει as i, as Ἰελλά \"Iella\"). Indeclinable. For the owner.")))
+
+(lemma "Ἰεραμώθ" (sense name (person) (gloss "Jeremoth") (why "(LXX, supplied.) Of the sons of Bani (2 Esdras 10:36, Ezra 10:36), where the Hebrew has Meremoth. The Greek gives the name Jeremoth, so the English follows the Greek: Jeremoth (as Ἰαρειμώθ). Indeclinable. For the owner.")))
 
 (lemma "ἱέραξ" (sense hawk (gloss "hawk" "hawks") (why "(LXX, supplied.) The hawk, falcon, among the birds not to be eaten (Leviticus 11:16; Deuteronomy 14:17).")))
 
@@ -399,6 +427,8 @@
 
 (lemma "Ἰεσθέν" (sense name (person) (gloss "Jesthen") (why "(LXX, supplied.) υἱοὶ Ἰεσθὲν (1 Chronicles 4:42), where the Hebrew has Ishi. The Greek gives a different name, so it is transliterated, Jesthen. Indeclinable. For the owner.")))
 
+(lemma "Ἰεσιά" (sense name (person) (gloss "Jeshaiah") (why "(LXX, supplied.) A Benjaminite ancestor of Sallu (2 Esdras 21:7), the Hebrew Jeshaiah. Greek Ἰεσιά, indeclinable, the same name; traditional English Jeshaiah.")))
+
 (lemma "Ἰεσμεγά" (sense name (gloss "Jesmega") (why "(LXX, supplied.) David's reported raid κατὰ νότον Ἰεσμεγά (1 Kingdoms 27:10), \"according to south of Jesmega\", where the Hebrew has the Negeb of the Jerahmeelites. The Greek gives a different name, so the English follows the Greek: Jesmega. Indeclinable.")))
 
 (lemma "Ἰεσού" (sense name (gloss "Ishvi") (why "(LXX, supplied.) A son of Asher (Numbers 26:44), Greek Ἰεσού, standing where the Hebrew has Ishvi (Ἰεούλ at Genesis 46:17); traditional English Ishvi. Shares \"Ishvi\" with Ἰεούλ, the same man.")))
@@ -408,6 +438,8 @@
 (lemma "Ἰεσσαί" (sense name (gloss "Jesse") (why "Jesse, the father of David (Matthew 1:5-6; Luke 3:32; Acts 13:22). Swete also prints Ἰεσσαί for a son of Asher (Genesis 46:17), where the Hebrew has Ishvah: the Greek gives the name Jesse, so the English follows it (rule 8, as Μαθουσαλά).")))
 
 (lemma "Ἰεσσαιμού" (sense name (gloss "Jeshimon") (why "(LXX, supplied.) The waste south of the hill of Hachilah, τοῦ ἐκ δεξιῶν τοῦ Ἰεσσαιμού (1 Kingdoms 23:19, 24), the Hebrew Jeshimon without its final n; the same name, traditional English Jeshimon. Swete accents the last syllable. Indeclinable.")))
+
+(lemma "Ἰεσσειά" (sense name (person) (gloss "Isshijah") (why "(LXX, supplied.) Of the sons of Harim (2 Esdras 10:31, Ezra 10:31), the Hebrew Isshijah. Greek Ἰεσσειά, indeclinable; the same name, traditional English Isshijah.")))
 
 (lemma "Ἰεσσειβάθ" (sense name (gloss "Jessibath") (why "(LXX, supplied.) A son born to David in Jerusalem, in the Greek's second list of names (2 Kingdoms 5:16). Greek Ἰεσσειβάθ, indeclinable. For the owner: the name has no clear Hebrew counterpart (perhaps Shobab of the first list), so the English transcribes the Greek, Jessibath.")))
 
@@ -442,9 +474,12 @@
 
 (lemma "Ἰηούλ" (sense name (person) (gloss "Jehu") (why "(LXX, supplied.) A Benjaminite who came to David at Ziklag, Ἰηοὺλ ὁ Ἀναθωθεί (1 Chronicles 12:3), the Hebrew Jehu. Greek Ἰηούλ, indeclinable, with a final λ, but recognizably the same name: traditional English Jehu, as Εἰού. For the owner.")))
 
+(lemma "Ἰησού" (sense name (gloss "Jeshua") (why "(LXX, supplied.) A town of Judah, καὶ ἐν Ἰησού (2 Esdras 21:26), the Hebrew Jeshua. Indeclinable; the same name, traditional English Jeshua. The same spelling names the Levite Jeshua (22:8, 24), analyzed as Ἰησοῦς, whose sense jeshua shares the English Jeshua.")))
+
 (lemma "Ἰησουνεί" (sense name (person) (gloss "Jesuni") (why "(LXX, supplied.) A Benjaminite who came to David at Ziklag (1 Chronicles 12:6), where the Hebrew has Isshiah. The Greek name is different, so the English transcribes it, ου as u and ει as i: Jesuni. For the owner.")))
 
-(lemma "Ἰησοῦς" (sense name (gloss "Joshua") (why "Joshua son of Nun, Moses' servant and successor (Exodus 17:9-14, first named leading the fight against Amalek; 24:13). Greek Ἰησοῦς; traditional English Joshua, as in Acts 7:45 and Hebrews 4:8 (KJV \"Jesus\" there), which name this man. The New Testament's Jesus will be its own sense when the New Testament is rendered (rule 8: the same Greek, two traditional English names).")))
+(lemma "Ἰησοῦς" (sense name (gloss "Joshua") (why "Joshua son of Nun, Moses' servant and successor (Exodus 17:9-14, first named leading the fight against Amalek; 24:13). Greek Ἰησοῦς; traditional English Joshua, as in Acts 7:45 and Hebrews 4:8 (KJV \"Jesus\" there), which name this man. The New Testament's Jesus will be its own sense when the New Testament is rendered (rule 8: the same Greek, two traditional English names)."))
+  (sense jeshua (gloss "Jeshua") (why "The same Greek name for the high priest Jeshua son of Jozadak and the Levite Jeshua of the return (2 Esdras 2:2; 3:2, 8; 22:8, 24), whose traditional English is Jeshua (rule 8: the same Greek, two traditional English names). Joshua son of Nun stays the default; these men are chosen by word override. It shares the English with the town Ἰησού (2 Esdras 21:26).")))
 
 (lemma "Ἴθακ" (sense name (gloss "Ithak") (why "(LXX, supplied.) A town of the lowland (Joshua 15:42), where the Hebrew has Ether. Greek Ἴθακ, indeclinable, not plainly Ether, so the Greek is transliterated, Ithak. For the owner.")))
 
@@ -469,6 +504,8 @@
 (lemma "ἰκτίν" (sense kite (gloss "kite" "kites") (why "(LXX, supplied.) The kite, a bird of prey, among the birds not to be eaten (Leviticus 11:14; Deuteronomy 14:13).")))
 
 (lemma "Ἰλαάλ" (sense name (gloss "Igal") (why "(LXX, supplied.) Igal son of Joseph, the spy from Issachar (Numbers 13:7). Swete's Ἰλαάλ, indeclinable, likely the same name with Γ read as Λ (ΙΓΑΑΛ/ΙΛΑΑΛ); not another known name, so traditional English Igal (rule 8, as Ναυή is Nun). Open question for the owner.")))
+
+(lemma "ἱλαρός" (sense cheerful (gloss "cheerful") (why "Glad, cheerful: τὸ πρόσωπον αὐτῆς ἱλαρόν (Esther D.5); 2 Corinthians 9:7 ἱλαρὸν γὰρ δότην ἀγαπᾷ ὁ θεός, \"God loves a cheerful giver\".")))
 
 (lemma "ἱλάσκομαι" (sense propitiate (gloss "propitiate" "propitiated" "propitiates" "propitiating") (why "To make propitious, propitiate; passive, to be propitiated, become gracious (Exodus 32:14, ἱλάσθη Κύριος, the Lord relenting at Moses' plea; Luke 18:13 ἱλάσθητί μοι; Hebrews 2:17). \"Propitiate\" ties it to ἱλαστήριος \"propitiatory\" and keeps it apart from the compound ἐξιλάσκομαι \"appease\"."))
   (sense be-gracious (dative "to") (verb "be gracious" "was gracious" "been gracious") (gloss "be gracious" "is gracious" "was gracious" "were gracious" "been gracious" "being gracious" "are gracious") (why "(LXX, supplied.) The middle with God as subject and a dative of the one pardoned, to be gracious to, pardon: καὶ ἱλάσεται Κύριος τῷ δούλῳ σου (4 Kingdoms 5:18, Naaman asking pardon for bowing in the house of Rimmon). \"Propitiate\" here would make the Lord appease the servant, the reverse of the sense. \"Gracious\" is shared with the cognate adjective ἵλεως \"gracious\", the state this verb names; εὐιλατεύω is \"be propitious\".")))
@@ -507,7 +544,13 @@
 
 (lemma "Ἰνάθ" (sense name (person) (gloss "Inath") (why "(LXX, supplied.) Of the sons of Shelomoth (1 Chronicles 24:22), where the Hebrew has Jahath: the Greek has ν for the guttural, a different form, so the English follows it (rule 8), transliterated. Indeclinable. Kept apart from Ἰέθ \"Jahath\" (23:10). For the owner.")))
 
+(lemma "Ἰνδική" (sense name (gloss "India") (why "(LXX, supplied.) India, the eastern limit of Artaxerxes' realm: ἀπὸ τῆς Ἰνδικῆς ἑκατὸν εἴκοσι ἑπτὰ χωρῶν (Esther 1:1; B:1), the feminine adjective (χώρα understood) as the name of the land. The Hebrew Hoddu; traditional English India.")))
+
 (lemma "Ἰνών" (sense name (person) (gloss "Inon") (why "(LXX, supplied.) καὶ Ἰνών (1 Chronicles 4:20), where the Hebrew has Tilon. The Greek gives a different name, so it is transliterated, Inon. Indeclinable. For the owner.")))
+
+(lemma "Ἰοδόμ" (sense name (person) (gloss "Iodom") (why "(LXX, supplied.) A Levite (2 Esdras 10:23, Ezra 10:23), where the Hebrew has Judah. The Greek gives a different name, so the English follows the Greek: Iodom. Indeclinable. For the owner.")))
+
+(lemma "Ἰοειαά" (sense name (person) (gloss "Joiada") (why "(LXX, supplied.) Joiada son of Paseah, a builder of the old gate (2 Esdras 13:6, Nehemiah 3:6). Greek Ἰοειαά, indeclinable, read as the same name as the Hebrew; traditional English Joiada.")))
 
 (lemma "Ἰοθόρ" (sense name (gloss "Jethro") (why "(LXX, supplied.) The priest of Midian, Moses' father-in-law (Exodus 2:16, where Swete's text names him beside Ῥαγουήλ \"Reuel\" of 2:18; 3:1; 18:1). Greek Ἰοθόρ for the Hebrew Jethro, the same name: traditional English Jethro.")) (sense ithra (person) (gloss "Ithra") (why "(LXX, supplied.) Amasa's father, ὄνομα αὐτῷ Ἰοθὸρ ὁ Ἰσραηλείτης (2 Kingdoms 17:25), the Hebrew Ithra (Jether in 1 Chronicles 2:17). The Greek spells him as Moses' father-in-law, but he is another man, so the traditional English of this man, Ithra, by override. For the owner.")))
 
@@ -517,6 +560,8 @@
 
 (lemma "Ἰορδάνης" (sense name (gloss "Jordan") (why "The river Jordan (Genesis 13:10-11; Matthew 3:6).")))
 
+(lemma "Ἰοσειά" (sense name (person) (gloss "Jeshaiah") (why "(LXX, supplied.) Of the sons of Elam, Ἰοσειὰ υἱὸς Ἀθελεί (2 Esdras 8:7), the Hebrew Jeshaiah, its guttural lost; read as the same name, traditional English Jeshaiah (as Ἰσαβά, 1 Chronicles 3:21). Not Ἰωσίας, Josiah. Indeclinable. For the owner.")))
+
 (lemma "Ἱοσσά" (sense name (person) (gloss "Hosah") (why "(LXX, supplied.) A gatekeeper of the sons of Merari (1 Chronicles 26:10, 11, 16), the Hebrew Hosah. Indeclinable; traditional English Hosah.")))
 
 (lemma "Ἰουάχ"(sense name (person) (gloss "Joah") (why "(LXX, supplied.) Joah son of Joahaz, the recorder, sent by Josiah to repair the temple (2 Chronicles 34:8 τὸν Ἰουὰχ υἱὸν Ἰωὰχ τὸν ὑπομνηματογράφον αὐτοῦ), the Hebrew Joah; traditional English. Indeclinable. Not Hezekiah's recorder Ἰώας.")))
@@ -524,6 +569,8 @@
 (lemma "Ἰουβάλ" (sense name (gloss "Jubal") (why "(LXX, supplied.) Genesis 4:21, traditional English Jubal.")))
 
 (lemma "Ἰουδαία" (sense name (gloss "Judea") (why "Judea, the land of Judah as a feminine noun (Matthew 2:1; Luke 1:5): καὶ ἔρχονται ἄνδρες τῆς Ἰουδαίας (2 Kingdoms 2:4), beside τὸν οἶκον Ἰούδα in the same verse. A different Greek word from Ἰούδας \"Judah\", so the English follows it with the New Testament's Judea. For the owner: Judah would also be traditional here. (LXX form supplied.)")))
+
+(lemma "ἰουδαΐζω" (sense judaize (gloss "Judaize" "Judaized" "Judaizes" "Judaizing") (why "(LXX, supplied.) To live as a Jew, take up Jewish ways: πολλοὶ τῶν ἐθνῶν περιετέμοντο καὶ ἰουδάιζον (Esther 8:17); Galatians 2:14 ἰουδαΐζειν.")))
 
 (lemma "Ἰουδαῖος" (sense name (person) (gloss "Jew" "Jews") (why "A Jew, a man of Judah (John 4:9; Acts 2:5): ἐξέβαλεν τοὺς Ἰουδαίους ἐξ Αἰλάθ (4 Kingdoms 16:6), where the KJV also first has \"the Jews\".")))
 
@@ -563,6 +610,8 @@
 (lemma "Ἰσαί" (sense name (person) (gloss "Isai") (why "(LXX, supplied.) υἱοῦ Ἰσαὶ (1 Chronicles 5:14), where the Hebrew has Jeshishai; not ἴσος (the table's guess). The Greek is shorter, so it is transliterated, Isai. Indeclinable. For the owner.")))
 
 (lemma "Ἰσαμουήλ" (sense name (person) (gloss "Isamuel") (why "(LXX, supplied.) A son of Tola, of Issachar (1 Chronicles 7:2), where the Hebrew has Shemuel. Greek Ἰσαμουήλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Isamuel. For the owner. Shemuel could be argued.")))
+
+(lemma "Ἰσανά" (sense name (gloss "Jeshanah") (why "(LXX, supplied.) τὴν πύλην Ἰσανά (2 Esdras 13:6, Nehemiah 3:6), where the Hebrew has the Old Gate (sha'ar ha-yeshanah, \"the old\"): the Greek gives the Hebrew word as a name, recognizably the town name Jeshanah of 2 Chronicles 13:19; English Jeshanah. For the owner (ursinia-vff.64).")))
 
 (lemma "Ἰσειά" (sense name (person) (gloss "Isshiah") (why "(LXX, supplied.) Isshiah, second son of Uzziel, Micah's brother (1 Chronicles 23:20 Ἰσειὰ ὁ δεύτερος; 24:25, where Swete spells Ἰσιά). Greek indeclinable, the Hebrew name (ει for long ι); traditional English Isshiah.")))
 
@@ -615,6 +664,8 @@
 
 (lemma "ἱστίον" (sense sheet (gloss "sheet" "sheets") (why "(LXX, supplied.) A web, a woven cloth, a sail (from ἱστός \"loom\"): the hangings of the court of the tabernacle (Exodus 27:9-15; 35-38). \"Sheet\" for the woven cloth, kept apart from αὐλαία \"curtain\", καταπέτασμα \"veil\" and ἐπίσπαστρον \"screen\". Tabernacle term.")))
 
+(lemma "ἱστορία" (sense history (gloss "history" "histories") (why "(LXX, supplied.) An account of inquiry, a history: ἐκ τῶν παλαιοτέρων ... ἱστοριῶν (Esther E:7).")))
+
 (lemma "Ἰσφάν" (sense name (person) (gloss "Ishpan") (why "(LXX, supplied.) A Benjaminite, son of Shashak (1 Chronicles 8:22). Greek Ἰσφάν, indeclinable, the same name as the Hebrew; traditional English Ishpan.")))
 (lemma "Ἰσχανιά" (sense name (person) (gloss "Shecaniah") (why "(LXX, supplied.) The priest who drew the tenth lot (1 Chronicles 24:11). Greek Ἰσχανιά, indeclinable, the Hebrew Shecaniah with a vowel before it; traditional English Shecaniah.")))
 
@@ -639,6 +690,8 @@
 (lemma "Ἰφαμήλ" (sense name (person) (gloss "Iphamel") (why "(LXX, supplied.) A son of Heber, of Asher (1 Chronicles 7:32), where the Hebrew has Japhlet. Greek Ἰφαμήλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Iphamel. For the owner.")))
 
 (lemma "Ἰφινά" (sense name (person) (gloss "Jephunneh") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:38), the Hebrew Jephunneh. Greek Ἰφινά, indeclinable; the same name, traditional English Jephunneh. Not Caleb's father Ἰεφοννή.")))
+
+(lemma "ἰχθυηρός" (sense fish (gloss "fish") (why "(LXX, supplied.) Of fish, the adjective of ἰχθύς: τὴν πύλην τὴν ἰχθυηράν, the Fish Gate (2 Esdras 13:3, Nehemiah 3:3). English uses the noun attributively, so the gloss is \"fish\", the same English as ἰχθύς: unavoidable.")))
 
 (lemma "ἰχθύς"
   (sense fish
@@ -699,6 +752,8 @@
 
 (lemma "Ἰώβηλ" (sense name (person) (gloss "Jobel") (why "(LXX, supplied.) The father of Γάλααδ, the man who rose against Abimelech (Judges 9:26-35 υἱὸς Ἰώβηλ), where the Hebrew has Ebed. Indeclinable. The Greek gives a different name, so the English follows it, transliterated: Jobel. For the owner: Ebed if the Hebrew name is wanted.")))
 
+(lemma "Ἰωδά" (sense name (person) (gloss "Joiada") (why "(LXX, supplied.) Son of the high priest Eliashib, father of Jonathan (2 Esdras 22:10-11), the Hebrew Joiada (Ἰωαδά at 22:22 and 23:28, now under the 1 Chronicles 4:22 entry \"Joada\"). Greek Ἰωδά, indeclinable; traditional English Joiada. Luke 3:26 Ἰωδά is another man (KJV Juda) and may need a sense of its own. For the owner.")))
+
 (lemma "Ἰωδᾶε" (sense name (person) (gloss "Jehoiada") (why "(LXX, supplied.) Father of Benaiah: Βαναίας υἱὸς Ἰωδᾶε (2 Kingdoms 23:20, 22). Greek Ἰωδᾶε, indeclinable, a shortened spelling of the same name as the Hebrew; traditional English Jehoiada.")))
 
 (lemma "Ἰωζαβάδ" (sense name (person) (gloss "Jehozabad") (why "(LXX, supplied.) One of Jehoshaphat's captains, καὶ μετ’ αὐτὸν Ἰωζαβάδ (2 Chronicles 17:18), the Hebrew Jehozabad; the same name, traditional English Jehozabad. Indeclinable.")))
@@ -724,11 +779,15 @@
 
 (lemma "Ἰωναθάν" (sense name (person) (gloss "Jonathan") (why "(LXX, supplied.) Jonathan son of Saul, father of Mephibosheth (2 Kingdoms 4:4; 1 Kingdoms 13-20). Greek Ἰωναθάν, indeclinable; traditional English Jonathan.")))
 
+(lemma "Ἰωνάν" (sense name (person) (gloss "Johanan") (why "(LXX, supplied.) Of the sons of Azgad, Ἰωνὰν υἱὸς Ἁκατάν (2 Esdras 8:12), the Hebrew Johanan shortened (as Ἰωνά, 4 Kingdoms 25:23); traditional English Johanan. Not Ἰωνάμ, Jonam (Luke 3:30), which the table guessed. Indeclinable. For the owner.")))
+
 (lemma "Ἰωράμ" (sense name (person) (gloss "Joram") (why "Joram: in 3 Kingdoms 16:22 the brother of Tibni, whom only the Greek names (καὶ ἀπέθανεν Θαμνεὶ καὶ Ἰωρὰμ ὁ ἀδελφὸς αὐτοῦ); also the kings of 4 Kingdoms and Matthew 1:8 Ἰωράμ. Greek Ἰωράμ, indeclinable; traditional English Joram. For the owner: English versions often call the kings Jehoram; one Greek name, one English here. (LXX form supplied.)")))
 
 (lemma "Ἰωράν" (sense name (person) (gloss "Jehoram") (why "(LXX, supplied.) A priest Jehoshaphat sent to teach in Judah, Ἐλεισαμὰ καὶ Ἰωρὰν οἱ ἱερεῖς (2 Chronicles 17:8), the Hebrew Jehoram. Greek Ἰωράν, indeclinable, spelled apart from the kings' Ἰωράμ \"Joram\"; traditional English for this priest, Jehoram.")))
 
 (lemma "Ἰωρεέ" (sense name (person) (gloss "Jorai") (why "(LXX, supplied.) A Gadite (1 Chronicles 5:13), the Hebrew Jorai. Greek Ἰωρεέ, indeclinable; traditional English Jorai.")))
+
+(lemma "Ἰωρείβ" (sense name (person) (gloss "Joiarib") (why "(LXX, supplied.) A man of Judah's line (2 Esdras 21:5) and a priest's father (21:10 Δαδειὰ υἱὸς Ἰωρείβ), the Hebrew Joiarib. Greek Ἰωρείβ, indeclinable, the same name; traditional English Joiarib (Ἰωαρείμ, 1 Chronicles 24:7, Jehoiarib, kept apart).")))
 
 (lemma "Ἰωσαβαίθ" (sense name (person) (gloss "Jozabad") (why "(LXX, supplied.) A man of Manasseh who went over to David (1 Chronicles 12:20), the Hebrew Jozabad (the second of that name in the verse). Greek Ἰωσαβαίθ, indeclinable, σ for z and θ for d, recognizably the same name: traditional English Jozabad. For the owner.")))
 
@@ -746,6 +805,8 @@
   (sense joshah (person) (gloss "Joshah") (why "(LXX, supplied.) A Simeonite chief, Ἰωσειὰ υἱὸς Ἀμασειά (1 Chronicles 4:34), the Hebrew Joshah son of Amaziah. The same Greek spelling as King Josiah's; the Hebrew name is near enough to it that the English follows the Hebrew name, Joshah, rather than name the king. Marked by a word override."))
   (sense joshaviah (person) (gloss "Joshaviah") (why "(LXX sense.) One of David's mighty men, a son of Elnaam, Ἰωσειὰ υἱὸς αὐτοῦ (1 Chronicles 11:46), the Hebrew Joshaviah: not King Josiah; traditional English Joshaviah. Chosen by word override."))
   (sense jeshaiah (person) (gloss "Jeshaiah") (why "(LXX sense.) A son of Jeduthun, head of the eighth course of singers, ὁ ὄγδοος Ἰωσειά (1 Chronicles 25:15), the Hebrew Jeshaiah: not King Josiah; traditional English Jeshaiah (Ἰσαβά, 1 Chronicles 3:21, is another man with the same English). Chosen by word override. For the owner.")))
+
+(lemma "Ἰωσεφειά" (sense name (person) (gloss "Josiphiah") (why "(LXX, supplied.) Father of Shelomith (2 Esdras 8:10 Σαλειμοὺθ υἱὸς Ἰωσεφειά), the Hebrew Josiphiah. Greek Ἰωσεφειά, indeclinable (ει for ι); traditional English Josiphiah.")))
 
 (lemma "Ἰωσήφ" (sense name (gloss "Joseph") (why "Jacob's son by Rachel (Genesis 30:24 onward; John 4:5; Acts 7:9-18; Hebrews 11:22); the same name as Joseph the husband of Mary (Matthew 1:16). Traditional English Joseph, indeclinable in Greek.")))
 

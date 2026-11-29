@@ -35,6 +35,8 @@
 
 (lemma "Ῥαδά" (sense name (person) (gloss "Rada") (why "(LXX, supplied.) Son of Shobal, καὶ Ῥαδὰ υἱὸς αὐτοῦ (1 Chronicles 4:2), where the Hebrew has Reaiah. The Greek gives a different name, so it is transliterated, Rada. Indeclinable. For the owner.")))
 
+(lemma "Ῥαεά" (sense name (person) (gloss "Reaiah") (why "(LXX, supplied.) Temple servants (2 Esdras 17:50; 2:47 Ῥεήλ), the Hebrew Reaiah. Greek Ῥαεά, indeclinable; traditional English Reaiah.")))
+
 (lemma "Ῥαεμμααέρ" (sense name (gloss "Raemmaaer") (why "(LXX, supplied.) Of Solomon's adversary Hezron, τὸν ἐν Ῥαεμμααὲρ Ἁδράζαρ βασιλέα Σουβά (3 Kingdoms 11:23), where the Hebrew says he fled from Hadadezer king of Zobah. The Greek reads as a place name and is not recognizably a Hebrew one, so it is transliterated, Raemmaaer. Indeclinable. For the owner.")))
 
 (lemma "Ῥαήλ" (sense name (person) (gloss "Rael") (why "(LXX, supplied.) Issachar's line, Μειβδειὰ καὶ Ῥαήλ (1 Chronicles 7:3), where the Hebrew has Joel. Greek Ῥαήλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Rael. For the owner. Also 27:27 (ὁ ἐκ Ῥαήλ), where the Hebrew has the Ramathite.")))
@@ -46,6 +48,8 @@
 
 (lemma "ῥαίνω" (sense sprinkle (gloss "sprinkle" "sprinkled" "sprinkles" "sprinkling") (why "(LXX, supplied.) To sprinkle, spatter (blood or water): ῥανεῖς ἐπὶ Ἀαρὼν καὶ ἐπὶ τὴν στολὴν αὐτοῦ \"you will sprinkle on Aaron and on his robe\" (Exodus 29:21; Leviticus passim). ῥαντίζω (Hebrews 9:13-21) will share \"sprinkle\" or take another word when it comes.")))
 
+(lemma "ῥάκος" (sense rag (gloss "rag" "rags") (why "A rag, piece of cloth: ὡς ῥάκος καταμηνίων (Esther C.27; Isaiah 64:6); Matthew 9:16; Mark 2:21, a patch of unshrunk cloth (ῥάκους ἀγνάφου).")))
+
 (lemma "Ῥαμά" (sense name (gloss "Ramah") (why "Ramah, indeclinable: David and Samuel ἐν Ἀυὰθ ἐν Ῥαμά (1 Kingdoms 19:18-23); Matthew 2:18 φωνὴ ἐν Ῥαμὰ ἠκούσθη. Traditional English Ramah. Samuel's home is elsewhere Ἁρμαθάιμ \"Ramathaim\", the form the Greek uses at 19:18, 22.")))
 
 (lemma "Ῥάμεε" (sense name (person) (gloss "Raham") (why "(LXX, supplied.) Shema's son (1 Chronicles 2:44 τὸν Ῥάμεε). Greek Ῥάμεε, indeclinable, the Hebrew Raham without its guttural: the same name, traditional English Raham.")))
@@ -55,6 +59,8 @@
 (lemma "Ῥαμεσσαί" (sense name (person) (gloss "Ramessai") (why "(LXX, supplied.) A son of Bilhan, of Benjamin (1 Chronicles 7:10), where the Hebrew has Tarshish. Greek Ῥαμεσσαί, indeclinable, not plainly the same name, so it is transliterated (ει as i): Ramessai. For the owner.")))
 
 (lemma "Ῥαμεσσή" (sense name (gloss "Rameses") (why "(LXX, supplied.) The district of Egypt where Joseph settled his family (Genesis 47:11 ἐν γῇ Ῥαμεσσή); traditional English Rameses.")))
+
+(lemma "Ῥαμιά" (sense name (person) (gloss "Ramiah") (why "(LXX, supplied.) Of the sons of Parosh (2 Esdras 10:25, Ezra 10:25), the Hebrew Ramiah. Greek Ῥαμιά, indeclinable; the same name, traditional English Ramiah.")))
 
 (lemma "Ῥαμμάθ" (sense name (gloss "Ramah") (why "(LXX, supplied.) Where the Arameans shot Joram, ἐν τῇ Ῥαμμὰθ ἐν τῷ πολέμῳ μετὰ Ἁζαήλ (4 Kingdoms 9:16), the battle at Ramoth of Gilead (Ῥεμμὼθ Γαλαάδ, 8:28; 9:14). Greek Ῥαμμάθ, indeclinable, the Hebrew Ramah (\"height\") in its form Ramath; the Hebrew says Ramah in the parallel places (8:29; 9:15). Traditional English Ramah. For the owner: \"Ramoth\" if taken as Ῥεμμώθ.")))
 
@@ -72,6 +78,8 @@
 
 (lemma "ῥαντός" (sense speckled (gloss "speckled") (why "(LXX, supplied.) Sprinkled, and so speckled, spotted (Genesis 30:32-39; 31:10-12, Jacob's wage among the goats), from ῥαίνω \"sprinkle\". Kept apart from διάραντος \"dappled\", διάλευκος \"white-flecked\" and ποικίλος \"many-colored\".")))
 
+(lemma "Ῥαούμ" (sense name (person) (gloss "Rehum") (why "(LXX, supplied.) Rehum the commander, who wrote against Jerusalem (2 Esdras 4:9, 17, 23; Ῥαούλ at 4:8). Greek Ῥαούμ, indeclinable, the Hebrew name; traditional English Rehum.")))
+
 (lemma "ῥάπτω"
   (sense sew
     (gloss "sew" "sewed" "sewn" "sewing")
@@ -83,6 +91,8 @@
 (lemma "Ῥασείν" (sense name (person) (gloss "Rasin") (why "(LXX, supplied.) With the commanders of hundreds, τὸν Χορρεὶ καὶ τὸν Ῥασείν (4 Kingdoms 11:4), where the Hebrew has \"the Carites and the runners\" (the guard). The Greek keeps the Hebrew word as a name, so the English transliterates it, ει as i: Rasin. 11:19 spells it Ῥασσείμ \"Rassim\". For the owner.")))
 
 (lemma "Ῥασσείμ" (sense name (person) (gloss "Rassim") (why "(LXX, supplied.) καὶ τὸν Χορρεὶ καὶ τὸν Ῥασσείμ (4 Kingdoms 11:19), the Ῥασείν \"Rasin\" of 11:4 in another spelling, the Hebrew \"runners\" kept by the Greek as a name; transliterated, ει as i. For the owner: one English form for both spellings?")))
+
+(lemma "Ῥασών" (sense name (person) (gloss "Rezin") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:48; 17:50). Greek Ῥασών, indeclinable, recognizably the Hebrew Rezin; traditional English Rezin. Not the king of Syria, Ῥαασσών.")))
 
 (lemma "Ῥαφά"(sense name (person) (gloss "Rapha") (why "(LXX, supplied.) The ancestor of the giants of Gath: ἐν τοῖς ἐκγόνοις τοῦ Ῥαφά, ἐτέχθη τῷ Ῥαφά (2 Kingdoms 21:16, 18, 20, 22). Greek Ῥαφά, indeclinable, the singular beside the people's name Ῥαφαείν \"Rephaim\"; traditional English Rapha.")))
 
@@ -137,6 +147,10 @@
 
 (lemma "Ῥεγχμά" (sense name (gloss "Raamah") (why "(LXX, supplied.) A son of Cush (Genesis 10:7), Greek Ῥεγχμά; traditional English Raamah.")))
 
+(lemma "Ῥεελειά" (sense name (person) (gloss "Reelaiah") (why "(LXX, supplied.) One of the leaders who came with Zerubbabel (2 Esdras 2:2). Greek Ῥεελειά, indeclinable, the Hebrew name; traditional English Reelaiah.")))
+
+(lemma "Ῥεήλ" (sense name (person) (gloss "Reel") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:47), where the Hebrew has Reaiah (Ῥαεά at 17:50). The Greek gives a different name, so it is transliterated, Reel. Indeclinable. For the owner.")))
+
 (lemma "Ῥεηρά" (sense name (gloss "Reumah") (why "(LXX, supplied.) Nahor's concubine (Genesis 22:24); Swete's Ῥεηρά stands for the Hebrew Reumah, a variant of the same name (ρ for μ), not a different one. Traditional English Reumah.")))
 (lemma "Ῥεηρώθ" (sense name (gloss "Reeroth") (why "(LXX, supplied.) A town of Issachar (Joshua 19:19), a name the Hebrew list does not have here. The Greek is transliterated, Reeroth. Indeclinable. For the owner.")))
 
@@ -181,6 +195,8 @@
 
 (lemma "Ῥησεί" (sense name (person) (gloss "Rei") (why "(LXX, supplied.) One of David's men who did not side with Adonijah (3 Kingdoms 1:8). Greek Ῥησεί, indeclinable; taken as the Hebrew Rei with an added σ, traditional English Rei. For the owner: a transliteration, Resi, could be argued.")))
 
+(lemma "ῥῆσις" (sense statement (gloss "statement" "statements") (why "(LXX, supplied.) A saying, a thing stated (ῥῆμα, εἶπον): ῥῆσιν ἀπέστειλαν πρὸς αὐτόν, of the letter's text (2 Esdras 5:7). \"Statement\" because ῥῆμα has \"utterance\".")))
+
 (lemma "Ῥησφαραχείν" (sense name (gloss "Respharachin") (why "(LXX, supplied.) Beside Βηρνεμαλουσαμηνχά (3 Kingdoms 4:10), part of the same garbled list of places. Transliterated with ει as i, Respharachin. Indeclinable. For the owner.")))
 
 (lemma "ῥητίνη" (sense resin (gloss "resin" "resins") (why "(LXX, supplied; Swete spells ῥιτίνη.) Resin, the gum of trees such as the pine or terebinth (Genesis 37:25; 43:11, among the gifts for Joseph).")))
@@ -209,6 +225,8 @@
 (lemma "Ῥόβε" (sense name (gloss "Reba") (why "(LXX, supplied.) The last of the Midianite rulers, τὸν Ῥόβε ἄρχοντα (Joshua 13:21), in the place of the Hebrew Reba. Indeclinable; traditional English Reba. For the owner: in this verse Ῥόβοκ (glossed Reba from Numbers 31:8) stands second, where the Hebrew has Rekem, so the verse names Reba twice.")))
 
 (lemma "Ῥόδιος" (sense name (person) (plural "Rodanim") (gloss "Rodanim") (why "(LXX, supplied.) Genesis 10:4, οἱ Ῥόδιοι, \"the Rhodians\", among Javan's sons, where the Hebrew has Dodanim (1 Chronicles 1:7, Rodanim). The Greek follows the R reading; the English gives its traditional form Rodanim. The owner may prefer \"Rhodians\".")))
+
+(lemma "ῥόδον" (sense rose (gloss "rose" "roses") (why "(LXX, supplied.) A rose: κύκλῳ ῥόδα πεπασμένα (Esther 1:6). It shares the spelling \"rose\" with the past of \"rise\" (ἀνατέλλω and others), a different English word; unavoidable.")))
 
 (lemma "ῥοίσκος" (sense little-pomegranate (gloss "little pomegranate" "little pomegranates") (plural "little pomegranates") (why "(LXX, supplied.) A little pomegranate, the diminutive of ῥόα: the woven pomegranates on the hem of the undergarment, between the gold bells (Exodus 28:33-34; 36:31-33). Use this English in every tabernacle chapter.")))
 
@@ -239,6 +257,8 @@
 
 (lemma "Ῥούθ" (sense name (gloss "Ruth") (why "Ruth the Moabitess, Mahlon's widow, who went with Naomi to Bethlehem (Ruth 1-4, indeclinable; Matthew 1:5 ἐκ τῆς Ῥούθ). Traditional English Ruth.")))
 
+(lemma "Ῥουφαῖος" (sense name (person) (gloss "Rouphaeus") (why "(LXX, supplied.) One of Haman's ten sons (Esther 9:9 Ῥουφαῖον); no name of the Hebrew list matches it plainly, so it is transliterated, Rouphaeus (-αῖος as -aeus). Declined. For the owner.")))
+
 (lemma "Ῥοχχωθβαινειθεί" (sense name (gloss "Succoth-benoth") (why "(LXX, supplied.) What the men of Babylon made, τὴν Ῥοχχωθβαινειθεί (4 Kingdoms 17:30), the Hebrew Succoth-benoth. Greek Ῥοχχωθβαινειθεί, indeclinable, the same name with R for S; traditional English Succoth-benoth. For the owner: perhaps transliterate.")))
 
 (lemma "Ῥοώβ" (sense name (gloss "Rehob") (why "(LXX, supplied.) The Syrians of Rehob, hired by the sons of Ammon (2 Kingdoms 10:6 τὴν Συρίαν καὶ Ῥοώβ; 10:8). The Hebrew has Beth-rehob at 10:6 and Rehob at 10:8; the Greek gives Rehob both times, so the English follows it. It shares \"Rehob\" with Ῥαάβ (Numbers 13:21), the same name in another spelling.")))
@@ -264,6 +284,8 @@
 (lemma "Ῥωδιήλ" (sense name (person) (gloss "Rodiel") (why "(LXX, supplied.) A man of Manasseh who went over to David (1 Chronicles 12:20), where the Hebrew has Jediael. The Greek begins with Ῥ, a different name, so the English transcribes it: Rodiel. For the owner.")))
 
 (lemma "ῥώξ" (sense berry (gloss "berry" "berries") (why "(LXX, supplied.) A single grape, a berry of the cluster: τοὺς ῥῶγας τοῦ ἀμπελῶνός σου, the fallen grapes left for the poor (Leviticus 19:10). \"Berry\" because \"grape\" is σταφυλή's.")))
+
+(lemma "ῥωποπώλης" (sense peddler (person) (gloss "peddler" "peddlers") (why "(LXX, supplied.) A dealer in small wares, peddler (ῥῶπος \"petty wares\" + πωλέω \"sell\"): οἱ χαλκεῖς καὶ οἱ ῥοβοπῶλαι (2 Esdras 13:31-32, Nehemiah 3:31-32), Swete's spelling ῥοβοπῶλαι, where the Hebrew has the merchants.")))
 
 (lemma "Ῥώς" (sense name (gloss "Rosh") (why "(LXX, supplied.) A son of Benjamin's line (Genesis 46:21), Greek Ῥώς; traditional English Rosh.")))
 

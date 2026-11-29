@@ -4,8 +4,14 @@
 
 (lemma "Ζααραί" (sense name (person) (gloss "Zerah") (why "(LXX, supplied.) Asaph's ancestor, υἱοῦ Ζααραί (1 Chronicles 6:41), the Hebrew Zerah. Greek Ζααραί, indeclinable; the same name, traditional English Zerah. Shaky: Greek Ζααραί, the consonants of Zerah with an added ending.")))
 
+(lemma "Ζαβαδάβ" (sense name (person) (gloss "Zabadab") (why "(LXX, supplied.) Of the sons of Zattu (2 Esdras 10:27, Ezra 10:27), where the Hebrew has Zabad. The Greek gives a longer name, so the English follows the Greek: Zabadab. Indeclinable. For the owner.")))
+
 (lemma "Ζαβαδιά" (sense name (person) (gloss "Zebadiah") (why "(LXX, supplied.) A Benjaminite, son of Elpaal (1 Chronicles 8:17). Greek Ζαβαδιά, indeclinable, the same name as the Hebrew; traditional English Zebadiah.")))
+
+(lemma "Ζαβαούρ" (sense name (person) (gloss "Zaccur") (why "(LXX, supplied.) Zaccur son of Imri, a wall builder (2 Esdras 13:2, Nehemiah 3:2). Greek Ζαβαούρ, indeclinable, β for the Hebrew kk, read as the same name; traditional English Zaccur. Kept apart from Ζακχούρ. For the owner.")))
 (lemma "Ζαβδεί" (sense name (person) (gloss "Zabdi") (why "(LXX, supplied.) A Benjaminite, son of Shimei (1 Chronicles 8:19). Greek Ζαβδεί, indeclinable, the same name as the Hebrew; traditional English Zabdi.")))
+
+(lemma "Ζαβδειά" (sense name (person) (gloss "Zebadiah") (why "(LXX, supplied.) Of the sons of Shephatiah, Ζαβδειὰ υἱὸς Μειχαήλ (2 Esdras 8:8); also 10:20. The Hebrew Zebadiah; Greek Ζαβδειά, indeclinable (ει for ι), recognizably the same name (as Ζαβδείας, 2 Chronicles 17:8); traditional English Zebadiah.")))
 (lemma "Ζαβδείας" (sense name (person) (gloss "Zebadiah") (why "(LXX, supplied.) A Levite sent by Jehoshaphat to teach in Judah, Σαμούας καὶ Μανθανίας καὶ Ζαβδείας (2 Chronicles 17:8), the Hebrew Zebadiah. Declined (nominative in -ας); recognizably the same name, traditional English Zebadiah.")))
 
 (lemma "Ζαβδειήλ" (sense name (person) (gloss "Zabdiel") (why "(LXX, supplied.) Father of the officer of the first month (1 Chronicles 27:2 Σοβὰλ ὁ τοῦ Ζαβδειήλ), the Hebrew Zabdiel. Indeclinable; traditional English Zabdiel.")))
@@ -19,7 +25,11 @@
 
 (lemma "Ζαβιδιά" (sense name (person) (gloss "Zebadiah") (why "(LXX, supplied.) A son of Jeroham who came to David at Ziklag (1 Chronicles 12:7), the Hebrew Zebadiah. Greek Ζαβιδιά, indeclinable, the same name: traditional English Zebadiah.")))
 
+(lemma "Ζαβού" (sense name (person) (gloss "Zabu") (why "(LXX, supplied.) Of the sons of Bebai (2 Esdras 10:28, Ezra 10:28), where the Hebrew has Zabbai. The Greek gives a different ending, so the English follows the Greek: Zabu (ου as u). Indeclinable. For the owner.")))
+
 (lemma "Ζαβούθ"(sense name (person) (gloss "Zabud") (why "(LXX, supplied.) Son of Nathan, the king's companion (3 Kingdoms 4:5), the Hebrew Zabud with θ for d; traditional English Zabud. Indeclinable.")))
+
+(lemma "Ζαβουθαῖος" (sense name (person) (gloss "Zabouthaeus") (why "(LXX, supplied.) One of Haman's ten sons (Esther 9:9 Ζαβουθαῖον), last in the list where the Hebrew has Vaizatha. The Greek gives a different name, so it is transliterated, Zabouthaeus (-αῖος as -aeus). Declined. For the owner.")))
 
 (lemma "Ζαβουλών" (sense name (gloss "Zebulun") (why "Jacob's sixth son by Leah (Genesis 30:20); Matthew 4:13, 15 and Revelation 7:8 Ζαβουλών. Traditional English Zebulun.")))
 
@@ -28,6 +38,14 @@
 (lemma "Ζαβουχάμ" (sense name (person) (gloss "Zabucham") (why "(LXX, supplied.) υἱοῦ Ζαβουχὰμ (1 Chronicles 5:14), where the Hebrew has Buz. The Greek gives a different name, so it is transliterated with ου written u, Zabucham. Indeclinable. For the owner.")))
 
 (lemma "Ζαδδαί" (sense name (person) (gloss "Raddai") (why "(LXX, supplied.) Jesse's fifth son, David's brother (1 Chronicles 2:14 Ζαδδαὶ ὁ πέμπτος). Greek Ζαδδαί, indeclinable, the Hebrew Raddai with ζ for ρ (the Hebrew letters look alike): the same name, so traditional English Raddai (as Ῥεισών, Dishan). For the owner.")))
+
+(lemma "Ζαθολθά" (sense name (person) (gloss "Zatholtha") (why "(LXX, supplied.) One of the seven eunuchs of Artaxerxes (Esther 1:10 Βωραζή, Ζαθολθά, Ἀβαταζά). Indeclinable. The Greek names do not match the Hebrew list one for one (Zethar?); the Greek gives a different name, so the English transliterates it, Zatholtha.")))
+
+(lemma "Ζαθού" (sense name (person) (gloss "Zathu") (why "(LXX, supplied.) υἱοὶ Ζαθού (2 Esdras 17:14), where the Hebrew has Zaccai (2:9 Ζακχού). The Greek is not plainly that name (it is near Ζαθουιά, Zattu, 17:13), so it is transliterated: Zathu. For the owner.")))
+
+(lemma "Ζαθουά" (sense name (person) (gloss "Zattu") (why "(LXX, supplied.) A family of the returning exiles (2 Esdras 2:8). Greek Ζαθουά, indeclinable, recognizably the Hebrew Zattu; traditional English Zattu.")))
+
+(lemma "Ζαθουιά" (sense name (person) (gloss "Zattu") (why "(LXX, supplied.) The family head Zattu: ἀπὸ υἱῶν Ζαθουιά (2 Esdras 10:27; 17:13; 20:14, Ezra 10:27; Nehemiah 7:13; 10:14). Greek Ζαθουιά, indeclinable, the Hebrew Zattu with an added ending; taken as the same name, traditional English Zattu. For the owner.")))
 (lemma "Ζαιθάν" (sense name (person) (gloss "Zethan") (why "(LXX, supplied.) A son of Bilhan, of Benjamin (1 Chronicles 7:10), the Hebrew Zethan. Greek Ζαιθάν, indeclinable; the same name, traditional English Zethan.")))
 
 (lemma "Ζαιρά" (sense name (person) (gloss "Zaira") (why "(LXX, supplied.) 1 Chronicles 4:16 καὶ Ζαιρὰ, where the Hebrew has Tiria. The Greek gives a different name, so it is transliterated, Zaira. Indeclinable. For the owner.")))
@@ -36,6 +54,8 @@
 (lemma "Ζακανάειμ" (sense name (gloss "Zakanaim") (why "(LXX, supplied.) A town of the hill country (Joshua 15:56), where the Hebrew has Zanoah, and Kain follows: perhaps the two in one. Greek Ζακανάειμ, indeclinable; transliterated, Zakanaim. For the owner.")))
 
 (lemma "Ζακάχ" (sense name (gloss "Zakach") (why "(LXX, supplied.) A royal town in the list of kings Joshua struck, βασιλέα Ζακάχ (Joshua 12:21-22), in a stretch where the Hebrew has Taanach, Megiddo, Kedesh and Jokneam in another order. Greek Ζακάχ, indeclinable, is not recognizably one of those names, so the Greek is transliterated, Zakach. For the owner: perhaps Taanach.")))
+
+(lemma "Ζακχού" (sense name (person) (gloss "Zaccai") (why "(LXX, supplied.) A family of the returning exiles (2 Esdras 2:9). Greek Ζακχού, indeclinable, recognizably the Hebrew Zaccai; traditional English Zaccai. Not Ζακχούρ (Zaccur).")))
 
 (lemma "Ζακχούρ" (sense name (person) (gloss "Zaccur") (why "(LXX, supplied.) A son of Merari by Jaaziah (1 Chronicles 24:27). Greek Ζακχούρ, indeclinable; traditional English Zaccur. Kept apart from Ζάκχυρ (Numbers 13:4), another man.")))
 
@@ -51,11 +71,19 @@
 
 (lemma "Ζαμών" (sense name (gloss "Zamon") (why "(LXX, supplied.) πατέρα Ζαμών (1 Chronicles 4:18), where the Hebrew has Zanoah. The Greek gives a different name, so it is transliterated, Zamon. Indeclinable. For the owner.")))
 
+(lemma "Ζανβινά" (sense name (person) (gloss "Zebina") (why "(LXX, supplied.) Of the sons of Nebo (2 Esdras 10:43, Ezra 10:43), the Hebrew Zebina. Greek Ζανβινά, indeclinable, the same name; traditional English Zebina.")))
+
+(lemma "Ζανώ" (sense name (gloss "Zanoah") (why "(LXX, supplied.) A town whose people built the Valley Gate: οἱ κατοικοῦντες Ζανώ (2 Esdras 13:13, Nehemiah 3:13), the Hebrew Zanoah. Greek Ζανώ, indeclinable; traditional English Zanoah.")))
+
 (lemma "Ζάρα" (sense name (gloss "Zerah") (why "Father of Jobab, king of Edom (Genesis 36:33), traditional English Zerah; the New Testament's Ζάρα (Matthew 1:3) is Judah's son Zerah.")))
+
+(lemma "Ζαραβιά" (sense name (person) (gloss "Sherebiah") (why "(LXX, supplied.) A Levite among the sealers (2 Esdras 20:12), the Hebrew Sherebiah (Σαραβιά 18:7, 22:8). Greek Ζαραβιά, indeclinable, ζ for σ; read as the same name, traditional English Sherebiah.")))
 
 (lemma "Ζαραεί" (sense name (gloss "Zarhite") (why "(LXX, supplied.) The clan of Zerah (Ζάρα), of Simeon and of Judah, δῆμος ὁ Ζαραεί (Numbers 26:13, 20); traditional English Zarhites.")))
 
 (lemma "Ζαραιά" (sense name (person) (gloss "Zerahiah") (why "(LXX, supplied.) Son of Uzzi (1 Chronicles 6:6, 51), the Hebrew Zerahiah. Greek Ζαραιά, indeclinable; traditional English Zerahiah.")))
+
+(lemma "Ζαρβελθεί" (sense name (person) (gloss "Zarbelthi") (why "(LXX, supplied.) The priest who took a wife from the daughters of Barzillai the Gileadite and was called by their name (2 Esdras 2:61), the Hebrew Barzillai (Βερζελλεί at 17:63). The Greek gives a scrambled, different name, so it is transliterated, Zarbelthi. Indeclinable. For the owner.")))
 
 (lemma "Ζάρε" (sense name (gloss "Zerah") (why "(LXX, supplied.) A son of Reuel, Esau's grandson, and a chief (Genesis 36:13, 17), Greek Ζάρε; traditional English Zerah. Shares \"Zerah\" with Ζάρα, the same Hebrew name.")))
 
@@ -64,7 +92,8 @@
 
 (lemma "Ζαρειά" (sense name (person) (gloss "Azariah") (why "(LXX, supplied.) Ethan's son, of Judah (1 Chronicles 2:8 καὶ υἱοὶ Αἰθάμ· Ζαρειά), the Hebrew Azariah without its first vowel: traditional English Azariah. Indeclinable. Swete gives the same Greek to two other men; their senses follow. For the owner."))
   (sense izrahiah (person) (gloss "Izrahiah") (why "(LXX, supplied.) Uzzi's son, of Issachar (1 Chronicles 7:3 καὶ υἱοὶ Ζειρρεί· Ζαρειά), the Hebrew Izrahiah, recognizably the same name: traditional English Izrahiah. Chosen by word override."))
-  (sense izliah (person) (gloss "Izliah") (why "(LXX, supplied.) A son of Elpaal, of Benjamin (1 Chronicles 8:18 καὶ Ζαρειά), the Hebrew Izliah, one letter different: traditional English Izliah. Chosen by word override. For the owner.")))
+  (sense izliah (person) (gloss "Izliah") (why "(LXX, supplied.) A son of Elpaal, of Benjamin (1 Chronicles 8:18 καὶ Ζαρειά), the Hebrew Izliah, one letter different: traditional English Izliah. Chosen by word override. For the owner."))
+  (sense zerahiah (person) (gloss "Zerahiah") (why "(LXX sense.) Father of Eliehoenai of the sons of Pahath-moab (2 Esdras 8:4 Ἐλιανὰ υἱὸς Ζαρειά), the Hebrew Zerahiah (Ezra 8:4): traditional English Zerahiah, as Ζαραιά (7:4). Chosen by word override. For the owner.")))
 (lemma "Ζαρείτης"(sense name (person) (gloss "Zarhite") (why "(LXX, supplied.) The gentilic of Zerah, τὸν Ζαρείτην of Ethan (3 Kingdoms 4:31), where the Hebrew has Ezrahite. The Greek names the clan of Zerah, so it shares the English Zarhite with Ζαραεί (Numbers 26:13, 20). Declined, Swete's -ει-. For the owner: Ezrahite could be argued.")))
 
 (lemma "Ζάρετ" (sense name (gloss "Zered") (why "(LXX, supplied.) The torrent valley Israel crossed at the end of the forty years (Deuteronomy 2:13-14 τὴν φάραγγα Ζάρετ); the Greek spelling differs a little, traditional English Zered. Not Ζάρε (Zerah). Indeclinable.")))
@@ -137,6 +166,8 @@
 (lemma "ζηλωτός" (sense enviable (gloss "enviable") (why "(LXX, supplied.) To be envied, enviable (Genesis 49:22, Joseph υἱὸς ηὐξημένος μου ζηλωτός). Not ζηλωτής \"zealous\"; ζηλόω has \"envy\"."))
   (sense jealous (gloss "jealous") (why "Of God, jealous, not bearing a rival: ὁ γὰρ Κύριος ὁ θεὸς ζηλωτὸν ὄνομα, θεὸς ζηλωτής ἐστιν (Exodus 34:14), where the verbal adjective stands as the active partner of ζηλωτής, as the Hebrew has one word twice; \"enviable name\" would say the opposite of the warning. \"Jealous\" keeps it apart from ζηλωτής \"zealous\" beside it. Chosen by word override.")))
 
+(lemma "ζημία" (sense damage (gloss "damage" "damages") (why "Loss, damage, penalty (Acts 27:10, 21; Philippians 3:7-8): ἐὰν εἰς ζημίαν βίου, \"whether for damage of livelihood\", a fine (2 Esdras 7:26). \"Damage\" because ἀπώλεια has \"loss\" and ἐπιζήμιον \"penalty\".")))
+
 (lemma "ζημιόω" (sense fine (gloss "fine" "fined" "fines" "fining") (why "To penalize, fine, and in the passive to suffer loss (Exodus 21:22, ἐπιζήμιον ζημιωθήσεται, \"will be fined [a] penalty\"; Matthew 16:26; Philippians 3:8 \"suffer loss\", which may become its own sense). (LXX form supplied.)")))
 
 (lemma "ζητέω" (sense seek (gloss "seek" "sought" "seeks" "seeking") (verb "seek" "sought" "sought") (why "To seek, look for (Genesis 19:11 ζητοῦντες τὴν θύραν; 37:15-16; Matthew 2:13; 7:7).")))
@@ -193,9 +224,13 @@
 
 (lemma "ζωοποιέω" (sense make-alive (verb "make alive" "made alive" "made alive") (gloss "make alive" "made alive" "makes alive" "making alive") (why "To make alive (ζωός + ποιέω), give life; in Judges 21:14 to spare alive, τὰς γυναῖκας ἃς ἐζωοποίησαν, the women of Jabesh-gilead kept from the ban; John 5:21; Romans 4:17; 1 Corinthians 15:22. \"Make alive\" keeps the compound's parts and stays apart from ζωογονέω \"keep alive\" and ζωγρέω \"catch alive\".")))
 
+(lemma "ζωοποίησις" (sense making-alive (gloss "making alive") (why "(LXX, supplied.) A making alive, the noun of ζωοποιέω \"make alive\": καὶ δοῦναι ζωοποίησιν μικρὰν ἐν τῇ δουλείᾳ ἡμῶν (2 Esdras 9:8-9, Ezra 9:8-9), a little reviving in the slavery. It shares the -ing form of the verb, unavoidably, as πλημμέλησις \"trespassing\".")))
+
 (lemma "ζῷον"
   (sense animal
     (gloss "animal" "animals")
     (why "A living being, an animal (Genesis 1:21; Hebrews 13:11; 2 Peter 2:12). \"Animal\" keeps it apart from ψυχή (\"soul\") and ζάω (\"living\"). In Revelation 4-6 tradition says \"living creatures\"; the owner may want a separate sense there.")))
 
 (lemma "ζωπυρέω" (sense quicken (gloss "quicken" "quickened" "quickens" "quickening") (why "(LXX, supplied.) To kindle into life, bring back to life (ζωός \"alive\" + πῦρ \"fire\"): the woman ἧς ἐζωπύρησεν τὸν υἱόν (4 Kingdoms 8:1, 5), whose son Elisha raised. \"Quicken\" keeps it apart from ἀναζωπυρέω \"rekindle\", ἀναψύχω \"revive\" and ζωοποιέω \"make alive\".")))
+
+(lemma "Ζωσάρα" (sense name (person) (gloss "Zosara") (why "(LXX, supplied.) Haman's wife (Esther 5:10, 14; 6:13), where the Hebrew has Zeresh. The Greek name is not the Hebrew one, so the English follows the Greek (rule 8), transliterated: Zosara. Declined as a feminine of the first declension (-αν, -ᾳ). For the owner.")))

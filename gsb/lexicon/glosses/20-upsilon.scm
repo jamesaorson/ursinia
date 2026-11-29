@@ -88,7 +88,11 @@
 
 (lemma "ὑπερέχω" (sense surpass (genitive "") (gloss "surpass" "surpassed" "surpasses" "surpassing") (why "To hold above, rise above, surpass, with the genitive (Genesis 25:23 λαὸς λαοῦ ὑπερέξει, \"people will surpass people\"; Philippians 2:3; 4:7; Romans 13:1).")))
 
+(lemma "ὑπερηφανέω" (sense act-arrogantly (verb "act arrogantly" "acted arrogantly" "acted arrogantly") (gloss "act arrogantly" "acted arrogantly" "acts arrogantly" "acting arrogantly") (why "(LXX, supplied.) To be overweening, behave arrogantly (ὑπερήφανος \"arrogant\"): ὅτι ὑπερηφάνησαν ἐπ’ αὐτούς (2 Esdras 19:10), the Egyptians against Israel.")))
+
 (lemma "ὑπερηφανία" (sense arrogance (gloss "arrogance") (why "Haughtiness, arrogance (Exodus 18:21, ἄνδρας ... μισοῦντας ὑπερηφανίαν; Mark 7:22). (LXX form supplied.)")))
+
+(lemma "ὑπερήφανος" (sense arrogant (gloss "arrogant") (why "Haughty, arrogant: τὸν ὑπερήφανον Ἁμάν (Esther C.5); ἀντὶ τῶν ὑπερηφάνων ἡδυσμάτων, instead of the arrogant perfumes, the trappings of pride (C.13); Luke 1:51; James 4:6 and 1 Peter 5:5 quoting Proverbs 3:34. The adjective of ὑπερηφανία \"pride\"; \"arrogant\" keeps them apart.")))
 
 (lemma "ὑπερισχύω" (sense overpower (genitive "") (gloss "overpower" "overpowered" "overpowers" "overpowering") (why "(LXX, supplied.) To be stronger, prevail over (Genesis 49:26, the blessings of your father ὑπερίσχυσεν above the blessings of lasting mountains). \"Overpower\" because ὑπερέχω has \"surpass\" and ἐπικρατέω \"prevail\".")))
 
@@ -103,6 +107,8 @@
 (lemma "ὑπέροψις" (sense contempt (dative "with") (gloss "contempt") (why "(LXX, supplied.) Contempt, a looking past: ἐὰν δὲ ὑπερόψει ὑπερίδωσιν, the noun beside its own verb ὑπεροράω \"overlook\" (Leviticus 20:4). \"Contempt\" because \"disdain\" is the like noun ὑπερόρασις's (Numbers 22:30) and \"overlooking\" the verb's participle.")))
 
 (lemma "ὑπεροράω" (sense overlook (gloss "overlook" "overlooked" "overlooks" "overlooking") (why "To look past, disregard, overlook (Genesis 42:21 ὑπερίδομεν τὴν θλίψιν τῆς ψυχῆς αὐτοῦ; Acts 17:30).")))
+
+(lemma "ὑπερχαρής" (sense overjoyed (gloss "overjoyed") (why "(LXX, supplied.) Exceedingly glad (ὑπέρ + χαίρω): Haman went out ὑπερχαρὴς εὐφραινόμενος (Esther 5:9).")))
 
 (lemma "ὑπερωμία" (sense above-shoulder (gloss "above-shoulder") (why "(LXX, supplied.) The part above the shoulders (ὑπέρ + ὦμος), used adverbially in the accusative: Saul was high ὑπερωμίαν καὶ ἐπάνω beyond all the people, \"above-shoulder and over\", from his shoulders up (1 Kingdoms 9:2; 10:23).")))
 
@@ -121,6 +127,8 @@
   (sense by (object-case "G") (gloss "by") (why "With the genitive: the agent, \"by\" (Genesis 26:29 εὐλογητὸς ὑπὸ Κυρίου, \"blessed by [the] Lord\"; Matthew 1:22; 4:1). The generator picks it for a genitive object. It shares \"by\" with κατά of place (Genesis 21:14); English has no other word for the agent.")))
 
 (lemma "ὑποβλέπω" (sense look-askance (actor person) (verb "look askance at" "looked askance at" "looked askance at") (gloss "look askance at" "looked askance at" "looks askance at" "looking askance at") (why "(LXX, supplied.) To look from under the brows (ὑπό + βλέπω), eye with suspicion or jealousy; middle in the same sense: καὶ ἦν Σαοὺλ ὑποβλεπόμενος τὸν Δαυείδ, after the women's song (1 Kingdoms 18:9). \"Look askance at\" keeps it apart from βλέπω \"look\".")))
+
+(lemma "ὑπογράφω" (sense write-below (verb "write below" "wrote below" "written below") (gloss "write below" "wrote below" "written below" "writes below" "writing below") (why "(LXX, supplied.) To write under, subjoin: Ὧν ἐστιν ἀντίγραφον τῆς ἐπιστολῆς τὰ ὑπογεγραμμένα (Esther E:1), the letter's copy that follows. \"Below\" renders ὑπό.")))
 
 (lemma "ὑποδείκνυμι" (sense indicate (gloss "indicate" "indicated" "indicates" "indicating") (why "To show, point out, indicate (Luke 3:7; 6:47; Acts 20:35). 3 Kingdoms 9:20 πάντα τὸν λαὸν τὸν ὑποδεδειγμένον ὑπὸ τοῦ Χετταίου, as Swete prints it, where the Hebrew has the people left of the Amorites: perhaps a corruption of ὑπολελειμμένον. \"Indicate\" keeps it apart from δείκνυμι \"show\" and παραδείκνυμι \"point out\". For the owner.")))
 
@@ -157,6 +165,8 @@
 (lemma "ὑπομιμνῄσκω" (sense remind (gloss "remind" "reminded" "reminds" "reminding") (why "To remind, put in mind (John 14:26; 2 Timothy 2:14): Jehoshaphat son of Ahilud ὑπομιμνήσκων (3 Kingdoms 4:3), the king's recorder. Kept apart from ἀναμιμνῄσκω \"call to mind\".")))
 
 (lemma "ὑπόμνημα" (sense record (gloss "record" "records") (why "(LXX, supplied.) A reminder, a written memorandum, record (ὑπό + μιμνῄσκω \"remind\"): Jehoshaphat ἐπὶ τῶν ὑπομνημάτων (2 Kingdoms 8:16), the king's recorder, \"upon the records\". \"Record\" keeps it apart from μνημόσυνον \"memorial\".")))
+
+(lemma "ὑπομνηματισμός" (sense memorandum (plural "memoranda") (gloss "memorandum" "memoranda") (why "(LXX, supplied.) A making of records, a memorandum (ὑπόμνημα \"record\"): ἐν βιβλίῳ ὑπομνηματισμοῦ τῶν πατέρων σου, the royal record book (2 Esdras 4:15). \"Memorandum\" because ὑπόμνημα has \"record\".")))
 
 (lemma "ὑπομνηματογράφος" (sense recorder (person) (gloss "recorder" "recorders") (why "(LXX, supplied.) A writer of records, the royal recorder (ὑπόμνημα \"memorandum\" + γράφω): τὸν Ἰουὰχ υἱὸν Ἰωὰχ τὸν ὑπομνηματογράφον αὐτοῦ (2 Chronicles 34:8). Traditional English recorder for this office; 4 Kingdoms 18:18 has ὁ ἀναμιμνήσκων for it.")))
 
