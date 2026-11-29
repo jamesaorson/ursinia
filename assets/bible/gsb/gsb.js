@@ -51,6 +51,29 @@
       return m;
     });
   }
+  // Lemma audio (Imperial Koine, made by make gsb/audio): lemma -> [ipa, file].
+  // Missing data (an older build) only hides the play button.
+  function pronunciations() {
+    return get(DATA + "pronunciations.tsv", function (t) {
+      var m = new Map();
+      rows(t).forEach(function (r) {
+        m.set(r[0].normalize("NFC"), [r[1], r[2]]);
+      });
+      return m;
+    }).catch(function () {
+      return new Map();
+    });
+  }
+  var AUDIO = "/assets/bible/gsb/audio/lemma/";
+  var player = null;
+  function play(file) {
+    if (!player) player = new Audio();
+    player.pause();
+    player.src = AUDIO + file;
+    player.play().catch(function () {
+      /* blocked or missing: nothing to do */
+    });
+  }
   function glosses() {
     return get(DATA + "glosses.json", JSON.parse);
   }
@@ -310,7 +333,7 @@
     pinned = pin;
     if (popWord === w) return;
     popWord = w;
-    Promise.all([strongs(), glosses()]).then(function (d) {
+    Promise.all([strongs(), glosses(), pronunciations()]).then(function (d) {
       if (popWord !== w) return;
       var r = w._row;
       var lemma = (r[5] || "").normalize("NFC");
@@ -323,6 +346,19 @@
       head.append(el("b", null, r[3]));
       if (lemma) head.append(" ", el("span", null, "· " + lemma));
       head.lang = "grc";
+      var say = lemma && d[2].get(lemma);
+      if (say) {
+        var listen = line(pop, "say", "");
+        var b = el("button", null, "▶ Listen");
+        b.type = "button";
+        b.setAttribute("aria-label", "Listen to " + lemma + " in Koine Greek");
+        b.title =
+          "The lemma as it sounded in Koine Greek (about the 1st century AD)";
+        b.addEventListener("click", function () {
+          play(say[1]);
+        });
+        listen.append(b, " ", el("span", "ipa", "/" + say[0] + "/"));
+      }
       var facts = [strong, r[7]].filter(Boolean).join(" · ");
       if (facts) line(pop, null, facts);
       if (lex && lex[3]) line(pop, null, "Gloss: " + lex[3]);
@@ -454,7 +490,7 @@
   });
 
   // The popup is at the end of <body>, so Tab is routed by hand: word -> the
-  // popup's links -> the next word.
+  // popup's buttons and links -> the next word.
   var quiet = null; // a word to focus without reopening its popup
   function nextWord(w) {
     for (var n = w.nextElementSibling; n; n = n.nextElementSibling)
@@ -469,7 +505,7 @@
       return;
     }
     if (e.key !== "Tab" || !pop.parentNode) return;
-    var links = pop.querySelectorAll("a");
+    var links = pop.querySelectorAll("a, button");
     var at = document.activeElement;
     if (at === popWord && !e.shiftKey && links.length) {
       e.preventDefault();

@@ -241,6 +241,18 @@ body.c-pos .px,
 .pop .pw {
   font-size: 1.3em;
 }
+.pop .say button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 0.05em 0.5em;
+  cursor: pointer;
+}
+.pop .say .ipa {
+  color: var(--muted);
+}
 
 /* Sticky bar: book and chapter pickers and the display switches. */
 /* The site theme sets body to height: 100%, which would end the sticky bar's
