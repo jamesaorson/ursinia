@@ -35,6 +35,10 @@
     (gloss "timber" "timbers")
     (why "Cut wood, timber for building (Genesis 6:14, ξύλων τετραγώνων, \"squared timbers\" for the ark). \"Tree\" would mislead there.")))
 
-(lemma "ξυρέω" (sense shave (gloss "shave" "shaved" "shaves" "shaving") (why "To shave (Genesis 41:14 ἐξύρησαν αὐτόν, Joseph shaved before he came to Pharaoh; Acts 21:24; 1 Corinthians 11:5-6).")))
+(lemma "ξυλόω" (sense timber (dative "with") (gloss "timber" "timbered" "timbers" "timbering") (why "(LXX, supplied.) To fit with wood, panel (ξύλον): καὶ τὸν οἶκον τὸν μέγαν ἐξύλωσεν ξύλοις κεδρίνοις (2 Chronicles 3:5), he timbered the great house with cedar woods. The verb \"timber\" keeps the tie to ξύλον, whose sense timber has the noun; πτυχή has \"panel\".")))
+
+(lemma "ξυρέω"(sense shave (gloss "shave" "shaved" "shaves" "shaving") (why "To shave (Genesis 41:14 ἐξύρησαν αὐτόν, Joseph shaved before he came to Pharaoh; Acts 21:24; 1 Corinthians 11:5-6).")))
 
 (lemma "ξυρόν" (sense razor (gloss "razor" "razors") (why "(LXX, supplied.) A razor (Numbers 8:7 ἐπελεύσεται ξυρὸν ἐπὶ πᾶν τὸ σῶμα αὐτῶν, the shaving of the Levites; Numbers 6:5), the tool of ξυρέω \"shave\".")))
+
+(lemma "ξυστός" (sense polished (gloss "polished") (why "(LXX, supplied.) Scraped, smoothed, polished (ξύω \"scrape\"), of dressed stone: λατομῆσαι λίθους ξυστούς (1 Chronicles 22:2), to quarry polished stones. Kept apart from τμητός \"hewn\".")))

@@ -2,9 +2,13 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
+(lemma "Θάαθ" (sense name (person) (gloss "Tahath") (why "(LXX, supplied.) Heman's ancestor, υἱοῦ Θάαθ (1 Chronicles 6:37), the Hebrew Tahath. Greek Θάαθ, indeclinable; the same name, traditional English Tahath.")))
+
 (lemma "Θαβασών" (sense name (gloss "Thabason") (why "(LXX, supplied.) A land on the census route, εἰς τὴν Θαβασὼν ἥ ἐστιν Ναδασαί (2 Kingdoms 24:6), where the Hebrew has the land of Tahtim-hodshi; the Greek gives a different name, so the English follows the Greek: Thabason. Indeclinable. For the owner.")))
 
 (lemma "Θαβώρ" (sense name (gloss "Tabor") (why "(LXX, supplied.) Tabor: ἕως τῆς δρυὸς Θαβώρ, \"until the oak of Tabor\" (1 Kingdoms 10:3). Greek Θαβώρ, indeclinable; traditional English Tabor.")))
+
+(lemma "Θάεν" (sense name (person) (gloss "Tahan") (why "(LXX, supplied.) Ephraim's line (1 Chronicles 7:25), the Hebrew Tahan. Greek Θάεν, indeclinable; the same name, traditional English Tahan. Τάναχ (Numbers 26:35) is a Tahan too.")))
 
 (lemma "Θαεσθέν" (sense name (gloss "Thaesthen") (why "(LXX, supplied.) υἱοὺς Ἔδεμ τοὺς ἐν Θαεσθέν (4 Kingdoms 19:12), where the Hebrew has Telassar; the Greek gives another name, so the English follows the Greek: Thaesthen. Indeclinable. For the owner.")))
 
@@ -25,7 +29,12 @@
 
 (lemma "Θαλγαθφελλασάρ" (sense name (person) (gloss "Tiglath-pileser") (why "(LXX, supplied.) The king of Assyria (4 Kingdoms 16:7 πρὸς Θαλγαθφελλασὰρ βασιλέα Ἀσσυρίων); Swete also spells Ἀλγαθφελλασάρ (15:29) and Θαλγαλφελλασάρ (16:10), analyzed as this lemma. Indeclinable; traditional English Tiglath-pileser.")))
 
+(lemma "Θάλεες" (sense name (person) (gloss "Telah") (why "(LXX, supplied.) Ephraim's line (1 Chronicles 7:25), the Hebrew Telah. Greek Θάλεες, indeclinable; the same name, traditional English Telah.")))
+
+(lemma "Θάλεθ" (sense name (person) (gloss "Peleth") (why "(LXX, supplied.) Jonathan's son, of Jerahmeel's line (1 Chronicles 2:33). Greek Θάλεθ, indeclinable, the Hebrew Peleth with θ for φ: read as the same name, traditional English Peleth (as Φάλεθ, Numbers 16:1, another man). For the owner.")))
 (lemma "θάλλω" (sense flourish (gloss "flourish" "flourished" "flourishes" "flourishing") (why "(LXX, supplied.) To bloom, thrive, flourish (Genesis 40:10, the vine flourishing).")))
+
+(lemma "Θαλμή" (sense name (gloss "Thalme") (why "(LXX, supplied.) A town of Manasseh (1 Chronicles 7:29), where the Hebrew has Taanach. Greek Θαλμή, indeclinable, not plainly the same name, so it is transliterated (ει as i): Thalme. For the owner.")))
 
 (lemma "θάλπω" (sense warm (gloss "warm" "warmed" "warms" "warming") (why "To warm, keep warm, of a bird on its nest: ἡ μήτηρ θάλπῃ ἐπὶ τῶν νοσσῶν (Deuteronomy 22:6); figuratively, to cherish, as a nurse her children (1 Thessalonians 2:7; Ephesians 5:29). \"Warm\", the plain sense, for both.")))
 
@@ -56,6 +65,8 @@
   (sense tibni (gloss "Tibni") (why "(LXX, supplied.) Tibni son of Ginath, Omri's rival for the throne: ἥμισυ τοῦ λαοῦ γίνεται ὀπίσω Θαμνεὶ υἱοῦ Γωνάθ (3 Kingdoms 16:21-22). The same Greek spelling as the Timnite; the Hebrew Tibni, traditional English (rule 8), the Greek form differing only as a transcription. Marked by a word override at each occurrence.")))
 
 (lemma "Θαναάχ"(sense name (gloss "Taanach") (why "(LXX, supplied.) ἐν Θαναὰχ ἐπὶ ὕδατι Μεγεδδώ (Judges 5:19), where the kings of Canaan fought. Indeclinable; the same town as Θανάκ (1:27) in another spelling, traditional English Taanach.")))
+(lemma "Θάναι" (sense name (person) (gloss "Thanai") (why "(LXX, supplied.) A Levite overseer of the contributions under Hezekiah (2 Chronicles 31:13), standing where the Hebrew has Mahath. The Greek gives a different name, so the English follows the Greek, transliterated: Thanai. Indeclinable. For the owner.")))
+
 (lemma "Θανάκ" (sense name (gloss "Taanach") (why "(LXX, supplied.) The town Manasseh did not remove (Judges 1:27 οὐδὲ τὴν Θανάκ). Indeclinable; traditional English Taanach. Not Τάναχ \"Tahan\" (Numbers 26:35).")))
 
 (lemma "θαμβέω" (sense be-awestruck (verb "be awestruck" "was awestruck" "been awestruck") (voice active) (intransitive) (gloss "be awestruck" "was awestruck" "were awestruck" "is awestruck" "been awestruck" "being awestruck") (why "To be struck with awe, astounded; here active and intransitive: ἐθάμβησεν ἡ γῆ (1 Kingdoms 14:15), the earth in the panic Jonathan's attack began; Mark 1:27 ἐθαμβήθησαν, 10:24. \"Be awestruck\" keeps it apart from ἐξίστημι \"be amazed\" and ἔκστασις \"trance\", \"astonishment\"."))
@@ -79,6 +90,7 @@
 
 (lemma "Θανθάν" (sense name (person) (gloss "Tartan") (why "(LXX, supplied.) One of the king of Assyria's envoys, τὸν Θανθάν (4 Kingdoms 18:17), the Hebrew Tartan (a title, kept as a name as the KJV does). Greek Θανθάν, indeclinable; traditional English Tartan. For the owner.")))
 
+(lemma "Θαπούς" (sense name (person) (gloss "Tappuah") (why "(LXX, supplied.) A son of Hebron, of Caleb's line (1 Chronicles 2:43 καὶ Θαπούς). Greek Θαπούς, indeclinable, the Hebrew Tappuah: traditional English Tappuah (the name of towns spelled Ταφού and Ἀταφούτ).")))
 (lemma "θάπτω" (sense bury (gloss "bury" "buried" "buries" "burying") (why "To bury (Genesis 23; 25:9-10, Isaac and Ishmael buried Abraham; Matthew 8:21; 1 Corinthians 15:4).")))
 
 (lemma "Θάρα" (sense name (gloss "Terah") (why "Abram's father (Genesis 11:24-32; Luke 3:34, Θάρα), traditional English Terah.")))
@@ -87,6 +99,7 @@
 
 (lemma "Θαραβαάμ" (sense name (gloss "Tharabaam") (why "(LXX, supplied.) A town of the wilderness (Joshua 15:61), where the Hebrew has Middin. Greek Θαραβαάμ, indeclinable, a different name, so the Greek is transliterated, Tharabaam. For the owner.")))
 
+(lemma "Θαράμ" (sense name (person) (gloss "Tharam") (why "(LXX, supplied.) A son of Caleb's concubine Maacah (1 Chronicles 2:48 καὶ τὸν Θαράμ), where the Hebrew has Tirhanah. The Greek gives a different, shorter name, so it is transliterated, Tharam. Indeclinable. For the owner.")))
 (lemma "Θαρεηλά" (sense name (gloss "Taralah") (why "(LXX, supplied.) A town of Benjamin (Joshua 18:27), the Hebrew Taralah; indeclinable; traditional English Taralah.")))
 
 (lemma "Θαρθάκ" (sense name (gloss "Tartak") (why "(LXX, supplied.) τὴν Θαρθάκ (4 Kingdoms 17:31), the Hebrew Tartak. Greek Θαρθάκ, indeclinable; traditional English Tartak.")))
@@ -111,7 +124,11 @@
 
 (lemma "Θαφθώθ" (sense name (gloss "Tappuah") (why "(LXX, supplied.) ἐπὶ πηγὴν Θαφθώθ (Joshua 17:7), the Hebrew En-tappuah, with πηγή for En; Swete prints Θαφέθ in 17:8 for the same place. Indeclinable; traditional English Tappuah, as Ἀταφούτ.")))
 
-(lemma "Θεησοῦς" (sense name (gloss "Theesus") (why "(LXX, supplied.) A son born to David in Jerusalem, in the Greek's second list of names (2 Kingdoms 5:16). Greek Θεησοῦς, indeclinable here. For the owner: the English transcribes the Greek, Theesus; it may answer to Ἐλεισοῦς \"Elishua\" of the first list, but the Greek name differs clearly.")))
+(lemma "Θαχχειά" (sense name (gloss "Thacchia") (why "(LXX, supplied.) A Levite town of Zebulun (1 Chronicles 6:77), where the Hebrew has Tabor. Greek Θαχχειά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Thacchia. For the owner.")))
+
+(lemma "θεάομαι" (sense behold (verb "behold" "beheld" "beheld") (gloss "behold" "beheld" "beholds" "beholding") (why "To look at, view attentively: Ahaziah went down θεᾶσθαι τὸν Ἰωράμ (2 Chronicles 22:6), to see Joram in his sickness; John 1:14 ἐθεασάμεθα τὴν δόξαν αὐτοῦ; Matthew 6:1. \"Behold\" keeps it apart from ὁράω \"see\" and θεωρέω \"view\". (LXX form supplied.)")))
+
+(lemma "Θεησοῦς"(sense name (gloss "Theesus") (why "(LXX, supplied.) A son born to David in Jerusalem, in the Greek's second list of names (2 Kingdoms 5:16). Greek Θεησοῦς, indeclinable here. For the owner: the English transcribes the Greek, Theesus; it may answer to Ἐλεισοῦς \"Elishua\" of the first list, but the Greek name differs clearly.")))
 
 (lemma "Θεθήρ" (sense name (gloss "Thether") (why "(LXX, supplied.) A town of the group the Greek alone gives (Joshua 15:59a); no Hebrew counterpart, so the Greek is transliterated, Thether. For the owner: perhaps Bether.")))
 
@@ -122,6 +139,8 @@
 (lemma "θεῖος" (sense divine (gloss "divine") (why "Of God, divine (Exodus 31:3 and 35:31 πνεῦμα θεῖον σοφίας, filling Bezalel; 2 Peter 1:3-4 τῆς θείας δυνάμεως, θείας φύσεως; Acts 17:29 τὸ θεῖον). Its neuter θεῖον is spelled like θεῖον \"sulfur\": choose this lemma by word override where the adjective is meant. (LXX form supplied.)")))
 
 (lemma "Θαρσίς" (sense name (gloss "Tarshish") (why "(LXX, supplied.) Javan's son (Genesis 10:4), Greek Θαρσίς; traditional English Tarshish.")))
+
+(lemma "θάρσος" (sense courage (gloss "courage") (why "Boldness, confidence, courage (θαρσέω \"take courage\"): Hanani to Asa of the Ethiopians and Libyans, ἦσαν εἰς δύναμιν πολλὴν εἰς θάρσος (2 Chronicles 16:8); Acts 28:15 ἔλαβε θάρσος. \"Courage\" because παρρησία has \"boldness\".")))
 
 (lemma "Θειμάθ" (sense name (gloss "Thimath") (why "(LXX, supplied.) One of the towns David sends spoil to, τοῖς ἐν Θειμάθ (1 Kingdoms 30:29), with Κειμάθ and Σαφέκ not in the Hebrew list; transliterated, Thimath. Indeclinable. For the owner.")))
 
@@ -170,6 +189,8 @@
 
 (lemma "θεοσεβής" (sense pious (gloss "pious") (why "Revering God, pious (Exodus 18:21, ἄνδρας δυνατούς, θεοσεβεῖς, the judges Jethro advises; John 9:31). \"Pious\", the adjective of θεοσέβεια \"piety\", for the same reason: the gloss does not name God, whom the Greek names only inside the compound.")))
 
+(lemma "Θερά" (sense name (person) (gloss "Thera") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:37), where the Hebrew has Ithran. Greek Θερά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Thera. For the owner.")))
+
 (lemma "θεράπαινα" (sense handmaid (person) (gloss "handmaid" "handmaids") (why "(LXX, supplied.) A female attendant, handmaid, the feminine of θεράπων (Exodus 21:20-32 alongside παιδίσκη; 21:26 τὸν ὀφθαλμὸν τῆς θεραπαίνης αὐτοῦ). Kept apart from παιδίσκη \"maidservant\", δούλη \"bondwoman\" and οἰκέτις \"housemaid\".")))
 
 (lemma "θεραπεία" (sense retinue (gloss "retinue") (why "Service, and so the body of servants in attendance, a household (Genesis 45:16, Pharaoh and his retinue; Luke 12:42 τῆς θεραπείας αὐτοῦ). \"Healing\" (Luke 9:11; Revelation 22:2) will be its own sense. \"Retinue\" keeps it apart from οἶκος \"house\".")))
@@ -182,8 +203,11 @@
 
 (lemma "Θελαμείν" (sense name (gloss "Talmai") (why "(LXX, supplied.) Talmai, one of the three of the race of Anak at Hebron (Numbers 13:22). Greek Θελαμείν, indeclinable; the Greek spelling differs a little, the same man, so traditional English Talmai.")))
 
+(lemma "θέλησις" (sense willingness (gloss "willingness") (why "(LXX, supplied.) A willing, the act of the will (θέλω): Judah ἐν πάσῃ θελήσει ἐζήτησαν αὐτόν (2 Chronicles 15:15), seeking the Lord with all their will; Hebrews 2:4 κατὰ τὴν αὐτοῦ θέλησιν. \"Willingness\" because θέλημα has \"will\".")))
+
 (lemma "Θεργαμά" (sense name (gloss "Togarmah") (why "(LXX, supplied.) Gomer's son (Genesis 10:3), Greek Θεργαμά; traditional English Togarmah.")))
 
+(lemma "Θερέε" (sense name (person) (gloss "Tarea") (why "(LXX, supplied.) Son of Mica, of Saul's line (1 Chronicles 8:35; Θαράχ at 9:41). Greek Θερέε, indeclinable, a spelling of the same name as the Hebrew; traditional English Tarea.")))
 (lemma "Θερμά" (sense name (gloss "Therma") (why "(LXX, supplied.) ἀπὸ βορρᾶ Θερμά (Joshua 16:6), a name with no plain counterpart in the Hebrew. Greek Θερμά, indeclinable; transliterated, Therma. For the owner.")))
 
 (lemma "Θερμαί" (sense name (gloss "Thermai") (why "(LXX, supplied.) A city Solomon built in the wilderness, τὴν Θερμαί (3 Kingdoms 2:46d), where the Hebrew (1 Kings 9:18) has Tamar (Tadmor). The Greek gives a different name, so it is transliterated, Thermai, kept apart from Θερμά (Joshua 16:6). Indeclinable. For the owner.")))
@@ -274,11 +298,17 @@
 
 (lemma "θνῄσκω" (sense die (intransitive) (gloss "die" "died" "dies" "dying") (why "To die; in the perfect, to be dead (Genesis 50:15 τέθνηκεν ὁ πατὴρ αὐτῶν, \"their father has died\"; Matthew 2:20; Luke 8:49; John 11:44). The simple verb of ἀποθνῄσκω, which also has \"die\": the English cannot tell the two apart, and the Greek difference is slight. (LXX form supplied.)")))
 
+(lemma "Θοαδά" (sense name (person) (gloss "Thoada") (why "(LXX, supplied.) A wife of Ashhur (1 Chronicles 4:5), where the Hebrew has Naarah. The Greek gives a different name, so it is transliterated, Thoada. Indeclinable. For the owner.")))
+
 (lemma "Θοαλμεί" (sense name (gloss "Talmai") (why "(LXX, supplied.) One of the three sons of Anak, τὸν Σουσεὶ καὶ Θοαλμεὶ καὶ τὸν Ἀχειμά (Joshua 15:14). Greek Θοαλμεί, indeclinable; traditional English Talmai.")))
 
 (lemma "Θόβελ"(sense name (gloss "Tubal") (why "(LXX, supplied.) Genesis 4:22: Greek Θόβελ where the Hebrew has Tubal-cain; the Greek name is Tubal alone.")))
 
+(lemma "Θοεδομόρ" (sense name (gloss "Tadmor") (why "(LXX, supplied.) A city Solomon built, τὴν Θοεδομὸρ ἐν τῇ ἐρήμῳ (2 Chronicles 8:4), the Hebrew Tadmor. Indeclinable; the Greek keeps the letters of Tadmor (t-d-m-r), so traditional English Tadmor. 3 Kingdoms 2:46d has Θερμαί \"Thermai\" for the city of the wilderness, a different Greek name. For the owner.")))
+
 (lemma "Θόκε" (sense name (gloss "Tohu") (why "(LXX, supplied.) Elkanah's ancestor, υἱοῦ Θόκε (1 Kingdoms 1:1), where the Hebrew has Tohu (Toah in 1 Chronicles 6:34): Greek Θόκε, indeclinable, the same man and near the same name, so traditional English Tohu.")))
+
+(lemma "Θόκκα" (sense name (gloss "Thokka") (why "(LXX, supplied.) A village of Simeon (1 Chronicles 4:32), where the Hebrew has Tochen. The Greek lacks the final ν, so it is transliterated, Thokka. Indeclinable. For the owner.")))
 
 (lemma "Θολμαίλημ" (sense name (person) (gloss "Talmai") (why "(LXX, supplied.) King of Geshur, son of Ammihud (Ἐμιούδ), to whom Absalom fled (2 Kingdoms 13:37), Greek Θολμαίλημ as Swete prints it, where the Hebrew has Talmai: Θολμαι- is that name, the ending -λημ unexplained. Not the Anakite Θολμείν. For the owner: traditional English Talmai chosen; the Greek form may be followed instead.")))
 
@@ -287,6 +317,8 @@
 (lemma "Θομμεί" (sense name (person) (gloss "Talmai") (why "(LXX, supplied.) The king of Geshur, father of Absalom's mother Maacah (2 Kingdoms 3:3 θυγατρὸς Θομμεὶ βασιλέως Γεσείρ). Greek Θομμεί, indeclinable. For the owner: the Hebrew is Talmai (Θολμείν, Θελαμείν elsewhere); read as the same name with μμ for λμ, so traditional English Talmai.")))
 
 (lemma "θορυβέω" (sense be-in-uproar (voice active) (intransitive) (verb "be in uproar" "was in uproar" "been in uproar") (gloss "be in uproar" "is in uproar" "are in uproar" "was in uproar" "were in uproar" "been in uproar" "being in uproar") (why "To make a din; middle and passive, to be thrown into confusion, be in uproar (θόρυβος \"uproar\"): the crowd θορυβούμενον at Jairus's house (Matthew 9:23; Mark 5:39; Acts 20:10 μὴ θορυβεῖσθε); Judges 3:26 Ehud escaped ἕως ἐθορυβοῦντο, while Eglon's servants were in confusion. The active \"set in uproar\" (Acts 17:5) will be its own sense. (LXX form supplied.)")))
+
+(lemma "Θουλάεμ" (sense name (gloss "Thulaem") (why "(LXX, supplied.) A town of Simeon (1 Chronicles 4:29), where the Hebrew has Tolad. The Greek ends in μ for the Hebrew d, so it is transliterated with ου written u, Thulaem. Indeclinable. For the owner.")))
 
 (lemma "Θούου" (sense name (person) (gloss "Toi") (why "(LXX, supplied.) Toi, king of Hamath, who sent his son to greet David (2 Kingdoms 8:9 Θούου ὁ βασιλεὺς Ἡμάθ; 8:10 Swete prints Θόου). Greek indeclinable, the same name; traditional English Toi.")))
 
@@ -320,6 +352,8 @@
 
 (lemma "θυμίαμα" (sense incense (gloss "incense" "incenses") (why "(LXX, supplied.) Incense, sweet spice for burning (Genesis 43:11, among the gifts for Joseph; Luke 1:10-11; Revelation 5:8).")))
 
+(lemma "θυμιατήριον" (sense censer (gloss "censer" "censers") (why "A vessel for burning incense (θυμιάω \"burn incense\"): Uzziah ἐν τῇ χειρὶ αὐτοῦ τὸ θυμιατήριον τοῦ θυμιάσαι (2 Chronicles 26:19); Hebrews 9:4. (LXX form supplied.)")))
+
 (lemma "θυμιάω" (sense burn-incense (verb "burn incense" "burned incense" "burned incense") (gloss "burn incense" "burned incense" "burns incense" "burning incense") (why "To burn incense, offer it by burning (Exodus 30:7-8, Aaron θυμιάσει on the altar of incense; 40:27; Luke 1:9 τοῦ θυμιᾶσαι, Zechariah). \"Burn incense\" names the act; the noun θυμίαμα is \"incense\". Tabernacle term. (LXX form supplied.)"))
   (sense burn-as-incense (verb "burn as incense" "burned as incense" "burned as incense") (gloss "burn as incense" "burned as incense" "burns as incense" "burning as incense") (why "Of the thing burned, in the passive: πρὶν θυμιαθῆναι τὸ στέαρ, \"before the fat's being burned as incense\"; Θυμιαθήτω πρῶτον τὸ στέαρ (1 Kingdoms 2:15-16). The passive of \"burn incense\" cannot take the fat as its subject; the same act, said of what goes up in smoke.")))
 
@@ -330,6 +364,8 @@
 (lemma "θύρα" (sense door (gloss "door" "doors") (why "Door (Genesis 6:16; John 10:7-9).")))
 
 (lemma "θυρεός" (sense long-shield (owner person) (gloss "long shield" "long shields") (why "(LXX form supplied.) A large oblong shield, shaped like a door (θύρα): ἐκεῖ προσωχθίσθη θυρεὸς δυνατῶν· θυρεὸς Σαοὺλ οὐκ ἐχρίσθη ἐν ἐλαίῳ (2 Kingdoms 1:21); Ephesians 6:16 τὸν θυρεὸν τῆς πίστεως. \"Long shield\" keeps it apart from ἀσπίς \"shield\", the round one.")))
+
+(lemma "θυρεοφόρος" (sense long-shield-bearer (person) (gloss "long-shield bearer" "long-shield bearers") (why "(LXX, supplied.) One carrying a long shield (θυρεός \"long shield\" + φέρω): υἱοὶ Ἰούδα θυρεωφόροι καὶ δορατοφόροι (1 Chronicles 12:24, Swete's ω spelling). \"Long-shield bearer\" keeps the English of θυρεός.")))
 
 (lemma "θυρίς" (sense window (gloss "window" "windows") (why "A small opening, window (Genesis 8:6, Noah opened the window of the ark; Acts 20:9; 2 Corinthians 11:33). Kept apart from θύρα \"door\".")))
 
@@ -352,3 +388,5 @@
 (lemma "Θωλαεί" (sense name (gloss "Tolaite") (why "(LXX, supplied.) The clan of Tola (Θωλά), δῆμος ὁ Θωλαεί (Numbers 26:23); traditional English Tolaites.")))
 
 (lemma "θώραξ" (sense breastplate (owner person) (gloss "breastplate" "breastplates") (why "A breastplate, armor for the chest (1 Kingdoms 17:5 θώρακα ἁλυσιδωτόν, Goliath's chain armor, weighing five thousand shekels; Ephesians 6:14 τὸν θώρακα τῆς δικαιοσύνης; Revelation 9:9). (LXX form supplied.)")))
+
+(lemma "Θωσαθεί" (sense name (gloss "Hushathite") (why "(LXX, supplied.) Sibbecai's clan name: ἐπάταξεν Σοβοχαὶ Θωσαθεί τὸν Σαφούτ (1 Chronicles 20:4). Greek Θωσαθεί, indeclinable, the Hebrew Hushathite in Greek letters (θ for the guttural); traditional English Hushathite. 2 Kingdoms 21:18 has another spelling, Ἁστατωθεί, kept as its own lemma.")))

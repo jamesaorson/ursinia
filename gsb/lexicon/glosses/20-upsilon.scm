@@ -46,6 +46,10 @@
 
 (lemma "ὑμνέω" (sense hymn (gloss "hymn" "hymned" "hymns" "hymning") (why "To sing a hymn to, praise in song (Matthew 26:30; Acts 16:25; Hebrews 2:12): the Philistines ὕμνησαν τὸν θεὸν αὐτῶν (Judges 16:24). (LXX form supplied.)")))
 
+(lemma "ὕμνος" (sense hymn (gloss "hymn" "hymns") (why "A song of praise, hymn: the Levites praised ἐν ὕμνοις Δαυεὶδ διὰ χειρὸς αὐτῶν (2 Chronicles 7:6); Ephesians 5:19; Colossians 3:16. The noun of ὑμνέω, which has the verb \"hymn\": the same English word for noun and verb of one family.")))
+
+(lemma "ὑμνῳδέω" (sense sing-hymns (intransitive) (verb "sing hymns" "sang hymns" "sung hymns") (gloss "sing hymns" "sang hymns" "sung hymns" "sings hymns" "singing hymns") (why "(LXX, supplied.) To sing hymns (ὕμνος + ᾠδή): πάντες οὗτοι ... ὑμνῳδοῦντες ἐν οἴκῳ θεοῦ (1 Chronicles 25:6). Kept apart from ὑμνέω \"hymn\" and ᾄδω \"sing\"; the phrase shares \"sing\" with ᾄδω, unavoidably.")))
+
 (lemma "ὑπάγω"(sense draw-back (verb "draw back" "drew back" "drawn back") (gloss "draw back" "drew back" "drawn back" "draws back" "drawing back") (why "To lead under, draw away; transitive in Exodus 14:21 (ὑπήγαγεν Κύριος τὴν θάλασσαν ἐν ἀνέμῳ νότῳ βιαίῳ, the Lord drew the sea back with the wind). The New Testament's intransitive \"go away\" (John 7:33) will be its own sense.")))
 
 (lemma "ὑπακοή" (sense obedience (gloss "obedience" "obediences") (why "A listening under, obedience, the noun of ὑπακούω \"obey\" (Romans 5:19; 2 Corinthians 10:5). In 2 Kingdoms 22:36 ἡ ὑπακοή σου ἐπλήθυνέν με is God's hearkening to David; the gloss keeps the noun with its verb. (LXX form supplied.)")))
@@ -55,6 +59,8 @@
 (lemma "ὕπανδρος" (sense married (gloss "married") (why "Under a husband (ὑπό + ἀνήρ), married, of a wife (Numbers 5:20, 29 ὕπανδρος οὖσα \"being married\"; Romans 7:2 ἡ ὕπανδρος γυνή). \"Married\" keeps it apart from ἀνήρ \"man\".")))
 
 (lemma "ὑπάντησις" (sense encounter (with-preposition "εἰς" for) (gloss "encounter" "encounters") (why "(LXX, supplied.) A going to meet, the noun of ὑπαντάω \"meet\": ἐξεπορεύετο εἰς ὑπάντησιν (Judges 11:34), Jephthah's daughter coming out to meet him; Matthew 8:34; 25:1; John 12:13. It shares \"encounter\" with ἀπάντησις, the same word with another prefix, as ἀπαντή does; συνάντησις has \"meeting\".")))
+
+(lemma "ὕπαρξις" (sense estate (gloss "estate" "estates") (why "(LXX, supplied.) What one has, property, the noun of ὑπάρχω \"belong\": ταῦτα ἀπὸ τῆς ὑπάρξεως τοῦ βασιλέως (2 Chronicles 35:7), the king's gift of animals; Acts 2:45; Hebrews 10:34. \"Estate\" because \"possessions\" is κατάσχεσις's, \"property\" κτῆσις's and \"belongings\" ἀπαρτία's.")))
 
 (lemma "ὑπάρχω" (sense belong (gloss "belong" "belonged" "belongs" "belonging") (why "To be at hand, exist; τὰ ὑπάρχοντα with a genitive, what belongs to someone, possessions (Genesis 12:5; Luke 8:3; 12:15). \"Belong\" so the participle reads \"the [things] belonging\"; \"be\" is εἰμί's."))
   (sense exist (intransitive) (gloss "exist" "existed" "exists" "existing") (why "To be in existence, be there (Genesis 42:13, 32 ὁ δὲ ἕτερος οὐχ ὑπάρχει, the brothers' word for Joseph, \"the other does not exist\"; Luke 16:23; Acts 2:30). Chosen by word override.")))
@@ -67,6 +73,8 @@
   (sense regarding (gloss "regarding") (why "With the genitive of a topic: about, regarding: καὶ ἐλάλησεν ὑπὲρ τῶν ξύλων (3 Kingdoms 4:33), Solomon's sayings on the trees, then περὶ τῶν κτηνῶν; 2 Corinthians 8:23 ὑπὲρ Τίτου. \"On behalf of\" would make him plead for the trees; \"regarding\" keeps it apart from περί \"concerning\" and ὡσεί \"about\". Chosen by word override.")))
 
 (lemma "ὑπεξαιρέω" (sense withhold (verb "withhold" "withheld" "withheld") (gloss "withhold" "withheld" "withholds" "withholding") (why "(LXX, supplied.) To take out from under, except, keep back for oneself (Genesis 39:9, nothing withheld from Joseph except Potiphar's wife). \"Withhold\" because \"keep back\" is κωλύω's.")))
+
+(lemma "ὑπεραίρω" (sense lift-above (verb "lift above" "lifted above" "lifted above") (gloss "lift above" "lifted above" "lifts above" "lifting above") (why "(LXX, supplied.) To raise over, exalt; passive, to be exalted: of Hezekiah, καὶ ὑπερήρθη κατ’ ὀφθαλμοὺς πάντων τῶν ἐθνῶν (2 Chronicles 32:23); 2 Corinthians 12:7 ἵνα μὴ ὑπεραίρωμαι. \"Lift above\" because ἐπαίρω has \"lift up\" and ἀνυψόω \"exalt\".")))
 
 (lemma "ὑπεράνω" (sense high-above (gloss "high above") (why "Up over, high above (ὑπέρ + ἄνω): δώσει σε Κύριος ὁ θεός σου ὑπεράνω ἐπὶ πάντα τὰ ἔθνη τῆς γῆς (Deuteronomy 28:1); Ephesians 1:21; 4:10; Hebrews 9:5. \"High above\" keeps it apart from ἐπάνω and ἄνω. (LXX form supplied.)")))
 
@@ -83,6 +91,8 @@
 (lemma "ὑπερηφανία" (sense arrogance (gloss "arrogance") (why "Haughtiness, arrogance (Exodus 18:21, ἄνδρας ... μισοῦντας ὑπερηφανίαν; Mark 7:22). (LXX form supplied.)")))
 
 (lemma "ὑπερισχύω" (sense overpower (genitive "") (gloss "overpower" "overpowered" "overpowers" "overpowering") (why "(LXX, supplied.) To be stronger, prevail over (Genesis 49:26, the blessings of your father ὑπερίσχυσεν above the blessings of lasting mountains). \"Overpower\" because ὑπερέχω has \"surpass\" and ἐπικρατέω \"prevail\".")))
+
+(lemma "ὑπερμεγέθης" (sense huge (gloss "huge") (why "(LXX, supplied.) Exceedingly great in size (ὑπέρ + μέγεθος): ἦν ἀνὴρ ὑπερμεγέθης (1 Chronicles 20:6), the man of Gath with six fingers on each hand, where the Hebrew has \"a man of stature\". One English word for the compound, kept apart from μέγας \"great\".")))
 
 (lemma "ὑπέρογκος" (sense excessive (gloss "excessive") (why "Of excessive size, too great, too weighty (Exodus 18:22, 26, τὸ ῥῆμα τὸ ὑπέρογκον, the cases too hard for the lower judges; 2 Peter 2:18; Jude 16, \"swelling\" words).")))
 
@@ -114,6 +124,8 @@
 
 (lemma "ὑποδείκνυμι" (sense indicate (gloss "indicate" "indicated" "indicates" "indicating") (why "To show, point out, indicate (Luke 3:7; 6:47; Acts 20:35). 3 Kingdoms 9:20 πάντα τὸν λαὸν τὸν ὑποδεδειγμένον ὑπὸ τοῦ Χετταίου, as Swete prints it, where the Hebrew has the people left of the Amorites: perhaps a corruption of ὑπολελειμμένον. \"Indicate\" keeps it apart from δείκνυμι \"show\" and παραδείκνυμι \"point out\". For the owner.")))
 
+(lemma "ὑποδέω" (sense shoe (object person) (verb "shoe" "shod" "shod") (gloss "shoe" "shod" "shoes" "shoeing") (why "(LXX form supplied.) To bind on sandals, put shoes on someone (ὑπόδημα): the captives clothed καὶ ὑπέδησαν αὐτούς (2 Chronicles 28:15); Mark 6:9; Ephesians 6:15.")))
+
 (lemma "ὑπόδημα" (sense sandal (owner person) (gloss "sandal" "sandals") (why "A sandal, shoe (Genesis 14:23, a sandal's thong; Mark 1:7, the strap of whose sandals).")))
 
 (lemma "ὑποδύτης" (sense undergarment (gloss "undergarment" "undergarments") (why "(LXX, supplied.) A garment one slips into, worn under (ὑπό + δύω): the high priest's ὑποδύτης ποδήρης ὅλος ὑακίνθινος \"foot-length undergarment all blue\" (Exodus 28:31-34), the robe of the Hebrew. \"Undergarment\" keeps it apart from στολή \"robe\", χιτών \"tunic\" and ἱμάτιον. Use this English in every tabernacle chapter.")))
@@ -131,6 +143,8 @@
 
 (lemma "ὑποκάτωθεν" (sense from-under (gloss "from under") (why "(LXX, supplied.) From beneath, from under, with the genitive (Deuteronomy 9:14, ἐξαλείψω τὸ ὄνομα αὐτῶν ὑποκάτωθεν τοῦ οὐρανοῦ). ὑποκάτω \"under\" with -θεν \"from\".")))
 
+(lemma "ὑπολαμβάνω" (sense think (verb "think" "thought" "thought") (gloss "think" "thought" "thinks" "thinking") (why "To take up; to take a thing as so, suppose, think: ὅτι ἐὰν ὑπολάβῃς κατισχῦσαι ἐν τούτοις (2 Chronicles 25:8); Luke 7:43 Ὑπολαμβάνω ὅτι ᾧ τὸ πλεῖον. \"Think\" keeps it apart from οἴομαι \"suppose\"; the New Testament's \"take up\" (Acts 1:9) and \"reply\" (Luke 10:30) will be their own senses. (LXX form supplied.)")))
+
 (lemma "ὑπόλειμμα" (sense residue (gloss "residue" "residues") (why "What is left over, a residue (ὑπολείπω \"leave remaining\"): Ἰδοὺ ὑπόλιμμα, the portion kept back for Saul (1 Kingdoms 9:24, Swete ὑπόλιμμα, ι for ει); Romans 9:27 τὸ ὑπόλειμμα σωθήσεται. \"Residue\" keeps it apart from κατάλειμμα \"remnant\", κατάλειψις \"remainder\" and ἐπίλοιπος \"leftover\".")))
 
 (lemma "ὑπολείπω" (sense reserve (gloss "reserve" "reserved" "reserves" "reserving") (why "To leave remaining; middle, to keep back for oneself, reserve (Genesis 27:36 Οὐχ ὑπελείπου μοι εὐλογίαν, \"Were you not reserving for me [a] blessing?\"; Romans 11:3 quoting 1 Kings 19:10, \"I was left\"). \"Reserve\" keeps it apart from καταλείπω \"leave\". The middle is rendered active. (LXX form supplied.)"))
@@ -144,7 +158,11 @@
 
 (lemma "ὑπόμνημα" (sense record (gloss "record" "records") (why "(LXX, supplied.) A reminder, a written memorandum, record (ὑπό + μιμνῄσκω \"remind\"): Jehoshaphat ἐπὶ τῶν ὑπομνημάτων (2 Kingdoms 8:16), the king's recorder, \"upon the records\". \"Record\" keeps it apart from μνημόσυνον \"memorial\".")))
 
-(lemma "ὑποπυρρίζω" (sense turn-reddish (intransitive) (verb "turn reddish" "turned reddish" "turned reddish") (gloss "turn reddish" "turned reddish" "turns reddish" "turning reddish") (why "(LXX, supplied.) To be slightly red (ὑπο- \"somewhat\" + πυρρίζω \"turn red\"), of a healed burn: ὑποπυρρίζον ἢ ἔκλευκον (Leviticus 13:24).")))
+(lemma "ὑπομνηματογράφος" (sense recorder (person) (gloss "recorder" "recorders") (why "(LXX, supplied.) A writer of records, the royal recorder (ὑπόμνημα \"memorandum\" + γράφω): τὸν Ἰουὰχ υἱὸν Ἰωὰχ τὸν ὑπομνηματογράφον αὐτοῦ (2 Chronicles 34:8). Traditional English recorder for this office; 4 Kingdoms 18:18 has ὁ ἀναμιμνήσκων for it.")))
+
+(lemma "ὑπομονή" (sense endurance (gloss "endurance") (why "Steadfast remaining, endurance (Luke 21:19; Romans 5:3-4; Hebrews 12:1): ὡς σκιὰ αἱ ἡμέραι ἡμῶν ἐπὶ γῆς καὶ οὐκ ἔστιν ὑπομονή (1 Chronicles 29:15), our days have no abiding.")))
+
+(lemma "ὑποπυρρίζω"(sense turn-reddish (intransitive) (verb "turn reddish" "turned reddish" "turned reddish") (gloss "turn reddish" "turned reddish" "turns reddish" "turning reddish") (why "(LXX, supplied.) To be slightly red (ὑπο- \"somewhat\" + πυρρίζω \"turn red\"), of a healed burn: ὑποπυρρίζον ἢ ἔκλευκον (Leviticus 13:24).")))
 
 (lemma "ὑπόστασις" (sense substance (gloss "substance" "substances") (why "What stands under, a foundation, substance; and so what one must bear up under: Deuteronomy 1:12 πῶς δυνήσομαι μόνος φέρειν τὸν κόπον ὑμῶν καὶ τὴν ὑπόστασιν ὑμῶν; Hebrews 1:3; 11:1; 2 Corinthians 9:4. \"Substance\" keeps the word's own image in both testaments.")))
 
@@ -179,7 +197,9 @@
 (lemma "ὑστερέω" (sense lag-behind (verb "lag behind" "lagged behind" "lagged behind") (gloss "lag behind" "lagged behind" "lags behind" "lagging behind") (why "To come later, be behind, fall behind (ὕστερος \"later\"): the unclean men μὴ οὖν ὑστερήσωμεν προσενέγκαι τὸ δῶρον, \"shall we then lag behind to bring near the gift?\" (Numbers 9:7, 13). \"Lag behind\" keeps it apart from ἀπολείπω \"fall short\"; the New Testament's \"lack\" (Matthew 19:20; Romans 3:23) may become its own sense. (LXX form supplied.)")))
 
 (lemma "ὑστέρημα" (sense deficiency (gloss "deficiency" "deficiencies") (why "What is lacking, a shortfall (ὑστερέω): of the land of Laish, τόπος ὅπου οὐκ ἔστιν ἐκεῖ ὑστέρημα παντὸς ῥήματος (Judges 18:10); Luke 21:4; Colossians 1:24. \"Deficiency\" because ἔνδεια has \"want\" and the verbs ἐνδέομαι, ἐπιδέομαι \"lack\".")))
-(lemma "ὑφαίνω" (sense weave (verb "weave" "wove" "woven") (gloss "weave" "wove" "woven" "weaves" "weaving") (why "(LXX, supplied.) To weave (Exodus 35:35 τὰ ὑφαντὰ καὶ ποικιλτὰ ὑφᾶναι, Bezalel and Oholiab; compare Luke 12:27 in some texts). The simple verb of καθυφαίνω \"weave in\" and συνυφαίνω \"weave together\", and of ὑφάντης \"weaver\"; its participle \"woven\" is also the English of the verbal adjective ὑφαντός, unavoidably, and \"weaving\" that of ὕφασμα. Tabernacle term.")))
+(lemma "ὕστερος" (sense latter (gloss "latter") (why "Later, last of two (Matthew 21:31; 1 Timothy 4:1): οἱ λόγοι ... οἱ πρότεροι καὶ οἱ ὕστεροι (1 Chronicles 29:29), the former and the latter, against πρότερος \"former\".")))
+
+(lemma "ὑφαίνω"(sense weave (verb "weave" "wove" "woven") (gloss "weave" "wove" "woven" "weaves" "weaving") (why "(LXX, supplied.) To weave (Exodus 35:35 τὰ ὑφαντὰ καὶ ποικιλτὰ ὑφᾶναι, Bezalel and Oholiab; compare Luke 12:27 in some texts). The simple verb of καθυφαίνω \"weave in\" and συνυφαίνω \"weave together\", and of ὑφάντης \"weaver\"; its participle \"woven\" is also the English of the verbal adjective ὑφαντός, unavoidably, and \"weaving\" that of ὕφασμα. Tabernacle term.")))
 
 (lemma "ὑφάντης" (sense weaver (person) (gloss "weaver" "weavers") (why "(LXX, supplied.) A weaver: ἔργον ὑφάντου \"work of weaver\" (Exodus 26:1, 31; 28:6, 32), and with ποικιλτής ἔργον ὑφάντου ποικιλτοῦ \"work of weaver, of embroiderer\" (28:6). The agent noun of ὑφαίνω \"weave\"; ὕφασμα is \"weaving\". Use this English in every tabernacle chapter.")))
 

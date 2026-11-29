@@ -62,7 +62,7 @@
     ("hand" 37)
     ("of his" 40)
     ("bondmen" (38 absorbed) (39 bondman "δοῦλος"))
-    ("of the prophets." 41 42)))
+    ("the prophets." 41 42)))
 
 (verse 3
   (status draft)

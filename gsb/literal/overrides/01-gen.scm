@@ -618,7 +618,7 @@
 (word "gen.48.9#23" (tag "V-AAS-1S") (why "ἵνα εὐλογήσω: aorist subjunctive \"may bless\", not the future."))
 (word "gen.48.11#18" (sense also) (why "ἔδειξέν μοι ὁ θεὸς καὶ τὸ σπέρμα σου: \"showed me also your seed\"; \"to me and your seed\" made the seed a receiver."))
 (word "gen.48.13#27" (subject "") (why "Ἰωσήφ, with λαβών, is the stated subject of ἤγγισεν; no pronoun."))
-(word "gen.48.16#10" (subject "") (why "εὐλογῆσαι: its subjects are the nominatives before it (ὁ θεός ..., ὁ κύριος ..., ὁ ἄγγελος ...); no pronoun."))
+(word "gen.48.16#10" (tag "V-AAO-3S") (subject "") (why "εὐλογῆσαι: the optative of wish \"may he bless\" (the form row lists the commoner infinitive first); its subjects are the nominatives before it (ὁ θεός ..., ὁ κύριος ..., ὁ ἄγγελος ...); no pronoun."))
 (word "gen.48.18#10" (after "[is]") (why "οὗτος γὰρ ὁ πρωτότοκος is verbless."))
 (word "gen.48.19#24" (english "than him/it") (why "μείζων αὐτοῦ, genitive of comparison: \"greater than him/it\", not \"greater of it\" (rule fault)."))
 (word "gen.48.19#29" (english "his/its") (why "αἰτοῦ (for αὐτοῦ) is the younger brother, not λαόν: the open form."))

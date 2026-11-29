@@ -1564,8 +1564,8 @@ form	lemma	tag	sense	note
 ἐναλλὰξ	ἐναλλάξ	ADV
 εὐηρέστησαν	εὐαρεστέω	V-AAI-3P
 τρέφων	τρέφω	V-PAP-NSM
-εὐλογῆσαι	εὐλογέω	V-AAO-3S		optative "may he bless" (Genesis 48:16); the infinitive is spelled the same
-εὐλογῆσαι	εὐλογέω	V-AAN
+εὐλογῆσαι	εὐλογέω	V-AAN		the infinitive (Swete's circumflex); first since it is the common reading (Deut, Josh, 1-3 Kgdms, 1 Chr)
+εὐλογῆσαι	εὐλογέω	V-AAO-3S		optative "may he bless" at Genesis 48:16 (word override there)
 ἐπικληθήσεται	ἐπικαλέω	V-FPI-3S
 πληθυνθείησαν	πληθύνω	V-APO-3P
 βαρὺ	βαρύς	A-NSN

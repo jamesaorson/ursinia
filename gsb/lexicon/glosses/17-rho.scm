@@ -7,6 +7,10 @@
 (lemma "Ῥαάβ" (sense rehob (gloss "Rehob") (why "(LXX, supplied.) Rehob, the northern limit of the spies' survey (Numbers 13:21 ἕως Ῥαάβ). Greek Ῥαάβ, indeclinable; the Greek spelling differs a little from the Hebrew Rehob, the place is the same, so traditional English Rehob. The same spelling names Rahab of Jericho (Joshua 2; Matthew 1:5; Hebrews 11:31), who will be her own sense; a form row picks this one in Numbers."))
   (sense rahab (person) (gloss "Rahab") (why "(LXX, supplied.) Rahab the harlot of Jericho, who hid the spies (Joshua 2:1, 3; 6:17-25), the Ῥαάβ of Matthew 1:5, Hebrews 11:31 and James 2:25: traditional English Rahab. The spelling is the one Greek gives Rehob (Numbers 13:21), whose form row carries sense rehob, so Joshua picks this sense by word override.")))
 
+(lemma "Ῥααβιά" (sense name (person) (gloss "Rehabiah") (why "(LXX, supplied.) Rehabiah son of Eliezer son of Moses (1 Chronicles 23:17). Greek Ῥααβιά, indeclinable; traditional English Rehabiah.")))
+
+(lemma "Ῥαάμ" (sense name (person) (gloss "Raam") (why "(LXX, supplied.) Father of two who came to David at Ziklag, υἱοὶ Ῥαάμ (1 Chronicles 12:7), where the Hebrew has Jeroham. The Greek lacks the first syllable, a different name, so the English transcribes it: Raam. For the owner.")))
+
 (lemma "Ῥαασσών" (sense name (person) (gloss "Rezin") (why "(LXX, supplied.) The king of Syria, τὸν Ῥαασσὼν βασιλέα Συρίας (4 Kingdoms 15:37; 16:5-9). Greek Ῥαασσών, indeclinable; traditional English Rezin.")))
 
 (lemma "Ῥααύ" (sense name (gloss "Raau") (why "(LXX, supplied.) A town of Asher (Joshua 19:30), where the Hebrew has Rehob. The Greek is not clearly the same name (Rehob is Ῥαάβ, 19:28), so it is transliterated, Raau. Indeclinable. For the owner: perhaps Rehob.")))
@@ -19,11 +23,21 @@
 
 (lemma "ῥάβδος" (sense staff(dative "with") (gloss "staff" "staffs") (why "A staff, rod (Genesis 47:31 προσεκύνησεν Ἰσραὴλ ἐπὶ τὸ ἄκρον τῆς ῥάβδου αὐτοῦ, quoted in Hebrews 11:21; Mark 6:8). \"Staff\" for the walking staff; a rod of rule or punishment (1 Corinthians 4:21; Revelation 2:27) may become its own sense. (LXX form supplied.)")))
 
-(lemma "Ῥαγαύ" (sense name (gloss "Reu") (why "Peleg's son (Genesis 11:18-21; Luke 3:35, Ῥαγαύ, KJV \"Ragau\"), traditional Old Testament English Reu.")))
+(lemma "Ῥαβίας" (sense name (person) (gloss "Rehabiah") (why "(LXX, supplied.) Son of Eliezer son of Moses (1 Chronicles 26:25 τῷ Ἐλιέζερ Ῥαβίας υἱός), the Hebrew Rehabiah. Declined (-ας); traditional English Rehabiah.")))
+
+(lemma "Ῥαγαύ"(sense name (gloss "Reu") (why "Peleg's son (Genesis 11:18-21; Luke 3:35, Ῥαγαύ, KJV \"Ragau\"), traditional Old Testament English Reu.")))
+
+(lemma "Ῥάγεμ" (sense name (person) (gloss "Regem") (why "(LXX, supplied.) A son of Jahdai, of Caleb's line (1 Chronicles 2:47), the Hebrew Regem: traditional English Regem. Indeclinable.")))
+
+(lemma "Ῥαγμά" (sense name (person) (gloss "Ragma") (why "(LXX, supplied.) A son of Etam (1 Chronicles 4:3), where the Hebrew has Ishma. The Greek gives a different name, so it is transliterated, Ragma. Indeclinable. For the owner.")))
 
 (lemma "Ῥαγουήλ" (sense name (gloss "Reuel") (why "(LXX, supplied.) Genesis 25:3, a son of Dedan the Greek adds (the Hebrew lists none); the same name as Esau's son (36:4) and Moses' father-in-law (Exodus 2:18), traditional English Reuel.")))
 
+(lemma "Ῥαδά" (sense name (person) (gloss "Rada") (why "(LXX, supplied.) Son of Shobal, καὶ Ῥαδὰ υἱὸς αὐτοῦ (1 Chronicles 4:2), where the Hebrew has Reaiah. The Greek gives a different name, so it is transliterated, Rada. Indeclinable. For the owner.")))
+
 (lemma "Ῥαεμμααέρ" (sense name (gloss "Raemmaaer") (why "(LXX, supplied.) Of Solomon's adversary Hezron, τὸν ἐν Ῥαεμμααὲρ Ἁδράζαρ βασιλέα Σουβά (3 Kingdoms 11:23), where the Hebrew says he fled from Hadadezer king of Zobah. The Greek reads as a place name and is not recognizably a Hebrew one, so it is transliterated, Raemmaaer. Indeclinable. For the owner.")))
+
+(lemma "Ῥαήλ" (sense name (person) (gloss "Rael") (why "(LXX, supplied.) Issachar's line, Μειβδειὰ καὶ Ῥαήλ (1 Chronicles 7:3), where the Hebrew has Joel. Greek Ῥαήλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Rael. For the owner. Also 27:27 (ὁ ἐκ Ῥαήλ), where the Hebrew has the Ramathite.")))
 
 (lemma "ῥαθμέν" (sense rathmen (gloss "rathmen") (why "(LXX, supplied.) The Hebrew rothem, a broom shrub, which the Greek transliterates instead of translating: ἐκάθισεν ὑποκάτω ῥαθμέν (3 Kingdoms 19:4). Rendered by its sound, as the Greek has it (like σαβέκ). Indeclinable.")))
 (lemma "ῥᾳθυμέω" (sense idle (gloss "idle" "idled" "idles" "idling") (why "(LXX, supplied.) To take things easy, be slack, idle (Genesis 42:1 Ἵνα τί ῥᾳθυμεῖτε; Jacob to his sons, sitting still in the famine).")))
@@ -34,7 +48,11 @@
 
 (lemma "Ῥαμά" (sense name (gloss "Ramah") (why "Ramah, indeclinable: David and Samuel ἐν Ἀυὰθ ἐν Ῥαμά (1 Kingdoms 19:18-23); Matthew 2:18 φωνὴ ἐν Ῥαμὰ ἠκούσθη. Traditional English Ramah. Samuel's home is elsewhere Ἁρμαθάιμ \"Ramathaim\", the form the Greek uses at 19:18, 22.")))
 
+(lemma "Ῥάμεε" (sense name (person) (gloss "Raham") (why "(LXX, supplied.) Shema's son (1 Chronicles 2:44 τὸν Ῥάμεε). Greek Ῥάμεε, indeclinable, the Hebrew Raham without its guttural: the same name, traditional English Raham.")))
+
 (lemma "Ῥαμέν" (sense name (gloss "Ramen") (why "(LXX, supplied.) A town of the lowland (Joshua 15:34), not plainly a Hebrew name of the verse (Zanoah, En-gannim, Tappuah, Enam). Greek Ῥαμέν, indeclinable; transliterated, Ramen. For the owner.")))
+
+(lemma "Ῥαμεσσαί" (sense name (person) (gloss "Ramessai") (why "(LXX, supplied.) A son of Bilhan, of Benjamin (1 Chronicles 7:10), where the Hebrew has Tarshish. Greek Ῥαμεσσαί, indeclinable, not plainly the same name, so it is transliterated (ει as i): Ramessai. For the owner.")))
 
 (lemma "Ῥαμεσσή" (sense name (gloss "Rameses") (why "(LXX, supplied.) The district of Egypt where Joseph settled his family (Genesis 47:11 ἐν γῇ Ῥαμεσσή); traditional English Rameses.")))
 
@@ -45,6 +63,8 @@
 (lemma "Ῥαμνών" (sense name (gloss "Rhamnon") (why "(LXX, supplied.) Where Jair was buried: ἐτάφη ἐν Ῥαμνών (Judges 10:5), where the Hebrew has Kamon. Indeclinable. The Greek gives a different name, so the English follows it, transliterated: Rhamnon. For the owner: Kamon (Camon) if the Hebrew name is wanted.")))
 
 (lemma "Ῥαμώθ" (sense name (gloss "Ramoth") (why "(LXX, supplied.) Ramoth in Gilead, the city of refuge of Gad (Deuteronomy 4:43 τὴν Ῥαμὼθ ἐν Γαλαὰδ τῷ Γαδδεί). Greek Ῥαμώθ, indeclinable; traditional English Ramoth.")))
+
+(lemma "Ῥάν" (sense name (person) (gloss "Ram") (why "(LXX, supplied.) Jerahmeel's firstborn (1 Chronicles 2:25 ὁ πρωτότοκος Ῥάν), the Hebrew Ram, the same name: traditional English Ram, shared with Ἀρράν (Hezron's son) and, as an English word, with κριός \"ram\". Indeclinable.")))
 
 (lemma "ῥαντίζω" (sense spatter (gloss "spatter" "spattered" "spatters" "spattering") (why "To sprinkle, spatter (ῥαίνω's -ίζω verb): ὃ ἐὰν ῥαντισθῇ ἐπ’ αὐτό, of the sin offering's blood on a garment (Leviticus 6:27); Hebrews 9:13, 19, 21; 10:22. \"Spatter\" because ῥαίνω, its commoner Septuagint twin, has \"sprinkle\"; the owner may prefer the two to share \"sprinkle\" (open question).")))
 
@@ -57,6 +77,9 @@
     (gloss "sew" "sewed" "sewn" "sewing")
     (why "(LXX, supplied.) To sew, stitch (Genesis 3:7). Not in the New Testament (ἐπιράπτω, Mark 2:21, is related).")))
 
+(lemma "Ῥαραιήλ" (sense name (person) (gloss "Raraiel") (why "(LXX, supplied.) A Levite in Jerusalem (1 Chronicles 9:15), where the Hebrew has Heresh. The Greek gives a different name, so the English follows the Greek: Raraiel. Indeclinable. For the owner.")))
+(lemma "Ῥασειά" (sense name (person) (gloss "Rizia") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:39), the Hebrew Rizia. Greek Ῥασειά, indeclinable; the same name, traditional English Rizia.")))
+
 (lemma "Ῥασείν" (sense name (person) (gloss "Rasin") (why "(LXX, supplied.) With the commanders of hundreds, τὸν Χορρεὶ καὶ τὸν Ῥασείν (4 Kingdoms 11:4), where the Hebrew has \"the Carites and the runners\" (the guard). The Greek keeps the Hebrew word as a name, so the English transliterates it, ει as i: Rasin. 11:19 spells it Ῥασσείμ \"Rassim\". For the owner.")))
 
 (lemma "Ῥασσείμ" (sense name (person) (gloss "Rassim") (why "(LXX, supplied.) καὶ τὸν Χορρεὶ καὶ τὸν Ῥασσείμ (4 Kingdoms 11:19), the Ῥασείν \"Rasin\" of 11:4 in another spelling, the Hebrew \"runners\" kept by the Greek as a name; transliterated, ει as i. For the owner: one English form for both spellings?")))
@@ -65,13 +88,26 @@
 
 (lemma "Ῥαφαείν" (sense name (person) (plural "Rephaim") (gloss "Rephaim") (why "(LXX, supplied.) The Rephaim, a people of giants (Genesis 14:5; 15:20). Greek Ῥαφαείν, the Hebrew plural, indeclinable; traditional English Rephaim, already plural.")))
 
+(lemma "Ῥαφαήλ" (sense name (person) (gloss "Rephael") (why "(LXX, supplied.) Rephael son of Shemaiah (1 Chronicles 26:7). Greek Ῥαφαήλ, indeclinable, the Hebrew name; traditional English Rephael. The same Greek name is the angel Raphael of Tobit: a separate sense when the deuterocanon is done.")))
+
+(lemma "Ῥαφαί" (sense name (person) (gloss "Raphah") (why "(LXX, supplied.) Son of Binea in Saul's line (1 Chronicles 8:37; Ῥαφαιά, Rephaiah, at 9:43). Greek Ῥαφαί, indeclinable, the same name as the Hebrew; traditional English Raphah.")))
+(lemma "Ῥαφαιά" (sense name (person) (gloss "Rephaiah") (why "(LXX, supplied.) A Simeonite captain (1 Chronicles 4:42) and a descendant of Saul (9:43), the Hebrew Rephaiah. Greek Ῥαφαιά, indeclinable; traditional English Rephaiah.")))
+
 (lemma "Ῥαφακά" (sense name (gloss "Dophkah") (why "(LXX, supplied.) A camp between the wilderness of Sin and Alush (Numbers 33:12-13). Greek Ῥαφακά, the Hebrew Dophkah with ρ for the like-shaped Hebrew d, the same name as the Greek read it; traditional English Dophkah (rule 8). Indeclinable. For the owner: whether it is a different name.")))
+
+(lemma "Ῥαφάλ" (sense name (person) (gloss "Rephaiah") (why "(LXX, supplied.) In the line of Hananiah (1 Chronicles 3:21 Ῥαφὰλ υἱὸς αὐτοῦ). Greek Ῥαφάλ, indeclinable, the Hebrew Rephaiah with λ for the ending: read as the same name, traditional English Rephaiah. For the owner.")))
+
+(lemma "Ῥαφαρά" (sense name (person) (gloss "Raphara") (why "(LXX, supplied.) A son of Tola, of Issachar (1 Chronicles 7:2), where the Hebrew has Rephaiah. Greek Ῥαφαρά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Raphara. For the owner.")))
 
 (lemma "Ῥαφείς" (sense name (person) (gloss "Rabsaris") (why "(LXX, supplied.) One of the envoys, τὸν Ῥαφείς (4 Kingdoms 18:17), the Hebrew Rabsaris (a title, kept as a name as the KJV does). Greek Ῥαφείς, indeclinable, a shortened form; traditional English Rabsaris. For the owner: perhaps transliterate, Raphis.")))
 
 (lemma "Ῥαφεί" (sense name (gloss "Raphi") (why "(LXX, supplied.) The bound of Solomon's rule, ἀπὸ Ῥαφεὶ ἕως Γάζης (3 Kingdoms 2:46f), where the Hebrew (1 Kings 4:24) has Tiphsah. The Greek gives a different name, so it is transliterated with ει as i, Raphi. Indeclinable. For the owner.")))
 
 (lemma "Ῥάφεις" (sense name (gloss "Raphis") (why "(LXX, supplied.) A city the kings of Assyria destroyed (4 Kingdoms 19:12), where the Hebrew has Rezeph; the Greek gives another name, so the English follows the Greek: Raphis (ει written i). Indeclinable. For the owner.")))
+
+(lemma "Ῥάφη" (sense name (person) (gloss "Rephah") (why "(LXX, supplied.) Ephraim's line (1 Chronicles 7:25), the Hebrew Rephah. Greek Ῥάφη, indeclinable; the same name, traditional English Rephah.")))
+
+(lemma "Ῥαφή" (sense name (person) (gloss "Rapha") (why "(LXX, supplied.) Benjamin's fifth son, Ῥαφὴ τὸν πέμπτον (1 Chronicles 8:2), the Hebrew Rapha. Greek Ῥαφή, indeclinable; the same name, traditional English Rapha.")))
 
 (lemma "Ῥαφιδείν" (sense name (gloss "Rephidim") (why "(LXX, supplied.) The camp where the people found no water and fought Amalek (Exodus 17:1, 8; 19:2). Greek Ῥαφιδείν, indeclinable; traditional English Rephidim.")))
 
@@ -89,6 +125,8 @@
 
 (lemma "Ῥαψάκης" (sense name (person) (gloss "Rabshakeh") (why "(LXX, supplied.) The envoy who spoke for the king of Assyria (4 Kingdoms 18:17-37). Greek Ῥαψάκης, declined (Ῥαψάκην, Ῥαψάκου); traditional English Rabshakeh.")))
 
+(lemma "Ῥαώμ" (sense name (person) (gloss "Raom") (why "(LXX, supplied.) Benjamin's line, υἱοὶ Ῥαώμ (1 Chronicles 7:12), where the Hebrew has Ir. Greek Ῥαώμ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Raom. For the owner.")))
+
 (lemma "Ῥεβέκκα" (sense name (gloss "Rebekah") (why "Isaac's wife (Genesis 22:23, 24-27); Romans 9:10 Ῥεβέκκα; traditional English Rebekah.")))
 
 (lemma "Ῥέβες" (sense name (gloss "Rebes") (why "(LXX, supplied.) A town of Issachar (Joshua 19:20), where the Hebrew has Abez (Ebez). The Greek is not clearly the same name, so it is transliterated, Rebes. Indeclinable. For the owner.")))
@@ -104,7 +142,11 @@
 
 (lemma "Ῥειβά" (sense name (person) (gloss "Ribai") (why "(LXX, supplied.) Father of Esthai among David's thirty: Ἐσθαεὶ υἱὸς Ῥειβά (2 Kingdoms 23:29). Greek Ῥειβά (ει for ι), indeclinable, the same name as the Hebrew; traditional English Ribai.")))
 
+(lemma "Ῥειήλ" (sense name (person) (gloss "Riel") (why "(LXX, supplied.) A son of Tola, of Issachar (1 Chronicles 7:2), where the Hebrew has Jeriel. Greek Ῥειήλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Riel. For the owner. Shaky: Jeriel without its first letter could be argued.")))
+
 (lemma "Ῥεισών" (sense name (gloss "Dishan") (why "(LXX, supplied.) The last son of Seir the Horite, and a chief (Genesis 36:21, 28, 30); Swete's Ῥεισών is the Hebrew Dishan with ρ for δ (the letters look alike in Hebrew), the same name, so the traditional English Dishan (rule 8).")))
+
+(lemma "Ῥέκομ" (sense name (person) (gloss "Rekem") (why "(LXX, supplied.) A son of Hebron, of Caleb's line (1 Chronicles 2:43 καὶ Ῥέκομ), the Hebrew Rekem: traditional English Rekem (as Ῥόκομ, the king of Midian). Indeclinable.")))
 
 (lemma "Ῥεμέλε" (sense name (gloss "Remele") (why "(LXX, supplied.) Where Amaziah struck Edom, ἐν Ῥεμέλε (4 Kingdoms 14:7), where the Hebrew has the Valley of Salt. The Greek gives a name, not \"valley of salt\", so it is transliterated, Remele. Indeclinable. For the owner.")))
 
@@ -145,7 +187,8 @@
 
 (lemma "ῥητός" (sense stated (gloss "stated") (why "(LXX, supplied.) Stated, specified; with a negative, not a single thing that could be named (Exodus 9:4 οὐ τελευτήσει ... ῥητόν, of Israel's livestock not one will die).")))
 
-(lemma "Ῥηχάβ" (sense name (person) (gloss "Rechab") (why "(LXX, supplied.) Judges 1:19 ὅτι Ῥηχὰβ διεστείλατο αὐτοῖς, \"because Rechab set apart for them\": the Greek has the name Rechab where the Hebrew word for chariotry (rekeb, \"they had chariots of iron\") stands, so the English follows the Greek name, traditional English Rechab. For the owner. Indeclinable.")))
+(lemma "Ῥηχάβ" (sense name (person) (gloss "Rechab") (why "(LXX, supplied.) Judges 1:19 ὅτι Ῥηχὰβ διεστείλατο αὐτοῖς, \"because Rechab set apart for them\": the Greek has the name Rechab where the Hebrew word for chariotry (rekeb, \"they had chariots of iron\") stands, so the English follows the Greek name, traditional English Rechab. For the owner. Indeclinable."))
+  (sense reaiah (person) (gloss "Reaiah") (why "(LXX, supplied.) A Reubenite, son of Gog (1 Chronicles 5:5 υἱὸς αὐτοῦ Ῥηχά), Swete's Ῥηχά for the Hebrew Reaiah: not Rechab, another man; traditional English Reaiah. Chosen by word override. For the owner.")))
 
 (lemma "Ῥῆχας" (sense name (person) (gloss "Rechas") (why "(LXX, supplied.) υἱὸς Ῥῆχας, the second officer (3 Kingdoms 4:9), where the Hebrew has Ben-deker. The Greek gives a different name, so it is transliterated, Rechas. For the owner.")))
 
@@ -173,6 +216,8 @@
 
 (lemma "Ῥομελίας" (sense name (person) (gloss "Remaliah") (why "(LXX, supplied.) Pekah's father, Φάκεε υἱὸς Ῥομελίου (4 Kingdoms 15:25). Greek Ῥομελίας, declined (only the genitive occurs here); traditional English Remaliah.")))
 
+(lemma "Ῥομελχεί" (sense name (person) (gloss "Romelchi") (why "(LXX, supplied.) The twenty-fourth lot of the singers (1 Chronicles 25:31), where the Hebrew has Romamti-ezer: the Greek has a different form, so the English follows it (rule 8), transliterated (ει as i). Indeclinable. For the owner.")))
+
 (lemma "Ῥομμά" (sense name (gloss "Romma") (why "(LXX, supplied.) Home town of Palti son of Ameis, to whom Saul gave Michal: τῷ Φαλτεὶ υἱῷ Ἀμεὶς τῷ ἐκ Ῥομμά (1 Kingdoms 25:44). Greek Ῥομμά, indeclinable. For the owner: the Hebrew has Gallim, a different name, so the English follows the Greek in a plain transliteration (rule 8).")))
 
 (lemma "ῥομφαία"
@@ -184,9 +229,13 @@
 
 (lemma "Ῥόμ" (sense name (gloss "Rom") (why "(LXX, supplied.) Where the war with the foreigners was when Elhanan struck the Hittite (2 Kingdoms 21:19 ἐγένετο ὁ πόλεμος ἐν Ῥόμ). Greek Ῥόμ, indeclinable. For the owner: the Hebrew has Gob; the Greek gives a different name, so the English follows the Greek: Rom.")))
 
+(lemma "Ῥοολλάμ" (sense name (person) (gloss "Roollam") (why "(LXX, supplied.) A son of Rehoboam by Mahalath, καὶ τὸν Σαμαρίαν καὶ τὸν Ῥοολλάμ (2 Chronicles 11:19), where the Hebrew has Zaham. The Greek gives a different name, so it is transliterated. Indeclinable. For the owner.")))
+
 (lemma "Ῥουβήν" (sense name (gloss "Reuben") (why "Jacob's first son, by Leah (Genesis 29:32; 30:14; 35:22; 37:21-29); Revelation 7:5 Ῥουβήν. Traditional English Reuben.")))
 
-(lemma "Ῥουδαῖος" (sense name (person) (gloss "Harodite" "Harodites") (why "(LXX, supplied.) The clan name of Shammah among David's thirty, Σαιμὰ ὁ Ῥουδαῖος (2 Kingdoms 23:25), for the Hebrew Harodite (a man of Harod), the same name without its first syllable; traditional English Harodite. Ἁρωδείτης (23:33) shares the English. For the owner.")))
+(lemma "Ῥουβηνεί" (sense name (gloss "Reubenite") (why "(LXX, supplied.) The tribe of Reuben (Ῥουβήν) as a clan name, indeclinable: ἐπὶ τοῦ Ῥουβηνεὶ καὶ Γαδδεί (1 Chronicles 26:32), the Hebrew the Reubenites. Traditional English Reubenite.")))
+
+(lemma "Ῥουδαῖος"(sense name (person) (gloss "Harodite" "Harodites") (why "(LXX, supplied.) The clan name of Shammah among David's thirty, Σαιμὰ ὁ Ῥουδαῖος (2 Kingdoms 23:25), for the Hebrew Harodite (a man of Harod), the same name without its first syllable; traditional English Harodite. Ἁρωδείτης (23:33) shares the English. For the owner.")))
 
 (lemma "Ῥούθ" (sense name (gloss "Ruth") (why "Ruth the Moabitess, Mahlon's widow, who went with Naomi to Bethlehem (Ruth 1-4, indeclinable; Matthew 1:5 ἐκ τῆς Ῥούθ). Traditional English Ruth.")))
 
@@ -210,6 +259,12 @@
 
 (lemma "Ῥωγήλ" (sense name (gloss "Rogel") (why "(LXX, supplied.) ἐν τῇ πηγῇ Ῥωγήλ (2 Kingdoms 17:17), the spring below Jerusalem where Jonathan and Ahimaaz waited, the Hebrew En-rogel. The Greek translates the Hebrew En, \"spring\", by πηγή and keeps only Rogel as the name, so the English has \"spring of Rogel\"; traditional English Rogel for the name. Indeclinable.")))
 
+(lemma "Ῥωμεί" (sense name (person) (gloss "Romi") (why "(LXX, supplied.) A son of Heman (1 Chronicles 25:4), where the Hebrew has Romamti-ezer: the Greek has a short form, and the next words υἱοὶ Ὢδ may come from the rest of the Hebrew name. A different form, so the English follows it (rule 8), transliterated (ει as i). Indeclinable. For the owner.")))
+
+(lemma "Ῥωδιήλ" (sense name (person) (gloss "Rodiel") (why "(LXX, supplied.) A man of Manasseh who went over to David (1 Chronicles 12:20), where the Hebrew has Jediael. The Greek begins with Ῥ, a different name, so the English transcribes it: Rodiel. For the owner.")))
+
 (lemma "ῥώξ" (sense berry (gloss "berry" "berries") (why "(LXX, supplied.) A single grape, a berry of the cluster: τοὺς ῥῶγας τοῦ ἀμπελῶνός σου, the fallen grapes left for the poor (Leviticus 19:10). \"Berry\" because \"grape\" is σταφυλή's.")))
 
 (lemma "Ῥώς" (sense name (gloss "Rosh") (why "(LXX, supplied.) A son of Benjamin's line (Genesis 46:21), Greek Ῥώς; traditional English Rosh.")))
+
+(lemma "Ῥωσαί" (sense name (person) (gloss "Rosai") (why "(LXX, supplied.) υἱοὶ τοῦ πρωτοτόκου Ῥωσαί (1 Chronicles 26:6), where the Hebrew has \"who ruled\" (the sons of Shemaiah): the Greek seems to have a Hebrew word (perhaps rasheʾ \"heads\") as a name. Capitalized by Swete, so a name, transliterated. Indeclinable. For the owner.")))

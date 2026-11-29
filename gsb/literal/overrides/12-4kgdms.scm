@@ -553,3 +553,7 @@
 (word "4kgdms.11.18#14" (english "him/it") (why "κατέσπασεν αὐτόν: the house of Baal (οἶκον); the rule took Baal (\"him\"), so the open form."))
 (word "4kgdms.11.19#7" (sense carites) (why "As 11:4."))
 (word "4kgdms.11.21#4" (after "[was]") (why "Υἱὸς ἐτῶν ἑπτὰ Ἰωάς is verbless."))
+;; Coordinator, 1-2 Chronicles batch: parallels fixed in 2 Chronicles
+(word "4kgdms.23.26#12" (lemma "ὅς") (tag "R-GSM") (sense which) (why "θυμοῦ τῆς ὀργῆς αὐτοῦ τοῦ μεγάλου, οὗ ἐθυμώθη: the relative of θυμός, \"which\", not the adverb \"where\" (as 2chr.35.19c#11)."))
+(word "4kgdms.24.2#41" (english "the") (why "τῶν δούλων αὐτοῦ τῶν προφητῶν: the prophets are in apposition to his bondmen, \"his bondmen the prophets\"; \"of the prophets\" made them the bondmen's masters (as 2chr.36.5b#35)."))
+(word "4kgdms.24.2#42" (english "prophets") (why "As #41: in apposition, sharing the helper of τῶν δούλων."))

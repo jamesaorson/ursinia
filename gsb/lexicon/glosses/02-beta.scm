@@ -6,13 +6,21 @@
 
 (lemma "Βάαλ" (sense name (gloss "Baal") (why "The Canaanite god Baal (Romans 11:4 τῇ Βάαλ). In Numbers 22:41 τὴν στήλην τοῦ Βάαλ, \"the pillar of Baal\", where Balak took Balaam up; the Hebrew has the place name Bamoth-baal. Indeclinable; traditional English Baal.")))
 
+(lemma "Βααλακαίμ" (sense name (person) (gloss "Baalakaim") (why "(LXX, supplied.) A son of the father of Gibeon (1 Chronicles 8:30), where the Hebrew has Baal (Βάαλ at 9:36). The Greek gives a longer, different name, so the English follows the Greek: Baalakaim. Indeclinable. For the owner.")))
 (lemma "Βααλβερίθ" (sense name (gloss "Baal-berith") (why "(LXX, supplied.) The god of the men of Shechem, \"Baal of covenant\": ἐξ οἴκου Βααλβερίθ (Judges 9:4; 8:33 in the Hebrew). Greek Βααλβερίθ, indeclinable, one word; traditional English Baal-berith.")))
 
+(lemma "Βααναίας" (sense name (person) (gloss "Benaiah") (why "(LXX, supplied.) A Kohathite over the showbread (1 Chronicles 9:32 Βααναίας ὁ Κααθείτης), where the Hebrew has \"and some of the sons of\" the Kohathites: the Greek reads a name. Greek Βααναίας, declined, read as Benaiah (Βαναίας); the English follows the Greek name, Benaiah. For the owner.")))
 (lemma "Βαασά" (sense name (person) (gloss "Baasha") (why "(LXX, supplied.) Baasha son of Ahijah, king of Israel, who struck down Nadab and the house of Jeroboam (3 Kingdoms 15:16-16:7). Greek Βαασά, indeclinable; traditional English Baasha.")))
 
 (lemma "Βαγαδιήλ" (sense name (gloss "Bagadiel") (why "(LXX, supplied.) A town of the lowland (Joshua 15:41), where the Hebrew has Beth-dagon. Greek Βαγαδιήλ, indeclinable, not plainly Beth-dagon, so the Greek is transliterated, Bagadiel. For the owner.")))
 
+(lemma "Βαδαιά" (sense name (person) (gloss "Badaia") (why "(LXX, supplied.) A Benjaminite who came to David at Ziklag (1 Chronicles 12:5), where the Hebrew has Bealiah. The Greek has δ for the Hebrew's l, a different name, so the English transcribes the Greek: Badaia. For the owner.")))
+
+(lemma "Βαδάμ" (sense name (person) (gloss "Bedan") (why "(LXX, supplied.) Ulam's son, of Manasseh (1 Chronicles 7:17), the Hebrew Bedan. Greek Βαδάμ, indeclinable; the same name, traditional English Bedan.")))
+
 (lemma "Βαδδαργείς" (sense name (gloss "Baddargis") (why "(LXX, supplied.) A town of the wilderness (Joshua 15:61), where the Hebrew has Beth-arabah. Greek Βαδδαργείς, indeclinable, not plainly Beth-arabah (Βαιθαραβά, 15:6), so the Greek is transliterated, Baddargis. For the owner.")))
+
+(lemma "Βάδεε" (sense name (person) (gloss "Badee") (why "(LXX, supplied.) Benjamin's line, υἱοὶ Βάδεε (1 Chronicles 7:7), where the Hebrew has Bela. Greek Βάδεε, indeclinable, not plainly the same name, so it is transliterated (ει as i): Badee. For the owner.")))
 
 (lemma "Βαδεκά" (sense name (person) (gloss "Bidkar") (why "(LXX, supplied.) Jehu's officer: εἶπεν πρὸς Βαδεκὰ τὸν τριστάτην αὐτοῦ (4 Kingdoms 9:25). Greek Βαδεκά, indeclinable, the Hebrew Bidkar without its last letter; taken as the same name, traditional English Bidkar. For the owner: \"Badeka\" if the Greek is held to differ.")))
 
@@ -30,11 +38,20 @@
 
 (lemma "Βαάν" (sense name (gloss "Baan") (why "(LXX, supplied.) καὶ Βοτανεὶ καὶ Βαὰν ἕως τῶν ὁρίων Δαιβών (Joshua 13:26), in Gad's border, where the Hebrew has Betonim and Mahanaim to the border of Debir. Greek Βαάν, indeclinable, is too far from Mahanaim to take its English, so the Greek is transliterated, Baan. For the owner.")))
 
-(lemma "Βαανά" (sense name (person) (gloss "Baanah") (why "(LXX, supplied.) Baanah son of Rimmon the Beerothite, a band leader of Mephibosheth (Swete's name for Saul's son), who with his brother Rechab killed him (2 Kingdoms 4:2-12). Greek Βαανά, indeclinable; traditional English Baanah. For the owner: Swete prints Βαανά at 4:2 but Βαάμ at 4:5, 9 and Βαμμά at 4:6; the form rows read all three as this man.")))
+(lemma "Βαανά" (sense name (person) (gloss "Baanah") (why "(LXX, supplied.) Baanah son of Rimmon the Beerothite, a band leader of Mephibosheth (Swete's name for Saul's son), who with his brother Rechab killed him (2 Kingdoms 4:2-12). Greek Βαανά, indeclinable; traditional English Baanah. For the owner: Swete prints Βαανά at 4:2 but Βαάμ at 4:5, 9 and Βαμμά at 4:6; the form rows read all three as this man."))
+  (sense binea (person) (gloss "Binea") (why "(LXX sense.) Son of Moza in Saul's line, τὸν Βαανά (1 Chronicles 9:43), the Hebrew Binea; the same man is Βανά \"Binea\" at 8:37. Not Baanah the Beerothite. Chosen by word override.")))
 
 (lemma "Βαθουήλ" (sense name (gloss "Bethuel") (why "(LXX, supplied.) Rebekah's father, son of Nahor (Genesis 22:22-23; 24:15; 28:2, 5); Greek Βαθουήλ, traditional English Bethuel.")))
 
+(lemma "Βαθούν" (sense name (gloss "Bathun") (why "(LXX, supplied.) A town of Simeon (1 Chronicles 4:30), where the Hebrew has Bethuel. The Greek ends in ν, not plainly the same name, so it is transliterated with ου written u, Bathun. Indeclinable. For the owner.")))
+
+(lemma "Βαθραίας" (sense name (person) (gloss "Bathraias") (why "(LXX, supplied.) Son of Mehir, τὸν Βαθραίαν (1 Chronicles 4:12, accusative), where the Hebrew has Beth-rapha. Not plainly the same name, so it is transliterated from the nominative its accusative implies, Bathraias. For the owner.")))
+
 (lemma "Βαζές" (sense name (gloss "Bozez") (why "(LXX, supplied.) One of the two crags at the pass Jonathan crossed: ὄνομα τῷ ἑνὶ Βαζές (1 Kingdoms 14:4), indeclinable; the same crag as the Hebrew Bozez, with α for ο, so traditional English Bozez.")))
+
+(lemma "Βαία" (sense name (person) (gloss "Baia") (why "(LXX, supplied.) A wife of Rehoboam, Βαίαν θυγατέρα Ἐλιὰν τοῦ Ἰεσσαί (2 Chronicles 11:18), accusative in apposition to γυναῖκα, where the Hebrew has Abihail daughter of Eliab. The Greek gives a different name, so it is transliterated from the nominative taken as Βαία. Declined. For the owner: perhaps Abihail; the nominative is inferred.")))
+
+(lemma "Βαιαιλά" (sense name (person) (gloss "Baiaila") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:37), where the Hebrew has Beera. Greek Βαιαιλά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Baiaila. For the owner.")))
 
 (lemma "Βαιάν" (sense name (gloss "Beon") (why "(LXX, supplied.) One of the towns east of the Jordan that Reuben and Gad asked for (Numbers 32:3), Greek Βαιάν where the Hebrew has Beon; the same town, so traditional English Beon. Indeclinable.")))
 
@@ -44,6 +61,7 @@
 
 (lemma "βαίθ" (sense baith (gloss "baith") (why "(LXX, supplied.) A Hebrew liquid measure left untranslated and printed lowercase by Swete: εἴκοσι χιλιάδας βαὶθ ἐλαίου κεκομμένου (3 Kingdoms 5:11), where the Hebrew has bath (but Hebrew \"twenty kors\"). Transliterated as the Greek gives it, \"baith\", as νασέφ is \"nasef\". Not the town Βαίθ \"Baith\", which the lowercase form matches: chosen by word override (lemma, tag N-OI). Indeclinable.")))
 
+(lemma "Βαιθά" (sense name (gloss "Baitha") (why "(LXX, supplied.) 1 Chronicles 2:51 Σαλωμὼν πατὴρ Βαιθά, where the Hebrew has \"Salma father of Bethlehem\"; Swete's Greek makes it \"father of Baitha, Lammon father of Baithalaem\". The Greek gives a name the Hebrew does not, so it is transliterated, Baitha. Indeclinable. For the owner.")))
 (lemma "Βαιθαβαρά" (sense name (gloss "Beth-arabah") (why "(LXX, supplied.) A town of Benjamin, καὶ Βαιθαβαρὰ καὶ Σαρά (Joshua 18:22), the Hebrew Beth-arabah with two letters transposed; indeclinable; traditional English Beth-arabah, the gloss of Βαιθαραβά (18:18). For the owner: the Greek spelling is that of Bethabara (John 1:28 in the Textus Receptus).")))
 
 (lemma "Βαιθαγλάαμ" (sense name (gloss "Beth-hoglah") (why "(LXX, supplied.) On the border of Judah and Benjamin, ἐπιβαίνει τὰ ὅρια ἐπὶ Βαιθαγλάαμ (Joshua 15:6), the Hebrew Beth-hoglah. Greek Βαιθαγλάαμ, indeclinable; the spelling differs a little, traditional English Beth-hoglah.")))
@@ -56,12 +74,15 @@
 
 (lemma "Βαιθανάχ" (sense name (gloss "Beth-anath") (why "(LXX, supplied.) A town of Naphtali whose dwellers were not removed (Judges 1:33 τοὺς κατοικοῦντας Βαιθανάχ), the Hebrew Beth-anath; the Greek spelling differs a little, so traditional English Beth-anath. The same verse spells it Βαιθενέθ at its end. Indeclinable.")))
 
+(lemma "Βαιθανεί" (sense name (person) (gloss "Baithanite") (why "(LXX, supplied.) The gentilic of Joshaphat, one of David's mighty men, Ἰωσαφὰτ ὁ Βαιθανεί (1 Chronicles 11:43), where the Hebrew has the Mithnite. The Greek begins with Β, not Μ, a different name, so the English transcribes it as a gentilic: Baithanite. For the owner.")))
+
 (lemma "Βαιθάρ" (sense name (gloss "Baithar") (why "(LXX, supplied.) The place Zadok and the Levites carried the ark from: αἴροντες τὴν κιβωτὸν ... ἀπὸ Βαιθάρ (2 Kingdoms 15:24). The Hebrew has no place name here; the Greek gives one, so the English follows the Greek: Baithar. Indeclinable. For the owner: a name only the Greek has.")))
 
 (lemma "Βαιθαραβά" (sense name (gloss "Beth-arabah") (why "(LXX, supplied.) καὶ διελεύσεται κατὰ νώτου Βαιθαραβά (Joshua 18:18), where the Hebrew has the Arabah; the Greek gives Beth-arabah, indeclinable; traditional English Beth-arabah.")))
 
 (lemma "Βαιθαράν" (sense name (gloss "Beth-haran") (why "(LXX, supplied.) A fortified town built by the sons of Gad (Numbers 32:36 καὶ τὴν Βαιθαράν); traditional English Beth-haran. Indeclinable.")))
 
+(lemma "Βαιθγαιδών" (sense name (gloss "Beth-gader") (why "(LXX, supplied.) Hareph is father of Beth-gader (1 Chronicles 2:51 πατὴρ Βαιθγαιδών). Greek Βαιθγαιδών, indeclinable, the Hebrew Beth-gader with ν for ρ: read as the same name, traditional English Beth-gader. For the owner.")))
 (lemma "Βαιθεγενέθ" (sense name (gloss "Beth-dagon") (why "(LXX, supplied.) On Asher's border (Joshua 19:27), the Hebrew Beth-dagon; the Greek spelling differs but keeps the name's shape, so traditional English Beth-dagon. Indeclinable. For the owner.")))
 
 (lemma "Βαιθαχού" (sense name (gloss "Beth-tappuah") (why "(LXX, supplied.) A town of the hill country (Joshua 15:53), the Hebrew Beth-tappuah, with χ for φ. Greek Βαιθαχού, indeclinable; traditional English Beth-tappuah.")))
@@ -84,15 +105,21 @@
 
 (lemma "Βαιθθασεινώθ" (sense name (gloss "Beth-jeshimoth") (why "(LXX, supplied.) A town of Reuben, καὶ Ἀσηδὼθ Φασγὰ καὶ Βαιθθασεινώθ (Joshua 13:20), the Hebrew Beth-jeshimoth: Βαιθ- is Beth- and -θασεινώθ, with ν for μ, the Jeshimoth of Ἁσειμώθ (Joshua 12:3). Taken as the same name: traditional English Beth-jeshimoth. Indeclinable. For the owner.")))
 
+(lemma "Βαιθλάδεν" (sense name (gloss "Baithladen") (why "(LXX, supplied.) Ἐφράθα πατρὸς Βαιθλάδεν (1 Chronicles 4:4), where the Hebrew has Bethlehem. The Greek gives a different name, so it is transliterated, Baithladen. Indeclinable. For the owner.")))
+
 (lemma "Βαιθλαμάν" (sense name (gloss "Baithlaman") (why "(LXX, supplied.) ἕως Βαιθλαμάν (3 Kingdoms 4:9), where the Hebrew has Elon-beth-hanan. Not plainly the same name, so it is transliterated, Baithlaman. Indeclinable. For the owner.")))
 
 (lemma "Βαιθμάν" (sense name (gloss "Baithman") (why "(LXX, supplied.) A town of Zebulun (Joshua 19:15), where the Hebrew has Bethlehem (of Zebulun). The Greek gives a different name, so it is transliterated, Baithman. Indeclinable. For the owner.")))
+
+(lemma "Βαιθμαρειμώθ" (sense name (gloss "Baithmarimoth") (why "(LXX, supplied.) A town of Simeon (1 Chronicles 4:31), where the Hebrew has Beth-marcaboth. Not plainly the same name, so it is transliterated with ει written i, Baithmarimoth. Indeclinable. For the owner.")))
 
 (lemma "Βαιθμαχά" (sense name (gloss "Beth-maacah") (why "(LXX, supplied.) The town joined with Abel where Sheba son of Bichri was besieged (2 Kingdoms 20:14 εἰς Ἀβὲλ καὶ εἰς Βαιθμαχά, 20:15 ἐν Ἀβὲλ τὴν Βαιθμαχά). The Hebrew has one name, Abel-beth-maacah; the Greek gives two, so each takes its part of the traditional English: Abel and Beth-maacah. Indeclinable.")))
 
 (lemma "Βαιθμαχερέβ" (sense name (gloss "Beth-marcaboth") (why "(LXX, supplied.) A town of Simeon (Joshua 19:5), the Hebrew Beth-marcaboth; the Greek spelling differs but keeps the name's letters, so traditional English Beth-marcaboth. Indeclinable.")))
 
 (lemma "Βαίθοκ" (sense name (gloss "Baithok") (why "(LXX, supplied.) A town of Asher (Joshua 19:25), where the Hebrew has Beten. The Greek is not clearly the same name, so it is transliterated, Baithok. Indeclinable. For the owner.")))
+
+(lemma "Βαιθσαάν" (sense name (gloss "Beth-shean") (why "(LXX, supplied.) A town of Manasseh (1 Chronicles 7:29), the Hebrew Beth-shean. Greek Βαιθσαάν, indeclinable; the same name, traditional English Beth-shean. Βαιθσάν elsewhere.")))
 
 (lemma "Βαιθσάμ" (sense name (gloss "Beth-shan") (why "(LXX, supplied.) The town from whose wall the men of Jabesh took the bodies of Saul and Jonathan: ἀπὸ τείχους Βαιθσάμ (1 Kingdoms 31:12; Βαιθέμ in 31:10), indeclinable; traditional English Beth-shan, the form English Bibles give in this chapter. For the owner: the same town as Βαιθσάν, glossed \"Beth-shean\" in Judges 1:27; the two English spellings are both traditional, but one gloss may be wanted for both.")))
 
@@ -118,6 +145,8 @@
 
 (lemma "Βαιλασώρ" (sense name (gloss "Baal-hazor") (why "(LXX, supplied.) The place of Absalom's sheep-shearing, ἐν Βαιλασὼρ τῇ ἐχόμενα Ἐφράιμ (2 Kingdoms 13:23). Greek Βαιλασώρ, indeclinable, the Hebrew Baal-hazor run together; traditional English Baal-hazor.")))
 
+(lemma "Βαιλείμ" (sense name (gloss "Bailim") (why "(LXX, supplied.) ἕως Βαιλεὶμ καὶ Σανεὶρ (1 Chronicles 5:23), where the Hebrew has Baal-hermon. The Greek gives a different name, so it is transliterated with ει written i, Bailim. Indeclinable. For the owner.")))
+
 (lemma "Βαιμών" (sense name (gloss "Baimon") (why "(LXX, supplied.) A town of Reuben, καὶ Βαιμὼν Βάαλ (Joshua 13:17), where the Hebrew has Bamoth-baal. Greek Βαιμών, indeclinable, is not Bamoth (Βαμώθ, Numbers 21:19), so the Greek is transliterated, Baimon; Βάαλ after it is glossed Baal. For the owner: perhaps from Baal-meon, which the Hebrew names next.")))
 
 (lemma "Βαινθαναβρά" (sense name (gloss "Beth-nimrah") (why "(LXX, supplied.) A town of Gad in the valley, καὶ Βαινθαναβρά (Joshua 13:27), the Hebrew Beth-nimrah: Βαιν- for Beth- and -θαναβρά keeping the n-b/m-r of Nimrah (Ναμβρά, Numbers 32:3). Taken as the same name: traditional English Beth-nimrah. Indeclinable. For the owner.")))
@@ -126,12 +155,19 @@
 
 (lemma "Βαισαφούτ" (sense name (gloss "Baisaphut") (why "(LXX, supplied.) ἐκ Βαισαφούτ (3 Kingdoms 4:12), where the Hebrew has Beth-shean. The Greek gives a different name, so it is transliterated, Baisaphut. Indeclinable. For the owner.")))
 
+(lemma "Βαισηχί" (sense name (person) (gloss "Baisechi") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:33), where the Hebrew has Pasach. Greek Βαισηχί, indeclinable, not plainly the same name, so it is transliterated (ει as i): Baisechi. For the owner.")))
+
+(lemma "Βαισωβά" (sense name (gloss "Baisoba") (why "(LXX, supplied.) Καὶ ἦλθεν Σαλωμὼν εἰς Βαισωβὰ καὶ κατίσχυσεν αὐτήν (2 Chronicles 8:3), where the Hebrew has Hamath-zobah. The Greek gives a different name (Beth-zobah, as it were), so it is transliterated, Baisoba. Indeclinable. For the owner.")))
+
 (lemma "Βαιφάλαδ" (sense name (gloss "Beth-pelet") (why "(LXX, supplied.) A town of Judah's south (Joshua 15:27), the Hebrew Beth-pelet. Greek Βαιφάλαδ, indeclinable, the spelling differs a little; traditional English Beth-pelet.")))
 
 (lemma "Βαίων" (sense name (gloss "Bohan") (why "(LXX, supplied.) ἐπὶ λίθον Βαίων υἱῶν Ῥουβήν (Joshua 18:17), the stone of Bohan; Greek Βαίων, indeclinable; traditional English Bohan.")))
 
 (lemma "Βαιώρ" (sense name (person) (gloss "Baior") (why "(LXX, supplied.) The first of Solomon's twelve officers, ἐν ὄρει Ἐφράιμ (3 Kingdoms 4:8), where the Hebrew has Ben-hur. Not plainly the same name, so it is transliterated, Baior. Indeclinable. For the owner.")))
 
+(lemma "Βακατά" (sense name (person) (gloss "Bakata") (why "(LXX, supplied.) The seventeenth lot of the singers (1 Chronicles 25:24), where the Hebrew has Joshbekashah: the Greek has only the middle of the name, a different form, so the English follows it (rule 8), transliterated. Indeclinable. For the owner.")))
+
+(lemma "Βακάρ" (sense name (person) (gloss "Bakbakkar") (why "(LXX, supplied.) A Levite in Jerusalem (1 Chronicles 9:15). Greek Βακάρ, indeclinable, the Hebrew Bakbakkar shortened; read as the same name, traditional English Bakbakkar. For the owner.")))
 (lemma "βακτηρία" (sense walking-stick (gloss "walking stick" "walking sticks") (why "(LXX, supplied.) A stick to lean on in walking, a traveler's stick (Exodus 12:11 αἱ βακτηρίαι ἐν ταῖς χερσὶν ὑμῶν, the Passover eaten ready to set out). \"Walking stick\" keeps it apart from ῥάβδος \"staff\".")))
 
 (lemma "Βακεδμώθ" (sense name (gloss "Kedemoth") (why "(LXX, supplied.) A town of Reuben, καὶ Βακεδμὼθ καὶ Μαιφάαθ (Joshua 13:18), the Hebrew Kedemoth (Κεδαμώθ, Deuteronomy 2:26) with a Βα- before it, perhaps the Hebrew \"and\". Taken as the same name: traditional English Kedemoth. Indeclinable. For the owner: the owner may prefer the Greek form, Bakedmoth.")))
@@ -152,15 +188,25 @@
 
 (lemma "Βαλαγαδά" (sense name (gloss "Baal-gad") (why "(LXX, supplied.) Baal-gad, παρὰ θάλασσαν Βαλαγαδά (Joshua 12:7), the Greek spelling of Βαλαγάδ (Joshua 11:17) with a final -α; indeclinable; traditional English Baal-gad.")))
 
+(lemma "Βαλάδ" (sense name (gloss "Balad") (why "(LXX, supplied.) A town of Manasseh (1 Chronicles 7:29), where the Hebrew has (the Hebrew lists Megiddo next; Ibleam in Joshua 17:11). Greek Βαλάδ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Balad. For the owner.")))
+
 (lemma "Βαλαεννών"(sense name (gloss "Baal-hanan") (why "(LXX, supplied.) A king of Edom, son of Achbor (Genesis 36:38-39), Greek Βαλαεννών; traditional English Baal-hanan.")))
 
 (lemma "Βάλαζ" (sense name (gloss "Boaz") (why "(LXX, supplied.) The name Solomon gave the second column of the porch, ἐπεκάλεσεν τὸ ὄνομα αὐτοῦ Βάλαζ (3 Kingdoms 7:21), indeclinable. Read as the Hebrew Boaz in a changed spelling (the man of Ruth is Βόες), so traditional English Boaz. For the owner: shaky; the λ may make it a different name, Balaz (ursinia-vff.64).")))
 
 (lemma "Βαλάκ"(sense name (gloss "Balak") (why "The New Testament's Balak (Revelation 2:14). At Genesis 14:2, 8 Swete prints Βάλακ, the Greek name of the city the Hebrew calls Bela (Zoar); the English follows the Greek name, as Θόβελ is \"Tubal\".")))
 
-(lemma "βάλανος" (sense oak (gloss "oak" "oaks") (why "(LXX, supplied.) Properly an acorn, in the Septuagint the oak that bears it (Genesis 35:8, Deborah buried under the oak; the place named Βάλανος πένθους, \"Oak of mourning\"). Shares \"oak\" with δρῦς (Genesis 18:1): English has one common word for the tree; the alignment shows which Greek word stands behind it.")))
+(lemma "Βαλανᾶς" (sense name (person) (gloss "Baal-hanan") (why "(LXX, supplied.) David's officer over the olive and sycamore trees, Βαλανᾶς ὁ Γεδωρείτης (1 Chronicles 27:28), the Hebrew Baal-hanan the Gederite, recognizably the same name contracted. Declined (-ᾶς); traditional English Baal-hanan, the English of the Edomite king Βαλαεννών, another man.")))
+
+(lemma "βάλανος"(sense oak (gloss "oak" "oaks") (why "(LXX, supplied.) Properly an acorn, in the Septuagint the oak that bears it (Genesis 35:8, Deborah buried under the oak; the place named Βάλανος πένθους, \"Oak of mourning\"). Shares \"oak\" with δρῦς (Genesis 18:1): English has one common word for the tree; the alignment shows which Greek word stands behind it.")))
+
+(lemma "Βάλατ" (sense name (gloss "Baalath") (why "(LXX, supplied.) ἕως Βάλατ (1 Chronicles 4:33), where the Hebrew has Baal (Joshua 19:8 Baalath-beer). Greek Βάλατ is the name Baalath; traditional English Baalath, as Βαλλάθ. Indeclinable. For the owner.")))
+
+(lemma "Βαλεγδᾶε" (sense name (person) (gloss "Beeliada") (why "(LXX, supplied.) A son born to David in Jerusalem (1 Chronicles 14:7), the Hebrew Beeliada. Greek Βαλεγδᾶε, indeclinable, with γ inside, but recognizably Baal-yada: traditional English Beeliada. For the owner.")))
 
 (lemma "Βαλεεί" (sense name (gloss "Belaite") (why "(LXX, supplied.) The clan of Bela (Swete's Βάλε here, Βάλα at Genesis 46:21), δῆμος ὁ Βαλεεί (Numbers 26:38); traditional English Belaites.")))
+
+(lemma "Βάλεκ" (sense name (person) (gloss "Balek") (why "(LXX, supplied.) καὶ Βάλεκ υἱὸς Ὀζοὺζ (1 Chronicles 5:8), where the Hebrew has Bela. The Greek ends in κ, so it is transliterated, Balek. Indeclinable. For the owner.")))
 
 (lemma "Βάλλα"(sense name (gloss "Bera") (why "(LXX, supplied.) King of Sodom (Genesis 14:2), Greek Βάλλα for the Hebrew Bera; traditional English Bera, the same man in the Greek spelling."))
   (sense bilhah (person) (gloss "Bilhah") (why "(LXX, supplied.) Rachel's slave girl, given to Jacob (Genesis 29:29; 30:3-7; 35:22, 25), Greek Βάλλα (accusative Βάλλαν) for the Hebrew Bilhah. The same Greek spelling as the king of Sodom, a different person and Hebrew name: her own sense, traditional English Bilhah.")))
@@ -178,13 +224,19 @@
 (lemma "βάμμα" (sense dye (gloss "dye" "dyes") (why "(LXX, supplied.) What is dipped, dyed stuff, dye (βάπτω \"dip\"): σκῦλα βαμμάτων ποικιλίας, βάμματα ποικιλτῶν (Judges 5:30), the dyed spoils Sisera's mother expects.")))
 (lemma "Βαμώθ" (sense name (gloss "Bamoth") (why "(LXX, supplied.) A station on Israel's way north of the Arnon, ἀπὸ Μαναὴλ εἰς Βαμώθ (Numbers 21:19-20); traditional English Bamoth. Indeclinable.")))
 
+(lemma "Βανά" (sense name (person) (gloss "Binea") (why "(LXX, supplied.) Son of Moza in Saul's line (1 Chronicles 8:37). Greek Βανά, indeclinable, a spelling of the same name as the Hebrew; traditional English Binea. At 9:43 Swete spells him Βαανά, which is also Baanah's name.")))
+(lemma "Βαναάμ" (sense name (person) (gloss "Banaam") (why "(LXX, supplied.) A Benjaminite of Jerusalem, son of Jeroham (1 Chronicles 9:8), where the Hebrew has Ibneiah. The Greek gives a different name, so the English follows the Greek: Banaam. Indeclinable. For the owner.")))
 (lemma "Βαναί" (sense name (person) (gloss "Benaiah") (why "(LXX, supplied.) Benaiah, David's officer over the Cherethites and Pelethites (2 Kingdoms 8:18 Βαναὶ υἱὸς Ἰανὰκ σύμβουλος). Greek Βαναί, indeclinable, a shortened form of the same name; traditional English Benaiah.")))
 
 (lemma "Βαναία" (sense name (gloss "Banaia") (why "(LXX, supplied.) A camp of the wandering (Numbers 33:31-32). The Hebrew has Bene-jaakan; the Greek gives a shorter, different name (only \"Bene-\", the \"sons\", with no Jaakan: compare Deuteronomy 10:6 Βηρὼθ υἱῶν Ἰακείμ), so the English follows the Greek: Banaia. Indeclinable.")))
 
 (lemma "Βαναιβακάτ" (sense name (gloss "Bene-berak") (why "(LXX, supplied.) A town of Dan (Joshua 19:45), the Hebrew Bene-berak; the same name, traditional English Bene-berak. Indeclinable.")))
 
-(lemma "Βαουρείμ" (sense name (gloss "Bahurim") (why "(LXX, supplied.) Bahurim, the village east of Jerusalem where David's messengers hid in a well (2 Kingdoms 17:18 ἐν Βαορείμ; 19:16 Βαουρείμ). Greek Βαουρείμ, indeclinable: the same name; traditional English Bahurim.")))
+(lemma "βανέ" (sense bane (gloss "bane") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: Manasseh burned his children ἐν γὲ βανὲ Ἑννόμ (2 Chronicles 33:6), the Hebrew ge ben-Hinnom, \"valley of the son of Hinnom\"; βανέ is ben, \"son\". The Greek does not translate it, so the English transliterates it. For the owner: \"bane\" looks like the English word, as θεέ \"thee\" does.")))
+
+(lemma "Βανεί" (sense name (person) (gloss "Bani") (why "(LXX, supplied.) Ethan's ancestor, υἱοῦ Βανεί (1 Chronicles 6:46), the Hebrew Bani. Greek Βανεί, indeclinable; the same name, traditional English Bani.")))
+
+(lemma "Βαουρείμ"(sense name (gloss "Bahurim") (why "(LXX, supplied.) Bahurim, the village east of Jerusalem where David's messengers hid in a well (2 Kingdoms 17:18 ἐν Βαορείμ; 19:16 Βαουρείμ). Greek Βαουρείμ, indeclinable: the same name; traditional English Bahurim.")))
 
 (lemma "βαπτίζω" (sense immerse (gloss "immerse" "immersed" "immerses" "immersing") (why "(LXX form supplied.) To dip under, immerse; middle, to immerse oneself: καὶ κατέβη Ναιμὰν καὶ ἐβαπτίσατο ἐν τῷ Ἰορδάνῃ ἑπτάκι (4 Kingdoms 5:14); Mark 1:5, 9; Luke 11:38 ἐβαπτίσθη of washing before a meal. \"Immerse\" keeps it apart from βάπτω \"dip\". For the owner: the New Testament's \"baptize\" may be wanted as its own sense or as the one English for both testaments.")))
 
@@ -198,11 +250,18 @@
 
 (lemma "Βαράθ" (sense name (gloss "Barath") (why "(LXX, supplied.) Father of the king Hadar (Ἁράθ) of Edom (Genesis 36:39); the Hebrew names no father there, so the English follows the Greek name.")))
 
+(lemma "Βαραιά" (sense name (person) (gloss "Beraiah") (why "(LXX, supplied.) A Benjaminite, son of Shimei (1 Chronicles 8:21). Greek Βαραιά, indeclinable, the same name as the Hebrew; traditional English Beraiah.")))
 (lemma "Βαράκ" (sense name (gloss "Barak") (why "Barak, who with Deborah delivered Israel from Sisera (Hebrews 11:32 Βαράκ; 1 Kingdoms 12:11). Indeclinable; traditional English Barak.")))
 
 (lemma "Βαρακεί" (sense name (gloss "Barakei") (why "(LXX, supplied.) The place to which Michal's husband followed her weeping (2 Kingdoms 3:16 ἕως Βαρακεί). Greek Βαρακεί, indeclinable. For the owner: the Hebrew names the place Bahurim, a different name, so the English follows the Greek (as for Μαθουσαλά); change to Bahurim if the owner reads it as the same place-name.")))
 
 (lemma "βαρακηνείμ" (sense barakenim (plural "barakenim") (gloss "barakenim") (why "(LXX, supplied.) A Hebrew word left untranslated in the Greek, indeclinable: Gideon takes the elders of Succoth ἐν ταῖς ἀκάνθαις τῆς ἐρήμου καὶ ταῖς βαρακηνείμ (Judges 8:16), the thorny plant of 8:7, where Swete prints ἁβαρκηνείν. The Greek gives no meaning, so the literal layer transliterates it as printed; a separate entry because the spelling differs.")))
+
+(lemma "Βαραχεί" (sense name (person) (gloss "Berechiah") (why "(LXX, supplied.) A Levite, son of Asa (1 Chronicles 9:16). Greek Βαραχεί, indeclinable, a spelling of the same name as the Hebrew; traditional English Berechiah.")))
+(lemma "Βαραχιά" (sense name (person) (gloss "Berechiah") (why "(LXX, supplied.) Asaph's father, Ἀσὰφ υἱὸς Βαραχιά (1 Chronicles 6:39), the Hebrew Berechiah. Greek Βαραχιά, indeclinable; the same name, traditional English Berechiah.")))
+
+(lemma "Βαραχιαί" (sense name (person) (gloss "Berechiah") (why "(LXX, supplied.) One of five more sons of Zerubbabel's line (1 Chronicles 3:20), the Hebrew Berechiah: traditional English Berechiah. Indeclinable.")))
+(lemma "Βαργαά" (sense name (person) (gloss "Beriah") (why "(LXX, supplied.) The son born to Ephraim after his mourning, ἐκάλεσεν τὸ ὄνομα αὐτοῦ Βαργαά, ὅτι Ἐν κακοῖς ἐγένετο (1 Chronicles 7:23), the Hebrew Beriah. Greek Βαργαά, indeclinable; the same name, traditional English Beriah. The Greek name keeps the γ for the Hebrew guttural.")))
 
 (lemma "Βαρδιαμείτης" (sense name (person) (gloss "Bardiamite" "Bardiamites") (why "(LXX, supplied.) The clan name of one of David's thirty, Ἀσβὼθ ὁ Βαρδιαμείτης (2 Kingdoms 23:31). The Hebrew has the Barhumite; the Greek gives a different name, so the English follows the Greek: Bardiamite. For the owner.")))
 
@@ -213,6 +272,8 @@
 (lemma "Βαριά" (sense name (gloss "Beriah") (why "(LXX, supplied.) A son of Asher (Genesis 46:17), Greek Βαριά; traditional English Beriah.")))
 
 (lemma "Βαριαεί" (sense name (gloss "Beriite") (why "(LXX, supplied.) The clan of Beriah (Βαριά), of Asher, δῆμος ὁ Βαριαεί (Numbers 26:44); traditional English Beriites.")))
+
+(lemma "βάρις" (sense palace (gloss "palace" "palaces") (why "(LXX, supplied.) A large fortified house, a palace or tower-house (a late word, used of the great houses of Jerusalem): καὶ τὰς βάρεις αὐτῆς ἐνέπρησεν ἐν πυρί (2 Chronicles 36:19). \"Palace\" keeps it apart from πύργος \"tower\" and ἄκρα \"citadel\". Not βαρύς \"heavy\".")))
 
 (lemma "Βαρνή" (sense name (gloss "Barnea") (why "(LXX, supplied.) The second part of the name Καδὴς Βαρνή (Deuteronomy 9:23), traditional English Kadesh-barnea; written as two indeclinable words in Swete, so \"Kadesh Barnea\".")))
 
@@ -232,6 +293,8 @@
 
 (lemma "Βασά" (sense name (gloss "Bashan") (why "(LXX, supplied.) Ὢγ βασιλεὺς Βασά (Joshua 12:4), Og king of Bashan: Swete's text spells it without the final ν of Βασάν (12:5). Indeclinable; traditional English Bashan."))
   (sense basa (person) (gloss "Basa") (why "(LXX, supplied.) Solomon's recorder, Βασὰ υἱὸς Ἀχειθάλαμ ἀναμιμνήσκων (3 Kingdoms 2:46h), a person, not the land Bashan. The Hebrew has Jehoshaphat son of Ahilud (1 Kings 4:3); the Greek gives a different name, so the English follows it (rule 8): Basa. Not Βαασά \"Baasha\". Question for the owner. Given by override.")))
+
+(lemma "Βασάμυς" (sense name (gloss "Beth-shemesh") (why "(LXX, supplied.) A town given to Aaron's sons (1 Chronicles 6:59), the Hebrew Beth-shemesh. Greek Βασάμυς, indeclinable; the same name, traditional English Beth-shemesh. Βαιθσάμυς elsewhere.")))
 
 (lemma "Βασάν"(sense name (gloss "Bashan") (why "(LXX, supplied.) Bashan, the land of Og east of the Jordan (Deuteronomy 1:4 Ὢγ βασιλέα τῆς Βασάν, with the feminine article, χώρα understood); traditional English Bashan. Indeclinable.")))
 
@@ -261,7 +324,7 @@
 
 (lemma "βαρέως" (sense heavily (gloss "heavily") (why "Heavily, with difficulty (Matthew 13:15 τοῖς ὠσὶν βαρέως ἤκουσαν, quoting Isaiah 6:10). Genesis 31:35 Μὴ βαρέως φέρε, Rachel to Laban, \"do not bear heavily\", take it ill.")))
 
-(lemma "βασίλειος" (sense royal (gloss "royal") (why "Royal, of a king (βασιλεύς); Exodus 19:6 βασίλειον ἱεράτευμα \"royal priesthood\", quoted at 1 Peter 2:9. (LXX form supplied.)")) (sense diadem (gloss "diadem" "diadems") (why "(LXX sense.) The neuter as a noun, τὸ βασίλειον, the royal headband, the crown a king wears: ἔλαβον τὸ βασίλειον τὸ ἐπὶ τὴν κεφαλὴν αὐτοῦ (2 Kingdoms 1:10, Saul's). \"Royal\" alone would leave the article without its noun. Given by override.")))
+(lemma "βασίλειος" (sense royal (gloss "royal") (why "Royal, of a king (βασιλεύς); Exodus 19:6 βασίλειον ἱεράτευμα \"royal priesthood\", quoted at 1 Peter 2:9. (LXX form supplied.)")) (sense diadem (gloss "diadem" "diadems") (why "(LXX sense.) The neuter as a noun, τὸ βασίλειον, the royal headband, the crown a king wears: ἔλαβον τὸ βασίλειον τὸ ἐπὶ τὴν κεφαλὴν αὐτοῦ (2 Kingdoms 1:10, Saul's). \"Royal\" alone would leave the article without its noun. Given by override.")) (sense kingship (gloss "kingship") (why "(LXX sense.) The neuter as a noun for royal rule, the kingship given to a house: καὶ ἐν Ἰούδᾳ ᾑρέτικεν τὸ βασίλειον (1 Chronicles 28:4), God choosing Judah for the throne. \"Kingship\" because \"kingdom\" is βασιλεία's and \"royal\" alone would leave the article without its noun. Given by override.")))
 
 (lemma "βασιλεύς"(sense king (person) (gloss "king" "kings") (why "King (Genesis 17:6, 16, kings will come out of Abraham; Matthew 1:6; 2:1).")))
 
@@ -310,13 +373,18 @@
 
 (lemma "βέδεκ" (sense bedek (gloss "bedek") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: καὶ αὐτοὶ κρατήσουσιν τὸ βέδεκ τοῦ οἴκου (4 Kingdoms 12:5-12), the repair of the temple paid for by the silver; the Hebrew word is usually taken as \"breach\". The Greek does not translate it, so the English transliterates it.")))
 
+(lemma "Βεελμασσών" (sense name (gloss "Baal-meon") (why "(LXX, supplied.) ἐπὶ Ναβαὺ καὶ Βεελμασσών (1 Chronicles 5:8), the Hebrew Baal-meon. Greek Βεελμασσών, indeclinable; traditional English Baal-meon, as Βεελμεών.")))
+
 (lemma "Βεελμεών"(sense name (gloss "Baal-meon") (why "(LXX, supplied.) A town built by the sons of Reuben (Numbers 32:38 καὶ τὴν Βεελμεὼν περικεκυκλωμένας); traditional English Baal-meon. Indeclinable.")))
 
 (lemma "Βεελφεγώρ" (sense name (gloss "Baal-peor") (why "(LXX, supplied.) Baal of Peor, the god of the mountain Peor (Φογώρ) whom Israel followed (Deuteronomy 4:3 ὅσα ἐποίησεν Κύριος ... τῷ Βεελφεγώρ, ὅτι πᾶς ἄνθρωπος ὅστις ἐπορεύθη ὀπίσω Βεελφεγώρ). Greek Βεελφεγώρ, indeclinable; traditional English Baal-peor.")))
 
 (lemma "Βεελσεπφών" (sense name (gloss "Baal-zephon") (why "(LXX, supplied.) A place by the sea where Israel camped (Exodus 14:2, 9, ἐξ ἐναντίας Βεελσεπφών), indeclinable; traditional English Baal-zephon.")))
 
+(lemma "Βεερμείν" (sense name (gloss "Beermin") (why "(LXX, supplied.) The clan name of Azmaveth (1 Chronicles 11:33 ὁ Βεερμείν), where the Hebrew has the Baharumite (Βαρδιαμείτης, 2 Kingdoms 23:31). The Greek gives a different name, so the English follows the Greek: Beermin. Indeclinable. For the owner.")))
 (lemma "Βέζεκ" (sense name (gloss "Bezek") (why "(LXX, supplied.) The place where Judah struck the Canaanite and took Adoni-bezek (Judges 1:4-5 ἐν Βέζεκ, ἐν τῇ Βέζεκ). Indeclinable; traditional English Bezek.")))
+
+(lemma "Βεήλ" (sense name (person) (gloss "Beel") (why "(LXX, supplied.) Βεήλ, ὃν μετῴκισεν (1 Chronicles 5:6), where the Hebrew has Beerah. The Greek gives a different name, so it is transliterated, Beel. Indeclinable. For the owner.")))
 
 (lemma "Βεήρ" (sense name (gloss "Beeri") (why "(LXX, supplied.) Father of Esau's wife Judith (Genesis 26:34), Greek Βεήρ for the Hebrew Beeri; traditional English Beeri.")))
 
@@ -327,6 +395,8 @@
 (lemma "Βειρών" (sense name (gloss "Beeroth") (why "(LXX, supplied.) A Gibeonite town, listed with Gibeon and Chephirah (Joshua 9:17 Γαβαὼν καὶ Κεφειρὰ καὶ Βειρών). Indeclinable; the Greek spells the Hebrew Beeroth with a final -ν (elsewhere Βηρώθ), the same town, so the traditional English Beeroth. For the owner: the ending differs from Βηρώθ.")))
 
 (lemma "Βελαάν" (sense name (gloss "Belaan") (why "(LXX, supplied.) Baasha rose ἐπὶ τὸν οἶκον Βελαὰν ὁ υἱὸς Ἀχειά (3 Kingdoms 15:27), where the Hebrew has \"of the house of Issachar\". The Greek is not recognizably that name, so it is transliterated. Indeclinable. For the owner: the Greek may stand for Issachar, or be Bilhan.")))
+
+(lemma "Βελελεήλ" (sense name (person) (gloss "Beleleel") (why "(LXX, supplied.) Benjamin's firstborn, Βελελεὴλ πρωτότοκον αὐτοῦ (1 Chronicles 8:1), where the Hebrew has Bela. Greek Βελελεήλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Beleleel. For the owner.")))
 
 (lemma "βέλος" (sense shaft (gloss "shaft" "shafts") (why "A missile, an arrow or dart: τὰ βέλη μου (Deuteronomy 32:23, 42); Ephesians 6:16 τὰ βέλη τοῦ πονηροῦ. \"Shaft\" keeps it apart from τόξευμα \"arrow\" and βολίς \"dart\". (LXX form supplied.)")))
 
@@ -340,15 +410,29 @@
 
 (lemma "Βενιαμίν" (sense name (gloss "Benjamin") (why "Jacob's last son by Rachel (Genesis 35:18, 24; Acts 13:21; Romans 11:1); Swete spells it Βενιαμείν. Traditional English Benjamin.")))
 
+(lemma "Βενναίας" (sense name (person) (gloss "Benaiah") (why "(LXX, supplied.) One of David's thirty (1 Chronicles 11:34 Βενναίας ὁ Σομολογεννουνείν), where the Hebrew has \"the sons of Hashem\": the Greek reads a name, Benaiah (Βαναίας), so the English follows it. Declined. For the owner.")))
 (lemma "βερεχθάν" (sense berechthan (gloss "berechthan") (why "(LXX, supplied.) A Hebrew word left untranslated in the Greek, indeclinable: οὐ θήσετε ἐν θέματι βερεχθὰν ἐκ μέρους αὐτῆς (1 Kingdoms 6:8), the container set beside the ark; the Greek gives no meaning, so the literal layer transliterates it, as the Greek does. Compare ἐργάβ (6:11, 15), apparently the same word in another spelling.")))
 
 (lemma "Βερζελλεί" (sense name (person) (gloss "Barzillai") (why "(LXX, supplied.) Barzillai the Gileadite of Rogelim, the old man who fed David at Mahanaim and saw him across the Jordan (2 Kingdoms 17:27; 19:31-39). Greek Βερζελλεί, indeclinable; the same name as the Hebrew, so traditional English Barzillai.")))
+
+(lemma "Βεριά" (sense name (person) (gloss "Beriah") (why "(LXX, supplied.) A son of Shimei the Gershonite (1 Chronicles 23:10-11). Greek Βεριά, indeclinable; traditional English Beriah. Kept apart from Βαριά, Asher's son (Genesis 46:17).")))
+
+(lemma "Βερθεί" (sense name (gloss "Beerothite") (why "(LXX, supplied.) The clan name of Naharai, Joab's armor-bearer (1 Chronicles 11:39 ὁ Βερθεί), the gentilic kept as an indeclinable name. The Hebrew Berothite, a man of Beeroth; traditional English Beerothite, as Βηρωθαῖος.")))
+(lemma "Βεριγά" (sense name (person) (gloss "Beriah") (why "(LXX, supplied.) A son of Asher (1 Chronicles 7:30), the Hebrew Beriah. Greek Βεριγά, indeclinable; the same name, traditional English Beriah. Also a Benjaminite Beriah (8:13, 21); Βεριχά (7:31) is Swete's other spelling. Βαριά (Genesis 46:17) is the same son of Asher.")))
+
+(lemma "Βερχειά" (sense name (person) (gloss "Beracah") (why "(LXX, supplied.) A Benjaminite who came to David at Ziklag (1 Chronicles 12:3), the Hebrew Beracah. Greek Βερχειά, indeclinable, the same name: traditional English Beracah.")))
 
 (lemma "Βεσελεήλ" (sense name (gloss "Bezalel") (why "(LXX, supplied.) The craftsman of the tabernacle, son of Uri son of Hur, of Judah (Exodus 31:2; 35:30; 36-38). Greek Βεσελεήλ transcribes the Hebrew Bezalel: the same name, so the traditional English Bezalel (rule 8).")))
 
 (lemma "Βεσεμιείν" (sense name (gloss "Besemiein") (why "(LXX, supplied.) On Naphtali's border (Joshua 19:33), where the Hebrew has Zaanannim (Bezaanannim). The Greek is not clearly the same name, so it is transliterated, Besemiein. Indeclinable. For the owner.")))
 
-(lemma "Βεώρ" (sense name (gloss "Beor") (why "(LXX, supplied.) Father of Balak (Bela), the first king of Edom (Genesis 36:32), traditional English Beor. The New Testament's Βοσόρ (2 Peter 2:15) is the father of Balaam.")))
+(lemma "Βεσσῆε" (sense name (person) (gloss "Bessee") (why "(LXX, supplied.) Son of Mehir, τὸν Βεσσῆε (1 Chronicles 4:12), where the Hebrew has Paseah. The Greek begins with β, so it is transliterated, Bessee. Indeclinable. For the owner: perhaps Paseah.")))
+
+(lemma "Βεσιήλ" (sense name (person) (gloss "Besiel") (why "(LXX, supplied.) The Gershonite through whose hand the stones were given (1 Chronicles 29:8 διὰ χειρὸς Βεσιὴλ τοῦ Γηρσομνεί), where the Hebrew has Jehiel the Gershonite. The Greek gives a different name, so it is transliterated: Besiel. Indeclinable. For the owner.")))
+
+(lemma "Βεώρ"(sense name (gloss "Beor") (why "(LXX, supplied.) Father of Balak (Bela), the first king of Edom (Genesis 36:32), traditional English Beor. The New Testament's Βοσόρ (2 Peter 2:15) is the father of Balaam.")))
+
+(lemma "Βηζαίθ" (sense name (gloss "Birzaith") (why "(LXX, supplied.) οὗτος πατὴρ Βηζαίθ, of Asher (1 Chronicles 7:31), the Hebrew Birzaith. Greek Βηζαίθ, indeclinable; the same name, traditional English Birzaith.")))
 
 (lemma "Βηθαλαμεί" (sense name (gloss "Bethalami") (why "(LXX, supplied.) A town of the second district (3 Kingdoms 4:9), where the Hebrew has Shaalbim. The Greek gives a different name, so it is transliterated with ει as i, Bethalami. Indeclinable. For the owner.")))
 
@@ -434,6 +518,10 @@
 
 (lemma "βολίς" (sense dart (dative "with") (gloss "dart" "darts") (why "(LXX, supplied.) A missile, javelin, dart (βάλλω \"throw\"; Exodus 19:13, the one who touches the mountain shot down with a dart; Hebrews 12:20 in the Textus Receptus). Kept apart from βολή \"throw\".")))
 
+(lemma "βομβέω" (sense boom (intransitive) (gloss "boom" "boomed" "booms" "booming") (why "(LXX, supplied.) To make a deep hollow sound, boom: βοββήσει ἡ θάλασσα σὺν τῷ πληρώματι (1 Chronicles 16:32, Swete's ββ spelling). \"Boom\" because ὠρύομαι has \"roar\" and ἠχέω \"resound\".")))
+
+(lemma "Βοόσαλ" (sense name (gloss "Boosal") (why "(LXX, supplied.) A town of Simeon (1 Chronicles 4:29), where the Hebrew has Ezem. The Greek gives a different name, so it is transliterated, Boosal. Indeclinable. For the owner.")))
+
 (lemma "βορρᾶς"(sense north (gloss "north") (why "The north wind, the north (Genesis 13:14 πρὸς βορρᾶν; Luke 13:29).")))
 
 (lemma "βόσκω" (sense pasture (gloss "pasture" "pastured" "pastures" "pasturing") (why "To feed, graze, pasture a flock (Genesis 29:6-9, Rachel ἔβοσκεν her father's sheep; Luke 15:15; John 21:15). \"Pasture\" keeps it apart from ποιμαίνω \"tend\" and the \"feed\" of other verbs.")))
@@ -456,6 +544,8 @@
 (lemma "Βοτανεί" (sense name (gloss "Betonim") (why "(LXX, supplied.) A town of Gad, καὶ Βοτανεί (Joshua 13:26), the Hebrew Betonim; the Greek lacks the final -m (as Γεθθάι for Gittaim). Traditional English Betonim. Indeclinable.")))
 
 (lemma "Βουθάν" (sense name (gloss "Buthan") (why "(LXX, supplied.) The second camp, at the edge of the wilderness (Numbers 33:6-7, εἰς Βουθάν, ὅ ἐστιν μέρος τῆς ἐρήμου). The Hebrew has Etham, which Exodus 13:20 gives as Ὀθόμ \"Etham\"; Βουθάν is a different name, so the English follows the Greek: Buthan. Indeclinable.")))
+
+(lemma "Βουκείας" (sense name (person) (gloss "Bukkiah") (why "(LXX, supplied.) Bukkiah son of Heman (1 Chronicles 25:4). Greek Βουκείας, declined (nominative in -ας), the Hebrew name (ει for long ι); traditional English Bukkiah.")))
 
 (lemma "βουκόλιον" (sense herd (gloss "herd" "herds") (why "(LXX, supplied.) A herd of cattle (Exodus 13:12, ἐκ τῶν βουκολίων). From βουκόλος, a cowherd.")))
 
@@ -483,6 +573,8 @@
 (lemma "βραδύγλωσσος" (sense slow-tongued (gloss "slow-tongued") (why "(LXX, supplied.) Slow of tongue (βραδύς + γλῶσσα): Exodus 4:10, Moses of himself, beside ἰσχνόφωνος \"thin-voiced\". One English word made the same way as the Greek.")))
 
 (lemma "βραδύνω" (sense delay (gloss "delay" "delayed" "delays" "delaying") (why "(LXX, supplied.) To be slow, delay, linger (Genesis 43:10 εἰ μὴ γὰρ ἐβραδύναμεν, \"for if we had not delayed\"; 1 Timothy 3:15; 2 Peter 3:9). From βραδύς \"slow\".")))
+
+(lemma "Βραουμσεωρείμ" (sense name (gloss "Braumseorim") (why "(LXX, supplied.) καὶ οἶκον Βραουμσεωρείμ (1 Chronicles 4:31), where the Hebrew has Beth-biri and Shaaraim: the Greek runs the two names into one, so it is transliterated with ει written i, Braumseorim. Indeclinable. For the owner.")))
 
 (lemma "βραχύς" (sense brief (gloss "brief") (why "Short, small, few; τὰ βραχέα τῶν κριμάτων, the small matters among the cases (Exodus 18:22); Luke 22:58; Hebrews 2:7 βραχύ τι \"a little\". \"Brief\" because μικρός has \"small\".")))
 
@@ -517,6 +609,10 @@
 (lemma "βύσσινος" (sense fine-linen (gloss "fine linen") (why "Made of byssus, fine linen (Genesis 41:42 στολὴν βυσσίνην, the robe Pharaoh put on Joseph; Revelation 18:12, 16; 19:8, 14).")))
 
 (lemma "βύσσος" (sense fine-linen (gloss "fine linen") (why "Byssus, fine linen, the costly flax cloth or thread (Luke 16:19 πορφύραν καὶ βύσσον). In the tabernacle and priestly chapters with ὑάκινθος \"blue\", πορφύρα \"purple\" and κόκκινος \"scarlet\" (Exodus 25:4; 26:1; 28:5-8 βύσσου κεκλωσμένης \"of twisted fine linen\"). It shares \"fine linen\" with its adjective βύσσινος, unavoidably: English has no other noun for it (\"byssus\" is not understood); λινοῦς stays plain \"linen\". Use this English in every tabernacle chapter.")))
+
+(lemma "Βωέ" (sense name (person) (gloss "Boe") (why "(LXX, supplied.) Son of Abishua (1 Chronicles 6:5), where the Hebrew has Bukki. The Greek gives a different name, so it is transliterated, Boe. Indeclinable. For the owner.")))
+
+(lemma "Βωκαί" (sense name (person) (gloss "Bukki") (why "(LXX, supplied.) A high priest of Aaron's line, Βωκαὶ υἱὸς αὐτοῦ (1 Chronicles 6:51), the Hebrew Bukki. Greek Βωκαί, indeclinable; the same name, traditional English Bukki.")))
 
 (lemma "Βωλά" (sense name (gloss "Balah") (why "(LXX, supplied.) A town of Simeon (Joshua 19:3), the Hebrew Balah; the same name, so traditional English Balah. Indeclinable.")))
 

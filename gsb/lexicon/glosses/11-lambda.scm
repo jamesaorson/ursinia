@@ -2,6 +2,10 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
+(lemma "Λααδά" (sense name (person) (gloss "Laadah") (why "(LXX, supplied.) Ephraim's line, υἱοὶ Λααδά (1 Chronicles 7:20), where the Hebrew has Eleadah. The Greek gives another name, Λααδά (indeclinable), so the English follows it (rule 8) in that name's traditional form, Laadah. For the owner. Laadah is a man of Judah (1 Chronicles 4:21, Hebrew).")))
+
+(lemma "Λάαθ" (sense name (person) (gloss "Lahad") (why "(LXX, supplied.) Son of Jahath (1 Chronicles 4:2 τὸν Λάαθ), the Hebrew Lahad. Greek Λάαθ, indeclinable; traditional English Lahad.")))
+
 (lemma "Λαβάν" (sense name (gloss "Laban") (why "(LXX, supplied.) Rebekah's brother, son of Bethuel (Genesis 24:29; 27:43; 28:2, 5; chapters 29-31); traditional English Laban.")))
 
 (lemma "Λαβέκ" (sense name (gloss "Labek") (why "(LXX, supplied.) καὶ πεδίον Λαβὲκ ἐκ τῆς Γαλαάδ (Joshua 17:5), a plain the Hebrew does not name; indeclinable, so the Greek is transliterated, Labek. For the owner.")))
@@ -24,9 +28,17 @@
 
 (lemma "Λαδαβάρ" (sense name (gloss "Lo-debar") (why "(LXX, supplied.) The town east of the Jordan where Mephibosheth lived in the house of Machir (2 Kingdoms 9:4-5 ἐκ τῆς Λαδαβάρ). Greek Λαδαβάρ, indeclinable, a close spelling of the Hebrew Lo-debar; the same place, so traditional English Lo-debar.")))
 
+(lemma "Λαδάν" (sense name (person) (gloss "Ladan") (why "(LXX, supplied.) A Gershonite, father of a house (1 Chronicles 26:21 τῷ Λαδὰν ... τῷ Λαδὰν τῷ Γηρσωνεί), the Hebrew Ladan. Indeclinable; traditional English Ladan.")))
+
+(lemma "Λαδδάν"(sense name (person) (gloss "Ladan") (why "(LXX, supplied.) Ephraim's line, τῷ Λαδδὰν υἱῷ αὐτοῦ (1 Chronicles 7:26), the Hebrew Ladan. Greek Λαδδάν, indeclinable; the same name, traditional English Ladan.")))
+
 (lemma "λάθρᾳ" (sense covertly (gloss "covertly") (why "(LXX form supplied.) Unseen, by stealth (from λανθάνω \"escape notice\"): the enticer to other gods speaks λάθρα, \"covertly\" (Deuteronomy 13:6, Swete without iota subscript; Matthew 1:19; John 11:28). \"Covertly\" keeps it apart from κρυφῇ \"secretly\".")))
 
 (lemma "λαθραίως" (sense stealthily (gloss "stealthily") (why "(LXX, supplied.) In secret, unnoticed, the adverb of λαθραῖος (from λανθάνω \"escape notice\"): David cut off the wing of Saul's doublet λαθραίως (1 Kingdoms 24:4). \"Stealthily\" keeps it apart from λάθρᾳ \"covertly\" and κρυφῇ \"secretly\".")))
+
+(lemma "Λαιβαζάθ" (sense name (person) (gloss "Laibazath") (why "(LXX, supplied.) Son of Benaiah, over his division (1 Chronicles 27:6 Λαιβαζὰθ υἱὸς αὐτοῦ), where the Hebrew has Ammizabad. The Greek gives a different name, so it is transliterated: Laibazath. Indeclinable. For the owner.")))
+
+(lemma "Λακεείμ"(sense name (person) (gloss "Lakeim") (why "(LXX, supplied.) A son of Shemida, of Manasseh (1 Chronicles 7:19), where the Hebrew has Likhi. Greek Λακεείμ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Lakeim. For the owner.")))
 
 (lemma "λάκκος" (sense pit (gloss "pit" "pits") (why "(LXX, supplied.) A pit, cistern; a dungeon (Genesis 37:20-29, the pit Joseph was thrown into; 40:15, the prison called \"this pit\").")))
 
@@ -40,6 +52,8 @@
     (why "To take, receive. \"Take\" in Genesis 2-3; \"receive\" (John 1:12) will be its own sense.")))
 
 (lemma "Λάμεχ" (sense name (gloss "Lamech") (why "Traditional English form; also Luke 3:36.")))
+
+(lemma "Λαμμών" (sense name (person) (gloss "Lammon") (why "(LXX, supplied.) 1 Chronicles 2:51 Λαμμὼν πατὴρ Βαιθαλάεμ, a name the Hebrew does not have (it reads \"Salma father of Bethlehem\"). Transliterated, Lammon. Indeclinable. For the owner.")))
 
 (lemma "λαμπαδεῖον" (sense torch-holder (gloss "torch-holder" "torch-holders") (why "(LXX, supplied.) A holder for a torch or flame (λαμπάς \"torch\"), among the golden things of the lampstands: τὰ λαμπαδεῖα καὶ τοὺς λύχνους (3 Kingdoms 7:49). Kept apart from λαμπάδιον \"small torch\".")))
 
@@ -83,7 +97,9 @@
 
 (lemma "Λαφειδώθ" (sense name (person) (gloss "Lappidoth") (why "(LXX, supplied.) Deborah is γυνὴ Λαφειδώθ (Judges 4:4), \"woman of Lappidoth\". Greek Λαφειδώθ, indeclinable, Swete's ει for ι; the same name, traditional English Lappidoth.")))
 
-(lemma "λαχανεία" (sense vegetable-plot (gloss "vegetable plot" "vegetable plots") (why "(LXX, supplied.) A bed or plot of vegetables, from λάχανον \"vegetable\" (Deuteronomy 11:10, ὡσεὶ κῆπον λαχανείας, Swete's spelling λαχανία, \"like garden of vegetable plot\").")))
+(lemma "λάφυρον" (sense plunder (gloss "plunder" "plunders") (why "(LXX, supplied.) What is taken in war, plunder: ἐκ τῶν λαφύρων (1 Chronicles 26:27), from which David dedicated gifts for the house. The noun \"plunder\" is also the English of the verb διαρπάζω; σκῦλον has \"spoil\" and προνομή \"booty\", so no other plain noun is left.")))
+
+(lemma "λαχανεία"(sense vegetable-plot (gloss "vegetable plot" "vegetable plots") (why "(LXX, supplied.) A bed or plot of vegetables, from λάχανον \"vegetable\" (Deuteronomy 11:10, ὡσεὶ κῆπον λαχανείας, Swete's spelling λαχανία, \"like garden of vegetable plot\").")))
 
 (lemma "λάχανον" (sense vegetable (gloss "vegetable" "vegetables") (why "A garden plant, vegetable, green (Genesis 9:3, ὡς λάχανα χόρτου, \"as vegetables of grass\"; Matthew 13:32; Romans 14:2). \"Vegetable\" against χόρτος \"grass\" and βοτάνη.")))
 
@@ -110,6 +126,8 @@
 
 (lemma "λεαίνω" (sense pulverize (gloss "pulverize" "pulverized" "pulverizes" "pulverizing") (why "(LXX, supplied.) To smooth, grind down to powder: ἐλέανα αὐτοὺς ὡς χνοῦν γῆς (2 Kingdoms 22:43). \"Pulverize\" keeps it apart from λεῖος \"smooth\" and λεπτύνω \"make fine\".")))
 
+(lemma "Λειήλ" (sense name (person) (gloss "Eliel") (why "(LXX, supplied.) One of David's mighty men, Λειὴλ ὁ Μιεί (1 Chronicles 11:46), the Hebrew Eliel the Mahavite. Greek Λειήλ, indeclinable, without the first vowel but recognizably the same name: traditional English Eliel. For the owner.")))
+
 (lemma "λεῖμμα" (sense remnant (gloss "remnant" "remnants") (why "What is left over, a remnant (λείπω \"leave\"): περὶ τοῦ λήμματος τοῦ εὑρισκομένου (4 Kingdoms 19:4, Swete's η for ει, the remnant being found; Romans 11:5 λεῖμμα κατ’ ἐκλογὴν χάριτος). Shares \"remnant\" with κατάλειμμα: English has one plain word for both, and κατάλειμμα stands in the same chapter (19:31). (LXX form supplied.)")))
 
 (lemma "λεῖος" (sense smooth (gloss "smooth") (why "Smooth (Genesis 27:11, Jacob ἀνὴρ λεῖος against Esau ἀνὴρ δασύς; Luke 3:5 quoting Isaiah 40:4). (LXX form supplied.)")))
@@ -118,7 +136,9 @@
 
 (lemma "λειτούργημα" (sense ministration (gloss "ministration" "ministrations") (why "(LXX, supplied.) A thing used in ministering, a ministration (λειτουργέω \"minister\"): πάντα τὰ λειτουργήματα αὐτῶν among the Merarites' loads (Numbers 4:32). \"Ministration\" keeps it apart from λειτουργία \"ministry\".")))
 
-(lemma "λειτουργία" (sense ministry (gloss "ministry" "ministries") (why "A public or sacred service, ministry (Exodus 38:21 τὴν λειτουργίαν εἶναι τῶν Λευειτῶν; Luke 1:23; Hebrews 8:6; 9:21). The noun of λειτουργέω \"minister\"; \"ministry\" keeps it apart from λατρεία \"service\". Tabernacle term. (LXX form supplied.)")))
+(lemma "λειτουργήσιμος" (sense serviceable (gloss "serviceable") (why "(LXX, supplied.) Used for ministering (λειτουργέω): τῶν λειτουργησίμων σκευῶν (1 Chronicles 28:13), the vessels of the service. \"Serviceable\" keeps it apart from λειτουργικός \"ministerial\".")))
+
+(lemma "λειτουργία"(sense ministry (gloss "ministry" "ministries") (why "A public or sacred service, ministry (Exodus 38:21 τὴν λειτουργίαν εἶναι τῶν Λευειτῶν; Luke 1:23; Hebrews 8:6; 9:21). The noun of λειτουργέω \"minister\"; \"ministry\" keeps it apart from λατρεία \"service\". Tabernacle term. (LXX form supplied.)")))
 
 (lemma "λειτουργικός" (sense ministerial (gloss "ministerial") (why "Of ministering, used in sacred service (Exodus 31:10 τὰς στολὰς τὰς λειτουργικάς, Aaron's robes; 39:1, 41; Numbers 4:12, 26; Hebrews 1:14 λειτουργικὰ πνεύματα). The adjective of λειτουργέω \"minister\"; \"ministerial\" keeps the root without repeating the verb's participle \"ministering\". Tabernacle term. (LXX form supplied.)")))
 
@@ -172,6 +192,10 @@
 
 (lemma "ληνός"(sense vat (gloss "vat" "vats") (why "A trough or tub; the winepress vat (Revelation 14:19-20; Matthew 21:33). Genesis 30:38, 41 ἐν ταῖς ληνοῖς τῶν ποτιστηρίων, the vats of the watering troughs. \"Vat\" keeps it apart from ποτιστήριον \"trough\".")))
 
+(lemma "λῃστήριον" (sense robber-band (gloss "robber band" "robber bands") (why "(LXX, supplied.) A band of robbers, raiders (λῃστής \"robber\"): ἀπέκτεινεν τὸ λῃστήριον τὸ ἐπελθὸν ἐπ’ αὐτούς (2 Chronicles 22:1), the raiders who killed Joram's elder sons.")))
+
+(lemma "Ληχά" (sense name (gloss "Lecah") (why "(LXX, supplied.) Ἢρ πατὴρ Ληχά (1 Chronicles 4:21), the Hebrew Lecah. Greek Ληχά, indeclinable; traditional English Lecah.")))
+
 (lemma "λίαν"
   (sense very
     (gloss "very")
@@ -180,6 +204,9 @@
 (lemma "λίβανος" (sense frankincense (gloss "frankincense") (why "(LXX, supplied.) Frankincense, the resin (Exodus 30:34 λίβανον διαφανῆ, in the incense; Matthew 2:11 χρυσὸν καὶ λίβανον καὶ σμύρναν; Revelation 18:13). Kept apart from θυμίαμα \"incense\". Tabernacle term.")))
 
 (lemma "Λίβανος" (sense name (gloss "Lebanon") (why "(LXX, supplied.) The mountain range Lebanon, with the article as a place: τὸν Εὑαῖον τὸν κατοικοῦντα τὸν Λίβανον (Judges 3:3); compare Ἀντιλίβανος \"Anti-Lebanon\" (Deuteronomy 11:24). Swete's capital separates it from λίβανος \"frankincense\" (the range was named for its white peaks, the resin perhaps for its whiteness too); traditional English Lebanon. Chosen by word override: forms are matched lowercase, so a form row would also catch λίβανον \"frankincense\".")))
+
+(lemma "λιβανωτός" (sense frankincense (gloss "frankincense") (why "(LXX, supplied.) Frankincense: τοῦ ἐλαίου, τοῦ λιβανωτοῦ καὶ τῶν ἀρωμάτων (1 Chronicles 9:29). It shares \"frankincense\" with λίβανος, its root, the same resin. In Revelation 8:3, 5 the word is a censer, which will want a sense of its own.")))
+(lemma "Λίβυς" (sense name (person) (gloss "Libyan" "Libyans") (why "(LXX, supplied.) A Libyan, of the peoples west of Egypt: in Shishak's army, Λίβυες, Τρωγλοδύται καὶ Αἰθίοπες (2 Chronicles 12:3); Hanani, οἱ Αἰθίοπες καὶ οἱ Λίβυες (16:8), where the Hebrew has Lubim. The people's English name, as Αἰθίοψ \"Ethiopian\".")))
 
 (lemma "λιγύριον" (sense ligure (gloss "ligure" "ligures") (why "(LXX, supplied.) A precious stone of uncertain identity, the first of the oracle's third row (Exodus 28:19; 36:19). \"Ligure\" is the English form of the Greek name (the KJV's word); the identification is not resolved. The stones of the oracle keep the names the Greek gives them, in their English forms.")))
 
@@ -194,6 +221,8 @@
     (dative "with")
     (gloss "stone" "stones")
     (why "A stone, including a precious stone (Genesis 2:12).")))
+
+(lemma "λιθόστρωτος" (sense pavement (gloss "pavement" "pavements") (why "Paved with stones (λίθος + στρώννυμι \"spread\"); τὸ λιθόστρωτον, a stone pavement: Israel bowed ἐπὶ τὴν γῆν ἐπὶ τὸ λιθόστρωτον (2 Chronicles 7:3); John 19:13 εἰς τόπον λεγόμενον Λιθόστρωτον. \"Pavement\" for the substantive.")))
 
 (lemma "λιθουργέω" (sense dress (gloss "dress" "dressed" "dresses" "dressing") (why "(LXX, supplied.) To work stone, the mason's craft (λίθος + ἔργον): λιθουργῆσαι τὸν λίθον (Exodus 35:33), of Bezalel. \"Dress\", the mason's word for shaping stone, because \"stonework\" would print \"stoneworking\", the English of the adjective λιθουργικός, and \"work\" is ἐργάζομαι's; kept apart from λαξεύω \"chisel\". Clothing verbs (ἐνδύω, στολίζω) must not take \"dress\".")))
 
@@ -219,7 +248,11 @@
 
 (lemma "λίψ" (sense southwest (gloss "southwest") (why "(LXX, supplied.) The southwest wind, the southwest (Genesis 13:14 πρὸς βορρᾶν καὶ λίβα; Acts 27:12). The Hebrew has \"south\"; we translate the Greek.")))
 
+(lemma "Λοαδά" (sense name (person) (gloss "Loada") (why "(LXX, supplied.) υἱοὶ Λοάδας (1 Chronicles 4:7, genitive), where the Hebrew has the sons of Helah. The Greek gives a different name, so it is transliterated from the nominative its genitive implies, Loada. For the owner.")))
+
 (lemma "Λοβενί" (sense name (gloss "Libni") (why "(LXX, supplied.) A son of Gershon (Exodus 6:17), Greek Λοβενί; traditional English Libni.")))
+
+(lemma "Λοβνά" (sense name (gloss "Libnah") (why "(LXX, supplied.) A town given to Aaron's sons, τὴν Λοβνὰ καὶ τὰ περισπόρια αὐτῆς (1 Chronicles 6:57), the Hebrew Libnah. Greek Λοβνά, indeclinable; the same name, traditional English Libnah. Other Greek spellings: Λεβνά, Λεμνά, Λημνά, Λομνά.")))
 
 (lemma "Λοβόν" (sense name (gloss "Laban") (why "(LXX, supplied.) A place named in the setting of Moses' words (Deuteronomy 1:1 Τόφολ καὶ Λοβὸν καὶ Αὐλῶν), the Hebrew Laban; the Greek spelling differs a little, so the traditional English Laban. A place, not Rebekah's brother Λαβάν, who has the same English. Chosen by word override, since the lowercase form λοβόν is the lobe (λοβός) in Exodus. Indeclinable.")))
 
@@ -228,6 +261,8 @@
 (lemma "λογίζομαι" (sense reckon (gloss "reckon" "reckoned" "reckons" "reckoning") (why "To reckon, count, credit to someone's account (Genesis 15:6 ἐλογίσθη αὐτῷ εἰς δικαιοσύνην, quoted in Romans 4:3, Galatians 3:6, James 2:23). \"Reckon\" keeps it apart from ἀριθμέω \"number\".")))
 
 (lemma "λόγιον" (sense oracle (gloss "oracle" "oracles") (why "An utterance, oracle (Acts 7:38 λόγια ζῶντα; Romans 3:2; Hebrews 5:12; 1 Peter 4:11). In Exodus the high priest's breast pouch, which the Hebrew calls the breastpiece: λόγιον τῶν κρίσεων \"oracle of the judgments\" (28:15), τὸ λόγιον τῆς κρίσεως (28:29-30), carrying the disclosure and the truth (δήλωσις, ἀλήθεια). The Greek names it for its use, giving God's decision, and the literal layer keeps the Greek word (some texts spell it λογεῖον; Swete prints λόγιον). περιστήθιον is \"breastpiece\". Use this English in every tabernacle chapter (25:7; 29:5; 35-39).")))
+
+(lemma "λογιστής" (sense reckoner (person) (gloss "reckoner" "reckoners") (why "(LXX, supplied.) One who calculates, an accountant or engineer (λογίζομαι \"reckon\"): Uzziah made μηχανὰς μεμηχανευμένας λογιστοῦ (2 Chronicles 26:15), engines devised by a reckoner, a skilled designer.")))
 
 (lemma "λόγος"
   (sense word (owner person)

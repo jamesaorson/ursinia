@@ -6,21 +6,45 @@
 
 (lemma "ᾤα" (sense edging (gloss "edging" "edgings") (why "(LXX, supplied.) A border, edging of a garment: the undergarment's opening ᾤαν ἔχον κύκλῳ \"having edging round about\" (Exodus 28:32; 36:31). Kept apart from λῶμα \"hem\" and ὅριον \"border\". Use this English in every tabernacle chapter.")))
 
+(lemma "Ὡβάβ" (sense name (person) (gloss "Hobab") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:34), where the Hebrew has Jehubbah. The Greek gives another name, Ὡβάβ (indeclinable), so the English follows it (rule 8) in that name's traditional form, Hobab. For the owner. Hobab is Moses' father-in-law's name (Ὀβάβ, Numbers 10:29).")))
+
+(lemma "Ὤβδη" (sense name (person) (gloss "Obde") (why "(LXX, supplied.) A Benjaminite, son of Shashak (1 Chronicles 8:22), where the Hebrew has Eber. The Greek gives a different name, so the English follows the Greek: Obde. Indeclinable. For the owner.")))
 (lemma "Ὠβήδ" (sense name (gloss "Obed") (why "(LXX, supplied.) The son of Boaz and Ruth, father of Jesse (Ruth 4:17, 21-22), Greek Ὠβήδ; Matthew 1:5 and Luke 3:32 Ἰωβήδ, the same man. Traditional English Obed. Indeclinable.")))
 
 (lemma "Ὠβώθ" (sense name (gloss "Oboth") (why "(LXX, supplied.) A camp of Israel after the bronze serpent, καὶ παρενέβαλον ἐν Ὠβώθ (Numbers 21:10-11); traditional English Oboth. Indeclinable.")))
 
 (lemma "Ὤγ" (sense name (gloss "Og") (why "(LXX, supplied.) Og, king of Bashan (Deuteronomy 1:4 Ὢγ βασιλέα τῆς Βασάν); traditional English Og. Indeclinable.")))
 
+(lemma "Ὥδ" (sense name (person) (gloss "Hod") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:37), the Hebrew Hod. Greek Ὥδ, indeclinable; the same name, traditional English Hod.")))
+
+(lemma "Ὤδ" (sense name (person) (gloss "Od") (why "(LXX, supplied.) υἱοὶ Ὢδ (1 Chronicles 25:4), a name only the Greek has, standing after Romamti-ezer's first part (Ῥωμεί), perhaps from the rest of that Hebrew name (-ezer). Transliterated. Indeclinable. For the owner.")))
+
 (lemma "ὧδε" (sense here (gloss "here") (why "Here, hither (Genesis 15:14, 16 ἐξελεύσονται ὧδε, \"they will come out here\"; Matthew 14:18).")))
+
+(lemma "Ὠδειά" (sense name (person) (gloss "Odia") (why "(LXX, supplied.) Father of the prophet Eliada, Ἐλειαδὰ ὁ τοῦ Ὠδειά (2 Chronicles 20:37), where the Hebrew has Dodavahu. The Greek name differs, so the English transliterates it, ει as i: Odia. Indeclinable. For the owner: perhaps Dodavahu.")))
 
 (lemma "ᾠδή" (sense song (gloss "song" "songs") (why "A song (Exodus 15:1, the song of the sea; Ephesians 5:19; Revelation 15:3, the song of Moses). The noun of ᾄδω \"sing\".")))
 
-(lemma "ὠδίν" (sense pang (gloss "pang" "pangs") (why "A birth pang, and so any sharp anguish (Exodus 15:14, pangs took the inhabitants of Philistia; Matthew 24:8; 1 Thessalonians 5:3).")))
+(lemma "Ὠδήδ" (sense name (person) (gloss "Oded") (why "(LXX, supplied.) Father of the prophet Azariah, Ἀζαρίας υἱὸς Ὠδήδ (2 Chronicles 15:1), the Hebrew Oded. Indeclinable; traditional English Oded.")))
+
+(lemma "Ὠδιήλ" (sense name (person) (gloss "Adiel") (why "(LXX, supplied.) Father of Azmaveth, over the king's treasuries (1 Chronicles 27:25 Ἀσμὼθ ὁ τοῦ Ὠδιήλ), the Hebrew Adiel. Indeclinable; traditional English Adiel.")))
+
+(lemma "Ὤδηδ" (sense name (person) (gloss "Oded") (why "(LXX, supplied.) A Benjaminite, son of Beriah (1 Chronicles 8:15), where the Hebrew has Ader. The Greek gives a different name, so the English follows the Greek; its letters give Oded, the traditional English of that name. Indeclinable. For the owner.")))
+(lemma "ὠδίν"(sense pang (gloss "pang" "pangs") (why "A birth pang, and so any sharp anguish (Exodus 15:14, pangs took the inhabitants of Philistia; Matthew 24:8; 1 Thessalonians 5:3).")))
 
 (lemma "ᾠδός" (sense singer (person) (gloss "singer" "singers") (why "(LXX, supplied.) A singer (ᾠδή \"song\"): νάβλας καὶ κινύρας τοῖς ᾠδοῖς (3 Kingdoms 10:12).")))
 
+(lemma "Ὡδουιά" (sense name (person) (gloss "Hodaviah") (why "(LXX, supplied.) A head of eastern Manasseh (1 Chronicles 5:24), the Hebrew Hodaviah. Greek Ὡδουιά, indeclinable; traditional English Hodaviah.")))
+
 (lemma "ὠθέω" (sense thrust (verb "thrust" "thrust" "thrust") (gloss "thrust" "thrusts" "thrusting") (why "(LXX, supplied.) To push, shove, thrust (Numbers 35:20, 22 ἐὰν δὲ δι’ ἔχθραν ὤσῃ αὐτόν, the manslayer who thrusts a man down). The simple verb of ἐξωθέω \"thrust out\", whose English it shares as the Greek shares the root; διαβιάζομαι has \"push through\".")))
+
+(lemma "Ὡθηρεί" (sense name (person) (gloss "Hothir") (why "(LXX, supplied.) Hothir son of Heman (1 Chronicles 25:4). Greek Ὡθηρεί, indeclinable, the Hebrew name with other vowels; traditional English Hothir.")))
+
+(lemma "Ὡίμ" (sense name (person) (gloss "Hoim") (why "(LXX, supplied.) A son of Bela, of Benjamin (1 Chronicles 8:5), where the Hebrew has Huram. Greek Ὡίμ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Hoim. For the owner.")))
+
+(lemma "Ὠκλά" (sense name (gloss "Okla") (why "(LXX, supplied.) A town of Simeon (1 Chronicles 4:30), where the Hebrew has Ziklag. The Greek gives a different name, so it is transliterated, Okla. Indeclinable. For the owner.")))
+
+(lemma "Ὠλά" (sense name (person) (gloss "Ulla") (why "(LXX, supplied.) Asher's line, υἱοὶ Ὠλά (1 Chronicles 7:39), the Hebrew Ulla. Greek Ὠλά, indeclinable; the same name, traditional English Ulla.")))
 
 (lemma "Ὡμαθά" (sense name (gloss "Hammath") (why "(LXX, supplied.) A walled city of Naphtali (Joshua 19:35), the Hebrew Hammath; the same name, traditional English Hammath. Indeclinable.")))
 
@@ -37,7 +61,10 @@
 
 (lemma "Ὤν" (sense name (gloss "On") (why "(LXX, supplied.) On, the Egyptian city the Greek elsewhere calls Ἡλίου πόλις (Exodus 1:11 Ὤν, ἥ ἐστιν Ἡλίου πόλις). Swete prints Ὢν with a capital in Genesis 41:48, the city named; his transcription decision notes it as possibly a misprint.")))
 
-(lemma "Ὠνάν" (sense name (gloss "Onan") (why "Genesis 36:24, a son of Zibeon (Ὠνάν, then ὁ Ὠνᾶς), where the Hebrew has Anah; the Greek gives the name of Judah's son Onan (Genesis 38:4-9), so the English follows the Greek name. Traditional English Onan.")))
+(lemma "Ὠνάν" (sense name (gloss "Onan") (why "Genesis 36:24, a son of Zibeon (Ὠνάν, then ὁ Ὠνᾶς), where the Hebrew has Anah; the Greek gives the name of Judah's son Onan (Genesis 38:4-9), so the English follows the Greek name. Traditional English Onan."))
+  (sense ono (gloss "Ono") (why "(LXX sense.) The Benjaminite town Shemer built, τὴν Ὠνὰν καὶ τὰς κώμας αὐτῆς (1 Chronicles 8:12), the Hebrew Ono: a place, not the man Onan; traditional English Ono. Chosen by word override.")))
+
+(lemma "Ὠνεί" (sense name (person) (gloss "Unni") (why "(LXX, supplied.) A Levite musician (1 Chronicles 15:20), the Hebrew Unni. Greek Ὠνεί, indeclinable, the same name: traditional English Unni.")))
 
 (lemma "ὠνέομαι"(sense purchase (gloss "purchase" "purchased" "purchases" "purchasing") (why "(LXX, supplied.) To buy, purchase, with its aorist ἐπριάμην (Genesis 43:2 πρίασθε ἡμῖν μικρὰ βρώματα; 43:20 πρίασθαι; Acts 7:16 ὠνήσατο). \"Purchase\" keeps it apart from ἀγοράζω \"buy\".")))
 
@@ -57,6 +84,7 @@
 
 (lemma "ὡραιόω" (sense make-beautiful (verb "make beautiful" "made beautiful" "made beautiful") (gloss "make beautiful" "made beautiful" "makes beautiful" "making beautiful") (why "(LXX, supplied.) To make beautiful (ὡραῖος \"beautiful\"); passive, to be made beautiful, be lovely: ὡραιώθης μοι σφόδρα (2 Kingdoms 1:26, David to Jonathan). Kept apart from καλλωπίζω \"beautify\".")))
 
+(lemma "Ὠρήρ" (sense name (person) (gloss "Orer") (why "(LXX, supplied.) A Benjaminite, son of Beriah (1 Chronicles 8:15), where the Hebrew has Arad. The Greek gives a different name, so the English follows the Greek: Orer. Indeclinable. For the owner.")))
 (lemma "Ὡρωνείν" (sense name (gloss "Horonin") (why "(LXX, supplied.) The pass down which the kings fled, ὁδὸν ἀναβάσεως Ὡρωνείν and ἐπὶ τῆς καταβάσεως Ὡρωνείν, \"ascent\" and \"descent of Horonin\" (Joshua 10:10-11). The Hebrew has Beth-horon; the Greek gives the name without its \"Beth\" and with another ending, so the English follows the Greek, Horonin. For the owner.")))
 
 (lemma "Ὠρήβ" (sense name (person) (gloss "Oreb") (why "(LXX, supplied.) A ruler of Midian, taken with Zeeb and killed ἐν Σούρ (Judges 7:25; 8:3). Greek Ὠρήβ, indeclinable; traditional English Oreb.")))
@@ -73,12 +101,24 @@
 
 (lemma "Ὠσά" (sense name (person) (gloss "Osa") (why "(LXX, supplied.) The steward in whose house Elah was drunk (3 Kingdoms 16:9 ἐν τῷ οἴκῳ Ὠσὰ τοῦ οἰκονόμου), where the Hebrew has Arza. The Greek gives a different name, so it is transliterated. Indeclinable. For the owner.")))
 
+(lemma "Ὠσαίας" (sense name (person) (gloss "Hoshaiah") (why "(LXX, supplied.) In the line of Eliezer son of Moses (1 Chronicles 26:25 καὶ Ὠσαίας), where the Hebrew has Jeshaiah. The Greek gives the name Hoshaiah, so the English follows the Greek: Hoshaiah. Declined (-ας). For the owner.")))
+
+(lemma "Ὡσαμώθ" (sense name (person) (gloss "Hoshama") (why "(LXX, supplied.) A son of Jeconiah (1 Chronicles 3:18 καὶ Ὡσαμώθ). Greek Ὡσαμώθ, indeclinable, the Hebrew Hoshama with an added ending: read as the same name, traditional English Hoshama. For the owner.")))
+
+(lemma "Ὡσάν"(sense name (gloss "Hosan") (why "(LXX, supplied.) καὶ Ἀζὴρ πατὴρ Ὡσάν (1 Chronicles 4:4), where the Hebrew has Hushah. The Greek ends in a ν the Hebrew lacks, so it is transliterated, Hosan. Indeclinable. For the owner.")))
+
+(lemma "Ὦσαρ" (sense name (person) (gloss "Ezer") (why "(LXX, supplied.) Ezer the Horite, son of Seir, father of Bilhan (1 Chronicles 1:42 καὶ υἱοὶ Ὦσαρ). Greek Ὦσαρ, indeclinable, recognizably the Hebrew Ezer: traditional English Ezer. Swete's Genesis 36:21, 27 spells him Σάαρ, which the concordance renders Zohar (the same Greek as Ephron's father); Ὦσαρ is a different spelling, so it keeps the Hebrew name. For the owner.")))
+
 (lemma "ὡσαύτως" (sense likewise (gloss "likewise") (why "In the same way, likewise (ὡς + αὕτως): Exodus 7:11, 22; 8:7, 18, the enchanters did likewise; Matthew 20:5; Luke 22:20). Kept apart from ὁμοίως.")))
 
 (lemma "ὡσεί" (sense about (gloss "about") (why "As it were, about, with a measure (Genesis 21:16 ὡσεὶ τόξου βολήν; Luke 3:23 ὡσεὶ ἐτῶν τριάκοντα; Acts 2:41). \"About\" keeps it apart from ὡς \"as\"."))
   (sense as-it-were (gloss "as it were") (why "Of likeness, not of a measure: as it were, like (Genesis 19:28 ὡσεὶ ἀτμὶς καμίνου; Matthew 3:16 ὡσεὶ περιστεράν; Luke 22:44). Chosen by word override.")))
 
-(lemma "Ὡσηέ" (sense name (gloss "Hosea") (why "(LXX, supplied.) The owner of the field at Beth-shemesh where the ark's wagon stopped (1 Kingdoms 6:14, 18 ἀγρὸν Ὡσῆε τὸν ἐν Βαιθσάμυς), indeclinable; Swete prints Ὡσῆε. Translations from the Hebrew have Joshua here; the Greek gives a different name, the one Romans 9:25 uses for the prophet Hosea, so the English follows the Greek. For the owner: Hosea, or Hoshea, or Joshua.")))
+(lemma "Ὡσή" (sense name (person) (gloss "Hoshea") (why "(LXX, supplied.) Hoshea son of Azaziah, over Ephraim (1 Chronicles 27:20 Ὡσὴ ὁ τοῦ Ὀζειού), the Hebrew Hoshea. Indeclinable; traditional English Hoshea, as Αὑσή (Numbers 13:8), another man.")))
+
+(lemma "Ὡσηέ"(sense name (gloss "Hosea") (why "(LXX, supplied.) The owner of the field at Beth-shemesh where the ark's wagon stopped (1 Kingdoms 6:14, 18 ἀγρὸν Ὡσῆε τὸν ἐν Βαιθσάμυς), indeclinable; Swete prints Ὡσῆε. Translations from the Hebrew have Joshua here; the Greek gives a different name, the one Romans 9:25 uses for the prophet Hosea, so the English follows the Greek. For the owner: Hosea, or Hoshea, or Joshua.")))
+
+(lemma "Ὡσιμέν" (sense name (person) (gloss "Hushim") (why "(LXX, supplied.) Saarel's wife, ἐκ τῆς Ὡσιμέν (1 Chronicles 8:11), the Hebrew Hushim. Greek Ὡσιμέν, indeclinable; the same name, traditional English Hushim. Shaky: a final -ν the Hebrew lacks; Σωσίν (8:8) is the same woman.")))
 
 (lemma "ὥσπερ" (sense as-if (gloss "as if") (why "Just as, as it were; in the telling of a dream, \"as if\" (Genesis 41:2, 18, 22 καὶ ἰδοὺ ὥσπερ ἐκ τοῦ ποταμοῦ ἀνέβαινον). \"As if\" keeps it apart from ὡσεί \"as it were\" and καθώς \"just as\"; the New Testament's comparative \"just as\" (Matthew 6:2) becomes its own sense when needed."))
   (sense just-as (gloss "just as") (why "The plain comparison, \"just as\" (Exodus 21:7 οὐκ ἀπελεύσεται ὥσπερ ἀποτρέχουσιν αἱ δοῦλαι; Matthew 6:2). Shares \"just as\" with καθώς; the alignment shows which. Chosen by word override.")))
@@ -95,5 +135,7 @@
 (lemma "ὠτότμητος" (sense ear-cut (gloss "ear-cut") (why "(LXX, supplied.) With the ear cut (οὖς, ὠτός \"ear\" + τέμνω \"cut\"), a blemish of a priest (Leviticus 21:18) or a beast (22:23). Made as γλωσσότμητος \"tongue-cut\" is.")))
 
 (lemma "ὠφέλεια" (sense benefit (gloss "benefit" "benefits") (why "(LXX form supplied.) Use, advantage, benefit: οὐκ ἔστιν σοι εὐαγγελία εἰς ὠφελίαν (2 Kingdoms 18:22, Swete's spelling ὠφελία), Joab to Ahimaaz; Romans 3:1 τίς ἡ ὠφέλεια τῆς περιτομῆς; Jude 16. \"Benefit\" keeps it apart from συμφέρω \"profit\".")))
+
+(lemma "Ὠχαιά" (sense name (person) (gloss "Ochaia") (why "(LXX, supplied.) A son of Ashhur (1 Chronicles 4:6 τὸν Ὠχαιὰ), where the Hebrew has Ahuzzam. The Greek gives a different name, so it is transliterated, Ochaia. Indeclinable. For the owner.")))
 
 (lemma "ὤχρα" (sense yellowness (dative "with") (gloss "yellowness") (why "(LXX, supplied.) Pale yellow color (ὠχρός \"pale\"), a sickly yellowing, of men or of grain: πατάξαι σε Κύριος ... ἀνεμοφθορίᾳ καὶ τῇ ὤχρᾳ (Deuteronomy 28:22). The dative is the means of striking, \"with\".")))

@@ -2,7 +2,12 @@
 ;; in Greek alphabetical order. Format: gsb/translation/README.md; generator
 ;; fields: gsb/literal/README.md. Checked by `make gsb/lint`.
 
+(lemma "Ναανά" (sense name (person) (gloss "Naana") (why "(LXX, supplied.) A Benjaminite, ἐγέννησεν τὸν Ναανά (1 Chronicles 8:7), where the Hebrew has Uzza. Greek Ναανά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Naana. For the owner.")))
+
 (lemma "Ναανάν" (sense name (person) (gloss "Naamah") (why "(LXX, supplied.) Rehoboam's mother, ὄνομα τῆς μητρὸς αὐτοῦ Ναανάν, θυγάτηρ Ἀνὰ υἱοῦ Ναάς (3 Kingdoms 12:24a), the Hebrew Naamah the Ammonitess (14:21). Greek Ναανάν, indeclinable, taken as a spelling of the same name (as Νωμάν, Νοεμά): traditional English Naamah. For the owner.")))
+
+(lemma "Νααραί" (sense name (person) (gloss "Naarai") (why "(LXX, supplied.) One of David's thirty (1 Chronicles 11:37). Greek Νααραί, indeclinable, the same name as the Hebrew; traditional English Naarai.")))
+(lemma "Νααρνάν" (sense name (gloss "Naaran") (why "(LXX, supplied.) A town of Ephraim, κατ’ ἀνατολὰς Νααρνάν (1 Chronicles 7:28), the Hebrew Naaran. Greek Νααρνάν, indeclinable; the same name, traditional English Naaran.")))
 
 (lemma "Ναάς" (sense name (gloss "Nahash") (why "(LXX, supplied.) Nahash the Ammonite, who besieged Jabesh of Gilead (1 Kingdoms 11:1-2, Ναὰς ὁ Ἀμμανείτης). Greek Ναάς, indeclinable; traditional English Nahash.")))
 
@@ -18,6 +23,8 @@
 (lemma "Ναβουχοδονοσόρ" (sense name (person) (gloss "Nebuchadnezzar") (why "(LXX, supplied.) King of Babylon (4 Kingdoms 24:1-25:22), the Hebrew Nebuchadnezzar; traditional English. Indeclinable.")))
 
 (lemma "Νάβωκ" (sense name (gloss "Nabok") (why "(LXX, supplied.) On Naphtali's border (Joshua 19:33), where the Hebrew has Nekeb. The Greek is not clearly the same name, so it is transliterated, Nabok. Indeclinable. For the owner.")))
+
+(lemma "Νάγαι" (sense name (person) (gloss "Nogah") (why "(LXX, supplied.) A son born to David in Jerusalem (1 Chronicles 3:7), the Hebrew Nogah, the same name: traditional English Nogah (2 Kingdoms 5:16 perhaps Ναγέδ). Indeclinable.")))
 
 (lemma "Ναδασαί" (sense name (gloss "Nadasai") (why "(LXX, supplied.) εἰς τὴν Θαβασὼν ἥ ἐστιν Ναδασαί (2 Kingdoms 24:6), where the Hebrew has Hodshi in Tahtim-hodshi; the Greek gives a different name, so the English follows the Greek: Nadasai. Indeclinable. For the owner.")))
 
@@ -49,7 +56,11 @@
 
 (lemma "Ναδάβ" (sense name (gloss "Nadab") (why "(LXX, supplied.) Aaron's firstborn (Exodus 6:23), Greek Ναδάβ; traditional English Nadab.")))
 
+(lemma "Ναδαβαῖος" (sense name (person) (gloss "Nodabite" "Nodabites") (why "(LXX, supplied.) καὶ Ναδαβαίων (1 Chronicles 5:19), where the Hebrew has Nodab. The Greek gives a gentilic, so the English makes one from the traditional name: Nodabite. For the owner.")))
+
 (lemma "ναζείρ" (sense nazirite (person) (gloss "Nazirite") (why "(LXX, supplied.) The Hebrew nazir, one separated (vowed) to God, transliterated, not translated: ὅτι ναζεὶρ θεοῦ ἔσται τὸ παιδάριον (Judges 13:5), of Samson. Indeclinable. Kept as a transliteration in English too, the traditional Nazirite (Numbers 6 describes the vow with εὐχή and ἁγνεία, without this word). In 13:7 the Greek says ἅγιον θεοῦ instead.")))
+
+(lemma "Ναθαλίας" (sense name (person) (gloss "Nathalias") (why "(LXX, supplied.) A son of Asaph (1 Chronicles 25:2), where the Hebrew has Nethaniah: the Greek has λ for ν, a different form, so the English follows it (rule 8), transliterated. Declined (nominative in -ας). For the owner.")))
 
 (lemma "Ναθανίας" (sense name (person) (gloss "Nethaniah") (why "(LXX, supplied.) Father of Ishmael (4 Kingdoms 25:23, 25), the Hebrew Nethaniah; traditional English. Declined, genitive Ναθανίου.")))
 
@@ -92,6 +103,8 @@
 
 (lemma "ναυτικός" (sense seafaring (gloss "seafaring") (why "(LXX, supplied.) Of ships, seafaring (ναῦς \"boat\"): ἄνδρας ναυτικοὺς ἐλαύνειν εἰδότας θάλασσαν (3 Kingdoms 9:27).")))
 
+(lemma "Ναφεισαδαῖος" (sense name (person) (gloss "Naphishite" "Naphishites") (why "(LXX, supplied.) καὶ Ναφεισαδαίων (1 Chronicles 5:19), where the Hebrew has Naphish, a son of Ishmael (Genesis 25:15) and his people. The Greek gives a gentilic, so the English makes one from the traditional name: Naphishite. For the owner.")))
+
 (lemma "Νάφεκ"(sense name (gloss "Nepheg") (why "(LXX, supplied.) A son of Izhar (Exodus 6:21), Greek Νάφεκ; traditional English Nepheg.")))
 
 (lemma "Ναφές" (sense name (gloss "Naphish") (why "(LXX, supplied.) A son of Ishmael (Genesis 25:15), traditional English Naphish.")))
@@ -99,6 +112,9 @@
 (lemma "Ναφθώ" (sense name (gloss "Nephtoah") (why "(LXX, supplied.) ἐπὶ πηγὴν ὕδατος Ναφθώ (Joshua 18:15), the spring of the waters of Nephtoah; indeclinable; traditional English Nephtoah.")))
 
 (lemma "Ναφλαζών" (sense name (gloss "Naphlazon") (why "(LXX, supplied.) A town of the wilderness (Joshua 15:62), where the Hebrew has Nibshan. Greek Ναφλαζών, indeclinable, not certainly Nibshan, so the Greek is transliterated, Naphlazon. For the owner.")))
+
+(lemma "ναχαλεί" (sense nachali (gloss "nachali") (why "(LXX, supplied.) A Hebrew word left untranslated in the Greek, lowercase in Swete, indeclinable: Οὐρεὶ ἐκ ναχαλεὶ Γάας (1 Chronicles 11:32), the Hebrew nahale, \"brooks of\" Gaash (2 Kingdoms 23:30 has ἀπὸ χειμάρρων). Kept in transliteration as the Greek keeps it. For the owner.")))
+(lemma "Νάχεθ" (sense name (person) (gloss "Nacheth") (why "(LXX, supplied.) ἀδελφῆς Νάχεθ (1 Chronicles 4:19), where the Hebrew has Naham. The Greek ends in θ for the Hebrew m, so it is transliterated, Nacheth. Indeclinable. For the owner.")))
 
 (lemma "Νάχομ" (sense name (gloss "Nahath") (why "(LXX, supplied.) A son of Reuel, Esau's grandson, and a chief (Genesis 36:13; Swete prints Νάχοθ at 36:17), Greek Νάχομ for the Hebrew Nahath; traditional English Nahath.")))
 
@@ -137,7 +153,10 @@
 
 (lemma "Νεσσαρά" (sense name (gloss "Nessara") (why "(LXX, supplied.) Where the Ziphites said David was hiding, ἐν Νεσσαρὰ ἐν τοῖς στενοῖς (1 Kingdoms 23:19). The Hebrew has a common noun here (in the strongholds); the Greek gives a name, so the English follows the Greek: Nessara. For the owner, with Μασερέμ (23:14) and Μεσσαρά (24:22), the same Hebrew word read three ways. Indeclinable.")))
 
-(lemma "νευρά" (sense bowstring (gloss "bowstring" "bowstrings") (why "(LXX, supplied.) A cord of sinew, a bowstring (νεῦρον \"sinew\"): ἑπτὰ νευραὶ ὑγραί, the seven moist bowstrings Samson was bound with (Judges 16:7-9; Swete spells some forms νευρέ-).")))
+(lemma "Νετουφάτ" (sense name (gloss "Netophah") (why "(LXX, supplied.) Home of Maharai, Μεηρὰ ὁ ἐκ Νετουφάτ (1 Chronicles 27:13), the Hebrew the Netophathite; the town is Netophah (its gentilic Ἐντωφατείτης, Netophathite). Indeclinable; traditional English Netophah.")))
+
+(lemma "Νετωφατεί" (sense name (gloss "Netophathite") (why "(LXX, supplied.) The people of Netophah, the gentilic kept as an indeclinable name: ἐν ταῖς κώμαις Νωτεφατεί (1 Chronicles 9:16), ὁ Νετωφατεί (11:30, also Νεθωφατεί). Traditional English Netophathite, as Ἐντωφατείτης (2 Kingdoms 23:28), the same people.")))
+(lemma "νευρά"(sense bowstring (gloss "bowstring" "bowstrings") (why "(LXX, supplied.) A cord of sinew, a bowstring (νεῦρον \"sinew\"): ἑπτὰ νευραὶ ὑγραί, the seven moist bowstrings Samson was bound with (Judges 16:7-9; Swete spells some forms νευρέ-).")))
 
 (lemma "νευροκοπέω"(sense hamstring (verb "hamstring" "hamstrung" "hamstrung") (gloss "hamstring" "hamstrung" "hamstrings" "hamstringing") (why "(LXX, supplied.) To cut the sinews of the legs, hamstring (Genesis 49:6, ἐνευροκόπησαν ταῦρον).")))
 
@@ -165,6 +184,8 @@
 
 (lemma "Νήρ" (sense name (person) (gloss "Ner") (why "(LXX, supplied.) Ner, Abner's father (2 Kingdoms 3:23 Ἀβεννὴρ υἱὸς Νήρ; 1 Kingdoms 14:50). Greek Νήρ, indeclinable; traditional English Ner.")))
 
+(lemma "Νηρείας" (sense name (person) (gloss "Neriah") (why "(LXX, supplied.) Father of Jehoiakim's mother, θυγάτηρ Νηρείου ἐκ Ῥαμά (2 Chronicles 36:5), in a verse the Greek has and the Hebrew of Chronicles lacks; 4 Kingdoms 23:36 has Ἐδείλ (Hebrew Pedaiah). The Greek gives another name, recognizably Neriah (the name of Baruch's father in Jeremiah), so traditional English Neriah. Declined, genitive Νηρείου; the nominative is supplied. For the owner.")))
+
 (lemma "νῆσος" (sense island (gloss "island" "islands") (why "An island; in the Septuagint also a coastland (Genesis 10:5, 32, νῆσοι τῶν ἐθνῶν; Acts 13:6; Revelation 1:9).")))
 
 (lemma "νηστεία" (sense fast (gloss "fast" "fasts") (why "(LXX supplied as to this form.) A fast, a going without food, the noun of νηστεύω: ἐνήστευσεν Δαυεὶδ νηστείαν (2 Kingdoms 12:16), \"David fasted fast\"; Luke 2:37; Acts 27:9. It shares \"fast\" with its own verb, as English has one word for both; the alignment shows which Greek word stands behind it.")))
@@ -173,7 +194,9 @@
 
 (lemma "νηστός" (sense spun (gloss "spun") (why "(LXX, supplied.) Spun, of thread (Exodus 31:4 τὸ κόκκινον τὸ νηστόν, \"the spun scarlet\"; 35:6 κόκκινον διπλοῦν νηστόν, from νέω \"spin\"). Shares the English participle \"spun\" with διανήθω \"spin through\" only inside that verb's phrase.")))
 
-(lemma "Νινευή" (sense name (gloss "Nineveh") (why "(LXX, supplied.) The city built by Asshur (Genesis 10:11-12), traditional English Nineveh (compare Νινευῖται, Luke 11:30-32).")))
+(lemma "νίκη" (sense victory (gloss "victory" "victories") (why "Victory (1 John 5:4): σύ, Κύριε, ... ἡ νίκη καὶ ἡ ἰσχύς (1 Chronicles 29:11). Shares \"victory\" with νῖκος (1 Corinthians 15:54-57), the same word in another form; English has no second plain word.")))
+
+(lemma "Νινευή"(sense name (gloss "Nineveh") (why "(LXX, supplied.) The city built by Asshur (Genesis 10:11-12), traditional English Nineveh (compare Νινευῖται, Luke 11:30-32).")))
 
 (lemma "νῖκος" (sense victory (gloss "victory") (why "Victory; εἰς νῖκος, \"into victory\", to the end, for ever: Μὴ εἰς νῖκος καταφάγεται ἡ ῥομφαία; (2 Kingdoms 2:26); 1 Corinthians 15:54-57; Matthew 12:20. (LXX form supplied.)")))
 
@@ -202,6 +225,11 @@
 
 (lemma "νόμος" (sense law (gloss "law" "laws") (why "Law (Exodus 18:16, 20, τὰ προστάγματα τοῦ θεοῦ καὶ τὸν νόμον αὐτοῦ; Matthew 5:17; Romans 7:12). Kept apart from πρόσταγμα \"ordinance\" and δικαίωμα \"statute\". (LXX form supplied.)")))
 
+(lemma "Νοοζά" (sense name (person) (gloss "Nooza") (why "(LXX, supplied.) Father of Chthaod (1 Chronicles 11:30), where the Hebrew has Baanah. The Greek gives a different name, so the English follows the Greek: Nooza. Indeclinable. For the owner.")))
+(lemma "Νοομά" (sense name (person) (gloss "Naaman") (why "(LXX, supplied.) A son of Bela, of Benjamin (1 Chronicles 8:4), the Hebrew Naaman. Greek Νοομά, indeclinable; the same name, traditional English Naaman. Also 8:7. Νοεμάν (Genesis 46:21) is a Naaman too.")))
+
+(lemma "Νοομέ" (sense name (person) (gloss "Noome") (why "(LXX, supplied.) Ephraim's line, υἱὸς αὐτοῦ Νοομέ (1 Chronicles 7:20), where the Hebrew has Tahath. Greek Νοομέ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Noome. For the owner.")))
+
 (lemma "νόσος" (sense disease (gloss "disease" "diseases") (why "Disease, sickness (Exodus 15:26, every disease brought on the Egyptians; Matthew 4:23-24).")))
 
 (lemma "νοσσιά" (sense nest (gloss "nest" "nests") (why "(LXX, supplied.) A nest, a brood (Genesis 6:14, the ark made in \"nests\", compartments). The literal layer keeps \"nests\".")))
@@ -217,6 +245,8 @@
 (lemma "νοῦς" (sense intellect (gloss "intellect" "intellects") (why "The mind as the faculty of perceiving and judging, intellect (Exodus 7:23, Pharaoh did not apply his intellect even to this; Luke 24:45; Romans 12:2; 1 Corinthians 2:16). \"Intellect\" because \"mind\" is διάνοια's, as διάνοια's entry foresaw.")))
 
 (lemma "Νοό" (sense name (gloss "Noo") (why "(LXX, supplied.) One of the towns David sends spoil to, τοῖς ἐν Νοό (1 Kingdoms 30:30), where the Hebrew has Athach. The Greek gives a different name, so it is transliterated, Noo. Indeclinable. For the owner.")))
+
+(lemma "Νόομ" (sense name (person) (gloss "Naam") (why "(LXX, supplied.) A son of Caleb son of Jephunneh (1 Chronicles 4:15), the Hebrew Naam. Greek Νόομ, indeclinable; traditional English Naam.")))
 
 (lemma "Νουά" (sense name (gloss "Noah") (why "(LXX, supplied.) The second of Zelophehad's daughters (Numbers 26:33; 27:1; 36:11), Hebrew Noa. Greek Νουά, indeclinable; traditional English Noah. Unavoidably the same English as Νῶε (Noah of the flood), a different Greek and Hebrew name; the Greek on hover tells them apart.")))
 
@@ -253,6 +283,8 @@
 
 (lemma "νυστάζω" (sense doze (actor person) (intransitive) (gloss "doze" "dozed" "dozes" "dozing") (why "To nod, doze, fall half asleep: the doorkeeper ἐνύσταξεν καὶ ἐκάθευδεν, \"dozed and was asleep\" (2 Kingdoms 4:6); Matthew 25:5. \"Doze\" keeps it apart from καθεύδω \"be asleep\" and ὑπνόω \"sleep\".")))
 
+(lemma "Νωαδειά" (sense name (person) (gloss "Neariah") (why "(LXX, supplied.) Shemaiah's son (1 Chronicles 3:22-23), and a Simeonite captain (4:42). Greek Νωαδειά, indeclinable, the Hebrew Neariah with δ for ρ (the letters look alike in Hebrew): the same name, traditional English Neariah.")))
+
 (lemma "Νωδάβ" (sense name (gloss "Nodab") (why "(LXX, supplied.) The threshing floor where Uzzah put out his hand to the ark, ἕως ἅλω Νωδάβ (2 Kingdoms 6:6). Greek Νωδάβ, indeclinable. For the owner: the Hebrew name here is Nachon; the Greek name differs clearly, so the English follows the Greek, Nodab.")))
 
 (lemma "Νῶε" (sense name (gloss "Noah") (why "Traditional English form (Genesis 5:29 on; Matthew 24:37; Hebrews 11:7); the Greek is Νῶε, Noe.")))
@@ -263,4 +295,10 @@
 
 (lemma "Νωμάν"(sense name (gloss "Naamah") (why "(LXX, supplied.) A town of the lowland (Joshua 15:41), the Hebrew Naamah. Greek Νωμάν, indeclinable; traditional English Naamah.")))
 
+(lemma "Νωρωήλ" (sense name (person) (gloss "Noroel") (why "(LXX, supplied.) ἣν ἔλαβεν Νωρωήλ (1 Chronicles 4:18), where the Hebrew has Mered. The Greek gives a different name, so it is transliterated, Noroel. Indeclinable. For the owner.")))
+
 (lemma "νῶτος" (sense back (owner body) (gloss "back" "backs") (why "The back of the body (Genesis 9:23, the garment laid on τὰ δύο νῶτα αὐτῶν, a neuter plural; Romans 11:10).")))
+
+(lemma "νωτοφόρος" (sense porter (person) (gloss "porter" "porters") (why "(LXX, supplied.) One who carries loads on his back (νῶτος + φέρω), a porter: ἑβδομήκοντα χιλιάδας νωτοφόρων (2 Chronicles 2:18), Solomon's burden-bearers.")))
+
+(lemma "Νωχαθεί"(sense name (person) (gloss "Nochathi") (why "(LXX, supplied.) Ἐσθαιμωνὴ Νωχαθεί (1 Chronicles 4:19), where the Hebrew has the Maacathite. The Greek begins with ν, so it is transliterated with ει written i, Nochathi. Indeclinable. For the owner.")))

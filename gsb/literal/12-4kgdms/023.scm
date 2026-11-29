@@ -787,7 +787,7 @@
     ("of his" 9)
     ("wrath" (7 absorbed) 8)
     ("of the great" 10 11)
-    ("where" (12 where "οὗ"))
+    ("which" 12)
     ("he/she/it was angered" 13)
     ("with his" 15)
     ("wrath" 14)

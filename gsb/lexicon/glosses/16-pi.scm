@@ -103,6 +103,8 @@
 
 (lemma "παραδοξάζω" (sense make-marvelous (verb "make marvelous" "made marvelous" "made marvelous") (gloss "make marvelous" "made marvelous" "makes marvelous" "making marvelous") (why "(LXX, supplied.) To make wonderful, set apart by a marvel (παράδοξος \"beyond expectation\", Luke 5:26): Exodus 8:22 παραδοξάσω ... τὴν γῆν Γέσεμ, God marking off Goshen from the plague. \"Make marvelous\" keeps the root; \"set apart\" is another verb's.")))
 
+(lemma "παραθαλάσσιος" (sense seaside (gloss "seaside") (why "Beside the sea (παρά + θάλασσα): Solomon went εἰς τὴν Αἰλὰμ τὴν παραθαλασσίαν ἐν γῇ Ἰδουμαίᾳ (2 Chronicles 8:17); Matthew 4:13 εἰς Καφαρναοὺμ τὴν παραθαλασσίαν. \"Seaside\", one word for the adjective.")))
+
 (lemma "παραθερμαίνω" (sense inflame (gloss "inflame" "inflamed" "inflames" "inflaming") (why "(LXX, supplied.) To heat up, stir to anger: the avenger of blood pursues ὅτι παρατεθέρμανται τῇ καρδίᾳ (Deuteronomy 19:6), \"because he has been inflamed in the heart\". \"Inflame\" keeps it apart from θερμαίνω \"warm\" and διαθερμαίνω \"heat up\".")))
 
 (lemma "παραζηλόω" (sense make-jealous (verb "make jealous" "made jealous" "made jealous") (gloss "make jealous" "made jealous" "makes jealous" "making jealous") (why "To provoke to jealousy: αὐτοὶ παρεζήλωσάν με ἐπ’ οὐ θεῷ ... κἀγὼ παραζηλώσω αὐτοὺς ἐπ’ οὐκ ἔθνει (Deuteronomy 32:21, quoted in Romans 10:19; 11:11, 14); 1 Corinthians 10:22. \"Make jealous\" keeps it apart from ζηλόω \"envy\". (LXX form supplied.)")))
@@ -205,7 +207,9 @@
 (lemma "παρίημι" (sense leave-alone (verb "leave alone" "left alone" "left alone") (gloss "leave alone" "left alone" "leaves alone" "leaving alone") (why "To let go, let be, leave alone (Exodus 14:12, Πάρες ἡμᾶς ὅπως δουλεύσωμεν τοῖς Αἰγυπτίοις; Luke 11:42; Hebrews 12:12, the hands that hang down). \"Let go\" is ἀφίημι's."))
   (sense weaken (gloss "weaken" "weakened" "weakens" "weakening") (why "The perfect passive, let go slack, weakened, of land that is poor, set against πίων \"fat\" (Numbers 13:20 ἢ πίων ἢ παρειμένη); Hebrews 12:12 τὰς παρειμένας χεῖρας. \"Weaken\" because χαλάω has \"slacken\". A form row picks it.")))
 
-(lemma "παρίστημι" (sense stand-by (verb "stand by" "stood by" "stood by") (gloss "stand by" "stood by" "stands by" "standing by") (why "Intransitive (perfect and pluperfect): to stand by, stand near, attend (Genesis 18:8 αὐτὸς δὲ παριστήκει αὐτοῖς; Luke 1:19; Acts 1:10). Transitive \"present\" (Romans 12:1) will be its own sense."))
+(lemma "πάριος" (sense parian (gloss "Parian") (why "(LXX, supplied.) Of Paros, Parian, of its white marble: καὶ πάντα λίθον τίμιον καὶ πάριον πολύ (1 Chronicles 29:2). The English adjective of the island's name.")))
+
+(lemma "παρίστημι"(sense stand-by (verb "stand by" "stood by" "stood by") (gloss "stand by" "stood by" "stands by" "standing by") (why "Intransitive (perfect and pluperfect): to stand by, stand near, attend (Genesis 18:8 αὐτὸς δὲ παριστήκει αὐτοῖς; Luke 1:19; Acts 1:10). Transitive \"present\" (Romans 12:1) will be its own sense."))
   (sense present (gloss "present" "presented" "presents" "presenting") (why "(Transitive, first aorist and future.) To set beside, place before, present (Romans 12:1; Luke 2:22): παρέστησαν αὐτὴν παρὰ Δαγών (1 Kingdoms 5:2), the ark set beside Dagon. Chosen by override where the form could also be the intransitive second aorist.")))
 
 (lemma "πάροδος" (sense passage (gloss "passage" "passages") (why "A way past, a passing by; ἐν παρόδῳ \"in passing\" (1 Corinthians 16:7). In Genesis 38:14 Αἰνάν is ἐν παρόδῳ Θαμνά, \"on [the] passage of Timnah\", on the road that goes to it."))
@@ -229,6 +233,8 @@
 (lemma "παρόργισμα" (sense enragement (gloss "enragement" "enragements") (why "(LXX, supplied.) What provokes anger, a provocation: περὶ τῶν παροργισμάτων ὧν παρώργισας (3 Kingdoms 21:22). The noun of παροργίζω \"enrage\", so \"enragement\"; παροξυσμός has \"provocation\".")))
 (lemma "παροργισμός" (sense exasperation (gloss "exasperation" "exasperations") (why "The provoking to anger, the noun of παροργίζω \"enrage\": ἐν τῷ παροργισμῷ αὐτοῦ ᾧ παρώργισεν τὸν κύριον (3 Kingdoms 15:30); Ephesians 4:26 ἐπὶ παροργισμῷ ὑμῶν. \"Exasperation\" because παρόργισμα has \"enragement\" and παροξυσμός \"provocation\". (LXX form supplied.)")))
 
+(lemma "Παροσώμ" (sense name (person) (gloss "Parosom") (why "(LXX, supplied.) The head of the first Levite house in David's census: καὶ τῷ Παροσώμ, τῷ Ἐδὰν καὶ τῷ Σεμεεί (1 Chronicles 23:7), where the Hebrew has \"of the Gershonites\". The Greek gives a name the Hebrew does not, so the English follows it (rule 8), transliterated. Indeclinable. For the owner.")))
+
 (lemma "παρρησία" (sense boldness (gloss "boldness") (why "Freedom of speech, openness, boldness (Leviticus 26:13 ἤγαγον ὑμᾶς μετὰ παρρησίας, led out openly, heads up; Acts 4:13, 29; Hebrews 4:16). (LXX form supplied.)")))
 
 (lemma "παρωμίς" (sense shoulder-strap (gloss "shoulder-strap" "shoulder-straps") (why "(LXX, supplied.) What lies beside the shoulder (παρά + ὦμος): the shoulder straps of the shoulder-piece, κατὰ τὰς παρωμίδας αὐτῶν \"on their shoulder-straps\" (Exodus 28:14). Kept apart from ἐπωμίς \"shoulder-piece\". Use this English in every tabernacle chapter.")))
@@ -248,8 +254,11 @@
 
 (lemma "πάσσω" (sense sprinkle (gloss "sprinkle" "sprinkled" "sprinkles" "sprinkling") (why "(LXX, supplied.) To sprinkle, strew (Exodus 9:8, 10, Moses sprinkling the soot of the kiln toward heaven).")))
 
-(lemma "πάσχα" (sense passover (gloss "Passover") (why "Indeclinable, from the Aramaic form of the Hebrew pesach: the Passover, both the feast and the lamb sacrificed at it (Exodus 12:11 πάσχα ἐστὶν Κυρίῳ; 12:21 θύσετε τὸ πάσχα; Luke 22:7; 1 Corinthians 5:7). Traditional English Passover, capitalized as a feast's name.")))
+(lemma "παστοφόριον" (sense chamber (gloss "chamber" "chambers") (why "(LXX, supplied.) A chamber of the temple court (παστός \"bridal chamber\"): μετὰ τὴν πύλην παστοφορίου (1 Chronicles 26:16, 18), where the Hebrew has parbar; πάντων τῶν παστοφορίων τῶν κύκλῳ (28:12).")))
 
+(lemma "πάσχα"(sense passover (gloss "Passover") (why "Indeclinable, from the Aramaic form of the Hebrew pesach: the Passover, both the feast and the lamb sacrificed at it (Exodus 12:11 πάσχα ἐστὶν Κυρίῳ; 12:21 θύσετε τὸ πάσχα; Luke 22:7; 1 Corinthians 5:7). Traditional English Passover, capitalized as a feast's name.")))
+
+(lemma "Πασχώρ" (sense name (person) (gloss "Pashhur") (why "(LXX, supplied.) A priest, son of Malchijah (1 Chronicles 9:12). Greek Πασχώρ, indeclinable, the same name as the Hebrew; traditional English Pashhur.")))
 (lemma "πατάσσω" (sense strike (verb "strike" "struck" "struck") (gloss "strike" "struck" "strikes" "striking") (why "To strike, smite (Genesis 8:21, I will not add to strike all living flesh; Matthew 26:31, I will strike the shepherd; Acts 12:7, 23).")))
 
 (lemma "πατέω" (sense tread (verb "tread" "trod" "trodden") (gloss "tread" "trod" "trodden" "treads" "treading") (why "To tread, set the foot on, trample (Deuteronomy 11:24, πάντα τὸν τόπον οὗ ἐὰν πατήσῃ τὸ ἴχνος τοῦ ποδὸς ὑμῶν; Luke 10:19; 21:24; Revelation 11:2; 14:20; 19:15).")))
@@ -265,6 +274,8 @@
 (lemma "πατράδελφος" (sense fathers-brother (person) (gloss "father's brother" "father's brothers") (why "(LXX, supplied.) A father's brother, uncle on the father's side (πατήρ + ἀδελφός): Θωλὰ υἱὸς Φουά, υἱὸς πατραδέλφου αὐτοῦ (Judges 10:1). \"Father's brother\" keeps both parts of the compound.")))
 
 (lemma "πατριά" (sense family (gloss "family" "families") (why "A family, clan traced from one father (πατήρ): Exodus 6:14-25, οἶκοι πατριῶν \"houses of families\", the Levite and Reubenite clans; Luke 2:4; Acts 3:25; Ephesians 3:15.")))
+
+(lemma "πατριάρχης" (sense patriarch (person) (plural "patriarchs") (gloss "patriarch" "patriarchs") (why "(LXX, supplied.) Head of a father's house, patriarch (πατριά + ἄρχω): τῶν Λευειτῶν πατριάρχαι (1 Chronicles 24:31); Acts 7:8-9; Hebrews 7:4 of Abraham. \"Patriarch\", the New Testament word.")))
 
 (lemma "πατρικός" (sense paternal (gloss "paternal") (why "(LXX form supplied.) Of one's father, ancestral (Genesis 50:8 ἡ οἰκία ἡ πατρικὴ αὐτοῦ; Galatians 1:14). \"Paternal\" keeps it apart from πατήρ \"father\".")))
 
@@ -320,6 +331,8 @@
 
 (lemma "πέλεκυς" (sense hatchet (dative "with") (gloss "hatchet" "hatchets") (why "(LXX, supplied.) An axe, hatchet, one of the iron tools not heard at the building of the house: σφῦρα καὶ πέλεκυς καὶ πᾶν σκεῦος σιδηροῦν (3 Kingdoms 6:7). \"Hatchet\" because \"axe\" is ἀξίνη's.")))
 
+(lemma "πελταστής" (sense shield-bearer (person) (gloss "shield bearer" "shield bearers") (why "(LXX, supplied.) A soldier armed with the light shield (πέλτη): ἐν γῇ Βενιαμεὶν πελτασταὶ καὶ τοξόται (2 Chronicles 14:8). \"Shield bearer\" because \"peltast\" is not plain English; kept apart from ὁπλοφόρος \"weapon bearer\" and θυρεός \"long shield\".")))
+
 (lemma "πέμπτος"
   (sense fifth
     (gloss "fifth")
@@ -348,6 +361,7 @@
 
 (lemma "πεντακόσιοι" (sense five-hundred (gloss "five hundred") (why "The numeral five hundred (Genesis 5:30, 32; Luke 7:41).")))
 
+(lemma "πεντάπηχυς" (sense five-cubit (gloss "five-cubit") (why "(LXX, supplied.) Five cubits high (πέντε + πῆχυς): ἄνδρα ὁρατὸν πεντάπηχυν (1 Chronicles 11:23), the Egyptian Benaiah struck down.")))
 (lemma "πενταπλασίως" (sense fivefold (gloss "fivefold") (why "(LXX, supplied.) Five times over, fivefold (Genesis 43:34, Benjamin's portion was made great beyond the portions of all fivefold).")))
 
 (lemma "πενταετής" (sense five-years-old (gloss "five years old") (why "(LXX, supplied.) Five years old: ἀπὸ πενταετοῦς ἕως εἴκοσι ἐτῶν, \"from five years old until twenty years\" (Leviticus 27:5-6). One adjective, rendered by the English phrase, as εἰκοσαετής.")))
@@ -397,6 +411,8 @@
 (lemma "περιβόλαιον" (sense wrap (gloss "wrap" "wraps") (why "What is thrown around one, a wrap, mantle (Exodus 22:27 ἔστιν γὰρ τοῦτο περιβόλαιον αὐτοῦ; 1 Corinthians 11:15; Hebrews 1:12 quoting Psalm 101:27). \"Wrap\" because περιβολή has \"covering\" and ἱμάτιον \"garment\".")))
 
 (lemma "περιβολή" (sense covering (owner person) (gloss "covering" "coverings") (why "(LXX form supplied.) That which is thrown around, a wrap, garment, covering (Genesis 49:11, in blood of grape his covering; 1 Corinthians 11:15; Hebrews 1:12). The noun of περιβάλλω.")))
+
+(lemma "περιγίνομαι" (sense accrue (gloss "accrue" "accrued" "accrues" "accruing") (why "(LXX, supplied.) To come over and above, accrue to someone (περί + γίνομαι): κατὰ τὴν περιγενηθεῖσαν αὐτῷ σύνεσιν (1 Chronicles 28:19), the understanding that accrued to him. The aorist passive form is deponent, rendered active.")))
 
 (lemma "περίζωμα"
   (sense apron
@@ -464,6 +480,8 @@
 (lemma "περιποιέω" (sense preserve (gloss "preserve" "preserved" "preserves" "preserving") (why "Middle: to keep safe for oneself, preserve alive, acquire (Genesis 12:12, \"but you they will preserve\"; Luke 17:33; Acts 20:28, which he acquired). \"Preserve\" for the Genesis sense; \"acquire\" is κτάομαι's."))
   (sense gain (gloss "gain" "gained" "gains" "gaining") (why "The middle of possessions: to get for oneself, gain (Genesis 31:18, τὴν ἀποσκευὴν αὐτοῦ ἣν περιεποιήσατο ἐν τῇ Μεσοποταμίᾳ, the baggage he had gained in Mesopotamia; Acts 20:28; 1 Timothy 3:13). \"Preserved\" there would say he kept what he got. \"Gain\" because \"acquire\" is κτάομαι's. Chosen by override.")))
 
+(lemma "περιποίησις" (sense preservation (gloss "preservation") (why "A keeping safe, preserving (περιποιέω \"keep alive, acquire\"): the Ethiopians fell ὥστε μὴ εἶναι ἐν αὐτοῖς περιποίησιν (2 Chronicles 14:13), so that none survived. \"Preservation\" for this use; the New Testament's \"possession, acquiring\" (Ephesians 1:14; 1 Thessalonians 5:9; 1 Peter 2:9) will be its own sense.")))
+
 (lemma "περίπτωμα" (sense accident (dative "by") (gloss "accident" "accidents") (why "(LXX, supplied.) What one falls in with, a chance happening, the noun of περιπίπτω \"chance upon\": Περιπτώματι περιέπεσαν ἐν τῷ ὄρει τῷ Γελβουέ (2 Kingdoms 1:6), \"by accident they chanced upon\". \"Accident\" keeps it apart from πταῖσμα \"mishap\".")))
 
 (lemma "περιρραίνω" (sense sprinkle-around (verb "sprinkle around" "sprinkled around" "sprinkled around") (gloss "sprinkle around" "sprinkled around" "sprinkles around" "sprinkling around") (why "(LXX, supplied.) To sprinkle all over, sprinkle around, a compound of ῥαίνω \"sprinkle\" (Numbers 8:7 περιρανεῖς αὐτοὺς ὕδωρ ἁγνισμοῦ, Swete's spelling with one ρ). \"Sprinkle around\" renders the περι- and keeps it apart from ῥαίνω and προσραίνω \"sprinkle on\".")))
@@ -512,6 +530,8 @@
 
 (lemma "περίχωρος" (sense surrounding-region (gloss "surrounding region" "surrounding regions") (why "Lying around; ἡ περίχωρος (γῆ), the surrounding region (Genesis 13:10-12, the surrounding region of the Jordan; Matthew 3:5; Luke 4:14).")))
 
+(lemma "Πέρσης" (sense name (person) (gloss "Persian" "Persians") (why "(LXX, supplied.) A Persian; βασιλεὺς Περσῶν \"king of [the] Persians\", Cyrus (2 Chronicles 36:22-23). Traditional English.")))
+
 (lemma "πέσσω" (sense cook (gloss "cook" "cooked" "cooks" "cooking") (why "(LXX, supplied.) To cook, bake bread (Genesis 19:3 ἀζύμους ἔπεψεν αὐτοῖς). \"Cook\" because ὀπτάω has \"bake\".")))
 
 (lemma "πέταλον" (sense plate (gloss "plate" "plates") (why "(LXX, supplied.) A leaf, and so a thin leaf of metal, a plate: πέταλον χρυσοῦν καθαρόν \"golden pure plate\" on the high priest's miter, engraved \"holy thing of [the] Lord\" (Exodus 28:36; 29:6; 36:37). \"Plate\" for the metal leaf (English \"gold leaf\" is something else). Use this English in every tabernacle chapter.")))
@@ -549,6 +569,8 @@
 (lemma "πηλός" (sense clay (gloss "clay") (why "Clay, mud, mortar (Genesis 11:3, \"asphalt was to them the clay\", where the Hebrew has mortar; John 9:6; Romans 9:21, the potter's clay).")))
 
 (lemma "πῆχυς" (sense cubit (gloss "cubit" "cubits") (why "Forearm, and the length of it, a cubit (Genesis 6:15-16; Matthew 6:27; John 21:8).")))
+
+(lemma "πίθηκος" (sense ape (gloss "ape" "apes") (why "(LXX, supplied.) An ape, monkey: the ships of Tarshish brought gold and silver καὶ ὀδόντων ἐλεφαντίνων καὶ πιθήκων (2 Chronicles 9:21).")))
 
 (lemma "πικραίνω" (sense embitter (gloss "embitter" "embittered" "embitters" "embittering") (why "To make bitter; passive, to be bitter, be angry (Exodus 16:20, Moses was embittered against them; Colossians 3:19; Revelation 8:11). From πικρός \"bitter\".")))
 
@@ -656,6 +678,8 @@
     (gloss "fill" "filled" "fills" "filling")
     (why "To fill, and so to fulfill. \"Fill\" in Genesis 1:22, 28. Whether \"fulfill\" (Matthew 1:22) is a separate sense or kept as \"fill\" is for the owner when Matthew is translated.")))
 
+(lemma "πλήρωμα" (sense fullness (gloss "fullness" "fullnesses") (why "That which fills, the full content: βοββήσει ἡ θάλασσα σὺν τῷ πληρώματι, \"the sea will boom with the fullness\" (1 Chronicles 16:32); Romans 11:12, 25; 1 Corinthians 10:26 τοῦ κυρίου γὰρ ἡ γῆ καὶ τὸ πλήρωμα αὐτῆς; John 1:16. The noun of πληρόω \"fill\".")))
+
 (lemma "πλήρωσις" (sense infilling (gloss "infilling" "infillings") (why "(LXX, supplied.) A filling up, filling in (πληρόω \"fill\"): τοὺς λίθους τῆς πληρώσεως (Exodus 35:27; compare 35:9), the stones set to fill the settings of the ephod and the oracle. \"Infilling\" keeps it apart from the participle \"filling\" of πληρόω. Tabernacle term.")))
 
 (lemma "πλησίον" (sense neighbor (person) (gloss "neighbor" "neighbors") (why "Near; with the article, ὁ πλησίον, \"the neighbor\" (Exodus 20:16-17; Matthew 22:39)."))
@@ -706,6 +730,8 @@
 
 (lemma "ποδήρης" (sense foot-length (gloss "foot-length") (why "Reaching to the feet (πούς), of a long garment (Revelation 1:13 ἐνδεδυμένον ποδήρη). In Exodus the high priest's τὸν ποδήρη χιτῶνα \"the foot-length tunic\" (28:4; 29:5) and ὑποδύτην ποδήρη \"foot-length undergarment\" (28:31); alone, ὁ ποδήρης (25:7) is the same garment. Use this English in every tabernacle chapter.")))
 
+(lemma "ποδιστήρ" (sense footpiece (gloss "footpiece" "footpieces") (why "(LXX, supplied.) A temple vessel of bronze, καὶ τοὺς ποδιστῆρας καὶ τοὺς ἀναλημπτῆρας καὶ τοὺς λέβητας (2 Chronicles 4:16), where the Hebrew has pots. The word is rare and its sense uncertain; \"footpiece\" follows its root (πούς \"foot\"). For the owner: unsure.")))
+
 (lemma "ποιέω"
   (sense make
     (gloss "make" "made" "makes" "making")
@@ -747,6 +773,8 @@
 
 (lemma "πολεμικός" (sense warlike (gloss "warlike") (why "(LXX, supplied.) Of or for war (πόλεμος): Deuteronomy 1:41 ἀναλαβόντες ἕκαστος τὰ σκεύη τὰ πολεμικὰ αὐτοῦ, each his weapons of war. \"Warlike\" because \"war\" is πόλεμος.")))
 
+(lemma "πολέμιος" (sense hostile (dative "to") (gloss "hostile") (why "(LXX, supplied.) Of war, hostile, an enemy (πόλεμος \"war\"): ἀνὴρ πολέμιος Θῶα ἦν τῷ Ἁδραάζαρ (1 Chronicles 18:10), \"Toi was a man hostile to Hadadezer\". The adjective \"hostile\", with the dative of the one opposed; kept apart from ἐχθρός \"enemy\".")))
+
 (lemma "πολεμιστής" (sense warrior (person) (gloss "warrior" "warriors") (why "(LXX, supplied.) A warrior, fighting man (πολεμέω): Deuteronomy 2:14, 16 ἀνδρῶν πολεμιστῶν, οἱ ἄνδρες οἱ πολεμισταί, the generation that died in the wilderness. \"Warrior\" is not used by another lemma.")))
 
 (lemma "πόλεμος" (sense war (with-preposition "εἰς" for) (gloss "war" "wars") (why "War, battle (Genesis 14:2, 8, they made war; Matthew 24:6). \"War\" keeps it apart from μάχη \"quarrel\".")))
@@ -777,12 +805,15 @@
   (sense more (comparative "more") (gloss "more") (why "The comparative πλείων/πλείους, more in number (Exodus 1:12 τοσούτῳ πλείους ἐγίνοντο, \"by so much more they were coming to be\"; Matthew 26:53; John 4:41). \"More many\" is not English; the English shares \"more\" with μᾶλλον, the adverb, as the alignment shows. Chosen by form row."))
   (sense most (gloss "most") (why "The superlative πλεῖστος, the most, the greater part: οἱ πλεῖστοι αὐτῶν τῶν μαχίμων (Joshua 5:6), \"the most of them, of the fighters\"; Matthew 11:20; 21:8. \"Most many\" is not English. Chosen by form row.")))
 
-(lemma "πολυχρονίζω" (sense spend-long (verb "spend long" "spent long" "spent long") (gloss "spend long" "spent long" "spends long" "spending long") (why "(LXX, supplied.) To last a long time, spend a long time (πολύς + χρόνος, the verb of πολυχρόνιος \"long-timed\"): οὐχὶ πολυχρονιεῖτε ἡμέρας ἐπ’ αὐτῆς (Deuteronomy 4:26), \"you will not spend long days upon it\". Kept apart from μακροημερεύω \"prolong days\".")))
+(lemma "πολυτελής" (sense costly (gloss "costly") (why "Very expensive, costly (Mark 14:3; 1 Timothy 2:9; 1 Peter 3:4): καὶ λίθους πολυτελεῖς (1 Chronicles 29:2). \"Costly\" keeps it apart from τίμιος \"precious\".")))
+
+(lemma "πολυχρονίζω"(sense spend-long (verb "spend long" "spent long" "spent long") (gloss "spend long" "spent long" "spends long" "spending long") (why "(LXX, supplied.) To last a long time, spend a long time (πολύς + χρόνος, the verb of πολυχρόνιος \"long-timed\"): οὐχὶ πολυχρονιεῖτε ἡμέρας ἐπ’ αὐτῆς (Deuteronomy 4:26), \"you will not spend long days upon it\". Kept apart from μακροημερεύω \"prolong days\".")))
 
 (lemma "πολυχρόνιος" (sense long-timed (gloss "long-timed") (why "(LXX, supplied.) Lasting much time (πολύς + χρόνος): Genesis 26:8 ἐγένετο δὲ πολυχρόνιος ἐκεῖ, Isaac \"came to be long-timed there\", stayed a long time. \"Long-timed\" keeps the χρόνος root and keeps it apart from μακροχρόνιος \"long-lived\".")))
 
 (lemma "πονέω" (sense toil (gloss "toil" "toiled" "toils" "toiling") (why "(LXX, supplied.) To labor, toil (Genesis 49:15, Issachar put his shoulder under εἰς τὸ πονεῖν). The verb of πόνος."))
-  (sense hurt-in (verb "hurt in" "hurt in" "hurt in") (gloss "hurt in" "hurts in" "hurting in") (why "To be in pain, with the accusative of the part that hurts: ἐπόνεσεν τοὺς πόδας αὐτοῦ (3 Kingdoms 15:23), Asa in his old age, \"hurt in his feet\"; the \"in\" says that accusative, as a case helper would. \"Ache\" is ἀλγέω's. Chosen by the form row.")))
+  (sense hurt-in (verb "hurt in" "hurt in" "hurt in") (gloss "hurt in" "hurts in" "hurting in") (why "To be in pain, with the accusative of the part that hurts: ἐπόνεσεν τοὺς πόδας αὐτοῦ (3 Kingdoms 15:23), Asa in his old age, \"hurt in his feet\"; the \"in\" says that accusative, as a case helper would. \"Ache\" is ἀλγέω's. Chosen by the form row."))
+  (sense ail (intransitive) (gloss "ail" "ailed" "ails" "ailing") (why "To be in pain, with no part named: the wounded king, ἐξάγαγέ με ἐκ τοῦ πολέμου, ὅτι ἐπόνεσα (2 Chronicles 18:33; 35:23 ἐπόνεσα σφόδρα). \"Ail\" keeps it apart from \"hurt in\" and ἀλγέω \"ache\". Chosen by the form row.")))
 
 (lemma "πονηρεύομαι" (sense do-evil (verb "do evil" "did evil" "done evil") (gloss "do evil" "did evil" "done evil" "does evil" "doing evil") (why "(LXX, supplied.) To act wickedly, do evil (Genesis 19:7 μὴ πονηρεύσησθε). The verb of πονηρός \"evil\".")))
 
@@ -806,13 +837,17 @@
     (gloss "go" "goes" "went" "going" "gone")
     (why "To go, travel; figuratively to live (Luke 1:6). Genesis 3:14 πορεύσῃ, \"you will go\".")))
 
+(lemma "πόρρω" (sense far (gloss "far") (why "Far, far away: καὶ ἠκούσθη ἡ κατασκευὴ αὐτῶν ἕως πόρρω (2 Chronicles 26:15), Uzziah's engines heard of far away; Matthew 15:8 πόρρω ἀπέχει ἀπ’ ἐμοῦ; Luke 14:32. \"Far\" keeps it apart from μακράν \"far off\" and πόρρωθεν. (LXX form supplied.)")))
+
 (lemma "πόρρωθεν" (sense from-far-away (gloss "from far away") (why "From far off (Hebrews 11:13; Luke 17:12): Ἐκ γῆς πόρρωθεν ἥκασιν (4 Kingdoms 20:14). \"From far away\" keeps it apart from μακρόθεν \"from afar\".")))
 
 (lemma "πορφυρίς" (sense purple-vestment (gloss "purple vestment" "purple vestments") (why "(LXX, supplied.) A purple garment (πορφύρα \"purple\"), the royal dress of the kings of Midian: τῶν ἱματίων καὶ πορφυρίδων τῶν ἐπὶ βασιλεῦσι Μαδιάμ (Judges 8:26). \"Vestment\" because ἱμάτιον is \"garment\" and στολή \"robe\"; \"purple\" is shared with its root πορφύρα.")))
 
 (lemma "πορφυρίων" (sense swamphen (gloss "swamphen" "swamphens") (why "(LXX, supplied.) The purple water bird (πορφύρα \"purple\"), the swamphen, among the birds not to be eaten (Leviticus 11:18; Deuteronomy 14:18).")))
 
-(lemma "πόσος" (sense how-many (gloss "how many") (why "How great, how many; with a plural, how many (Genesis 47:8 Πόσα ἔτη ἡμερῶν τῆς ζωῆς σου; Matthew 15:34; Luke 15:17). (LXX form supplied.)")))
+(lemma "ποσάκις" (sense how-many-times (gloss "how many times") (why "How often, how many times: Ποσάκις ὁρκίζω σε (2 Chronicles 18:15), Ahab to Micaiah; Matthew 18:21; 23:37. Made from πόσος \"how many\". (LXX form supplied.)")))
+
+(lemma "πόσος"(sense how-many (gloss "how many") (why "How great, how many; with a plural, how many (Genesis 47:8 Πόσα ἔτη ἡμερῶν τῆς ζωῆς σου; Matthew 15:34; Luke 15:17). (LXX form supplied.)")))
 
 (lemma "πόρευσις" (sense journey (gloss "journey") (why "(LXX, supplied.) A going, journeying (Genesis 33:14, κατὰ σχολὴν τῆς πορεύσεως, at the leisure of the journey). The noun of πορεύομαι \"go\".")))
 
@@ -868,6 +903,8 @@
 (lemma "πραγματεία" (sense business (gloss "business" "businesses") (why "An undertaking, occupation, work in hand (πρᾶγμα \"matter\"): πᾶσαν τὴν πραγματείαν Σαλωμὼν ὅσα ἠθέλησεν ποιῆσαι (3 Kingdoms 9:1); 2 Timothy 2:4 ταῖς τοῦ βίου πραγματείαις.")))
 
 (lemma "πραγματεύομαι" (sense undertake (verb "undertake" "undertook" "undertaken") (gloss "undertake" "undertook" "undertaken" "undertakes" "undertaking") (why "To busy oneself with, carry on a business: τὴν πραγματείαν Σαλωμὼν ἣν ἐπραγματεύσατο οἰκοδομῆσαι (3 Kingdoms 9:17b-19), with its noun πραγματεία \"business\"; Luke 19:13, to trade. \"Undertake\" because ἐμπορεύομαι has \"trade\".")))
+
+(lemma "πρᾶξις" (sense deed (gloss "deed" "deeds") (why "A doing, an act, deed (πράσσω \"act\"): the rest of Rehoboam's story, γεγραμμένοι ἐν τοῖς λόγοις Σαμμαία ... καὶ πράξεις αὐτοῦ (2 Chronicles 12:15); Acts 19:18; Romans 8:13. \"Deed\" because ἔργον has \"work\".")))
 
 (lemma "πράσινος"
   (sense leek-green
@@ -926,7 +963,13 @@
 
 (lemma "πρόθεσις" (sense setting-forth (gloss "setting forth" "settings forth") (plural "settings forth") (why "A setting forth, the noun of προτίθημι \"set forth\": οἱ ἄρτοι τῆς προθέσεως \"the loaves of the setting forth\", the bread set out before the Lord (Exodus 39:36; 40:4 προθήσεις τὴν πρόθεσιν αὐτῆς, 23; Matthew 12:4; Hebrews 9:2). The sense \"purpose\" (Romans 8:28; Ephesians 1:11) will be its own sense. Tabernacle term.")))
 
-(lemma "πρόθυρον" (sense porch (gloss "porch" "porches") (why "(LXX, supplied.) The space before a door, doorway, porch (πρό + θύρα \"door\"): πεπτωκότες ἐπὶ τὸ πρόθυρον (1 Kingdoms 5:4). \"Porch\" keeps it apart from θύρα \"door\".")))
+(lemma "προθύμως" (sense eagerly (gloss "eagerly") (why "(LXX form supplied.) Readily, with a ready mind (πρόθυμος \"willing\"): οἱ Λευεῖται προθύμως ἥγνισαν (2 Chronicles 29:34); 1 Peter 5:2.")))
+
+(lemma "πρόθυμος" (sense eager (gloss "eager") (why "Ready, willing, eager (Matthew 26:41; Mark 14:38): καὶ πᾶς πρόθυμος ἐν σοφίᾳ (1 Chronicles 28:21). \"Eager\", since ἑκών has \"willing\"; its verb προθυμέομαι is \"be eager\".")))
+
+(lemma "προθυμέομαι" (sense be-eager (intransitive) (verb "be eager" "was eager" "been eager") (gloss "be eager" "is eager" "are eager" "was eager" "were eager" "been eager" "being eager") (why "(LXX, supplied.) To be eager, give willingly (πρόθυμος): καὶ προεθύμησαν ἄρχοντες πατριῶν (1 Chronicles 29:6), ὅτι ἐν καρδίᾳ πλήρει προεθυμήθησαν τῷ κυρίῳ (29:9), of the freewill gifts for the temple. Middle and passive forms are deponent, rendered active.")))
+
+(lemma "πρόθυρον"(sense porch (gloss "porch" "porches") (why "(LXX, supplied.) The space before a door, doorway, porch (πρό + θύρα \"door\"): πεπτωκότες ἐπὶ τὸ πρόθυρον (1 Kingdoms 5:4). \"Porch\" keeps it apart from θύρα \"door\".")))
 
 (lemma "προΐημι" (sense send-forth (verb "send forth" "sent forth" "sent forth") (gloss "send forth" "sent forth" "sends forth" "sending forth") (why "(LXX, supplied.) To send forth, let go forward (πρό + ἵημι): Exodus 3:19, Pharaoh οὐ προήσεται ὑμᾶς πορευθῆναι. \"Send forth\" keeps it apart from ἀφίημι \"let go\", ἀπολύω \"release\" and ἐξαποστέλλω \"send out\".")))
 
@@ -1063,6 +1106,8 @@
 
 (lemma "προστάσσω" (sense order (dative "") (gloss "order" "ordered" "orders" "ordering") (why "To give an order, prescribe (Genesis 47:11 καθὰ προσέταξεν Φαραώ, \"according as Pharaoh ordered\"; Matthew 1:24; 8:4; Acts 10:33). \"Order\" keeps it apart from ἐντέλλομαι \"command\"; its noun is πρόσταγμα \"ordinance\". (LXX form supplied.)")))
 
+(lemma "προστάτης" (sense superintendent (person) (gloss "superintendent" "superintendents") (why "(LXX, supplied.) One who stands before, a man set over: the chest was brought πρὸς τοὺς προστάτας τοῦ βασιλέως, and ὁ προστάτης τοῦ ἱερέως τοῦ μεγάλου emptied it (2 Chronicles 24:11). \"Superintendent\" keeps it apart from ἐπίσκοπος and ἐπιστάτης \"overseer\".")))
+
 (lemma "προστίθημι" (sense add (gloss "add" "added" "adds" "adding") (why "To add; with an infinitive, to do again (Genesis 4:2, \"added to bear\"; 4:12). The literal layer keeps \"add\".")))
 
 (lemma "προστρέχω" (sense run-to (verb "run to" "ran to" "run to") (gloss "run to" "ran to" "runs to" "running to") (why "To run to, run up (Genesis 18:2 προσέδραμεν εἰς συνάντησιν αὐτοῖς; Mark 9:15; Acts 8:30). Built on τρέχω \"run\".")))
@@ -1079,6 +1124,8 @@
 (lemma "προσχέω" (sense pour (gloss "pour" "poured" "pours" "pouring") (why "(LXX, supplied.) To pour on or against: Moses poured the other half of the blood πρὸς τὸ θυσιαστήριον (Exodus 24:6; 29:16, 21; Leviticus 1:5, 11; 3:2). Plain \"pour\", the preposition after it giving the direction; ἐγχέω is \"pour in\", ἐπιχέω \"pour on\".")))
 
 (lemma "πρόσχωμα" (sense earthwork (gloss "earthwork" "earthworks") (why "(LXX, supplied.) Earth heaped up against a wall, a siege mound (πρός + χώννυμι \"heap up\"): Joab's men ἐξέχεαν πρόσχωμα πρὸς τὴν πόλιν (2 Kingdoms 20:15). \"Earthwork\" keeps it apart from θίς \"mound\".")))
+
+(lemma "προσχωρέω" (sense go-across (verb "go across" "went across" "gone across") (gloss "go across" "went across" "gone across" "goes across" "going across") (why "(LXX, supplied.) To go over to, join a side: καὶ ἀπὸ Μανασσὴ προσεχώρησαν πρὸς Δαυείδ (1 Chronicles 12:19-20), men who left Saul for David. \"Go across\" because μετέρχομαι has \"go over\", ἐπέρχομαι \"come over\" and αὐτομολέω \"defect\".")))
 
 (lemma "πρόσωπον"
   (sense face (owner body)
@@ -1102,6 +1149,8 @@
 (lemma "προφασίζομαι" (sense make-pretext (verb "make pretext" "made pretext" "made pretext") (gloss "make pretext" "made pretext" "makes pretext" "making pretext") (why "(LXX, supplied.) To put forward a pretext, seek an occasion (πρόφασις \"pretext\"), deponent: the king of Israel of Naaman's letter, ὅτι προφασίζεται οὗτός μοι (4 Kingdoms 5:7). Beside προφασιστικός \"pretextual\".")))
 
 (lemma "προφασιστικός"(sense pretextual (gloss "pretextual") (why "(LXX, supplied.) Of a pretext, made up as an excuse (πρόφασις \"pretext\"): the husband ἐπιθῇ αὐτῇ προφασιστικοὺς λόγους, lays pretextual words on his wife (Deuteronomy 22:14, 17). \"Pretextual\" keeps the root.")))
+
+(lemma "προφητεία" (sense prophecy (gloss "prophecy" "prophecies") (why "The word of a prophet (προφήτης), prophecy: Asa heard τοὺς λόγους τούτους καὶ τὴν προφητείαν Ἀδὰδ τοῦ προφήτου (2 Chronicles 15:8); Matthew 13:14; 1 Corinthians 13:2; Revelation 1:3.")))
 
 (lemma "προφθάνω" (sense anticipate (gloss "anticipate" "anticipated" "anticipates" "anticipating") (why "To come before, be beforehand with someone (Matthew 17:25 προέφθασεν αὐτὸν ὁ Ἰησοῦς): προέφθασεν τὸν Ἰωναθάν (1 Kingdoms 20:25), Saul taking his place before Jonathan. \"Anticipate\" in its old sense, to get ahead of. (LXX form supplied.)")))
 
@@ -1200,7 +1249,9 @@
 
 (lemma "πυλών" (sense gateway (gloss "gateway" "gateways") (why "A gateway, porch, gate-building of a house or city (Genesis 43:19 ἐν τῷ πυλῶνι τοῦ οἴκου; Matthew 26:71; Acts 12:13-14; Revelation 21:12). \"Gateway\" keeps it apart from πύλη \"gate\".")))
 
-(lemma "πυνθάνομαι" (sense inquire (gloss "inquire" "inquired" "inquires" "inquiring") (why "To learn by asking, inquire (Genesis 25:22, Rebekah went πυθέσθαι παρὰ Κυρίου, \"to inquire from [the] Lord\"; Matthew 2:4; John 4:52). Kept apart from ἐπερωτάω \"question\" and αἰτέω \"ask\".")))
+(lemma "πυλωρός" (sense gatekeeper (person) (gloss "gatekeeper" "gatekeepers") (why "(LXX, supplied.) A keeper of the gate (πύλη): the Levites set as οἱ πυλωροί of the ark (1 Chronicles 15:18, 23-24; 16:38); αὗται αἱ διαιρέσεις τῶν πυλωρῶν (26:19). \"Gatekeeper\" keeps it apart from θυρωρός \"doorkeeper\".")))
+
+(lemma "πυνθάνομαι"(sense inquire (genitive "of") (gloss "inquire" "inquired" "inquires" "inquiring") (why "To learn by asking, inquire (Genesis 25:22, Rebekah went πυθέσθαι παρὰ Κυρίου, \"to inquire from [the] Lord\"; Matthew 2:4; John 4:52). Kept apart from ἐπερωτάω \"question\" and αἰτέω \"ask\".")))
 
 (lemma "πυξίον" (sense writing-tablet (gloss "writing-tablet" "writing-tablets") (why "(LXX, supplied.) A tablet of boxwood (πύξος), a writing tablet: τὰ πυξία τὰ λίθινα, the stone tablets God gives Moses (Exodus 24:12). \"Writing-tablet\" keeps it apart from πλάξ \"tablet\", which Exodus 31:18; 32:15-19; 34:1-4 use for the same tablets.")))
 
@@ -1227,6 +1278,8 @@
 (lemma "πῶλος" (sense colt (gloss "colt" "colts") (why "(LXX form supplied.) A young animal, a colt, foal (Genesis 49:11, binding his colt to the vine; Matthew 21:2, 5, 7 quoting Zechariah 9:9; John 12:15).")))
 
 (lemma "πώποτε" (sense ever-yet (gloss "ever yet") (why "At any time yet, ever (πω + ποτέ): κακία οὐχ εὑρεθήσεται ἐν σοὶ πώποτε (1 Kingdoms 25:28); John 1:18 θεὸν οὐδεὶς ἑώρακεν πώποτε; 5:37. \"Ever yet\" keeps it apart from ποτέ and from the \"ever\" of ἄν.")))
+
+(lemma "Πῶραδ" (sense name (person) (gloss "Porad") (why "(LXX, supplied.) A son of Ezrah (1 Chronicles 4:17), where the Hebrew has Mered. The Greek begins with π, so it is transliterated, Porad. Indeclinable. For the owner.")))
 
 (lemma "πῶς" (sense how (gloss "how") (why "The interrogative \"how?\" (Genesis 39:9 πῶς ποιήσω τὸ ῥῆμα τὸ πονηρὸν τοῦτο; Matthew 7:4; Luke 1:34).")))
 

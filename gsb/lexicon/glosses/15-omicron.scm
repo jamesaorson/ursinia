@@ -30,6 +30,7 @@
 
 (lemma "ὄγδοος" (sense eighth (gloss "eighth") (why "The ordinal \"eighth\" (Genesis 17:12, 14, circumcision on the eighth day; Luke 1:59; Philippians 3:5).")))
 
+(lemma "Ὀγοθολιά" (sense name (person) (gloss "Athaliah") (why "(LXX, supplied.) A Benjaminite, son of Jeroham (1 Chronicles 8:26). Greek Ὀγοθολιά, indeclinable, the name the Greek spells Γοθολία for the queen (4 Kingdoms 11), with a vowel before it: the same name as the Hebrew, traditional English Athaliah.")))
 (lemma "ὅδε" (sense this (gloss "this" "these") (why "This (here), pointing forward: τάδε \"these [things]\" (Exodus 20:22)."))
   (sense here (gloss "here") (why "The deictic ὅδε with a first person pronoun, ὅδε ἐγώ \"here I\" (Exodus 8:29, 17:6): it points at the speaker standing there and is not an object; \"This I will go forth\" does not construe. Shares \"here\" with the adverb ὧδε, a different word.")))
 
@@ -37,9 +38,13 @@
 
 (lemma "ὁδοιπόρος" (sense traveler (person) (gloss "traveler" "travelers") (why "(LXX, supplied.) A wayfarer, one going on the road (ὁδός + πορεύομαι): Genesis 37:25, ὁδοιπόροι Ἰσμαηλεῖται, \"Ishmaelite travelers\".")))
 
+(lemma "Ὁδολιά" (sense name (person) (gloss "Hodaviah") (why "(LXX, supplied.) Elioenai's son (1 Chronicles 3:24). Greek Ὁδολιά, indeclinable, the Hebrew Hodaviah with λ for the middle letter: read as the same name, traditional English Hodaviah. For the owner.")))
+
 (lemma "Ὀδολλάμ" (sense name (gloss "Adullam") (why "(LXX, supplied.) A Canaanite city whose king Δαβείν joined Adonizedek, and which Joshua took after Lachish (Joshua 10:3, 5, 23, 34-37). Indeclinable. The Hebrew has Eglon here; the Greek gives a different name, Adullam (as Ὀδολλαμίτης, Genesis 38:1), so the English follows the Greek. For the owner.")))
 
 (lemma "Ὀδολλαμίτης" (sense name (person) (gloss "Adullamite" "Adullamites") (why "(LXX, supplied.) A man of Adullam, said of Judah's friend Hirah (Genesis 38:1, 12, 20); Swete prints Ὀδολλαμίτην and Ὀδολλαμείτης. Traditional English Adullamite.")))
+
+(lemma "Ὄδομ" (sense name (person) (gloss "Odom") (why "(LXX, supplied.) First of the priests' helpers in the cities under Hezekiah, διὰ χειρὸς Ὄδομ (2 Chronicles 31:15), standing where the Hebrew has Eden. The Greek gives a different name, so the English follows the Greek, transliterated: Odom. Indeclinable. For the owner.")))
 
 (lemma "Ὁδορρά" (sense name (gloss "Hadoram") (why "(LXX, supplied.) A son of Joktan (Genesis 10:27), Greek Ὁδορρά; traditional English Hadoram.")))
 
@@ -48,7 +53,10 @@
     (gloss "way" "ways")
     (why "A road, path, way, and so a way of life (Genesis 3:24, \"the way of the tree of the life\"; John 14:6, \"I am the way\"). \"Way\" everywhere; \"road\" or \"journey\" only in the readable layer.")))
 
-(lemma "ὀδύνη" (sense anguish (gloss "anguish" "anguishes") (why "(LXX, supplied.) Pain of body or mind, anguish (Genesis 44:31 μετ’ ὀδύνης εἰς ᾅδου, beside 44:29 μετὰ λύπης; Romans 9:2; 1 Timothy 6:10). \"Anguish\" keeps it apart from λύπη.")))
+(lemma "Ὀδουίας" (sense name (person) (gloss "Hodaviah") (why "(LXX, supplied.) Over the division of the sixth month, Ὀδουίας ὁ τοῦ Ἐκκής (1 Chronicles 27:9), where the Hebrew has Ira son of Ikkesh (2 Kingdoms 23:26 Εἴρας). The Greek gives the name Hodaviah, so the English follows the Greek: Hodaviah. Declined (-ας). For the owner.")))
+
+(lemma "Ὁδυιά" (sense name (person) (gloss "Hodaviah") (why "(LXX, supplied.) A Benjaminite ancestor of Sallu (1 Chronicles 9:7). Greek Ὁδυιά, indeclinable, a spelling of the same name as the Hebrew; traditional English Hodaviah.")))
+(lemma "ὀδύνη"(sense anguish (gloss "anguish" "anguishes") (why "(LXX, supplied.) Pain of body or mind, anguish (Genesis 44:31 μετ’ ὀδύνης εἰς ᾅδου, beside 44:29 μετὰ λύπης; Romans 9:2; 1 Timothy 6:10). \"Anguish\" keeps it apart from λύπη.")))
 
 (lemma "ὀδούς" (sense tooth (plural "teeth") (gloss "tooth" "teeth") (why "(LXX form supplied.) A tooth (Genesis 49:12, his teeth white rather than milk; Matthew 5:38; 8:12, the gnashing of teeth).")))
 
@@ -59,7 +67,15 @@
 (lemma "Ὀζά" (sense name (gloss "Azzan") (why "(LXX, supplied.) Father of Paltiel, leader of Issachar for the dividing of the land (Numbers 34:26). Greek Ὀζά, the Hebrew Azzan as the Greek heard it; traditional English Azzan. Indeclinable. For the owner: whether it is a different name (Uzza)."))
   (sense uzzah (person) (gloss "Uzzah") (why "(LXX, supplied.) Uzzah son of Amminadab, who drove the cart and was struck down for touching the ark (2 Kingdoms 6:3-8, Διακοπὴ Ὀζά). The same Greek spelling as Azzan of Numbers 34:26; this man is traditionally Uzzah in English. Chosen by word override.")))
 
+(lemma "Ὀζάμ" (sense name (person) (gloss "Ozam") (why "(LXX, supplied.) Jonathan's son, of Jerahmeel's line (1 Chronicles 2:33 καὶ Ὀζάμ), where the Hebrew has Zaza. The Greek gives a different name, so it is transliterated, Ozam. Indeclinable. For the owner.")))
+
 (lemma "Ὁζάν" (sense name (gloss "Ozan") (why "(LXX, supplied.) Ὁζὰν ὁ ἐκ Βαιθήλ (Joshua 6:26), the man who rebuilt Jericho and laid its foundation in his firstborn Abiram, in a sentence the Greek of Joshua adds; the Hebrew names him only in 1 Kings 16:34, as Hiel the Bethelite. Ὁζάν is a clearly different name from Hiel, so the English follows the Greek. Indeclinable. For the owner: Hiel in translations from the Hebrew.")))
+
+(lemma "Ὀζάν" (sense name (person) (gloss "Uzzen") (why "(LXX, supplied.) υἱοὶ Ὀζάν· Σεηρά (1 Chronicles 7:24), the Hebrew Uzzen(-sheerah). Greek Ὀζάν, indeclinable; the same name, traditional English Uzzen. The Hebrew names a town, Uzzen-sheerah, built by Sheerah; the Greek makes Ozan a man and Seera his son. Not Ὁζάν (Joshua 6:26).")))
+
+(lemma "Ὄζαρ" (sense name (person) (gloss "Ezer") (why "(LXX, supplied.) A son of Ephraim killed by the men of Gath (1 Chronicles 7:21), the Hebrew Ezer. Greek Ὄζαρ, indeclinable; the same name, traditional English Ezer.")))
+
+(lemma "Ὀζεί" (sense name (person) (gloss "Uzzi") (why "(LXX, supplied.) Uzzi the priest, son of Bukki (1 Chronicles 6:5-6, 51), and sons of Issachar (7:2), Benjamin (7:7) and others (9:8), the Hebrew Uzzi; not ὄζω (the table's guess). Greek Ὀζεί, indeclinable; traditional English Uzzi.")))
 
 (lemma "Ὀζείβ" (sense name (gloss "Ziph") (why "(LXX, supplied.) A town of the hill country (Joshua 15:55), the Hebrew Ziph (Ζείφ). Greek Ὀζείβ, indeclinable; traditional English Ziph.")))
 
@@ -67,9 +83,19 @@
 
 (lemma "Ὀζειηλείς" (sense name (person) (gloss "Uzzielite" "Uzzielites") (why "(LXX, supplied.) The clan descended from Uzziel (Ὀζειήλ), son of Kohath: δῆμος ὁ Ὀζειηλείς (Numbers 3:27). Traditional English Uzzielites.")))
 
-(lemma "Ὀζίας" (sense name (person) (gloss "Uzziah") (why "(LXX form supplied.) Uzziah, Jotham's father, ὅσα ἐποίησεν Ὀζείας ὁ πατὴρ αὐτοῦ (4 Kingdoms 15:34), elsewhere called Azariah (Ἀζαρίας, 15:1-7). Swete spells Ὀζείας; the concordance keeps the New Testament lemma Ὀζίας (Matthew 1:8-9). Traditional English Uzziah.")))
+(lemma "Ὀζειού" (sense name (person) (gloss "Uzziah") (why "(LXX, supplied.) Father of Hoshea, over Ephraim (1 Chronicles 27:20, the Hebrew Azaziah), and father of Jonathan, over the treasuries (27:25, the Hebrew Uzziah). Greek Ὀζειού, indeclinable, gives Uzziah (-ειού for -iah) in both places, so the English follows the Greek: Uzziah. For the owner.")))
+
+(lemma "Ὀζίας"(sense name (person) (gloss "Uzziah") (why "(LXX form supplied.) Uzziah, Jotham's father, ὅσα ἐποίησεν Ὀζείας ὁ πατὴρ αὐτοῦ (4 Kingdoms 15:34), elsewhere called Azariah (Ἀζαρίας, 15:1-7). Swete spells Ὀζείας; the concordance keeps the New Testament lemma Ὀζίας (Matthew 1:8-9). Traditional English Uzziah."))
+  (sense uzzia (person) (gloss "Uzzia") (why "(LXX sense.) One of David's mighty men, Ὀζειὰ ὁ Ἀσταρωθεί (1 Chronicles 11:44), the Hebrew Uzzia the Ashterathite: not King Uzziah; traditional English Uzzia. Chosen by word override."))
+  (sense jaaziah (person) (gloss "Jaaziah") (why "(LXX sense.) A Levite of Merari's line, υἱοὶ Ὀζειά (1 Chronicles 24:26-27), the Hebrew Jaaziah: not King Uzziah; traditional English Jaaziah. Chosen by word override. For the owner.")))
+
+(lemma "Ὀζόμ" (sense name (person) (gloss "Onam") (why "(LXX, supplied.) Atarah's son, of Jerahmeel's line (1 Chronicles 2:26, 28). Greek Ὀζόμ, indeclinable, the Hebrew Onam with ζ for ν: read as the same name, traditional English Onam. For the owner: the Hebrew name Ozem (2:25) is close to the Greek; a transliteration, Ozom, could be argued.")))
 
 (lemma "Ὀζονίας" (sense name (person) (gloss "Ozonias") (why "(LXX, supplied.) One of the captains who came to Gedaliah (4 Kingdoms 25:23), where the Hebrew has Jaazaniah; the Greek gives another name, so the English follows the Greek: Ozonias. Declined. For the owner.")))
+
+(lemma "Ὀζούζ" (sense name (person) (gloss "Azaz") (why "(LXX, supplied.) υἱὸς Ὀζοὺζ (1 Chronicles 5:8), the Hebrew Azaz. Greek Ὀζούζ has its consonants; traditional English Azaz. Indeclinable.")))
+
+(lemma "Ὀζρειήλ" (sense name (person) (gloss "Azarel") (why "(LXX, supplied.) A Korahite who came to David at Ziklag (1 Chronicles 12:6), the Hebrew Azarel. Greek Ὀζρειήλ, indeclinable, the same name: traditional English Azarel.")))
 
 (lemma "ὄζω" (sense stink (intransitive) (gloss "stink" "stank" "stunk" "stinks" "stinking") (verb "stink" "stank" "stunk") (why "To smell, give off a smell, stink (Exodus 8:14 ὤζεσεν ἡ γῆ, the land stank of the dead frogs; John 11:39 ἤδη ὄζει). \"Stink\" keeps it apart from ἐπόζω \"reek\".")))
 
@@ -96,6 +122,8 @@
 
 (lemma "οἰκέω" (sense dwell (gloss "dwell" "dwelt" "dwells" "dwelling") (why "To dwell, inhabit. Kept apart from κατοικίζω \"settle\" and κατοικέω.")))
 
+(lemma "οἴκησις" (sense dwelling (gloss "dwelling" "dwellings") (why "(LXX, supplied.) A dwelling, a house to live in: καὶ ᾠκοδόμησεν οἰκήσεις ἐν τῇ Ἰουδαίᾳ (2 Chronicles 17:12; 27:4), the noun of οἰκέω \"dwell\", so \"dwelling\" shares its English as the Greek shares its stem; kept apart from κατοικητήριον \"dwelling place\" and κατοικία \"habitation\".")))
+
 (lemma "οἰκητός" (sense inhabited (gloss "inhabited") (why "(LXX, supplied.) Inhabited, fit for dwelling: οἰκίαν οἰκητὴν ἐν πόλει τετειχισμένῃ (Leviticus 25:29), an inhabited house in a walled city. The verbal adjective of οἰκέω \"dwell\".")))
 
 (lemma "οἰκία" (sense house (owner person) (gloss "house" "houses") (why "House, household. Shares \"house\" with οἶκος; the alignment shows which.")))
@@ -107,7 +135,9 @@
 
 (lemma "οἰκογενής" (sense home-born (gloss "home-born") (why "(LXX, supplied.) Born in the house, of a slave born in the household (Genesis 17:12-27, beside the ἀργυρώνητος \"bought with silver\"). \"Home-born\" renders οἶκος + γίνομαι.")))
 
-(lemma "οἰκονόμος" (sense steward (person) (gloss "steward" "stewards") (why "The manager of a household (οἶκος + νέμω \"manage\"): ἐν τῷ οἴκῳ Ὠσὰ τοῦ οἰκονόμου (3 Kingdoms 16:9); Obadiah τὸν οἰκονόμον (18:3); Luke 12:42; 16:1-8. Traditional English steward. (LXX form supplied.)")))
+(lemma "οἰκοδομή" (sense construction (gloss "construction" "constructions") (why "A building up, the work of building, and a building (Matthew 24:1; 1 Corinthians 3:9; Ephesians 2:21): τοῦ μὴ καθυστερῆσαι τὴν οἰκοδομὴν τοῦ οἴκου (1 Chronicles 26:27); καὶ ἤρξατο οἰκοδομή (2 Chronicles 3:2). \"Construction\" keeps it apart from οἰκοδομέω, whose participle is \"building\".")))
+
+(lemma "οἰκονόμος"(sense steward (person) (gloss "steward" "stewards") (why "The manager of a household (οἶκος + νέμω \"manage\"): ἐν τῷ οἴκῳ Ὠσὰ τοῦ οἰκονόμου (3 Kingdoms 16:9); Obadiah τὸν οἰκονόμον (18:3); Luke 12:42; 16:1-8. Traditional English steward. (LXX form supplied.)")))
 
 (lemma "οἰκοδόμος" (sense builder (person) (gloss "builder" "builders") (why "A builder of houses (οἶκος + δέμω): τοῖς οἰκοδόμοις τοῖς ποιοῦσιν ἐν οἴκῳ Κυρίου (4 Kingdoms 12:11); Acts 4:11 ὑπὸ ὑμῶν τῶν οἰκοδόμων. The noun of οἰκοδομέω \"build\". (LXX form supplied.)")))
 
@@ -209,6 +239,7 @@
 
 (lemma "ὄμβρος" (sense rainstorm (gloss "rainstorm") (why "A heavy shower, a rainstorm: ὡσεὶ ὄμβρος ἐπ’ ἄγρωστιν (Deuteronomy 32:2); Luke 12:54. Kept apart from ὑετός \"rain\".")))
 
+(lemma "Ὁμεί" (sense name (gloss "Homite") (why "(LXX, supplied.) The clan name of Samaba (1 Chronicles 11:33 ὁ Ὁμεί), where the Hebrew has the Shaalbonite. The Greek gives a different name, so the English follows the Greek: Homite. Indeclinable. For the owner.")))
 (lemma "ὁμιλία" (sense company (gloss "company") (why "Being together, intercourse, company (Exodus 21:10, a wife's ὁμιλία, her marital due; 1 Corinthians 15:33, bad company). (LXX form supplied.)")))
 
 (lemma "Ὁμμόθ" (sense name (gloss "Ommoth") (why "(LXX, supplied.) Cozbi's father Zur was ἄρχοντος ἔθνους Ὁμμόθ (Numbers 25:15), where the Hebrew has \"head of the peoples\" (ummot); the Greek gives it as a name, so it is kept as a name in its Greek form, Ommoth. Indeclinable.")))
@@ -235,6 +266,8 @@
 
 (lemma "ὁμοίωμα" (sense resemblance (gloss "resemblance" "resemblances") (why "A likeness, form (Exodus 20:4; Romans 1:23; Philippians 2:7). \"Resemblance\" so as not to share \"likeness\" with ὁμοίωσις.")))
 
+(lemma "ὁμοίως" (sense similarly (gloss "similarly") (why "In like manner, similarly (Matthew 22:26; Luke 3:11): ἔδωκεν αὐτῷ ὁμοίως τὸν σταθμόν (1 Chronicles 28:16), beside ὡσαύτως \"likewise\" in the same verse.")))
+
 (lemma "ὁμοίωσις"
   (sense likeness
     (gloss "likeness")
@@ -247,6 +280,8 @@
 (lemma "ὁμονοέω" (sense be-of-one-mind (intransitive) (dative "with") (verb "be of one mind" "was of one mind" "been of one mind") (gloss "be of one mind" "was of one mind" "were of one mind" "been of one mind" "being of one mind") (why "(LXX, supplied.) To be of one mind, agree with: πάντας τοὺς ὁμονοοῦντας αὐτῷ, those who side with the man who gives his seed to the ruler (Leviticus 20:5).")))
 
 (lemma "ὁμοπάτριος" (sense same-father (gloss "same-father") (why "(LXX, supplied.) Born of the same father (Leviticus 18:11 ὁμοπατρία ἀδελφή σού ἐστιν, \"she is your same-father sister\", the daughter of the father's wife). Made like ὁμομήτριος \"same-mother\".")))
+
+(lemma "ὁμορέω" (sense border-on (verb "border on" "bordered on" "bordered on") (dative "") (gloss "border on" "bordered on" "borders on" "bordering on") (why "(LXX, supplied.) To have a common border with: καὶ οἱ ὁμοροῦντες αὐτοῖς, \"and the ones bordering on them\" (1 Chronicles 12:40). The verb of ὅμορος \"bordering\"; it shares \"border\" with the noun ὅριον, the word its root is.")))
 
 (lemma "ὅμορος" (sense bordering (gloss "bordering") (why "(LXX, supplied.) Bordering on, adjoining (ὁμοῦ + ὅρος \"boundary\"); τὰ ὅμορα τῶν πόλεων \"the bordering [things] of the cities\" (Numbers 35:5), the land next to the Levites' cities. Kept apart from ὅριον \"border\".")))
 
@@ -298,13 +333,19 @@
 
 (lemma "ὀπισθοφανής" (sense backward (gloss "backward") (why "(LXX, supplied.) Looking backward, with the back turned (Genesis 9:23: the brothers walked ὀπισθοφανῶς, the adverb, filed here, and their face was ὀπισθοφανές). One English word for the adjective and its adverb, as the Greek has one stem.")))
 
+(lemma "Ὄπλα" (sense name (gloss "Ophel") (why "(LXX, supplied.) The hill of Jerusalem south of the temple, where Jotham built: καὶ ἐν τείχει αὐτοῦ Ὄπλα ᾠκοδόμησεν πολλά (2 Chronicles 27:3), and Manasseh's wall ἐκύκλωσεν τὸ Ὄπλα (33:14); the Hebrew has Ophel. Swete capitalizes it as a name, not ὅπλα \"weapons\"; taken as the Greek spelling of Ophel, traditional English Ophel. Indeclinable. For the owner: the Greek could also be read as \"weapons\" (27:3 ὅπλα ... πολλά).")))
+
 (lemma "ὁπλίτης" (sense armed-man (person) (plural "armed men") (gloss "armed man" "armed men") (why "(LXX, supplied.) A man in full armor, a soldier (ὅπλον \"weapon\"): Numbers 32:21 παρελεύσεται ὑμῶν πᾶς ὁπλίτης τὸν Ἰορδάνην. \"Armed man\" keeps it apart from στρατιώτης and πολεμιστής.")))
 
 (lemma "ὀπίσω" (sense behind (gloss "behind") (why "Behind, after (Genesis 8:8, he sent the dove behind it, after the raven; Matthew 4:19, come behind me). \"Behind\" keeps it apart from μετά \"after\".")))
 
 (lemma "ὁπλή" (sense hoof (gloss "hoof" "hoofs") (why "(LXX, supplied.) A hoof (Exodus 10:26 οὐχ ὑπολειφθησόμεθα ὁπλήν, \"not a hoof\" of the livestock left behind).")))
 
+(lemma "ὁπλοθήκη" (sense armory (gloss "armory" "armories") (why "(LXX, supplied.) A store for arms (ὅπλον \"weapon\" + θήκη \"case\"): among Hezekiah's treasuries, καὶ ὁπλοθήκας (2 Chronicles 32:27).")))
+
 (lemma "ὅπλον" (sense weapon (owner person) (gloss "weapon" "weapons") (why "A tool, and in the plural arms, weapons (1 Kingdoms 17:7 ὁ αἴρων τὰ ὅπλα αὐτοῦ, Goliath's armor-bearer; John 18:3; Romans 6:13; 13:12 τὰ ὅπλα τοῦ φωτός; 2 Corinthians 10:4). (LXX form supplied.)")))
+
+(lemma "ὁπλοφόρος" (sense weapon-bearer (person) (gloss "weapon bearer" "weapon bearers") (why "(LXX, supplied.) Bearing arms (ὅπλον \"weapon\" + φέρω); as a noun, an armed soldier: δύναμις ὁπλοφόρων αἰρόντων θυρεοὺς καὶ δόρατα (2 Chronicles 14:8), Asa's army. \"Weapon bearer\" keeps both halves and stays apart from πελταστής \"shield bearer\".")))
 
 (lemma "ὀπτάζομαι" (sense be-seen (intransitive) (verb "be seen" "was seen" "been seen") (gloss "be seen" "was seen" "were seen" "is seen" "are seen" "been seen" "being seen") (why "(LXX, supplied.) To be seen, let oneself be seen, appear (Numbers 14:14 ὀφθαλμοῖς κατ’ ὀφθαλμοὺς ὀπτάζῃ, Κύριε). A deponent of the root of ὄψομαι; \"be seen\" keeps it apart from ὁράω's \"appear\".")))
 
@@ -324,7 +365,7 @@
 (lemma "ὅρασις"
   (sense sight
     (with-preposition "εἰς" for)
-    (gloss "sight")
+    (gloss "sight" "sights")
     (why "Seeing, sight, appearance (Genesis 2:9, \"beautiful for sight\"; Revelation 4:3). Visions (Acts 2:17) may become their own sense; ὅραμα will take \"vision\".")))
 
 (lemma "ὁρατός" (sense sightly (gloss "sightly") (why "To be seen, visible, and so of a man, sightly, of striking looks: τὸν ἄνδρα τὸν Αἰγύπτιον, ἄνδρα ὁρατόν (2 Kingdoms 23:21; the Hebrew \"a man of appearance\"); Colossians 1:16 τὰ ὁρατά. \"Sightly\" because ἐμφανής has \"visible\".")))
@@ -342,7 +383,8 @@
     (gloss "behold")
     (why "The particle ἰδού, which the table lemmatizes under ὁράω: \"behold\" everywhere (Genesis 1:29, 31; 3:22; Matthew 1:20), never dropped and never \"look\" or \"see\", so it is recognizable at every use.")))
 
-(lemma "Ὀρέχ" (sense name (gloss "Erech") (why "(LXX, supplied.) A city of Nimrod's kingdom (Genesis 10:10), Greek Ὀρέχ; traditional English Erech.")))
+(lemma "Ὀρέχ" (sense name (gloss "Erech") (why "(LXX, supplied.) A city of Nimrod's kingdom (Genesis 10:10), Greek Ὀρέχ; traditional English Erech."))
+  (sense arah (person) (gloss "Arah") (why "(LXX sense.) A son of Ulla, of Asher, υἱοὶ Ὠλά· Ὀρέχ (1 Chronicles 7:39), the Hebrew Arah: the same Greek spelling as the city Erech, a different man and Hebrew name; recognizably Arah, so traditional English Arah. Chosen by form row.")))
 
 (lemma "ὀρεινός" (sense hill-country (gloss "hill country") (why "Mountainous; ἡ ὀρεινή (γῆ), the hill country (Genesis 14:10, the ones left fled into the hill country; Luke 1:39, 65). Swete spells it ὀρινή.")))
 
@@ -371,6 +413,8 @@
 (lemma "ὁρκισμός" (sense oath-taking (gloss "oath-taking") (why "(LXX, supplied.) A swearing, the taking of an oath (Genesis 21:31 Φρέαρ ὁρκισμοῦ, the Greek for Beersheba; 26:3). \"Oath-taking\" keeps it apart from ὅρκος \"oath\" and from \"swearing\", the participle of ὀμνύω.")))
 
 (lemma "ὁρίζω" (sense define (gloss "define" "defined" "defines" "defining") (why "To mark out a boundary (ὅρος), fix, define (Luke 22:22 κατὰ τὸ ὡρισμένον; Acts 17:26 ὁρίσας; Romans 1:4). In the vows law the middle with its cognate noun, ὁρίσηται ὁρισμόν, a woman \"defines [a] determination\" binding herself (Numbers 30:3-15). \"Define\" keeps the boundary sense and is apart from συγκρίνω \"determine\" and διορίζω \"mark off\".")))
+
+(lemma "Ὀριήλ" (sense name (person) (gloss "Uriel") (why "(LXX, supplied.) A Kohathite (1 Chronicles 6:24), the Hebrew Uriel. Greek Ὀριήλ, indeclinable; traditional English Uriel.")))
 
 (lemma "ὁρισμός" (sense determination (owner person) (gloss "determination" "determinations") (why "(LXX, supplied.) A marking off, a fixing of a term or limit (ὁρίζω \"mark out, determine\"): Exodus 8:12, Moses cried out περὶ τοῦ ὁρισμοῦ τῶν βατράχων, about the determination of the frogs, the time Pharaoh had fixed (ὡς ἐτάξατο Φαραώ).")))
 
@@ -408,6 +452,8 @@
 
 (lemma "ὅρος" (sense limit (gloss "limit" "limits") (why "(LXX, supplied.) A boundary, limit; of time, a set term (Exodus 9:5 ἔδωκεν ὁ θεὸς ὅρον λέγων Ἐν τῇ αὔριον, God setting the time of the plague). Not ὄρος \"mountain\"; ὅριον is \"border\".")))
 
+(lemma "ὀρόφωμα" (sense ceiling (gloss "ceiling" "ceilings") (why "(LXX, supplied.) A roofing, ceiling (ὀροφή \"roof\"): Solomon gilded τὸν οἶκον καὶ τοὺς τοίχους καὶ τοὺς πυλῶνας καὶ τὰ ὀροφώματα (2 Chronicles 3:7). \"Ceiling\" because στέγη has \"roof\".")))
+
 (lemma "ὀρτυγομήτρα" (sense quail (gloss "quail") (why "(LXX, supplied.) Quail (Exodus 16:13, the quail came up and covered the camp); literally \"quail-mother\".")))
 
 (lemma "ὄρυξ" (sense oryx (gloss "oryx" "oryxes") (why "(LXX, supplied.) The oryx, a large straight-horned antelope (the word also means a pickaxe, for its horns), among the clean wild animals (Deuteronomy 14:5).")))
@@ -431,6 +477,8 @@
     (gloss "")
     (why "The ὧν of ἀνθ’ ὧν \"because\" (Deuteronomy 8:20): the phrase's English is carried by ἀντί (sense because), and ὧν is aligned with it and left unrendered, as ἀνά in ἀνὰ μέσον. Chosen by override.")))
 
+(lemma "Ὀσά" (sense name (person) (gloss "Osa") (why "(LXX, supplied.) One of five more sons of Zerubbabel's line (1 Chronicles 3:20 καὶ Ὀσά), where the Hebrew has Ohel. The Greek gives a different name, so it is transliterated, Osa (as Ὠσά, another man). Indeclinable; not ὅσος. For the owner.")))
+
 (lemma "ὅσιος" (sense devout (gloss "devout") (why "Devout, hallowed, right before God (Acts 2:27, 13:34-35 τὰ ὅσια Δαυίδ; Titus 1:8; Hebrews 7:26). The neuter plural in the apostate's self-blessing, Ὅσιά μοι γένοιτο, \"May devout [things] come to be to me\", that is, may it go well with me (Deuteronomy 29:19). \"Devout\" pairs with ὁσιότης \"devoutness\" and keeps it apart from ἅγιος \"holy\". (LXX form supplied.)")))
 
 (lemma "ὁσιόω" (sense make-devout (verb "make devout" "made devout" "made devout") (gloss "make devout" "made devout" "makes devout" "making devout") (why "(LXX, supplied.) To make or show ὅσιος \"devout\"; the passive, to show oneself devout: μετὰ ὁσίου ὁσιωθήσῃ (2 Kingdoms 22:26).")))
@@ -448,6 +496,7 @@
 
 (lemma "ὅσπερ" (sense which-very (gloss "which very") (why "(LXX, supplied.) The relative with -περ, the very one which: ἀποδώσει ὅπερ ἔχει (Leviticus 25:27), he will give back the very [amount] which he has. \"Which very\" keeps the stress of -περ in Greek order.")))
 
+(lemma "Ὀσσά" (sense name (person) (gloss "Asa") (why "(LXX, supplied.) A Levite, father of Berechiah (1 Chronicles 9:16 υἱὸς Ὀσσά). Greek Ὀσσά, indeclinable, a spelling of the Hebrew Asa (the king is Ἀσά); traditional English Asa. For the owner.")))
 (lemma "ὀστέον"
   (sense bone
     (gloss "bone" "bones")
@@ -512,6 +561,8 @@
     (gloss "nor")
     (why "Joining a further negative clause: \"nor\" (Genesis 3:3; Matthew 6:26).")))
 
+(lemma "Οὐδειά" (sense name (person) (gloss "Udia") (why "(LXX, supplied.) First of the chiefs of Ephraim who stood against the captors, Οὐδειὰ ὁ τοῦ Ἰωανού (2 Chronicles 28:12), where the Hebrew has Azariah son of Johanan. The Greek gives another name, so the English transliterates it, ει as i: Udia. Indeclinable. For the owner.")))
+
 (lemma "οὐδείς" (sense no-one (person) (gloss "no one") (why "No one, nobody (Genesis 19:31 οὐδείς ἐστιν ἐπὶ τῆς γῆς; 20:9 ἔργον ὃ οὐδεὶς ποιήσει; John 1:18). The neuter οὐδέν, \"nothing\", will be its own sense."))
   (sense nothing (gloss "nothing") (why "The neuter οὐδέν (Swete also οὐθέν), nothing (Genesis 39:6, 8, 9, 23; 40:15 οὐκ ἐποίησα οὐδέν; John 5:19). Shares \"nothing\" with μηδέν, the same word with μή: one English for the pair, as for οὐ and μή \"not\"."))
   (sense anyone (person) (gloss "anyone") (why "After another negative in its clause (καὶ οὐ παριστήκει οὐδείς, Genesis 45:1), the Greek doubles the negation for strength; English takes one, so the verb keeps \"not\" and οὐδείς is \"anyone\" (\"had not stood by anyone\"). \"No one\" there would cancel the \"not\" and reverse the sense. Chosen by override."))
@@ -533,6 +584,8 @@
   (sense any-longer (gloss "any longer") (why "After another negative in its clause (Exodus 9:33 ὁ ὑετὸς οὐκ ἔσταξεν οὐκέτι, \"the rain did not drip any longer\"; Mark 14:25 οὐκέτι οὐ μὴ πίω), the Greek doubles the negation for strength; English takes one, so the verb keeps \"not\" and οὐκέτι is \"any longer\". \"Did not drip no longer\" would cancel the negation. Chosen by override, as οὐδείς \"anyone\".")))
 
 (lemma "Οὖλ"(sense name (gloss "Hul") (why "(LXX, supplied.) A son of Aram (Genesis 10:23), Greek Οὖλ; traditional English Hul.")))
+
+(lemma "Οὐλάμ" (sense name (person) (gloss "Ulam") (why "(LXX, supplied.) Machir's grandson, υἱὸς αὐτοῦ Οὐλάμ (1 Chronicles 7:16), the Hebrew Ulam. Greek Οὐλάμ, indeclinable; the same name, traditional English Ulam.")))
 
 (lemma "Οὐλαμάις" (sense name (gloss "Ulamais") (why "(LXX, supplied.) Judges 18:29, the former name of the city the Danites called Dan. The Hebrew reads \"but Laish\" (ulam Laish); the Greek took the words as one name, as Οὐλαμμαύς at Genesis 28:19. The Greek gives a different name, so the English follows the Greek. For the owner: \"Laish\" if the traditional name is preferred.")))
 
@@ -559,10 +612,14 @@
     (gloss "heaven" "heavens")
     (why "Heaven, the sky. Singular \"heaven\", plural \"heavens\", following the Greek number: Genesis 1 in the Septuagint is singular throughout (Hebrew has a plural-form noun), while Matthew often has the plural. \"Sky\" is not used, so the one word can be traced from \"the birds of the heaven\" to \"the kingdom of the heavens\".")))
 
+(lemma "Οὑρεί" (sense name (person) (gloss "Huri") (why "(LXX, supplied.) υἱοὶ Οὑρεὶ (1 Chronicles 5:14), the Hebrew Huri. Greek Οὑρεί, indeclinable; traditional English Huri.")))
+
 (lemma "Οὔρ" (sense name (gloss "Hur") (why "(LXX, supplied.) One of the five kings of Midian killed by Israel (Numbers 31:8 καὶ τὸν Οὓρ καὶ τὸν Ῥόβοκ), Hebrew Hur; traditional English Hur. Another man than Moses' helper Ὤρ (Exodus 17:10), whose English is the same because the Hebrew name is. Indeclinable.")))
 
 (lemma "Οὐρείας" (sense name (gloss "Uri") (why "(LXX, supplied.) Bezalel's father, son of Hur (Exodus 31:2; 35:30; 38:22 ὁ τοῦ Οὐρείου). Only the genitive Οὐρείου occurs; the nominative Οὐρείας is assumed. The Greek adds a declinable ending to the Hebrew Uri; it is the same name, so the traditional English Uri (rule 8), not Uriah (Οὐρίας, Matthew 1:6)."))
-  (sense uriah (person) (gloss "Uriah") (why "(LXX sense.) Uriah the Hittite, Bathsheba's husband, whom David had killed (2 Kingdoms 11:3-26; 12:9-10, 15; 23:39), the Οὐρίας of Matthew 1:6. Swete spells him Οὐρείας, declined (Οὐρείαν, Οὐρείᾳ, Οὐρείου), as the Uri of Exodus; the Hebrew names differ (Uriah, Uri), so his own sense, traditional English Uriah. The form rows of 2 Kingdoms for the nominative, accusative and dative carry this sense (only the genitive occurs for Uri); the genitive Οὐρείου takes it by word override.")))
+  (sense uriah (person) (gloss "Uriah") (why "(LXX sense.) Uriah the Hittite, Bathsheba's husband, whom David had killed (2 Kingdoms 11:3-26; 12:9-10, 15; 23:39), the Οὐρίας of Matthew 1:6. Swete spells him Οὐρείας, declined (Οὐρείαν, Οὐρείᾳ, Οὐρείου), as the Uri of Exodus; the Hebrew names differ (Uriah, Uri), so his own sense, traditional English Uriah. The form rows of 2 Kingdoms for the nominative, accusative and dative carry this sense (only the genitive occurs for Uri); the genitive Οὐρείου takes it by word override."))
+  (sense iri (person) (gloss "Iri") (why "(LXX, supplied.) A son of Bela, of Benjamin (1 Chronicles 7:7 Ἀρειμώθ, Οὐρεί), the Hebrew Iri: not Bezalel's father Uri; traditional English Iri. Chosen by word override. For the owner."))
+  (sense hurai (person) (gloss "Hurai") (why "(LXX sense.) One of David's mighty men, Οὐρεὶ ἐκ ναχαλεὶ Γάας (1 Chronicles 11:32), the Hebrew Hurai of the brooks of Gaash (2 Kingdoms 23:30 has Hiddai). Not Uri or Uriah; traditional English Hurai. Chosen by word override. For the owner.")))
 
 (lemma "οὖρον" (sense urine (gloss "urine") (why "(LXX, supplied.) πιεῖν τὸ οὖρον αὐτῶν (4 Kingdoms 18:27).")))
 
@@ -585,6 +642,7 @@
 (lemma "οὐχί" (sense no (gloss "no") (why "The emphatic form of οὐ. Standing alone as an answer it is \"No\" (Genesis 18:15 Οὐχί, ἀλλὰ ἐγέλασας; Luke 1:60; John 9:9). In a question expecting \"yes\" (Matthew 5:46) it will be its own sense, \"not\"."))
   (sense not (gloss "not") (why "In a question expecting \"yes\", \"not\" (Genesis 40:8 Οὐχὶ διὰ τοῦ θεοῦ ἡ διασάφησις αὐτῶν ἐστίν; Matthew 5:46-47; Luke 4:22). Shares \"not\" with οὐ, of which it is the emphatic form. Chosen by word override.")))
 
+(lemma "Ὅφαρ" (sense name (person) (gloss "Hepher") (why "(LXX, supplied.) One of David's thirty (1 Chronicles 11:36 Ὅφαρ Μοχόρ). Greek Ὅφαρ, indeclinable, the same name as the Hebrew; traditional English Hepher (as Ὅφερ, another man).")))
 (lemma "Ὅφερ" (sense name (gloss "Hepher") (why "(LXX, supplied.) Hepher son of Gilead, of Manasseh, father of Zelophehad (Numbers 26:32-33; 27:1); also a place (Joshua 12:17). Greek Ὅφερ, indeclinable; traditional English Hepher.")))
 
 (lemma "Ὁφερεί" (sense name (gloss "Hepherite") (why "(LXX, supplied.) The clan of Hepher (Ὅφερ), δῆμος ὁ Ὁφερεί (Numbers 26:32); traditional English Hepherites.")))
@@ -625,6 +683,8 @@
 (lemma "ὀχυρόω" (sense secure (gloss "secure" "secured" "secures" "securing") (why "(LXX, supplied.) To make firm, fortify, the verb of ὀχυρός and ὀχύρωμα: Ἰερειχὼ συνκεκλεισμένη καὶ ὠχυρωμένη (Joshua 6:1), Jericho shut up and made fast. \"Secure\" keeps it apart from τειχίζω \"fortify\" (wall).")))
 
 (lemma "ὀχύρωμα" (sense stronghold (gloss "stronghold" "strongholds") (why "A fortified place, stronghold; in Genesis 39:20-40:14 the prison where the king's prisoners are held (2 Corinthians 10:4, figurative). The literal \"stronghold\" is kept.")))
+
+(lemma "Ὁχχοφφά" (sense name (person) (gloss "Huppah") (why "(LXX, supplied.) The priest who drew the thirteenth lot (1 Chronicles 24:13). Greek Ὁχχοφφά, indeclinable, the Hebrew Huppah with χ for the guttural; read as the same name, traditional English Huppah. For the owner: the Greek adds a syllable.")))
 
 (lemma "ὀψέ" (sense late (gloss "late") (why "Late, late in the day (Genesis 24:11, τὸ πρὸς ὀψέ, \"toward late\", toward evening; Mark 11:19; 13:35).")))
 

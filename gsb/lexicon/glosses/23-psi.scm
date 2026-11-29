@@ -10,6 +10,10 @@
 (lemma "ψαλμός" (sense psalm (gloss "psalm" "psalms") (why "A song sung to plucked strings, a psalm (ψάλλω \"pluck\"): αὐτὸν εἰδότα ψαλμόν, David knowing psalm (1 Kingdoms 16:18); Luke 20:42 ἐν βίβλῳ ψαλμῶν; Ephesians 5:19. The traditional English word. (LXX form supplied.)")))
 (lemma "ψαλτήριον" (sense psaltery (gloss "psaltery" "psalteries") (why "(LXX, supplied.) A stringed instrument, the psaltery (Genesis 4:21); the word behind \"Psalter\".")))
 
+(lemma "ψαλτῳδέω" (sense sing-psalms (intransitive) (verb "sing psalms" "sang psalms" "sung psalms") (gloss "sing psalms" "sang psalms" "sung psalms" "sings psalms" "singing psalms") (why "(LXX, supplied.) To sing psalms to the harp, the verb of ψαλτῳδός \"psalm-singer\": ἐν τῷ σαλπίζειν καὶ ἐν τῷ ψαλτῳδεῖν (2 Chronicles 5:13). \"Sing psalms\", as ὑμνῳδέω \"sing hymns\".")))
+
+(lemma "ψαλτῳδός" (sense psalm-singer (person) (gloss "psalm-singer" "psalm-singers") (why "(LXX, supplied.) A singer of psalms (ψάλλω \"pluck\", ᾠδός \"singer\"): Αἱμὰν ὁ ψαλτῳδός, Heman the temple musician (1 Chronicles 6:33), and often of the Levite musicians in Chronicles. \"Psalm-singer\" keeps it apart from ᾠδός \"singer\" and ψαλμός \"psalm\".")))
+
 (lemma "ψέλιον" (sense bracelet (gloss "bracelet" "bracelets") (why "(LXX, supplied.) A bracelet, armlet (Genesis 24:22, 30, 47, two bracelets for Rebekah's hands).")))
 
 (lemma "ψευδής" (sense false (gloss "false") (why "False.")))
