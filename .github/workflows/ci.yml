@@ -32,7 +32,7 @@ jobs:
         run: |
           make -j render
 
-      - name: Check Check for uncommitted changes
+      - name: Check for uncommitted changes
         if: github.event_name != 'workflow_dispatch'
         run: |
           if [[ -n $(git status --porcelain) ]]; then
