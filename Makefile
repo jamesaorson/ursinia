@@ -154,14 +154,24 @@ SCM_TEMPLATES := $(shell find templates/ -type f -not -path '*/.*' -name '*.html
 _MD_TEMPLATES_ALL := $(shell find templates/ -type f -not -path '*/.*' -name '*.md')
 # templates/bible/versions/gsb/index.md only names the page for the version list; gsb/site renders it.
 MD_TEMPLATES := $(filter-out %body.md %README.md %AGENTS.md %CLAUDE.md templates/bible/versions/gsb/index.md,$(_MD_TEMPLATES_ALL))
-ASSET_FILES := $(shell find assets/ -type f -not -path '*/.*' 2>/dev/null)
 SCM_RENDERS := $(patsubst templates/%.html.scm,wwwroot/%.html,$(SCM_TEMPLATES))
 MD_RENDERS := $(patsubst templates/%.md,wwwroot/%.html,$(MD_TEMPLATES))
-ASSET_RENDERS := $(patsubst assets/%,wwwroot/assets/%,$(ASSET_FILES))
-RENDERS := $(SCM_RENDERS) $(MD_RENDERS) $(ASSET_RENDERS)
+RENDERS := $(SCM_RENDERS) $(MD_RENDERS)
 
 .PHONY: render
-render: $(RENDERS) gsb/site ## Renders the template files into their new home
+render: assets $(RENDERS) gsb/site ## Mirrors assets/ into wwwroot/assets/, then renders the template files into their new home
+
+# wwwroot/assets/ is a mirror of assets/ made of hard links (rsync --link-dest):
+# fast, no copied data, and files removed from assets/ are removed here too.
+# Because each file IS its source file, never write into wwwroot/assets/ in
+# place (cp onto an existing file, shell > redirection): that edits assets/.
+# Replace files only through this target. Pages render after it.
+.PHONY: assets
+assets: ## Mirrors assets/ into wwwroot/assets/ as hard links (rsync --delete)
+	mkdir -p wwwroot/assets
+	rsync -a --delete --delete-excluded --exclude='.*' --link-dest="$(CURDIR)/assets/" assets/ wwwroot/assets/
+
+$(RENDERS) wwwroot/bible/versions/gsb/index.html: | assets
 
 .PHONY: clean
 clean: ## Removes generated site output from wwwroot
@@ -183,11 +193,6 @@ wwwroot/%.html: templates/%.md
 	guile \
 		-L ${PWD} \
 		./scripts/render-md.scm $< >> $@
-
-wwwroot/assets/%: assets/%
-	echo "ASSET: $< -> $@"
-	mkdir -p $$(dirname $@)
-	cp -f $< $@
 
 .PHONY: serve
 serve: ## Serve the application locally
