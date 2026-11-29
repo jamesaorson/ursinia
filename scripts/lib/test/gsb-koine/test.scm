@@ -33,10 +33,20 @@
 (check "two words" (koine-ipa "μαράνα θᾶ") "maˈrana θa")
 ;; espeak-ng phonemes (grc voice): a one-syllable word is marked stressed.
 (check "espeak" (map koine-espeak '("ἀρχή" "ἄνθρωπος" "γῆ" "εὐφραίνω")) '("ar'xe" "'anTropos" "'je" "E'frEno"))
-;; File names: ASCII, a capital and every mark kept apart.
+;; File names: the key in ASCII, every mark kept apart.
 (check "file names" (map koine-audio-name '("ἀρχή" "Ἰσραήλ" "μήν (I)" "μήν (II)" "μαράνα θᾶ" "σνʹ"))
-       '("a1rxh3.mp3" "8i1srah3l.mp3" "mh3n.mp3" "mh3n.mp3" "mara3na-qa5.mp3" #f))
+       '("a1rxh3.mp3" "i1srah3l.mp3" "mh3n.mp3" "mh3n.mp3" "mara3na-qa5.mp3" #f))
 (check "names differ" (equal? (koine-audio-name "ἄρχω") (koine-audio-name "ἀρχῶ")) #f)
+
+;; Keys: printed words and lemmas meet: lowercase, grave as acute, σ for ς,
+;; no elision mark.
+(check "keys" (map koine-key '("Θεὸς" "θεός" "κατ’" "ΕΝ" "μήν (II)" "σνʹ"))
+       '("θεόσ" "θεόσ" "κατ" "εν" "μήν" #f))
+(check "same file" (map koine-audio-name '("θεὸς" "Θεός")) '("qeo3s.mp3" "qeo3s.mp3"))
+;; A second accent thrown back by an enclitic is not a second stress.
+(check "enclitic accent" (map koine-ipa '("σπέρματός" "ἄνθρωπός")) '("ˈspɛrmatos" "ˈanθropos"))
+;; Word forms.
+(check "forms" (map koine-ipa '("κήτη" "ἐποίησεν" "καὶ")) '("ˈkete" "ɛˈpyesɛn" "kɛ"))
 
 (if (zero? failures)
     (format #t "gsb-koine: all checks pass~%")

@@ -31,6 +31,7 @@
   #:use-module (srfi srfi-1)
   #:use-module (srfi srfi-13)
   #:export (koine-lemma
+            koine-key
             koine-words
             koine-ipa
             koine-espeak
@@ -56,6 +57,17 @@ ending \"(ν)\" dropped. #f when what is left is not Greek letters and spaces
          (string-every (lambda (c) (or (char=? c #\space) (greek-letter? c) (assv c %marks))) d)
          (string-any greek-letter? d)
          s)))
+
+(define (koine-key s)
+  "The spelling S (a lemma or a word as printed) is said and filed under:
+koine-lemma's said part, without an elision mark, lowercase, grave as acute,
+final sigma as σ. Spellings with the same key sound the same and share one
+audio file. #f when S is not said (a numeral)."
+  (let ((said (koine-lemma (string-delete (lambda (c) (memv c '(#\x2019 #\x02BC #\x1FBD #\'))) s))))
+    (and said
+         (string-normalize-nfc
+          (string-map (lambda (c) (case c ((#\x0300) #\x0301) ((#\x03C2) #\x03C3) (else c)))
+                      (string-normalize-nfd (string-downcase said)))))))
 
 (define (greek-letter? c)
   (let ((i (char->integer c)))
@@ -185,15 +197,23 @@ ending \"(ν)\" dropped. #f when what is left is not Greek letters and spaces
                              (equal? (phone-ipa p) (phone-ipa (car acc))))
                         (dedupe rest acc)
                         (dedupe rest (cons p acc))))))))
-      (if (or (any stressed? ps) (< (count vowel? ps) 2))
-          ps
-          (let ((last-v (last (filter-map (lambda (p k) (and (vowel? p) k)) ps (iota (length ps))))))
-            (map (lambda (p k) (if (= k last-v) (stress p) p)) ps (iota (length ps))))))))
+      (cond
+       ;; a second written accent is an enclitic's, thrown back onto this
+       ;; word (σπέρματός): the word's own stress is the first
+       ((> (count stressed? ps) 1)
+        (let ((first-v (list-index stressed? ps)))
+          (map (lambda (p k) (if (and (stressed? p) (> k first-v)) (list (first p) (second p) 'vowel) p))
+               ps (iota (length ps)))))
+       ((or (any stressed? ps) (< (count vowel? ps) 2))
+        ps)
+       (else
+        (let ((last-v (last (filter-map (lambda (p k) (and (vowel? p) k)) ps (iota (length ps))))))
+          (map (lambda (p k) (if (= k last-v) (stress p) p)) ps (iota (length ps)))))))))
 
 (define (koine-words lemma)
-  "The phones of each word of LEMMA (a list of lists), or #f when it is not
-said (see koine-lemma)."
-  (let ((s (koine-lemma lemma)))
+  "The phones of each word of LEMMA (a lemma or a printed word; a list of
+lists), or #f when it is not said (see koine-key)."
+  (let ((s (koine-key lemma)))
     (and s (map word-phones (remove string-null? (string-split s #\space))))))
 
 ;;; Output -------------------------------------------------------------------
@@ -258,29 +278,25 @@ or #f. A single syllable is marked stressed so it is said in full."
 
 ;;; File names ---------------------------------------------------------------
 
-;; The audio file of a lemma is named by an ASCII spelling that keeps every
-;; letter and mark apart (two lemmas never share a name, and the name is the
-;; same on case-insensitive file systems): the letters as in Beta Code
-;; (lowercase), final sigma j, and the marks as digits.
+;; The audio file of a spelling is named by its key (koine-key) in ASCII,
+;; keeping every letter and mark apart, so two keys never share a name: the
+;; letters as in Beta Code (lowercase; keys have no capitals and no final ς)
+;; and the marks as digits.
 (define %beta
   '((#\α . "a") (#\β . "b") (#\γ . "g") (#\δ . "d") (#\ε . "e") (#\ζ . "z") (#\η . "h") (#\θ . "q")
     (#\ι . "i") (#\κ . "k") (#\λ . "l") (#\μ . "m") (#\ν . "n") (#\ξ . "c") (#\ο . "o") (#\π . "p")
-    (#\ρ . "r") (#\σ . "s") (#\ς . "j") (#\τ . "t") (#\υ . "u") (#\φ . "f") (#\χ . "x") (#\ψ . "y")
-    (#\ω . "w")
-    (#\x0313 . "1") (#\x0314 . "2") (#\x0301 . "3") (#\x0300 . "4") (#\x0342 . "5") (#\x0308 . "6")
-    (#\x0345 . "7") (#\space . "-")))
+    (#\ρ . "r") (#\σ . "s") (#\τ . "t") (#\υ . "u") (#\φ . "f") (#\χ . "x") (#\ψ . "y") (#\ω . "w")
+    (#\x0313 . "1") (#\x0314 . "2") (#\x0301 . "3") (#\x0342 . "5") (#\x0308 . "6") (#\x0345 . "7")
+    (#\space . "-")))
 
-(define (koine-audio-name lemma)
-  "The file name (without directory) of LEMMA's audio: the said part of the
-lemma (koine-lemma) spelled in ASCII, plus .mp3; #f when it is not said."
-  (let ((s (koine-lemma lemma)))
-    (and s
+(define (koine-audio-name spelling)
+  "The file name (without directory) of SPELLING's audio, a lemma or a
+printed word: its key (koine-key) in ASCII, plus .mp3; #f when it is not
+said."
+  (let ((k (koine-key spelling)))
+    (and k
          (string-append
           (string-concatenate
-           (map (lambda (c)
-                  (let ((lc (char-downcase c)))
-                    (string-append
-                     (if (char=? lc c) "" "8")    ; capital
-                     (or (assv-ref %beta lc) (string-append "x" (number->string (char->integer c) 16))))))
-                (string->list (string-normalize-nfd s))))
+           (map (lambda (c) (or (assv-ref %beta c) (string-append "x" (number->string (char->integer c) 16))))
+                (string->list (string-normalize-nfd k))))
           ".mp3"))))

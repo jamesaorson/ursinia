@@ -13,7 +13,7 @@
 ;;   wwwroot/bible/versions/gsb/study/concordance/index.html  every gloss with its reasoning
 ;;   wwwroot/bible/versions/gsb/data/index.html   the dataset page; beside it
 ;;     schema.sql, and the files the study pages' script loads on demand
-;;     (NN-<id>.tsv, strongs.tsv, glosses.json, pronunciations.tsv,
+;;     (NN-<id>.tsv, strongs.tsv, glosses.json, audio/NN-<id>.tsv,
 ;;     translation/NN-<id>.json)
 ;;
 ;; A study page is plain text per verse; assets/bible/gsb/gsb.js adds
@@ -42,8 +42,8 @@
 (define %gz (string-append %out "/data/gsb.sqlite.gz"))   ; always published
 (define %plain (string-append %out "/data/gsb.sqlite"))   ; published while small enough (Makefile)
 (define %study "/bible/versions/gsb/study/")
-;; Lemma audio (make gsb/audio): static files served at /assets/bible/gsb/audio/lemma/.
-(define %audio "assets/bible/gsb/audio/lemma/")
+;; Word and lemma audio (make gsb/audio): static files served at /assets/bible/gsb/audio/word/.
+(define %audio "assets/bible/gsb/audio/word/")
 
 (define (usage port)
   (format port "Usage: ./scripts/gsb-site.sh [-h|--help]~%~%")
@@ -1147,11 +1147,25 @@ the concordance); [cont n...], present only when non-empty, lists the words of
     (emit (string-append data "strongs.tsv")
           (tsv '("strong" "lemma" "strongs_headword" "gloss" "definition" "definition_source")
                (q "SELECT strong, ifnull(lemma,''), ifnull(strongs_headword,''), ifnull(gloss,''), ifnull(definition,''), ifnull(definition_source,'') FROM lexicon ORDER BY rowid")))
-    ;; The popup's play button: lemmas whose audio file exists (make gsb/audio).
-    (emit (string-append data "pronunciations.tsv")
-          (tsv '("lemma" "ipa" "audio")
-               (filter (lambda (r) (file-exists? (string-append %audio (third r))))
-                       (q "SELECT lemma, ipa, audio FROM pronunciations ORDER BY lemma"))))
+    ;; The popup's play buttons: per Old Testament book, each word and lemma as
+    ;; printed whose audio file exists (make gsb/audio), with its IPA.
+    (let ((by-book (group-by car (filter (lambda (r) (file-exists? (string-append %audio (fourth r))))
+                                         (q "SELECT x.book, k.text, p.ipa, p.audio
+                                             FROM (SELECT DISTINCT book, word AS t FROM words
+                                                   UNION SELECT DISTINCT book, lemma FROM words WHERE lemma IS NOT NULL) x
+                                             JOIN books b ON b.id = x.book AND b.testament = 'OT'
+                                             JOIN pronunciation_keys k ON k.text = x.t
+                                             JOIN pronunciations p ON p.spelling = k.spelling
+                                             ORDER BY x.book, k.text")))))
+      (for-each
+       (lambda (b)
+         (let ((rows (hash-ref by-book (book-field b 'id))))
+           (when rows
+             (emit (string-append data "audio/" (book-stem b) ".tsv")
+                   (tsv '("text" "ipa" "audio") (map cdr rows))))))
+       books))
+    (let ((old (string-append data "pronunciations.tsv")))   ; before 2026-11-29: one file for all lemmas
+      (when (file-exists? old) (delete-file old)))
     (emit (string-append data "glosses.json") (glosses-json glosses))))
 
 (main (command-line))

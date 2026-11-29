@@ -414,11 +414,20 @@ them (gsb/schema.sql), and the transcription_bases rows: (rows bases)."
                                   '()))))
                     books))
          (verse-id 0)
-         (ot-lemmas (make-hash-table))
+         (ot-spellings (make-hash-table))
          (note-lemmas! (lambda (testament rows)
-                         ;; the Septuagint's lemmas, for the pronunciations table
+                         ;; the Septuagint's words and lemmas as printed, for the
+                         ;; pronunciations tables. A word still in Swete's unaccented
+                         ;; capitals (flag caps) is left out: its stress is unknown.
                          (when (equal? testament "OT")
-                           (for-each (lambda (r) (let ((l (seventh r))) (when (and l (not (string-null? l))) (hash-set! ot-lemmas l #t)))) rows))
+                           (for-each (lambda (r)
+                                       (let ((note! (lambda (s) (when (and (string? s) (not (string-null? s)))
+                                                                   (hash-set! ot-spellings s #t))))
+                                             (flags (tenth r)))
+                                         (unless (and (string? flags) (string-contains flags "\"caps\""))
+                                           (note! (fifth r)))
+                                         (note! (seventh r))))
+                                     rows))
                          rows))
          (all-notes '()))
     (display (slurp "gsb/schema.sql") port)
@@ -626,12 +635,15 @@ them (gsb/schema.sql), and the transcription_bases rows: (rows bases)."
                      (list i (json (list->vector (f 'lemmas))) (json (list->vector (map symbol->string (f 'senses))))
                            (car (f 'english)) (and (f 'tag) (car (f 'tag))) (car (f 'why)))))
                  (literal-phrase-forms) (iota (length (literal-phrase-forms)) 1)))
-    ;; pronunciations of the Septuagint's lemmas (scripts/lib/gsb-koine.scm)
-    (insert port "pronunciations" '("lemma" "said" "ipa" "espeak" "audio")
-            (filter-map (lambda (l)
-                          (and (koine-lemma l)
-                               (list l (koine-lemma l) (koine-ipa l) (koine-espeak l) (koine-audio-name l))))
-                        (sort (hash-map->list (lambda (k _) k) ot-lemmas) string<?)))
+    ;; pronunciations of the Septuagint's words and lemmas (scripts/lib/gsb-koine.scm)
+    (let* ((texts (filter koine-key (sort (hash-map->list (lambda (k _) k) ot-spellings) string<?)))
+           (keys (let ((h (make-hash-table)))
+                   (for-each (lambda (t) (hash-set! h (koine-key t) #t)) texts)
+                   (sort (hash-map->list (lambda (k _) k) h) string<?))))
+      (insert port "pronunciations" '("spelling" "ipa" "espeak" "audio")
+              (map (lambda (k) (list k (koine-ipa k) (koine-espeak k) (koine-audio-name k))) keys))
+      (insert port "pronunciation_keys" '("text" "spelling")
+              (map (lambda (t) (list t (koine-key t))) texts)))
     ;; ponytail: write-sql is one long function; split it into a list of steps
     ;; once it gains more inputs.
 

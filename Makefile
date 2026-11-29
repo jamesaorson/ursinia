@@ -114,10 +114,10 @@ GSB_DB_INPUTS := $(wildcard gsb/books.tsv gsb/README.md gsb/schema.sql gsb/greek
 	scripts/lib/gsb-literal.scm scripts/lib/gsb-koine.scm scripts/lib/swete.scm scripts/lib/bible.scm
 
 .PHONY: gsb/audio gsb/audio/check
-gsb/audio: $(GSB_DB) ## Makes the missing or changed lemma audio (assets/bible/gsb/audio/lemma/) from the database; needs espeak-ng and ffmpeg
+gsb/audio: $(GSB_DB) ## Makes the missing or changed word and lemma audio (assets/bible/gsb/audio/word/) from the database; needs espeak-ng and ffmpeg
 	./scripts/gsb-audio.sh
 
-gsb/audio/check: $(GSB_DB) ## Fails if a Septuagint lemma's audio file is missing or stale, or a file is unused
+gsb/audio/check: $(GSB_DB) ## Fails if a Septuagint word or lemma audio file is missing or stale, or a file is unused
 	./scripts/gsb-audio.sh check
 
 .PHONY: gsb/db
@@ -139,7 +139,7 @@ $(GSB_DATA)/gsb.sqlite.gz: $(GSB_DB)
 
 GSB_SITE_INPUTS := $(GSB_DB) $(GSB_DATA)/gsb.sqlite.gz scripts/gsb-site.scm scripts/gsb-site.sh scripts/lib/gsb-db.scm scripts/lib/gsb.scm \
 	scripts/lib/md.scm scripts/lib/dirs.scm assets/bible/gsb/gsb.css assets/bible/gsb/gsb.js assets/bible/gsb/copy.css assets/bible/gsb/copy.js \
-	$(wildcard gsb/audio/lemmas.tsv) $(wildcard templates/bible/versions/*/index.md)
+	$(wildcard gsb/audio/words.tsv) $(wildcard templates/bible/versions/*/index.md)
 
 .PHONY: gsb/site
 gsb/site: wwwroot/bible/versions/gsb/index.html ## Renders every Greek Source Bible page from the database into wwwroot/bible/versions/gsb/
