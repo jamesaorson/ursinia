@@ -9,6 +9,8 @@
 
 (lemma "ἦ" (sense verily (gloss "verily") (why "(LXX, supplied.) The affirming particle, in oaths with μήν: ἦ μήν, \"verily surely\" (Exodus 22:8, 11, the keeper swears ἦ μὴν μὴ αὐτὸν πεπονηρεῦσθαι). Not ἤ \"or\". \"Verily\" because ἀληθῶς has \"truly\" and μήν \"surely\".")))
 
+(lemma "Ἥ" (sense name (gloss "He") (why "(LXX, supplied.) The Hebrew letter he, an acrostic letter heading in Lamentations (1:5; 2:5; 3:12 printed Ἥ; 4:5 printed Ἤ). Swete's spelling coincides with the article/relative ἥ and with ἤ \"or\", so each heading is chosen by a word override (lemma Ἥ, tag N-PRI), not a form row. Indeclinable; the traditional English letter name.")))
+
 (lemma "Ἠαάλ" (sense name (person) (gloss "Eaal") (why "(LXX, supplied.) Heman's ancestor, υἱοῦ Ἠαάλ (1 Chronicles 6:34), where the Hebrew has Jeroham. Greek Ἠαάλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Eaal. For the owner. The same man as Ἰδαέρ (6:27) and Ἰερεμεήλ (1 Kingdoms 1:1), each spelled differently in the Greek.")))
 
 (lemma "ἡγεμονία" (sense chiefdom (gloss "chiefdom" "chiefdoms") (why "(LXX form supplied.) The office or domain of a ἡγεμών, here of the Horite chiefs (Genesis 36:30 ἐν ταῖς ἡγεμονίαις αὐτῶν); Luke 3:1, of a governorship. \"Chiefdom\" keeps it with ἡγεμών \"chief\".")))
@@ -20,6 +22,8 @@
 (lemma "ἡγέομαι" (sense govern (genitive "") (gloss "govern" "governed" "governs" "governing") (why "(LXX form supplied.) To lead, be chief over, govern, with the genitive (Genesis 49:10 ἡγούμενος ἐκ τῶν μηρῶν αὐτοῦ, quoted in Matthew 2:6; 49:26 ὧν ἡγήσατο ἀδελφῶν; Hebrews 13:7, 17). \"Govern\" because ἄγω and its compounds have \"lead\". The New Testament's \"consider, regard\" (Philippians 2:3, 6) will be its own sense."))
   (sense go-ahead (genitive "of") (verb "go ahead" "went ahead" "gone ahead") (gloss "go ahead" "went ahead" "gone ahead" "goes ahead" "going ahead") (why "(LXX, supplied.) The root sense, to go ahead of, lead the way for, with the genitive (Exodus 13:21, ὁ δὲ θεὸς ἡγεῖτο αὐτῶν, in the column of cloud by day and of fire by night). \"Lead\" is ἄγω's. Chosen by the form row."))
   (sense account (verb "account" "accounted" "accounted") (gloss "account" "accounted" "accounts" "accounting") (why "To hold, consider, count someone as something, with an accusative and ὡς/ὥσπερ (Job 33:10 ἥγηται δέ με ὥσπερ ὑπεναντίον; 41:27-31, the dragon ἥγηται σίδηρον ἄχυρα, of iron as chaff; Philippians 2:3, 6; Hebrews 11:26). \"Account\" because σκοπέω has \"regard\", δοκέω \"deem\", λογίζομαι \"reckon\" and ἐξαριθμέω \"count\". The perfect ἥγηται has present sense; the generator writes \"has accounted\". Chosen by the form row.")))
+
+(lemma "ἥγημα" (sense purpose (gloss "purpose" "purposes") (why "(LXX, supplied.) What one has in mind to do, a design, intent (ἡγέομαι \"consider\"): the great eagle ὃς ἔχει τὸ ἥγημα εἰσελθεῖν εἰς τὸν Λίβανον (Ezekiel 17:3). \"Purpose\" because ἐνθύμημα has \"intent\" and διανόησις \"design\". Unsure: \"leading\" (ἡγέομαι \"lead\") could be argued; for the owner.")))
 
 (lemma "ἡγητέος" (sense to-be-regarded (gloss "to be regarded") (why "(LXX, supplied.) The verbal adjective of ἡγέομαι in its sense \"consider\": ὥσπερ ὄστρακον ἡγητέον (Proverbs 26:23), silver given with guile \"to be regarded as potsherd\". Read as a neuter adjective; unsure how the generator places it.")))
 
@@ -41,7 +45,11 @@
 
 (lemma "ἡδυσμός" (sense sweetening (gloss "sweetening") (why "(LXX, supplied.) A sweetening, seasoning, from ἡδύνω (Exodus 30:34 χαλβάνην ἡδυσμοῦ, \"galbanum of sweetening\"). Kept apart from ἥδυσμα \"spice\", of the same root.")))
 
+(lemma "ἡδύφωνος" (sense sweet-voiced (gloss "sweet-voiced") (why "(LXX, supplied.) Pleasant-sounding, sweet-voiced (ἡδύς \"pleasant\" + φωνή \"voice\"): ὡς φωνὴ ψαλτηρίου ἡδυφώνου εὐαρμόστου (Ezekiel 33:32). \"Sweet-voiced\" renders both parts; the compound keeps it apart from ἡδύς \"pleasant\" and γλυκύς \"sweet\".")))
+
 (lemma "Ἡζείρ" (sense name (person) (gloss "Hezir") (why "(LXX, supplied.) A chief among the sealers (2 Esdras 20:20), the Hebrew Hezir. Greek Ἡζείρ, indeclinable, the same name; traditional English Hezir.")))
+
+(lemma "Ἤθ" (sense name (gloss "Heth") (why "(LXX, supplied.) The Hebrew letter heth, an acrostic letter heading in Lamentations (2:8; 3:25; 4:8); Swete accents it Ἥθ at 1:8. Indeclinable; the traditional English letter name.")))
 
 (lemma "Ἡθεί" (sense name (person) (gloss "Hethi") (why "(LXX, supplied.) The twenty-first lot of the singers (1 Chronicles 25:28), where the Hebrew has Hothir: the Greek lacks the ρ, a different form, so the English follows it (rule 8), transliterated (ει as i). Indeclinable. For the owner.")))
 
@@ -70,10 +78,14 @@
 
 (lemma "Ἠλείου" (sense name (gloss "Elihu") (why "(LXX, supplied.) Elkanah's great-grandfather, υἱοῦ Ἠλείου (1 Kingdoms 1:1), where the Hebrew has Elihu: the same name, so traditional English Elihu. Unsure whether Swete's form is an indeclinable name or the genitive of a declined Ἠλείας; it stands here as printed. Not Ἠλίας, Elijah.")))
 
+(lemma "ἤλεκτρον" (sense amber (gloss "amber") (why "(LXX, supplied.) Amber, or the pale alloy of gold and silver called by the same name; the gleam at the heart of the vision, ὡς ὅρασις ἠλέκτρου ἐν μέσῳ τοῦ πυρός (Ezekiel 1:4, 27; 8:2). \"Amber\", the traditional English of these verses; \"electrum\" would name the metal. For the owner.")))
+
 (lemma "Ἠλιά" (sense name (person) (gloss "Elijah") (why "(LXX, supplied.) A Benjaminite, son of Jeroham (1 Chronicles 8:27). Greek Ἠλιά, indeclinable; the Hebrew name is the prophet's (Ἠλίας), so traditional English Elijah. Kept apart from Ἠλίας, the prophet, by its spelling.")))
 (lemma "ἡλιάζω" (sense sun (verb "sun" "sunned" "sunned") (gloss "sun" "sunned" "suns" "sunning") (why "(LXX, supplied.) To set in the sun, expose to the sun, the simple verb of ἐξηλιάζω \"expose\": τῶν ἡλιασθέντων (2 Kingdoms 21:14), the bones of the men exposed at Gibeon. \"Sun\" is the verb of ἥλιος \"sun\", shared deliberately: the Greek verb is made from the noun.")))
 
 (lemma "Ἠλιαθάθ" (sense name (person) (gloss "Eliathah") (why "(LXX, supplied.) Eliathah son of Heman (1 Chronicles 25:4). Greek Ἠλιαθάθ, indeclinable, the Hebrew name with a final θ; read as the same name, traditional English Eliathah.")))
+
+(lemma "Ἡλιάμ" (sense name (gloss "Heliam") (why "(LXX, supplied.) The third of the northern border names Ἀβθηρά, Σεβράμ, Ἡλιάμ (Ezekiel 47:16), with no clear counterpart in the Hebrew list there (Hamath, Berothah, Sibraim). The Greek gives a name of its own, so it is transliterated: Heliam. Indeclinable. For the owner.")))
 
 (lemma "Ἠλίας" (sense name (person) (gloss "Elijah") (why "Elijah the Tishbite (3 Kingdoms 17-19, 21; 4 Kingdoms 1-2), Swete's indeclinable Ἠλειού; the New Testament's Ἠλίας (Matthew 11:14; 17:3; Luke 4:25-26; James 5:17). Traditional English Elijah in both testaments (rule 8), not the KJV's New Testament Elias. (LXX form supplied.)")))
 
@@ -88,7 +100,11 @@
 
 (lemma "Ἠλωνμαωνεμείν" (sense name (gloss "Elon-meonenim") (why "(LXX, supplied.) The way the second company came by: διὰ ὁδοῦ Ἠλωνμαωνεμείν (Judges 9:37), the Hebrew \"oak of the diviners\" (Elon-meonenim) kept as one name in Greek letters, indeclinable. The Greek makes it a name, so the English keeps it a name, in the traditional transliteration Elon-meonenim.")))
 
+(lemma "Ἡμά" (sense name (gloss "Hamath") (why "(LXX, supplied.) τῆς εἰσόδου Ἡμὰ Σελδαμμά (Ezekiel 47:15), \"the entrance of Hama\", read as Hamath without its last letter, as in the same formula εἰσόδου Ἡμάθ (47:20; the Hebrew Lebo-hamath). The Hebrew of 47:15 has Hethlon at this point and Hamath in 47:16; traditional English Hamath. Indeclinable. For the owner: Hamath, or a transliterated Hema.")))
+
 (lemma "Ἧμαθ" (sense name (person) (gloss "Hemath") (why "(LXX, supplied.) Temple servants (2 Esdras 17:55), where the Hebrew has Temah (2:53 Θέμα). The Greek gives a different name, like Hamath, so it is transliterated: Hemath. For the owner.")))
+
+(lemma "Ἡμαθεί" (sense name (gloss "Hamath") (why "(LXX, supplied.) ἀνὰ μέσον ὁρίων Δαμασκοῦ καὶ ἀνὰ μέσον ὁρίων Ἡμαθεί (Ezekiel 47:16), the border of Hamath (so the Hebrew), Swete's spelling with -ει of Ἡμάθ (47:20); traditional English Hamath. Indeclinable.")))
 
 (lemma "Ἡμασαραείμ" (sense name (person) (gloss "Mishraites") (why "(LXX, supplied.) A family of Kiriath-jearim (1 Chronicles 2:53), the Hebrew Mishraites (plural -im), the same name: traditional English Mishraites. Indeclinable.")))
 
@@ -108,6 +124,8 @@
   (sense our
     (gloss "our" "ours")
     (why "The possessive adjective \"our\" (Genesis 1:26, κατ’ εἰκόνα ἡμετέραν).")))
+
+(lemma "ἡμίεφθος" (sense half-boiled (gloss "half-boiled") (why "(LXX, supplied.) Half-boiled, half-cooked (ἡμι- + ἑφθός \"boiled\"): ὡς σευτλίον ἡμίεφθον (Isaiah 51:20), of Jerusalem's sons lying limp.")))
 
 (lemma "ἡμίονος" (sense mule (gloss "mule" "mules") (why "(LXX, supplied.) A mule, half-donkey (Genesis 12:16).")))
 
@@ -129,9 +147,13 @@
 
 (lemma "Ἡνειά" (sense name (person) (gloss "Henia") (why "(LXX, supplied.) A name after the second lot of the singers (1 Chronicles 25:9 Γαλουιὰ ὁ δεύτερος, Ἡνειά, ἀδελφοὶ αὐτοῦ ...), where the Hebrew has \"he (hu) and his brothers\": the Greek seems to have made a name of the pronoun. Capitalized by Swete, so a name, transliterated (ει as i). Indeclinable. For the owner.")))
 
+(lemma "ἡνία" (sense rein (gloss "rein" "reins") (why "(LXX, supplied.) A rein, the bridle-strap a charioteer (ἡνίοχος) holds: αἱ ἡνίαι τῶν ἁρμάτων αὐτῶν (Nahum 2:3). \"Rein\" keeps it apart from χαλινός \"bridle\".")))
+
 (lemma "ἡνίκα" (sense when (gloss "when") (why "At the time when, when (Genesis 6:1; 2 Corinthians 3:15-16, quoting Exodus 34:34). It shares \"when\" with ὅτε: both are plain temporal \"when\", and the fuller \"at the time when\" would put an unbracketed \"the\" in the text; the alignment shows which Greek word stands behind it.")))
 
 (lemma "ἡνίοχος" (sense charioteer (person) (gloss "charioteer" "charioteers") (why "(LXX, supplied.) One who holds the reins, a charioteer, driver: εἶπεν τῷ ἡνιόχῳ αὐτοῦ Ἐπίστρεψον τὰς χεῖράς σου (3 Kingdoms 22:34).")))
+(lemma "ἡπατοσκοπέομαι" (sense consult-livers (intransitive) (verb "consult livers" "consulted livers" "consulted livers") (gloss "consult livers" "consulted livers" "consults livers" "consulting livers") (why "(LXX, supplied.) To inspect the liver of a victim for an omen (ἧπαρ \"liver\" + σκοπέω): the king of Babylon καὶ ἡπατοσκοπήσασθαι (Ezekiel 21:21). Deponent, rendered active. \"Consult livers\" because ἐπισκέπτομαι has \"inspect\" and the gloss may not hold \"the\".")))
+
 (lemma "ἧπαρ" (sense liver (gloss "liver" "livers") (why "(LXX, supplied.) The liver, seat of the passions (Genesis 49:6 μὴ ἐρίσαι τὰ ἥπατά μου, \"may my livers not strive\").")))
 
 (lemma "ἠπιότης" (sense mildness (gloss "mildness") (why "(LXX, supplied.) Mildness, gentleness (ἤπιος \"mild\"): μετὰ ἠπιότητος (Esther B:2).")))
@@ -163,11 +185,17 @@
 
 (lemma "ἡσυχάζω" (sense be-still (gloss "be still" "was still" "were still" "is still" "are still" "being still" "been still" "is not still" "are not still" "was not still" "were not still") (why "To be quiet, be still, rest (Luke 23:56). Genesis 4:7 ἡσύχασον, \"be still\".")))
 
+(lemma "ἡσυχῇ" (sense quietly (gloss "quietly") (why "(LXX, supplied.) Quietly, gently, the adverb from the root of ἡσυχία \"quiet\": τὸ ὕδωρ τοῦ Σειλωὰμ τὸ πορευόμενον ἡσυχῇ (Isaiah 8:6), the waters of Siloam that go softly. \"Quietly\" keeps it apart from ἡσυχία \"quiet\" and ἡσυχάζω \"be still\".")))
+
 (lemma "ἡσυχία" (sense quiet (gloss "quiet") (why "Quiet, rest, stillness, the noun of ἡσυχάζω (Joshua 5:8 περιτμηθέντες δὲ ἡσυχίαν εἶχον, the circumcised keeping still while they healed; Acts 22:2; 2 Thessalonians 3:12; 1 Timothy 2:11). \"Quiet\" keeps it apart from the verb's \"be still\" and from ἀνάπαυσις \"rest\".")))
+
+(lemma "ἡσύχιος" (sense tranquil (gloss "tranquil") (why "(LXX, supplied.) Quiet, at rest: ἐπὶ τὸν ταπεινὸν καὶ ἡσύχιον (Isaiah 66:2); 1 Timothy 2:2; 1 Peter 3:4. \"Tranquil\" because the noun ἡσυχία has \"quiet\".")))
 
 (lemma "Ἠτάμ" (sense name (gloss "Etam") (why "(LXX, supplied.) The rock where Samson stayed, ἐν τρυμαλιᾷ τῆς πέτρας Ἠτάμ (Judges 15:8, 11). Indeclinable; traditional English Etam, the same English as Αἰτάν, the town of Joshua 15:59a, as the Hebrew names are one.")))
 
 (lemma "ἡττάω" (sense defeat (gloss "defeat" "defeated" "defeats" "defeating") (why "(LXX, supplied.) To make less, worst (ἥττων \"less, weaker\"); passive, to be worsted, defeated: καὶ ἡττήθη ὁ λαὸς ὁ ὢν ὀπίσω Θαμνεί (3 Kingdoms 16:22); 2 Peter 2:19-20, where ἥττηται is to be overcome. \"Defeat\" because κατακρατέω has \"overcome\".")))
+
+(lemma "ἥττημα" (sense overthrow (gloss "overthrow" "overthrows") (why "(LXX, supplied.) A defeat, loss: οἱ δὲ νεανίσκοι ἔσονται εἰς ἥττημα (Isaiah 31:8); Romans 11:12; 1 Corinthians 6:7. \"Overthrow\" because ἡττάω has \"defeat\" and ἀπώλεια \"loss\".")))
 
 (lemma "Ἡφάλ" (sense name (person) (gloss "Hephal") (why "(LXX, supplied.) A son of Ashhur (1 Chronicles 4:6 τὸν Ἡφὰλ), where the Hebrew has Hepher. The Greek ends in λ for the Hebrew r, so it is transliterated, Hephal. Indeclinable. For the owner.")))
 

@@ -298,8 +298,8 @@ back accent dropped (σπέρματός = σπέρματος)."
 
 (define (literal-form-rows)
   "(values rows problems): every data row of gsb/literal/forms/*.tsv as
-(path form lemma tag sense note), and problems (short rows, a form in two files)."
-  (let ((seen (make-hash-table)) (seen-readings (make-hash-table)) (problems '()))
+(path form lemma tag sense note), and problems (short rows, a reading repeated in one file)."
+  (let ((seen-readings (make-hash-table)) (problems '()))
     (let ((rows
            (append-map
             (lambda (path)
@@ -313,16 +313,20 @@ back accent dropped (σπέρματός = σπέρματος)."
                          ((> (length cols) 5)
                           (set! problems (cons (format #f "~a: row ~s has ~a columns; the columns are form, lemma, tag, sense, note (remove the extra tab)" path line (length cols)) problems)) #f)
                          (else
-                          (let* ((k (form-key (car cols))) (other (hash-ref seen k))
-                                 ;; (one reading twice: form, lemma, tag and sense alike)
-                                 (reading (list k (string-normalize-nfc (cadr cols)) (caddr cols) (if (> (length cols) 3) (list-ref cols 3) ""))))
-                            (when (hash-ref seen-readings reading)
-                              (set! problems (cons (format #f "~a: row ~s repeats a reading of ~a already listed (~a); delete one" path line (car cols) (hash-ref seen-readings reading)) problems)))
-                            (hash-set! seen-readings reading path)
-                            (if (and other (not (equal? other path)))
-                                (set! problems (cons (format #f "~a: form ~a is already analyzed in ~a; keep a form's readings in one file" path (car cols) other) problems))
-                                (hash-set! seen k path)))
-                          (cons path (take (append cols (list "" "" "")) 5))))))
+                          ;; One reading (form, lemma, tag and sense alike) twice in
+                          ;; one file is an error. The same reading in a later book's
+                          ;; file is dropped, so books can be analyzed in parallel;
+                          ;; a form's readings may span files, earliest file first.
+                          (let* ((k (form-key (car cols)))
+                                 (reading (list k (string-normalize-nfc (cadr cols)) (caddr cols) (if (> (length cols) 3) (list-ref cols 3) "")))
+                                 (first (hash-ref seen-readings reading)))
+                            (cond ((not first)
+                                   (hash-set! seen-readings reading path)
+                                   (cons path (take (append cols (list "" "" "")) 5)))
+                                  ((equal? first path)
+                                   (set! problems (cons (format #f "~a: row ~s repeats a reading of ~a already listed in this file; delete one" path line (car cols)) problems))
+                                   #f)
+                                  (else #f)))))))
                (cdr (read-lines path))))
             (literal-files "forms" ".tsv"))))
       (values rows (reverse problems)))))

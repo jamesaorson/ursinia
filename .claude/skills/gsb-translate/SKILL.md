@@ -83,10 +83,12 @@ Columns: `kind form count table-lemma first context`. Kinds:
     the Septuagint first. The generator chooses in context (preposition
     case, article agreement, subjunctive after ἵνα/ἐάν/μή); where it still
     chooses wrongly in one verse, add a word override with `(tag ...)`.
-  - **Before adding**, check the form is not already analyzed in another
-    file: `grep -rn '^form' gsb/literal/forms/` with the form (`check`
-    reports a form in two files as an error). If another book's file has
-    it, do not add it again.
+  - **Before adding**, check whether the form is already analyzed in another
+    file: `grep -rn '^form' gsb/literal/forms/`. If an earlier book has
+    the reading you need, add nothing. A book translated in parallel may add
+    the same reading too: `check` drops the later copy silently, and a new
+    reading of a form another book has is a second row in your file (the
+    earliest book's first row stays the default).
   - **Proper names**: tag `N-PRI` (indeclinable) or a declined tag if Greek
     declines it; lemma = the Greek name as the text gives it in the
     nominative. Concordance sense name `name`, gloss the **traditional
@@ -346,8 +348,17 @@ where it writes "his/its"; "and said" with no pronoun after καί is right.
 - `gsb/literal/forms/00-common.tsv` and `gsb/literal/phrases.scm` are shared
   by all books: add to them only for a form or phrase that is common in many
   books, and mention it in your report.
-- If two files end up analyzing one form, or a lemma is listed twice, the
-  checks fail; fix by keeping the earlier one.
+- Several books may be translated at once. A reading repeated in one forms
+  file is an error; the same reading in two books' files is fine (the later
+  copy is dropped). A lemma listed twice is an error: keep the earlier one.
+- **Concordance lock**: before editing a letter file, take its lock
+  (`mkdir ~/.cache/gsb-swete/locks/<file>.lock`, e.g. `01-alpha.scm.lock`;
+  if it exists, wait and retry), re-read the file, check the lemma is still
+  absent, make your insertions, then `rmdir` the lock. Never hold it while
+  doing anything else.
+- A full `make gsb/literal`, `make gsb/site` and `make gsb/db` regenerate
+  every book: only the coordinator runs them, under the merge lock. Book
+  agents run `generate`/`check` on their own chapters.
 
 ## Finish
 

@@ -6,6 +6,8 @@
 
 (lemma "ξανθός" (sense yellow (gloss "yellow") (why "(LXX, supplied.) Yellow, golden, of hair: περὶ τῆς τριχὸς τῆς ξανθῆς (Leviticus 13:36).")))
 
+(lemma "ξβʹ" (sense sixty-two (gloss "sixty two") (why "Not a word but a numeral written with Greek letters, ξ (60) + β (2) with the keraia ʹ: 62 (Daniel 9:27 Old Greek, καιροὺς καὶ ξβʹ ἐτῶν, as Swete prints it). Rendered as the numeral words, like σνʹ \"two hundred fifty\".")))
+
 (lemma "ξενίζω" (sense be-strange (intransitive) (verb "be strange" "was strange" "been strange") (gloss "be strange" "was strange" "were strange" "is strange" "are strange" "being strange" "been strange") (why "To be foreign, strange (ξένος); in the NT also to lodge a guest (Acts 10:6; Hebrews 13:2), and passive \"be surprised\" (1 Peter 4:4, 12), senses to add when used: διαγωγὴν νόμων ξενίζουσαν, a conduct of laws being strange (Esther B.5).")))
 
 (lemma "ξενισμός" (sense hospitality (gloss "hospitality") (why "(LXX, supplied.) Entertainment of guests, a meal given as host (ξενίζω, here \"entertain as guest\"): κρείσσων ξενισμὸς μετὰ λαχάνων (Proverbs 15:17).")))
@@ -14,6 +16,10 @@
   (sense outsider (person) (gloss "outsider" "outsiders") (why "One from outside, a foreigner among a people not his own: Ruth to Boaz, καὶ ἐγώ εἰμι ξένη, \"and I am outsider\" (Ruth 2:10); Matthew 25:35; Ephesians 2:19. \"Outsider\" because γιώρας has \"stranger\", ἀλλόφυλος \"foreigner\" and ἀλλογενής \"alien\". Chosen by form row or override.")))
 
 (lemma "ξένιον" (sense guest-gift (gloss "guest gift" "guest gifts") (plural "guest gifts") (why "(LXX, supplied.) A gift given to a guest or host (ξένος \"stranger, guest\"), and so a present brought by a subject: Moab and the Syrian became David's εἰς δούλους φέροντας ξένια (2 Kingdoms 8:2, 6). \"Guest gift\" keeps the root ξένος and keeps it apart from δῶρον \"gift\".")))
+
+(lemma "Ξέρξης" (sense name (person) (gloss "Xerxes") (why "(LXX, supplied.) Xerxes, king of the Persians: Daniel 9:1 Old Greek, ἐπὶ Δαρείου τοῦ Ξέρξου, where the Hebrew has Ahasuerus (Theodotion Ἀσουήρου). Declined (genitive Ξέρξου). The Greek gives a different name from the Hebrew, so the English follows the Greek (rule 8). For the owner.")))
+
+(lemma "ξεστός" (sense smoothed (gloss "smoothed") (why "(LXX, supplied.) Scraped, smoothed, of hewn stone (ξέω \"scrape\"): οἴκους ξεστούς (Amos 5:11). \"Smoothed\" because ξυστός has \"polished\".")))
 
 (lemma "ξηραίνω" (sense dry-up (gloss "dry up" "dried up" "dries up" "drying up") (why "To dry up; passive, to be dried up, wither (Genesis 8:7, 14, the earth was dried up; Mark 11:20-21, the fig tree dried up). \"Dry up\" keeps it apart from the adjective ξηρός \"dry\".")))
 
@@ -46,6 +52,8 @@
 (lemma "ξυλόω" (sense timber (dative "with") (gloss "timber" "timbered" "timbers" "timbering") (why "(LXX, supplied.) To fit with wood, panel (ξύλον): καὶ τὸν οἶκον τὸν μέγαν ἐξύλωσεν ξύλοις κεδρίνοις (2 Chronicles 3:5), he timbered the great house with cedar woods. The verb \"timber\" keeps the tie to ξύλον, whose sense timber has the noun; πτυχή has \"panel\".")))
 
 (lemma "ξυρέω"(sense shave (gloss "shave" "shaved" "shaves" "shaving") (why "To shave (Genesis 41:14 ἐξύρησαν αὐτόν, Joseph shaved before he came to Pharaoh; Acts 21:24; 1 Corinthians 11:5-6).")))
+
+(lemma "ξύρησις" (sense head-shaving (gloss "head-shaving") (why "(LXX, supplied.) Shaving of the head in mourning (ξυρέω \"shave\"): εἰς φαλάκρωσιν καὶ ξύρησιν σάκκων (Isaiah 22:12). \"Head-shaving\" keeps the noun apart from the verb's \"shaving\".")))
 
 (lemma "ξυρόν" (sense razor (gloss "razor" "razors") (why "(LXX, supplied.) A razor (Numbers 8:7 ἐπελεύσεται ξυρὸν ἐπὶ πᾶν τὸ σῶμα αὐτῶν, the shaving of the Levites; Numbers 6:5), the tool of ξυρέω \"shave\".")))
 

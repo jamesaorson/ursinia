@@ -17,6 +17,8 @@
 
 (lemma "Ῥαβά" (sense name (gloss "Arabah") (why "(LXX, supplied.) εἰς τὴν Ῥαβὰ ἀπέναντι Κενερώθ (Joshua 11:2), where the Hebrew has the Arabah south of Chinneroth; Greek Ῥαβά, indeclinable, is Ἀραβά without its first letter, so the traditional English Arabah. For the owner: it could also be read as Rabbah (Ῥαββάθ).")))
 
+(lemma "Ῥαβαμάθ" (sense name (person) (gloss "Rabamath") (why "(LXX, supplied.) Last of the king of Babylon's officers (Jeremiah 39:3), Greek Ῥαβαμάθ, indeclinable, where the Hebrew has the title Rab-mag; transliterated. For the owner.")))
+
 (lemma "Ῥαββάθ"(sense name (gloss "Rabbah") (why "(LXX, supplied.) The royal city of the Ammonites, besieged by Joab and taken by David (2 Kingdoms 11:1 διεκάθισαν ἐπὶ Ῥαββάθ; 12:26-29 Ῥαββὰθ υἱῶν Ἀμμών). Greek Ῥαββάθ, indeclinable, from the Hebrew's construct Rabbath (Deuteronomy 3:11): the same city, traditional English Rabbah.")))
 
 (lemma "ῥαβδίζω" (sense beat-with-staff (verb "beat with staff" "beat with staff" "beaten with staff") (gloss "beat with staff" "beaten with staff" "beats with staff" "beating with staff") (why "To beat with a staff or rod (ῥάβδος \"staff\"): of grain, to beat it out by hand, Ruth ἐράβδισεν ἃ συνέλεξεν (Ruth 2:17); of persons, Acts 16:22; 2 Corinthians 11:25. \"Beat with staff\" keeps the root of ῥάβδος; ἐλαύνω has \"beat out\". (LXX form supplied.)")))
@@ -25,11 +27,17 @@
 
 (lemma "Ῥαβίας" (sense name (person) (gloss "Rehabiah") (why "(LXX, supplied.) Son of Eliezer son of Moses (1 Chronicles 26:25 τῷ Ἐλιέζερ Ῥαβίας υἱός), the Hebrew Rehabiah. Declined (-ας); traditional English Rehabiah.")))
 
+(lemma "Ῥαβσάκης" (sense name (person) (gloss "Rabshakeh") (why "(LXX, supplied.) The envoy of the king of Assyria (Isaiah 36:2-22; 37:4-8), Swete's Isaiah spelling with β (4 Kingdoms 18 Ῥαψάκης). Declined (Ῥαβσάκην, Ῥαβσάκου). Traditional English Rabshakeh.")))
+
+(lemma "ῥαγάς" (sense rift (gloss "rift" "rifts") (why "(LXX, supplied.) A crack, a rent in rock (ῥήγνυμι \"burst\"): ἀναπαύσονται ... ἐν ταῖς τρώγλαις τῶν πετρῶν καὶ εἰς τὰ σπήλαια καὶ εἰς πᾶσαν ῥαγάδα (Isaiah 7:19). \"Rift\" keeps it apart from σχισμή \"fissure\", τρυμαλιά \"crevice\" and τρώγλη \"burrow\".")))
+
 (lemma "Ῥαγαύ"(sense name (gloss "Reu") (why "Peleg's son (Genesis 11:18-21; Luke 3:35, Ῥαγαύ, KJV \"Ragau\"), traditional Old Testament English Reu.")))
 
 (lemma "Ῥάγεμ" (sense name (person) (gloss "Regem") (why "(LXX, supplied.) A son of Jahdai, of Caleb's line (1 Chronicles 2:47), the Hebrew Regem: traditional English Regem. Indeclinable.")))
 
 (lemma "Ῥαγμά" (sense name (person) (gloss "Ragma") (why "(LXX, supplied.) A son of Etam (1 Chronicles 4:3), where the Hebrew has Ishma. The Greek gives a different name, so it is transliterated, Ragma. Indeclinable. For the owner.")))
+
+(lemma "ῥάγμα" (sense rent (gloss "rent" "rents") (why "(LXX, supplied.) A tear, rent (ῥήγνυμι \"break\"): τὸν οἶκον τὸν μικρὸν ῥάγμασιν (Amos 6:11), beside θλάσμασιν \"cracks\". Not the name Ῥαγμά.")))
 
 (lemma "Ῥαγουήλ" (sense name (gloss "Reuel") (why "(LXX, supplied.) Genesis 25:3, a son of Dedan the Greek adds (the Hebrew lists none); the same name as Esau's son (36:4) and Moses' father-in-law (Exodus 2:18), traditional English Reuel.")))
 
@@ -49,6 +57,8 @@
 (lemma "Ῥαθαμά" (sense name (gloss "Rithmah") (why "(LXX, supplied.) A camp of the wandering (Numbers 33:18-19). Greek Ῥαθαμά, indeclinable; traditional English Rithmah.")))
 
 (lemma "ῥαίνω" (sense sprinkle (gloss "sprinkle" "sprinkled" "sprinkles" "sprinkling") (why "(LXX, supplied.) To sprinkle, spatter (blood or water): ῥανεῖς ἐπὶ Ἀαρὼν καὶ ἐπὶ τὴν στολὴν αὐτοῦ \"you will sprinkle on Aaron and on his robe\" (Exodus 29:21; Leviticus passim). ῥαντίζω (Hebrews 9:13-21) will share \"sprinkle\" or take another word when it comes.")))
+
+(lemma "Ῥαιφάν" (sense name (gloss "Raiphan") (why "(LXX, supplied.) A star god, τὸ ἄστρον τοῦ θεοῦ ὑμῶν Ῥαιφάν (Amos 5:26), where the Hebrew has Kiyyun; the Greek gives a name of its own, so the English follows it (rule 8). Stephen quotes the verse (Acts 7:43, τὸ ἄστρον τοῦ θεοῦ Ῥεμφάν). For the owner: the spelling Raiphan (KJV Remphan in Acts).")))
 
 (lemma "ῥάκος" (sense rag (gloss "rag" "rags") (why "A rag, piece of cloth: ὡς ῥάκος καταμηνίων (Esther C.27; Isaiah 64:6); Matthew 9:16; Mark 2:21, a patch of unshrunk cloth (ῥάκους ἀγνάφου).")))
 
@@ -84,6 +94,10 @@
 
 (lemma "Ῥαούμ" (sense name (person) (gloss "Rehum") (why "(LXX, supplied.) Rehum the commander, who wrote against Jerusalem (2 Esdras 4:9, 17, 23; Ῥαούλ at 4:8). Greek Ῥαούμ, indeclinable, the Hebrew name; traditional English Rehum.")))
 
+(lemma "ῥάπισμα" (sense cuff (gloss "cuff" "cuffs") (why "(LXX, supplied.) A blow with the open hand, slap: τὰς δὲ σιαγόνας μου εἰς ῥαπίσματα (Isaiah 50:6); Mark 14:65; John 18:22; 19:3. \"Cuff\" because the verb ῥαπίζω has \"slap\".")))
+
+(lemma "ῥαπτός" (sense stitched (gloss "stitched") (why "(LXX, supplied.) Sewn, stitched together, the verbal adjective of ῥάπτω \"sew\": ἐποίησας σεαυτῇ εἴδωλα ῥαπτά (Ezekiel 16:16), idols made from Jerusalem's garments. \"Stitched\" because \"sewn\" is a form of ῥάπτω.")))
+
 (lemma "ῥάπτω"
   (sense sew
     (gloss "sew" "sewed" "sewn" "sewing")
@@ -95,6 +109,8 @@
 (lemma "Ῥασείν" (sense name (person) (gloss "Rasin") (why "(LXX, supplied.) With the commanders of hundreds, τὸν Χορρεὶ καὶ τὸν Ῥασείν (4 Kingdoms 11:4), where the Hebrew has \"the Carites and the runners\" (the guard). The Greek keeps the Hebrew word as a name, so the English transliterates it, ει as i: Rasin. 11:19 spells it Ῥασσείμ \"Rassim\". For the owner.")))
 
 (lemma "Ῥασσείμ" (sense name (person) (gloss "Rassim") (why "(LXX, supplied.) καὶ τὸν Χορρεὶ καὶ τὸν Ῥασσείμ (4 Kingdoms 11:19), the Ῥασείν \"Rasin\" of 11:4 in another spelling, the Hebrew \"runners\" kept by the Greek as a name; transliterated, ει as i. For the owner: one English form for both spellings?")))
+
+(lemma "ῥάσσω" (sense dash-to-pieces (verb "dash to pieces" "dashed to pieces" "dashed to pieces") (gloss "dash to pieces" "dashed to pieces" "dashes to pieces" "dashing to pieces") (why "(LXX, supplied.) To strike, dash down: τὰ τέκνα αὐτῶν ἐνώπιον αὐτῶν ῥάξουσιν (Isaiah 13:16). \"Dash to pieces\" keeps it apart from ἐνσείω \"dash\" and καταράσσω \"dash down\".")))
 
 (lemma "Ῥασών" (sense name (person) (gloss "Rezin") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:48; 17:50). Greek Ῥασών, indeclinable, recognizably the Hebrew Rezin; traditional English Rezin. Not the king of Syria, Ῥαασσών.")))
 
@@ -112,6 +128,8 @@
 (lemma "Ῥαφάλ" (sense name (person) (gloss "Rephaiah") (why "(LXX, supplied.) In the line of Hananiah (1 Chronicles 3:21 Ῥαφὰλ υἱὸς αὐτοῦ). Greek Ῥαφάλ, indeclinable, the Hebrew Rephaiah with λ for the ending: read as the same name, traditional English Rephaiah. For the owner.")))
 
 (lemma "Ῥαφαρά" (sense name (person) (gloss "Raphara") (why "(LXX, supplied.) A son of Tola, of Issachar (1 Chronicles 7:2), where the Hebrew has Rephaiah. Greek Ῥαφαρά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Raphara. For the owner.")))
+
+(lemma "Ῥάφεθ" (sense name (gloss "Rapheth") (why "(LXX, supplied.) A city the kings of Assyria destroyed, Γωζὰν καὶ Χαρρὰν καὶ Ῥάφεθ (Isaiah 37:12), where the Hebrew has Rezeph (4 Kingdoms 19:12 Ῥάφεις, glossed Raphis). The Greek gives another name, so the English follows the Greek: Rapheth. Indeclinable. For the owner.")))
 
 (lemma "Ῥαφείς" (sense name (person) (gloss "Rabsaris") (why "(LXX, supplied.) One of the envoys, τὸν Ῥαφείς (4 Kingdoms 18:17), the Hebrew Rabsaris (a title, kept as a name as the KJV does). Greek Ῥαφείς, indeclinable, a shortened form; traditional English Rabsaris. For the owner: perhaps transliterate, Raphis.")))
 
@@ -151,6 +169,8 @@
 
 (lemma "Ῥεγχμά" (sense name (gloss "Raamah") (why "(LXX, supplied.) A son of Cush (Genesis 10:7), Greek Ῥεγχμά; traditional English Raamah.")))
 
+(lemma "ῥέγχω" (sense snore (gloss "snore" "snored" "snores" "snoring") (why "(LXX, supplied.) To snore: ἐκάθευδεν καὶ ἔρεγχεν (Jonah 1:5); Τί σὺ ῥέγχεις; (1:6).")))
+
 (lemma "Ῥεελειά" (sense name (person) (gloss "Reelaiah") (why "(LXX, supplied.) One of the leaders who came with Zerubbabel (2 Esdras 2:2). Greek Ῥεελειά, indeclinable, the Hebrew name; traditional English Reelaiah.")))
 
 (lemma "Ῥεήλ" (sense name (person) (gloss "Reel") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:47), where the Hebrew has Reaiah (Ῥαεά at 17:50). The Greek gives a different name, so it is transliterated, Reel. Indeclinable. For the owner.")))
@@ -165,6 +185,8 @@
 (lemma "Ῥεισών" (sense name (gloss "Dishan") (why "(LXX, supplied.) The last son of Seir the Horite, and a chief (Genesis 36:21, 28, 30); Swete's Ῥεισών is the Hebrew Dishan with ρ for δ (the letters look alike in Hebrew), the same name, so the traditional English Dishan (rule 8).")))
 
 (lemma "Ῥέκομ" (sense name (person) (gloss "Rekem") (why "(LXX, supplied.) A son of Hebron, of Caleb's line (1 Chronicles 2:43 καὶ Ῥέκομ), the Hebrew Rekem: traditional English Rekem (as Ῥόκομ, the king of Midian). Indeclinable.")))
+
+(lemma "ῥεμβεύω" (sense roam (gloss "roam" "roamed" "roams" "roaming") (why "(LXX, supplied.) To roam about, wander aimlessly: ῥέμβευσον πόλεις, πόρνη (Isaiah 23:16). \"Roam\" keeps it apart from πλανάω \"wander\".")))
 
 (lemma "ῥέμβομαι" (sense rove (gloss "rove" "roved" "roves" "roving") (why "(LXX, supplied.) To roam about, rove, deponent: χρόνον γάρ τινα ἔξω ῥέμβεται (Proverbs 7:12). \"Rove\" keeps it apart from πλανάω \"wander\".")))
 
@@ -188,6 +210,8 @@
 (lemma "Ῥεννά" (sense name (gloss "Dannah") (why "(LXX, supplied.) A town of the hill country (Joshua 15:49), the Hebrew Dannah with ρ for δ. Greek Ῥεννά, indeclinable; traditional English Dannah. For the owner.")))
 
 (lemma "Ῥεσφά" (sense name (person) (gloss "Rizpah") (why "(LXX, supplied.) Rizpah daughter of Aiah, Saul's concubine (2 Kingdoms 3:7 παλλακὴ Ῥεσφὰ θυγάτηρ Ἰάλ). Greek Ῥεσφά, indeclinable: the same name; traditional English Rizpah.")))
+
+(lemma "Ῥεφάς" (sense name (gloss "Rephas") (why "(LXX, supplied.) ἐπὶ Χαιλὼν καὶ Ῥεφὰς καὶ Μωφάς (Jeremiah 48:21), where the Hebrew has Holon, Jahzah and Mephaath. Not plainly Jahzah, so transliterated: Rephas. Indeclinable. For the owner.")))
 
 (lemma "ῥέω" (sense flow (dative "with") (intransitive) (gloss "flow" "flowed" "flows" "flowing") (why "(LXX, supplied.) To flow, run (John 7:38); in the Septuagint with an accusative of what flows, γῆ ῥέουσα γάλα καὶ μέλι, \"land flowing milk and honey\" (Exodus 3:8, 17).")))
 
@@ -214,11 +238,21 @@
 
 (lemma "Ῥῆχας" (sense name (person) (gloss "Rechas") (why "(LXX, supplied.) υἱὸς Ῥῆχας, the second officer (3 Kingdoms 4:9), where the Hebrew has Ben-deker. The Greek gives a different name, so it is transliterated, Rechas. For the owner.")))
 
+(lemma "Ῥήχς" (sense name (gloss "Resh") (why "(LXX, supplied.) The Hebrew letter resh, an acrostic letter heading in Lamentations (1:20; 2:20; 3:58; 4:20). Indeclinable; the traditional English letter name.")))
+
 (lemma "ῥῖγος" (sense chill (dative "with") (gloss "chill" "chills") (why "(LXX, supplied.) Cold, shivering, the chill of a fever: πατάξαι σε Κύριος ... πυρετῷ καὶ ῥίγει (Deuteronomy 28:22). The dative is the means of striking, \"with\".")))
 
 (lemma "ῥίζα" (sense root (gloss "root" "roots") (why "A root (Matthew 3:10; Romans 11:16-18; 15:12). Deuteronomy 29:18 ῥίζα ἄνω φύουσα ἐν χολῇ καὶ πικρίᾳ, \"root growing up in gall and bitterness\", taken up in Hebrews 12:15. (LXX form supplied.)")))
 
+(lemma "ῥιζόω" (sense root (verb "root" "rooted" "rooted") (gloss "root" "rooted" "roots" "rooting") (why "(LXX form supplied.) To cause to take root; passive, to be rooted: ἐφύτευσας αὐτοὺς καὶ ἐριζώθησαν (Jeremiah 12:2); Ephesians 3:17; Colossians 2:7 ἐρριζωμένοι. It shares \"root\" with its noun ῥίζα; unavoidable in English, the alignment shows which.")))
+
 (lemma "ῥίζωμα" (sense rooting (gloss "rooting" "rootings") (why "(LXX, supplied.) What is rooted, a root-stock, foundation: ῥιζώματα τῆς θαλάσσης ἐκάλυψεν (Job 36:30). \"Rooting\" because ῥίζα has \"root\".")))
+
+(lemma "Ῥινοκόρουρα" (sense name (plural "Rhinocorura") (gloss "Rhinocorura") (why "(LXX, supplied.) A town on the border of Egypt, ἕως Ῥινοκορούρων (Isaiah 27:12), plural in form, where the Hebrew has the Brook of Egypt. The Greek gives another name, so the English follows the Greek: Rhinocorura (also spelled Rhinocolura). For the owner.")))
+
+(lemma "ῥιπίζω" (sense toss (gloss "toss" "tossed" "tosses" "tossing") (why "To fan, blow about, toss: ἐρρίπισεν αὐτὰ ὁ ἄνεμος (Daniel 2:35, Old Greek), the wind blowing away the dust of the image; James 1:6 κλύδωνι θαλάσσης ἀνεμιζομένῳ καὶ ῥιπιζομένῳ. \"Toss\" because φυσάω has \"fan\".")))
+
+(lemma "ῥιπιστός" (sense airy (gloss "airy") (why "(LXX, supplied.) Fanned, open to the breeze (ῥιπίζω \"fan\"): ὑπερῷα ῥιπιστά (Jeremiah 22:14), airy upper rooms.")))
 
 (lemma "ῥίπτω"(sense throw (gloss "throw" "threw" "thrown" "throws" "throwing") (why "To throw, cast down (Genesis 21:15; Matthew 27:5; Luke 17:2). \"Throw\" keeps it apart from (ἐπι)βάλλω \"cast\".")))
 
@@ -227,6 +261,8 @@
 (lemma "Ῥιφάθ" (sense name (gloss "Riphath") (why "(LXX, supplied.) Gomer's son (Genesis 10:3), traditional English Riphath.")))
 
 (lemma "ῥόα" (sense pomegranate (gloss "pomegranate" "pomegranates") (why "(LXX, supplied.) The pomegranate, tree and fruit: ὡσεὶ ἐξανθούσης ῥόας ῥοίσκους \"as of blossoming pomegranate, little pomegranates\" (Exodus 28:33; Numbers 13:23; 20:5). Its diminutive ῥοίσκος is \"little pomegranate\".")))
+
+(lemma "ῥόαξ" (sense runnel (gloss "runnel" "runnels") (why "(LXX, supplied.) A stream, channel of running water (ῥέω \"flow\"): κατὰ νώτου τοῦ ῥόακος τῶν ὁλοκαυτωμάτων (Ezekiel 40:40), by the tables of the burnt offerings at the temple gate. Gender unsure; masculine taken. \"Runnel\" keeps it apart from ἄφεσις \"channel\", ὑδραγωγός \"conduit\" and ποταμός \"river\".")))
 
 (lemma "Ῥοβοάμ" (sense name (person) (gloss "Rehoboam") (why "Rehoboam son of Solomon (Matthew 1:7); 2 Kingdoms 14:27, in the Septuagint's words on Absalom's daughter Tamar. Indeclinable. (LXX form supplied.)")))
 
@@ -249,6 +285,8 @@
 (lemma "Ῥομελχεί" (sense name (person) (gloss "Romelchi") (why "(LXX, supplied.) The twenty-fourth lot of the singers (1 Chronicles 25:31), where the Hebrew has Romamti-ezer: the Greek has a different form, so the English follows it (rule 8), transliterated (ει as i). Indeclinable. For the owner.")))
 
 (lemma "Ῥομμά" (sense name (gloss "Romma") (why "(LXX, supplied.) Home town of Palti son of Ameis, to whom Saul gave Michal: τῷ Φαλτεὶ υἱῷ Ἀμεὶς τῷ ἐκ Ῥομμά (1 Kingdoms 25:44). Greek Ῥομμά, indeclinable. For the owner: the Hebrew has Gallim, a different name, so the English follows the Greek in a plain transliteration (rule 8).")))
+
+(lemma "Ῥομμάν" (sense name (gloss "Romman") (why "(LXX, supplied.) εἰς τὸ ὄρος τὸ Ῥομμάν (Amos 4:3), where the Hebrew has Harmon; the Greek gives a name of its own, so the English follows it (rule 8). Not Ῥεμμάν (Rimmon). For the owner: the spelling Romman.")))
 
 (lemma "ῥομφαία"
   (sense sword (owner person)
@@ -281,11 +319,19 @@
 
 (lemma "Ῥοωβώς"(sense name (gloss "Rehoboth") (why "(LXX, supplied.) A city built by Asshur (Genesis 10:11, τὴν Ῥοωβὼς πόλιν, where the Hebrew has Rehoboth-Ir, \"Rehoboth city\"); traditional English Rehoboth.")))
 
+(lemma "ῥοών" (sense pomegranate-grove (gloss "pomegranate grove" "pomegranate groves") (why "(LXX, supplied.) A grove of pomegranates (ῥόα \"pomegranate\"): ὡς κοπετὸς ῥοῶνος ἐν πεδίῳ ἐκκοπτομένου (Zechariah 12:11), lower case in Swete, where the Hebrew has the name Hadad-rimmon (rimmon, \"pomegranate\"). The Greek translates, so the English does too. Shares \"pomegranate\" with ῥόα, its root.")))
+
 (lemma "Ῥοώς" (sense name (gloss "Rhoos") (why "(LXX, supplied.) The place on the ascent of the olives where David bowed down to God and Hushai met him: ἕως τοῦ Ῥοώς (2 Kingdoms 15:32), ἀπὸ τῆς Ῥοώς (16:1). Where the Hebrew has \"the top\" (a common noun), the Greek gives a name, so the English follows the Greek: Rhoos. Indeclinable, with a masculine article in 15:32 and a feminine in 16:1. For the owner: a name only the Greek has.")))
+
+(lemma "ῥυθμίζω" (sense proportion (gloss "proportion" "proportioned" "proportions" "proportioning") (why "(LXX, supplied.) To bring into measure and proportion, shape (ῥυθμός \"measure, shape\"): ἐν κόλλῃ ἐρύθμισεν αὐτό (Isaiah 44:13), the carpenter shaping the idol. \"Proportion\" keeps it apart from πλάσσω \"form\" and the shapes of μορφή.")))
 
 (lemma "ῥυθμός" (sense fashion (gloss "fashion" "fashions") (why "(LXX, supplied.) Measured form, proportion, fashion (from ῥέω, the shape a thing takes): κατὰ τὸν ῥυθμὸν τῆς ἐπωμίδος \"according to the fashion of the shoulder-piece\" (Exodus 28:15). \"Fashion\" (the way a thing is made) keeps it apart from παράδειγμα and τύπος.")))
 
+(lemma "ῥύμη" (sense lane (gloss "lane" "lanes") (why "(LXX, supplied.) A narrow street, lane: ἐν ταῖς ῥύμαις αὐτῆς (Isaiah 15:3); Matthew 6:2; Luke 14:21 εἰς τὰς πλατείας καὶ ῥύμας. \"Lane\" because πλατεῖα has \"street\".")))
+
 (lemma "ῥύομαι" (sense deliver (gloss "deliver" "delivered" "delivers" "delivering") (why "To rescue, deliver (Genesis 48:16 ὁ ἄγγελος ὁ ῥυόμενός με ἐκ πάντων τῶν κακῶν; Matthew 6:13; 27:43; Colossians 1:13). \"Deliver\" keeps it apart from σῴζω \"save\" and διασῴζω \"rescue\". (LXX form supplied.)")))
+
+(lemma "ῥυπαρός" (sense filthy (gloss "filthy") (why "Dirty, filthy, the adjective of ῥύπος \"filth\": the high priest Joshua ἦν ἐνδεδυμένος ἱμάτια ῥυπαρά (Zechariah 3:3-4); James 2:2 ἐν ῥυπαρᾷ ἐσθῆτι; Revelation 22:11. (LXX form supplied.)")))
 
 (lemma "ῥύπος" (sense filth (gloss "filth") (why "(LXX form supplied.) Dirt, filth: ἐκδύσῃ δὲ ῥύπον (Job 11:15); τίς γὰρ καθαρὸς ἔσται ἀπὸ ῥύπου; (14:4); 1 Peter 3:21 σαρκὸς ἀπόθεσις ῥύπου.")))
 
@@ -296,6 +342,8 @@
 (lemma "Ῥωγελλείμ" (sense name (gloss "Rogelim") (why "(LXX, supplied.) The home of Barzillai the Gileadite (2 Kingdoms 17:27 ἐκ Ῥωγελλείμ). Greek Ῥωγελλείμ, indeclinable: the same name; traditional English Rogelim.")))
 
 (lemma "Ῥωγήλ" (sense name (gloss "Rogel") (why "(LXX, supplied.) ἐν τῇ πηγῇ Ῥωγήλ (2 Kingdoms 17:17), the spring below Jerusalem where Jonathan and Ahimaaz waited, the Hebrew En-rogel. The Greek translates the Hebrew En, \"spring\", by πηγή and keeps only Rogel as the name, so the English has \"spring of Rogel\"; traditional English Rogel for the name. Indeclinable.")))
+
+(lemma "Ῥωμαῖος" (sense name (person) (gloss "Roman" "Romans") (why "A Roman: καὶ ἥξουσι Ῥωμαῖοι καὶ ἐξώσουσιν αὐτόν (Daniel 11:30 Old Greek), where the Hebrew has the ships of Kittim and Theodotion Κίτιοι; John 11:48; Acts 16:21, 37. The Greek names another people than the Hebrew, so the English follows the Greek (rule 8). For the owner.")))
 
 (lemma "Ῥωμεί" (sense name (person) (gloss "Romi") (why "(LXX, supplied.) A son of Heman (1 Chronicles 25:4), where the Hebrew has Romamti-ezer: the Greek has a short form, and the next words υἱοὶ Ὢδ may come from the rest of the Hebrew name. A different form, so the English follows it (rule 8), transliterated (ει as i). Indeclinable. For the owner.")))
 

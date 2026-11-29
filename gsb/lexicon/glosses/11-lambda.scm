@@ -12,6 +12,8 @@
 
 (lemma "Λαβανώ" (sense name (person) (gloss "Lebanah") (why "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:45; Λαβανά at 17:48). Greek Λαβανώ, indeclinable, the Hebrew name; traditional English Lebanah.")))
 
+(lemma "Λάβδ" (sense name (gloss "Lamed") (why "(LXX, supplied.) The Hebrew letter lamed, an acrostic letter heading in Lamentations (2:12; 3:34; 4:12); Swete spells it Λάμεδ at 1:12, analyzed as this lemma (his commoner spelling). Indeclinable; the traditional English letter name.")))
+
 (lemma "Λαβειά" (sense name (person) (gloss "Habaiah") (why "(LXX, supplied.) A priestly family without a record (2 Esdras 2:61; Ἑβειά at 17:63), the Hebrew Habaiah. Greek Λαβειά, indeclinable, Habaiah with λ for the first letter; read as the same name, traditional English Habaiah. Unsure; for the owner.")))
 
 (lemma "Λαβέκ" (sense name (gloss "Labek") (why "(LXX, supplied.) καὶ πεδίον Λαβὲκ ἐκ τῆς Γαλαάδ (Joshua 17:5), a plain the Hebrew does not name; indeclinable, so the Greek is transliterated, Labek. For the owner.")))
@@ -56,6 +58,8 @@
 
 (lemma "λάκκος" (sense pit (gloss "pit" "pits") (why "(LXX, supplied.) A pit, cistern; a dungeon (Genesis 37:20-29, the pit Joseph was thrown into; 40:15, the prison called \"this pit\").")))
 
+(lemma "Λακωνικός" (sense laconian (gloss "Laconian") (why "(LXX, supplied.) Of Laconia (Sparta), Laconian: τὰ διαφανῆ Λακωνικά (Isaiah 3:22), the transparent Laconian garments among the finery of the daughters of Zion. The Greek names a Greek product where the Hebrew has another word (rule 8: the English follows the Greek name).")))
+
 (lemma "λαλέω" (sense speak (actor person) (gloss "speak" "spoke" "spoken" "speaks" "speaking") (why "To speak; kept apart from λέγω \"say\".")))
 
 (lemma "λάλημα" (sense byword (gloss "byword" "bywords") (why "(LXX, supplied.) A thing talked of, a byword (λαλέω \"speak\"): ἔσται Ἰσραὴλ εἰς ἀφανισμὸν καὶ εἰς λάλημα εἰς πάντας τοὺς λαούς (3 Kingdoms 9:7).")))
@@ -86,6 +90,8 @@
 (lemma "λαμπρότης" (sense splendor (gloss "brilliance" "brilliances") (why "(LXX form supplied.) Brightness, splendor (λαμπρός): ἐν ταῖς λαμπρότησι τῶν ἁγίων (Psalm 109:3); Acts 26:13 of the light from heaven. \"Brilliance\" because φέγγος has \"brightness\" and καλλονή \"splendor\"; the sense keeps its first name, splendor.")))
 
 (lemma "λαμπτήρ" (sense lantern (gloss "lantern" "lanterns") (why "(LXX, supplied.) A lantern, light, beacon (λάμπω \"shine\"): λαμπτῆρα δόλου πυρσεύσει κακοῖς (Proverbs 16:28), λαμπτὴρ δὲ ἀσεβῶν (21:4). \"Lantern\" because λαμπάς has \"torch\" and λύχνος \"lamp\".")))
+
+(lemma "Λαμώθ" (sense name (gloss "Lamoth") (why "(LXX, supplied.) καὶ Λαμὼθ καὶ Χορχὸρ ἔδωκαν τὴν ἀγοράν σου (Ezekiel 27:16), as givers in Tyre's market. The Hebrew has two common nouns, ramoth and kadkod (precious stones); the Greek transliterates them and makes them the subject of ἔδωκαν, as names. Indeclinable; transliterated, Lamoth. Unsure: for the owner.")))
 
 (lemma "λάμπω" (sense shine (intransitive) (gloss "shine" "shone" "shines" "shining") (why "(LXX form supplied.) To give light, shine: αἱ δὲ ὁδοὶ τῶν δικαίων ὁμοίως φωτὶ λάμπουσιν (Proverbs 4:18; Matthew 5:15-16; 2 Corinthians 4:6). The simple verb of ἐκλάμπω \"shine out\" and διαφωτίζω \"shine through\".")))
 
@@ -222,13 +228,17 @@
 
 (lemma "λευκαίνω" (sense whiten (verb "whiten" "whitened" "whitened") (gloss "whiten" "whitened" "whitens" "whitening") (why "(LXX, supplied.) To make white, and intransitively to grow white (Leviticus 13:19 τηλαυγὴς λευκαίνουσα; Mark 9:3; Revelation 7:14).")))
 
+(lemma "λεύκη" (sense poplar (gloss "poplar" "poplars") (why "(LXX, supplied.) The white poplar, named from λευκός \"white\": κέδρον καὶ πύξον, μυρσίνην καὶ κυπάρισσον καὶ λεύκην (Isaiah 41:19), trees set in the desert. \"Poplar\" names the tree; the color is not said.")))
+
 (lemma "λευκός" (sense white (gloss "white") (why "White (Genesis 30:35, 37; 31:8; 49:12; Matthew 5:36; 17:2; Revelation 1:14).")))
 
 (lemma "λέων" (sense lion (gloss "lion" "lions") (why "(LXX form supplied.) A lion (Genesis 49:9, Judah a lion's whelp; Revelation 5:5 ὁ λέων ὁ ἐκ τῆς φυλῆς Ἰούδα; 1 Peter 5:8).")))
 
+(lemma "λεωπετρία" (sense bare-rock (gloss "bare rock" "bare rocks") (why "(LXX, supplied.) A smooth, bare rock (λεῖος \"smooth\" + πέτρα \"rock\"): ἐπὶ λεωπετρίαν τέταχα αὐτό, blood set on the bare rock and left uncovered (Ezekiel 24:7, 8; also 26:4, 14). Shares \"rock\" with πέτρα, the word it is built on; \"bare\" marks the compound.")))
+
 (lemma "λήθη" (sense forgetfulness (dative "in") (gloss "forgetfulness") (why "Forgetting, oblivion (2 Peter 1:9 λήθην λαβών). In Numbers 5:27 λήθῃ λάθῃ τὸν ἄνδρα αὐτῆς, the noun beside its verb λανθάνω, the Hebrew's doubled verb: \"in forgetfulness escape notice [of] her man\". Kept apart from ἐπιλανθάνομαι \"forget\".")))
 
-(lemma "λῆμμα" (sense burden (gloss "burden" "burdens") (why "(LXX, supplied.) A thing taken up (λαμβάνω), a burden laid on someone, and in the prophets a burden-oracle: καὶ Κύριος ἔλαβεν ἐπ’ αὐτὸν τὸ λῆμμα τοῦτο (4 Kingdoms 9:25), the word against Ahab's house. \"Burden\" is shared with γόμος (a beast's load) because the other words are taken: φορτίον \"load\", λόγιον \"oracle\", αἰτία \"charge\". For the owner: the prophets' λῆμμα will use this gloss.")))
+(lemma "λῆμμα" (sense burden (gloss "burden" "burdens") (why "(LXX, supplied.) A thing taken up (λαμβάνω), a burden laid on someone, and in the prophets a burden-oracle: καὶ Κύριος ἔλαβεν ἐπ’ αὐτὸν τὸ λῆμμα τοῦτο (4 Kingdoms 9:25), the word against Ahab's house. \"Burden\" is shared with γόμος (a beast's load) because the other words are taken: φορτίον \"load\", λόγιον \"oracle\", αἰτία \"charge\". For the owner: the prophets' λῆμμα will use this gloss.")) (sense income (gloss "income" "incomes") (why "(LXX sense.) What is taken in, gain, receipts: ἕνεκεν τῶν λημμάτων αὐτῶν τῶν ὀρθρινῶν (Haggai 2:14), on account of their early gains, which defile what they offer. Not a burden-oracle there. \"Income\" because περιποιέω and ὠφέλημα have \"gain\" and \"taking\" is a form of λαμβάνω's \"take\". Given by the form row λημμάτων.")))
 
 (lemma "Λημνά" (sense name (gloss "Libnah") (why "(LXX, supplied.) Home of Jehoahaz's mother, ἐκ Λημνά (4 Kingdoms 23:31), the Hebrew Libnah (Joshua 21:13 Λεμνά); traditional English Libnah. Indeclinable.")))
 
@@ -237,6 +247,8 @@
 (lemma "ληνός"(sense vat (gloss "vat" "vats") (why "A trough or tub; the winepress vat (Revelation 14:19-20; Matthew 21:33). Genesis 30:38, 41 ἐν ταῖς ληνοῖς τῶν ποτιστηρίων, the vats of the watering troughs. \"Vat\" keeps it apart from ποτιστήριον \"trough\".")))
 
 (lemma "λῃστήριον" (sense robber-band (gloss "robber band" "robber bands") (why "(LXX, supplied.) A band of robbers, raiders (λῃστής \"robber\"): ἀπέκτεινεν τὸ λῃστήριον τὸ ἐπελθὸν ἐπ’ αὐτούς (2 Chronicles 22:1), the raiders who killed Joram's elder sons.")))
+
+(lemma "λῃστής" (sense robber (person) (gloss "robber" "robbers") (why "(LXX, supplied.) A robber, bandit: μὴ σπήλαιον λῃστῶν ὁ οἶκός μου (Jeremiah 7:11), quoted in Matthew 21:13; John 10:1.")))
 
 (lemma "Ληχά" (sense name (gloss "Lecah") (why "(LXX, supplied.) Ἢρ πατὴρ Ληχά (1 Chronicles 4:21), the Hebrew Lecah. Greek Ληχά, indeclinable; traditional English Lecah.")))
 
@@ -275,6 +287,8 @@
 (lemma "λικμάω" (sense winnow (gloss "winnow" "winnowed" "winnows" "winnowing") (why "(LXX form supplied.) To winnow, toss threshed grain so the wind takes the chaff: αὐτὸς λικμᾷ τὸν ἅλωνα τῶν κριθῶν (Ruth 3:2); Matthew 21:44 and Luke 20:18, the stone that will winnow (scatter) the one it falls on.")))
 
 (lemma "λικμήτωρ" (sense winnower (person) (gloss "winnower" "winnowers") (why "(LXX, supplied.) One who winnows: λικμήτωρ ἀσεβῶν βασιλεὺς σοφός (Proverbs 20:26). The agent noun of λικμάω \"winnow\".")))
+
+(lemma "λικμός" (sense winnowing-fan (gloss "winnowing-fan" "winnowing-fans") (why "(LXX, supplied.) The winnowing fan or sieve (λικμάω \"winnow\"): ὃν τρόπον λικμᾶται ἐν τῷ λικμῷ (Amos 9:9). Hyphenated because \"winnowing\" is the verb's form.")))
 
 (lemma "λιμαγχονέω" (sense starve (gloss "starve" "starved" "starves" "starving") (why "(LXX, supplied.) To starve, afflict with hunger (Deuteronomy 8:3, καὶ ἐκάκωσέν σε καὶ ἐλιμαγχόνησέν σε, before the manna). Beside λιμός \"famine\".")))
 
@@ -345,7 +359,8 @@
 
 (lemma "λοιμεύομαι" (sense be-pestilent (verb "be pestilent" "was pestilent" "been pestilent") (gloss "be pestilent" "is pestilent" "was pestilent" "were pestilent" "been pestilent" "being pestilent" "are pestilent") (why "(LXX, supplied.) To act as a pest, behave pestilently: ἐὰν δὲ λοιμεύηται, καὶ τὴν ψυχὴν αὐτοῦ προσθήσει (Proverbs 19:19). The verb of λοιμός \"pestilent\", so the same English. Deponent. Unsure: a rare verb.")))
 
-(lemma "λοιμός" (sense pestilent (gloss "pestilent") (why "As an adjective, pestilent, a plague of a man: υἱοὶ λοιμοί, the worthless men who despised Saul (1 Kingdoms 10:27); the noun \"plague\" (Luke 21:11) and Acts 24:5 εὑρόντες τὸν ἄνδρα τοῦτον λοιμόν will be their own senses. Lemma λοιμός, the table's λοιμός (II).")))
+(lemma "λοιμός" (sense pestilent (gloss "pestilent") (why "As an adjective, pestilent, a plague of a man: υἱοὶ λοιμοί, the worthless men who despised Saul (1 Kingdoms 10:27); the noun \"plague\" (Luke 21:11) and Acts 24:5 εὑρόντες τὸν ἄνδρα τοῦτον λοιμόν will be their own senses. Lemma λοιμός, the table's λοιμός (II)."))
+  (sense pest (person) (gloss "pest" "pests") (why "As a noun, a pest, a man who is a plague: Acts 24:5 εὑρόντες τὸν ἄνδρα τοῦτον λοιμόν; ἐπάγω ἐπὶ σὲ ἀλλοτρίους λοιμοὺς ἀπὸ ἐθνῶν (Ezekiel 28:7), foreign pests from nations. The noun sense the pestilent entry foresees. Chosen by the form row of λοιμούς.")))
 
 (lemma "λοιμότης" (sense pestilence (gloss "pestilence") (why "(LXX, supplied.) Pestilent character, villainy (λοιμός \"plague, pest\"): τῇ τῶν ἀνάξια δυναστευόντων λοιμότητι (Esther E:7).")))
 
@@ -356,6 +371,8 @@
 (lemma "Λούδ" (sense name (gloss "Lud") (why "(LXX, supplied.) Shem's son (Genesis 10:22), traditional English Lud.")))
 
 (lemma "Λουδιείμ" (sense name (person) (plural "Ludim") (gloss "Ludim") (why "(LXX, supplied.) A people descended from Mizraim (Genesis 10:13), Greek Λουδιείμ; traditional English Ludim.")))
+
+(lemma "Λουείθ" (sense name (gloss "Luhith") (why "(LXX, supplied.) ἡ ἀνάβασις τοῦ Λουείθ (Isaiah 15:5), the ascent of Luhith in Moab. Greek Λουείθ, indeclinable, recognizably the Hebrew name: traditional English Luhith.")))
 
 (lemma "Λοῦζα" (sense name (gloss "Luz") (why "(LXX, supplied.) The old name of Bethel (Genesis 35:6; 48:3, where God appeared to Jacob), Greek Λοῦζα; traditional English Luz. Genesis 28:19 has Οὐλαμλούς for the same place.")))
 
@@ -372,6 +389,8 @@
 (lemma "λοχεύω" (sense bear-young (voice active) (verb "bear young" "bore young" "borne young") (gloss "bear young" "bore young" "borne young" "bears young" "bearing young") (why "(LXX, supplied.) To bring to birth; middle and passive, to be giving birth, have young (Genesis 33:13, the sheep and the cows are bearing young upon me). Kept apart from τίκτω \"bear\".")))
 
 (lemma "Λοωμείμ" (sense name (gloss "Leummim") (why "(LXX, supplied.) A son of Dedan (Genesis 25:3), traditional English Leummim.")))
+
+(lemma "Λυδός" (sense name (person) (gloss "Lydian" "Lydians") (why "(LXX, supplied.) Λυδοί (Jeremiah 46:9; Ezekiel 27:10; 30:5), the Lydians, where the Hebrew has Ludim. The Greek gives the people a Greek name, so the English follows it, as Αἰθιοπία for Cush: Lydians, kept apart from Λούδ \"Lud\". Declined. For the owner: \"Ludim\".")))
 
 (lemma "λύκος" (sense wolf (plural "wolves") (gloss "wolf" "wolves") (why "(LXX form supplied.) A wolf (Genesis 49:27 Βενιαμεὶν λύκος ἅρπαξ; Matthew 7:15; 10:16; John 10:12).")))
 
@@ -409,6 +428,8 @@
 (lemma "λύω" (sense untie (gloss "untie" "untied" "unties" "untying") (why "To loose, untie (Genesis 42:27 λύσας δὲ εἷς τὸν μάρσιππον αὐτοῦ, opening his sack; Mark 1:7; John 1:27). \"Destroy\" (John 2:19) and \"release\" become their own senses when needed.")))
 
 (lemma "λῶμα" (sense hem (gloss "hem" "hems") (why "(LXX, supplied.) The hem, the lower edge of a garment: ὑπὸ τὸ λῶμα τοῦ ὑποδύτου \"under the hem of the undergarment\" (Exodus 28:33-34; 36:31-33), where the little pomegranates and bells hang. Kept apart from ᾤα \"edging\" (28:32). Use this English in every tabernacle chapter.")))
+
+(lemma "Λωρανῖτις" (sense name (gloss "Hauran") (why "(LXX, supplied.) ἀνὰ μέσον τῆς Λωρανείτιδος καὶ ἀνὰ μέσον Δαμασκοῦ (Ezekiel 47:18), where the Hebrew has \"between Hauran and Damascus\": Swete's spelling with λ of Αὑρανῖτις (47:16), the same region, so traditional English Hauran. For the owner: a corrupt spelling, read as Hauran; unsure.")))
 
 (lemma "Λώτ" (sense name (gloss "Lot") (why "Haran's son, Abram's nephew (Genesis 11:27-31; 12:4-5; Luke 17:28-32; 2 Peter 2:7), traditional English Lot.")))
 

@@ -23,9 +23,13 @@
 (lemma "Δαδειά" (sense name (person) (gloss "Dadia") (why "(LXX, supplied.) A priest in Jerusalem, Δαδειὰ υἱὸς Ἰωρείβ (2 Esdras 21:10), where the Hebrew has Jedaiah. The Greek gives a different name, so the English follows the Greek: Dadia (ει as i). Indeclinable. For the owner.")))
 (lemma "Δαήλ" (sense name (gloss "Lael") (why "(LXX, supplied.) Father of Eliasaph, leader of the Gershonite house (Numbers 3:24). Swete's Δαήλ has Δ where the Hebrew has Lael, the letters Λ and Δ being alike (as Δασά for Lasha); taken as the same name and given its traditional English form. The owner may prefer the Greek \"Dael\".")))
 
+(lemma "Δαιβλαθάιμ" (sense name (gloss "Diblathaim") (why "(LXX, supplied.) ἐπ’ οἶκον Δαιβλαθάιμ (Jeremiah 48:22), the Hebrew Beth-diblathaim, with οἶκος \"house\" for Beth-. Greek Δαιβλαθάιμ, indeclinable, as Δεβλαθάιμ: traditional English Diblathaim.")))
+
 (lemma "Δαιβών" (sense name (gloss "Dibon") (why "(LXX, supplied.) A town east of the Jordan built by the sons of Gad (Numbers 32:3, 34), Greek Δαιβών; traditional English Dibon. Indeclinable.")))
 
 (lemma "Δαιδαβάν" (sense name (gloss "Daidaban") (why "(LXX, supplied.) πᾶσαν τὴν Μεισὼρ ἀπὸ Δαιδαβάν (Joshua 13:9), where the Hebrew has all the plain of Medeba as far as Dibon. Greek Δαιδαβάν, indeclinable, is neither Medeba nor Dibon (Δαιβών), so the Greek is transliterated, Daidaban. For the owner: perhaps the two names run together.")))
+
+(lemma "Δαιδάμ" (sense name (gloss "Dedan") (why "(LXX, supplied.) οἱ κατοικοῦντες ἐν Δαιδάμ (Jeremiah 49:8), the Hebrew Dedan; Greek Δαιδάμ, indeclinable, a spelling of Δαιδάν: traditional English Dedan.")))
 
 (lemma "Δαιδάν" (sense name (gloss "Dedan") (why "(LXX, supplied.) A son of Jokshan (Genesis 25:3), traditional English Dedan. Swete spells him Δαιδάν here; Δαδάν (Genesis 10:7) is Dedan son of Raamah, with the same English name as in the Hebrew.")))
 
@@ -45,18 +49,29 @@
 
 (lemma "Δαλααιά" (sense name (person) (gloss "Delaiah") (why "(LXX, supplied.) A son of Elioenai (1 Chronicles 3:24), the Hebrew Delaiah. Greek Δαλααιά, indeclinable; traditional English Delaiah.")))
 
+(lemma "Δαλαίας" (sense name (person) (gloss "Delaiah") (why "(LXX, supplied.) Δαλαίας υἱὸς Σελεμίου, one of the princes (Jeremiah 36:12), the Hebrew Delaiah (son of Shemaiah). Declined; traditional English Delaiah.")))
+
 (lemma "Δαλάλ" (sense name (gloss "Dilean") (why "(LXX, supplied.) A town of the lowland (Joshua 15:38), the Hebrew Dilean. Greek Δαλάλ, indeclinable, the spelling differs; traditional English Dilean. For the owner.")))
 
 (lemma "Δαλάφ" (sense name (gloss "Ahlab") (why "(LXX, supplied.) A town of Asher in Judges 1:31 (τοὺς κατοικοῦντας Δαλάφ), standing where the Hebrew has Ahlab; read as a spelling of that name (Δ for Α), so traditional English Ahlab. For the owner: the Greek letters differ enough that \"Dalaph\" could be preferred. Indeclinable.")))
 
 (lemma "Δαλεά" (sense name (person) (gloss "Delaiah") (why "(LXX, supplied.) Delaiah, father of Shemaiah (2 Esdras 16:10 Σεμεεὶ υἱοῦ Δαλεά), and the family of 17:62 (2:60 Λαχεά). Greek Δαλεά, indeclinable, the Hebrew name; traditional English Delaiah, as Δαλααιά (1 Chronicles 3:24).")))
+
+(lemma "Δάλεθ" (sense name (gloss "Daleth") (why "(LXX, supplied.) The Hebrew letter daleth, an acrostic letter heading in Lamentations (1:4; 2:4; 3:9; 4:4). Indeclinable; the traditional English letter name.")))
+
 (lemma "Δαλειδά" (sense name (person) (gloss "Delilah") (why "(LXX, supplied.) The woman of Sorek whom Samson loved, ὄνομα αὐτῇ Δαλειδά (Judges 16:4-20). Greek Δαλειδά (Swete's -ει- for ι), indeclinable; traditional English Delilah.")))
 
 (lemma "Δαλειήλ" (sense name (person) (gloss "Daliel") (why "(LXX, supplied.) One of David's mighty men (1 Chronicles 11:47), where the Hebrew has Eliel. The Greek begins with Δ, a different name, so the English transcribes the Greek, ει as i: Daliel. For the owner.")))
 
 (lemma "Δαλειλά" (sense name (person) (gloss "Dalila") (why "(LXX, supplied.) καὶ Δαλειλὰ πατὴρ Κεειλά (1 Chronicles 4:19), where the Hebrew has nothing like it. The Greek gives a name, so it is transliterated with ει written i, Dalila. Indeclinable. For the owner.")))
 
+(lemma "δαλός" (sense firebrand (gloss "firebrand" "firebrands") (why "(LXX, supplied.) A burning stick, a brand from the fire: τῶν δύο ξύλων τῶν δαλῶν τῶν καπνιζομένων τούτων (Isaiah 7:4), the two smoking stumps, Rezin and the son of Remaliah. \"Firebrand\" keeps it apart from λαμπάς \"torch\" and ἄνθραξ \"coal\".")))
+
 (lemma "Δαλουιά"(sense name (person) (gloss "Daluia") (why "(LXX, supplied.) David's second son, by Abigail (2 Kingdoms 3:3 ὁ δεύτερος αὐτοῦ Δαλουιά). Greek Δαλουιά, indeclinable. For the owner: the Hebrew names this son Chileab, a different name, so the English follows the Greek (as for Μαθουσαλά); the spelling Daluia is a plain transliteration, to be confirmed.")))
+
+(lemma "δαμάζω" (sense tame (gloss "tame" "tamed" "tames" "taming") (why "(LXX, supplied.) To tame, subdue, break in: of the fourth kingdom like iron, ὁ σίδηρος ὁ δαμάζων πάντα (Daniel 2:40; Theodotion λεπτύνει καὶ δαμάζει πάντα). \"Tame\" as in James 3:7-8 (δεδάμασται, δαμάσαι) and Mark 5:4, so the Testaments match; ἥμερος has the adjective \"tame\", χειρόω \"subdue\".")))
+
+(lemma "Δαμάν" (sense name (gloss "Daman") (why "(LXX, supplied.) Nebuzaradan τὸν ἐκ Δαμάν (Jeremiah 40:1), where the Hebrew has \"from Ramah\" (Jeremiah released at Ramah). The Greek spells a different name (Δ for Ρ), so it is transliterated, Daman. Indeclinable. For the owner: \"Ramah\".")))
 
 (lemma "Δαμασκός" (sense name (gloss "Damascus") (why "Damascus (Genesis 14:15; Acts 9:2).")))
 
@@ -94,7 +109,7 @@
 
 (lemma "Δαυίδ" (sense name (person) (gloss "David") (why "(LXX form supplied.) David son of Jesse, the king (1 Kingdoms 17:32 Καὶ εἶπεν Δαυεὶδ πρὸς Σαούλ; Matthew 1:1). Swete and Nestle 1904 spell Δαυείδ; the concordance keeps the New Testament table's lemma Δαυίδ. Indeclinable; traditional English David.")))
 
-(lemma "δάσος" (sense dense-growth (gloss "dense growth") (why "(LXX, supplied.) Thickness of growth, a dense mass of boughs or leaves (δασύς \"hairy, thick\"): ὑπὸ τὸ δάσος τῆς δρυὸς τῆς μεγάλης, where Absalom's mule went (2 Kingdoms 18:9). \"Dense growth\" keeps it apart from δρυμός \"thicket\" and πάχος \"thickness\".")))
+(lemma "δάσος" (sense dense-growth (gloss "dense growth" "dense growths") (why "(LXX, supplied.) Thickness of growth, a dense mass of boughs or leaves (δασύς \"hairy, thick\"): ὑπὸ τὸ δάσος τῆς δρυὸς τῆς μεγάλης, where Absalom's mule went (2 Kingdoms 18:9). \"Dense growth\" keeps it apart from δρυμός \"thicket\" and πάχος \"thickness\".")))
 
 (lemma "δασύπους" (sense hare (gloss "hare" "hares") (why "(LXX, supplied.) The hare, literally \"shaggy-foot\" (δασύς + πούς): it brings up cud but does not cleave the hoof (Leviticus 11:5; Deuteronomy 14:7).")))
 
@@ -113,11 +128,15 @@
 
 (lemma "Δεβερεί" (sense name (gloss "Daberath") (why "(LXX, supplied.) A Levite town of Issachar (1 Chronicles 6:72), the Hebrew Daberath. Greek Δεβερεί, indeclinable; the same name, traditional English Daberath.")))
 
+(lemma "Δεβηλάιμ" (sense name (person) (gloss "Diblaim") (why "(LXX, supplied.) Gomer's father, Γόμερ θυγατέρα Δεβηλάιμ (Hosea 1:3); traditional English Diblaim. Indeclinable.")))
+
 (lemma "Δεβλάθα" (sense name (gloss "Riblah") (why "(LXX, supplied.) εἰς Δεβλάθα (4 Kingdoms 25:20), the place the next verse spells Ῥεβλάθα, the Hebrew Riblah; Δ for Ρ in Swete's text, recognizably the same name. Traditional English Riblah. Indeclinable.")))
 
 (lemma "Δεβλαθάιμ" (sense name (gloss "Diblathaim") (why "(LXX, supplied.) The second part of the camp Γελμὼν Δεβλαθάιμ (Numbers 33:46-47), the Hebrew Almon-diblathaim, printed as two words. Traditional English Diblathaim (with Γελμών \"Almon\"). Indeclinable.")))
 
 (lemma "δεβραθά" (sense debratha (gloss "debratha") (why "(LXX, supplied.) A Hebrew word the Greek keeps in its own letters, lowercase in Swete: Naaman went away εἰς δεβραθὰ τῆς γῆς (4 Kingdoms 5:19), the Hebrew kibrath, a stretch of land, which Genesis 35:16 keeps as χαβραθά. Indeclinable. Transliterated as printed; kept apart from χαβραθά because the Greek spelling differs.")))
+
+(lemma "Δεειρά" (sense name (gloss "Dura") (why "(LXX, supplied.) The plain where Nebuchadnezzar set up the golden image, ἐν πεδίῳ Δεειρὰ ἐν χώρᾳ Βαβυλῶνος (Theodotion, Daniel 3:1; the Old Greek names no plain). Greek Δεειρά, indeclinable, Theodotion's spelling of the Aramaic Dura: the same name, so traditional English Dura.")))
 
 (lemma "δέησις" (sense supplication (owner person) (gloss "supplication" "supplications") (why "A request, entreaty, the noun of δέομαι \"beg\": ἐπιβλέψῃ ἐπὶ τὴν δέησίν μου (3 Kingdoms 8:28), throughout Solomon's prayer beside προσευχή; Luke 1:13; Philippians 4:6; James 5:16. \"Supplication\" keeps it apart from προσευχή \"prayer\".")))
 
@@ -128,6 +147,8 @@
   (sense be-afraid (verb "be afraid" "was afraid" "been afraid") (gloss "be afraid" "is afraid" "are afraid" "was afraid" "were afraid" "been afraid" "being afraid") (why "With no object, to be afraid: δεδοίκασιν γὰρ ἐν κοίταις αὐτῶν (Job 38:40), the lions in their lairs. \"Be afraid of\" would leave \"of\" hanging. Chosen by word override.")))
 
 (lemma "δείκνυμι"(sense show (actor person) (gloss "show" "showed" "shown" "shows" "showing") (why "To show, point out (Genesis 12:1, \"the land which I will show you\", quoted in Acts 7:3; Matthew 4:8). It shares \"show\" with καταδείκνυμι (Genesis 4:21), the compound; the alignment shows which.")))
+
+(lemma "δείλαιος" (sense pitiable (gloss "pitiable") (why "(LXX, supplied.) Wretched, miserable, to be pitied, in a cry over a fallen city: Δειλαία Νινευή· τίς στενάξει αὐτήν; (Nahum 3:7). \"Pitiable\" because ταλαίπωρος has \"wretched\" and τάλας \"miserable\".")))
 
 (lemma "δείλη" (sense afternoon (gloss "afternoon") (why "(LXX, supplied.) The afternoon, the later part of the day (Genesis 24:63, πρὸς δείλης, \"toward afternoon\"). It shares \"afternoon\" with its adjective δειλινός (Genesis 3:8), the same root; ἑσπέρα keeps \"evening\".")))
 
@@ -144,6 +165,8 @@
 
 (lemma "δειλός" (sense timid (gloss "timid") (why "Fearful, cowardly (Deuteronomy 20:8, ὁ φοβούμενος καὶ δειλὸς τῇ καρδίᾳ, sent home from the battle; Matthew 8:26; Revelation 21:8). \"Timid\" as δειλιάω \"be timid\", the verb from it.")))
 
+(lemma "Δειμών" (sense name (gloss "Dimon") (why "(LXX, supplied.) τὸ ὕδωρ τὸ Δειμών (Isaiah 15:9 twice), a town of Moab. Greek Δειμών, indeclinable, the Hebrew Dimon: traditional English Dimon.")))
+
 (lemma "Δειναῖος" (sense name (person) (gloss "Dinaite" "Dinaites") (why "(LXX, supplied.) One of the peoples settled in Samaria, Δειναῖοι (2 Esdras 4:9), the Aramaic Dinaites. Traditional English Dinaite (KJV). Declined; lemma singular as Πέρσης.")))
 (lemma "Δεινάχ" (sense name (gloss "Dinach") (why "(LXX, supplied.) Shamgar's father, Σαμαγὰρ υἱὸς Δεινάχ (Judges 3:31). For the owner: the Hebrew names him son of Anath; the Greek gives a clearly different name, so the English follows the Greek, Dinach (Swete's ει for ι, as Σεισαρά \"Sisera\"). Indeclinable.")))
 
@@ -155,9 +178,15 @@
 
 (lemma "δειπνέω" (sense dine (gloss "dine" "dined" "dines" "dining") (why "To eat the main meal: ἐὰν καθίσῃς δειπνεῖν ἐπὶ τραπέζης δυναστῶν (Proverbs 23:1); Luke 17:8, 22:20, Revelation 3:20. The simple verb of συνδειπνέω \"dine together\".")))
 
+(lemma "δεῖπνον" (sense supper (gloss "supper" "suppers") (why "(LXX, supplied.) The main meal of the day, a supper, a feast: the king's table that Daniel would not be defiled by, ἐν τῷ δείπνῳ τοῦ βασιλέως, τὸ βασιλικὸν δεῖπνον (Daniel 1:8, 13, 15). \"Supper\" as in the New Testament (Luke 14:16; John 13:2; 1 Corinthians 11:20 κυριακὸν δεῖπνον; Revelation 19:9), the noun of δειπνέω \"dine\".")))
+
 (lemma "δέκα" (sense ten (gloss "ten") (why "The numeral ten (Genesis 5:10, δέκα πέντε \"ten five\" = fifteen, kept word for word; Matthew 25:1).")))
 
 (lemma "δεκάπηχυς" (sense ten-cubit (gloss "ten-cubit") (why "(LXX, supplied.) Of ten cubits (δέκα + πῆχυς): λίθοις δεκαπήχεσιν, the great foundation stones of the court (3 Kingdoms 7:10). Beside ὀκτάπηχυς \"eight-cubit\".")))
+
+(lemma "δεκαπλασίων" (sense tenfold (gloss "tenfold") (why "(LXX, supplied.) Ten times as much, tenfold (δέκα \"ten\"): the king found the four youths δεκαπλασίονας παρὰ πάντας τοὺς ἐπαοιδούς (Theodotion, Daniel 1:20). Kept apart from the adverb δεκαπλασίως \"ten times\".")))
+
+(lemma "δεκαπλασίως" (sense ten-times (gloss "ten times") (why "(LXX, supplied.) Ten times over, the adverb of δεκαπλασίων \"tenfold\": σοφωτέρους δεκαπλασίως ὑπὲρ τοὺς σοφιστάς (Old Greek, Daniel 1:20), \"wiser ten times beyond the sophists\".")))
 
 (lemma "δεκάς" (sense set-of-ten (plural "sets of ten") (gloss "set of ten" "sets of ten") (why "(LXX, supplied.) A group of ten, from δέκα: the Levites bring up τὴν δεκάτην τῆς δεκάδος (2 Esdras 20:38), the tenth of the tenth. \"Set of ten\" keeps it apart from δέκα \"ten\" and δέκατος \"tenth\".")))
 (lemma "δεκατέσσαρες" (sense fourteen (gloss "fourteen") (why "The numeral fourteen (Matthew 1:17, γενεαὶ δεκατέσσαρες). Swete also writes it with numeral letters, ιδʹ (Numbers 29:13-32); where he prints two words, δέκα τέσσαρες \"ten four\", they are kept word for word.")))
@@ -199,6 +228,8 @@
 
 (lemma "δέρω" (sense skin (gloss "skin" "skinned" "skins" "skinning") (why "(LXX, supplied.) To strip off the hide, skin (δέρμα \"skin\"): of the Passover victims, καὶ οἱ Λευεῖται ἔδειραν (2 Chronicles 35:11). \"Skin\", the verb, shares its spelling with the noun gloss of δέρμα, unavoidably; ἐκδέρω has \"flay\". The New Testament sense, to beat (Mark 12:3; Luke 12:47), will need its own sense; \"beat\" is τύπτω's.")))
 
+(lemma "Δέσεθ" (sense name (gloss "Deseth") (why "(LXX, supplied.) τοῖς κατοικοῦσιν Δέσεθ (Isaiah 16:7), where the Hebrew has Kir-hareseth. The Greek gives a shorter, different name, so it is transliterated: Deseth. Indeclinable. For the owner: Kir-hareseth could be argued.")))
+
 (lemma "δέσμιος" (sense fettered-one (person) (plural "fettered ones") (gloss "fettered one" "fettered ones") (why "Bound, in bonds, and as a noun (as the New Testament table tags it) one in bonds: ἐξ οἴκου τῶν δεσμίων ἐξελεύσεται (Ecclesiastes 4:14); Matthew 27:15; Ephesians 3:1 ὁ δέσμιος τοῦ Χριστοῦ. \"Fettered one\" because δεσμώτης has \"prisoner\", αἰχμάλωτος \"captive\", and \"bound\" is δεσμεύω's past.")))
 
 (lemma "δεσπόζω" (sense be-master (genitive "of") (verb "be master" "was master" "been master") (gloss "be master" "is master" "are master" "was master" "were master" "been master" "being master") (why "(LXX, supplied.) To be δεσπότης \"master\", have mastery: σὺ πάντων τῶν ἐν τῷ οὐρανῷ καὶ ἐπὶ τῆς γῆς δεσπόζεις (1 Chronicles 29:11). The genitive of what is mastered takes \"of\". Kept apart from κυριεύω \"be lord\" and δυναστεύω \"hold sway\".")))
@@ -233,7 +264,8 @@
     (gloss "second")
     (why "The ordinal \"second\".")))
 
-(lemma "δευτερόω" (sense repeat (gloss "repeat" "repeated" "repeats" "repeating") (why "(LXX, supplied.) To do a second time, repeat (Genesis 41:32 περὶ δὲ τοῦ δευτερῶσαι τὸ ἐνύπνιον, the dream given twice). From δεύτερος.")))
+(lemma "δευτερόω" (sense repeat (gloss "repeat" "repeated" "repeats" "repeating") (why "(LXX, supplied.) To do a second time, repeat (Genesis 41:32 περὶ δὲ τοῦ δευτερῶσαι τὸ ἐνύπνιον, the dream given twice). From δεύτερος."))
+  (sense be-second (intransitive) (verb "be second" "was second" "been second") (gloss "be second" "is second" "was second" "been second" "being second") (why "(LXX sense, supplied.) To be second in rank: τὸν ἱερέα τὸν δευτεροῦντα (Jeremiah 52:24), the second priest beside the chief priest. The same English as δευτερεύω, which says the same thing (4 Kingdoms 25:18 has τοῦ δευτερεύοντος); \"repeat\" would be false here.")))
 
 (lemma "δευτέρωσις" (sense second-rank (gloss "second rank" "second ranks") (why "(LXX, supplied.) The second place, the second order (δεύτερος \"second\"): τοῖς ἱερεῦσιν τῆς δευτερώσεως (4 Kingdoms 23:4), the priests of the second rank; Σοφονίαν υἱὸν τῆς δευτερώσεως (25:18).")))
 
@@ -245,14 +277,22 @@
 
 (lemma "δή" (sense indeed (gloss "indeed") (why "The particle of emphasis or urgency, \"indeed, now\", often in requests (Genesis 18:4 λημφθήτω δὴ ὕδωρ \"let water indeed be taken\"; Luke 2:15; Acts 13:2). \"Indeed\" because \"now\" is νῦν's.")))
 
+(lemma "Δηβών" (sense name (gloss "Dibon") (why "(LXX, supplied.) A town of Moab: ἐπὶ Δηβών (Isaiah 15:2), the Hebrew Dibon. Greek Δηβών, indeclinable; the same town as Δαιβών (Numbers 32:3), traditional English Dibon.")))
+
+(lemma "δῆγμα" (sense sting (gloss "sting" "stings") (why "(LXX, supplied.) A bite, sting (δάκνω \"bite\"): ὀκτὼ δήγματα ἀνθρώπων (Micah 5:5), where the Hebrew has \"princes of men\". \"Sting\" keeps the noun apart from the verb's \"bite\".")))
+
 (lemma "Δηλανάθ" (sense name (gloss "Delanath") (why "(LXX, supplied.) ὅρια υἱῶν Μανασσὴ Δηλανάθ (Joshua 17:7), where the Hebrew has from Asher to Michmethath; indeclinable, not recognizably either, so the Greek is transliterated, Delanath. For the owner.")))
 
 (lemma "δῆλος" (sense clear (gloss "clear") (why "(LXX form supplied.) Plain, clear, evident (Matthew 26:73 δῆλόν σε ποιεῖ; 1 Corinthians 15:27). Numbers 27:21 τὴν κρίσιν τῶν δήλων, \"the judgment of the clear [things]\": the plural for the oracle the Hebrew calls the Urim, as δήλωσις \"disclosure\" is in Exodus 28:30. \"Clear\" keeps the root shared with δηλόω \"make clear\" and apart from διάδηλος \"evident\" and φανερός.")))
+
+(lemma "δηλαιστός" (sense maltreated (gloss "maltreated") (why "(LXX, supplied.) A rare word, taken as the verbal adjective of δηλέομαι \"harm, maltreat\": made an object of harm; of Jerusalem among the nations, ἔσῃ στενακτὴ καὶ δηλαιστή (Ezekiel 5:15). The reading is uncertain; for the owner.")))
 
 (lemma "δηλόω" (sense make-clear (verb "make clear" "made clear" "made clear") (gloss "make clear" "made clear" "makes clear" "making clear") (why "To make plain, make clear (Exodus 6:3 τὸ ὄνομά μου Κύριος οὐκ ἐδήλωσα αὐτοῖς; 1 Corinthians 3:13; Hebrews 9:8; 2 Peter 1:14), from δῆλος \"plain\".")))
 
 (lemma "Δηλωνέ" (sense name (person) (gloss "Delone") (why "(LXX, supplied.) υἱὸς τοῦ Δηλωνέ (2 Esdras 21:5), where the Hebrew has \"the Shilonite\" (Σηλωνίτης). The Greek gives a name, and a different one, so the English follows the Greek: Delone. Indeclinable. For the owner.")))
 (lemma "δήλωσις" (sense disclosure (gloss "disclosure" "disclosures") (why "(LXX, supplied.) A making clear, disclosure (δηλόω \"make clear\"): the Greek's name for what the Hebrew calls the Urim, put into the oracle with ἀλήθεια \"truth\" (the Thummim): τὴν δήλωσιν καὶ τὴν ἀλήθειαν (Exodus 28:30). The literal layer gives what the Greek says, not the Hebrew names. Use this English wherever the Urim are δήλωσις (Leviticus 8:8; Numbers 27:21 and elsewhere).")))
+
+(lemma "δημεύω" (sense confiscate (gloss "confiscate" "confiscated" "confiscates" "confiscating") (why "(LXX, supplied.) To make public property (δῆμος \"people\"), confiscate: of anyone who blasphemes the God of Shadrach, Meshach and Abednego, ἡ οἰκία αὐτοῦ δημευθήσεται (Old Greek, Daniel 3:29), \"his house will be confiscated\".")))
 
 (lemma "δημηγορέω" (sense orate (intransitive) (gloss "orate" "orated" "orates" "orating") (why "(LXX, supplied.) To speak to the people (δῆμος + ἀγορεύω), make a public speech: βασιλεὺς δημηγορῶν ἐν ἔθνει (Proverbs 30:31); compare δημηγορία, Acts 12:21. \"Orate\" is the plain one-word verb for public speaking.")))
 
@@ -274,6 +314,8 @@
 (lemma "διάβαθρα" (sense gangway (gloss "gangway" "gangways") (why "(LXX, supplied.) A step or plank to cross by, a gangway, ladder (διά + βαθμός \"step\"): the Egyptian's spear ὡς ξύλον διαβάθρας, like the wood of a gangway (2 Kingdoms 23:21; the Hebrew has a weaver's beam). \"Gangway\" because κλίμαξ has \"ladder\".")))
 
 (lemma "διαβαίνω" (sense go-across (verb "go across" "went across" "gone across") (gloss "go across" "went across" "goes across" "going across" "gone across") (why "To step across, cross over (Genesis 31:21 διέβη τὸν ποταμόν; 32:10 the Jordan; Acts 16:9 διαβὰς εἰς Μακεδονίαν; Hebrews 11:29). \"Go across\" keeps it apart from the noun σταυρός \"cross\".")))
+
+(lemma "διαβάλλω" (sense denounce (gloss "denounce" "denounced" "denounces" "denouncing") (why "(LXX, supplied.) To throw across, and so to accuse with hostile intent, denounce: ἄνδρες Χαλδαῖοι διέβαλον τοὺς Ἰουδαίους (Daniel 3:8, both texts); τοὺς ἄνδρας τοὺς διαβαλόντας τὸν Δανιήλ (Theodotion 6:24); Luke 16:1 διεβλήθη. The verb behind διάβολος \"devil\" (slanderer). \"Denounce\" because συκοφαντέω has \"slander\" and κατήγορος, ἐγκαλέω the accusing words.")))
 
 (lemma "διάβασις" (sense crossing (gloss "crossing" "crossings") (why "(LXX, supplied.) A crossing place, ford (Genesis 32:22 διέβη τὴν διάβασιν τοῦ Ἰαβόκ). The noun of διαβαίνω.")))
 
@@ -304,6 +346,8 @@
 (lemma "διαγλύφω" (sense engrave (gloss "engrave" "engraved" "engraves" "engraving") (why "(LXX, supplied.) To carve through, engrave deeply (διά + γλύφω \"carve\"): γλύμμα σφραγῖδος διαγλύψεις τοὺς δύο λίθους \"carved work of seal you will engrave the two stones\" (Exodus 28:11). \"Engrave\" keeps it apart from γλύφω \"carve\". Use this English in every tabernacle chapter.")))
 
 (lemma "διαγογγύζω" (sense grumble (intransitive) (gloss "grumble" "grumbled" "grumbles" "grumbling") (why "To murmur through a crowd, grumble (Exodus 15:24; 16:2, 7-8, against Moses and Aaron; Luke 15:2; 19:7). \"Grumble\" keeps it apart from γογγύζω \"murmur\"; the noun γογγυσμός is \"murmuring\".")))
+
+(lemma "διαγραφή" (sense description (gloss "description" "descriptions") (why "(LXX, supplied.) A drawing out, a plan (διαγράφω \"describe\"): καὶ τὴν διαγραφὴν τοῦ οἴκου ἐπὶ τῆς κορυφῆς τοῦ ὄρους (Ezekiel 43:12), right after διαγράψεις τὸν οἶκον (43:11). \"Description\" keeps the link with its verb.")))
 
 (lemma "διαγράφω" (sense describe (gloss "describe" "described" "describes" "describing") (why "(LXX, supplied.) To mark out, write out in full (διά + γράφω): the men sent through the land, διαγραψάτωσαν αὐτὴν ἐναντίον μου (Joshua 18:4), and then ἔγραψαν αὐτήν (18:9). \"Describe\" keeps it apart from γράφω \"write\"."))
   (sense write-over (verb "write over" "wrote over" "written over") (gloss "write over" "wrote over" "written over" "writes over" "writing over") (why "(LXX sense.) To make money over by a written order, pay by draft: κἀγὼ διαγράψω εἰς τὸ γαζοφυλάκιον τοῦ βασιλέως ἀργυρίου τάλαντα μύρια (Esther 3:9). \"Write over\" keeps γράφω; \"pay out\" is ἐξοδιάζω's and \"register\" ἐπαξονέω's. Given by the form row διαγράψω.")))
@@ -342,6 +386,8 @@
 
 (lemma "διακάμπτω" (sense bend-over (verb "bend over" "bent over" "bent over") (gloss "bend over" "bent over" "bends over" "bending over") (why "(LXX, supplied.) To bend across, stretch oneself over: Elisha on the dead boy, καὶ διέκαμψεν ἐπ’ αὐτόν (4 Kingdoms 4:34). \"Bend over\" keeps κάμπτω \"bend\" and sets it apart from συγκάμπτω \"bend together\".")))
 
+(lemma "διακλάω" (sense break-apart (verb "break apart" "broke apart" "broken apart") (gloss "break apart" "broke apart" "broken apart" "breaks apart" "breaking apart") (why "(LXX, supplied.) To break in two, of bread: νήπια ᾔτησαν ἄρτον, ὁ διακλῶν οὐκ ἔστιν αὐτοῖς (Lamentations 4:4). κλάω \"break\" with \"apart\" for διά, kept apart from ἐκκλάω and συγκλάω.")))
+
 (lemma "διακομίζω"(sense carry-over (verb "carry over" "carried over" "carried over") (gloss "carry over" "carried over" "carries over" "carrying over") (why "(LXX, supplied.) To carry through, carry across to the other side (διά + κομίζω): the twelve stones taken out of the Jordan, τούτους διακομίσαντες, καὶ διεκόμισαν ἅμα ἑαυτοῖς εἰς τὴν παρεμβολήν (Joshua 4:3, 8). \"Carry over\" keeps it apart from ἐκπεράω \"carry across\" and κομίζω \"recover\".")))
 
 (lemma "διάκενος" (sense insubstantial (gloss "insubstantial") (why "(LXX, supplied.) Empty through and through, without substance: ἡ δὲ ψυχὴ ἡμῶν προσώχθισεν ἐν τῷ ἄρτῳ τῷ διακένῳ (Numbers 21:5), the people's complaint of the manna. \"Insubstantial\" keeps it apart from κενός \"empty\".")))
@@ -357,7 +403,8 @@
 
 (lemma "διακούω" (sense hear-out (verb "hear out" "heard out" "heard out") (gloss "hear out" "heard out" "hears out" "hearing out") (why "To hear through to the end, give a full hearing, as a judge does (Deuteronomy 1:16 Διακούετε ἀνὰ μέσον τῶν ἀδελφῶν ὑμῶν; Acts 23:35 Διακούσομαί σου, Felix to Paul). \"Hear out\" keeps it apart from ἀκούω \"hear\" and εἰσακούω \"hearken\".")))
 
-(lemma "διακρίνω" (sense judge-between (verb "judge between" "judged between" "judged between") (gloss "judge between" "judged between" "judges between" "judging between") (why "To separate, distinguish, decide between parties (Exodus 18:16, διακρίνω ἕκαστον, Moses deciding each case; 1 Corinthians 6:5; Acts 15:9). \"Judge between\" keeps it apart from κρίνω \"judge\"; the middle \"doubt\" (Matthew 21:21) will be its own sense.")))
+(lemma "διακρίνω" (sense judge-between (verb "judge between" "judged between" "judged between") (gloss "judge between" "judged between" "judges between" "judging between") (why "To separate, distinguish, decide between parties (Exodus 18:16, διακρίνω ἕκαστον, Moses deciding each case; 1 Corinthians 6:5; Acts 15:9). \"Judge between\" keeps it apart from κρίνω \"judge\"; the middle \"doubt\" (Matthew 21:21) will be its own sense."))
+  (sense debate (voice active) (actor person) (gloss "debate" "debated" "debates" "debating") (why "(LXX sense, supplied.) The middle/passive with πρός, to dispute, contend in judgment with someone: of God with Israel in the wilderness, διακριθήσομαι πρὸς ὑμᾶς ἐκεῖ πρόσωπον κατὰ πρόσωπον, ὃν τρόπον διεκρίθην πρὸς τοὺς πατέρας ὑμῶν (Ezekiel 20:35-36); Acts 11:2 διεκρίνοντο πρὸς αὐτόν. The passive form is rendered active. \"Debate\" because \"contend\" (ἀντικρίνω), \"dispute\" (κρίνω), \"plead\" (δικάζω) and \"argue\" (διελέγχω) are taken. Chosen in the form rows διακριθήσομαι, διεκρίθην.")))
 
 (lemma "διάκρισις" (sense discernment (gloss "discernment" "discernments") (why "Distinguishing, discerning: ἐπίσταται δὲ διάκρισιν νεφῶν (Job 37:16); Romans 14:1, 1 Corinthians 12:10 διακρίσεις πνευμάτων, Hebrews 5:14 πρὸς διάκρισιν καλοῦ τε καὶ κακοῦ. \"Discernment\" because διαστολή has \"distinction\".")))
 
@@ -394,9 +441,15 @@
 (lemma "διαμαρτύρομαι" (sense warn (dative "") (gloss "warn" "warned" "warns" "warning") (why "(LXX form supplied.) To call to witness, protest, warn solemnly (Genesis 43:3, Joseph's warning to the brothers; Luke 16:28 ὅπως διαμαρτύρηται αὐτοῖς; Acts 20:24 \"testify solemnly\"). \"Warn\" for the Genesis use; the dative is the one warned. The New Testament's \"testify solemnly\" may become its own sense."))
   (sense call-to-witness (verb "call to witness" "called to witness" "called to witness") (gloss "call to witness" "called to witness" "calls to witness" "calling to witness") (why "(LXX.) With an accusative of the witnesses: to call them to witness, the dative being the ones they witness to (Deuteronomy 30:19 διαμαρτύρομαι ὑμῖν σήμερον τόν τε οὐρανὸν καὶ τὴν γῆν, \"I call to witness to you today both the heaven and the earth\"; also 4:26). \"Warn\" there would make heaven and earth the ones warned. Chosen by word override where the accusative names the witnesses.")))
 
+(lemma "διαμάχομαι" (sense fight-through (intransitive) (dative "with") (verb "fight through" "fought through" "fought through") (gloss "fight through" "fought through" "fights through" "fighting through") (why "(LXX, supplied.) To fight it out, contend hard (διά + μάχομαι \"fight\"): ἐπιστρέψω διαμάχεσθαι μετὰ τοῦ στρατηγοῦ βασιλέως τῶν Περσῶν (Old Greek, Daniel 10:20); Acts 23:9 διεμάχοντο, the scribes contending. \"Fight through\" keeps μάχομαι's \"fight\" and marks the διά, as διανοέομαι \"think through\"; ἀντικρίνω has \"contend\".")))
+
+(lemma "διαμελίζω" (sense tear-limb-from-limb (verb "tear limb from limb" "tore limb from limb" "torn limb from limb") (gloss "tear limb from limb" "tore limb from limb" "torn limb from limb" "tears limb from limb" "tearing limb from limb") (why "(LXX, supplied.) To dismember, tear apart limb by limb (διά + μελίζω \"dismember\", μέλος \"limb\"): whoever blasphemes the God of Shadrach, Meshach and Abednego διαμελισθήσεται (Old Greek, Daniel 3:29), \"will be torn limb from limb\". Kept apart from μελίζω \"dismember\" and κόπτω \"cut to pieces\".")))
+
 (lemma "διαμένω" (sense remain-throughout (intransitive) (verb "remain throughout" "remained throughout" "remained throughout") (gloss "remain throughout" "remained throughout" "remains throughout" "remaining throughout") (why "(LXX form supplied.) To remain through to the end, continue (διά + μένω): ἐθεμελίωσας τὴν γῆν καὶ διαμένει (Psalm 118:90, 89, 91); Luke 1:22; Hebrews 1:11; 2 Peter 3:4. \"Remain\" is καταμένω's, \"continue\" διατελέω's, \"abide\" παραμένω's, \"persist\" ἐμμένω's, \"endure\" another lemma's; διά is kept as \"throughout\".")))
 
 (lemma "διαμερίζω" (sense divide-up (gloss "divide up" "divided up" "divides up" "dividing up") (why "To divide up, distribute in parts (Genesis 10:25, in Peleg's days ἡ γῆ διεμερίσθη; Luke 11:17; 23:34; Acts 2:3). \"Divide up\" so as not to share bare \"divide\" with διαιρέω.")))
+
+(lemma "διαμερισμός" (sense allocation (gloss "allocation" "allocations") (why "(LXX form supplied.) A dividing out, distribution into parts (διαμερίζω \"divide up\"): of the tribes' portions of the land, οὗτοι οἱ διαμερισμοὶ αὐτῶν (Ezekiel 48:29); Luke 12:51, οὐχί, λέγω ὑμῖν, ἀλλ’ ἢ διαμερισμόν. \"Allocation\" because \"dividing up\" is its verb's, \"division\" τάγμα's, \"distribution\" διαίρεσις's and \"apportionment\" μερισμός's.")))
 
 (lemma "διαμετρέω" (sense measure-through (verb "measure through" "measured through" "measured through") (gloss "measure through" "measured through" "measures through" "measuring through") (why "(LXX, supplied.) To measure through, measure off in portions (διά + μετρέω \"measure\"): David διεμέτρησεν αὐτοὺς ἐν σχοινίοις (2 Kingdoms 8:2), measuring the Moabites off by lines. \"Measure through\" keeps μετρέω's English and the διά, and keeps it apart from ἐκμετρέω and καταμετρέω \"measure out\".")))
 
@@ -433,7 +486,11 @@
 
 (lemma "διαπαρατηρέω" (sense watch-closely (verb "watch closely" "watched closely" "watched closely") (gloss "watch closely" "watched closely" "watches closely" "watching closely") (why "(LXX, supplied.) Middle deponent: to watch closely and for harm, keep a hostile watch on (διά + παρατηρέω): Ἰωὰβ δὲ καὶ Ἀβεσσὰ ... διεπαρετηροῦντο τὸν Ἀβεννήρ, \"were watching Abner closely\" (2 Kingdoms 3:30). Kept apart from ἐνεδρεύω \"ambush\".")))
 
+(lemma "διαπαρθενεύω" (sense deflower (verb "deflower" "deflowered" "deflowered") (gloss "deflower" "deflowered" "deflowers" "deflowering") (why "(LXX, supplied.) To take a girl's virginity (διά + παρθενεύω, from παρθένος \"virgin\"): ἐκεῖ διεπαρθενεύθησαν (Ezekiel 23:3), καὶ αὐτοὶ διεπαρθένευσαν αὐτήν (23:8).")))
+
 (lemma "διαπαύω" (sense stop (gloss "stop" "stopped" "stops" "stopping") (why "(LXX, supplied.) To make cease, leave off (Leviticus 2:13 οὐ διαπαύσετε ἅλα διαθήκης Κυρίου ἀπὸ θυσιασμάτων ὑμῶν, \"you will not stop salt of covenant ... from your oblations\"). \"Stop\" keeps it apart from παύω \"cease\"; ἐμφράσσω's \"stop up\" is another verb.")))
+
+(lemma "διαπειλέω" (sense menace (dative "") (gloss "menace" "menaced" "menaces" "menacing") (why "(LXX, supplied.) To threaten sharply, warn with threats (διά + ἀπειλέω \"threaten\"), mostly middle; the watchman's task, ἀκούσῃ ἐκ στόματός μου λόγον καὶ διαπειλήσῃ αὐτοῖς παρ’ ἐμοῦ (Ezekiel 3:17). \"Menace\" keeps it apart from ἀπειλέω \"threaten\"; like it, the dative is the object.")))
 
 (lemma "διαπέμπω" (sense send-around (verb "send around" "sent around" "sent around") (gloss "send around" "sent around" "sends around" "sending around") (why "(LXX, supplied.) To send across, send in different directions (διά + πέμπω); middle here: ἀνὴρ σκολιὸς διαπέμπεται κακά (Proverbs 16:28). \"Send around\" because πέμπω has \"dispatch\" and ἐκπέμπω \"send off\".")))
 
@@ -442,6 +499,8 @@
 (lemma "διαπετάννυμι" (sense spread-wide (verb "spread wide" "spread wide" "spread wide") (gloss "spread wide" "spreads wide" "spreading wide") (why "(LXX, supplied.) To spread out across, spread wide (διά + πετάννυμι \"spread\"): διεπέτασεν τὸ ἐπικάλυμμα ἐπὶ πρόσωπον τοῦ λάκκου, the woman hiding David's two messengers (2 Kingdoms 17:19). \"Spread wide\" keeps it apart from ἐκπετάννυμι \"spread out\" and διαχέω \"spread\".")))
 
 (lemma "διαπίπτω" (sense fall-away (intransitive) (verb "fall away" "fell away" "fallen away") (gloss "fall away" "fell away" "fallen away" "falls away" "falling away") (why "(LXX, supplied.) To fall apart, fall away, waste: of the thigh of the woman proved guilty by the water (Numbers 5:21-22, 27, τὸν μηρόν σου διαπεπτωκότα; διαπεσεῖται ὁ μηρὸς αὐτῆς). \"Fall away\" keeps it apart from πίπτω \"fall\" and its other compounds.")))
+
+(lemma "διαπλατύνω" (sense broaden (verb "broaden" "broadened" "broadened") (gloss "broaden" "broadened" "broadens" "broadening") (why "(LXX, supplied.) To make broad throughout, widen (διά + πλατύνω): the side rooms of the temple stepped out ὅπως διαπλατύνηται ἄνωθεν (Ezekiel 41:7), \"so that it may be broadened from above\". \"Broaden\" keeps it apart from ἐμπλατύνω \"widen\" and πλατύνω.")))
 
 (lemma "διαπληκτίζομαι" (sense brawl (intransitive) (gloss "brawl" "brawled" "brawls" "brawling") (why "(LXX, supplied.) To spar, come to blows, brawl (Exodus 2:13, two Hebrew men διαπληκτιζομένους). Acts 7:26 tells the scene with μαχομένοις; \"brawl\" keeps it apart from μάχομαι.")))
 
@@ -454,6 +513,8 @@
 (lemma "διάπρασις" (sense disposal (gloss "disposal" "disposals") (why "(LXX, supplied.) A selling off, disposal by sale: ἐξελεύσεται ἡ διάπρασις αὐτῶν (Leviticus 25:33), the Levites' houses sold off go out in the release. \"Disposal\" because πρᾶσις has \"sale\" and πιπράσκω \"sell\".")))
 
 (lemma "διαπρίω" (sense saw-asunder (verb "saw asunder" "sawed asunder" "sawn asunder") (gloss "saw asunder" "sawed asunder" "sawn asunder" "saws asunder" "sawing asunder") (why "(LXX, supplied.) To saw through, saw asunder (διά + πρίω): David διέπρισεν πρίοσιν, \"sawed asunder with saws\", the people of Rabbah (1 Chronicles 20:3). Acts 5:33; 7:54 use the passive figuratively, \"were cut to the heart\". The verb beside the noun πρίων \"saw\", so the English shares the word.")))
+
+(lemma "διάπτωσις" (sense breakdown (gloss "breakdown") (why "(LXX, supplied.) A falling apart, the noun of διαπίπτω \"fall away\": the Greek's name for the place the Hebrew calls Topheth, κληθήσεται τῷ τόπῳ τούτῳ ... Διάπτωσις (Jeremiah 19:6), ἀπὸ τῆς διαπτώσεως (19:14), beside ὡς τὴν διαπίπτουσαν (19:12). \"Collapse\" is κατάπτωμα's and \"downfall\" πτῶμα's; \"breakdown\" keeps the falling-apart. Swete capitalizes it at 19:6 as a name; rendered as the word. For the owner.")))
 
 (lemma "διάραντος" (sense dappled (gloss "dappled") (why "(LXX, supplied.) Sprinkled all over with spots, dappled (Genesis 30:32, πᾶν διάραντον among the goats). A compound of ῥαντός \"speckled\"; \"dappled\" keeps the two apart.")))
 
@@ -487,8 +548,13 @@
 
 (lemma "διασκορπίζω" (sense disperse (gloss "disperse" "dispersed" "disperses" "dispersing") (why "To scatter abroad, disperse (Numbers 10:35 διασκορπισθήτωσαν οἱ ἐχθροί σου; Matthew 26:31; Luke 1:51; John 11:52). \"Disperse\" keeps it apart from διασπείρω \"scatter\". (LXX form supplied.)")))
 
+(lemma "διασκορπισμός" (sense dispersal (gloss "dispersal" "dispersals") (why "(LXX, supplied.) A scattering abroad, the noun of διασκορπίζω \"disperse\": δώσω αὐτοὺς εἰς διασκορπισμὸν εἰς πάσας τὰς βασιλείας τῆς γῆς (Jeremiah 24:9). \"Dispersal\" because διασπορά has \"dispersion\".")))
+
+(lemma "διασπασμός" (sense tearing (gloss "tearing") (why "(LXX, supplied.) A tearing apart (διασπάω \"tear apart\"): τοὺς κύνας εἰς διασπασμόν (Jeremiah 15:3), the dogs to tear.")))
+
 (lemma "διαστέλλω" (sense part (gloss "part" "parted" "parts" "parting") (why "To set apart, divide, separate (Genesis 25:23, the two peoples \"will be parted\" from Rebekah's womb). \"Part\" keeps it apart from διαχωρίζω \"separate\" and διαιρέω. The New Testament's middle \"give orders, charge\" (Mark 7:36) will be its own sense."))
-  (sense specify (gloss "specify" "specified" "specifies" "specifying") (why "To set out distinctly, define (Genesis 30:28 διάστειλον τὸν μισθόν σου πρὸς μέ, Laban to Jacob: name the wage). \"Part your wage\" would read as sharing it.")))
+  (sense specify (gloss "specify" "specified" "specifies" "specifying") (why "To set out distinctly, define (Genesis 30:28 διάστειλον τὸν μισθόν σου πρὸς μέ, Laban to Jacob: name the wage). \"Part your wage\" would read as sharing it."))
+  (sense forewarn (gloss "forewarn" "forewarned" "forewarns" "forewarning") (why "(LXX sense.) Middle: to give express charge, warn, the sense the New Testament has (Mark 7:36; Acts 15:24); the watchman who οὐ διεστείλω αὐτῷ, did not warn the lawless one (Ezekiel 3:18-21). \"Forewarn\" because παραγγέλλω has \"charge\" and διαμαρτύρομαι \"warn\". Chosen in the form rows of the middle forms.")))
 
 (lemma "διαστρέφω" (sense divert (gloss "divert" "diverted" "diverts" "diverting") (why "To turn aside, twist away (Exodus 5:4 διαστρέφετε τὸν λαόν μου ἀπὸ τῶν ἔργων, \"you divert my people from the works\"). The New Testament's \"pervert\" (Luke 9:41; Acts 13:10; 20:30) becomes a second sense when first needed."))
   (sense pervert (gloss "pervert" "perverted" "perverts" "perverting") (why "To twist out of the right way, pervert; the perfect passive participle, perverted: γενεὰ σκολιὰ καὶ διεστραμμένη (Deuteronomy 32:5), the phrase of Philippians 2:15 and of Luke 9:41 ὦ γενεὰ ἄπιστος καὶ διεστραμμένη. Chosen by override or form row.")))
@@ -512,6 +578,8 @@
 (lemma "διατείνω" (sense stretch-across (verb "stretch across" "stretched across" "stretched across") (gloss "stretch across" "stretched across" "stretches across" "stretching across") (why "(LXX, supplied.) To stretch out to full length (διά + τείνω): σχοινία διέτειναν παγίδας τοῖς ποσίν μου (Psalm 139:6), cords stretched as snares. \"Across\" renders the διά- and keeps it apart from ἐκτείνω \"stretch out\" and ἀποτείνω.")))
 
 (lemma "διατελέω" (sense continue (gloss "continue" "continued" "continues" "continuing") (why "To carry through to the end, continue, keep on, with a participle (Deuteronomy 9:7, ἀπειθοῦντες διετελεῖτε, \"disobeying you were continuing\"; Acts 27:33 ἄσιτοι διατελεῖτε). (LXX form supplied.)")))
+
+(lemma "διατήκω" (sense melt-through (verb "melt through" "melted through" "melted through") (gloss "melt through" "melted through" "melts through" "melting through") (why "(LXX, supplied.) To melt through, dissolve utterly (διά + τήκω): ἐπέβλεψεν, καὶ διετάκη ἔθνη (Habakkuk 3:6), nations melting before God's look. \"Melt through\" because τήκω has \"melt\", ἐκτήκω \"melt away\" and διαλύω \"dissolve\".")))
 
 (lemma "διατηρέω" (sense maintain (gloss "maintain" "maintained" "maintains" "maintaining") (why "To keep carefully, keep up (Genesis 17:9-10, the covenant; Luke 2:51; Acts 15:29). \"Maintain\" keeps it apart from τηρέω \"keep\" and φυλάσσω \"guard\".")))
 
@@ -560,7 +628,13 @@
 
 (lemma "διαφλέγω" (sense burn-through (verb "burn through" "burned through" "burned through") (gloss "burn through" "burned through" "burns through" "burning through") (why "(LXX, supplied.) To burn through, set ablaze throughout (διά + φλέγω): ὡσεὶ πῦρ ὃ διαφλέξει δρυμόν (Psalm 82:15). \"Through\" renders the διά and keeps it apart from φλέγω \"flare\", καίω \"burn\" and κατακαίω \"burn up\".")))
 
+(lemma "διαφορέω" (sense ransack (gloss "ransack" "ransacked" "ransacks" "ransacking") (why "(LXX, supplied.) To carry off this way and that, plunder (διά + φορέω): οἱ διαφοροῦντές σε εἰς διαφόρημα (Jeremiah 30:16). \"Ransack\" because διαρπάζω has \"plunder\" and ἀποφέρω \"carry off\".")))
+
+(lemma "διαφόρημα" (sense takings (gloss "takings") (why "(LXX, supplied.) What is carried off, plunder, the noun of διαφορέω \"ransack\": εἰς διαφόρημα (Jeremiah 30:16). \"Takings\" because προνομή has \"booty\", καταπρονομεύω \"loot\", σκῦλον \"spoil\" and διαρπάζω \"plunder\". For the owner.")))
+
 (lemma "διάφορος" (sense different (gloss "different") (why "Differing, of another kind: τὸν ἀμπελῶνά σου οὐ κατασπερεῖς διάφορον, sowing the vineyard with seed of a different kind (Leviticus 19:19); Romans 12:6; Hebrews 1:4.")))
+
+(lemma "διαφόρως" (sense differently (gloss "differently") (why "(LXX, supplied.) In a different way, the adverb of διάφορος \"different\": the fourth beast διαφόρως χρώμενον παρὰ πάντα τὰ πρὸ αὐτοῦ θηρία (Old Greek, Daniel 7:7), \"behaving differently beside all the beasts before it\".")))
 
 (lemma "διαφυλάσσω" (sense preserve (gloss "preserve" "preserved" "preserves" "preserving") (why "To guard carefully, keep safe (Genesis 28:15, 20, God keeping Jacob on the road; Luke 4:10 quotes Psalm 91:11). \"Preserve\" keeps it apart from φυλάσσω \"guard\".")))
 
@@ -588,6 +662,8 @@
 
 (lemma "διγομία"(sense double-load (gloss "double load" "double loads") (why "(LXX, supplied.) Apparently a double load, the pair of packs a beast carries (δι- \"two\" + γόμος \"load\"): εἰς τί ἐκάθισαν ἀνὰ μέσον τῆς διγομίας (Judges 5:16). The sense is not certain; \"double load\" follows the word's parts. Open question for the owner.")))
 
+(lemma "διδακτός" (sense taught (gloss "taught") (why "Taught, instructed, the verbal adjective of διδάσκω: πάντας τοὺς υἱούς σου διδακτοὺς θεοῦ (Isaiah 54:13), quoted in John 6:45 ἔσονται πάντες διδακτοὶ θεοῦ; 1 Corinthians 2:13. It shares \"taught\" with διδάσκω \"teach\" on purpose, as the same word's adjective, so the quotation reads alike in both testaments. (LXX form supplied.)")))
+
 (lemma "διδασκαλία" (sense doctrine (gloss "doctrine" "doctrines") (why "(LXX form supplied.) What is taught, teaching (Proverbs 2:17 ἡ ἀπολείπουσα διδασκαλίαν νεότητος; Matthew 15:9; 1 Timothy 4:6). \"Doctrine\" because διδάσκω's -ing form is \"teaching\" and παράγγελμα has \"instruction\".")))
 
 (lemma "διδάσκαλος" (sense teacher (person) (gloss "teacher" "teachers" "teacher's") (why "A teacher: the king told τῷ διδασκάλῳ αὐτοῦ, his teacher, to bring the books of records (Esther 6:1); in the NT the common address to Jesus, Διδάσκαλε (Matthew 8:19; John 1:38, \"which translated means Teacher\").")))
@@ -610,6 +686,10 @@
 (lemma "διεγγυάω" (sense mortgage (gloss "mortgage" "mortgaged" "mortgages" "mortgaging") (why "(LXX, supplied.) To give as security, pledge (διά + ἐγγυάω): Ἀγροὶ ἡμῶν καὶ ἀμπελῶνες ἡμῶν ... ἡμεῖς διεγγυῶμεν, the people's fields given as security for grain (2 Esdras 15:3, Nehemiah 5:3). \"Mortgage\", since \"pledge\" is the noun ἀρραβών.")))
 (lemma "διεγείρω" (sense arouse (verb "arouse" "aroused" "aroused") (gloss "arouse" "aroused" "arouses" "arousing") (why "To rouse thoroughly, wake up (διά + ἐγείρω): διεγερθεὶς Μαρδοχαῖος (Esther A:11), roused from his dream; Mark 4:39; 2 Peter 1:13. \"Arouse\" because ἐγείρω has \"wake\" and ἐκκινέω \"rouse\".")))
 (lemma "διεκβάλλω" (sense run-out-through (intransitive) (verb "run out through" "ran out through" "run out through") (gloss "run out through" "ran out through" "runs out through" "running out through") (why "(LXX, supplied.) To go out through, of a border line (διά + ἐκ + βάλλω): καὶ διεκβαλεῖ ἕως φάραγγος Αἰγύπτου (Joshua 15:4, 7, 11; 16:7), διεκβάλλει (15:9). \"Run out through\" as a border runs; kept apart from διατρέχω \"run through\" and ἐκβάλλω's border sense \"run out\". Intransitive.")))
+
+(lemma "διεκβολή" (sense way-out (plural "ways out") (gloss "way out" "ways out") (why "(LXX, supplied.) A way out, passage through (διά + ἐκβάλλω): ἐπὶ πᾶσαν διεκβολὴν ἐν τῇ ἐρήμῳ ἦλθον ταλαιπωροῦντες (Jeremiah 12:12). \"Outlet\" is διέξοδος's, \"thoroughfare\" δίοδος's and \"passage\" πάροδος's, so \"way out\".")))
+
+(lemma "διελέγχω" (sense argue (voice active) (gloss "argue" "argued" "argues" "arguing") (why "(LXX, supplied.) To argue a case through, dispute it out; the passive is used as a deponent, so it is rendered active: δεῦτε διελεγχθῶμεν, λέγει Κύριος (Isaiah 1:18), \"come, let us argue [it] out\". \"Argue\" keeps it apart from ἐλέγχω \"reprove\", ἐξελέγχω \"convict\", διαλέγομαι \"converse\" and διαλογίζομαι \"reason\".")))
 
 (lemma "διεμβάλλω" (sense throw-through (verb "throw through" "threw through" "thrown through") (gloss "throw through" "threw through" "thrown through" "throws through" "throwing through") (why "(LXX, supplied.) To throw in through, insert (Exodus 40:18, διενέβαλεν τοὺς μοχλούς, the bars run through the rings of the boards). \"Throw through\" follows ἐμβάλλω \"throw in\".")))
 
@@ -642,7 +722,8 @@
 (lemma "διϊκνέομαι" (sense reach-through (intransitive) (verb "reach through" "reached through" "reached through") (gloss "reach through" "reached through" "reaches through" "reaching through") (why "To go through, reach through (Exodus 26:28, the middle bar διικνείσθω from one quarter of the tabernacle to the other; Hebrews 4:12, the word piercing through, διϊκνούμενος). Swete prints διικνείσθω without the diaeresis.")))
 
 (lemma "διΐστημι" (sense stand-apart (intransitive) (verb "stand apart" "stood apart" "stood apart") (gloss "stand apart" "stood apart" "stands apart" "standing apart") (why "Intransitive second aorist: to stand apart, part (Exodus 15:8, the water stood apart; Luke 24:51 διέστη ἀπ’ αὐτῶν; Acts 27:28). Built on ἵστημι \"stand\"."))
-  (sense set-at-odds (verb "set at odds" "set at odds" "set at odds") (gloss "set at odds" "sets at odds" "setting at odds") (why "(LXX sense.) Transitive, to set apart, divide people: διίστησιν φίλους καὶ οἰκείους (Proverbs 17:9). \"Set at odds\" because διαχωρίζω has \"separate\", ἀλλοτριόω \"estrange\" and σχίζω \"split\".")))
+  (sense set-at-odds (verb "set at odds" "set at odds" "set at odds") (gloss "set at odds" "sets at odds" "setting at odds") (why "(LXX sense.) Transitive, to set apart, divide people: διίστησιν φίλους καὶ οἰκείους (Proverbs 17:9). \"Set at odds\" because διαχωρίζω has \"separate\", ἀλλοτριόω \"estrange\" and σχίζω \"split\"."))
+  (sense put-apart (verb "put apart" "put apart" "put apart") (gloss "put apart" "puts apart" "putting apart") (why "(LXX sense.) Transitive, of things: to set apart into portions; the prophet's shaved hair, λήμψῃ ζυγὸν σταθμίων καὶ διαστήσεις αὐτούς (Ezekiel 5:1). \"Set at odds\" is for people; \"put apart\" because διαιρέω has \"divide\", διαστέλλω \"part\" and ἀφορίζω \"set apart\". Chosen in the form row.")))
 
 (lemma "δικάζω" (sense judge (middle plead) (gloss "judge" "judged" "judges" "judging") (why "(LXX, supplied.) To give judgment, judge, the verb of δίκη and δικαστής \"magistrate\": καὶ ἐδίκαζεν Σαμουὴλ τοὺς υἱοὺς Ἰσραήλ \"and Samuel was judging the sons of Israel\" (1 Kingdoms 7:6, 15-17); κατάστησον ... βασιλέα δικάζειν ἡμᾶς (8:5). For the owner: \"judge\" is also κρίνω's English; no other plain English verb says it (\"adjudge\" does not take a person), so the two share it and the Greek on hover tells them apart."))
   (sense plead (actor person) (gloss "plead" "pleaded" "pleads" "pleading") (why "(LXX, supplied.) The middle, to go to law, plead a case, contend for someone: Μὴ ὑμεῖς νῦν δικάζεσθε ὑπὲρ τοῦ Βάαλ; ... εἰ θεός ἐστιν, δικαζέσθω αὐτῷ (Judges 6:31), Joash's answer to the men of the city; Δικασάσθω ἐν αὐτῷ ὁ Βάαλ (6:32). The judge sense's (middle plead) field gives it to every middle form.")))
@@ -668,7 +749,10 @@
 (lemma "δικτυωτός" (sense netted (gloss "netted") (why "(LXX, supplied.) Made like a net (δίκτυον), netted, latticed (Exodus 27:4, the altar's grate ἔργῳ δικτυωτῷ, \"by netted work\"; 38)."))
   (sense lattice (gloss "lattice" "lattices") (why "(LXX sense, supplied.) Used as a noun, the latticed thing, a lattice window: Ahaziah fell διὰ τοῦ δικτυωτοῦ τοῦ ἐν τῷ ὑπερῴῳ αὐτοῦ (4 Kingdoms 1:2). Chosen by form row.")))
 
-(lemma "δίκη" (sense justice (dative "by") (gloss "justice") (why "Justice, right, and the penalty it exacts (Exodus 21:20, δίκῃ ἐκδικηθήτω, \"let him be avenged by justice\"; Acts 28:4; 2 Thessalonians 1:9; Jude 7). Kept apart from δικαιοσύνη \"righteousness\". (LXX form supplied.)")))
+(lemma "δίκη" (sense justice (dative "by") (gloss "justice") (why "Justice, right, and the penalty it exacts (Exodus 21:20, δίκῃ ἐκδικηθήτω, \"let him be avenged by justice\"; Acts 28:4; 2 Thessalonians 1:9; Jude 7). Kept apart from δικαιοσύνη \"righteousness\". (LXX form supplied.)"))
+  (sense cause (gloss "cause" "causes") (why "(LXX sense, supplied.) A case at law, a cause pleaded: Ἐδίκασας, Κύριε, τὰς δίκας τῆς ψυχῆς μου (Lamentations 3:58), \"you judged the causes of my soul\"; \"justices\" would not say it.")))
+
+(lemma "διμερής" (sense two-part (gloss "two-part") (why "(LXX, supplied.) Of two parts, divided in two (δι- + μέρος \"part\"): of the feet of clay and iron, βασιλεία ἄλλη διμερὴς ἔσται ἐν αὐτῇ (Old Greek, Daniel 2:41), where Theodotion has βασιλεία διῃρημένη \"divided\" (διαιρέω).")))
 
 (lemma "δίμετρον" (sense double-measure (gloss "double measure" "double measures") (why "(LXX, supplied.) A double measure (δι- + μέτρον \"measure\"): δίμετρον κριθῶν σίκλου, \"double measure of barleys for shekel\" (4 Kingdoms 7:1, 16), beside μέτρον σεμιδάλεως.")))
 
@@ -679,6 +763,8 @@
 (lemma "διοδεύω" (sense travel-through (gloss "travel through" "traveled through" "travels through" "traveling through") (why "To travel through, pass along (Genesis 12:6; Luke 8:1; Acts 17:1). \"Travel through\" keeps it apart from διέρχομαι \"go through\".")))
 
 (lemma "δίοδος" (sense thoroughfare (gloss "thoroughfare" "thoroughfares") (why "(LXX, supplied.) A way through, a passage or street (διά + ὁδός \"way\"): the spoils are gathered εἰς τὰς διόδους αὐτῆς, into the city's thoroughfares (Deuteronomy 13:16). Kept apart from ὁδός \"way\" and διάβασις \"crossing\".")))
+
+(lemma "διοικέω" (sense control (gloss "control" "controlled" "controls" "controlling") (why "(LXX, supplied.) To manage a household (διά + οἰκέω), and so to administer, govern: Ναβουχοδονοσὸρ βασιλεὺς διοικῶν πόλεις καὶ χώρας (Old Greek, Daniel 3:1). \"Control\" because οἰκονομέω has \"administer\", χειρίζω \"manage\" and others \"govern\" and \"direct\"; its noun διοικητής is \"administrator\". For the owner: \"control\" was chosen only to keep one English word per Greek word.")))
 
 (lemma "διοικητής" (sense administrator (person) (gloss "administrator" "administrators") (why "(LXX, supplied.) One who manages a household or a province (διά + οἰκέω), an administrator, the king's officer: τοῖς διοικηταῖς τοῦ βασιλέως (2 Esdras 8:36, Ezra 8:36), beside the ἔπαρχοι \"governors\" beyond the river. \"Administrator\" keeps it apart from οἰκονόμος and ἔπαρχος.")))
 (lemma "διοικοδομέω" (sense build-through (verb "build through" "built through" "built through") (gloss "build through" "built through" "builds through" "building through") (why "(LXX, supplied.) To build through, build across (διά + οἰκοδομέω \"build\"): δεῦτε καὶ διοικοδομήσωμεν τὸ τεῖχος Ἰερουσαλήμ (2 Esdras 12:17, Nehemiah 2:17). Kept apart from οἰκοδομέω \"build\", ἀνοικοδομέω \"rebuild\" and κατοικοδομέω \"build up\".")))
@@ -693,10 +779,15 @@
 
 (lemma "διορύσσω" (sense dig-through (verb "dig through" "dug through" "dug through") (gloss "dig through" "dug through" "digs through" "digging through") (why "(LXX form supplied.) To dig through a wall, break in: διώρυξεν ἐν σκότει οἰκίας (Job 24:16); Matthew 6:19-20 κλέπται διορύσσουσιν; 24:43.")))
 
+(lemma "Διόσπολις" (sense name (gloss "Diospolis") (why "(LXX, supplied.) ποιήσω ἐκδίκησιν ἐν Διοσπόλει (Ezekiel 30:14; 30:16), where the Hebrew has No (No-Amon, Thebes). Διόσπολις, \"city of Zeus\", is the Greek name of Egyptian Thebes, a different name from the Hebrew, so the English follows the Greek, as Αἰθιοπία for Cush. Declined (dative). No New Testament form. For the owner.")))
+
 (lemma "διότι" (sense since (gloss "since") (why "Because, since: διὰ τοῦτο ὅτι (Genesis 5:24, quoted in Hebrews 11:5; Luke 1:13). \"Since\" to keep it apart from ὅτι \"because\"."))
-  (sense why (gloss "why") (why "(LXX sense, supplied.) Opening a direct question, διότι is διὰ τί, \"for what?\", why: Διότι ᾐσχύνθη ἅρμα αὐτοῦ; διότι ἐχρόνισαν πόδες ἁρμάτων αὐτοῦ; (Judges 5:28), Sisera's mother at the window. \"Why\" is shared with τί, the plain interrogative; the Greek on hover tells them apart.")))
+  (sense why (gloss "why") (why "(LXX sense, supplied.) Opening a direct question, διότι is διὰ τί, \"for what?\", why: Διότι ᾐσχύνθη ἅρμα αὐτοῦ; διότι ἐχρόνισαν πόδες ἁρμάτων αὐτοῦ; (Judges 5:28), Sisera's mother at the window. \"Why\" is shared with τί, the plain interrogative; the Greek on hover tells them apart."))
+  (sense that (gloss "that") (why "(LXX sense, supplied.) After a verb of knowing, διότι introduces what is known, as ὅτι does: καὶ γνώσονται διότι ἐγὼ Κύριος, \"and they will know that I [am] [the] Lord\" (Ezekiel 13:9, 14; 14:23). \"Since\" there would turn the content into a reason. \"That\" is shared with ὅτι; the Greek on hover tells them apart. Chosen by word override.")))
 
 (lemma "δίπηχυς" (sense two-cubit (gloss "two-cubit") (why "(LXX, supplied.) Two cubits long or high (δίς + πῆχυς \"cubit\"): the quail lay ὡσεὶ δίπηχυ ἀπὸ τῆς γῆς, \"as two-cubit from the earth\" (Numbers 11:31).")))
+
+(lemma "διπλασιάζω" (sense redouble (gloss "redouble" "redoubled" "redoubles" "redoubling") (why "(LXX, supplied.) To double, make twofold (διπλάσιος \"twofold\"): καὶ διπλασίασον ῥομφαίαν (Ezekiel 21:14), \"and redouble sword\". \"Redouble\" because διπλοῦς has \"double\" and διπλασιασμός \"doubling\".")))
 
 (lemma "διπλασιασμός" (sense doubling (gloss "doubling" "doublings") (why "(LXX, supplied.) A doubling: ἔδωκεν δὲ ὁ κύριος διπλᾶ ... εἰς διπλασιασμόν (Job 42:10). Kept apart from διπλοῦς \"double\".")))
 
@@ -713,6 +804,8 @@
 (lemma "δισχίλιοι" (sense two-thousand (gloss "two thousand") (why "The numeral two thousand (Numbers 4:36, 40, the Kohathite and Gershonite totals; Mark 5:13 ὡς δισχίλιοι, the swine).")))
 
 (lemma "διτάλαντον" (sense double-talent (gloss "double talent" "double talents") (why "(LXX, supplied.) A weight of two talents (δι- + τάλαντον): Λάβε διτάλαντον ἀργυρίου (4 Kingdoms 5:23), Naaman to Gehazi. \"Double talent\" as διγομία is \"double load\".")))
+
+(lemma "διυλίζω" (sense clarify (verb "clarify" "clarified" "clarified") (gloss "clarify" "clarified" "clarifies" "clarifying") (why "To strain through, filter (Matthew 23:24): οἱ πίνοντες τὸν διυλισμένον οἶνον (Amos 6:6), wine strained clear. \"Clarify\" because διηθέω has \"filter\" and τείνω \"strain\".")))
 
 (lemma "διυφαίνω"(sense weave-through (verb "weave through" "wove through" "woven through") (gloss "weave through" "wove through" "woven through" "weaves through" "weaving through") (why "(LXX, supplied.) To weave through, interweave (διά + ὑφαίνω \"weave\"): the opening of the undergarment διυφασμένον in the middle, \"woven through\" (Exodus 39:23). \"Through\" renders the δια-, as διανήθω \"spin through\". Tabernacle term.")))
 
@@ -734,6 +827,8 @@
 
 (lemma "διωγμός" (sense pursuit (gloss "pursuit" "pursuits") (why "A chasing, pursuit, the noun of διώκω \"pursue\": διωγμὸς δὲ ἀσεβοῦς εἰς θάνατον (Proverbs 11:19). In the New Testament it is the pursuit of believers, persecution (Matthew 13:21, Acts 8:1); \"pursuit\" keeps the one word with διώκω. For the owner: \"persecution\" as an NT sense.")))
 
+(lemma "διωθέω" (sense shove (gloss "shove" "shoved" "shoves" "shoving") (why "(LXX, supplied.) To push through, push aside (διά + ὠθέω \"thrust\"); middle, to shove one's way: ἐπὶ ταῖς πλευραῖς καὶ τοῖς ὤμοις ὑμῶν διωθεῖσθε (Ezekiel 34:21), the strong sheep shoving the weak. \"Shove\" keeps it apart from ὠθέω \"thrust\" and ἀπωθέω \"thrust away\"; the διωστήρ is the pole pushed through the rings.")))
+
 (lemma "διώκω" (sense pursue (gloss "pursue" "pursued" "pursues" "pursuing") (why "To pursue, chase; also persecute (Genesis 14:15; Matthew 5:10-12). \"Pursue\" for the chase; \"persecute\" may become its own sense. Kept apart from καταδιώκω \"chase\".")))
 
 (lemma "διχοτομέω" (sense cut-in-two (verb "cut in two" "cut in two" "cut in two") (gloss "cut in two" "cuts in two" "cutting in two") (why "To cut in two (Matthew 24:51; Luke 12:46): of the ram, τὸν κριὸν διχοτομήσεις κατὰ μέλη \"you will cut in two the ram according to limbs\" (Exodus 29:17). The verb of διχοτόμημα \"half\".")))
@@ -746,11 +841,15 @@
 
 (lemma "διωστήρ" (sense pole (gloss "pole" "poles") (why "(LXX, supplied.) A bar thrust through (διωθέω \"push through\"), the pole put through the rings to carry the ark and the table (Exodus 37:4-5, 13-15; 39:35; 40:20). A different Greek word from ἀναφορεύς \"carrying pole\" (25:13-15) and σκυτάλη \"stave\", so plain \"pole\". Tabernacle term.")))
 
+(lemma "δόγμα" (sense decree (gloss "decree" "decrees") (why "(LXX, supplied.) What seems good and is laid down, a decree, ordinance: τὸ δόγμα ἐξῆλθεν (Theodotion, Daniel 2:13; 3:10, 29; 6:8-15, 26); τοῖς Μήδων καὶ Περσῶν δόγμασιν (Old Greek 6:12); Luke 2:1, Caesar's decree; Acts 16:4; 17:7. It shares \"decree\" with its verb δογματίζω, as that entry foresaw; the alignment shows which.")))
+
 (lemma "δογματίζω" (sense decree (gloss "decree" "decreed" "decrees" "decreeing") (why "To lay down a decree (δόγμα); passive, to submit to decrees (Colossians 2:20): εἰ δοκεῖ τῷ βασιλεῖ, δογματισάτω ἀπολέσαι αὐτούς (Esther 3:9). If δόγμα takes \"decree\" (2 Esdras), the verb shares it with its noun.")))
 (lemma "δοκέω" (sense seem (gloss "seem" "seemed" "seems" "seeming") (why "To seem, appear; to think (Genesis 19:14 ἔδοξεν δὲ γελοιάζειν, he seemed to be jesting; Luke 10:36; Acts 25:27). \"Think\" (Matthew 3:9) may become its own sense."))
   (sense deem (gloss "deem" "deemed" "deems" "deeming") (why "To think, suppose, with an accusative and infinitive (Genesis 38:15, Judah ἔδοξεν αὐτὴν πόρνην εἶναι, \"deemed her to be harlot\"; Matthew 3:9; Luke 24:37). \"Deem\" because διανοέομαι has \"think through\" and οἴομαι \"suppose\".")))
 
 (lemma "δοκιμάζω" (sense prove (verb "prove" "proved" "proved") (gloss "prove" "proved" "proves" "proving") (why "(LXX form supplied.) To test and so approve, of metal tried in fire: ὥσπερ δοκιμάζεται ἐν καμίνῳ ἄργυρος καὶ χρυσός (Proverbs 17:3; 27:21); 1 Corinthians 3:13; 1 Peter 1:7; Romans 12:2. \"Prove\" in the old sense of testing, because πειράζω has \"test\".")))
+
+(lemma "δοκιμαστής" (sense assayer (person) (gloss "assayer" "assayers") (why "(LXX, supplied.) A tester of metals (δοκιμάζω \"prove\"): δοκιμαστὴν δέδωκά σε ἐν λαοῖς δεδοκιμασμένοις (Jeremiah 6:27), the prophet set to test the people as metal. \"Assayer\", the trade word, because \"prover\" is not English.")))
 
 (lemma "δοκίμιον" (sense testing (gloss "testing" "testings") (why "A means of testing, a trial, assay: δοκίμιον ἀργύρῳ καὶ χρυσῷ πύρωσις (Proverbs 27:21); James 1:3 τὸ δοκίμιον ὑμῶν τῆς πίστεως; 1 Peter 1:7. \"Testing\" because δοκιμάζω has \"assay\". (LXX form supplied.)")))
 
@@ -763,6 +862,8 @@
 (lemma "δολιόω" (sense deal-deceitfully (verb "deal deceitfully with" "dealt deceitfully with" "dealt deceitfully with") (gloss "deal deceitfully with" "dealt deceitfully with" "deals deceitfully with" "dealing deceitfully with") (why "(LXX, supplied.) To act deceitfully toward someone, the verb of δόλιος: ὅσα δολιοῦσιν ὑμᾶς (Numbers 25:18); Romans 3:13 ταῖς γλώσσαις αὐτῶν ἐδολιοῦσαν, quoting Psalm 5:9. \"Deal deceitfully with\" keeps the root of δόλος \"deceit\".")))
 
 (lemma "δοκός" (sense beam (gloss "beam" "beams") (why "(LXX form supplied.) A beam of timber (Genesis 19:8 ὑπὸ τὴν στέγην τῶν δοκῶν μου, under the roof of my beams; Matthew 7:3-5).")))
+
+(lemma "δολίως" (sense deceitfully (gloss "deceitfully") (why "(LXX, supplied.) The adverb of δόλιος \"deceitful\": πᾶς φίλος δολίως πορεύσεται (Jeremiah 9:4). δολιόω \"deal deceitfully with\" has the same English adverb inside its verb phrase; the adverb is kept to match δόλιος. For the owner.")))
 
 (lemma "δόλος" (sense deceit (dative "with") (gloss "deceit" "deceits") (why "Craft, deceit (Genesis 27:35 μετὰ δόλου; Mark 14:1; John 1:47 ἐν ᾧ δόλος οὐκ ἔστιν, of a true Israelite, against Jacob's deceit here).")))
 
@@ -777,11 +878,15 @@
 
 (lemma "δοξάζω" (sense glorify (gloss "glorify" "glorified" "glorifies" "glorifying") (why "To give glory, glorify; passive, to be glorified (Exodus 15:1, 6, 11, the Lord gloriously glorified; John 17:1-5; Romans 8:30). The verb of δόξα \"glory\". It shares \"glorify\" with ἐνδοξάζω (Exodus 14:4): English has no second plain word, and δοξάζω is the New Testament's word for it.")))
 
+(lemma "δόξασμα" (sense glorification (gloss "glorification" "glorifications") (why "(LXX, supplied.) A thing glorified, an object of glory, from δοξάζω: σωτηρίαν τῷ Ἰσραὴλ εἰς δόξασμα (Isaiah 46:13); κατέρριψεν ... δόξασμα Ἰσραήλ (Lamentations 2:1). \"Glorification\" keeps it apart from δόξα \"glory\" and καύχησις \"glorying\".")))
+
 (lemma "δοξαστός" (sense glorified (gloss "glorified") (why "(LXX, supplied.) The verbal adjective of δοξάζω \"glorify\": glorified, held in glory (Deuteronomy 26:19, ἐποίησέν σε ὀνομαστὸν καὶ καύχημα καὶ δοξαστόν). It shares \"glorified\" with δοξάζω's participle, as the Greek shares the stem; the alignment shows which.")))
 
 (lemma "δορά" (sense pelt (gloss "pelt" "pelts") (why "(LXX, supplied.) A flayed skin, hide, pelt (Genesis 25:25, Esau \"whole as if [a] hairy pelt\"). \"Pelt\" keeps it apart from δέρμα \"skin\" and from the verb \"hide\" (κρύπτω).")))
 
 (lemma "δορατοφόρος" (sense spear-bearer (person) (gloss "spear bearer" "spear bearers") (why "(LXX, supplied.) One carrying a spear (δόρυ \"spear\" + φέρω): υἱοὶ Ἰούδα θυρεωφόροι καὶ δορατοφόροι (1 Chronicles 12:24). \"Spear bearer\", as θυρεοφόρος \"long-shield bearer\".")))
+
+(lemma "δορκάδιον" (sense little-gazelle (plural "little gazelles") (gloss "little gazelle" "little gazelles") (why "(LXX, supplied.) The diminutive of δορκάς \"gazelle\": ὡς δορκάδιον φεῦγον (Isaiah 13:14). \"Little gazelle\" keeps the diminutive, as ἀσπιδίσκη \"little shield\".")))
 
 (lemma "δορκάς" (sense gazelle (gloss "gazelle" "gazelles") (why "(LXX, supplied.) The gazelle, a clean wild animal eaten anywhere without sacrifice (Deuteronomy 12:15, 22 ὡς δορκάδα ἢ ἔλαφον; 14:5). Lower case, the animal; the woman's name Δορκάς of Acts 9:36 (\"Dorcas\", the Greek for Tabitha) is a separate name entry when the New Testament is done.")))
 
@@ -865,6 +970,8 @@
 
 (lemma "δυσκολία" (sense difficulty (gloss "difficulty" "difficulties") (why "(LXX, supplied.) Hardness, perverseness: βασιλεύων ἄνθρωπον ὑποκριτὴν ἀπὸ δυσκολίας λαοῦ (Job 34:30); the adverb δυσκόλως in Mark 10:23.")))
 
+(lemma "δύσκολος" (sense difficult (gloss "difficult") (why "Hard to please, hard (Mark 10:24 πῶς δύσκολόν ἐστιν): ὅτι δύσκολα ἐποίησεν (Jeremiah 49:8). \"Difficult\" because σκληρός has \"hard\" and δυσκολία \"difficulty\" is the noun. (LXX form supplied.)")))
+
 (lemma "δύσκωφος" (sense hard-of-hearing (gloss "hard of hearing") (why "(LXX, supplied.) Badly blunted, hard of hearing (δυσ- + κωφός): Exodus 4:11, \"who made hard of hearing and mute\", beside κωφός. The English follows the parts of the word; which of the Hebrew pair (mute, deaf) the translator meant by each is a question for the owner.")))
 
 (lemma "δυσμενής" (sense malevolent (gloss "malevolent") (why "(LXX, supplied.) Ill-minded, hostile (δυσ- \"ill\" + μένος \"spirit\"): δυσμενῆ λαόν τινα, a certain malevolent people (Esther B.4); οἱ πάλαι καὶ νῦν δυσμενεῖς (B.7). \"Malevolent\" keeps it apart from πολέμιος \"hostile\" and from δυσνοέω \"be ill-disposed\".")))
@@ -873,12 +980,16 @@
 (lemma "δυσνοέω" (sense be-ill-disposed (intransitive) (dative "to") (verb "be ill-disposed" "was ill-disposed" "been ill-disposed") (gloss "be ill-disposed" "was ill-disposed" "were ill-disposed" "is ill-disposed" "are ill-disposed" "being ill-disposed" "been ill-disposed") (why "(LXX, supplied.) To be ill-minded toward (δύσνοος): δυσνοοῦν τοῖς ἡμετέροις πράγμασιν, being ill-disposed to our affairs (Esther B.5). Dative of the object.")))
 (lemma "δυστοκέω" (sense have-hard-labor (verb "have hard labor" "had hard labor" "had hard labor") (gloss "have hard labor" "had hard labor" "has hard labor" "having hard labor") (why "(LXX, supplied.) To be in hard labor, to give birth with difficulty (Genesis 35:16-17, Rachel bearing Benjamin; δυσ- \"ill\" + τόκος \"birth\").")))
 
+(lemma "δύσχρηστος" (sense troublesome (gloss "troublesome") (why "(LXX, supplied.) Hard to use, hard to deal with, a nuisance (δυσ- + χρηστός): Δήσωμεν τὸν δίκαιον ὅτι δύσχρηστος ἡμῖν ἐστιν (Isaiah 3:10). \"Troublesome\" keeps it apart from ταράσσω \"trouble\", whose English forms do not include it.")))
+
 (lemma "Δωδαί" (sense name (person) (gloss "Dodo") (why "(LXX, supplied.) Father of Eleazar, one of the three mighty men (1 Chronicles 11:12). Greek Δωδαί, indeclinable, a spelling of the same name as the Hebrew; traditional English Dodo (as Δουδεί, another man).")))
 (lemma "Δωδάμ" (sense name (gloss "Dodam") (why "(LXX, supplied.) On Naphtali's border, ἕως Δωδάμ (Joshua 19:33), where the Hebrew has Lakkum. The Greek gives a different name, so it is transliterated, Dodam. Indeclinable. For the owner.")))
 
 (lemma "Δωδειά" (sense name (person) (gloss "Dodai") (why "(LXX, supplied.) Over the division of the second month (1 Chronicles 27:4 Δωδειὰ ὁ Ἐκχώχ), the Hebrew Dodai the Ahohite, recognizably the same name. Indeclinable; traditional English Dodai.")))
 
 (lemma "δώδεκα"(sense twelve (gloss "twelve") (why "The numeral twelve (Genesis 5:8; Matthew 10:1).")))
+
+(lemma "δωδεκάμηνος" (sense twelvemonth (gloss "twelvemonth") (why "(LXX, supplied.) Of twelve months; the neuter as a noun, a year's span: μετὰ δωδεκάμηνον (Theodotion, Daniel 4:29), \"after twelvemonth\". \"Twelvemonth\" is the one English word for it and keeps it apart from ἐνιαυτός and ἔτος.")))
 
 (lemma "δωδέκατος" (sense twelfth (gloss "twelfth") (why "(LXX, supplied.) The ordinal \"twelfth\" (Numbers 7:78 Τῇ ἡμέρᾳ τῇ δωδεκάτῃ; Revelation 21:20).")))
 
@@ -891,6 +1002,8 @@
 (lemma "Δωμανά" (sense name (gloss "Domana") (why "(LXX, supplied.) A town of Zebulun whose dwellers were not removed (Judges 1:30 οὐδὲ τοὺς κατοικοῦντας Δωμανά), where the Hebrew has Nahalol: the Greek gives a different name, so the English follows the Greek. For the owner. Indeclinable.")))
 
 (lemma "Δώρ" (sense name (gloss "Dor") (why "(LXX, supplied.) The coastal town Dor (Judges 1:27, 31 τοὺς κατοικοῦντας Δώρ). Indeclinable; traditional English Dor. In 1:31 the Greek has it in Asher's list, where the Hebrew has no Dor.")))
+
+(lemma "δωρεά" (sense bounty (gloss "bounty" "bounties") (why "(LXX, supplied.) A free gift, bounty: the king δοὺς δωρεὰς μεγάλας καὶ πολλάς to Daniel (Daniel 2:48, both texts); τὴν δωρεὰν τῆς οἰκίας σου ἑτέρῳ δός (Theodotion 5:17); χώραν ἀπομεριεῖ εἰς δωρεάν (Old Greek 11:39); John 4:10; Acts 2:38. \"Bounty\" because δῶρον has \"gift\", δόμα \"present\" (beside it in Daniel 5:17) and δόσις \"allowance\"; its accusative used as an adverb is the lemma δωρεάν \"freely\".")))
 
 (lemma "δωρεάν" (sense freely (gloss "freely") (why "As a gift, for nothing, freely (Genesis 29:15, Laban: you will not slave for me δωρεάν; Matthew 10:8; John 15:25 \"without cause\"). The accusative of δωρεά \"gift\" used as an adverb.")))
 

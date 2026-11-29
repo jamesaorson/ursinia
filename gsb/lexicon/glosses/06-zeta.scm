@@ -48,6 +48,8 @@
 (lemma "Ζαθουιά" (sense name (person) (gloss "Zattu") (why "(LXX, supplied.) The family head Zattu: ἀπὸ υἱῶν Ζαθουιά (2 Esdras 10:27; 17:13; 20:14, Ezra 10:27; Nehemiah 7:13; 10:14). Greek Ζαθουιά, indeclinable, the Hebrew Zattu with an added ending; taken as the same name, traditional English Zattu. For the owner.")))
 (lemma "Ζαιθάν" (sense name (person) (gloss "Zethan") (why "(LXX, supplied.) A son of Bilhan, of Benjamin (1 Chronicles 7:10), the Hebrew Zethan. Greek Ζαιθάν, indeclinable; the same name, traditional English Zethan.")))
 
+(lemma "Ζάιν" (sense name (gloss "Zayin") (why "(LXX, supplied.) The Hebrew letter zayin, an acrostic letter heading in Lamentations (1:7; 2:7; 4:7); Swete also spells it Ζάι (3:19). Indeclinable; the traditional English letter name.")))
+
 (lemma "Ζαιρά" (sense name (person) (gloss "Zaira") (why "(LXX, supplied.) 1 Chronicles 4:16 καὶ Ζαιρὰ, where the Hebrew has Tiria. The Greek gives a different name, so it is transliterated, Zaira. Indeclinable. For the owner.")))
 
 (lemma "Ζάκ" (sense name (person) (gloss "Zak") (why "(LXX, supplied.) Son of Mica, of Saul's line (1 Chronicles 8:35-36), where the Hebrew has Ahaz (Ἀχάζ at 9:42). The Greek gives a different name, so the English follows the Greek: Zak. Indeclinable. For the owner.")))
@@ -115,6 +117,8 @@
     (why "To live. The participle is \"living\": ψυχὴ ζῶσα \"living soul\" (Genesis 1:24; 2:7; 1 Corinthians 15:45), οἱ ζῶντες \"the living\" (Genesis 3:20)."))
   (sense make-live (verb "make live" "made live" "made live") (gloss "make live" "made live" "makes live" "making live") (why "(LXX sense.) Causative, with an object: ζῆσόν με, \"make me live\", nine times in Psalm 118 (37, 40, 107, 116, 144, 149, 154, 156, 159; form row ζῆσόν). \"Live me\" is not English; \"keep alive\" is ζωογονέω's and \"quicken\" ζωπυρέω's.")))
 
+(lemma "ζέα" (sense emmer (gloss "emmer") (why "(LXX, supplied.) A husked wheat, emmer, sown at the field's edge: κριθὴν καὶ κέγχρον καὶ ζέαν (Isaiah 28:25). \"Emmer\" keeps it apart from ὄλυρα \"spelt\" and πυρός \"wheat\".")))
+
 (lemma "Ζέβεε" (sense name (person) (gloss "Zebah") (why "(LXX, supplied.) A king of Midian, named with Zalmunna (Judges 8:5 τοῦ Ζέβεε καὶ Σελμανὰ βασιλέων Μαδιάμ; 8:21). Greek Ζέβεε, indeclinable, the same name in Swete's spelling; traditional English Zebah.")))
 
 (lemma "Ζεβούλ" (sense name (person) (gloss "Zebul") (why "(LXX, supplied.) Abimelech's overseer in Shechem (Judges 9:28 καὶ Ζεβούλ, ἐπίσκοπος αὐτοῦ; 9:30-41). Greek Ζεβούλ, indeclinable; traditional English Zebul.")))
@@ -175,7 +179,11 @@
 
 (lemma "ζητέω" (sense seek (gloss "seek" "sought" "seeks" "seeking") (verb "seek" "sought" "sought") (why "To seek, look for (Genesis 19:11 ζητοῦντες τὴν θύραν; 37:15-16; Matthew 2:13; 7:7).")))
 
+(lemma "ζιβύνη" (sense pike (gloss "pike" "pikes") (why "(LXX, supplied.) A hunting spear (Jeremiah 6:23 τόξον καὶ ζιβύνην κρατήσουσιν). \"Pike\" because \"spear\" is δόρυ, \"javelin\" γαῖσος, \"lance\" σειρομάστης and \"spearhead\" λόγχη.")))
+
 (lemma "Ζιζά" (sense name (person) (gloss "Zizah") (why "(LXX, supplied.) A son of Shimei the Gershonite (1 Chronicles 23:10-11), where the Hebrew has Zina at 23:10 and Zizah at 23:11; the Greek has Ζιζά both times, indeclinable; traditional English Zizah.")))
+
+(lemma "Ζόγορ" (sense name (gloss "Zoar") (why "(LXX, supplied.) ἀπὸ Ζόγορ ἕως Ὡρωνάιμ (Jeremiah 48:34), the Hebrew Zoar; Greek Ζόγορ, indeclinable, as Ζόγορα: traditional English Zoar.")))
 
 (lemma "Ζόγορα" (sense name (gloss "Zoar") (why "(LXX, supplied.) Genesis 13:10, Swete's Ζόγορα for the town the Hebrew calls Zoar; traditional English Zoar. Genesis 14:2, 8 spells it Σήγωρ, also \"Zoar\": two Greek spellings of one name.")))
 
@@ -191,6 +199,8 @@
 
 (lemma "ζυγόω" (sense couple (gloss "couple" "coupled" "couples" "coupling") (why "(LXX, supplied.) To join as with a yoke (ζυγός), couple, bind together with crossbeams: the porch of the columns ἐν πλάτει ἐζυγωμένα (3 Kingdoms 7:6). \"Couple\" because \"yoke\" is ζυγός's and ζεύγνυμι's.")))
 
+(lemma "ζῦθος" (sense beer (gloss "beer") (why "(LXX, supplied.) Barley beer, the Egyptian drink: οἱ ποιοῦντες τὸν ζῦθον (Isaiah 19:10).")))
+
 (lemma "ζύμη" (sense leaven (gloss "leaven") (why "Leaven, sourdough (Exodus 12:15, 19; 13:3, 7; Matthew 13:33; 16:6; 1 Corinthians 5:6). ἄζυμος, unleavened, is its negative.")))
 
 (lemma "ζυμίτης" (sense leaven-made (gloss "leaven-made") (why "(LXX, supplied.) Made with ζύμη \"leaven\", of bread: ἐπ’ ἄρτοις ζυμίταις, the leavened loaves with the sacrifice of laudation (Leviticus 7:13). \"Leaven-made\" because \"leavened\" is ζυμωτός's and \"ferment\" ζυμόω's.")))
@@ -202,6 +212,8 @@
 (lemma "Ζωάβ" (sense name (person) (gloss "Zoab") (why "(LXX, supplied.) καὶ υἱοὶ Ζωάβ (1 Chronicles 4:20), where the Hebrew has Ben-zoheth. The Greek gives a different name, so it is transliterated, Zoab. Indeclinable. For the owner.")))
 
 (lemma "Ζωάν" (sense name (person) (gloss "Zoan") (why "(LXX, supplied.) υἱοὶ Σεεί· Ζωάν (1 Chronicles 4:20), where the Hebrew has Zoheth. The Greek lacks the final θ, so it is transliterated, Zoan (the spelling of the Egyptian city's traditional English; another name). Indeclinable. For the owner.")))
+
+(lemma "ζωγραφέω" (sense portray (gloss "portray" "portrayed" "portrays" "portraying") (why "(LXX, supplied.) To paint from life, depict (ζῷον + γράφω): ἐπὶ τῶν χειρῶν μου ἐζωγράφηκά σου τὰ τείχη (Isaiah 49:16). \"Portray\" keeps it apart from στιμίζω \"paint\" (the eyes) and γράφω \"write\".")))
 
 (lemma "ζωγρεία" (sense live-capture (gloss "live capture" "live captures") (why "(LXX, supplied.) A taking alive (ζωός + ἀγρέω), and so one taken alive, a survivor kept as prisoner: Deuteronomy 2:34 οὐ κατελίπομεν ζωγρείαν, after the ban on Sihon's cities. The verb ζωγρέω \"catch alive\" is Luke 5:10. \"Live capture\" keeps the word's own image.")))
 
@@ -237,5 +249,7 @@
 (lemma "ζωόω" (sense enliven (gloss "enliven" "enlivened" "enlivens" "enlivening") (why "(LXX, supplied.) To make alive, give life (ζωή \"life\"): καὶ ζωώσεις ἡμᾶς, καὶ τὸ ὄνομά σου ἐπικαλεσόμεθα (Psalm 79:19). \"Enliven\" keeps it apart from ζωοποιέω \"make alive\", ζωογονέω \"keep alive\" and the causative ζάω.")))
 
 (lemma "ζωπυρέω" (sense quicken (gloss "quicken" "quickened" "quickens" "quickening") (why "(LXX, supplied.) To kindle into life, bring back to life (ζωός \"alive\" + πῦρ \"fire\"): the woman ἧς ἐζωπύρησεν τὸν υἱόν (4 Kingdoms 8:1, 5), whose son Elisha raised. \"Quicken\" keeps it apart from ἀναζωπυρέω \"rekindle\", ἀναψύχω \"revive\" and ζωοποιέω \"make alive\".")))
+
+(lemma "ζῶσις" (sense girding (gloss "girding" "girdings") (why "(LXX, supplied.) A girding, the act of putting on a belt (verbal noun of ζώννυμι \"gird\"): ζῶσιν σάκκων (Isaiah 22:12), the girding on of sackcloth in mourning. \"Girding\" is also the participle of ζώννυμι's gloss; the noun is its cognate, so the shared English is deliberate.")))
 
 (lemma "Ζωσάρα" (sense name (person) (gloss "Zosara") (why "(LXX, supplied.) Haman's wife (Esther 5:10, 14; 6:13), where the Hebrew has Zeresh. The Greek name is not the Hebrew one, so the English follows the Greek (rule 8), transliterated: Zosara. Declined as a feminine of the first declension (-αν, -ᾳ). For the owner.")))

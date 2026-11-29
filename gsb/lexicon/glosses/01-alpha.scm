@@ -14,6 +14,8 @@
 (lemma "Ἀβαλών" (sense name (person) (gloss "Abdon") (why "(LXX, supplied.) Firstborn of the father of Gibeon (1 Chronicles 8:30; Σαβαδών at 9:36). Greek Ἀβαλών, indeclinable, the Hebrew Abdon with λ for δ; read as the same name, traditional English Abdon. For the owner.")))
 (lemma "Ἀβανά"(sense name (gloss "Abana") (why "(LXX, supplied.) A river of Damascus that Naaman sets above the waters of Israel, οὐχὶ ἀγαθὸς Ἀβανὰ καὶ Ἀφαρφὰ ποταμοὶ Δαμασκοῦ (4 Kingdoms 5:12). Greek Ἀβανά, indeclinable, the same name as the Hebrew; traditional English Abana.")))
 
+(lemma "Ἁβανά" (sense name (gloss "Habana") (why "(LXX, supplied.) The name given to the high places in Ezekiel 20:29, Τίς ἐστιν ἁβανὰ ... καὶ ἐπεκάλεσαν τὸ ὄνομα αὐτοῦ Ἁβανά, where the Hebrew has habbamah, \"the high place\" (English tradition Bamah). Greek Ἁβανά, indeclinable, with rough breathing, is a different form from Βαμά \"Bamah\" (ν for μ, the Hebrew article kept), so the Greek is transliterated, Habana; not the river Ἀβανά \"Abana\". For the owner.")))
+
 (lemma "Ἀβαού" (sense name (person) (gloss "Abau") (why "(LXX, supplied.) A family of gatekeepers (2 Esdras 2:42 υἱοὶ Ἀβαού), where the Hebrew has Shobai. The Greek gives a different name, so it is transliterated, Abau. Indeclinable. For the owner.")))
 
 (lemma "Ἅβαρ" (sense name (person) (gloss "Heber") (why "(LXX, supplied.) A Benjaminite, son of Elpaal (1 Chronicles 8:17). Greek Ἅβαρ, indeclinable, the same name as the Hebrew; traditional English Heber (as Χάβερ, the Kenite).")))
@@ -25,6 +27,8 @@
 
 (lemma "ἄβατος"(sense untrodden (gloss "untrodden") (why "(LXX, supplied.) Not to be walked on (ἀ- + βαίνω \"go\"), untrodden, pathless: the he-goat carries the injustices εἰς γῆν ἄβατον (Leviticus 16:22).")))
 
+(lemma "ἀβατόω" (sense make-untrodden (verb "make untrodden" "made untrodden" "made untrodden") (gloss "make untrodden" "made untrodden" "makes untrodden" "making untrodden") (why "(LXX, supplied.) To make ἄβατος \"untrodden\", lay waste: ἐὰν μὴ ἀβατωθῇ ἐπ’ αὐτοὺς κατάλυσις αὐτῶν (Jeremiah 49:20). Keeps the root of ἄβατος.")))
+
 (lemma "Ἀβαχεί" (sense name (person) (gloss "Abachi") (why "(LXX, supplied.) Benjamin's line, υἱοὶ Ἀβαχεί (1 Chronicles 7:8), where the Hebrew has Becher. Greek Ἀβαχεί, indeclinable, not plainly the same name, so it is transliterated (ει as i): Abachi. For the owner.")))
 
 (lemma "Ἀβδεήλ" (sense name (person) (gloss "Abdiel") (why "(LXX, supplied.) υἱοῦ Ἀβδεὴλ (1 Chronicles 5:15), the Hebrew Abdiel. Greek Ἀβδεήλ, indeclinable; traditional English Abdiel.")))
@@ -34,6 +38,10 @@
 (lemma "Ἀβδείας" (sense name (person) (gloss "Obadiah") (why "(LXX, supplied.) Son of Asahel, over his father's division in the fourth month (1 Chronicles 27:7 καὶ Ἀβδείας ὁ υἱὸς αὐτοῦ). The Hebrew has Zebadiah; the Greek gives the name Obadiah (as Ἀβδειού, 3 Kingdoms 18:3), so the English follows the Greek: Obadiah. Declined (-ας). For the owner.")))
 
 (lemma "Ἀβδειού"(sense name (person) (gloss "Obadiah") (why "(LXX, supplied.) Ahab's steward, who feared the Lord and hid a hundred of his prophets (3 Kingdoms 18:3-16 ἐκάλεσεν Ἀχαὰβ τὸν Ἀβδειοὺ τὸν οἰκονόμον). Greek Ἀβδειού, indeclinable, the Hebrew Obadiah; traditional English Obadiah.")))
+
+(lemma "Ἀβδεμέλεχ" (sense name (person) (gloss "Ebed-melech") (why "(LXX, supplied.) The Ethiopian eunuch who drew Jeremiah out of the cistern (Jeremiah 38:7-12; 39:16), Greek Ἀβδεμέλεχ, indeclinable, the Hebrew Ebed-melech, \"servant of the king\"; recognizably the same name, traditional English Ebed-melech.")))
+
+(lemma "Ἀβδεναγώ" (sense name (person) (gloss "Abednego") (why "(LXX, supplied.) The Babylonian name the chief eunuch gave Azariah, one of Daniel's three companions (Daniel 1:7; 2:49; 3:12-30), indeclinable in both Greek texts; the Hebrew Abed-nego, recognizably the same name, traditional English Abednego.")))
 
 (lemma "Ἀβδησέλ" (sense name (person) (gloss "Abdesel") (why "(LXX, supplied.) υἱοὶ Ἀβδησέλ (2 Esdras 2:55), where the Hebrew has \"sons of [the] servants of Solomon\": the Greek transliterates the Hebrew words (abde shelomoh) as one name. Transliterated, Abdesel. Indeclinable. For the owner.")))
 
@@ -101,6 +109,8 @@
 
 (lemma "Ἀβεσσαλώμ" (sense name (person) (gloss "Absalom") (why "(LXX, supplied.) Absalom, David's third son, by Maacah daughter of the king of Geshur (2 Kingdoms 3:3). Greek Ἀβεσσαλώμ, indeclinable; traditional English Absalom.")))
 
+(lemma "Ἀβθηρά" (sense name (gloss "Berothah") (why "(LXX, supplied.) A point on the northern border, Ἀβθηρά, Σεβράμ, Ἡλιάμ (Ezekiel 47:16), where the Hebrew has Hamath, Berothah, Sibraim: read as Berothah with a letter before it, so traditional English Berothah. Indeclinable. For the owner: how the Greek names of 47:15-16 match the Hebrew list is uncertain.")))
+
 (lemma "Ἀβιά" (sense name (person) (gloss "Abijah") (why "(LXX, supplied.) Samuel's second son, a magistrate in Beersheba (1 Kingdoms 8:2 καὶ ὄνομα τοῦ δευτέρου Ἀβιά), indeclinable; the New Testament has the same Greek for the king Abijah (Matthew 1:7) and the priestly division of Abijah (Luke 1:5). Traditional English Abijah.")))
 
 (lemma "Ἀβιαθάρ" (sense name (person) (gloss "Abiathar") (why "(LXX form supplied.) Abiathar, the priest of David's time; 2 Kingdoms 8:17 Ἀχειμέλεχ υἱὸς Ἀβιαθάρ, \"Ahimelech son of Abiathar\" (so the Greek, as the Hebrew there); Mark 2:26 ἐπὶ Ἀβιαθὰρ ἀρχιερέως. Indeclinable; traditional English Abiathar.")))
@@ -113,7 +123,8 @@
 
 (lemma "Ἀβιέζερ" (sense name (gloss "Abiezer") (why "(LXX, supplied.) Gideon's clan: ἢ οὐχὶ κρεῖσσον ἐπιφυλλὶς Ἐφράιμ ἢ τρυγητὸς Ἀβιέζερ; (Judges 8:2). Greek Ἀβιέζερ, indeclinable; traditional English Abiezer.")))
 
-(lemma "Ἀβιεσδρί" (sense name (gloss "Abiezrite") (why "(LXX, supplied.) Gideon's burial place, ἐν Ἐφραθὰ Ἀβιεσδρί (Judges 8:32), indeclinable: the Hebrew name of Abiezer's clan transliterated with its ending, \"of the Abiezrite\". Traditional English Abiezrite; the Greek spelling (-σδρι) differs a little.")))
+(lemma "Ἀβιεσδρί" (sense name (gloss "Abiezrite") (why "(LXX, supplied.) Gideon's burial place, ἐν Ἐφραθὰ Ἀβιεσδρί (Judges 8:32), indeclinable: the Hebrew name of Abiezer's clan transliterated with its ending, \"of the Abiezrite\". Traditional English Abiezrite; the Greek spelling (-σδρι) differs a little."))
+  (sense abiesdri (person) (gloss "Abiesdri") (why "(LXX, supplied.) In the Old Greek of Daniel the same spelling names Nebuchadnezzar's chief eunuch: εἶπεν ὁ βασιλεὺς Ἀβιεσδρὶ τῷ ἑαυτοῦ ἀρχιευνούχῳ (Daniel 1:3, 11, 16), where the Hebrew and Theodotion have Ashpenaz (Ἀσφανέζ). The Greek gives a different name, so the English follows the Greek (rule 8), transliterated: Abiesdri. Chosen by word override. For the owner.")))
 
 (lemma "Ἀβιήλ" (sense name (person) (gloss "Abiel") (why "(LXX, supplied.) One of David's thirty (1 Chronicles 11:32 Ἀβιὴλ ὁ Γαραβαιθθί), where 2 Kingdoms 23:31 has Γαδαβιήλ. Greek Ἀβιήλ, indeclinable, the same name as the Hebrew; traditional English Abiel (as Ἀβειήλ, Kish's father).")))
 (lemma "Ἀβιού"(sense name (person) (gloss "Abijam") (why "(LXX, supplied.) Rehoboam's son, who reigned after him over Judah (3 Kingdoms 14:31; 15:1-8 ἐβασίλευσεν Ἀβιοὺ υἱὸς αὐτοῦ). Greek Ἀβιού, indeclinable; the Hebrew of Kings names him Abijam, Chronicles Abijah (Matthew 1:7 Ἀβιά). The Greek is recognizably the same name, so the traditional English of Kings, Abijam, which also keeps him apart from Ἀβιά \"Abijah\", Jeroboam's son (12:24e). For the owner: Abijah is the other choice.")))
@@ -142,6 +153,8 @@
 
 (lemma "Ἀβράμ" (sense name (gloss "Abram") (why "(LXX, supplied.) The patriarch's name before Genesis 17:5 renames him Ἀβραάμ; traditional English Abram. Acts 7 and Hebrews use only Ἀβραάμ.")))
 
+(lemma "ἀβροχία" (sense drought (gloss "drought" "droughts") (why "(LXX, supplied.) Lack of rain (ἀ- + βροχή \"rain\"): Καὶ ἐγένετο λόγος Κυρίου πρὸς Ἰερεμίαν περὶ τῆς ἀβροχίας (Jeremiah 14:1). \"Drought\" is the one English word for it; kept apart from ξηρασία and αὐχμός if those come.")))
+
 (lemma "ἄβρωτος" (sense inedible (gloss "inedible") (why "(LXX, supplied.) Not to be eaten: ὥστε ἄβρωτα εἶναι νεοσσοῖς ἀετῶν (Proverbs 24:22e). From ἀ- and βιβρώσκω \"eat\". Two endings.")))
 
 (lemma "Ἀβωμεουλά" (sense name (gloss "Abel-meholah") (why "(LXX, supplied.) Where Midian fled from Gideon, ἕως χείλους Ἀβωμεουλὰ ἐπὶ Ταβάθ (Judges 7:22), indeclinable. Taken as Swete's spelling of Abel-meholah (the λ of Abel lost, -μεουλα for -meholah), traditional English Abel-meholah. For the owner: the Greek spelling is far from the Hebrew; if read as another name, the English would be Abomeoula.")))
@@ -159,6 +172,8 @@
 
 (lemma "Ἀγάγ" (sense name (person) (gloss "Agag") (why "(LXX, supplied.) The king of Amalek whom Saul took alive and Samuel slew (1 Kingdoms 15:8-33), Greek Ἀγάγ, indeclinable. Traditional English Agag.")))
 
+(lemma "Ἁγάθ" (sense name (gloss "Hagath") (why "(LXX, supplied.) ᾐσχύνθη Ἁμὰθ καὶ Ἁγάθ (Jeremiah 48:1), the second name the Greek makes of the Hebrew \"and dismayed\"; indeclinable, transliterated with its rough breathing: Hagath. For the owner.")))
+
 (lemma "ἀγαθόω" (sense deal-well (verb "deal well" "dealt well" "dealt well") (dative "with") (gloss "deal well" "dealt well" "deals well" "dealing well") (why "(LXX, supplied.) To do good, treat well, with a dative of the one treated: ἀγαθώσαι Κύριος τῷ κυρίῳ μου, and ἀγαθῶσαι αὐτῇ (1 Kingdoms 25:31), Abigail to David. \"Deal well with\" keeps it apart from ἀγαθοποιέω \"do good to\" and ἀγαθύνω \"cheer\".")))
 
 (lemma "ἀγαθοποιέω" (sense do-good-to (verb "do good to" "did good to" "done good to") (gloss "do good to" "did good to" "done good to" "does good to" "doing good to") (why "To do good (ἀγαθός + ποιέω); in the Septuagint with an accusative of the one benefited (Numbers 10:32 ὅσα ἐὰν ἀγαθοποιήσῃ Κύριος ἡμᾶς). \"Do good to\" so the accusative reads; the New Testament's absolute \"do good\" (Luke 6:9, 33; 1 Peter 2:15) may need its own sense. (LXX form supplied.)")))
@@ -173,11 +188,15 @@
 
 (lemma "ἀγαθωσύνη" (sense goodness (gloss "goodness") (why "(LXX form supplied.) Goodness, the quality of the good (ἀγαθός): εἰ ἀγαθωσύνην ἐποιήσατε μετὰ Ἰεροβάαλ (Judges 9:16), whether Shechem did good by Jerubbaal's house; Galatians 5:22; Ephesians 5:9.")))
 
+(lemma "Ἀγαλείμ" (sense name (gloss "Eglaim") (why "(LXX, supplied.) ἕως Ἀγαλείμ (Isaiah 15:8), a town of Moab. Greek Ἀγαλείμ, indeclinable, recognizably the Hebrew Eglaim: traditional English Eglaim.")))
+
 (lemma "ἀγαλλίαμα" (sense exultation (gloss "exultation" "exultations") (why "(LXX, supplied.) A cause or show of exultation, from ἀγαλλιάομαι \"exult\": πάντα τόπον κόσμου ἀγαλλιάματος αὐτῆς (Esther C.13), every place of her adornment of exultation, Esther's festive dress laid aside. \"Exultation\" keeps it apart from εὐφροσύνη \"gladness\".")))
 
 (lemma "ἀγαλλίασις" (sense jubilation (gloss "jubilation" "jubilations") (why "(LXX form supplied.) Exultant joy, the noun of ἀγαλλιάω \"be overjoyed\": καὶ εἰς τὸ πρωὶ ἀγαλλίασις (Psalm 29:6), ἐν φωνῇ ἀγαλλιάσεως καὶ ἐξομολογήσεως (41:5); Luke 1:14, 44; Acts 2:46; Hebrews 1:9 ἔλαιον ἀγαλλιάσεως (Psalm 44:8). \"Jubilation\" keeps it apart from ἀγαλλίαμα \"exultation\" (the thing exulted in), εὐφροσύνη \"gladness\" and χαρά \"joy\".")))
 
 (lemma "ἀγαλλιάω" (sense be-overjoyed (actor person) (verb "be overjoyed") (gloss "be overjoyed" "was overjoyed" "were overjoyed" "is overjoyed" "are overjoyed" "been overjoyed" "being overjoyed") (why "(LXX form supplied.) To rejoice greatly, leap for joy, a deponent: μή ποτε ἀγαλλιάσωνται θυγατέρες τῶν ἀπεριτμήτων (2 Kingdoms 1:20); Matthew 5:12; Luke 1:47. \"Be overjoyed\" keeps it apart from χαίρω \"rejoice\", εὐφραίνω \"gladden\" and γαυριόω \"exult\".")))
+
+(lemma "ἄγαλμα" (sense statue (gloss "statue" "statues") (why "(LXX, supplied.) A statue of a god, an image set up for honor: ἐπερωτήσουσιν τοὺς θεοὺς αὐτῶν καὶ τὰ ἀγάλματα αὐτῶν (Isaiah 19:3); πάντα τὰ ἀγάλματα αὐτῆς (21:9). \"Statue\" keeps it apart from εἰκών, εἴδωλον and γλυπτόν.")))
 
 (lemma "ἀγαπάω" (sense love (gloss "love" "loved" "loves" "loving") (why "To love.")))
 
@@ -206,6 +225,8 @@
 
 (lemma "ἀγγελία" (sense message (gloss "message" "messages") (why "A message, news brought (ἀγγέλλω): ἤκουσεν τὴν ἀγγελίαν ὅτι ἐλήμφθη ἡ κιβωτός (1 Kingdoms 4:19); 1 John 1:5; 3:11. \"Message\" keeps it apart from ἀκοή and the verbs of reporting.")))
 
+(lemma "ἀγγέλλω" (sense bring-word (verb "bring word" "brought word" "brought word") (gloss "bring word" "brought word" "brings word" "bringing word") (why "(LXX, supplied.) To bear a message, report (ἄγγελος \"messenger\"): φωνὴ ἀγγέλλοντος ἐκ Δάν (Jeremiah 4:15), the voice of one bringing word from Dan; John 20:18 (some manuscripts). \"Bring word\" keeps it apart from ἀπαγγέλλω \"report\", ἀναγγέλλω \"declare\", ἐξαγγέλλω \"announce\" and διαγγέλλω \"publish\".")))
+
 (lemma "ἄγγελος" (sense angel (person) (owner person) (gloss "angel" "angels") (why "Messenger, angel (Matthew 1:20; Hebrews 1:4-7). Genesis 6:2 in Swete reads οἱ ἄγγελοι τοῦ θεοῦ, \"the angels of God\", where 6:4 has οἱ υἱοὶ τοῦ θεοῦ and the Hebrew has \"sons of God\" in both; we translate the Greek. A human messenger (Luke 7:24) may become its own sense."))
   (sense messenger (person) (gloss "messenger" "messengers") (why "A human messenger: the men Jacob sends to Esau (Genesis 32:3, 6, ἀπέστειλεν δὲ Ἰακὼβ ἀγγέλους; Luke 7:24, 9:52; James 2:25). \"Angels\" there would say Jacob sent heavenly beings. Chosen by override where the sender and the story make them men; 32:1 οἱ ἄγγελοι τοῦ θεοῦ stays \"angels\".")))
 
@@ -217,6 +238,8 @@
     (why "To make or treat as holy (ἅγιος). \"Sanctify\" rather than \"make holy\" or \"hallow\", one English verb for one Greek verb; it keeps the link with the noun ἁγιασμός, \"sanctification\".")))
 
 (lemma "ἁγίασμα" (sense sanctuary (gloss "sanctuary" "sanctuaries") (why "(LXX, supplied.) A holy place, sanctuary (Exodus 15:17, the sanctuary which the hands of the Lord prepared), from ἁγιάζω \"sanctify\"; kept apart from ἅγιος \"holy\".")) (sense holy-thing (gloss "holy thing" "holy things") (plural "holy things") (why "A thing made holy, consecrated to God: the gold plate on the high priest's miter, ἐκτύπωμα σφραγῖδος, ἁγίασμα Κυρίου \"figured work of seal, holy thing of [the] Lord\" (Exodus 28:36; 29:6 τὸ πέταλον τὸ ἁγίασμα), and the consecrated meat, ἁγίασμα γάρ ἐστιν (29:34). Not a place there, so not \"sanctuary\".")))
+
+(lemma "ἁγιασμός" (sense sanctification (gloss "sanctification" "sanctifications") (why "A making holy, sanctification (ἁγιάζω \"sanctify\", whose entry names this link): τόπος εἰς οἴκους ἀφωρισμένους τῷ ἁγιασμῷ αὐτῶν (Ezekiel 45:4), the priests' houses set apart for their sanctification; Romans 6:19, 22; 1 Thessalonians 4:3-7; Hebrews 12:14.")))
 
 (lemma "ἁγιαστήριον" (sense holy-place (gloss "holy place" "holy places") (plural "holy places") (why "(LXX, supplied.) A place made holy, from ἁγιάζω \"sanctify\": the woman after childbirth may not go into it (Leviticus 12:4 εἰς τὸ ἁγιαστήριον οὐκ εἰσελεύσεται). \"Holy place\" keeps it apart from ἁγίασμα \"sanctuary\"; \"holy\" is the word of ἅγιος, its root.")))
 
@@ -256,7 +279,7 @@
 
 (lemma "ἀγνόημα" (sense mistake (gloss "mistake" "mistakes") (why "(LXX, supplied.) A thing done in ignorance, an error, mistake (Genesis 43:12, the silver returned in the sacks: μή ποτε ἀγνόημά ἐστιν, \"lest it is mistake\"; Hebrews 9:7 τῶν τοῦ λαοῦ ἀγνοημάτων). \"Mistake\" keeps it apart from ἄγνοια \"ignorance\".")))
 
-(lemma "ἄγνοια" (sense ignorance (gloss "ignorance") (why "Not knowing, ignorance, and so a sin done unknowingly (Genesis 26:10, Abimelech: \"you brought on us ignorance\"; Acts 3:17; 17:30). Kept with ἀγνοέω \"be ignorant\".")))
+(lemma "ἄγνοια" (sense ignorance (gloss "ignorance" "ignorances") (why "Not knowing, ignorance, and so a sin done unknowingly (Genesis 26:10, Abimelech: \"you brought on us ignorance\"; Acts 3:17; 17:30). Kept with ἀγνοέω \"be ignorant\".")))
 
 (lemma "ἄγνος" (sense chaste-tree (gloss "chaste tree" "chaste trees") (why "(LXX, supplied.) The chaste tree, a willow-like shrub of stream banks with pliant branches: ἰτέας καὶ ἄγνου κλάδους ἐκ χειμάρρου, branches of willow and of chaste tree from [the] torrent, taken for the feast of tents (Leviticus 23:40). The Greek names this shrub beside the willow; \"chaste tree\" is its common English name.")))
 
@@ -273,6 +296,10 @@
 (lemma "ἀγορασμός" (sense buying (gloss "buying" "buyings") (why "(LXX, supplied.) A buying, what is bought (Genesis 42:19, 33 τὸν ἀγορασμὸν τῆς σιτοδοσίας ὑμῶν, the grain the brothers bought); from ἀγοράζω \"buy\". \"Buying\" because ὠνέομαι has \"purchase\".")))
 
 (lemma "ἀγρεύω" (sense waylay (verb "waylay" "waylaid" "waylaid") (gloss "waylay" "waylaid" "waylays" "waylaying") (why "(LXX form supplied.) To catch as game, lie in wait for (Proverbs 5:22 παρανομίαι ἄνδρα ἀγρεύουσιν; 6:25 μηδὲ ἀγρευθῇς σοῖς ὀφθαλμοῖς; 6:26 γυνὴ δὲ ἀνδρῶν τιμίας ψυχὰς ἀγρεύει; Mark 12:13, to catch Jesus in a word). \"Waylay\" because θηρεύω has \"hunt\", θήρευμα \"catch\", παγιδεύω \"ensnare\" and παγίς \"trap\".")))
+
+(lemma "ἀγριαίνω" (sense infuriate (gloss "infuriate" "infuriated" "infuriates" "infuriating") (why "(LXX, supplied.) To make wild, savage (ἄγριος \"wild\"); passive, to grow savage, be infuriated: καὶ ἀγριανθήσεται βασιλεὺς τοῦ νότου (Daniel 11:11, Theodotion), the king of the south will be infuriated. \"Infuriate\" because παροργίζω has \"enrage\" and ἄγριος \"wild\".")))
+
+(lemma "ἀγριομυρίκη" (sense wild-tamarisk (gloss "wild tamarisk" "wild tamarisks") (why "(LXX, supplied.) A wild tamarisk (ἄγριος \"wild\" + μυρίκη \"tamarisk\"), a desert shrub: ἔσται ὡς ἡ ἀγριομυρίκη ἡ ἐν τῇ ἐρήμῳ (Jeremiah 17:6). The English follows the Greek's two parts.")))
 
 (lemma "ἄγριος" (sense wild (gloss "wild") (why "Of the field, wild, not tame (Exodus 23:11 τὰ ἄγρια θηρία, the wild beasts; Matthew 3:4 μέλι ἄγριον; Jude 13).")))
 
@@ -318,7 +345,10 @@
 
 (lemma "ἀγών" (sense struggle (gloss "struggle" "struggles") (why "A contest, struggle, agony: ἐν ἀγῶνι θανάτου κατειλημμένη (Esther C.12), Esther seized in a struggle of death; Philippians 1:30; Colossians 2:1; 1 Timothy 6:12 (\"fight the good fight\"); Hebrews 12:1 (\"race\"). \"Struggle\" covers the fight and the anguish; the race of Hebrews 12:1 may later be its own sense.")))
 
-(lemma "ἀγωνιάω" (sense agonize (intransitive) (actor person) (gloss "agonize" "agonized" "agonizes" "agonizing") (why "(LXX, supplied.) To be in anguish, distressed, as a contestant before the struggle (ἀγών): the king ἀγωνιάσας leapt from his throne when Esther fainted (Esther D.8). Compare ἀγωνία in Luke 22:44.")))
+(lemma "ἀγωνιάω" (sense agonize (intransitive) (actor person) (gloss "agonize" "agonized" "agonizes" "agonizing") (why "(LXX, supplied.) To be in anguish, distressed, as a contestant before the struggle (ἀγών): the king ἀγωνιάσας leapt from his throne when Esther fainted (Esther D.8). Compare ἀγωνία in Luke 22:44."))
+  (sense be-anxious-about (actor person) (verb "be anxious about" "was anxious about" "been anxious about") (gloss "be anxious about" "was anxious about" "were anxious about" "am anxious about" "is anxious about" "are anxious about" "been anxious about" "being anxious about") (why "(LXX sense, supplied.) With an accusative of the person: to be in anguish over, afraid of what someone will do: Ἀγωνιῶ τὸν κύριόν μου τὸν βασιλέα (Daniel 1:10), the chief eunuch afraid of the king. English \"agonize\" takes no such object. Given by the form row Ἀγωνιῶ.")))
+
+(lemma "ἀγωνίζομαι" (sense struggle (gloss "struggle" "struggled" "struggles" "struggling") (why "To contend as in a contest, strive, fight: περὶ τοῦ Δανιὴλ ἠγωνίσατο τοῦ ἐξελέσθαι αὐτόν (Daniel 6:14, Theodotion), the king striving to deliver Daniel; Luke 13:24; John 18:36; 1 Corinthians 9:25; Colossians 1:29; 4:12; 1 Timothy 6:12 ἀγωνίζου τὸν καλὸν ἀγῶνα. \"Struggle\" is shared with its noun ἀγών on purpose, as the Greek shares the root (\"struggle the good struggle\"), as εὔχομαι and εὐχή share \"vow\".")))
 
 (lemma "Ἀδά" (sense name (gloss "Adah") (why "(LXX, supplied.) Lamech's wife, Genesis 4:19-23, traditional English Adah."))
   (sense adaiah (person) (gloss "Adaiah") (why "The same Greek Ἀδά for a man, a son of Binnui (Bani) who had taken a foreign woman (2 Esdras 10:29, Ezra 10:29), the Hebrew Adaiah: a shortened spelling of the same name, traditional English Adaiah (as Ἀδαιά in 10:39). Chosen by word override.")))
@@ -340,11 +370,17 @@
 
 (lemma "Ἀδαμά" (sense name (gloss "Admah") (why "(LXX, supplied.) One of the five cities of the plain (Genesis 14:2, 8); traditional English Admah.")))
 
+(lemma "ἀδάμας" (sense adamant (gloss "adamant" "adamants") (why "(LXX, supplied.) The hardest metal or stone, adamant: ἐν τῇ χειρὶ αὐτοῦ ἀδάμας (Amos 7:7-8), where the Hebrew has the builder's plumb line. The Greek word is kept.")))
+
+(lemma "ἀδαμάντινος" (sense adamantine (gloss "adamantine") (why "(LXX, supplied.) Of adamant (ἀδάμας): ἐπὶ τείχους ἀδαμαντίνου (Amos 7:7).")))
+
 (lemma "Ἀδανεικάμ" (sense name (person) (gloss "Adonikam") (why "(LXX, supplied.) A family head whose sons returned with Ezra (2 Esdras 8:13 ἀπὸ υἱῶν Ἀδανεικάμ), the Hebrew Adonikam. Greek Ἀδανεικάμ, indeclinable, the same name (ει for ι); traditional English Adonikam.")))
 
 (lemma "Ἁδαοί" (sense name (person) (gloss "Hiddai") (why "(LXX, supplied.) One of David's thirty, Ἁδαοὶ ἀπὸ χειμάρρων (2 Kingdoms 23:30), Hiddai of the brooks of Gaash in the Hebrew. Greek Ἁδαοί, indeclinable, a spelling of the same name; traditional English Hiddai.")))
 
 (lemma "Ἀδάρ" (sense name (gloss "Adar") (why "(LXX, supplied.) The twelfth month of the year: τῷ δωδεκάτῳ μηνὶ ὅς ἐστιν Ἀδάρ (Esther 2:16; also 3:7, 13; 8:12; 9:1, 15-22; B:6; E:20; F:10). Indeclinable; traditional English Adar. Not the person Ard, whose form row (Numbers 26:40, Ἀδάρ for Ἄραδ) the same spelling has: each Esther use takes this lemma by word override.")))
+
+(lemma "Ἅδας" (sense name (gloss "Hadas") (why "(LXX, supplied.) The second half of Kir-heres, ἐπ’ ἄνδρας Κεὶρ Ἅδας (Jeremiah 48:31): the Greek letters do not give heres, so it is transliterated: Hadas. Indeclinable. For the owner.")))
 
 (lemma "Ἁδασάν" (sense name (gloss "Hadashah") (why "(LXX, supplied.) A town of the lowland (Joshua 15:37), the Hebrew Hadashah. Greek Ἁδασάν, indeclinable; traditional English Hadashah.")))
 (lemma "Ἁδασάν (II)" (sense name (person) (gloss "Harsha") (why "(LXX, supplied.) A family of the Nethinim, υἱοὶ Ἁδασάν (2 Esdras 17:54, Nehemiah 7:54), where the Hebrew has Harsha and the parallel 2 Esdras 2:52 has Ἁρησά \"Harsha\". The same spelling as the town Ἁδασάν (Joshua 15:37, Hadashah), so a lemma of its own, chosen by override. Greek δ for ρ looks like a scribal slip for the same name, so traditional English Harsha, as Ἁρησά. For the owner: or transliterate \"Hadasan\".")))
@@ -368,6 +404,8 @@
 (lemma "Ἀδεινά" (sense name (person) (gloss "Adina") (why "(LXX, supplied.) One of David's mighty men, Ἀδεινὰ υἱὸς Σαιζὰ τοῦ Ῥουβήν (1 Chronicles 11:42). Greek Ἀδεινά, indeclinable, the Hebrew Adina: traditional English Adina.")))
 
 (lemma "Ἀδεινών" (sense name (person) (gloss "Adino") (why "(LXX, supplied.) The first of David's mighty men, Ἀδεινὼν ὁ Ἀσωναῖος (2 Kingdoms 23:8). Greek Ἀδεινών (ει for ι), indeclinable, the same name as the Hebrew Adino; traditional English Adino.")))
+
+(lemma "ἄδειπνος" (sense supperless (gloss "supperless") (why "(LXX, supplied.) Without supper, not having dined (ἀ- + δεῖπνον \"supper\", Mark 6:21; 1 Corinthians 11:20): ἐκοιμήθη ἄδειπνος (Daniel 6:18, Theodotion), the king lay down supperless after Daniel was shut in the pit.")))
 
 (lemma "Ἀδελμάθ" (sense name (gloss "Adelmath") (why "(LXX, supplied.) A town of Naphtali struck by Ben-hadad's commanders (3 Kingdoms 15:20 καὶ τὴν Ἀδελμάθ), where the Hebrew has Abel-beth-maacah. The Greek is not recognizably that name, so it is transliterated. Indeclinable. For the owner: perhaps Abel-beth-maacah.")))
 
@@ -411,6 +449,8 @@
 
 (lemma "ἀδολεσχία" (sense musing (owner person) (gloss "musing" "musings") (why "(LXX, supplied.) Long talk with oneself, musing, the outpouring of a troubled mind (1 Kingdoms 1:16, Hannah: ἐκ πλήθους ἀδολεσχίας μου ἐκτέτακα ἕως νῦν). The noun of ἀδολεσχέω \"muse\", whose participle \"musing\" it shares as cognates do (compare εὐχή and εὔχομαι \"vow\").")))
 
+(lemma "ἀδοξέω" (sense be-inglorious (intransitive) (verb "be inglorious" "was inglorious" "been inglorious") (gloss "be inglorious" "is inglorious" "was inglorious" "were inglorious" "been inglorious" "being inglorious" "are inglorious") (why "(LXX, supplied.) To be without glory, held in no esteem (ἀ- + δόξα): οὕτως ἀδοξήσει ἀπὸ ἀνθρώπων τὸ εἶδός σου (Isaiah 52:14). Kept apart from ἀτιμάζω \"dishonor\" and ἄτιμος \"ignoble\".")))
+
 (lemma "Ἀδούρ" (sense name (person) (gloss "Azzur") (why "(LXX, supplied.) A chief among the sealers (2 Esdras 20:17), the Hebrew Azzur. Greek Ἀδούρ, indeclinable, δ for ζ (Ἄζουρ 13:19); read as the same name, traditional English Azzur. For the owner.")))
 
 (lemma "Ἁδραάζαρ" (sense name (gloss "Hadadezer") (why "(LXX, supplied.) Hadadezer, king of Zobah in Syria, whose Syrians beyond the River came to help the sons of Ammon (2 Kingdoms 10:16, 19). Greek Ἁδραάζαρ, indeclinable, with ρ where the Hebrew usually has Hadadezer (the KJV writes Hadarezer in this chapter); the same man, so traditional English Hadadezer.")))
@@ -420,6 +460,8 @@
 (lemma "ἁδρός" (sense stout (gloss "stout") (why "(LXX, supplied.) Thick, full-grown, stout; of men, the sturdy, the strong ones: πάντες οἱ ἁδροί among David's men leaving Jerusalem (2 Kingdoms 15:18). The adjective of ἁδρύνω \"grow up\". \"Stout\" keeps it apart from ἰσχυρός \"strong\" and δυνατός.")))
 
 (lemma "ἁδρύνω" (sense grow-up (voice active) (intransitive) (verb "grow up" "grew up" "grown up") (gloss "grow up" "grew up" "grown up" "grows up" "growing up") (why "(LXX, supplied.) To ripen, bring to maturity; passive, to grow up, come of age (Exodus 2:10 ἁδρυνθέντος δὲ τοῦ παιδίου, the child having grown up). The passive is rendered active, \"grow up\"; kept apart from αὐξάνω \"grow\".")))
+
+(lemma "ἀδυναμία" (sense powerlessness (gloss "powerlessness") (why "(LXX, supplied.) Want of strength (ἀ- + δύναμις): ἀποθανεῖται ἐν ἀδυναμίᾳ Μωάβ (Amos 2:2). \"Powerlessness\" keeps it apart from ἀσθένεια \"weakness\".")))
 
 (lemma "ἀδυνατέω" (sense be-impossible (intransitive) (verb "be impossible" "was impossible" "been impossible") (gloss "be impossible" "is impossible" "was impossible" "been impossible" "being impossible" "is not impossible") (why "(LXX, supplied.) To be impossible, unable (Genesis 18:14 μὴ ἀδυνατεῖ παρὰ τῷ θεῷ ῥῆμα; Luke 1:37 echoes it, οὐκ ἀδυνατήσει παρὰ τοῦ θεοῦ πᾶν ῥῆμα; Matthew 17:20). \"Be impossible\" keeps the δυνατός root (\"possible\") visible."))
   (sense be-unable (intransitive) (verb "be unable" "was unable" "been unable") (gloss "be unable" "is unable" "was unable" "been unable" "being unable") (why "Of a person: to be without strength or means, be unable (Leviticus 25:35 ἀδυνατήσει ταῖς χερσίν, your brother becomes unable with the hands, that is, cannot support himself). \"Be impossible\" said of a man would say something else; the same root, ἀ-δυνατός. Chosen by word override.")))
@@ -543,6 +585,8 @@
 
 (lemma "Ἁθερσαά" (sense name (person) (gloss "Tirshatha") (why "(LXX, supplied.) καὶ εἶπεν Ἁθερσαὰ αὐτοῖς (2 Esdras 2:63): the Persian title of the governor, which the Hebrew writes with its article (ha-tirshatha); the Greek transliterates it as a name. Traditional English Tirshatha (KJV). Indeclinable. For the owner: a title, left as the Greek leaves it.")))
 
+(lemma "ἀθεσία" (sense treachery (gloss "treachery") (why "(LXX, supplied.) Breach of faith, setting aside what was agreed (ἀθετέω \"set aside\"): ἀθεσίαν καὶ ταλαιπωρίαν ἐπικαλέσομαι (Jeremiah 20:8). \"Treachery\" names the broken faith; kept apart from δόλος and ἀπιστία.")))
+
 (lemma "ἀθετέω"(sense reject (gloss "reject" "rejected" "rejects" "rejecting") (why "To set aside, reject, break faith with (Exodus 21:8, ὅτι ἠθέτησεν ἐν αὐτῇ, the master who has set aside the slave girl; Mark 6:26; Luke 10:16; Galatians 3:15). (LXX form supplied.)")))
 
 (lemma "ἀθέτημα" (sense violation (gloss "violation" "violations") (why "(LXX, supplied.) A thing set aside, a breach of faith: κατὰ πάντα τὰ ἀθετήματα αὐτῶν ἃ ἠθέτησάν σοι (3 Kingdoms 8:50), beside its verb ἀθετέω \"reject\". \"Violation\" because ἀθέτησις has \"rejection\".")))
@@ -585,6 +629,8 @@
 
 (lemma "αἰδέομαι" (sense defer-to (verb "defer to" "deferred to" "deferred to") (gloss "defer to" "deferred to" "defers to" "deferring to") (why "(LXX, supplied.) To feel awe or respect before, to have regard for: αἰδεῖσθαι πρόσωπον ἐν κρίσει οὐ καλόν (Proverbs 24:23), favoring a person in judgment. \"Defer to\" keeps it apart from ἐντρέπω \"respect\" and σέβομαι \"revere\". Deponent.")))
 
+(lemma "αἰδοῖον" (sense private-part (owner body) (gloss "private part" "private parts") (why "(LXX, supplied.) The private parts, genitals (from αἰδώς \"modesty, shame\"), plural in Greek: αἰδοῖα ἵππων τὰ αἰδοῖα αὐτῶν (Ezekiel 23:20). \"Private part\" is the plain word that borrows no other lemma's English; kept apart from ἀσχημοσύνη \"shame\".")))
+
 (lemma "Ἀιέ" (sense name (gloss "Aiah") (why "(LXX, supplied.) A son of Zibeon (Genesis 36:24), Greek Ἀιέ; traditional English Aiah.")))
 
 (lemma "Αἰείν" (sense name (gloss "Avvim") (why "(LXX, supplied.) A town of Benjamin, καὶ Αἰεὶν καὶ Φαρά (Joshua 18:23), where the Hebrew has Avvim; Greek Αἰείν, indeclinable, taken as the same name; traditional English Avvim. For the owner.")))
@@ -614,7 +660,13 @@
 
 (lemma "Αἰθίοψ" (sense name (person) (gloss "Ethiopian" "Ethiopians") (why "An Ethiopian (Acts 8:27 ἀνὴρ Αἰθίοψ): Θαρὰ βασιλέως Αἰθιόπων (4 Kingdoms 19:9), Tirhakah king of the Ethiopians. Shares \"Ethiopian\" with Αἰθιόπισσα, the Ethiopian woman (Numbers 12:1), its feminine; the alignment shows which word stands.")))
 
+(lemma "αἰθρίζω" (sense lie-open (intransitive) (verb "lie open" "lay open" "lain open") (gloss "lie open" "lay open" "lain open" "lies open" "lying open") (why "(LXX, supplied.) To be clear, open to the sky (αἴθριος \"outdoors\"): καὶ τὸ αἰθρίζον κατὰ πρόσωπον τοῦ ἀπολοίπου (Ezekiel 41:12), the open space behind the temple. \"Lie open\" keeps it apart from αἴθριον \"atrium\" and ἀνοίγω \"open\".")))
+
+(lemma "αἴθριον" (sense atrium (gloss "atrium" "atria") (why "(LXX, supplied.) The neuter of αἴθριος \"outdoors\" made a noun: a space open to the sky within a building, an atrium. In Ezekiel the glory goes up εἰς τὸ αἴθριον τοῦ οἴκου (9:3; 10:4), and the gates of the temple have one (40:14-19). \"Atrium\" keeps it apart from αὐλή \"court\", πρόθυρον \"porch\" and προστάς \"vestibule\".")))
+
 (lemma "αἴθριος" (sense outdoors (gloss "outdoors") (why "(LXX, supplied.) Under the open sky: διανυκτερεύων αἴθριος (Job 2:9a), Job spending the night in the open. Outdoors, said of the man, as the Greek adjective is.")))
+
+(lemma "αἴλ" (sense ail (gloss "ail") (why "(LXX, supplied.) The Hebrew ayil, a jamb or pilaster of the temple's doorways, kept in Greek letters, printed lowercase, indeclinable: διεμέτρησεν τὸ αἲλ τοῦ αἰλάμ (Ezekiel 40:48; 41:3). The Greek does not translate it, so the English transliterates it, as αἰλάμ \"ailam\" and αἰλεύ \"aileu\". For the owner: \"ail\" is also an English verb.")))
 
 (lemma "Αἰλάθ" (sense name (gloss "Elath") (why "(LXX, supplied.) The town by Ezion-geber on the shore of the last sea, τὴν οὖσαν ἐχομένην Αἰλάθ (3 Kingdoms 9:26). Indeclinable; another Greek spelling of Αἰλών (Deuteronomy 2:8); traditional English Elath.")))
 
@@ -622,11 +674,17 @@
   (sense helam (gloss "Helam") (why "(LXX, supplied.) Helam, the place east of the Jordan where Hadadezer's Syrians gathered and David met them (2 Kingdoms 10:16-17, παρεγένοντο Αἰλάμ; εἰς Αἰλάμ). The same Greek spelling as Elam, but the Hebrew place is Helam, so traditional English Helam. Chosen by word override."))
   (sense elath (gloss "Elath") (why "(LXX, supplied.) The port on the gulf beside Ezion-geber that Solomon went to: εἰς Γασιὼν Γάβερ καὶ εἰς τὴν Αἰλὰμ τὴν παραθαλασσίαν ἐν γῇ Ἰδουμαίᾳ (2 Chronicles 8:17), the town 3 Kingdoms 9:26 spells Αἰλάθ. The same Greek spelling as Elam, but the place is Elath, so traditional English Elath, as Αἰλάθ and Αἰλών. Chosen by word override.")))
 
-(lemma "αἰλάμ" (sense ailam (gloss "ailam") (why "(LXX, supplied.) A Hebrew word for the porch or vestibule of the temple and of Solomon's halls, left untranslated in the Greek and printed lowercase by Swete: τὸ αἰλὰμ τοῦ οἴκου (3 Kingdoms 6:3; 7:6-8, 15, 19, 21). Transliterated like its plural αἰλαμμείν \"ailammin\". Not the land Αἰλάμ \"Elam\", which the lowercase form matches: chosen by word override (lemma, tag N-OI).")))
+(lemma "αἰλάμ" (sense ailam (plural "ailam") (gloss "ailam") (why "(LXX, supplied.) A Hebrew word for the porch or vestibule of the temple and of Solomon's halls, left untranslated in the Greek and printed lowercase by Swete: τὸ αἰλὰμ τοῦ οἴκου (3 Kingdoms 6:3; 7:6-8, 15, 19, 21). Transliterated like its plural αἰλαμμείν \"ailammin\". Not the land Αἰλάμ \"Elam\", which the lowercase form matches: chosen by word override (lemma, tag N-OI).")))
+
+(lemma "Αἰλαμίτης" (sense name (person) (gloss "Elamite" "Elamites") (why "(LXX, supplied.) A man of Elam: ἀπὸ Αἰλαμειτῶν (Isaiah 11:11), Swete's ει for ι, the people of the land Αἰλάμ \"Elam\" (Acts 2:9 Ἐλαμῖται). Declined; traditional English Elamite, the same English as Ἠλαμαῖος (2 Esdras 4:9), another Greek form of the same people's name (rule 8).")))
 
 (lemma "αἰλαμμείν" (sense ailammin (plural "ailammin") (gloss "ailammin") (why "(LXX, supplied.) A Hebrew plural left untranslated in the Greek, indeclinable, printed lowercase: τοῖς αἰλαμμείν (3 Kingdoms 7:6), the porches of the hall of columns, beside the singular αἰλάμ of the same verse (6:3; 7:6-7, 15, 19, 21). Transliterated, with Greek ει written i, as ἁβαρκηνείν.")))
 
+(lemma "αἰλαμμών" (sense ailammon (plural "ailammon") (gloss "ailammon") (why "(LXX, supplied.) A Hebrew plural (the elammoth, porches or vestibules of the temple gates) kept in Greek letters, printed lowercase, indeclinable: καὶ τὰ αἰλεὺ καὶ τὰ αἰλαμμών (Ezekiel 40:21-37). The Greek does not translate it, so the English transliterates it as the Greek spells it; kept apart from αἰλαμμείν \"ailammin\" (3 Kingdoms 7:6), another Greek spelling, and from the singular αἰλάμ \"ailam\" beside it in the same chapters.")))
+
 (lemma "Αἰλείμ"(sense name (gloss "Elim") (why "(LXX, supplied.) The oasis with twelve springs and seventy palms (Exodus 15:27; 16:1), Greek Αἰλείμ; traditional English Elim.")))
+
+(lemma "αἰλεύ" (sense aileu (plural "aileu") (gloss "aileu") (why "(LXX, supplied.) The Hebrew elaw, the jambs or pilasters of the temple gates (the plural of ayil with its possessive), kept in Greek letters, printed lowercase, indeclinable: καὶ τὰ αἰλεὺ πηχῶν δύο (Ezekiel 40:9; 40:21-37). The Greek does not translate it, so the English transliterates it, αι as ai and ευ as eu; kept apart from αἴλ \"ail\", the singular the Greek spells otherwise (40:48).")))
 
 (lemma "Αἰλώ" (sense name (gloss "Aijalon") (why "(LXX, supplied.) A town of the lowland taken by the Philistines, τὴν Αἰλώ (2 Chronicles 28:18), where the Hebrew has Aijalon. Greek Αἰλώ, indeclinable, taken as the same name shortened: traditional English Aijalon, as for Αἰλών at Joshua 10:12. For the owner: a shaky identification (ursinia-vff.64).")))
 
@@ -651,7 +709,12 @@
 (lemma "αἱμορροέω" (sense flow-blood (intransitive) (verb "flow blood" "flowed blood" "flowed blood") (gloss "flow blood" "flowed blood" "flows blood" "flowing blood") (why "To flow with blood (αἷμα + ῥέω): τῇ αἱμορροούσῃ ἐν τῇ ἀφέδρῳ αὐτῆς, the woman in her menstruation (Leviticus 15:33); Matthew 9:20 γυνὴ αἱμορροοῦσα. The literal compound \"flow blood\", as γονορρυής is \"seed-flowing\". (LXX form supplied.)")))
 
 (lemma "Αἱμουάν" (sense name (person) (gloss "Heman") (why "(LXX, supplied.) A son of Zerah, Judah's grandson (1 Chronicles 2:6). Greek Αἱμουάν, indeclinable, for the Hebrew Heman, the same name with a vowel added: traditional English Heman (as Αἱνάν, 3 Kingdoms 4:31). For the owner.")))
+
+(lemma "αἱμωδιάω" (sense be-set-on-edge (intransitive) (verb "be set on edge" "was set on edge" "been set on edge") (gloss "be set on edge" "is set on edge" "are set on edge" "was set on edge" "were set on edge" "been set on edge" "being set on edge") (why "(LXX, supplied.) Of teeth, to be set on edge: οἱ ὀδόντες τῶν τέκνων ἡμωδίασαν (Jeremiah 31:29; Swete ἡμ- in the augment), αἱμωδιάσουσιν οἱ ὀδόντες αὐτοῦ (31:30); Ezekiel 18:2. The traditional English idiom; active in form, so rendered by this intransitive verb.")))
+
 (lemma "Ἀίν" (sense name (gloss "Ijon") (why "(LXX, supplied.) A town of Naphtali struck by Ben-hadad's commanders (3 Kingdoms 15:20 ἐπάταξαν τὴν Ἀίν), where the Hebrew has Ijon. Indeclinable. For the owner: the Greek lacks the Hebrew's ending; read as the same name, Ijon, else transliterate Ain.")))
+
+(lemma "Ἄιν" (sense name (gloss "Ayin") (why "(LXX, supplied.) The Hebrew letter ayin, an acrostic letter heading in Lamentations (1:16; 2:16; 3:45; 4:16). Indeclinable; the traditional English letter name.")))
 
 (lemma "Αἰνά" (sense name (gloss "Aina") (why "(LXX, supplied.) A gate of Jerusalem: παρῆλθον ἐπὶ πύλην τοῦ Αἰνά (2 Esdras 12:14, Nehemiah 2:14), where the Hebrew has the Fountain Gate (sha'ar ha-'ayin, \"gate of the spring\"). Swete capitalizes it as a name; the Greek gives a name for a Hebrew common noun, so the English transliterates the Greek: Aina. Indeclinable. For the owner (ursinia-vff.64).")))
 
@@ -683,6 +746,8 @@
 
 (lemma "αἰπόλιον" (sense goat-flock (gloss "goat flock" "goat flocks") (why "(LXX, supplied.) A herd of goats (αἰπόλος \"goatherd\"): τράγος ἡγούμενος αἰπολίου (Proverbs 30:31). \"Goat flock\" because ἀγέλη has \"herd\" and ποίμνιον \"flock\" alone would hide the goats.")))
 
+(lemma "αἰπόλος" (sense goatherd (person) (gloss "goatherd" "goatherds") (why "(LXX, supplied.) A herder of goats: ἀλλ’ ἢ αἰπόλος ἤμην (Amos 7:14).")))
+
 (lemma "Αἰράθ" (sense name (gloss "Airath") (why "(LXX, supplied.) A royal town in the list of kings Joshua struck, βασιλέα Αἰράθ (Joshua 12:14), between Ἑρμάθ (Hormah) and Ἀράθ (Arad), where the Hebrew names only Hormah and Arad. No traditional English form, so the Greek is transliterated, Airath. For the owner: the Greek has one king more than the Hebrew here; Αἰράθ may be a doublet of Ἀράθ.")))
 
 (lemma "Αἰρεί" (sense name (person) (gloss "Airi") (why "(LXX, supplied.) One of David's thirty (1 Chronicles 11:31 Αἰρεὶ υἱὸς Ῥεβιέ), where the Hebrew has Ithai (Ἐσθαεί at 2 Kingdoms 23:29). The Greek gives a different name, so the English follows the Greek: Airi. Indeclinable; not a form of αἴρω. For the owner.")))
@@ -706,6 +771,8 @@
 
 (lemma "αἴσθησις" (sense perception (gloss "perception" "perceptions") (why "Perception, discernment (Philippians 1:9 ἐν ἐπιγνώσει καὶ πάσῃ αἰσθήσει): Exodus 28:3, the wise in mind whom God filled πνεύματος αἰσθήσεως, \"of spirit of perception\". \"Perception\" keeps it apart from σύνεσις and φρόνησις.")))
 
+(lemma "αἰσθητήριον" (sense faculty (gloss "faculty" "faculties") (why "(LXX, supplied.) An organ of perception, a sense: τὰ αἰσθητήρια τῆς καρδίας μου (Jeremiah 4:19); Hebrews 5:14 τὰ αἰσθητήρια γεγυμνασμένα. \"Faculty\" because αἰσθάνομαι has \"sense\".")))
+
 (lemma "αἰσθητικός" (sense sensitive (gloss "sensitive") (why "(LXX, supplied.) Quick to feel or perceive (αἴσθησις \"perception\"): καρδία ἀνδρὸς αἰσθητική (Proverbs 14:10), καρδία αἰσθητική (14:30). \"Sensitive\" keeps it beside αἰσθάνομαι \"sense\"; ἐπιγνώμων has \"perceptive\" (91-p1-prov-b.scm).")))
 
 (lemma "Αἱσιμώθ" (sense name (gloss "Jeshimoth") (why "(LXX, supplied.) One end of the last camp by the Jordan (Numbers 33:49 ἀνὰ μέσον Αἱσιμὼθ ἕως Βελσά). The Hebrew has Beth-jeshimoth; the Greek gives only the second part, so the English follows the Greek name, in the traditional spelling of that part. For the owner: Beth-jeshimoth instead.")))
@@ -723,6 +790,8 @@
     (gloss "ashamed")
     (why "Lemma form as in the New Testament table. The middle/passive, the only voice used so far, is \"be ashamed\"; the imperfect is \"were being ashamed\" in the literal layer (Genesis 2:25)."))
   (sense bring-shame-on (verb "bring shame on" "brought shame on" "brought shame on") (gloss "bring shame on" "brought shame on" "brings shame on" "bringing shame on") (why "The active, transitive: to bring shame on (\"put to shame\" is καταισχύνω's, \"disgrace\" ἀτιμόω's): παῖς δὲ πλανώμενος αἰσχύνει γονεῖς αὐτοῦ (Proverbs 29:15). The existing sense is the middle/passive \"be ashamed\" with (voice active), which cannot take an object.")))
+
+(lemma "Αἰτάμ" (sense name (gloss "Etam") (why "(LXX, supplied.) ἀπὸ κραυγῆς Ἑσεβὼν ἕως Αἰτάμ (Jeremiah 48:34), where the Hebrew has Elealeh and Jahaz. The Greek gives the name Etam (αι read e, as Ἠτάμ), so the English follows the Greek. Indeclinable. For the owner.")))
 
 (lemma "Αἰτάν" (sense name (gloss "Etam") (why "(LXX, supplied.) A town of the group the Greek alone gives (Joshua 15:59a), beside Tekoa and Bethlehem: Etam, the town of that district. Greek Αἰτάν, indeclinable; traditional English Etam. For the owner.")))
 
@@ -778,11 +847,15 @@
 
 (lemma "ἀκάλυπτος" (sense uncovered (gloss "uncovered") (why "(LXX, supplied.) Not covered, bare: the leper's head is to be ἀκάλυπτος (Leviticus 13:45). Shares \"uncovered\" with the participle of ἀποκαλύπτω \"uncover\", unavoidably: the adjective is the plain negative of καλύπτω \"cover\".")))
 
+(lemma "ἀκάνθινος" (sense thorny (gloss "thorny") (why "(LXX, supplied.) Of thorns, thorny (ἄκανθα \"thorn\"): ἀκάνθινα ξύλα (Isaiah 34:13); Mark 15:17 ἀκάνθινον στέφανον.")))
+
 (lemma "Ἀκαράν" (sense name (person) (gloss "Akaran") (why "(LXX, supplied.) Asher's line (1 Chronicles 7:34), where the Hebrew has Aram. Greek Ἀκαράν, indeclinable, not plainly the same name, so it is transliterated (ει as i): Akaran. For the owner.")))
 
 (lemma "ἀκάρδιος" (sense heartless (gloss "heartless") (why "(LXX, supplied.) Without heart (ἀ- + καρδία), that is without sense, the heart being the seat of understanding in Proverbs: ῥάβδῳ τύπτει ἄνδρα ἀκάρδιον (Proverbs 10:13). Kept literal, \"heartless\", apart from ἄφρων \"witless\" and the other words for the fool; not \"cruel\".")))
 
 (lemma "ἀκαρπία" (sense fruitlessness (gloss "fruitlessness") (why "(LXX, supplied.) Want of fruit, barrenness (ἀ- + καρπός): συνάγει δὲ χερσὶν ἀκαρπίαν (Proverbs 9:12c), he gathers fruitlessness with hands.")))
+
+(lemma "ἄκαρπος" (sense fruitless (gloss "fruitless") (why "(LXX, supplied.) Without fruit: ἐν γῇ ἀνύδρῳ καὶ ἀκάρπῳ (Jeremiah 2:6); Matthew 13:22; Jude 12. \"Fruitless\" beside ἀκαρπία \"fruitlessness\".")))
 
 (lemma "Ἁκατάν" (sense name (person) (gloss "Hakkatan") (why "(LXX, supplied.) Father of Johanan, of the sons of Azgad (2 Esdras 8:12 Ἰωνὰν υἱὸς Ἁκατάν), the Hebrew Hakkatan. Greek Ἁκατάν, indeclinable; traditional English Hakkatan.")))
 
@@ -795,13 +868,17 @@
 
 (lemma "ἀκαταστασία" (sense disorder (gloss "disorder" "disorders") (why "Unsettledness, disorder, tumult (Proverbs 26:28 στόμα δὲ ἄστεγον ποιεῖ ἀκαταστασίας; Luke 21:9; 1 Corinthians 14:33; James 3:16). \"Disorder\" because ταραχή has \"turmoil\". (LXX form supplied.)")))
 
+(lemma "ἀκατάστατος" (sense unstable (gloss "unstable") (why "(LXX, supplied.) Unsettled, tossed about: ταπεινὴ καὶ ἀκατάστατος (Isaiah 54:11); James 1:8; 3:8. \"Unstable\" because στροβέω has \"unsettled\".")))
+
 (lemma "ἀκατάσχετος" (sense unrestrainable (gloss "unrestrainable") (why "(LXX, supplied.) Not to be held back (κατέχω \"hold fast\"): θυμὸς γὰρ ὀργῆς ἀκατάσχετος (Job 31:11), of the wrath at adultery. \"Unrestrainable\" carries the negative α- and the verb of holding.")))
 
 (lemma "ἀκατέργαστος" (sense unworked (gloss "unworked") (why "(LXX, supplied.) Not yet worked into shape (ἀ- + κατεργάζομαι): τὸ ἀκατέργαστόν μου εἴδοσαν οἱ ὀφθαλμοί σου (Psalm 138:16), the unformed body seen before it was made. \"Unworked\" because ἀργός has \"unwrought\".")))
 
 (lemma "ἄκαυστος" (sense unkindled (gloss "unkindled") (why "(LXX, supplied.) Not kindled, not lit (α- + καίω): κατέδεται αὐτὸν πῦρ ἄκαυστον (Job 20:26), a fire no one lit. \"Unkindled\" for the Greek's \"unburnt\"; ἐκκαίω has \"kindle\".")))
 
-(lemma "ἀκέραιος" (sense harmless (gloss "harmless") (why "Unmixed, untouched by evil, guileless: τὴν τῶν ἐπικρατούντων ἀκέραιον εὐγνωμοσύνην (Esther E:6); Matthew 10:16 ἀκέραιοι ὡς αἱ περιστεραί; Romans 16:19. \"Harmless\" as the KJV at Matthew 10:16; \"innocent\" is ἀθῷος's.")))
+(lemma "Ἀκείμ" (sense name (gloss "Akim") (why "(LXX, supplied.) οἱ ἐν Ἀκείμ (Micah 1:10), a place name in the Greek where the Hebrew has a wordplay on weeping (Beth-le-aphrah, \"weep not\"); the Greek gives a name of its own, so the English follows it (rule 8). Indeclinable. For the owner: the spelling Akim.")))
+
+(lemma "ἀκέραιος"(sense harmless (gloss "harmless") (why "Unmixed, untouched by evil, guileless: τὴν τῶν ἐπικρατούντων ἀκέραιον εὐγνωμοσύνην (Esther E:6); Matthew 10:16 ἀκέραιοι ὡς αἱ περιστεραί; Romans 16:19. \"Harmless\" as the KJV at Matthew 10:16; \"innocent\" is ἀθῷος's.")))
 
 (lemma "ἀκηδία" (sense listlessness (gloss "listlessness") (why "(LXX, supplied.) Weariness, lack of care, despondency (ἀ- + κῆδος \"care\"): ἔσταξεν ἡ ψυχή μου ἀπὸ ἀκηδίας (Psalm 118:28); Isaiah 61:3. \"Weariness\" is κόπωσις's, \"dejection\" ἀθυμία's.")))
 
@@ -814,6 +891,8 @@
 (lemma "ἀκίνητος" (sense immovable (gloss "immovable") (why "(LXX, supplied.) Not moved, immovable (Exodus 25:15, the carrying poles stay in the ark's rings, οἱ ἀναφορεῖς ἀκίνητοι). From κινέω \"move\"; kept apart from ἀσάλευτος.")))
 
 (lemma "ἀκίς" (sense barb (gloss "barb" "barbs") (why "(LXX, supplied.) A point, a barbed dart: ἀκίσιν ὀφθαλμῶν ἐνήλατο (Job 16:10), he leaped upon [me] with barbs of eyes. \"Barb\" because βολίς has \"dart\".")))
+
+(lemma "Ἀκκαρείμ" (sense name (gloss "Akkarim") (why "(LXX, supplied.) οἳ ἐγένοντο ἐν Ἀκκαρεὶμ ἐν Θεκοῦε (Amos 1:1), read by the Greek as a place where Amos lived; the Hebrew has \"among the herdsmen\" (noqedim). The Greek gives a name of its own, so the English follows it (rule 8). Indeclinable. For the owner: the spelling Akkarim.")))
 
 (lemma "Ἀκκαρών" (sense name (gloss "Ekron") (why "(LXX, supplied.) A Philistine city, ἕως Ἀκκαρών (1 Kingdoms 17:52), indeclinable, the Greek form of the Hebrew Ekron; traditional English Ekron.")))
 
@@ -865,6 +944,8 @@
 
 (lemma "ἄκρατος" (sense unmixed (gloss "unmixed") (why "(LXX form supplied.) Not mixed with water, neat, of wine: οἴνου ἀκράτου πλῆρες κεράσματος (Psalm 74:9); Revelation 14:10 τοῦ οἴνου ... τοῦ κεκερασμένου ἀκράτου.")))
 
+(lemma "ἀκρίβεια" (sense exactness (gloss "exactness") (why "(LXX, supplied.) Exactness, the precise truth of a thing (the noun of ἀκριβής \"exact\"): καὶ τὴν ἀκρίβειαν ἐζήτουν παρ’ αὐτοῦ (Daniel 7:16), Daniel seeking the exact meaning of the vision from one standing by; Acts 22:3 κατὰ ἀκρίβειαν. \"Exactness\" keeps it with ἀκριβής.")))
+
 (lemma "ἀκριβής" (sense exact (gloss "exact") (why "(LXX, supplied.) Exact, precise: Mordecai told Achrathaeus τὸ ἀκριβές, the exact [thing] that had happened (Esther 4:5); the NT has the comparative and superlative (Acts 18:26 ἀκριβέστερον; 26:5 ἀκριβεστάτην). The adjective of ἀκριβῶς \"accurately\".")))
 
 (lemma "ἀκριβῶς" (sense accurately (gloss "accurately") (why "Exactly, with care (Deuteronomy 19:18, ἐξετάσωσιν οἱ κριταὶ ἀκριβῶς, the judges examining a false witness; Matthew 2:8; Luke 1:3; Acts 18:25).")))
@@ -875,9 +956,15 @@
 
 (lemma "ἀκρίς" (sense locust (gloss "locust" "locusts") (why "The locust (Exodus 10:4-19, the eighth plague; Matthew 3:4; Revelation 9:3, 7). The Greek singular is collective (ἀκρίδα πολλήν, \"much locust\"); the literal layer keeps the singular.")))
 
+(lemma "ἀκροάομαι" (sense listen (gloss "listen" "listened" "listens" "listening") (why "(LXX, supplied.) To listen closely, give attention (ἀκρόασις \"attention\"): ἀκρόασαι ἀκρόασιν πολλήν (Isaiah 21:7). \"Listen\" keeps it apart from ἀκούω \"hear\", εἰσακούω \"hearken\", ἐνωτίζομαι \"give ear\" and ἐπακούω \"listen to\" (which takes its object; this verb stands alone).")))
+
 (lemma "ἀκρόασις" (sense attention (gloss "attention") (why "(LXX, supplied.) A listening, heed (ἀκροάομαι \"listen\"): καὶ οὐκ ἦν φωνὴ καὶ οὐκ ἦν ἀκρόασις (3 Kingdoms 18:26), no one heeded Baal's prophets. \"Attention\" keeps it apart from ἀκοή \"hearing\".")))
 
+(lemma "ἀκροατής" (sense hearer (person) (gloss "hearer" "hearers") (why "(LXX, supplied.) A listener, hearer (ἀκροάομαι \"listen\"): Κύριος ἀφελεῖ ... συνετὸν ἀκροατήν (Isaiah 3:3), the intelligent hearer among Jerusalem's men of standing; Romans 2:13, James 1:22-25 ἀκροαταὶ λόγου. \"Hearer\" keeps it apart from ἀκούω \"hear\".")))
+
 (lemma "ἀκροβυστία" (sense foreskin (gloss "foreskin" "foreskins") (why "The foreskin (Genesis 17:11-25, ἡ σὰρξ τῆς ἀκροβυστίας \"the flesh of the foreskin\"; Acts 11:3); in Paul also uncircumcision as a state (Romans 2:25-29), which will be its own sense.")))
+
+(lemma "ἀκρογωνιαῖος" (sense chief-corner (gloss "chief corner") (why "(LXX, supplied.) At the extreme corner, of the foundation stone: λίθον πολυτελῆ ἐκλεκτὸν ἀκρογωνιαῖον (Isaiah 28:16), quoted in 1 Peter 2:6; Ephesians 2:20. \"Chief corner\", the traditional English of that stone.")))
 
 (lemma "ἀκρόδρυον" (sense tree-fruit (gloss "tree fruit" "tree fruits") (why "(LXX, supplied.) Fruit growing on trees, especially hard-shelled fruit, nuts: μετὰ καρποῦ ἀκροδρύων (Song 4:13); πάντα ἀκρόδρυα, νέα πρὸς παλαιά (7:13). Used in the plural. \"Tree fruit\" shares \"fruit\" with καρπός, which it is a kind of. Unsure of the singular lemma form; only the plural occurs.")))
 
@@ -890,6 +977,8 @@
 (lemma "ἀκύμαντος" (sense waveless (gloss "waveless") (why "(LXX, supplied.) Without waves, calm (ἀ- + κῦμα \"wave\"): τοὺς ... ἀκυμάτους ... καταστῆσαι βίους (Esther B:2), to make the subjects' lives calm as a windless sea. \"Waveless\" keeps the figure. Swete prints ἀκυμάτους, without the ν: a by-form or a misprint, to be checked on the scan.")))
 
 (lemma "ἄκυρος" (sense invalid (gloss "invalid") (why "(LXX, supplied.) Without force, void: ἀκύρους ἐποιεῖτε ἐμὰς βουλάς, \"you were making my counsels invalid\" (Proverbs 1:25; 5:7). The adjective behind ἀκυρόω (Matthew 15:6, \"make void\").")))
+
+(lemma "Ἀκχοβώρ" (sense name (person) (gloss "Achbor") (why "(LXX, supplied.) Ἰωναθὰν υἱὸς Ἀκχοβώρ (Jeremiah 36:12; the Hebrew has Elnathan son of Achbor). Greek Ἀκχοβώρ, indeclinable, a spelling of Ἀχοβώρ; traditional English Achbor.")))
 
 (lemma "Ἀκχώ" (sense name (gloss "Acco") (why "(LXX, supplied.) A coastal city of Asher whose dwellers Asher did not remove (Judges 1:31 τοὺς κατοικοῦντας Ἀκχώ). Indeclinable; traditional English Acco.")))
 
@@ -923,6 +1012,8 @@
 
 (lemma "ἄλγημα" (sense grief (gloss "grief" "griefs") (why "(LXX, supplied.) A pain, grief (ἀλγέω \"ache\"): ὁ προστιθεὶς γνῶσιν προσθήσει ἄλγημα (Ecclesiastes 1:18); πᾶσαι αἱ ἡμέραι αὐτοῦ ἀλγημάτων (2:23). \"Grief\" because πόνος has \"pain\", λύπη \"sorrow\", ὀδύνη \"anguish\", and \"ache\" is the verb's.")))
 
+(lemma "ἀλγηρός" (sense aching (gloss "aching") (why "(LXX, supplied.) Painful, grievous (ἄλγος \"pain\"): ἀλγηρὰ ἡ πληγή σου (Jeremiah 10:19; 30:12). \"Painful\" is ὀδυνηρός's and \"grievous\" λυπηρός's, so the adjective takes \"aching\", which it shares with the participle of its own verb ἀλγέω \"ache\": unavoidable, the alignment shows which.")))
+
 (lemma "ἄλγος" (sense ache (gloss "ache" "aches") (why "(LXX, supplied.) Pain, grief, the noun beside ἀλγέω \"ache\": προσέθηκαν ἐπὶ τὸ ἄλγος τῶν τραυμάτων μου (Psalm 68:27); Lamentations 1:12 εἰ ἔστιν ἄλγος κατὰ τὸ ἄλγος μου. It shares \"ache\" with its verb (as οἶκτος shares \"pity\" with οἰκτίρω) because \"pain\" is πόνος's, \"pang\" ὠδίν's, \"soreness\" ἀλγηδών's, \"grief\" ἄλγημα's, \"anguish\" ὀδύνη's and \"sorrow\" λύπη's.")))
 
 (lemma "Ἀλδών" (sense name (gloss "Aldon") (why "(LXX, supplied.) One of the towns Rehoboam fortified, καὶ τὴν Ἀλδών (2 Chronicles 11:10), where the Hebrew has Aijalon. The Greek is not recognizably that name, so it is transliterated. Indeclinable. For the owner: perhaps Aijalon (Αἰλών, Joshua 10:12).")))
@@ -949,6 +1040,8 @@
 
 (lemma "Ἁλέφ" (sense name (gloss "Haleph") (why "(LXX, supplied.) A town of Asher (Joshua 19:25), where the Hebrew has Hali. The Greek is not clearly the same name, so it is transliterated, Haleph. Indeclinable. For the owner.")))
 
+(lemma "Ἄλεφ" (sense name (gloss "Aleph") (why "(LXX, supplied.) The Hebrew letter aleph, which Swete prints as a heading inside the verse where the acrostic of Lamentations begins a stanza with it (Lamentations 1:1; 2:1; 3:1; 4:1). Indeclinable; the traditional English letter name.")))
+
 (lemma "ἀλήθεια" (sense truth (gloss "truth" "truths") (why "Truth, faithfulness (Genesis 24:27, 48, God's righteousness and truth; John 1:14, 17).")))
 
 (lemma "ἀληθεύω" (sense speak-truth (verb "speak truth" "spoke truth" "spoken truth") (gloss "speak truth" "spoke truth" "spoken truth" "speaks truth" "speaking truth") (why "(LXX form supplied.) To speak the truth, be truthful (Genesis 20:16 πάντα ἀλήθευσον; Galatians 4:16; Ephesians 4:15). \"Speak truth\" keeps the ἀληθ- root (ἀληθῶς \"truly\").")))
@@ -971,13 +1064,19 @@
 
 (lemma "ἁλιεύς" (sense fisherman (person) (plural "fishermen") (gloss "fisherman" "fishermen") (why "(LXX, supplied.) A fisherman: ἐν πλοίοις ἁλιέων (Job 41:7); Matthew 4:18-19, Mark 1:16-17.")))
 
+(lemma "ἁλιεύω" (sense fish (verb "fish" "fished" "fished") (gloss "fish" "fished" "fishes" "fishing") (why "(LXX, supplied.) To fish, catch as a fisherman (ἁλιεύς \"fisherman\"): ἀποστέλλω τοὺς ἁλεεῖς τοὺς πολλούς ... καὶ ἁλιεύσουσιν αὐτούς (Jeremiah 16:16); John 21:3 ἁλιεύειν. \"Fish\" is also ἰχθύς's noun (and ἰχθυηρός's): English has no other verb for it; unavoidable, the alignment shows which.")))
+
 (lemma "ἁλίζω" (sense salt (gloss "salt" "salted" "salts" "salting") (why "To salt (Leviticus 2:13 πᾶν δῶρον θυσίας ὑμῶν ἁλὶ ἁλισθήσεται, \"will be salted with salt\"; Matthew 5:13; Mark 9:49). The verb shares \"salt\" with the noun ἅλς it is built on, as λιθοβολέω shares \"stone\" with λίθος; the alignment shows which. (LXX form supplied.)")))
 
 (lemma "ἅλιμον" (sense saltwort (gloss "saltwort" "saltworts") (why "(LXX, supplied.) A salt-marsh plant, the Hebrew mallowach: οἱ περικυκλοῦντες ἅλιμα ἐπὶ ἠχοῦντι, οἵτινες ἅλιμα ἦν αὐτῶν τὰ σῖτα (Job 30:4), outcasts living on wild plants. Unsure: the word may be the neuter of the adjective ἅλιμος, \"salty [things]\"; read as the plant's name. \"Saltwort\" names a salt plant without claiming the botanical species. For the owner.")))
 
+(lemma "ἀλισγέω" (sense pollute (gloss "pollute" "polluted" "pollutes" "polluting") (why "(LXX, supplied.) To make ritually unclean, pollute: ὅπως μὴ ἀλισγηθῇ ἐν τῷ δείπνῳ τοῦ βασιλέως (Daniel 1:8), Daniel's resolve not to be polluted by the king's dinner; the noun ἀλίσγημα in Acts 15:20. \"Pollute\" because μιαίνω has \"defile\".")))
+
 (lemma "ἁλίσκομαι" (sense be-caught (intransitive) (verb "be caught" "was caught" "been caught") (gloss "be caught" "was caught" "were caught" "is caught" "are caught" "been caught" "being caught") (why "(LXX, supplied.) To be taken, caught, convicted; the active aorist ἑάλων/ἁλούς has this passive sense (Exodus 22:9 ὁ ἁλοὺς διὰ τοῦ θεοῦ, \"the one having been caught through God\", found guilty). Kept apart from καταλαμβάνω, which is the active \"overtake\".")))
 
 (lemma "Ἀλκαθά" (sense name (gloss "Alkatha") (why "(LXX, supplied.) A town of Dan (Joshua 19:44), where the Hebrew has Eltekeh. The Greek is not clearly the same name, so it is transliterated, Alkatha. Indeclinable. For the owner.")))
+
+(lemma "ἀλκή" (sense prowess (gloss "prowess") (why "(LXX, supplied.) Strength to defend, might in battle, prowess: οὐ κατὰ τὴν ἀλκὴν αὐτοῦ (Daniel 11:4), the divided kingdom not according to its founder's prowess. \"Prowess\" because κράτος has \"might\" and the other words for strength their own English.")))
 
 (lemma "ἀλλά" (sense rather (gloss "rather") (why "The strong adversative, usually after a negative: \"not ... rather\" (Genesis 17:5, 15; 18:15 Οὐχί, ἀλλὰ ἐγέλασας \"No, rather you laughed\"). Not \"but\", which δέ always takes so the two stay apart (see δέ); \"rather\" keeps the correction ἀλλά makes. The owner may prefer a different split.")))
 
@@ -994,7 +1093,9 @@
 
 (lemma "ἀλλήλων"(sense one-another (gloss "one another") (why "The reciprocal pronoun: one another (Genesis 15:10; John 13:34).")))
 
-(lemma "ἀλλογενής" (sense alien (gloss "alien") (why "(LXX, supplied.) Of another race, foreign-born (Genesis 17:27 ἐξ ἀλλογενῶν ἐθνῶν; Luke 17:18, the Samaritan). \"Alien\" keeps it apart from ἀλλότριος \"foreign\".")))
+(lemma "ἀλλογενής" (sense alien (gloss "alien" "aliens") (why "(LXX, supplied.) Of another race, foreign-born (Genesis 17:27 ἐξ ἀλλογενῶν ἐθνῶν; Luke 17:18, the Samaritan). \"Alien\" keeps it apart from ἀλλότριος \"foreign\".")))
+
+(lemma "ἀλλόγλωσσος" (sense other-tongued (gloss "other-tongued") (why "(LXX, supplied.) Of another tongue, speaking a foreign language (ἄλλος + γλῶσσα): πρὸς λαοὺς πολλοὺς ἀλλοφώνους ἢ ἀλλογλώσσους (Ezekiel 3:6). Hyphenated to keep the two parts of the compound, beside ἀλλόφωνος \"other-voiced\".")))
 
 (lemma "ἄλλοθεν" (sense from-elsewhere (gloss "from elsewhere") (why "(LXX, supplied.) From another place: help ἄλλοθεν, from elsewhere, will come to the Jews if Esther keeps silent (Esther 4:14). The -θεν suffix of motion from, as in ἐκεῖθεν \"from there\".")))
 
@@ -1008,10 +1109,14 @@
 
 (lemma "ἀλλότριος" (sense foreign (gloss "foreign") (why "Belonging to another, foreign (Genesis 17:12 υἱὸς ἀλλότριος \"foreign son\"; Hebrews 11:9, 34; Matthew 17:25-26).")))
 
+(lemma "ἀλλοτρίως" (sense foreignly (gloss "foreignly") (why "(LXX, supplied.) The adverb of ἀλλότριος \"foreign\": πικρίας ἔργον, ἀλλοτρίως χρήσεται (Isaiah 28:21), in a foreign, strange way. \"Foreignly\" keeps the gloss of its adjective.")))
+
 (lemma "ἀλλοτρίωσις" (sense alienation (gloss "alienation" "alienations") (why "(LXX, supplied.) A making or being foreign, from ἀλλότριος \"foreign\": Nehemiah cleansed the priests ἀπὸ πάσης ἀλλοτριώσεως (2 Esdras 23:30), after the foreign marriages. \"Alienation\" keeps the root (other, foreign).")))
 
 (lemma "ἀλλόφυλος" (sense foreigner (person) (gloss "foreigner" "foreigners") (why "(LXX, supplied.) Of another tribe or race (ἄλλος + φυλή), as a noun a foreigner (Exodus 34:15 τοῖς ἐνκαθημένοις πρὸς ἀλλοφύλους; Acts 10:28). \"Foreigner\" keeps it apart from ἀλλότριος \"foreign\" and ἀλλογενής \"alien\". In the historical books the plural is the Septuagint's name for the Philistines: whether those places keep \"foreigners\" or take the name is for the owner."))
   (sense name (person) (gloss "Philistine" "Philistines") (why "(LXX sense.) In the historical books ἀλλόφυλος is the Septuagint's name for the Philistines, the Hebrew's Pelishtim (1 Kingdoms 17:1 συνάγουσιν ἀλλόφυλοι; 17:4 Goliath ἐκ τῆς παρατάξεως τῶν ἀλλοφύλων; 17:8 οὐκ ἐγώ εἰμι ἀλλόφυλος), so the English gives the people's traditional name, as with Ἰδουμαία. Chosen by the form rows of 1 Kingdoms; for the owner: whether these places should keep the literal \"foreigner\" instead.")))
+
+(lemma "ἀλλόφωνος" (sense other-voiced (gloss "other-voiced") (why "(LXX, supplied.) Of another voice, of foreign speech (ἄλλος + φωνή): πρὸς λαοὺς πολλοὺς ἀλλοφώνους (Ezekiel 3:6). Hyphenated like ἀλλόγλωσσος \"other-tongued\" beside it.")))
 
 (lemma "ἄλλως" (sense otherwise (gloss "otherwise") (why "Otherwise, in another way (1 Timothy 5:25 τὰ ἄλλως ἔχοντα): καὶ μὴ ἄλλως χρησάσθω (Esther 1:19). The adverb of ἄλλος \"other\".")))
 
@@ -1027,6 +1132,8 @@
 (lemma "Ἀλλών" (sense name (gloss "Elon") (why "(LXX, supplied.) A son of Zebulun (Numbers 26:26), Greek Ἀλλών (Ἐλώμ at Genesis 46:14); traditional English Elon.")))
 
 (lemma "Ἀλλωνεί" (sense name (gloss "Elonite") (why "(LXX, supplied.) The clan of Elon (Ἀλλών), δῆμος ὁ Ἀλλωνεί (Numbers 26:26); traditional English Elonites.")))
+
+(lemma "ἁλμυρός" (sense briny (gloss "briny") (why "(LXX, supplied.) Salty, briny, of barren land: ἐν γῇ ἁλμυρᾷ ἥτις οὐ κατοικεῖται (Jeremiah 17:6).\"Salty\" is ἁλυκός's, so \"briny\".")))
 
 (lemma "Ἁλοήλ" (sense name (gloss "Jahleel") (why "(LXX, supplied.) A son of Zebulun (Genesis 46:14), Greek Ἁλοήλ; traditional English Jahleel.")))
 
@@ -1048,9 +1155,13 @@
 
 (lemma "ἀλώθ" (sense aloth (gloss "aloth") (why "(LXX, supplied.) A Hebrew word (ahaloth, aloes) kept in Greek letters, indeclinable: σμύρνα ἀλὼθ μετὰ πάντων πρώτων μύρων (Song 4:14). The Greek does not translate it, so the English transliterates it, as μαασαναί \"maasanai\"; kept apart from ἀλόη \"aloes\" (John 19:39), a Greek word. For the owner: \"aloes\" if the transliteration is to be translated.")))
 
+(lemma "Ἁλώθ" (sense name (gloss "Haloth") (why "(LXX, supplied.) ὅτι ἐπλήσθη Ἁλὼθ ἐν κλαυθμῷ (Jeremiah 48:5), where the Hebrew has \"the ascent of Luhith\" (Isaiah 15:5 Λουείθ). The Greek is not plainly Luhith, so it is transliterated with its rough breathing: Haloth; kept apart from lowercase ἀλώθ \"aloth\". Indeclinable. For the owner.")))
+
 (lemma "Ἀλωθείμ" (sense name (person) (gloss "Alothim") (why "(LXX, supplied.) A son of Shimei the Gershonite (1 Chronicles 23:9 υἱοὶ Σεμεεί· Ἀλωθεὶμ καὶ Εἱειὴλ καὶ Αἱδάν), where the Hebrew has Shelomoth (Shelomith). The Greek lacks the first syllable and ends in -ειμ, a different form, so the English follows it (rule 8), transliterated. Indeclinable. For the owner.")))
 
 (lemma "Ἀλωνάμ" (sense name (person) (gloss "Alonam") (why "(LXX, supplied.) One of the men Ezra sent for (2 Esdras 8:16 τῷ Ἀλωνάμ), where the Hebrew has Elnathan. The Greek lacks the θ, not plainly the same name, so it is transliterated: Alonam. Indeclinable. For the owner.")))
+
+(lemma "ἅλωσις" (sense conquest (gloss "conquest" "conquests") (why "(LXX, supplied.) A being taken, capture of a city (ἁλίσκομαι \"be caught\"): ἀπὸ φωνῆς ἁλώσεως Βαβυλῶνος (Jeremiah 50:46). \"Conquest\" because αἰχμαλωτεύω has \"capture\" and κατάλημψις \"seizure\".")))
 
 (lemma "Ἁμά" (sense name (person) (gloss "Hama") (why "(LXX, supplied.) A Levite of Merari's line, Ἁμὰ υἱὸς αὐτοῦ (1 Chronicles 6:30), where the Hebrew has Haggiah. Greek Ἁμά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Hama. For the owner. Not the adverb ἅμα (accent differs).")))
 
@@ -1095,6 +1206,8 @@
 (lemma "Ἁμαδά" (sense name (gloss "Hemdan") (why "(LXX, supplied.) A son of Dishon (Genesis 36:26), Greek Ἁμαδά; traditional English Hemdan.")))
 
 (lemma "Ἀμαήρ" (sense name (gloss "Ammiel") (why "(LXX, supplied.) The father of Machir of Lo-debar (2 Kingdoms 9:4 Μαχεὶρ υἱοῦ Ἀμαήρ). Swete prints Ἀμαήρ here and Ἀμειήλ at 9:5 for the same man, the Hebrew Ammiel; ρ for λ looks like a slip in the copying, not another name, so traditional English Ammiel, the gloss of Ἀμειήλ. For the owner: \"Amaer\" if the Greek form is to be followed.")))
+
+(lemma "Ἁμάθ" (sense name (gloss "Hamath") (why "(LXX, supplied.) ᾐσχύνθη Ἁμὰθ καὶ Ἁγάθ (Jeremiah 48:1), where the Hebrew has \"the fortress is put to shame and dismayed\". The Greek makes two names; Ἁμάθ is the Greek spelling of Hamath, so the English follows it: Hamath. Indeclinable. For the owner.")))
 
 (lemma "Ἀμαλήκ"(sense name (gloss "Amalek") (why "(LXX, supplied.) Amalek (Genesis 14:7, the rulers of Amalek); traditional English.")))
 
@@ -1150,6 +1263,10 @@
 
 (lemma "ἀμάω" (sense reap (gloss "reap" "reaped" "reaps" "reaping") (why "(LXX, supplied.) To reap, cut grain (Deuteronomy 24:19 ἐὰν δὲ ἀμήσῃς ἀμητόν, \"if you reap reaping\"). \"Reap\" keeps the link with its noun ἄμητος \"reaping\", so the Greek's repetition shows; θερίζω, when it comes, will need another word.")))
 
+(lemma "Ἁμβακούμ" (sense name (person) (gloss "Habakkuk") (why "(LXX, supplied.) The prophet: τὸ λῆμμα ὃ εἶδεν Ἁμβακοὺμ ὁ προφήτης (Habakkuk 1:1; 3:1). Swete prints the rough breathing; the book title in gsb/books.tsv has Ἀμβακούμ. Indeclinable. Traditional English Habakkuk (rule 8); the Greek form is the same name, its consonants assimilated, so the English follows the Hebrew-derived form.")))
+
+(lemma "ἀμβλάκημα" (sense blunder (gloss "blunder" "blunders") (why "(LXX, supplied.) A fault, slip, error (ἀμπλακεῖν \"miss, err\"): πᾶσαν πρόφασιν καὶ παράπτωμα καὶ ἀμβλάκημα οὐχ εὗρον κατ’ αὐτοῦ (Daniel 6:4, Theodotion), the officials found no blunder against Daniel. \"Blunder\" because πλάνη has \"error\" and πλημμέλημα \"fault\".")))
+
 (lemma "ἀμβλύνω" (sense dull (gloss "dull" "dulled" "dulls" "dulling") (why "(LXX, supplied.) To blunt, dull; passive of eyes grown dim (Genesis 27:1 ἠμβλύνθησαν οἱ ὀφθαλμοὶ αὐτοῦ, \"his eyes were dulled\"). \"Dull\" keeps the image of a blunted edge.")))
 
 (lemma "ἀμβλυωπέω" (sense see-dimly (intransitive) (verb "see dimly" "saw dimly" "seen dimly") (gloss "see dimly" "saw dimly" "seen dimly" "sees dimly" "seeing dimly") (why "(LXX, supplied.) To be dim-sighted (ἀμβλύς \"dull\" + ὤψ \"eye\"): of the old prophet Ahijah, οἱ ὀφθαλμοὶ αὐτοῦ ἠμβλυώπουν τοῦ ἰδεῖν (3 Kingdoms 12:24i), his eyes were seeing dimly. Kept apart from ἀμβλύνω \"dull\" and ἀμαυρός \"dim\".")))
@@ -1168,6 +1285,8 @@
 
 (lemma "Ἀμείς" (sense name (person) (gloss "Ameis") (why "(LXX, supplied.) Father of Palti, to whom Saul gave Michal: τῷ Φαλτεὶ υἱῷ Ἀμεὶς τῷ ἐκ Ῥομμά (1 Kingdoms 25:44). Greek Ἀμείς, indeclinable. For the owner: the Hebrew names him Laish, a different name (2 Kingdoms 3:15 has Σελλής \"Selles\"), so the English follows the Greek in a plain transliteration.")))
 
+(lemma "Ἁμειταάλ" (sense name (person) (gloss "Hamutal") (why "(LXX, supplied.) Zedekiah's mother, ὄνομα τῇ μητρὶ αὐτοῦ Ἁμειταάλ (Jeremiah 52:1), the Hebrew Hamutal: recognizably the same name, traditional English. Indeclinable. 4 Kingdoms 23:31 gives the same woman as Ἁμειταί, a different Greek name rendered Hamitai: for the owner.")))
+
 (lemma "Ἁμειταί" (sense name (person) (gloss "Hamitai") (why "(LXX, supplied.) The mother of Jehoahaz, ὄνομα τῇ μητρὶ αὐτοῦ Ἁμειταί (4 Kingdoms 23:31), where the Hebrew has Hamutal; the Greek gives a different name, so the English follows the Greek: Hamitai (ει written i). Indeclinable. For the owner.")))
 
 (lemma "ἄμειψις" (sense requital (gloss "requital" "requitals") (why "(LXX, supplied.) Exchange, return, requital (ἀμείβω): εἰς τὸν αἰῶνα δι’ ἄμειψιν (Psalm 118:112). \"Recompense\" is ἀνταπόδοσις's and \"exchange\" ἀλλάσσω's.")))
@@ -1176,7 +1295,13 @@
 
 (lemma "ἀμέλγω" (sense press-out (verb "press out" "pressed out" "pressed out") (gloss "press out" "pressed out" "presses out" "pressing out") (why "(LXX, supplied.) To milk: ἄμελγε γάλα, καὶ ἔσται βούτυρον (Proverbs 30:33). \"Milk\" is γάλα's, and \"milk milk\" would not read; \"draw off\" is παραιρέω's and \"squeeze\" ἀποθλίβω's, so \"press out\", what milking does. Its noun ἄμελξις (Job 20:17) has \"milking\".")))
 
+(lemma "ἀμελέω" (sense neglect (genitive "") (gloss "neglect" "neglected" "neglects" "neglecting") (why "(LXX, supplied.) To not care for, disregard: ὅτι ἐμοῦ ἠμέλησας (Jeremiah 4:17), \"because you neglected me\"; Matthew 22:5; 1 Timothy 4:14; Hebrews 2:3.")))
+
 (lemma "ἄμελξις" (sense milking (gloss "milking" "milkings") (why "(LXX, supplied.) A milking, milk drawn (ἀμέλγω): μὴ ἴδοι ἄμελξιν νομάδων (Job 20:17).")))
+
+(lemma "Ἁμελσάδ" (sense name (person) (gloss "Amelsad") (why "(LXX, supplied.) Theodotion's Ἁμελσάδ (Daniel 1:11, 16), indeclinable, the man the chief eunuch set over Daniel and his companions, where the Old Greek has Ἀβιεσδρί. The Hebrew has hammelṣar, \"the steward\", a title, which Theodotion took as a name: the Greek gives a name, so the English follows the Greek (rule 8), Amelsad. For the owner.")))
+
+(lemma "ἀμελῶς" (sense negligently (gloss "negligently") (why "(LXX, supplied.) Carelessly (ἀ- + μέλει \"it is a care\"): ἐπικατάρατος ὁ ποιῶν τὰ ἔργα Κυρίου ἀμελῶς (Jeremiah 48:10). The adverb of ἀμελής; ἀμελέω \"neglect\" is the verb (Matthew 22:5).")))
 
 (lemma "ἄμεμπτος" (sense blameless (gloss "blameless") (why "Without blame (Genesis 17:1 γίνου ἄμεμπτος; Luke 1:6; Philippians 2:15; 3:6).")))
 
@@ -1189,6 +1314,8 @@
 (lemma "Ἀμεσσειά" (sense name (person) (gloss "Amaziah") (why "(LXX, supplied.) Ethan's ancestor, υἱοῦ Ἀμεσσειά (1 Chronicles 6:45), the Hebrew Amaziah. Greek Ἀμεσσειά, indeclinable; the same name, traditional English Amaziah. The king Amaziah is the declined Ἀμεσσείας.")))
 
 (lemma "Ἀμεσσείας" (sense name (gloss "Amaziah") (why "(LXX, supplied.) Amaziah, son of Joash, king of Judah: καὶ ἐβασίλευσεν Ἀμεσσείας υἱὸς αὐτοῦ ἀντ’ αὐτοῦ (4 Kingdoms 12:21). Greek Ἀμεσσείας, declined (genitive Ἀμεσσείου, accusative Ἀμεσσείαν), the Hebrew Amaziah; traditional English Amaziah. Kept apart from Ἀμεσσεί \"Amasa\".")))
+
+(lemma "ἀμέτρητος" (sense measureless (gloss "measureless") (why "(LXX, supplied.) Not to be measured (2 Corinthians 10:13, 15 εἰς τὰ ἄμετρα is another word): εἰς χώραν πλατεῖαν καὶ ἀμέτρητον (Isaiah 22:18).")))
 
 (lemma "Ἀμηαχεί" (sense name (person) (gloss "Ameachi") (why "(LXX, supplied.) 1 Chronicles 4:16, where the Hebrew has Ziph. The Greek gives a different name, so it is transliterated with ει written i, Ameachi. Indeclinable. For the owner.")))
 
@@ -1204,7 +1331,8 @@
 
 (lemma "Ἀμμανῖτις" (sense name (person) (gloss "Ammonitess" "Ammonitesses") (why "(LXX, supplied.) The feminine of Ἀμμανίτης \"Ammonite\", a woman of Ammon: among Solomon's foreign women, Μωαβείτιδας, Ἀμμανίτιδας (3 Kingdoms 11:1b). Formed like Μωαβῖτις \"Moabitess\".")))
 
-(lemma "Ἀμμών" (sense name (gloss "Ammon") (why "(LXX, supplied.) Ammon, the people of Lot's younger daughter's son (Deuteronomy 2:37 ἐγγὺς υἱῶν Ἀμμών); traditional English Ammon. Swete prints Ἀμμάν two verses before (2:19 υἱῶν Ἀμμάν), which the concordance renders Amman after Genesis 19:38, where the Greek gives the name in that form; Ἀμμών is the other Greek spelling and keeps the traditional English. Indeclinable.")))
+(lemma "Ἀμμών" (sense name (gloss "Ammon") (why "(LXX, supplied.) Ammon, the people of Lot's younger daughter's son (Deuteronomy 2:37 ἐγγὺς υἱῶν Ἀμμών); traditional English Ammon. Swete prints Ἀμμάν two verses before (2:19 υἱῶν Ἀμμάν), which the concordance renders Amman after Genesis 19:38, where the Greek gives the name in that form; Ἀμμών is the other Greek spelling and keeps the traditional English. Indeclinable."))
+  (sense amon (gloss "Amon") (why "(LXX sense.) The Egyptian god of Thebes (No): ἐκδικῶ τὸν Ἀμμὼν τὸν υἱὸν αὐτῆς (Jeremiah 46:25), where the Hebrew has \"Amon of No\". The same Greek spelling as the people's name, but another referent: traditional English Amon. For the owner. Chosen by word override.")))
 
 (lemma "Ἀμμωνεί" (sense name (gloss "Ammonite") (why "(LXX, supplied.) The gentilic kept as an indeclinable name: Σέλη ὁ Ἀμμωνεί (1 Chronicles 11:39). Traditional English Ammonite, as Ἀμμανίτης.")))
 (lemma "Ἀμνάν"(sense name (person) (gloss "Amnan") (why "(LXX, supplied.) One of David's thirty, Ἀμνὰν υἱὸς Ἀραὶ Σαραουρείτης (2 Kingdoms 23:33), where the Hebrew has Ahiam son of Sharar; the Greek gives a different name, so the English follows the Greek: Amnan. Indeclinable. For the owner.")))
@@ -1256,11 +1384,17 @@
 
 (lemma "ἀμφίασις" (sense garb (gloss "garb" "garbs") (why "(LXX, supplied.) Clothing, what is put around one (ἀμφιέννυμι): ἀμφίασιν δὲ γυμνῶν ἀφείλου (Job 22:6); 24:7; 38:9 of the cloud as the sea's swaddling. \"Garb\" because ἱματισμός has \"clothing\", περιβολή \"covering\", περιστολή \"attire\" and ἔνδυμα \"apparel\".")))
 
+(lemma "ἀμφιβάλλω" (sense cast-around (verb "cast around" "cast around" "cast around") (gloss "cast around" "casts around" "casting around") (why "(LXX, supplied.) To throw around, cast a net: διὰ τοῦτο ἀμφιβαλεῖ τὸ ἀμφίβληστρον αὐτοῦ (Habakkuk 1:17); Mark 1:16 ἀμφιβάλλοντας ἐν τῇ θαλάσσῃ. \"Cast around\" from ἀμφί + βάλλω (\"cast\"), so the link with ἀμφίβληστρον \"casting net\" shows; περιβάλλω keeps its own word.")))
+
 (lemma "ἀμφίβληστρον" (sense casting-net (gloss "casting net" "casting nets") (why "A net thrown around (ἀμφί + βάλλω), the casting net: ὡς οἱ ἰχθύες οἱ θηρευόμενοι ἐν ἀμφιβλήστρῳ καλῷ (Ecclesiastes 9:12); Matthew 4:18. Kept apart from δίκτυον \"net\" and σαγήνη \"dragnet\".")))
+
+(lemma "ἀμφιβολεύς" (sense net-caster (person) (gloss "net-caster" "net-casters") (why "(LXX, supplied.) One who throws the casting net (ἀμφιβάλλω, ἀμφίβληστρον \"casting net\"): οἱ βάλλοντες σαγήνας ... καὶ οἱ ἀμφιβολεῖς (Isaiah 19:8). Kept apart from ἁλιεύς \"fisherman\".")))
 
 (lemma "ἀμφιέννυμι" (sense enwrap (verb "enwrap" "enwrapped" "enwrapped") (gloss "enwrap" "enwrapped" "enwraps" "enwrapping") (why "(LXX, supplied.) To put clothing around (ἀμφί \"around\"), clothe (Matthew 6:30; 11:8): ὅσοι ἠμφιέσαντο οἱ υἱοὶ Ἰσραὴλ λόγους (4 Kingdoms 17:9), words wrapped up as in a garment. \"Enwrap\" keeps it apart from ἐνδύω \"clothe\" and περιβάλλω.")))
 
 (lemma "ἀμφίταπος" (sense carpet (dative "with") (gloss "carpet" "carpets") (why "(LXX, supplied.) A carpet with pile on both sides (ἀμφί \"on both sides\" + τάπης \"carpet\"): δέκα κοίτας καὶ ἀμφιτάπους, bedding brought to David at Mahanaim (2 Kingdoms 17:28). \"Carpet\" keeps it apart from ψιλή \"rug\".")))
+
+(lemma "ἄμφοδον" (sense quarter (gloss "quarter" "quarters") (why "(LXX form supplied.) A city block with streets round it, a quarter of a town: καταφάγεται ἄμφοδα Ἰερουσαλήμ (Jeremiah 17:27; 49:27, of Damascus); Mark 11:4 ἐπὶ τοῦ ἀμφόδου. \"Street\" is πλατεῖα's.")))
 
 (lemma "ἀμφοτεροδέξιος" (sense ambidextrous (gloss "ambidextrous") (why "(LXX, supplied.) Right-handed on both sides, able with either hand (ἀμφότεροι \"both\" + δεξιός \"right\"): Ehud, ἄνδρα ἀμφοτεροδέξιον (Judges 3:15), who draws his sword with the left hand (3:21). \"Ambidextrous\" is the English compound of the same make.")))
 
@@ -1276,7 +1410,8 @@
 
 (lemma "Ἁμώς" (sense name (gloss "Chemosh") (why "(LXX, supplied.) The god named in Jephthah's message to Ammon, ἃ ἐὰν κληρονομήσει σε Ἁμὼς ὁ θεός σου (Judges 11:24), where the Hebrew has Chemosh (Numbers 21:29 Χαμώς). Swete's text lacks the initial Χ; it is the same god, so traditional English Chemosh. Kept apart from the smooth-breathing Ἀμώς of the Kingdoms. Indeclinable. For the owner: the Greek reads Hamos.")))
 
-(lemma "Ἀμώς" (sense name (person) (gloss "Amon") (why "King Amon of Judah, son of Manasseh (4 Kingdoms 21:18-25; Matthew 1:10 Ἀμώς), traditional English Amon for the king. Indeclinable. Swete spells Isaiah's father Amoz the same way: that is the second sense.")) (sense amoz (person) (gloss "Amoz") (why "(LXX, supplied.) Amoz, Isaiah's father: Ἠσαίαν τὸν προφήτην υἱὸν Ἀμώς (4 Kingdoms 19:2; 19:20; 20:1). Same Greek spelling as King Amon; traditional English Amoz. Chosen by word override.")))
+(lemma "Ἀμώς" (sense name (person) (gloss "Amon") (why "King Amon of Judah, son of Manasseh (4 Kingdoms 21:18-25; Matthew 1:10 Ἀμώς), traditional English Amon for the king. Indeclinable. Swete spells Isaiah's father Amoz the same way: that is the second sense.")) (sense amoz (person) (gloss "Amoz") (why "(LXX, supplied.) Amoz, Isaiah's father: Ἠσαίαν τὸν προφήτην υἱὸν Ἀμώς (4 Kingdoms 19:2; 19:20; 20:1). Same Greek spelling as King Amon; traditional English Amoz. Chosen by word override."))
+  (sense amos (person) (gloss "Amos") (why "(LXX, supplied.) Amos the prophet of Tekoa: Λόγοι Ἀμὼς οἳ ἐγένοντο ἐν Ἀκκαρείμ (Amos 1:1; 7:8-14; 8:2). Same Greek spelling as King Amon and as Amoz; traditional English Amos. Chosen by word override.")))
 
 (lemma "ἄν"
   (sense ever
@@ -1284,7 +1419,10 @@
     (why "The particle of contingency. After a relative (ᾗ ἂν ἡμέρᾳ, Genesis 2:17; 3:5) it makes the clause indefinite; rendered \"ever\" (\"in which ever day\") so the particle is visible rather than absorbed into \"whatever\". In conditions (\"would\") it becomes its own sense. ἐάν after a relative takes the same gloss."))
   (sense unrendered
     (gloss "")
-    (why "After ὅπως or ἵνα (ὅπως ἄν, Genesis 18:19; Acts 3:19) ἄν adds nothing English can say: \"in order that ever\" misreads as a time word, so it is aligned with the conjunction and left unrendered (chosen by the generator).")))
+    (why "After ὅπως or ἵνα (ὅπως ἄν, Genesis 18:19; Acts 3:19) ἄν adds nothing English can say: \"in order that ever\" misreads as a time word, so it is aligned with the conjunction and left unrendered (chosen by the generator)."))
+  (sense if
+    (gloss "if")
+    (why "ἄν contracted from ἐάν, opening a condition with the subjunctive: οὐδ’ ἂν ἔρχησθε ὀφθῆναί μοι \"not even if you come to appear to me\" (Isaiah 1:12). Shares \"if\" with ἐάν and εἰ, for which it stands. Chosen by word override.")))
 
 (lemma "ἀνά"
   (sense meson
@@ -1323,13 +1461,19 @@
 
 (lemma "ἀναβλαστάνω" (sense sprout-up (intransitive) (verb "sprout up" "sprouted up" "sprouted up") (gloss "sprout up" "sprouted up" "sprouts up" "sprouting up") (why "(LXX, supplied.) To sprout up: οὐδὲ ἐκ τῶν ὀρέων ἀναβλαστήσει πόνος (Job 5:6). Sprout up, as βλαστάνω \"sprout\" with ἀνα-.")))
 
+(lemma "ἀνάβλεψις" (sense recovery-of-sight (gloss "recovery of sight") (why "(LXX, supplied.) A seeing again, recovery of sight: τυφλοῖς ἀνάβλεψιν (Isaiah 61:1), quoted in Luke 4:18.")))
+
 (lemma "ἀναβοάω" (sense cry-aloud (gloss "cry aloud" "cried aloud" "cries aloud" "crying aloud") (why "(LXX, supplied.) To cry out loud, shout (Genesis 27:34, Esau ἀνεβόησεν φωνὴν μεγάλην; Matthew 27:46). \"Cry aloud\" keeps it apart from βοάω \"cry out\".")))
 
 (lemma "ἀναβλέπω" (sense look-up (dative "with") (gloss "look up" "looked up" "looks up" "looking up") (why "To look up (Genesis 18:2 ἀναβλέψας τοῖς ὀφθαλμοῖς \"having looked up with the eyes\"; Mark 6:41); recovering sight (John 9:11) will be its own sense. Kept apart from βλέπω \"see\".")))
 
 (lemma "ἀναβολή" (sense tuck (gloss "tuck") (why "(LXX, supplied.) A throwing up; of dress, the part of a garment thrown up or tucked up at the waist: ἀφεῖλεν τῶν μανδυῶν αὐτῶν τὸ ἥμισυ ἕως τῆς ἀναβολῆς (1 Chronicles 19:4), half of the cloaks cut off as far as the tuck, where the Hebrew has \"to the buttocks\". Acts 25:17 has the other sense, delay (a separate sense when the New Testament is done). \"Tuck\" because \"fold\" and \"wrap\" are taken (μάνδρα, περιβόλαιον). For the owner.")))
 
+(lemma "ἀναβράζω" (sense toss-up (verb "toss up" "tossed up" "tossed up") (gloss "toss up" "tossed up" "tosses up" "tossing up") (why "(LXX, supplied.) To boil up, and so to throw up, shake up: of the king of Babylon casting lots at the parting of the roads, τοῦ ἀναβράσαι ῥάβδον (Ezekiel 21:21), \"to toss up rod\" (the Hebrew has shaking the arrows). \"Toss up\" keeps it apart from διαρρίπτω \"toss about\" and ἀναζέω \"boil up\".")))
+
 (lemma "Ἀναβώθ" (sense name (gloss "Anab") (why "(LXX, supplied.) A town of the hill country from which Joshua destroyed the Anakim, ἐξ Ἀναβώθ (Joshua 11:21). Greek Ἀναβώθ, indeclinable, the Hebrew Anab with a Greek ending; traditional English Anab.")))
+
+(lemma "Ἁνάγ" (sense name (gloss "Hena") (why "(LXX, supplied.) ποῦ πόλεως Ἐπφαρουαίμ, Ἁνὰγ Οὐγανά; (Isaiah 37:13), the Hebrew Hena (4 Kingdoms 19:13 Ἁνές, glossed Hena); the γ for the Hebrew guttural, recognizably the same name, so traditional English Hena. Indeclinable. For the owner.")))
 
 (lemma "ἀναγγέλλω"
   (sense declare
@@ -1350,6 +1494,8 @@
 
 (lemma "ἀναγνωρίζω" (sense make-known (verb "make known" "made known" "made known") (gloss "make known" "made known" "makes known" "making known") (why "(LXX, supplied.) Passive: to be recognized, make oneself known again (Genesis 45:1, ἀνεγνωρίζετο Ἰωσὴφ τοῖς ἀδελφοῖς αὐτοῦ, \"Joseph was being made known to his brothers\"; Acts 7:13 quotes it).")))
 
+(lemma "ἀναδείκνυμι" (sense show-openly (verb "show openly" "showed openly" "shown openly") (gloss "show openly" "showed openly" "shown openly" "shows openly" "showing openly") (why "(LXX, supplied.) To show forth, display publicly, and so to appoint, proclaim: ἐν τῷ παρεῖναι τὸν καιρὸν ἀναδειχθήσῃ (Habakkuk 3:2); Luke 10:1 ἀνέδειξεν ὁ κύριος ἑτέρους ἑβδομήκοντα, \"appointed\" there. \"Show openly\" because δείκνυμι has \"show\", ἀποφαίνω \"show forth\" and ἐνδείκνυμι \"display\".")))
+
 (lemma "ἀναδενδράς" (sense tree-vine (gloss "tree-vine" "tree-vines") (why "(LXX, supplied.) A vine trained up a tree (ἀνά + δένδρον \"tree\"): ἐκάλυψεν ὄρη ἡ σκιὰ αὐτῆς, καὶ αἱ ἀναδενδράδες αὐτῆς τὰς κέδρους τοῦ θεοῦ (Psalm 79:11), of the vine out of Egypt. \"Tree-vine\" keeps the δένδρον in it and stays apart from κλῆμα \"vine-branch\", ἕλιξ \"tendril\" and παραφυάς \"side-shoot\".")))
 
 (lemma "ἀναζεύγνυμι" (sense break-camp (intransitive) (verb "break camp" "broke camp" "broken camp") (gloss "break camp" "broke camp" "broken camp" "breaks camp" "breaking camp") (why "(LXX, supplied.) To yoke up again, so to break camp and move on (Exodus 14:15, λάλησον τοῖς υἱοῖς Ἰσραὴλ καὶ ἀναζευξάτωσαν, \"let them break camp\"). Kin to ζεύγνυμι \"yoke\".")))
@@ -1366,7 +1512,8 @@
 
 (lemma "Ἀνάθ" (sense name (gloss "Anath") (why "(LXX, supplied.) Shamgar's father: ἐν ἡμέραις Σαμεγὰρ υἱοῦ Ἀνάθ (Judges 5:6). Indeclinable; traditional English Anath. At 3:31 the Greek names the father Δεινάχ (\"Dinach\") instead.")))
 
-(lemma "ἀναθάλλω" (sense flourish-again (intransitive) (verb "flourish again" "flourished again" "flourished again") (gloss "flourish again" "flourished again" "flourishes again" "flourishing again") (why "(LXX, supplied.) To shoot up again, revive in growth (ἀνά + θάλλω \"flourish\"): καὶ ἀνέθαλεν ἡ σάρξ μου (Psalm 27:7); Philippians 4:10 ἀνεθάλετε. \"Flourish again\" keeps the compound beside θάλλω and apart from ἐπανθέω \"bloom again\".")))
+(lemma "ἀναθάλλω" (sense flourish-again (intransitive) (verb "flourish again" "flourished again" "flourished again") (gloss "flourish again" "flourished again" "flourishes again" "flourishing again") (why "(LXX, supplied.) To shoot up again, revive in growth (ἀνά + θάλλω \"flourish\"): καὶ ἀνέθαλεν ἡ σάρξ μου (Psalm 27:7); Philippians 4:10 ἀνεθάλετε. \"Flourish again\" keeps the compound beside θάλλω and apart from ἐπανθέω \"bloom again\"."))
+  (sense make-flourish-again (verb "make flourish again" "made flourish again" "made flourish again") (gloss "make flourish again" "made flourish again" "makes flourish again" "making flourish again") (why "(LXX, supplied.) Transitive, with an accusative: to make shoot up again: ἐγὼ Κύριος ... ξηραίνων ξύλον χλωρὸν καὶ ἀναθάλλων ξύλον ξηρόν (Ezekiel 17:24), the Lord making the dry tree flourish again. The intransitive sense would make the tree its object read as what flourishes. Chosen by a word override.")))
 
 (lemma "ἀνάθεμα" (sense anathema (dative "with") (gloss "anathema" "anathemas") (why "A thing devoted to God for destruction, under the ban, and so accursed (Deuteronomy 7:26, in Swete's spelling ἀνάθημα: ἔσῃ ἀνάθημα ὥσπερ τοῦτο ... ὅτι ἀνάθημά ἐστιν; Romans 9:3; Galatians 1:8-9 ἀνάθεμα ἔστω). The English loanword keeps one word for both testaments; the votive gift of Luke 21:5 (ἀναθήμασιν) is another sense.")))
 
@@ -1390,6 +1537,8 @@
 (lemma "ἀναίτιος" (sense guiltless (gloss "guiltless") (why "Without cause of guilt (ἀ- + αἰτία), innocent: αἷμα ἀναίτιον, the blood of a slayer without intent who must not be shed (Deuteronomy 19:10, 13); Matthew 12:5, 7 τοὺς ἀναιτίους. \"Guiltless\" keeps it apart from ἀθῷος \"innocent\".")))
 
 (lemma "ἀνακαινίζω" (sense renew (gloss "renew" "renewed" "renews" "renewing") (why "(LXX, supplied.) To make new again, renew (ἀνά + καινός \"new\"): Asa ἀνεκαίνισεν τὸ θυσιαστήριον Κυρίου (2 Chronicles 15:8), restoring the altar; Hebrews 6:6 ἀνακαινίζειν. Kept apart from ἐγκαινίζω \"inaugurate\".")))
+
+(lemma "ἀνακαίω" (sense stoke (gloss "stoke" "stoked" "stokes" "stoking") (why "(LXX, supplied.) To kindle up, make a fire burn up (ἀνά + καίω \"burn\"): πληθυνῶ τὰ ξύλα καὶ ἀνακαύσω τὸ πῦρ (Ezekiel 24:10). \"Stoke\" keeps it apart from καίω \"burn\", ἐκκαίω \"kindle\" and ἐξάπτω \"light up\".")))
 
 (lemma "ἀνακαλέω" (sense call-up (verb "call up" "called up" "called up") (gloss "call up" "called up" "calls up" "calling up") (why "(LXX, supplied.) To call up, summon (Exodus 31:2 Ἰδοὺ ἀνακέκλημαι ἐξ ὀνόματος τὸν Βεσελεήλ, the perfect middle \"I have called up by name\"; 35:30). \"Call up\" renders the ἀνα- and keeps it apart from καλέω \"call\" and ἐπικαλέω \"call upon\".")))
 
@@ -1427,6 +1576,9 @@
 
 (lemma "ἀναμάρτητος" (sense sinless (gloss "sinless") (why "Without sin, not having sinned (ἀ- + ἁμαρτάνω \"sin\"): ἵνα μὴ συναπολέσῃ ὁ ἁμαρτωλὸς τὸν ἀναμάρτητον, \"lest the sinner destroy together the sinless\" (Deuteronomy 29:19); John 8:7 ὁ ἀναμάρτητος ὑμῶν. (LXX form supplied.)")))
 
+(lemma "Ἁναμεήλ" (sense name (person) (gloss "Hanamel") (why "(LXX, supplied.) Hanamel, Jeremiah's cousin, whose field Jeremiah bought (Jeremiah 32:7-12). Greek Ἁναμεήλ, indeclinable; traditional English Hanamel."))
+  (sense hananel (gloss "Hananel") (why "(LXX sense.) The tower of Hananel: ἀπὸ πύργου Ἁναμεὴλ ἕως πύλης τῆς γωνίας (Jeremiah 31:38), the same Greek spelling as the cousin's name; the Hebrew is Hananel (Ἁνανεήλ, 2 Esdras 13:1), traditional English Hananel. Needs the word override (sense hananel) at jer.31.38#13.")))
+
 (lemma "ἀναμένω" (sense bide (verb "bide" "bided" "bided") (gloss "bide" "bided" "bides" "biding") (why "To wait for, stay for: ἀναμένω χρόνον ἔτι μικρόν (Job 2:9a), ἀναμένων τὸν μισθὸν αὐτοῦ (7:2); 1 Thessalonians 1:10 ἀναμένειν τὸν υἱὸν αὐτοῦ. Bide, because wait, await and expect belong to ὑπομένω, περιμένω, προσδοκάω and προσδέχομαι.")))
 
 (lemma "Ἀναμεσιρδάθαι" (sense name (gloss "Anamesirdathai") (why "(LXX, supplied.) Where the king cast the bronze, ἐν οἴκῳ Σεχχὼθ καὶ Ἀναμεσιρδάθαι (2 Chronicles 4:17), printed as one word: ἀνὰ μέσον \"between\" run together with a place name, where the Hebrew has Zeredah (Zarethan in 1 Kings 7:46). The Greek gives no recognizable name, so it is transliterated as printed, ει as i. Indeclinable. For the owner.")))
@@ -1453,13 +1605,17 @@
 (lemma "Ἁνανίας" (sense name (person) (gloss "Hananiah") (why "Zerubbabel's brother (1 Chronicles 3:19, 21), and a Benjaminite (8:24); Swete has the indeclinable Ἁνανιά. Traditional Old Testament English Hananiah, for the Hebrew name; the New Testament's Ἁνανίας (Acts 5:1; 9:10; 23:2) is traditionally Ananias. For the owner: one English for both testaments (rule 8) is not yet settled.")))
 (lemma "ἀναντλέω" (sense drain (gloss "drain" "drained" "drains" "draining") (why "(LXX, supplied.) To draw up, drain to the bottom, and so to bear to the end: τὸ δέρμα μου τὸ ἀναντλοῦν ταῦτα (Job 19:26), my skin that drains these things to the dregs. \"Drain\" keeps the image; \"endure\" is ὑποφέρω's.")))
 
+(lemma "ἀναξηραίνω" (sense drain-dry (verb "drain dry" "drained dry" "drained dry") (gloss "drain dry" "drained dry" "drains dry" "draining dry") (why "(LXX, supplied.) To dry up completely (ἀνά + ξηραίνω): ἀναξηράνατε αὐτῆς πάντας τοὺς καρπούς (Jeremiah 50:27). \"Drain dry\" because ξηραίνω has \"dry up\", καταξηραίνω \"dry out\" and φρύγω \"parch\".")))
+
 (lemma "ἀνάξιος" (sense unworthy (gloss "unworthy") (why "Unworthy (ἀν- + ἄξιος \"worthy\"); neuter plural as adverb, unworthily: τῇ τῶν ἀνάξια δυναστευόντων λοιμότητι (Esther E:7); 1 Corinthians 6:2. \"Unworthy\" keeps ἄξιος in view.")))
 
 (lemma "ἀνάπαυμα" (sense resting-place (gloss "resting place" "resting places") (why "(LXX, supplied.) A rest, a place or means of rest: θάνατος ἀνδρὶ ἀνάπαυμα (Job 3:23). Resting place, kept apart from ἀνάπαυσις \"rest\", ἀνάψυξις \"respite\" and the verb ἀναπαύω \"repose\". For the owner: it shares the word \"resting\" with καταπαύω's forms.")))
 
 (lemma "ἀνάπαυσις" (sense rest (gloss "rest" "rests") (why "A resting, rest, a place to rest (Genesis 8:9, the dove found no rest for her feet; Matthew 11:29; 12:43, seeking rest and not finding it). The noun shares \"rest\" with the verb καταπαύω (Genesis 2:2); English has one word for both.")))
 
-(lemma "ἀναπαύω" (sense repose (gloss "repose" "reposed" "reposes" "reposing") (why "To give rest; middle, to rest, take one's rest (Genesis 29:2, three flocks of sheep ἀναπαυόμενα by the well; Matthew 11:28; Mark 6:31). \"Repose\" keeps it apart from καταπαύω \"rest\" and the noun ἀνάπαυσις \"rest\".")))
+(lemma "ἀναπαύω" (sense repose (voice middle) (gloss "repose" "reposed" "reposes" "reposing") (why "To give rest; middle, to rest, take one's rest (Genesis 29:2, three flocks of sheep ἀναπαυόμενα by the well; Matthew 11:28; Mark 6:31). \"Repose\" keeps it apart from καταπαύω \"rest\" and the noun ἀνάπαυσις \"rest\".")))
+
+(lemma "ἀναπείθω" (sense seduce (gloss "seduce" "seduced" "seduces" "seducing") (why "To persuade over, win over, mostly to a wrong course: μὴ ἀναπειθέτωσαν ὑμᾶς οἱ ψευδοπροφῆται (Jeremiah 29:8); Acts 18:13 παρὰ τὸν νόμον ἀναπείθει οὗτος τοὺς ἀνθρώπους. \"Seduce\" because πείθω has \"persuade\" and ἐξαπατάω \"beguile\".")))
 
 (lemma "ἀναπετάννυμι" (sense spread-open (verb "spread open" "spread open" "spread open") (gloss "spread open" "spreads open" "spreading open") (why "(LXX, supplied.) To spread out wide, unfold: the hawk ἀναπετάσας τὰς πτέρυγας (Job 39:26). \"Spread open\" because ἐκπετάννυμι has \"spread out\" and διαπετάννυμι \"spread wide\".")))
 
@@ -1473,6 +1629,8 @@
   (sense fill-up
     (gloss "fill up" "filled up" "fills up" "filling up")
     (why "(Supplied in Genesis 2:21.) To fill up, make complete (Galatians 6:2; 1 Thessalonians 2:16). The ἀνα- prefix is kept as \"up\" to distinguish it from πληρόω \"fill\".")))
+
+(lemma "ἀναπλήρωσις" (sense filling-up (gloss "filling up") (why "(LXX, supplied.) A filling up, completing of a measure (the noun of ἀναπληρόω \"fill up\"): εἰς ἀναπλήρωσιν ὀνειδισμοῦ Ἰερουσαλήμ ἑβδομήκοντα ἔτη (Daniel 9:2), seventy years for filling up Jerusalem's reproach; Acts 21:26. It shares \"filling up\" with the -ing form of ἀναπληρόω, its verb: unavoidable, as ἀνάγνωσις \"reading\" with ἀναγινώσκω, and the two belong together (\"completion\" and \"fulfillment\" are taken).")))
 
 (lemma "ἀναπνέω" (sense draw-breath (intransitive) (verb "draw breath" "drew breath" "drawn breath") (gloss "draw breath" "drew breath" "drawn breath" "draws breath" "drawing breath") (why "(LXX, supplied.) To breathe again, take breath: οὐκ ἐᾷ γάρ με ἀναπνεῦσαι (Job 9:18). Draw breath, kept apart from ἐμφυσάω.")))
 
@@ -1494,15 +1652,29 @@
 
 (lemma "ἀνασκάπτω" (sense excavate (gloss "excavate" "excavated" "excavates" "excavating") (why "(LXX, supplied.) To dig up, dig out (ἀνά + σκάπτω): λάκκον ὤρυξεν καὶ ἀνέσκαψεν αὐτόν (Psalm 7:16). \"Excavate\" because ἀνορύσσω has \"dig up\" and κατασκάπτω its own word.")))
 
+(lemma "ἀνασπάω" (sense haul-up (verb "haul up" "hauled up" "hauled up") (gloss "haul up" "hauled up" "hauls up" "hauling up") (why "(LXX, supplied.) To draw up, pull out: συντέλειαν ἐν ἀγκίστρῳ ἀνέσπασεν (Habakkuk 1:15), the fisher hauling up with the hook; Luke 14:5 ἀνασπάσει, of an ox out of a well; Acts 11:10. \"Haul up\" because ἀνασύρω has \"pull up\", ἐκτάσσω \"draw up\" and ἐξελκύω \"draw out\".")))
+
 (lemma "Ἀνασσά"(sense name (gloss "Anassa") (why "(LXX, supplied.) καὶ ἔπεσεν ὁ σχοινισμὸς αὐτῶν ἀπὸ Ἀνασσά (Joshua 17:5), where the Hebrew has ten portions falling to Manasseh; the Greek gives a name, indeclinable, not recognizably a Hebrew one, so the Greek is transliterated, Anassa. For the owner.")))
 
-(lemma "ἀνάστασις" (sense resurrection (gloss "resurrection" "resurrections") (why "(LXX form supplied.) A standing up, rising, from ἀνίστημι; in the New Testament the rising of the dead, resurrection (Matthew 22:23; John 11:25; 1 Corinthians 15). First met in the Septuagint in the title of Psalm 65:1, ᾠδὴ ψαλμοῦ ἀναστάσεως. \"Resurrection\" for the New Testament use that the vocabulary must match; \"rising\" is a form of ἀνατέλλω's \"rise\". For the owner: a plain \"rising\" sense may be wanted for places like Lamentations 3:63 (their sitting down and their rising).")))
+(lemma "ἀνάστασις" (sense resurrection (gloss "resurrection" "resurrections") (why "(LXX form supplied.) A standing up, rising, from ἀνίστημι; in the New Testament the rising of the dead, resurrection (Matthew 22:23; John 11:25; 1 Corinthians 15). First met in the Septuagint in the title of Psalm 65:1, ᾠδὴ ψαλμοῦ ἀναστάσεως. \"Resurrection\" for the New Testament use that the vocabulary must match; \"rising\" is a form of ἀνατέλλω's \"rise\". For the owner: a plain \"rising\" sense may be wanted for places like Lamentations 3:63 (their sitting down and their rising)."))
+  (sense rising (gloss "rising" "risings") (why "(LXX sense, supplied.) A standing up, of daily life: καθέδραν αὐτῶν καὶ ἀνάστασιν αὐτῶν (Lamentations 3:63, Swete ἀνάστησιν), their sitting down and their rising; not the resurrection.")))
+
+(lemma "ἀναστατόω" (sense disrupt (gloss "disrupt" "disrupted" "disrupts" "disrupting") (why "(LXX, supplied.) To unsettle, drive out, turn a land's order over: καταφάγεται πᾶσαν τὴν γῆν καὶ ἀναστατώσει αὐτήν (Daniel 7:23), the fourth kingdom devouring the earth and disrupting it; Acts 17:6 οἱ τὴν οἰκουμένην ἀναστατώσαντες; 21:38; Galatians 5:12. \"Disrupt\" because ἀνατρέπω has \"upset\" and στροβέω \"unsettle\".")))
+
+(lemma "ἀναστέλλω" (sense rear-up (verb "rear up" "reared up" "reared up") (gloss "rear up" "reared up" "rears up" "rearing up") (why "(LXX, supplied.) To send up, raise up; also to hold back, check. In Nahum 1:5 the earth before the Lord: καὶ ἀνεστάλη ἡ γῆ ἀπὸ προσώπου αὐτοῦ, \"was reared up\", heaving beside the quaking mountains. \"Rear up\" keeps it apart from ἐγείρω \"raise\" and ὑπάγω \"draw back\". Unsure: \"was checked, drew back\" is also possible Greek; for the owner.")))
+
+(lemma "ἀναστενάζω" (sense sigh-deeply (verb "sigh deeply" "sighed deeply" "sighed deeply") (gloss "sigh deeply" "sighed deeply" "sighs deeply" "sighing deeply") (why "(LXX, supplied.) To sigh up from the depths: οἱ ἱερεῖς αὐτῆς ἀναστενάζουσιν (Lamentations 1:4); Mark 8:12 ἀναστενάξας. στενάζω \"sigh\" with \"deeply\" for ἀνά; καταστενάζω has \"groan heavily\".")))
 
 (lemma "ἀνάστημα" (sense standing-thing (gloss "standing thing" "standing things") (why "(LXX, supplied.) That which stands up or has been raised up: every living thing standing on the earth (Genesis 7:4, 23, πᾶν τὸ ἀνάστημα, all that the flood wipes out). Swete prints the spelling ἀνάστεμα. \"Standing thing\" keeps the root ἀνίστημι \"stand up\" visible.")))
 
 (lemma "ἀναστρέφω" (sense come-back (voice active) (intransitive) (gloss "come back" "came back" "comes back" "coming back") (why "(LXX sense, supplied.) Intransitive: to turn back, come back (Genesis 8:9, 11, the dove came back to Noah; Acts 5:22). \"Come back\" keeps it apart from ἀποστρέφω \"turn back\", ὑποστρέφω \"return\" and ἐπιστρέφω \"turn again\". The New Testament's middle \"conduct oneself\" (1 Peter 1:17) will be its own sense."))
   (sense move-about (voice active) (intransitive) (verb "move about" "moved about" "moved about") (gloss "move about" "moved about" "moves about" "moving about") (why "(LXX, supplied.) The middle/passive, to turn oneself about, move about in a place, live there: τεσσεράκοντα ... ἔτη ἀνέστραπται Ἰσραὴλ ἐν τῇ ἐρήμῳ (Joshua 5:6), \"Israel has moved about in the wilderness\"; the New Testament's \"conduct oneself\" (2 Corinthians 1:12; 1 Peter 1:17) is the same turning about in a way of life. Not \"come back\", which Israel did not do."))
-  (sense turn-over (verb "turn over" "turned over" "turned over") (gloss "turn over" "turned over" "turns over" "turning over") (why "(LXX, supplied.) Transitive: to turn a thing over, upside down: in the Midianite's dream the cake struck the tent καὶ ἀνέστρεψεν αὐτὴν ἄνω (Judges 7:13), \"and turned it over above\". Kept apart from καταστρέφω \"overturn\" (8:17, the tower). Chosen by word override.")))
+  (sense turn-over (verb "turn over" "turned over" "turned over") (gloss "turn over" "turned over" "turns over" "turning over") (why "(LXX, supplied.) Transitive: to turn a thing over, upside down: in the Midianite's dream the cake struck the tent καὶ ἀνέστρεψεν αὐτὴν ἄνω (Judges 7:13), \"and turned it over above\". Kept apart from καταστρέφω \"overturn\" (8:17, the tower). Chosen by word override."))
+  (sense behave (voice active) (intransitive) (gloss "behave" "behaved" "behaves" "behaving") (why "(LXX sense, supplied.) The middle/passive of how one conducts oneself toward others, the New Testament's \"conduct oneself\" (2 Corinthians 1:12 ἀνεστράφημεν; 1 Timothy 3:15): προσήλυτον ἀνεστρέφοντο ἐν ἀδικίαις (Ezekiel 22:7), πρὸς τὸν προσήλυτον οὐκ ἀναστρεφόμενοι μετὰ κρίματος (22:29), ἄνδρα ἀναστρεφόμενον ὀρθῶς (22:30). Here no place is moved about in, only a way of dealing. Chosen by word override; move-about stays for living in a place.")))
+
+(lemma "ἀνασύρω" (sense pull-up (verb "pull up" "pulled up" "pulled up") (gloss "pull up" "pulled up" "pulls up" "pulling up") (why "(LXX, supplied.) To draw up, pull up (ἀνά + σύρω \"trail\"), of clothing: ἀνάσυραι τὰς κνήμας (Isaiah 47:2), pull up [your skirts from] the legs, a captive's shame. \"Pull up\" keeps it apart from σύρω \"trail\" and ἐπισπάω \"pull\".")))
+
+(lemma "ἀνασχίζω" (sense rip-open (verb "rip open" "ripped open" "ripped open") (gloss "rip open" "ripped open" "rips open" "ripping open") (why "(LXX, supplied.) To rip up, slit open (ἀνά + σχίζω \"split\"): ἀνέσχιζον τὰς ἐν γαστρὶ ἐχούσας (Amos 1:13). \"Rip open\" keeps it apart from ἀναρρήγνυμι \"rip up\".")))
 
 (lemma "ἀνασῴζω" (sense escape (voice active) (gloss "escape" "escaped" "escapes" "escaping") (why "(LXX, supplied.) To bring safely back; the passive \"be brought safely through\" is rendered active, \"escape\" (Genesis 14:13, one of the ones having escaped). Kept apart from σῴζω \"save\".")))
 
@@ -1516,14 +1688,22 @@
     (why "Transitive: to make rise, make spring up (Genesis 3:18, the earth raising thorns). A separate English verb because English \"rise\" cannot take an object.")))
 
 (lemma "ἀνατίθημι" (sense devote (gloss "devote" "devoted" "devotes" "devoting") (why "(LXX, supplied.) To set up, lay up as an offering, and so devote to God: Πᾶν δὲ ἀνάθεμα ὃ ἐὰν ἀναθῇ ἄνθρωπος τῷ κυρίῳ (Leviticus 27:28-29), the verb of ἀνάθεμα \"anathema\". \"Devote\" keeps it apart from τίθημι \"put\" and ἀναθεματίζω \"anathematize\"; the New Testament's \"lay before\" (Galatians 2:2; Acts 25:14) will be its own sense."))
-  (sense lay-up (verb "lay up" "laid up" "laid up") (gloss "lay up" "laid up" "lays up" "laying up") (why "The plain sense, to set up, put in place: ἀνέθηκαν αὐτὴν εἰς τὸν τόπον αὐτῆς, the ark set in its place in David's tent (2 Kingdoms 6:17). \"Devote\" would say they gave the ark away; \"lay up\" keeps the ἀνα- and stays apart from τίθημι \"put\" and ἵστημι \"set up\". Chosen by override.")))
+  (sense lay-up (verb "lay up" "laid up" "laid up") (gloss "lay up" "laid up" "lays up" "laying up") (why "The plain sense, to set up, put in place: ἀνέθηκαν αὐτὴν εἰς τὸν τόπον αὐτῆς, the ark set in its place in David's tent (2 Kingdoms 6:17). \"Devote\" would say they gave the ark away; \"lay up\" keeps the ἀνα- and stays apart from τίθημι \"put\" and ἵστημι \"set up\". Chosen by override."))
+  (sense confide (gloss "confide" "confided" "confides" "confiding") (why "The middle, to lay a matter before someone, communicate, confide it (Galatians 2:2 ἀνεθέμην αὐτοῖς τὸ εὐαγγέλιον; Acts 25:14): φύλαξαι τοῦ ἀναθέσθαι τι αὐτῇ (Micah 7:5), guard against confiding anything to your bedfellow. Chosen by form row.")))
+
+(lemma "ἀνατιναγμός" (sense shaking-up (gloss "shaking up") (why "(LXX, supplied.) A shaking up, a tossing (ἀνά + τινάσσω \"shake\"), in the rhyming cry over Nineveh: ἐκτιναγμὸς καὶ ἀνατιναγμὸς καὶ ἐκβρασμός (Nahum 2:10). \"Shaking up\" beside ἐκτιναγμός \"shaking out\"; τίναγμα has \"jolt\".")))
 
 (lemma "ἀνατολή"
   (sense east
     (gloss "east" "easts")
-    (why "(Supplied in Genesis 2:8.) The rising (of the sun), hence the east: Matthew 2:1-2. Genesis 2:8 has the plural κατὰ ἀνατολάς, an idiom for \"eastward\"; the literal layer gives \"[the] east\" and the plural is noted there.")))
+    (why "(Supplied in Genesis 2:8.) The rising (of the sun), hence the east: Matthew 2:1-2. Genesis 2:8 has the plural κατὰ ἀνατολάς, an idiom for \"eastward\"; the literal layer gives \"[the] east\" and the plural is noted there."))
+  (sense rising
+    (gloss "rising" "risings")
+    (why "The act of rising, of a heavenly body: οὐδὲ ἀνατολὴ σελήνης φωτιεῖ σοι τὴν νύκτα (Isaiah 60:19), the moon's rising, not a direction. \"Rising\" is shared with ἀνάστασις (a standing up) and with the participle of ἀνατέλλω \"rise\", the verb this noun comes from. Chosen by override.")))
 
 (lemma "ἀνατρέπω" (sense upset (gloss "upset" "upsets" "upsetting") (verb "upset" "upset" "upset") (why "To overturn: δόσις λάθριος ἀνατρέπει ὀργάς (Proverbs 21:14); Titus 1:11 ὅλους οἴκους ἀνατρέπουσιν, 2 Timothy 2:18. \"Upset\" in its old sense (turn over) keeps it apart from καταστρέφω \"overturn\" and ἀναστρέφω \"turn over\".")))
+
+(lemma "ἀνατροπή" (sense upturning (dative "with") (gloss "upturning" "upturnings") (why "(LXX, supplied.) An overturning, upset (ἀνατρέπω): ὁ ποτίζων τὸν πλησίον αὐτοῦ ἀνατροπῇ θολερᾷ (Habakkuk 2:15), a drink stirred up to its dregs. \"Upturning\" because its verb ἀνατρέπω has \"upset\" and καταστροφή \"overturning\".")))
 
 (lemma "ἀναφαίνω" (sense show-up (voice active) (verb "show up" "showed up" "shown up") (gloss "show up" "showed up" "shows up" "showing up" "shown up") (why "To bring to light; passive, to come into view: ἀγέλαι τῶν αἰγῶν, αἳ ἀνεφάνησαν ἀπὸ τοῦ Γαλαάδ (Song 6:5), the goats that came into sight from Gilead; Luke 19:11; Acts 21:3. \"Show up\" because \"appear\" is ὁράω's and φαίνω's \"shine\" lies near; the passive is rendered active.")))
 
@@ -1563,9 +1743,13 @@
 
 (lemma "Ἀνεί" (sense name (person) (gloss "Ani") (why "(LXX, supplied.) The family head: ἀπὸ υἱῶν Ἀνεί (2 Esdras 10:34, Ezra 10:34), where the Hebrew has Bani. The Greek gives a different name, so the English follows the Greek: Ani (ει as i). Indeclinable. For the owner.")))
 
+(lemma "ἀνειλέω" (sense unroll (gloss "unroll" "unrolled" "unrolls" "unrolling") (why "(LXX, supplied.) To roll up or unroll (ἀνά + εἰλέω \"roll\"); of the scroll spread out before the prophet, written front and back: ἀνείλησεν αὐτὴν ἐνώπιον ἐμοῦ (Ezekiel 2:10). Kin to ἐνειλέω \"enfold\".")))
+
 (lemma "ἀνελεημόνως" (sense unmercifully (gloss "unmercifully") (why "(LXX, supplied.) Without mercy: ἐπέβητέ μοι ἀνελεημόνως (Job 6:21); the adjective ἀνελεήμων, Romans 1:31. Unmercifully.")))
 
 (lemma "ἀνελεήμων" (sense unmerciful (gloss "unmerciful") (why "(LXX form supplied.) Without mercy (Proverbs 5:9 καὶ σὸν βίον ἀνελεήμοσιν; Romans 1:31). The negative of ἐλεήμων.")))
+
+(lemma "ἀνέλπιστος" (sense hopeless (gloss "hopeless") (why "(LXX, supplied.) Without hope, not hoped for (ἀ- + ἐλπίς): ἔθνος ἀνέλπιστον (Isaiah 18:2).")))
 
 (lemma "ἄνεμος" (sense wind (gloss "wind" "winds") (why "Wind (Exodus 10:13, 19, the south wind that brings the locust and the sea wind that takes it away; Matthew 7:25; 8:26). Kept apart from πνεῦμα \"spirit, breath\".")))
 
@@ -1658,10 +1842,14 @@
   (sense abandon (gloss "abandon" "abandoned" "abandons" "abandoning") (why "(LXX sense, supplied.) To let go of a person, give up, abandon, said of God's promise beside ἐγκαταλείπω \"forsake\" (Deuteronomy 31:6 οὔτε μή σε ἀνῇ οὔτε μή σε ἐνκαταλίπῃ; 31:8; Hebrews 13:5 Οὐ μή σε ἀνῶ). \"Spare\" there would reverse the promise. Chosen by word override."))
   (sense leave-off (verb "leave off" "left off" "left off") (gloss "leave off" "left off" "leaves off" "leaving off") (why "(LXX sense, supplied.) To let up, desist from doing something, with the genitive infinitive: καὶ ἀνῆκεν τοῦ ἐξελθεῖν (1 Kingdoms 23:13), Saul gave up going out after David. \"Leave off\" (stop doing); \"spare\" and \"abandon\" would name an object. Chosen by word override.")))
 
+(lemma "ἀνίπταμαι" (sense fly-up (intransitive) (verb "fly up" "flew up" "flown up") (gloss "fly up" "flew up" "flown up" "flies up" "flying up") (why "(LXX, supplied.) To fly up (ἀνά + πέτομαι): ὡς πετεινοῦ ἀνιπταμένου (Isaiah 16:2). Kept apart from πέτομαι \"fly\", ἐκπέτομαι \"fly away\" and ἐξίπταμαι \"fly out\".")))
+
 (lemma "ἀνίστημι" (sense stand-up (gloss "stand up" "stood up" "stands up" "standing up") (why "Intransitive: to stand up, rise up (Genesis 4:8; the resurrection verb of the New Testament). \"Stand up\" so as not to share \"rise\" with ἀνατέλλω."))
   (sense set-up
     (gloss "set up" "sets up" "setting up")
     (why "Transitive: to make stand, set up (Genesis 9:9, ἀνίστημι τὴν διαθήκην μου, \"I set up my covenant\"). \"Set up\" because \"raise up\" is ἐξανίστημι's and \"establish\" is ἵστημι's (Genesis 6:18; 9:11 στήσω). The New Testament's transitive \"raise up\" (Acts 2:24) may need its own sense.")))
+
+(lemma "ἀνίσχυς" (sense strengthless (gloss "strengthless") (why "(LXX, supplied.) Without strength (ἀ- + ἰσχύς \"strength\"): ἐκλεκτοὶ ἀνίσχυες ἔσονται (Isaiah 40:30). \"Strengthless\" keeps the ἰσχύς of the Greek, apart from ἀσθενής \"weak\".")))
 
 (lemma "Ἀνίωχ" (sense name (gloss "Janoah") (why "(LXX, supplied.) A town Tiglath-pileser took (4 Kingdoms 15:29 καὶ τὴν Ἀνίωχ), the Hebrew Janoah. Greek Ἀνίωχ, indeclinable; traditional English Janoah. For the owner.")))
 
@@ -1689,6 +1877,8 @@
 
 (lemma "ἀνορύσσω" (sense dig-up (verb "dig up" "dug up" "dug up") (gloss "dig up" "dug up" "digs up" "digging up") (why "(LXX, supplied.) To dig up, paw the ground: the horse ἀνορύσσων ἐν πεδίῳ (Job 39:21). Kept apart from ὀρύσσω \"dig\" and ἐξορύσσω \"dig out\".")))
 
+(lemma "ἀνόσιος" (sense unholy (gloss "unholy") (why "(LXX, supplied.) Unholy, impious (ἀ- + ὅσιος \"holy, devout\"): ἀνόσια ἐποίουν ἐν μέσῳ σου (Ezekiel 22:9); in the New Testament 1 Timothy 1:9 and 2 Timothy 3:2. Shares \"unholy\" with its adverb ἀνοσίως \"unholily\"; kept apart from βέβηλος \"profane\".")))
+
 (lemma "ἀνοσίως" (sense unholily (gloss "unholily") (why "(LXX, supplied.) In an unholy way, impiously (ἀν- + ὅσιος \"holy\"): ἀνοσίως συντετελεσμένα (Esther E:7). Adverb; compare ἀνόσιος, 1 Timothy 1:9.")))
 
 (lemma "Ἁνούμ" (sense name (person) (gloss "Hanun") (why "(LXX, supplied.) Hanun the sixth son of Zalaph, a wall builder (2 Esdras 13:30, Nehemiah 3:30). Greek Ἁνούμ, indeclinable, m for the Hebrew n, read as the same name; traditional English Hanun. Kept apart from Ἁνούν (3:13) and Ἁννών (the Ammonite king). For the owner.")))
@@ -1696,6 +1886,8 @@
 (lemma "Ἁνούν" (sense name (person) (gloss "Hanun") (why "(LXX, supplied.) A builder of the Valley Gate with the people of Zanoah (2 Esdras 13:13, Nehemiah 3:13). Greek Ἁνούν, indeclinable, the same name as the Hebrew; traditional English Hanun. Kept apart from Ἁννών (the Ammonite king).")))
 
 (lemma "ἄνους" (sense mindless (person) (gloss "mindless") (why "(LXX, supplied.) Without mind (ἀ- + νοῦς), senseless: ὁ δὲ ἄνους ὑπὸ παγίδος θανεῖται (Proverbs 13:14). \"Mindless\" because ἀνόητος has \"senseless\", ἄφρων \"witless\" and μωρός \"foolish\".")))
+
+(lemma "ἀνταίρω" (sense lift-against (verb "lift against" "lifted against" "lifted against") (gloss "lift against" "lifted against" "lifts against" "lifting against") (why "(LXX, supplied.) To raise (αἴρω) against (ἀντί): οὐκέτι μὴ ἀντάρῃ ἔθνος ἐπ’ ἔθνος ῥομφαίαν (Micah 4:3), a sword lifted against a nation.")))
 
 (lemma "ἀντακούω" (sense hear-in-return (verb "hear in return" "heard in return" "heard in return") (gloss "hear in return" "heard in return" "hears in return" "hearing in return") (why "(LXX, supplied.) To hear in turn, be answered: ὁ τὰ πολλὰ λέγων καὶ ἀντακούσεται (Job 11:2).")))
 
@@ -1730,6 +1922,8 @@
     (why "ἀνθ’ ὧν, \"in return for which [things]\", the Septuagint's idiom for \"because\" (Deuteronomy 8:20; also Genesis 22:18, Leviticus 26:43): word for word \"in place of which you did not hear\" does not read. ἀντί carries the English; ὧν is aligned with it (ὅς, sense anth-phrase). Shares \"because\" with ὅτι. Chosen by override.")))
 
 (lemma "ἀντίγραφον" (sense copy (gloss "copy" "copies") (why "(LXX, supplied.) A copy of a document (ἀντί + γράφω): Τῆς δὲ ἐπιστολῆς ἐστὶν τὸ ἀντίγραφον τόδε (Esther B:1); τὰ ἀντίγραφα τῶν ἐπιστολῶν (3:14).")))
+
+(lemma "ἀντιδίδωμι" (sense give-in-return (verb "give in return" "gave in return" "given in return") (gloss "give in return" "gave in return" "given in return" "gives in return" "giving in return") (why "(LXX, supplied.) To give in exchange, in return (ἀντί + δίδωμι): καὶ τοῖς εἰσαγομένοις ἀντεδίδους τοὺς μισθούς σου (Ezekiel 27:15), to those being brought in you were giving your wages in return. \"Give in return\", as ἀντακούω \"hear in return\".")))
 
 (lemma "ἀντίδικος" (sense opponent (person) (owner person) (gloss "opponent" "opponents") (why "(LXX, supplied.) An opponent at law, an adversary: Κύριος ἀσθενῆ ποιήσει ἀντίδικον αὐτοῦ (1 Kingdoms 2:10); Matthew 5:25; 1 Peter 5:8. \"Opponent\" because ὑπεναντίος has \"adversary\".")))
 
@@ -1771,7 +1965,10 @@
 (lemma "ἀντιπίπτω" (sense fall-opposite (intransitive) (verb "fall opposite" "fell opposite" "fallen opposite") (gloss "fall opposite" "fell opposite" "fallen opposite" "falls opposite" "falling opposite") (why "To fall against, lie over against: the loops of two curtains facing one another (Exodus 26:5, ἀντιπρόσωποι ἀντιπίπτουσαι ἀλλήλαις) and the two little elbows of a column (26:17). The New Testament's resisting (Acts 7:51, ἀντιπίπτετε, falling against the Spirit) will be its own sense."))
   (sense resist (intransitive) (gloss "resist" "resisted" "resists" "resisting") (why "To fall against, resist, gainsay (Numbers 27:14 ἐν τῷ ἀντιπίπτειν τὴν συναγωγήν, \"in the congregation's resisting\", at Meribah; Acts 7:51 ὑμεῖς ἀεὶ τῷ πνεύματι τῷ ἁγίῳ ἀντιπίπτετε). Intransitive: the accusative of the infinitive is its subject. Chosen in the form row.")))
 
-(lemma "ἀντιποιέω" (sense do-in-return (verb "do in return" "did in return" "done in return") (gloss "do in return" "did in return" "done in return" "does in return" "doing in return") (why "(LXX, supplied.) To do back, do in return (ἀντί + ποιέω): ὡς ἐποίησεν αὐτῷ, ὡσαύτως ἀντιποιηθήσεται αὐτῷ, as he/she/it did to him, so it will be done in return to him (Leviticus 24:19).")))
+(lemma "ἀντιποιέω" (sense do-in-return (verb "do in return" "did in return" "done in return") (gloss "do in return" "did in return" "done in return" "does in return" "doing in return") (why "(LXX, supplied.) To do back, do in return (ἀντί + ποιέω): ὡς ἐποίησεν αὐτῷ, ὡσαύτως ἀντιποιηθήσεται αὐτῷ, as he/she/it did to him, so it will be done in return to him (Leviticus 24:19)."))
+  (sense resist (dative "") (gloss "resist" "resisted" "resists" "resisting") (why "(LXX sense, supplied.) The middle with a dative: to set oneself against, contend with: οὐκ ἔστιν ὃς ἀντιποιήσεται τῇ χειρὶ αὐτοῦ (Daniel 4:35, Theodotion), there is none who will resist his hand. \"Do in return\" would not read; \"resist\" because ἀνθίστημι has \"withstand\" and ἀντίκειμαι \"oppose\". Given by the form row ἀντιποιήσεται.")))
+
+(lemma "ἀντιπολεμέω" (sense battle-against (verb "battle against" "battled against" "battled against") (gloss "battle against" "battled against" "battles against" "battling against") (why "(LXX, supplied.) To make war against (ἀντί + πολεμέω \"battle\"): οὐκ ἔσονται οἱ ἀντιπολεμοῦντές σε (Isaiah 41:12). \"Battle against\" keeps the root of πολεμέω, apart from ἐκπολεμέω and καταπολεμέω \"war down\".")))
 
 (lemma "ἀντιπρόσωπος" (sense face-to-face (gloss "face to face") (why "(LXX, supplied.) Facing, set opposite (ἀντί + πρόσωπον \"face\"): Genesis 15:10, the halves set \"face to face to one another\". Not \"facing\", which ἀπέναντι has.")))
 
@@ -1848,7 +2045,11 @@
 
 (lemma "ἀπάγχω" (sense strangle (gloss "strangle" "strangled" "strangles" "strangling") (why "(LXX, supplied.) To strangle, throttle; middle, to strangle oneself, hang oneself: Ahithophel ἀπήγξατο καὶ ἀπέθανεν (2 Kingdoms 17:23), as Judas ἀπήγξατο (Matthew 27:5). \"Strangle\" keeps it apart from κρεμάννυμι \"hang\"; the reflexive middle is supplied as \"strangled himself\" by override where it is meant.")))
 
+(lemma "ἀπαγωγή" (sense removal (gloss "removal" "removals") (why "(LXX, supplied.) A leading away, to prison or exile (ἀπάγω \"lead away\"): τοῦ μὴ ἐμπεσεῖν εἰς ἀπαγωγήν (Isaiah 10:4). \"Removal\" keeps it apart from ἀπάγω \"lead away\", σύλλημψις \"arrest\" and μετοικεσία \"deportation\".")))
+
 (lemma "ἀπαδικέω" (sense dock (gloss "dock" "docked" "docks" "docking") (why "(LXX, supplied.) To wrong someone out of what is due, keep back wrongly (ἀπο- + ἀδικέω \"wrong\"): Οὐκ ἀπαδικήσεις μισθὸν πένητος, \"you will not dock the wage of the needy\" (Deuteronomy 24:14). \"Dock\" is the English idiom for cutting a wage, and keeps it apart from ἀδικέω \"wrong\", ἀποστερέω \"defraud\", στερέω \"deprive\" and ὑπεξαιρέω \"withhold\".")))
+
+(lemma "ἀπαιδευσία" (sense indiscipline (gloss "indiscipline") (why "(LXX, supplied.) Want of instruction or discipline (ἀ- + παιδεύω \"discipline\"): δι’ ἀπαιδευσίαν γλώσσης αὐτῶν (Hosea 7:16).")))
 
 (lemma "ἀπαίδευτος" (sense undisciplined (gloss "undisciplined") (why "(LXX form supplied.) Untaught, without discipline, the negative of παιδεία \"discipline\" (Proverbs 5:23 τελευτᾷ μετὰ ἀπαιδεύτων; 15:14; 2 Timothy 2:23 of questions). \"Undisciplined\" keeps the tie to παιδεία and παιδεύω.")))
 
@@ -1870,13 +2071,19 @@
 
 (lemma "ἁπαλός"(sense tender (comparative "more tender") (gloss "tender") (why "Soft, tender (Genesis 27:9, two tender kids; Matthew 24:32, the branch becomes tender). (LXX form supplied.)")))
 
+(lemma "ἁπαλότης" (sense tenderness (gloss "tenderness") (why "(LXX, supplied.) Softness, tenderness, the noun of ἁπαλός \"tender\": of the cedar's young growth, τὰ ἄκρα τῆς ἁπαλότητος ἀπέκνισεν (Ezekiel 17:4), αἱ ῥίζαι τῆς ἁπαλότητος αὐτῆς (17:9).")))
+
 (lemma "ἀπαλλοτριόω" (sense make-alien (verb "make alien" "made alien" "made alien") (gloss "make alien" "made alien" "makes alien" "making alien") (why "(LXX, supplied.) To make another's, estrange, cut off (ἀπο- + ἀλλότριος \"alien\"): καὶ ἀπαλλοτριώσουσιν οἱ υἱοὶ ὑμῶν τοὺς υἱοὺς ἡμῶν (Joshua 22:25), lest the eastern tribes be shut out from the Lord; Ephesians 2:12; 4:18 ἀπηλλοτριωμένοι. \"Make alien\" because ἀλλοτριόω has \"estrange\" and ἀποστέργω \"alienate\".")))
 
 (lemma "ἁπαλύνω" (sense soften (gloss "soften" "softened" "softens" "softening") (why "(LXX, supplied.) To make soft, tender (ἁπαλός \"soft\"); passive, of a heart: ἡπαλύνθη ἡ καρδία σου (4 Kingdoms 22:19) \"your heart was softened\".")))
 
+(lemma "ἀπαμαυρόω" (sense dim-out (verb "dim out" "dimmed out" "dimmed out") (gloss "dim out" "dimmed out" "dims out" "dimming out") (why "(LXX, supplied.) To darken completely (ἀπό + ἀμαυρόω \"make dim\"): ἀπημαυρώθησαν τοῦ βλέπειν τοῖς ὀφθαλμοῖς αὐτῶν (Isaiah 44:18), they were dimmed out so as not to see. \"Dim out\" keeps it apart from ἀμαυρόω.")))
+
 (lemma "Ἀπάν" (sense name (gloss "Apan") (why "(LXX, supplied.) One of the towns Rehoboam built, τὴν Βαιθσέεμ καὶ Ἀπὰν καὶ Θεκῶε (2 Chronicles 11:6), where the Hebrew has Etam. The Greek is not recognizably that name, so it is transliterated. Indeclinable; not ἅπας \"all\". For the owner: perhaps Etam (Αἰτάν).")))
 
 (lemma "ἀπαναίνομαι" (sense spurn (gloss "spurn" "spurned" "spurns" "spurning") (why "(LXX, supplied.) To reject, disown: νουθέτημα δὲ Παντοκράτορος μὴ ἀπαναίνου (Job 5:17). Spurn, kept apart from ἀθετέω \"reject\", ἀπογινώσκω \"disown\" and ἀποποιέομαι \"repudiate\". Middle-only, rendered active.")))
+
+(lemma "ἀπαναισχυντέω" (sense act-shamelessly (intransitive) (verb "act shamelessly" "acted shamelessly" "acted shamelessly") (gloss "act shamelessly" "acted shamelessly" "acts shamelessly" "acting shamelessly") (why "(LXX, supplied.) To behave without shame (ἀπό + ἀναισχυντέω, ἀναίσχυντος \"shameless\"): ὄψις πόρνης ἐγένετό σοι, ἀπηναισχύντησας πρὸς πάντας (Jeremiah 3:3). The verb as \"act shamelessly\", beside ἀναιδής \"shameless\" (an adjective of another root).")))
 
 (lemma "ἀπαντάω"(sense meet (dative "") (gloss "meet" "met" "meets" "meeting") (why "To meet, come upon, with the dative (Genesis 28:11 ἀπήντησεν τόπῳ, \"met [a] place\", came upon it; Mark 14:13). (LXX form supplied.)")))
 
@@ -1889,6 +2096,8 @@
 (lemma "ἀπάνωθεν" (sense from-on-top (gloss "from on top") (why "(LXX, supplied.) From above, from on top of, ἀπό + ἐπάνωθεν \"on top\": the archers τοξεύσουσιν ἀπάνωθεν τοῦ τείχους (2 Kingdoms 11:20, 24), \"will shoot arrows from on top of the wall\". \"From on top\" keeps it apart from ἐπάνωθεν and from ἄνωθεν.")))
 
 (lemma "ἀπαραλλάκτως" (sense unchangingly (gloss "unchangingly") (why "(LXX, supplied.) Without change, unvaryingly (ἀ- + παραλλάσσω \"vary\"): ἐν τῇ εὐνοίᾳ ἀπαραλλάκτως (Esther B:3), of Haman's constancy.")))
+
+(lemma "ἀπαρνέομαι" (sense disavow (gloss "disavow" "disavowed" "disavows" "disavowing") (why "(LXX, supplied.) To deny utterly, disown: ἀπαρνήσονται οἱ ἄνθρωποι τὰ χειροποίητα αὐτῶν (Isaiah 31:7); Matthew 16:24, 26:34. \"Disavow\" keeps it apart from ἀρνέομαι \"deny\", ἀπογινώσκω \"disown\" and ἀπεῖπον \"renounce\".")))
 
 (lemma "ἄπαρσις"(sense decampment (gloss "decampment" "decampments") (why "(LXX, supplied.) The act of breaking camp and moving off (ἀπαίρω \"depart\"): ἔγραψεν Μωυσῆς τὰς ἀπάρσεις αὐτῶν (Numbers 33:2). \"Decampment\" because \"departure\" is ἔξοδος.")))
 
@@ -1909,6 +2118,8 @@
 
 (lemma "ἀπαυτομολέω" (sense defect-away (intransitive) (gloss "defect away" "defected away" "defects away" "defecting away") (why "(LXX, supplied.) To desert, go off as a deserter: ἡ δὲ ἔνδεια ὥσπερ κακὸς δρομεὺς ἀπαυτομολήσει, \"but the lack will defect away like bad runner\" (Proverbs 6:11a). αὐτομολέω with ἀπό: \"defect\" from αὐτομολέω with \"away\" for the prefix.")))
 
+(lemma "ἀπεῖδον" (sense make-out (verb "make out" "made out" "made out") (gloss "make out" "made out" "makes out" "making out") (why "(LXX, supplied.) To look away at, see clearly how a thing turns out (the aorist of ἀφοράω; Philippians 2:23 ὡς ἂν ἀφίδω τὰ περὶ ἐμέ): ἕως οὗ ἀπίδῃ τί ἔσται τῇ πόλει (Jonah 4:5). \"Make out\" keeps it apart from εἶδον \"see\" and ἐπεῖδον \"look\".")))
+
 (lemma "ἀπειθέω" (sense disobey (dative "") (gloss "disobey" "disobeyed" "disobeys" "disobeying") (why "To refuse to be persuaded, disobey, with the dative (Exodus 23:21 μὴ ἀπείθει αὐτῷ, of the angel; John 3:36; Romans 2:8; 1 Peter 2:8).")))
 
 (lemma "ἀπειθής" (sense unpersuadable (gloss "unpersuadable") (why "(LXX, supplied.) Not to be persuaded (ἀ- + πείθω), and so disobedient, the adjective of ἀπειθέω \"disobey\": Moses to the people, Ἀκούσατέ μου, οἱ ἀπειθεῖς \"Hear me, the unpersuadable\" (Numbers 20:10); Luke 1:17; Romans 1:30; Titus 1:16. \"Unpersuadable\" because ἀνήκοος already has \"disobedient\".")))
@@ -1926,7 +2137,8 @@
 
 (lemma "ἀπειράγαθος" (sense ignorant-of-good (gloss "ignorant of good") (why "(LXX, supplied.) Without experience of good (ἄπειρος + ἀγαθός): τοῖς τῶν ἀπειραγάθων κόμποις (Esther E:4). Rendered as a phrase, \"ignorant of good\"; used as a noun with the article, \"of the ignorant of good [ones]\".")))
 
-(lemma "ἄπειρος" (sense inexperienced (gloss "inexperienced") (why "Without trial or experience of a thing, inexperienced (Numbers 14:23 πᾶς νεώτερος ἄπειρος, the young who do not know good or bad; Hebrews 5:13 ἄπειρος λόγου δικαιοσύνης).")))
+(lemma "ἄπειρος" (sense inexperienced (gloss "inexperienced") (why "Without trial or experience of a thing, inexperienced (Numbers 14:23 πᾶς νεώτερος ἄπειρος, the young who do not know good or bad; Hebrews 5:13 ἄπειρος λόγου δικαιοσύνης)."))
+  (sense untried (gloss "untried") (why "(LXX sense.) Of a land: untried, not traveled through (ἀ- + πεῖρα \"trial\"): ἐν γῇ ἀπείρῳ καὶ ἀβάτῳ (Jeremiah 2:6), the wilderness. \"Untried\" because \"inexperienced\" is said of persons. Unsure: the homograph ἄπειρος \"boundless\" (from πέρας) could be read; the context (a land no one passed through) favors untried.")))
 
 (lemma "ἀπέκτασις" (sense outspreading (gloss "outspreading" "outspreadings") (why "(LXX, supplied.) A spreading out, extension: ἐὰν συνῇ ἀπεκτάσεις νεφέλης (Job 36:29), the spreading of the clouds. \"Outspreading\" because διάχυσις has \"spreading\".")))
 
@@ -1943,9 +2155,12 @@
 
 (lemma "ἀπελευθερόω" (sense set-free (verb "set free" "set free" "set free") (gloss "set free" "sets free" "setting free") (why "(LXX, supplied.) To set free, free a slave: of the betrothed slave woman, ὅτι οὐκ ἀπηλευθερώθη, \"because she was not set free\" (Leviticus 19:20). Kept apart from ἐλεύθερος \"free\".")))
 
+(lemma "ἀπενεόομαι" (sense be-dumbstruck (intransitive) (verb "be dumbstruck" "was dumbstruck" "been dumbstruck") (gloss "be dumbstruck" "was dumbstruck" "were dumbstruck" "is dumbstruck" "are dumbstruck" "been dumbstruck" "being dumbstruck") (why "(LXX, supplied.) To be struck speechless, stand dumbfounded (ἀπό + ἐνεός \"dumb\"), a passive deponent: Δανιήλ ... ἀπενεώθη ὡσεὶ ὥραν μίαν (Daniel 4:19, Theodotion), Daniel dumbstruck for about an hour at the king's dream. \"Be dumbstruck\" keeps ἐνεός \"dumb\".")))
+
 (lemma "ἀπέραντος" (sense endless (gloss "endless") (why "(LXX, supplied.) Without limit, endless: ἀριθμὸς ἐτῶν αὐτοῦ καὶ ἀπέραντος (Job 36:26); 1 Timothy 1:4 γενεαλογίαις ἀπεράντοις.")))
 
-(lemma "ἀπερείδω" (sense stow (gloss "stow" "stowed" "stows" "stowing") (why "(LXX, supplied.) To set away, lay by (ἀπό + ἐρείδω \"prop, fix\"): the runners carried the bronze shields καὶ ἀπηρείδοντο αὐτὰ εἰς τὸ θεὲ τῶν παρατρεχόντων (3 Kingdoms 14:28), stowing them in their chamber. \"Stow\" because ἀποτίθημι has \"put away\".")))
+(lemma "ἀπερείδω" (sense stow (gloss "stow" "stowed" "stows" "stowing") (why "(LXX, supplied.) To set away, lay by (ἀπό + ἐρείδω \"prop, fix\"): the runners carried the bronze shields καὶ ἀπηρείδοντο αὐτὰ εἰς τὸ θεὲ τῶν παρατρεχόντων (3 Kingdoms 14:28), stowing them in their chamber. \"Stow\" because ἀποτίθημι has \"put away\"."))
+  (sense bear-hard (voice active) (intransitive) (verb "bear hard" "bore hard" "borne hard") (gloss "bear hard" "bore hard" "borne hard" "bears hard" "bearing hard") (why "(LXX sense, supplied.) The middle with ἐπί, to set one's weight against, press hard upon (ἐρείδω \"fix, prop\"): ἀφ’ ἧς ἀπηρείσατο βασιλεὺς Βαβυλῶνος ἐπὶ Ἰερουσαλήμ (Ezekiel 24:2), the day the siege began. \"Bear hard\" keeps it apart from ἐπιβρίθω \"bear down\" and ἐπερείδω \"lean upon\". Chosen by word override.")))
 
 (lemma "ἀπερικάθαρτος" (sense uncleansed-around (gloss "uncleansed around") (why "(LXX, supplied.) Not cleansed around, the negative of περικαθαρίζω \"cleanse around\": the fruit of new trees for three years (Leviticus 19:23), the Greek for the Hebrew \"uncircumcised\" of trees. Kept apart from ἀπερίτμητος \"uncircumcised\", which the Greek does not use here.")))
 
@@ -1964,6 +2179,8 @@
 (lemma "ἀπηλιώτης" (sense east-wind (gloss "east wind" "east winds") (why "(LXX, supplied.) The wind from the sunrise (ἀπὸ ἡλίου), and so the east as a quarter: the side of the court τῷ πρὸς ἀπηλιώτην, \"toward east wind\" (Exodus 27:11; 38). Kept apart from ἀνατολή \"east\" (the rising) and from νότος \"south\", βορρᾶς \"north\", λίψ \"southwest\", θάλασσα \"sea\" (west).")))
 
 (lemma "ἄπιος" (sense pear-tree (gloss "pear tree" "pear trees") (why "(LXX, supplied.) A pear tree: παρέσῃ αὐτοῖς πλησίον τῶν ἀπίων, \"you will be present to them near the pear trees\" (1 Chronicles 14:14-15), where the Hebrew has a tree whose kind is uncertain. The Greek names the pear.")))
+
+(lemma "Ἆπις" (sense name (gloss "Apis") (why "(LXX, supplied.) ἔφυγεν ὁ Ἆπις; ὁ μόσχος ὁ ἐκλεκτός σου (Jeremiah 46:15), the sacred bull of Memphis, where the Hebrew has \"why are your mighty ones swept away?\". The Greek names the Egyptian god, so the English follows it: Apis. Declined (Ἄπιδος).")))
 
 (lemma "ἄπιστος" (sense faithless (person) (gloss "faithless") (why "(LXX form supplied.) Not trustworthy, unfaithful; in the New Testament also unbelieving: τοῦ δὲ ἀπίστου οὐδὲ ὀβολός (Proverbs 17:6a), against τοῦ πιστοῦ. \"Faithless\" answers πιστός \"faithful\" and covers both senses (John 20:27; 1 Corinthians 6:6).")))
 
@@ -1999,6 +2216,8 @@
 
 (lemma "ἀπόγονος" (sense descendant (person) (gloss "descendant" "descendants") (why "(LXX, supplied.) One born from another, a descendant: ἐκ τῶν ἀπογόνων τῶν γιγάντων (2 Kingdoms 21:11, 22), of the giants of Gath. \"Descendant\" keeps it apart from ἔκγονος \"offspring\".")))
 
+(lemma "ἀπογραφή" (sense registration (gloss "registration" "registrations") (why "(LXX, supplied.) A writing down, register, record (ἀπογράφω \"write out\"): ὑποδείξω σοι τὰ πρῶτα ἐν ἀπογραφῇ ἀληθείας (Daniel 10:21), what stands in the register of truth; Luke 2:2 αὕτη ἀπογραφὴ πρώτη and Acts 5:37, the census registration. \"Registration\" matches the New Testament.")))
+
 (lemma "ἀπογράφω" (sense write-out (verb "write out" "wrote out" "written out") (gloss "write out" "wrote out" "written out" "writes out" "writing out") (why "To write off, copy out, register: καὶ σὺ δὲ ἀπόγραψαι αὐτὰ σεαυτῷ τρισσῶς (Proverbs 22:20); Luke 2:1-5 the enrollment. \"Write out\" keeps it apart from καταγράφω \"write down\" and the \"enroll\" of ἐγκαταλοχίζω and καταχωρίζω; the middle is rendered active.")))
 
 (lemma "ἀποδείκνυμι" (sense designate (gloss "designate" "designated" "designates" "designating") (why "(LXX form supplied.) To point out, display, and so to appoint or prove (ἀπό + δείκνυμι \"show\"): τὰ ἑπτὰ κοράσια τὰ ἀποδεδειγμένα αὐτῇ (Esther 2:9), the girls designated for her; πίστει ἀποδεδειγμένος (B:3), proved in faithfulness; Acts 2:22 ἀποδεδειγμένον; 1 Corinthians 4:9; 2 Thessalonians 2:4. \"Designate\", the pointing out for a task or a standing, since ἐπιδείκνυμι has \"show forth\" and δείκνυμι \"show\". Swete spells the perfect ἀποδεδιγμ-.")))
@@ -2017,11 +2236,17 @@
   (sense give-back (verb "give back" "gave back" "given back") (gloss "give back" "gave back" "given back" "gives back" "giving back") (why "To give back what was taken, restore (Genesis 20:7 ἀπόδος τὴν γυναῖκα, 20:14 ἀπέδωκεν αὐτῷ Σάρραν; Luke 4:20, the scroll given back). \"Repay\" would say a debt was paid."))
   (sense sell (gloss "sell" "sold" "sells" "selling") (why "The middle, \"give away for oneself\", is \"sell\" (Genesis 25:31, 33, Esau sold the birthright; Acts 5:8; Hebrews 12:16 quotes it). The form rows choose this sense for the middle.")))
 
+(lemma "ἀποδιώκω" (sense chase-away (verb "chase away" "chased away" "chased away") (gloss "chase away" "chased away" "chases away" "chasing away") (why "(LXX, supplied.) To drive off by pursuit: Ἐπεσκέπασας ἐν θυμῷ καὶ ἀπεδίωξας ἡμᾶς (Lamentations 3:43). Kept apart from διώκω \"pursue\", ἐκδιώκω \"pursue out\" and ἀπελαύνω \"drive away\".")))
+
 (lemma "ἀποδοκιμάζω" (sense disallow (gloss "disallow" "disallowed" "disallows" "disallowing") (why "(LXX form supplied.) To reject on testing, disallow (ἀπό + δοκιμάζω \"prove\"): λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες (Psalm 117:22, quoted at Matthew 21:42; Mark 12:10; Luke 20:17; 1 Peter 2:7); Jeremiah 8:9. \"Reject\" is ἀθετέω's; \"disallow\" (the King James word at 1 Peter 2:4, 7) keeps the testing. For the owner.")))
 
 (lemma "ἀπόδομα" (sense return-gift (gloss "return gift" "return gifts") (plural "return gifts") (why "(LXX, supplied.) A thing given back or given in return, the noun of ἀποδίδωμι \"give back\": the Levites given to the Lord as ἀπόδομα in place of the firstborn of Israel (Numbers 8:11, 13, 16, 19, 21, with ἀποδίδωμι). \"Return gift\" keeps the link with the verb and the exchange the chapter states (8:16-18).")))
 
 (lemma "ἀπόδοσις" (sense giving-back (dative "with") (gloss "giving back") (why "(LXX, supplied.) A giving back, return (the noun of ἀποδίδωμι \"give back\"): ἀποδόσει ἀποδώσεις τὸ ἐνέχυρον, \"with giving back you will give back the pawn\" (Deuteronomy 24:13), the Hebrew-style emphatic repetition. \"Giving back\" is also a form of ἀποδίδωμι's gloss: the shared English keeps the Greek's repetition visible.")))
+
+(lemma "ἀποθαυμάζω" (sense be-astounded (intransitive) (verb "be astounded" "was astounded" "been astounded") (gloss "be astounded" "was astounded" "were astounded" "is astounded" "are astounded" "been astounded" "being astounded") (why "(LXX, supplied.) To wonder greatly, be astounded (ἀπό + θαυμάζω): ὥραν μίαν ἀποθαυμάσας ἀπεκρίθη (Daniel 4:19), Daniel astounded for an hour before he answered. \"Be astounded\" because θαυμάζω has \"marvel at\", ἐκπλήσσω \"amaze\", ἐξίστημι \"be amazed\" and θαμβέω \"astonish\".")))
+
+(lemma "ἀποθερίζω" (sense mow-down (verb "mow down" "mowed down" "mown down") (gloss "mow down" "mowed down" "mown down" "mows down" "mowing down") (why "(LXX, supplied.) To reap off, mow down (ἀπό + θερίζω \"reap\"): ἀπεθέρισα τοὺς προφήτας ὑμῶν (Hosea 6:5).")))
 
 (lemma "ἀποθήκη" (sense storehouse (gloss "storehouse" "storehouses") (why "A place where things are put away, storehouse, barn (Exodus 16:23, 32, the manna kept εἰς ἀποθήκην, \"for storehouse\"; Matthew 3:12; Luke 12:18). \"Storehouse\" for the storing; the New Testament's barn is the same word.")))
 
@@ -2041,6 +2266,8 @@
 
 (lemma "ἀποικίζω" (sense exile (gloss "exile" "exiled" "exiles" "exiling") (why "(LXX, supplied.) To send away from home to settle elsewhere, carry into exile (ἀπό, οἶκος): Ἀπῴκισται δόξα Ἰσραήλ, \"Glory of Israel has been exiled\", at the ark's capture (1 Kingdoms 4:21-22). Kin to ἀποικία, ἀποικεσία.")))
 
+(lemma "ἀποικισμός" (sense banishment (gloss "banishment") (why "(LXX, supplied.) Removal to a far land, the carrying away of a people: εἰς ἀποικισμὸν εἰς ἀποικισμόν (Jeremiah 43:11); σκεύη ἀποικισμοῦ (46:19). \"Banishment\" because ἀποικία and ἀποικίζω have \"exile\" and μετοικεσία \"deportation\".")))
+
 (lemma "ἀποκαθαίρω" (sense clean-away (verb "clean away" "cleaned away" "cleaned away") (gloss "clean away" "cleaned away" "cleans away" "cleaning away") (why "(LXX, supplied.) To cleanse off, purge away (ἀπό + καθαίρω): ἐλεημοσύναις καὶ πίστεσιν ἀποκαθαίρονται ἁμαρτίαι (Proverbs 16:6). \"Clean away\" because καθαρίζω has \"cleanse\", ἁγνίζω \"purify\" and ἀφαγνίζω \"purge\".")))
 
 (lemma "ἀποκαθαρίζω" (sense cleanse-away (verb "cleanse away" "cleansed away" "cleansed away") (gloss "cleanse away" "cleansed away" "cleanses away" "cleansing away") (why "(LXX, supplied.) To clean off thoroughly (ἀπό + καθαρίζω \"cleanse\"): ἢ τίς ἂν ἀποκαθαρίσαι αὐτὸν γεννητὸς γυναικός; (Job 25:4). Named like περικαθαρίζω \"cleanse around\".")))
@@ -2049,6 +2276,8 @@
 
 (lemma "ἀποκαθίστημι" (sense restore (gloss "restore" "restored" "restores" "restoring") (why "To restore, give back (Matthew 12:13; Acts 1:6); in Genesis 23:16 of paying over the silver to Ephron. Swete's ἀπεκατέστησεν has the double augment."))
   (sense be-restored (intransitive) (verb "be restored" "was restored" "been restored") (gloss "be restored" "was restored" "been restored" "is restored" "being restored") (why "(LXX, supplied.) The intransitive second aorist ἀπεκατέστη: to be restored, return to a former state (Exodus 4:7, Moses' hand restored to the color of its flesh; Mark 8:25 ἀπεκατέστη, the blind man restored). Active Greek, but English \"restored\" with no object reads as if the hand restored something; \"was restored\" says what the Greek says. Chosen by the form row.")))
+
+(lemma "ἀποκακέω" (sense lose-courage (intransitive) (verb "lose courage" "lost courage" "lost courage") (gloss "lose courage" "lost courage" "loses courage" "losing courage") (why "(LXX, supplied.) To fail through weariness, lose courage (ἀπό + κακός): ἀπεκάκησεν ἡ ψυχὴ αὐτῆς (Jeremiah 15:9), of the mother of seven. \"Lose heart\" is ἀθυμέω's, \"despair\" ἀπελπίζω's and \"give up\" ἐκλείπω's, so \"lose courage\".")))
 
 (lemma "ἀποκάλυμμα" (sense unveiling (gloss "unveiling" "unveilings") (why "(LXX, supplied.) A thing uncovered, a disclosure, the noun of ἀποκαλύπτω: Ἀπεκαλύφθη ἀποκάλυμμα ἐν Ἰσραήλ (Judges 5:2). \"Unveiling\" because \"uncovering\" is already a form of ἀποκαλύπτω \"uncover\" in the same clause.")))
 (lemma "ἀποκαλύπτω" (sense uncover (gloss "uncover" "uncovered" "uncovers" "uncovering") (why "To uncover, reveal. \"Uncover\" for the literal sense (Exodus 20:26); \"reveal\" becomes its own sense for revelation (Matthew 11:25).")))
@@ -2061,9 +2290,13 @@
 
 (lemma "ἀποκεντέω" (sense stab (gloss "stab" "stabbed" "stabs" "stabbing") (why "(LXX, supplied.) To pierce through with a point, stab: Phinehas ἀπεκέντησεν ἀμφοτέρους with the lance (Numbers 25:8). \"Stab\" keeps it apart from κατανύσσω \"pierce\".")))
 
+(lemma "ἀποκέντησις" (sense spearing (gloss "spearing") (why "(LXX, supplied.) A piercing through, slaughter (ἀποκεντέω \"stab\"): τοῦ ἐξαγαγεῖν εἰς ἀποκέντησιν τὰ τέκνα αὐτοῦ (Hosea 9:13). \"Spearing\" because the verb has \"stab\".")))
+
 (lemma "ἀποκιδαρόω" (sense unturban (verb "unturban" "unturbaned" "unturbaned") (gloss "unturban" "unturbaned" "unturbans" "unturbaning") (why "(LXX, supplied.) To take the turban (κίδαρις \"turban\") off the head, the sign of mourning forbidden to the priests: Τὴν κεφαλὴν ὑμῶν οὐκ ἀποκιδαρώσετε \"you will not unturban your head\" (Leviticus 10:6). \"Unturban\" is made as the Greek is made, ἀπο- + κίδαρις, and keeps it apart from ἀποκαλύπτω \"uncover\".")))
 
 (lemma "ἀποκλαίω" (sense weep-aloud (verb "weep aloud" "wept aloud" "wept aloud") (gloss "weep aloud" "wept aloud" "weeps aloud" "weeping aloud") (why "(LXX, supplied.) To weep away, wail (ἀπό + κλαίω \"weep\"); middle, to bewail one's lot: ἀποκλαιόμενος ἐχθρός (Proverbs 26:24), the enemy weeping with his lips. \"Weep aloud\" because κόπτω has \"bewail\".")))
+
+(lemma "ἀπόκλεισμα" (sense lockup (gloss "lockup" "lockups") (why "(LXX, supplied.) A place of shutting up, a cell (ἀποκλείω \"shut off\"): εἰς τὸ ἀπόκλεισμα (Jeremiah 29:26), with the καταράκτης. \"Lockup\" because δεσμωτήριον has \"prison\" and σύγκλεισμα \"closure\".")))
 
 (lemma "ἀποκλείω" (sense shut-off (verb "shut off" "shut off" "shut off") (gloss "shut off" "shuts off" "shutting off") (why "To shut, close off (Genesis 19:10 τὴν θύραν ... ἀπέκλεισαν; Luke 13:25, the master shuts the door). \"Shut off\" keeps the ἀπο- of the compound against κλείω \"shut\" and συγκλείω.")))
 
@@ -2093,25 +2326,47 @@
 
 (lemma "ἀποκυλίω" (sense roll-away (verb "roll away" "rolled away" "rolled away") (gloss "roll away" "rolled away" "rolls away" "rolling away") (why "To roll away, roll off (Genesis 29:3, 8, 10, the stone from the mouth of the well; Matthew 28:2; Mark 16:3-4).")))
 
+(lemma "ἀποκωφόω" (sense strike-mute (verb "strike mute" "struck mute" "struck mute") (gloss "strike mute" "struck mute" "strikes mute" "striking mute") (why "(LXX, supplied.) To make wholly mute (ἀπό + κωφόω \"mute\"); passive, to be struck dumb: τὴν γλῶσσάν σου συνδήσω καὶ ἀποκωφωθήσῃ (Ezekiel 3:26). \"Strike mute\" keeps it apart from the simple κωφόω \"mute\".")))
+
 (lemma "ἀπολακτίζω" (sense kick-back (verb "kick back" "kicked back" "kicked back") (gloss "kick back" "kicked back" "kicks back" "kicking back") (why "(LXX, supplied.) To kick away, kick back, spurn, as a well-fed beast does: ἀπελάκτισεν ὁ ἠγαπημένος (Deuteronomy 32:15). The simple λακτίζω is \"kick\" (Acts 26:14).")))
 
-(lemma "ἀπολαμβάνω" (sense obtain (gloss "obtain" "obtained" "obtains" "obtaining") (why "To receive from someone what is one's share or due (ἀπό + λαμβάνω): ἀπέλαβον τοὺς κλήρους αὐτῶν (Numbers 34:14), of the tribes east of the Jordan; Luke 16:25; Galatians 4:5. \"Obtain\" keeps it apart from λαμβάνω and δέχομαι \"receive\".")))
+(lemma "ἀπολαμβάνω" (sense obtain (gloss "obtain" "obtained" "obtains" "obtaining") (why "To receive from someone what is one's share or due (ἀπό + λαμβάνω): ἀπέλαβον τοὺς κλήρους αὐτῶν (Numbers 34:14), of the tribes east of the Jordan; Luke 16:25; Galatians 4:5. \"Obtain\" keeps it apart from λαμβάνω and δέχομαι \"receive\"."))
+  (sense take-aside (verb "take aside" "took aside" "taken aside") (gloss "take aside" "took aside" "taken aside" "takes aside" "taking aside") (why "(LXX sense.) To take apart from the rest, take away (ἀπό + λαμβάνω): τὰς ἐρήμους τῶν ἀπειλημμένων (Isaiah 5:17), the deserts of those taken away from the land; Mark 7:33 ἀπολαβόμενος αὐτὸν ἀπὸ τοῦ ὄχλου, \"having taken him aside\". \"Obtain\" there would make them the gainers. \"Take aside\" because ἀναιρέω has \"take away\". Chosen by form row.")))
 
 (lemma "ἀπολαύω" (sense enjoy (genitive "") (gloss "enjoy" "enjoyed" "enjoys" "enjoying") (why "(LXX, supplied.) To have the enjoyment of, with a genitive: ἀπολαύσωμεν φιλίας (Proverbs 7:18), let us enjoy friendship. The verb of ἀπόλαυσις (1 Timothy 6:17). The genitive is its object, so no \"of\".")))
+
+(lemma "ἀπολέγω" (sense renounce (verb "renounce" "renounced" "renounced") (gloss "renounce" "renounced" "renounces" "renouncing") (why "(LXX, supplied.) To give up, renounce; in the middle, to despair of: ἀπελέγετο τὴν ψυχὴν αὐτοῦ (Jonah 4:8), \"was renouncing his soul\" (he asked to die). \"Renounce\" is shared with ἀπεῖπον, which serves as the aorist of this same verb.")))
 
 (lemma "ἀπολείπω" (sense fall-short (verb "fall short" "fell short" "fallen short") (gloss "fall short" "fell short" "fallen short" "falls short" "falling short") (why "To leave behind, leave off; of a set task, to fall short of it (Exodus 5:19 Οὐκ ἀπολείψετε τῆς πλινθίας, \"You will not fall short of the brickwork\", the genitive of the part). The New Testament's \"remain\" (Hebrews 4:6, 9 ἀπολείπεται) and \"leave behind\" (2 Timothy 4:13, 20) become senses of their own when needed."))
   (sense leave-over (verb "leave over" "left over" "left over") (gloss "leave over" "left over" "leaves over" "leaving over") (why "To leave over, leave remaining; the future middle used as a passive in Exodus 12:10 οὐκ ἀπολείψεται ἀπ’ αὐτοῦ ἕως πρωί, \"[anything] will not be left over from it until morning\", the Passover meat. \"Leave over\" keeps it apart from καταλείπω \"leave\" and ὑπολείπω \"leave behind\"."))
   (sense desist (intransitive) (gloss "desist" "desisted" "desists" "desisting") (why "(LXX sense, supplied.) To leave off an activity, with τοῦ and an infinitive: ἀπέλιπεν τοῦ μηκέτι οἰκοδομεῖν τὴν Ῥαμά (2 Chronicles 16:5), Baasha stopping work on Ramah. \"Desist\" because ἀνίημι has \"leave off\" and παύω \"cease\". Chosen by form row."))
   (sense desert (gloss "desert" "deserted" "deserts" "deserting") (why "(LXX sense.) To leave someone, fail them: ἡ δὲ σωτηρία αὐτοὺς ἀπολείψει (Job 11:20), salvation will desert them. \"Desert\" because ἐγκαταλείπω has \"forsake\", ἀνίημι \"abandon\" and ὑπολείπω \"leave behind\". Chosen by the form row ἀπολείψει.")))
 
+(lemma "ἀπολήγω" (sense terminate (intransitive) (gloss "terminate" "terminated" "terminates" "terminating") (why "(LXX, supplied.) To leave off, come to its end (ἀπό + λήγω \"cease\"): ἀπολήγει ἡ βασιλεία σου (Daniel 5:26, the Old Greek's reading of the writing), your kingdom terminates. \"Terminate\" because παύω has \"cease\", τελευτάω \"expire\" and τελευτή \"end\".")))
+
 (lemma "ἀπολιθόω" (sense petrify (gloss "petrify" "petrified" "petrifies" "petrifying") (why "(LXX, supplied.) To turn to stone, petrify (Exodus 15:16 ἀπολιθωθήτωσαν, \"let them be petrified\", the nations struck motionless with fear); from λίθος \"stone\".")))
 
 (lemma "ἀπόλλυμι" (sense destroy (middle perish) (gloss "destroy" "destroyed" "destroys" "destroying") (why "Active: to destroy (Genesis 18:24-32, ἀπολεῖς, οὐ μὴ ἀπολέσω; Matthew 10:28). The middle \"perish\" (Luke 13:3) and \"lose\" (Luke 15:4) will be their own senses."))
-  (sense perish (intransitive) (gloss "perish" "perished" "perishes" "perishing") (why "The middle and the second perfect ἀπόλωλα: to perish, be lost (Exodus 10:7 ἀπόλωλεν Αἴγυπτος, \"Egypt has perished\"; Luke 13:3; 15:24). \"Perish\" because the active \"destroy\" would make Egypt the destroyer.")))
+  (sense perish (intransitive) (gloss "perish" "perished" "perishes" "perishing") (why "The middle and the second perfect ἀπόλωλα: to perish, be lost (Exodus 10:7 ἀπόλωλεν Αἴγυπτος, \"Egypt has perished\"; Luke 13:3; 15:24). \"Perish\" because the active \"destroy\" would make Egypt the destroyer."))
+  (sense lose (verb "lose" "lost" "lost") (gloss "lose" "lost" "loses" "losing") (why "(LXX sense.) The active second perfect ἀπολώλεκα, to have lost: οἱ ἀπολωλεκότες τὴν καρδίαν (Isaiah 46:12), who have lost the heart; οὓς ἀπολώλεκας (49:20), whom you have lost; Luke 15:4, 6, 8. The sense the destroy entry's why foresees; \"destroy\" would make the mother destroy her children. Chosen by the form rows.")))
+
+(lemma "ἀπολογέομαι" (sense make-defense (verb "make defense" "made defense" "made defense") (gloss "make defense" "made defense" "makes defense" "making defense") (why "(LXX form supplied.) To speak in one's own defense: Δίκαιος εἶ, Κύριε, ὅτι ἀπολογήσομαι πρὸς σέ (Jeremiah 12:1); Luke 12:11; Acts 26:1-2. Deponent. Beside its noun ἀπολόγημα \"defense\".")))
+
+(lemma "ἀπολόγημα" (sense defense (gloss "defense" "defenses") (why "(LXX, supplied.) A plea made in defense, the noun of ἀπολογέομαι \"make defense\": ὅτι πρὸς σὲ ἀπεκάλυψα τὰ ἀπολογήματά μου (Jeremiah 20:12). \"Plea\" is ἀξίωμα's.")))
+
+(lemma "ἀπόλοιπος" (sense remainder (gloss "remainder" "remainders") (why "(LXX, supplied.) Left over, remaining (ἀπό + λοιπός); in Ezekiel's temple always as a noun with the article, the space left over, the separate yard behind the temple: τὰ ἀπόλοιπα τὰ ἀνὰ μέσον τῶν πλευρῶν (Ezekiel 41:9-15; 42:1, 10). \"Remainder\" because λοιπός has \"remaining\", ἐπίλοιπος \"leftover\" and κατάλοιπος, ὑπόλειμμα \"residue\"; it shares \"remainder\" with κατάλειψις, the alignment shows which word stands.")))
 
 (lemma "ἀπολούω" (sense wash-off (verb "wash off" "washed off" "washed off") (gloss "wash off" "washed off" "washes off" "washing off") (why "To wash away, wash oneself clean (middle): ἐὰν γὰρ ἀπολούσωμαι χιόνι (Job 9:30); Acts 22:16 ἀπόλουσαι τὰς ἁμαρτίας σου, 1 Corinthians 6:11. Wash off, kept apart from νίπτω, ἀπονίπτω and ἀποπλύνω.")))
 
+(lemma "ἀπολύτρωσις" (sense redemption (gloss "redemption" "redemptions") (why "(LXX, supplied.) Release on payment of a ransom, redemption (ἀπολυτρόω): ὁ χρόνος μου τῆς ἀπολυτρώσεως ἦλθεν (Daniel 4:33, Old Greek), the time of Nebuchadnezzar's release; Luke 21:28; Romans 3:24; Ephesians 1:7. \"Redemption\", the New Testament word; it is shared with ἐκλύτρωσις, which already has it: unavoidable without losing the New Testament's English. For the owner.")))
+
+(lemma "ἀπομαίνομαι" (sense go-mad (intransitive) (verb "go mad" "went mad" "gone mad") (gloss "go mad" "went mad" "gone mad" "goes mad" "going mad") (why "(LXX, supplied.) To go raving mad, rage to the end (ἀπό + μαίνομαι \"be mad\"), a deponent: ἕως ἂν ἀπομανῶσιν οἱ πολλοί (Daniel 12:4), until the many go mad. \"Go mad\" keeps μαίνομαι's \"mad\" and marks the onset.")))
+
 (lemma "ἀπομέμφομαι" (sense find-fault (dative "with") (verb "find fault" "found fault" "found fault") (gloss "find fault" "found fault" "finds fault" "finding fault") (why "(LXX, supplied.) To find fault with, blame, with the dative: ἀπομέμψεται ἄνθρωπος αὐτὸς ἑαυτῷ (Job 33:27), \"will find fault with himself\". \"Find fault\" keeps it apart from ψόγος \"blame\" and μέμψις \"complaint\".")))
+
+(lemma "ἀπομερίζω" (sense parcel-out (verb "parcel out" "parceled out" "parceled out") (gloss "parcel out" "parceled out" "parcels out" "parceling out") (why "(LXX, supplied.) To divide off, assign a share (ἀπό + μερίζω \"apportion\"): χώραν ἀπομεριεῖ εἰς δωρεάν (Daniel 11:39), he will parcel out land for a gift. \"Parcel out\" because μερίζω has \"apportion\".")))
+
+(lemma "ἀπόμοιρα" (sense share (gloss "share" "shares") (why "(LXX, supplied.) A part assigned, a share (ἀπό + μοῖρα \"lot, part\"): for the atonement of the house, παρ’ ἑκάστου ἀπόμοιραν (Ezekiel 45:20), a share from each. \"Share\" keeps it apart from μερίς \"portion\", σχοίνισμα \"allotment\" and κλῆρος.")))
 
 (lemma "ἀπονέμω" (sense assign (gloss "assign" "assigned" "assigns" "assigning") (why "(LXX, supplied.) To portion out, assign to each his share: the sun, moon and stars ἃ ἀπένειμεν Κύριος ὁ θεός σου αὐτὰ πᾶσιν τοῖς ἔθνεσιν (Deuteronomy 4:19); 1 Peter 3:7 ἀπονέμοντες τιμήν. \"Assign\" keeps it apart from κατακληρονομέω \"allot\" and μερίζω \"apportion\".")))
 
@@ -2135,6 +2390,8 @@
 (lemma "ἀποπλάνησις" (sense straying (gloss "straying") (why "(LXX, supplied.) A wandering away, going astray (ἀποπλανάω, from πλανάω \"wander\"): ἐν τῇ ἀποπλανήσει τῆς καρδίας μου πορεύσομαι, \"in the straying of my heart I will go\" (Deuteronomy 29:19). \"Straying\" keeps it apart from πλανάω \"wander\".")))
 
 (lemma "ἀποπλύνω" (sense wash-off (verb "wash off" "washed off" "washed off") (gloss "wash off" "washed off" "washes off" "washing off") (why "(LXX, supplied.) To wash clean, rinse out (ἀπό + πλύνω \"launder\"): Mephibosheth τὰ ἱμάτια αὐτοῦ οὐκ ἀπέπλυνεν (2 Kingdoms 19:24) through the king's absence. \"Wash off\" keeps it apart from πλύνω \"launder\" and νίπτω \"wash\".")))
+
+(lemma "ἀποπνίγω" (sense choke-off (dative "for") (verb "choke off" "choked off" "choked off") (gloss "choke off" "choked off" "chokes off" "choking off") (why "To choke to death, strangle (ἀπό + πνίγω \"choke\"): the lion καὶ ἀπέπνιξεν τοῖς λέουσιν αὐτοῦ (Nahum 2:12), choked off [prey] for its lions; Luke 8:7, 33. \"Choke off\" keeps it beside πνίγω \"choke\" and apart from ἀπάγχω \"strangle\" and ἄγχω \"throttle\"; the dative is the ones it kills for. (LXX form supplied.)")))
 
 (lemma "ἀποποιέομαι" (sense repudiate (gloss "repudiate" "repudiated" "repudiates" "repudiating") (why "(LXX, supplied.) To put away from oneself, reject: τὰ δὲ ἔργα τῶν χειρῶν σου μὴ ἀποποιοῦ (Job 14:15); σὺ ἀπεποιήσω φόβον (15:4). A middle deponent. \"Repudiate\" because ἀθετέω has \"reject\" and ἀπογινώσκω \"disown\".")))
 
@@ -2169,13 +2426,29 @@
 
 (lemma "ἀπορία" (sense perplexity (gloss "perplexity") (why "Being at a loss, helplessness, perplexity, the noun of ἀπορέω \"be perplexed\": first of the plagues in Deuteronomy 28:22 (ἐν ἀπορίᾳ καὶ πυρετῷ); Luke 21:25 ἐν ἀπορίᾳ.")))
 
+(lemma "ἀποσείω" (sense shake-loose (verb "shake loose" "shook loose" "shaken loose") (gloss "shake loose" "shook loose" "shaken loose" "shakes loose" "shaking loose") (why "(LXX, supplied.) To shake off from oneself: τὰς χεῖρας ἀποσειόμενος ἀπὸ δώρων (Isaiah 33:15), middle. \"Shake loose\" keeps it apart from ἐκτινάσσω \"shake off\" and ἀποτινάσσω \"shake away\".")))
+
+(lemma "ἀποσιωπάω" (sense fall-silent (intransitive) (verb "fall silent" "fell silent" "fallen silent") (gloss "fall silent" "fell silent" "fallen silent" "falls silent" "falling silent") (why "(LXX, supplied.) To leave off speaking, become silent (ἀπό + σιωπάω): καὶ ἀπεσιώπησαν (Jeremiah 38:27), the princes, when Jeremiah answered as the king had told him. \"Fall silent\" for the change, apart from σιωπάω \"be silent\" and παρασιωπάω \"keep silent\".")))
+
 (lemma "ἀποσκληρύνω" (sense harden-off (verb "harden off" "hardened off" "hardened off") (gloss "harden off" "hardened off" "hardens off" "hardening off") (why "(LXX, supplied.) To make hard against, treat harshly: the ostrich ἀπεσκλήρυνεν τὰ τέκνα ἑαυτῆς (Job 39:16). \"Harden off\" keeps it apart from σκληρύνω \"harden\".")))
 
+(lemma "ἀποσκοπεύω" (sense watch-afar (verb "watch afar" "watched afar" "watched afar") (gloss "watch afar" "watched afar" "watches afar" "watching afar") (why "(LXX, supplied.) To keep watch from a lookout, look out for: ἀποσκοπευόντων ἡμῶν (Lamentations 4:17), Ἀπεσκοπεύσαμεν εἰς ἔθνος οὐ σῷζον (4:18), watching for help from a nation. \"Watch afar\" for ἀπό, kept apart from σκοπεύω \"keep watch\" and ἀποσκοπέω \"look to\".")))
+
 (lemma "ἀποσκοπέω" (sense look-to (verb "look to" "looked to" "looked to") (gloss "look to" "looked to" "looks to" "looking to") (why "(LXX, supplied.) To look away toward, keep one's eyes on: τὸ πλεῖστον αὐτῶν ἀπεσκόπει τὴν φυλακὴν οἴκου Σαούλ, \"the most of them was looking to the guard of [the] house of Saul\" (1 Chronicles 12:29), that is, still held to Saul's house.")))
+
+(lemma "ἀποσκορακίζω" (sense drive-off (verb "drive off" "drove off" "driven off") (gloss "drive off" "drove off" "driven off" "drives off" "driving off") (why "(LXX, supplied.) To send to the crows, drive off in scorn: ἀποσκορακιεῖ αὐτόν (Isaiah 17:13). \"Drive off\" keeps it apart from ἀπελαύνω \"drive away\".")))
+
+(lemma "ἀποσκορακισμός" (sense driving-off (gloss "driving off" "drivings off") (why "(LXX, supplied.) A sending to the crows, a driving off in scorn, the noun of ἀποσκορακίζω \"drive off\": ἀποδοῦναι ἐν θυμῷ ἐκδίκησιν αὐτοῦ καὶ ἀποσκορακισμὸν αὐτοῦ ἐν φλογὶ πυρός (Isaiah 66:15). \"Driving off\" keeps it with its verb; \"rejection\" belongs to ἀθετέω (reject), \"repudiate\" to ἀποποιέομαι and \"spurn\" to ἀπαναίνομαι.")))
+
+(lemma "ἀποσοβέω" (sense scare-away (verb "scare away" "scared away" "scared away") (gloss "scare away" "scared away" "scares away" "scaring away") (why "(LXX, supplied.) To drive off by frightening (ἀπό + σοβέω \"shoo\"): καὶ οὐκ ἔσται ὁ ἀποσοβῶν (Jeremiah 7:33), none to scare the birds and beasts off the corpses.")))
+
+(lemma "ἀπόσπασμα" (sense detachment (gloss "detachment" "detachments") (why "(LXX, supplied.) Something torn off (ἀποσπάω \"draw away\"), a body broken away from a whole: ἀπόσπασμα ἀπὸ βορρᾶ ἦλθεν ἐπ’ αὐτήν (Jeremiah 46:20), where the Hebrew has a gadfly. \"Detachment\" for the thing torn away, of a band of troops. Unsure of the exact sense; for the owner.")))
 
 (lemma "ἀποσπάω" (sense draw-away (verb "draw away" "drew away" "drawn away") (gloss "draw away" "drew away" "drawn away" "draws away" "drawing away") (why "(LXX form supplied.) To draw off, drag away (Matthew 26:51 ἀπέσπασεν τὴν μάχαιραν; Luke 22:41; Acts 20:30); in Leviticus 22:24 the perfect passive ἀπεσπασμένον, an animal whose testicles are drawn away, unfit for the altar. \"Draw away\" beside εἰσσπάω \"draw in\".")))
 
 (lemma "ἀποστάζω" (sense drip-out (verb "drip out" "dripped out" "dripped out") (gloss "drip out" "dripped out" "drips out" "dripping out") (why "(LXX, supplied.) To let fall in drops, drip: μέλι γὰρ ἀποστάζει ἀπὸ χειλέων (Proverbs 5:3); with an object, στόμα δικαίου ἀποστάζει σοφίαν (10:31, 32). στάζω \"drip\" with \"out\" for ἀπό, as ἐκλάμπω \"shine out\" beside λάμπω.")))
+
+(lemma "ἀποσταλάζω" (sense trickle-down (verb "trickle down" "trickled down" "trickled down") (gloss "trickle down" "trickled down" "trickles down" "trickling down") (why "(LXX, supplied.) To let drip down (ἀπό + σταλάζω \"trickle\"): ἀποσταλάξει τὰ ὄρη γλυκασμόν (Amos 9:13; Joel 3:18).")))
 
 (lemma "ἀποστασία" (sense apostasy (gloss "apostasy") (why "(LXX, supplied.) A standing away, defection, rebellion, the noun of ἀφίστημι \"withdraw\": εἰ ἐν ἀποστασίᾳ ἐπλημμελήσαμεν (Joshua 22:22); Acts 21:21; 2 Thessalonians 2:3. \"Apostasy\" is the Greek word itself and matches ἀποστάτης \"apostate\".")))
 
@@ -2202,20 +2475,30 @@
   (sense turn-back
     (voice active)
     (gloss "turn back" "turns back" "turning back" "turned back")
-    (why "(Supplied in Genesis 3:19.) To turn back, return; transitive \"turn away\" (Romans 11:26) will be its own sense. \"Turn back\" rather than \"return\" keeps the link with στρέφω \"turn\" and ἀποστροφή \"turning\" (Genesis 3:16).")))
+    (why "(Supplied in Genesis 3:19.) To turn back, return; transitive \"turn away\" (Romans 11:26) will be its own sense. \"Turn back\" rather than \"return\" keeps the link with στρέφω \"turn\" and ἀποστροφή \"turning\" (Genesis 3:16)."))
+  (sense turn-away-from (verb "turn away from" "turned away from" "turned away from") (gloss "turn away from" "turned away from" "turns away from" "turning away from") (why "(LXX sense.) The middle with an accusative person, to turn oneself away from, reject: ἔσονται ὃν τρόπον οὐκ ἀπεστρεψάμην αὐτούς (Zechariah 10:6), \"as [when] I did not turn away from them\". \"Did not turn back them\" would say the opposite act. Chosen by form row.")))
 
 (lemma "ἀποστροφή"
   (sense turning
-    (gloss "turning")
+    (gloss "turning" "turnings")
     (why "(LXX, supplied.) A turning (away or back) to someone, recourse. Genesis 3:16 \"your turning [is] to your man\", where translations from the Hebrew have \"desire\". Same root as ἀποστρέφω (sense turn-back), as in Genesis 3:19.")))
 
 (lemma "ἀποσυνάγω" (sense gather-away (verb "gather away" "gathered away" "gathered away") (gloss "gather away" "gathered away" "gathers away" "gathering away") (why "(LXX, supplied.) To gather off, take away (ἀπό + συνάγω \"gather\"): of curing leprosy, τότε ἀποσυνάξει αὐτὸν ἀπὸ τῆς λέπρας αὐτοῦ (4 Kingdoms 5:3, 6, 7, 11), the Hebrew verb of gathering in a leper. \"Gather away\" keeps the root of συνάγω and the ἀπό.")))
 
+(lemma "ἀποσυρίζω" (sense scoop (gloss "scoop" "scooped" "scoops" "scooping") (why "(LXX, supplied.) Read as drawing or scooping off a little water from a cistern: ἐν ᾧ ἀποσυριεῖς ὕδωρ μικρόν (Isaiah 30:14), the Attic future in -ιεῖς. Unsure of the lemma. \"Scoop\" keeps it apart from παραιρέω \"draw off\".")))
+
+(lemma "ἀποσφράγισμα" (sense signet (gloss "signet" "signets") (why "(LXX, supplied.) The impression of a seal, a signet (ἀπό + σφραγίζω): Jeconiah ἀποσφράγισμα ἐπὶ τῆς χειρὸς τῆς δεξιᾶς μου (Jeremiah 22:24); Ezekiel 28:12. \"Signet\" keeps it apart from σφραγίς \"seal\".")))
+
 (lemma "ἀποσχίζω"(sense split-off (verb "split off" "split off" "split off") (gloss "split off" "splits off" "splitting off") (why "(LXX, supplied.) To split off, sever from; passive, to be split off, separate oneself (Numbers 16:21, 26 Ἀποσχίσθητε ἐκ μέσου τῆς συναγωγῆς ταύτης, \"Be split off from midst of this congregation\"). \"Split off\" against σχίζω \"split\".")))
 
-(lemma "ἀποτάσσω" (sense bid-farewell (dative "to") (verb "bid farewell" "bade farewell" "bidden farewell") (gloss "bid farewell" "bade farewell" "bidden farewell" "bids farewell" "bidding farewell") (why "Middle, to set oneself apart from, take leave of, renounce: ἐπέστρεψα ἐγὼ τοῦ ἀποτάξασθαι τὴν καρδίαν μου (Ecclesiastes 2:20, with an accusative), to give up, make my heart renounce; Luke 9:61 ἀποτάξασθαι τοῖς εἰς τὸν οἶκόν μου; Luke 14:33 (renounce). \"Bid farewell\" fits the New Testament's leave-taking and Ecclesiastes' giving up; the dative of the New Testament takes \"to\".")))
+(lemma "ἀποτάσσω" (sense bid-farewell (dative "to") (verb "bid farewell" "bade farewell" "bidden farewell") (gloss "bid farewell" "bade farewell" "bidden farewell" "bids farewell" "bidding farewell") (why "Middle, to set oneself apart from, take leave of, renounce: ἐπέστρεψα ἐγὼ τοῦ ἀποτάξασθαι τὴν καρδίαν μου (Ecclesiastes 2:20, with an accusative), to give up, make my heart renounce; Luke 9:61 ἀποτάξασθαι τοῖς εἰς τὸν οἶκόν μου; Luke 14:33 (renounce). \"Bid farewell\" fits the New Testament's leave-taking and Ecclesiastes' giving up; the dative of the New Testament takes \"to\"."))
+  (sense set-apart (verb "set apart" "set apart" "set apart") (gloss "set apart" "sets apart" "setting apart") (why "(LXX sense.) Active and passive, to post apart, assign: ἐν πύλῃ οἴκου ἀποτεταγμένου (Jeremiah 20:2), a house set apart; not the middle \"bid farewell\". Form row ἀποτεταγμένου names it.")))
 
 (lemma "ἀποτείνω" (sense stretch-away (verb "stretch away" "stretched away" "stretched away") (gloss "stretch away" "stretched away" "stretches away" "stretching away") (why "(LXX, supplied.) To stretch out away, extend at length (Exodus 8:28 οὐ μακρὰν ἀποτενεῖτε πορευθῆναι, Pharaoh's \"you will not stretch away far to go\"). \"Stretch away\" keeps it apart from ἐκτείνω \"stretch out\" and παρατείνω \"extend\".")))
+
+(lemma "ἀποτέμνω" (sense slice-off (verb "slice off" "sliced off" "sliced off") (gloss "slice off" "sliced off" "slices off" "slicing off") (why "(LXX, supplied.) To cut off (ἀπό + τέμνω \"cut\"): ἀπέτεμνεν αὐτὰς τῷ ξυρῷ τοῦ γραμματέως (Jeremiah 36:23). \"Slice off\" because ἐκκόπτω has \"cut off\" and ἀποκόπτω \"cut away\".")))
+
+(lemma "ἀποτηγανίζω" (sense fry (gloss "fry" "fried" "fries" "frying") (why "(LXX, supplied.) To fry in a pan (τήγανον \"pan\"): οὓς ἀπετηγάνισεν βασιλεὺς Βαβυλῶνος ἐν πυρί (Jeremiah 29:22), Zedekiah and Ahab.")))
 
 (lemma "ἀποτίθημι" (sense put-away (verb "put away" "put away" "put away") (gloss "put away" "puts away" "putting away") (why "To put away, lay aside, store (Exodus 16:33-34, Aaron put away the jar of manna before God; Romans 13:12 and Ephesians 4:22, putting away the works of darkness). \"Put away\" against τίθημι \"put\".")))
 
@@ -2223,11 +2506,21 @@
 
 (lemma "ἀποτίνω" (sense make-good (verb "make good" "made good" "made good") (gloss "make good" "made good" "makes good" "making good") (why "To pay what is owed, make good a loss (Genesis 31:39 ἐγὼ ἀπετίννυον ἀπ’ ἐμαυτοῦ, from the -νυμι form ἀποτιννύω; Philemon 19 ἐγὼ ἀποτίσω). \"Make good\" because \"repay\" is ἀποδίδωμι's and \"pay back\" ἀνταποδίδωμι's.")))
 
+(lemma "ἀποτρίβω" (sense rub-off (verb "rub off" "rubbed off" "rubbed off") (gloss "rub off" "rubbed off" "rubs off" "rubbing off") (why "(LXX, supplied.) To rub off, wipe away, and so cast off: ἀπότριψαι τὸν μόσχον σου (Hosea 8:5); ἀποτρίψεται νόμιμά σου (Micah 7:11). \"Rub off\" beside ἐκτρίβω \"rub out\".")))
+
+(lemma "ἀποτρυγάω" (sense pick-off (verb "pick off" "picked off" "picked off") (gloss "pick off" "picked off" "picks off" "picking off") (why "(LXX, supplied.) To gather the vintage off, strip (ἀπό + τρυγάω \"pick\"): ἀπετρύγησαν ἀρχὰς ἐθνῶν (Amos 6:1).")))
+
 (lemma "ἀποτυγχάνω" (sense fall-short-of (verb "fall short of" "fell short of" "fallen short of") (gloss "fall short of" "fell short of" "fallen short of" "falls short of" "falling short of") (why "(LXX, supplied.) To miss, fail to obtain: ἀδύνατοι δὲ χρείαν ἥν ποτ’ εἶχον οὐκ ἀπέτυχον (Job 31:16), the powerless did not go short of what they needed. \"Fall short of\" because ἐκλείπω has \"fail\" and ἐξαμαρτάνω \"miss\"; ἀπολείπω's bare \"fall short\" takes no object.")))
+
+(lemma "ἀποτυμπανίζω" (sense beat-to-death (verb "beat to death" "beat to death" "beaten to death") (gloss "beat to death" "beaten to death" "beats to death" "beating to death") (why "(LXX, supplied.) To cudgel to death (ἀπό + τυμπανίζω, of the τύμπανον, the beating board; Hebrews 11:35 ἐτυμπανίσθησαν): ἀπετυμπανίσθη τὸ θηρίον (Daniel 7:11), the beast was beaten to death. \"Beat to death\" says the means and the end; τυμπανίζω has \"drum\".")))
 
 (lemma "ἀποτυφλόω" (sense blind (gloss "blind" "blinded" "blinds" "blinding") (why "(LXX, supplied.) To make blind entirely (ἀπο- + τυφλόω): Deuteronomy 16:19, gifts blind the eyes of the wise. The verb shares the English \"blind\" with the adjective τυφλός, its root; ἐκτυφλόω has \"make blind\".")))
 
+(lemma "ἀποτύφλωσις" (sense blinding (gloss "blinding" "blindings") (why "(LXX, supplied.) A making blind, the noun of ἀποτυφλόω \"blind\": πάντας τοὺς ἵππους τῶν λαῶν πατάξω ἐν ἀποτυφλώσει (Zechariah 12:4), the horses of the peoples struck with blinding. \"Blinding\" is also the -ing form of its verb's gloss, which is its root; \"blindness\" is ἀορασία's.")))
+
 (lemma "ἀποτρέχω" (sense run-off (gloss "run off" "ran off" "runs off" "running off") (why "(LXX, supplied.) To run off, go away (Genesis 12:19, Pharaoh to Abram: \"having taken, run off\"). \"Run off\" keeps the run of τρέχω and leaves \"go away\" to ἀπέρχομαι.")))
+
+(lemma "ἀποτροπιάζομαι" (sense avert (verb "avert" "averted" "averted") (gloss "avert" "averted" "averts" "averting") (why "(LXX, supplied.) To turn away evil by an offering, to offer as an averting sacrifice (ἀποτρέπω \"turn away\"; ἀποτρόπαιος \"averting\"): ἔσφαξας τὰ τέκνα σου καὶ ἔδωκας αὐτὰ ἐν τῷ ἀποτροπιάζεσθαί σε αὐτὰ αὐτοῖς (Ezekiel 16:21), the children given to the idols. \"Avert\" keeps the turning-away root; the object is what is offered, so the literal \"averting them to them\" is obscure. Deponent, rendered active. For the owner.")))
 
 (lemma "ἀποφαίνω" (sense show-forth (verb "show forth" "showed forth" "shown forth") (gloss "show forth" "showed forth" "shown forth" "shows forth" "showing forth") (why "(LXX, supplied.) To show, declare to be, with an accusative and a predicate: μή μοι εἴη δικαίους ὑμᾶς ἀποφῆναι (Job 27:5); διότι ἀπέφηνεν ἑαυτὸν δίκαιον (32:2), of Job showing himself righteous. \"Show forth\" because ἀναγγέλλω has \"declare\", ἐπιφημίζω \"pronounce\" and δείκνυμι \"show\".")))
 
@@ -2237,8 +2530,21 @@
 
 (lemma "ἀπόφθεγμα" (sense pronouncement (gloss "pronouncement" "pronouncements") (why "(LXX, supplied.) A thing spoken out, a pronouncement (ἀποφθέγγομαι, Acts 2:4, 14): προσδοκάσθω ὡς ὑετὸς τὸ ἀπόφθεγμά μου (Deuteronomy 32:2). \"Pronouncement\" keeps it apart from ῥῆμα \"utterance\" and λόγος.")))
 
+(lemma "ἀποφράσσω" (sense block-up (verb "block up" "blocked up" "blocked up") (gloss "block up" "blocked up" "blocks up" "blocking up") (why "(LXX, supplied.) To fence off, bar the way of: ἀπέφραξεν προσευχήν μου (Lamentations 3:8). Kept apart from φράσσω \"fence\", ἐμφράσσω \"stop up\" and ἐκκλείω \"shut out\".")))
+
+(lemma "ἀποφυσάω" (sense blow-off (verb "blow off" "blew off" "blown off") (gloss "blow off" "blew off" "blown off" "blows off" "blowing off") (why "(LXX, supplied.) To blow away (ἀπό + φυσάω): ὡς χνοῦς ἀποφυσώμενος ἀφ’ ἅλωνος (Hosea 13:3). \"Blow off\" keeps it apart from ἐκφυσάω \"blow away\".")))
+
 (lemma "ἀποχέω" (sense pour-away (verb "pour away" "poured away" "poured away") (gloss "pour away" "poured away" "pours away" "pouring away") (why "(LXX, supplied.) To pour off, pour away; the late present ἀποχύννω: ἀπεχύννετο αἷμα ἐκ τῆς πληγῆς (3 Kingdoms 22:35), blood running from the king's wound. The New Testament table lemmatizes the parallel ἐξεχύννετο under ἐκχέω \"pour out\"; \"pour away\" keeps ἀπο- apart from it.")))
+
+(lemma "ἀποχωρέω" (sense fall-back (intransitive) (verb "fall back" "fell back" "fallen back") (gloss "fall back" "fell back" "fallen back" "falls back" "falling back") (why "To go away, withdraw (Matthew 7:23; Luke 9:39; Acts 13:13): αὐτοὶ πτοοῦνται καὶ ἀποχωροῦσιν ὀπίσω (Jeremiah 46:5), Egypt's warriors. \"Fall back\" because ἀναχωρέω has \"retreat\", ἀφίστημι \"withdraw\" and μετανίστημι \"move off\". (LXX form supplied.)")))
+
+(lemma "ἀποχωρίζω" (sense part-off (verb "part off" "parted off" "parted off") (gloss "part off" "parted off" "parts off" "parting off") (why "To separate off, part from (ἀπό + χωρίζω \"detach\"; Acts 15:39, Paul and Barnabas parted; Revelation 6:14): the bull of the sin offering κατακαυθήσεται ἐν τῷ ἀποκεχωρισμένῳ τοῦ οἴκου (Ezekiel 43:21), in the parted-off [place] of the house. \"Part off\" because χωρίζω has \"detach\", διαχωρίζω \"separate\" and ἀφορίζω \"set apart\". (LXX form supplied.)")))
+
 (lemma "Ἁπταλείμ" (sense name (gloss "Haptalim") (why "(LXX, supplied.) ἐπὶ τὰ ὅρια Ἁπταλείμ (Joshua 16:3), where the Hebrew has \"the border of the Japhletite\". Greek Ἁπταλείμ, indeclinable, not plainly that name, so the Greek is transliterated, Haptalim. For the owner.")))
+
+(lemma "ἀπτόητος" (sense undaunted (gloss "undaunted") (why "(LXX, supplied.) Not scared (ἀ- + πτοέω \"terrify\"): Jacob will rest καὶ ὑπνώσει, καὶ οὐκ ἔσται ὁ παρενοχλῶν ... ἀπτόητος (Jeremiah 46:27-28); Βῆλος ἡ ἀπτόητος (50:2). Two-ending adjective.")))
+
+(lemma "ἄπυρος" (sense unfired (gloss "unfired") (why "(LXX, supplied.) Not touched by fire (ἀ- + πῦρ): τὸ χρυσίον τὸ ἄπυρον (Isaiah 13:12), gold not yet put through the furnace. \"Unfired\" keeps the Greek's picture.")))
 
 (lemma "ἀπωθέω" (sense thrust-away (verb "thrust away" "thrust away" "thrust away") (gloss "thrust away" "thrusts away" "thrusting away") (why "Middle, to push away from oneself, reject (ὠθέω \"thrust\"): 1 Kingdoms 12:22 οὐκ ἀπώσεται Κύριος τὸν λαὸν αὐτοῦ, which Romans 11:1-2 echoes, μὴ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ; Acts 7:27, 39. The middle is rendered active. (LXX form supplied.)")))
 
@@ -2250,6 +2556,12 @@
 
 (lemma "ἀπώλεια" (sense loss (gloss "loss" "losses") (why "Loss, ruin, destruction (Exodus 22:9 πάσης ἀπωλίας τῆς ἐνκαλουμένης, any loss charged, Swete's spelling ἀπωλία; Matthew 7:13; 26:8 \"waste\"; Philippians 3:19). \"Loss\" for the property law here; \"destruction\" is kept free for ὄλεθρος."))
   (sense ruin (dative "with") (gloss "ruin") (why "Ruin, the undoing of a people, the noun of ἀπόλλυμι \"destroy\"/\"perish\" (Deuteronomy 7:23, ἀπολεῖς αὐτοὺς ἀπωλίᾳ μεγάλῃ, \"you will destroy them with great ruin\"; 8:19 ἀπωλίᾳ ἀπολεῖσθε, \"with ruin you will perish\", Swete's spelling ἀπωλία; Matthew 7:13). \"Loss\" would say a thing was mislaid; \"destruction\" is φθορά's. \"Ruin\" is also καταφθείρω's verb: unavoidable.")))
+
+(lemma "ἀπωσμός" (sense repulse (gloss "repulse" "repulses") (why "(LXX, supplied.) A thrusting away, rejection, the noun of ἀπωθέω \"thrust away\": ἡμερῶν ταπεινώσεως αὐτῆς καὶ ἀπωσμῶν αὐτῆς (Lamentations 1:7). \"Repulse\" because ἀθέτησις has \"rejection\".")))
+
+(lemma "ἀπῶρυξ" (sense layer-shoot (gloss "layer-shoot" "layer-shoots") (why "(LXX, supplied.) A vine shoot bent down and set in a trench (ἀπό + ὀρύσσω \"dig\") to root, a layer: of the vine, ἐποίησεν ἀπώρυγας καὶ ἐξέτεινεν τὴν ἀναδενδράδα αὐτῆς (Ezekiel 17:6). \"Layer-shoot\" because ἀποστολή has \"offshoot\" and δρομεύς \"runner\".")))
+
+(lemma "ἀπωτέρω" (sense farther-away (gloss "farther away") (why "(LXX, supplied.) An adverb, farther off, the comparative of ἄπω \"away\": τῷ ἔγγιστα καὶ τῷ ἀπωτέρω (Daniel 9:7), to those nearest and to those farther away, Israel scattered in every land. \"Farther away\" because μακρός has \"farther\" and ἐξωτέρω \"farther out\".")))
 
 (lemma "ἀρά" (sense imprecation (gloss "imprecation" "imprecations") (why "A prayer calling down harm, a curse sworn into an oath (Genesis 26:28, the sworn pact between Abimelech and Isaac; Romans 3:14, quoting Psalm 9:28 LXX). \"Imprecation\" keeps it apart from καταράομαι \"curse\" and κατάρα.")))
 
@@ -2302,6 +2614,7 @@
 (lemma "Ἄραψ"(sense name (person) (gloss "Arabian" "Arabians") (why "(LXX, supplied.) An Arab, of the peoples east and south of Judah: the Arabians bring Jehoshaphat flocks (2 Chronicles 17:11 οἱ Ἄραβες), and are stirred up against Joram (21:16 τοὺς Ἄραβας); Acts 2:11 Κρῆτες καὶ Ἄραβες. Declined (Ἄραβες, Ἄραβας); traditional English Arabians, as in the King James Version.")))
 
 (lemma "Ἀρβάαλ"(sense name (person) (gloss "Jerubbaal") (why "(LXX, supplied.) The name Joash gives Gideon: καὶ ἐκάλεσεν αὐτὸ ἐν τῇ ἡμέρᾳ ἐκείνῃ Ἀρβάαλ, λέγων Δικασάσθω ἐν αὐτῷ ὁ Βάαλ (Judges 6:32). Indeclinable; a shortened spelling of the same name as Ἰαρβάλ (7:1) and Ἰεροβάαλ (8:35), so traditional English Jerubbaal. For the owner: \"Arbaal\" if the Greek form should show.")))
+(lemma "Ἀρβεσεέρ" (sense name (person) (gloss "Arbeseer") (why "(LXX, supplied.) Sent to Bethel with Sharezer: ἐξαπέστειλεν εἰς Βαιθὴλ Σαράσαρ καὶ Ἀρβεσεὲρ ὁ βασιλεύς (Zechariah 7:2). Indeclinable. Where the Hebrew has Regem-melech, the Greek gives another name, so the English follows the Greek (rule 8: Αἰθιοπία for Cush). For the owner: Regem-melech if the traditional name should stand.")))
 (lemma "Ἀρβόκ" (sense name (gloss "Arba") (why "(LXX, supplied.) ἐν πόλει Ἀρβόκ (Genesis 23:2) renders the Hebrew Kiriath-arba, \"city of Arba\": πόλει translates Kiriath, and Ἀρβόκ is the name Arba with a final κ. Traditional English Arba (Joshua 14:15), the spelling difference being small (rule 8); the owner may prefer Arbok.")))
 
 (lemma "Ἀράδιος" (sense name (gloss "Arvadite" "Arvadites") (why "(LXX, supplied.) The people of Arvad, descended from Canaan (Genesis 10:18), Greek Ἀράδιος; traditional English Arvadite.")))
@@ -2328,6 +2641,8 @@
 (lemma "ἀργός" (sense unwrought (gloss "unwrought") (why "(LXX, supplied.) Not worked (ἀ- + ἔργον): the house was built λίθοις ἀκροτόμοις ἀργοῖς, of stones left unwrought on the site, no iron tool heard (3 Kingdoms 6:7). The New Testament's \"idle\" (Matthew 20:3; 1 Timothy 5:13) will be its own sense.")))
 
 (lemma "ἀργύριον"(sense silver (gloss "silver") (why "Silver, as metal and as money (Genesis 13:2, rich in silver and gold; Matthew 25:18; Acts 3:6). It shares \"silver\" with the adjective ἀργυροῦς \"of silver\"; a sense \"money\" (Matthew 28:12) may be added where the coins are meant.")))
+
+(lemma "ἀργυροκοπέω" (sense work-silver (intransitive) (verb "work silver" "worked silver" "worked silver") (gloss "work silver" "worked silver" "works silver" "working silver") (why "(LXX, supplied.) To beat out silver, do a silversmith's work, the verb of ἀργυροκόπος \"silversmith\": εἰς κενὸν ἀργυροκόπος ἀργυροκοπεῖ (Jeremiah 6:29), the refiner's work in vain.")))
 
 (lemma "ἄργυρος" (sense silver (dative "with") (gloss "silver") (why "Silver as a metal (Exodus 27:11, the clasps and bands περιηργυρωμέναι ἀργύρῳ, \"silvered around with silver\"; Matthew 10:9; Acts 17:29; James 5:3). It shares \"silver\" with ἀργύριον (silver, money) and the adjective ἀργυροῦς: one metal; the alignment shows which Greek word stands behind it.")))
 
@@ -2408,6 +2723,8 @@
 
 (lemma "ἀρκεύθινος" (sense juniper (gloss "juniper") (why "(LXX, supplied.) Of juniper wood (ἄρκευθος \"juniper\"): the doors of the inner sanctuary, θύρας ξυλίνων ἀρκευθίνων (3 Kingdoms 6:31).")))
 
+(lemma "ἄρκευθος" (sense juniper (gloss "juniper" "junipers") (why "(LXX, supplied.) The juniper tree: ἐγὼ ὡς ἄρκευθος πυκάζουσα (Hosea 14:8). The adjective ἀρκεύθινος \"juniper\" names its wood; the tree and its wood share the English.")))
+
 (lemma "ἀρκέω"(sense suffice (gloss "suffice" "sufficed" "suffices" "sufficing") (why "To be enough, suffice (Exodus 12:4 τὸ ἀρκοῦν αὐτῷ, \"the [thing] sufficing to him\", the share of the lamb each can eat; John 14:8; 2 Corinthians 12:9 Ἀρκεῖ σοι ἡ χάρις μου). \"Suffice\" keeps it apart from ἱκανός \"sufficient\".")))
 
 (lemma "ἄρκος" (sense bear (gloss "bear" "bears") (why "A bear (1 Kingdoms 17:34-37, ὁ λέων καὶ ἡ ἄρκος, the beasts David killed; Revelation 13:2 ὡς ἄρκου). The noun shares \"bear\" with the verbs glossed \"bear\" (τίκτω, φέρω): English has no other word for the animal. (LXX form supplied.)")))
@@ -2428,7 +2745,14 @@
 
 (lemma "Ἀρμέ" (sense name (gloss "Arme") (why "(LXX, supplied.) On Naphtali's border (Joshua 19:33), where the Hebrew has Adami. The Greek is not clearly the same name, so it is transliterated, Arme. Indeclinable. For the owner.")))
 
+(lemma "Ἀρμενία" (sense name (gloss "Armenia") (why "(LXX, supplied.) αὐτοὶ δὲ διεσώθησαν εἰς Ἀρμενίαν (Isaiah 37:38), where the Hebrew has the land of Ararat (4 Kingdoms 19:37 Ἀραράθ). The Greek gives another name, so the English follows the Greek (rule 8, as Αἰθιοπία for Cush): Armenia. Declined. For the owner.")))
+
 (lemma "ἁρμόζω" (sense fit (gloss "fit" "fitted" "fits" "fitting") (why "(LXX, supplied.) To fit together, join, and of instruments to tune: ἐν ὀργάνοις ἡρμοσμένοις \"in fitted instruments\" (2 Kingdoms 6:5, 14); 2 Corinthians 11:2 ἡρμοσάμην, of a betrothal. \"Fit\" is the verb's own sense and serves both.")))
+
+(lemma "ἁρμονία" (sense joining (gloss "joining" "joinings") (why "(LXX, supplied.) A fitting together, a joint or frame (the noun of ἁρμόζω \"fit\"): the bones came near ἑκάτερον πρὸς τὴν ἁρμονίαν αὐτοῦ, \"each to its joining\" (Ezekiel 37:7). \"Joining\" keeps it apart from ἄρθρον \"joint\"."))
+  (sense harmony (gloss "harmony" "harmonies") (why "(LXX sense, supplied.) In music, a fitting together of notes, a tuned melody: καὶ φωνὴν ἁρμονίας ἀνεκρούοντο (Ezekiel 23:42), at the sisters' feast. Chosen by word override.")))
+
+(lemma "Ἀρνά" (sense name (person) (gloss "Arna") (why "(LXX, supplied.) The king of Assyria who sent Tartan: ὑπὸ Ἀρνὰ βασιλέως Ἀσσυρίων (Isaiah 20:1), where the Hebrew has Sargon. The Greek gives a different name, so it is transliterated: Arna. Indeclinable. For the owner.")))
 
 (lemma "ἀρνέομαι"(sense deny (gloss "deny" "denied" "denies" "denying") (why "To deny, disown (Genesis 18:15, Sarah denied; Matthew 26:70; Hebrews 11:24).")))
 
@@ -2442,6 +2766,8 @@
 (lemma "Ἀροηλείς" (sense name (gloss "Areli") (why "(LXX, supplied.) A son of Gad (Genesis 46:16), Greek Ἀροηλείς; traditional English Areli.")))
 
 (lemma "Ἀροήρ" (sense name (gloss "Aroer") (why "(LXX, supplied.) A town on the edge of the Arnon valley (Deuteronomy 2:29 οἱ Μωαβεῖται οἱ κατοικοῦντες ἐν Ἀροήρ; 2:36 ἐξ Ἀροὴρ ἥ ἐστιν παρὰ τὸ χεῖλος χειμάρρου Ἀρνών); traditional English Aroer. Indeclinable.")))
+
+(lemma "ἀροτήρ" (sense plowman (person) (plural "plowmen") (gloss "plowman" "plowmen") (why "(LXX, supplied.) One who plows (ἀρόω \"plow\"): ἀλλογενεῖς ἀροτῆρες καὶ ἀμπελουργοί (Isaiah 61:5). \"Plowman\" keeps it apart from ἀροτριάω \"plow\" and ἄροτρον \"plow\".")))
 
 (lemma "ἀροτρίασις" (sense plowing (gloss "plowing") (why "(LXX, supplied.) Plowing, the working of the field (Genesis 45:6, five years with no plowing nor reaping).")))
 
@@ -2484,6 +2810,7 @@
 (lemma "Ἀρράν" (sense name (gloss "Ram") (why "(LXX, supplied.) Hezron's son, Amminadab's father, in the line of Perez (Ruth 4:19), Greek Ἀρράν with smooth breathing; Matthew 1:3-4 Ἀράμ (KJV Aram), the same man. Traditional English Ram: the Greek spelling differs a little, not a different name. Kept apart from Ἁρράν \"Haran\", Terah's son. For the owner: Ram or the Greek's Arran. Indeclinable.")))
 
 (lemma "ἀρρωστία" (sense illness (gloss "illness" "illnesses") (why "(LXX, supplied.) Weakness, sickness (ἄρρωστος \"sick\"; the verb ἀρρωστέω \"fall sick\"): Jeroboam's child ἠρρώστησε ... ἀρρωστίᾳ κραταιᾷ σφόδρα, εἰ ζήσεται ἐκ τῆς ἀρρωστίας αὐτοῦ (3 Kingdoms 12:24g). \"Illness\" keeps it apart from μαλακία \"sickness\".")))
+(lemma "ἄρρωστος" (sense sick (gloss "sick") (why "Without strength, sick (ἀ- + ῥώννυμι \"strengthen\"): of a blemished offering, ἐὰν προσαγάγητε χωλὸν ἢ ἄρρωστον (Malachi 1:8); Mark 6:5; 16:18; Matthew 14:14. Kept apart from ἀσθενής \"weak\" and the noun ἀρρωστία \"illness\". (LXX form supplied.)")))
 
 (lemma "Ἀρσαῖος" (sense name (person) (gloss "Arisai") (why "(LXX, supplied.) One of Haman's ten sons (Esther 9:9 Ἀρσαῖον), recognizably the Hebrew Arisai (or Aridai), so the traditional English Arisai. Declined. For the owner.")))
 
@@ -2500,9 +2827,13 @@
 
 (lemma "Ἁρσωλά" (sense name (gloss "Hazar-shual") (why "(LXX, supplied.) A town of Simeon (Joshua 19:3), the Hebrew Hazar-shual written as one shortened word; the same name, so traditional English Hazar-shual. Indeclinable.")))
 
+(lemma "ἀρτάβη" (sense artaba (gloss "artaba" "artabas") (why "(LXX, supplied.) The artaba, a Persian and Egyptian dry measure: ὁ σπείρων ἀρτάβας ἓξ ποιήσει μέτρα τρία (Isaiah 5:10). A measure with no English equivalent, so its name is kept.")))
+
 (lemma "Ἀρταξέρξης" (sense name (person) (gloss "Artaxerxes") (why "(LXX, supplied.) Artaxerxes, king of the Persians. Declined: Ἀρταξέρξου, -ῃ, -ην. In 2 Esdras (Ezra-Nehemiah) Swete prints the king's name in many indeclinable spellings for the Hebrew Artahshasta, Ἀσαρθαθά, Ἀρσαρθά, Ἀρθασεσθά, Ἀρσαρθαθά, Ἀρθασθά, Ἀσταρθά, Ἀρσαθερθά, Ἀρσεναθά, Ἀρθασασθά, Ἀρσασαθά (2 Esdras 4:7, 8, 11; 6:14; 7:1, 11; 8:1; 12:1; 15:14; 23:6): all are form rows of this lemma. In Esther the Greek names the king Ἀρταξέρξης where the Hebrew has Ahasuerus: the Greek gives a different name, so the English follows the Greek (rule 8). For the owner.")))
 
 (lemma "ἀρτήρ" (sense strap (gloss "strap" "straps") (why "(LXX, supplied.) A strap or carrying-pole for lifting loads (αἴρω \"lift\"): οἱ αἴροντες ἐν τοῖς ἀρτῆρσιν, the burden-bearers on the wall (2 Esdras 14:17, Nehemiah 4:17).")))
+
+(lemma "ἄρτι" (sense just-now (gloss "just now") (why "Now, just now, at this moment (Matthew 9:18 ἄρτι ἐτελεύτησεν; John 13:7; 1 Corinthians 13:12): Δανιήλ, ἄρτι ἐξῆλθον ὑποδεῖξαί σοι διάνοιαν (Daniel 9:22). \"Just now\" because νῦν has \"now\" and ἀρτίως \"lately\".")))
 
 (lemma "ἀρτίως" (sense lately (gloss "lately") (why "(LXX, supplied.) Just now, lately, recently (from ἄρτι \"now\"): Hushai's words, παῖς τοῦ πατρός σου ἤμην τότε καὶ ἀρτίως, \"I was servant of your father then and lately\" (2 Kingdoms 15:34). \"Lately\" keeps it apart from ἄρτι and νῦν \"now\".")))
 
@@ -2515,11 +2846,15 @@
     (gloss "bread" "breads")
     (why "Bread, a loaf; by extension food (Genesis 3:19). Kept as \"bread\" everywhere so \"our daily bread\" and \"you will eat your bread\" match.")))
 
+(lemma "Ἀρφάδ" (sense name (gloss "Arpad") (why "(LXX, supplied.) κατῃσχύνθη Θημὰρ καὶ Ἀρφάδ (Jeremiah 49:23), the Hebrew Arpad; Greek Ἀρφάδ, indeclinable, as Ἀρφάθ: traditional English Arpad.")))
+
 (lemma "Ἀρφάθ" (sense name (gloss "Arpad") (why "(LXX, supplied.) A Syrian city whose king Assyria removed, ὁ βασιλεὺς Ἀρφάθ (4 Kingdoms 19:13), the Hebrew Arpad; traditional English Arpad. Indeclinable.")))
 
 (lemma "Ἀρφάλ" (sense name (gloss "Arpad") (why "(LXX, supplied.) ποῦ ἔστιν ὁ θεὸς Αἱμὰθ καὶ Ἀρφάλ; (4 Kingdoms 18:34), the Hebrew Arpad. Greek Ἀρφάλ, indeclinable, the same name with λ for δ; traditional English Arpad. For the owner.")))
 
 (lemma "Ἀρφαξάδ" (sense name (gloss "Arpachshad") (why "Shem's son (Genesis 10:22-24; 11:10-13; Luke 3:36, KJV \"Arphaxad\"). The English follows the traditional Old Testament form Arpachshad, as Καινάν is \"Kenan\"; the Greek Arphaxad shows on hover, and whether to follow it is for the owner.")))
+
+(lemma "Ἁρχαβείν" (sense name (gloss "Rechabites") (why "(LXX, supplied.) εἰς οἶκον Ἁρχαβείν (Jeremiah 35:2-3), the Hebrew \"house of the Rechabites\" (ha-Rechabim, the article written into the name). Indeclinable; recognizably the Hebrew name, so traditional English Rechabites, kept apart from Ῥηχάβ \"Rechab\". For the owner.")))
 
 (lemma "Ἀρχάδ" (sense name (gloss "Accad") (why "(LXX, supplied.) A city of Nimrod's kingdom (Genesis 10:10), Greek Ἀρχάδ; traditional English Accad.")))
 
@@ -2546,6 +2881,8 @@
 
 (lemma "ἀρχιερεύς" (sense high-priest (person) (gloss "high priest" "high priests") (why "The chief priest, high priest: ὁ ἀρχιερεὺς ὁ κεχρισμένος \"the anointed high priest\" (Leviticus 4:3); in the New Testament of Caiaphas and the priestly rulers (Matthew 26:3, 57) and of Christ (Hebrews 4:14; 5:1-10). \"High priest\", the traditional English of both testaments, rather than \"chief priest\" after the other ἀρχι- titles (\"chief cook\", \"chief baker\"); the plural οἱ ἀρχιερεῖς of the Gospels is \"high priests\" too. For the owner to confirm.")))
 
+(lemma "ἀρχιευνοῦχος" (sense chief-eunuch (person) (gloss "chief eunuch" "chief eunuchs") (why "(LXX, supplied.) The chief of the eunuchs, the officer over the king's court servants (ἀρχι- + εὐνοῦχος \"eunuch\"): ὁ ἀρχιευνοῦχος who named Daniel and his companions (Daniel 1:3-18). Built like ἀρχιμάγειρος \"chief cook\" and ἀρχιοινοχόος \"chief cupbearer\".")))
+
 (lemma "ἀρχιμάγειρος" (sense chief-cook (person) (gloss "chief cook" "chief cooks") (why "(LXX, supplied.) Chief cook, chief butcher (μάγειρος, a cook who slaughters), the title of Pharaoh's officer Potiphar (Genesis 37:36; 39:1; 41:10-12). The literal \"chief cook\" is kept; the readable layer may say \"captain of the guard\". \"Cook\" is also πέσσω's verb.")))
 
 (lemma "ἀρχιοινοχοΐα" (sense chief-cupbearership (gloss "chief cupbearership") (why "(LXX, supplied.) The office of chief cupbearer (Genesis 40:13), the noun of ἀρχιοινοχόος.")))
@@ -2563,6 +2900,8 @@
 (lemma "ἀρχιτεκτονέω" (sense architect (gloss "architect" "architected" "architects" "architecting") (why "(LXX, supplied.) To be master builder, to design and direct the work (Exodus 31:4 and 35:32 διανοεῖσθαι καὶ ἀρχιτεκτονῆσαι, of Bezalel; compare ἀρχιτέκτων, 1 Corinthians 3:10). The English verb \"architect\" is the Greek word; kept apart from διανοέομαι \"think through\" and τεκτονικός \"carpentry\".")))
 
 (lemma "ἀρχιτεκτονία" (sense architecture (gloss "architecture") (why "(LXX, supplied.) The master builder's craft, design and direction of the work (Exodus 35:32 κατὰ πάντα τὰ ἔργα τῆς ἀρχιτεκτονίας; 35:35 ἔργον ἀρχιτεκτονίας ποικιλίας). The noun of ἀρχιτεκτονέω \"architect\", so \"architecture\" in every tabernacle chapter.")))
+
+(lemma "ἀρχιτέκτων" (sense master-builder (person) (gloss "master builder" "master builders") (why "(LXX, supplied.) A chief builder, master craftsman (ἀρχι- + τέκτων): σοφὸν ἀρχιτέκτονα (Isaiah 3:3); 1 Corinthians 3:10 ὡς σοφὸς ἀρχιτέκτων. \"Master builder\" keeps it apart from ἀρχιτεκτονέω \"architect\" and τέκτων.")))
 
 (lemma "ἀρχίφυλος" (sense tribe-chief (person) (gloss "tribe chief" "tribe chiefs") (why "(LXX, supplied.) The head of a tribe (ἀρχι- \"chief\" + φυλή \"tribe\"): οἱ ἀρχίφυλοι ὑμῶν, first of the ranks standing before the Lord (Deuteronomy 29:10). \"Tribe chief\" renders both parts; \"chief\" alone is ἡγεμών's, here bound to \"tribe\".")))
 
@@ -2591,6 +2930,8 @@
 (lemma "ἄρωμα" (sense aromatic (gloss "aromatic" "aromatics") (why "A spice, aromatic substance (Mark 16:1 ἀρώματα): τὰ ἀρώματα καὶ τὸ ἔλαιον τὸ ἀγαθόν (4 Kingdoms 20:13), in Hezekiah's treasure house. \"Aromatic\" keeps it apart from ἥδυσμα \"spice\".")))
 
 (lemma "Ἁρωνεί" (sense name (gloss "Horonite") (why "(LXX, supplied.) The gentilic kept as an indeclinable name: Σαναβαλλὰτ ὁ Ἁρωνεί (2 Esdras 12:10, 19, Nehemiah 2:10, 19), the Hebrew ha-Choroni, man of Beth-horon. Traditional English Horonite.")))
+
+(lemma "Ἁρωνιείμ" (sense name (gloss "Horonaim") (why "(LXX, supplied.) ἐν τῇ ὁδῷ Ἁρωνιείμ (Isaiah 15:5), a town of Moab. Greek Ἁρωνιείμ, indeclinable, recognizably the Hebrew Horonaim: traditional English Horonaim.")))
 
 (lemma "αςʹ" (sense one-thousand-two-hundred (gloss "one thousand two hundred") (why "Not a word but a numeral written with Greek letters, ͵α (1000, with the lower thousands sign) + σ (200, printed as final ς) with the keraia ʹ: 1200 (2 Esdras 17:41 υἱοὶ Φασεδοὺρ ͵αςʹ τεσσεράκοντα ἑπτά, the Hebrew 1247). Rendered as the numeral words, like σνʹ. For the owner: if Swete prints stigma (6), it is 1006; the Hebrew total supports 1200.")))
 
@@ -2624,6 +2965,8 @@
 
 (lemma "Ἁσαραί" (sense name (person) (gloss "Hezrai") (why "(LXX, supplied.) One of David's thirty, Ἁσαραὶ ὁ Καρμήλιος (2 Kingdoms 23:35). Greek Ἁσαραί, indeclinable, a spelling of the same name as the Hebrew; traditional English Hezrai.")))
 
+(lemma "ἁσαρημώθ" (sense asaremoth (gloss "asaremoth") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: καὶ πάντες ἁσαρημὼθ ἕως νάχαλ Κεδρών (Jeremiah 31:40), the Hebrew sheremoth, the fields (or terraces). The Greek does not translate it, so the English transliterates it, as μαασαναί. For the owner.")))
+
 (lemma "Ἁσαρμώθ" (sense name (gloss "Hazarmaveth") (why "(LXX, supplied.) A son of Joktan (Genesis 10:26), Greek Ἁσαρμώθ; traditional English Hazarmaveth.")))
 
 (lemma "Ἀσαρταίς" (sense name (person) (gloss "Asartais") (why "(LXX, supplied.) David's officer over the herds, Ἀσαρταὶς ὁ Σαρωνείτης (1 Chronicles 27:29), where the Hebrew has Shitrai the Sharonite. The Greek is not plainly the same name, so it is transliterated: Asartais. For the owner.")))
@@ -2640,6 +2983,8 @@
 (lemma "Ἀσβείτης" (sense name (person) (gloss "Asbite" "Asbites") (why "(LXX, supplied.) Ἀλειφάλεθ υἱὸς τοῦ Ἀσβείτου (2 Kingdoms 23:34), where the Hebrew has Eliphelet son of Ahasbai: the Greek makes the father's name a clan name, so the English follows the Greek: Asbite. For the owner.")))
 
 (lemma "Ἀσβήλ" (sense name (gloss "Ashbel") (why "(LXX, supplied.) A son of Benjamin (Genesis 46:21), Greek Ἀσβήλ; traditional English Ashbel.")))
+
+(lemma "ἀσβόλη" (sense lampblack (gloss "lampblack") (why "(LXX, supplied.) Soot: Ἐσκότασεν ὑπὲρ ἀσβόλην τὸ εἶδος αὐτῶν (Lamentations 4:8), darker than soot. \"Lampblack\" (the soot of lamps) because αἰθάλη has \"soot\".")))
 
 (lemma "Ἀσβώθ" (sense name (person) (gloss "Azmaveth") (why "(LXX, supplied.) One of David's thirty, Ἀσβὼθ ὁ Βαρδιαμείτης (2 Kingdoms 23:31). Greek Ἀσβώθ, indeclinable, a shortened spelling of the Hebrew Azmaveth (m lost, β for v), the same name; traditional English Azmaveth. For the owner.")))
 
@@ -2658,6 +3003,8 @@
 (lemma "ἀσεβής"(sense ungodly (person) (gloss "ungodly") (why "Without reverence for God, ungodly (Genesis 18:23, 25, the righteous against the ungodly; Romans 4:5; 5:6; 1 Peter 4:18). Against δίκαιος \"righteous\".")))
 
 (lemma "Ἁσεβωείν" (sense name (person) (gloss "Hazzebaim") (why "(LXX, supplied.) υἱοὶ Φασρὰθ υἱοὶ Ἁσεβωείν (2 Esdras 2:57): the Greek splits the Hebrew Pochereth-hazzebaim into two families. Ἁσεβωείν is recognizably Hazzebaim; traditional English Hazzebaim. Indeclinable. For the owner.")))
+
+(lemma "ἁσεδέκ" (sense asedek (gloss "asedek") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: πόλις ἁσεδὲκ κληθήσεται ἡ μία πόλις (Isaiah 19:18), where the Greek reads the Hebrew as ha-tsedeq, \"of righteousness\". The Greek does not translate it, so the English transliterates it, as μαασαναί.")))
 
 (lemma "Ἀσεδησελμά" (sense name (person) (gloss "Asedeselma") (why "(LXX, supplied.) υἱοὶ Ἀσεδησελμά (2 Esdras 2:58), where the Hebrew has \"sons of [the] servants of Solomon\": the Greek transliterates the Hebrew words as one name (compare Ἀβδησέλ, 2:55). Transliterated, Asedeselma. Indeclinable. For the owner.")))
 
@@ -2682,6 +3029,8 @@
 (lemma "Ἀσείρ"(sense name (gloss "Assir") (why "(LXX, supplied.) A son of Korah (Exodus 6:24), Greek Ἀσείρ; traditional English Assir.")))
 
 (lemma "Ἀσελδώ" (sense name (gloss "Ashdod") (why "(LXX, supplied.) One of the towns where the Anakim were left, ἐν Γάζῃ καὶ ἐν Ἀσελδώ (Joshua 11:22), where the Hebrew has Gaza, Gath and Ashdod. Greek Ἀσελδώ, indeclinable, taken as the Hebrew Ashdod (elsewhere Ἄζωτος); traditional English Ashdod. For the owner: the Greek spelling is some way from Ashdod, and the Greek has no Gath.")))
+
+(lemma "ἁσελεισήλ" (sense aselisel (gloss "aselisel") (why "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: εἰς οἰκίαν ἁσελεισὴλ τὴν ἐν οἴκῳ Κυρίου (Jeremiah 38:14), where the Hebrew has \"the third entrance\". Untranslated in the Greek, so transliterated (Greek ει written i). For the owner.")))
 
 (lemma "Ἁσέμ" (sense name (person) (gloss "Hashum") (why "(LXX, supplied.) A family of the returning exiles (2 Esdras 2:19; Ἡσάμ at 17:22). Greek Ἁσέμ, indeclinable, recognizably the Hebrew Hashum; traditional English Hashum.")))
 
@@ -2724,7 +3073,8 @@
 
 (lemma "ἀσθένεια" (sense weakness (gloss "weakness" "weaknesses") (why "Lack of strength, weakness, illness: ἐν ἀσθενείᾳ φωνῆς τῆς ἀληθούσης (Ecclesiastes 12:4); Matthew 8:17; 2 Corinthians 12:9. The noun of ἀσθενής \"weak\" and ἀσθενέω \"be weak\".")))
 
-(lemma "ἀσθενέω"(sense be-weak (intransitive) (verb "be weak" "was weak" "been weak") (gloss "be weak" "is weak" "was weak" "were weak" "been weak" "being weak" "are weak" "is not weak" "are not weak" "was not weak" "were not weak") (why "(LXX, supplied.) To be without strength, be weak (1 Kingdoms 2:4-5, τόξον δυνατῶν ἠσθένησεν, \"bow of mighty [ones] was weak\"; Matthew 25:36; Romans 4:19). The verb of ἀσθενής \"weak\", whose word it shares.")))
+(lemma "ἀσθενέω"(sense be-weak (intransitive) (verb "be weak" "was weak" "been weak") (gloss "be weak" "is weak" "was weak" "were weak" "been weak" "being weak" "are weak" "is not weak" "are not weak" "was not weak" "were not weak") (why "(LXX, supplied.) To be without strength, be weak (1 Kingdoms 2:4-5, τόξον δυνατῶν ἠσθένησεν, \"bow of mighty [ones] was weak\"; Matthew 25:36; Romans 4:19). The verb of ἀσθενής \"weak\", whose word it shares."))
+  (sense make-weak (verb "make weak" "made weak" "made weak") (gloss "make weak" "made weak" "makes weak" "making weak") (why "(LXX sense, supplied.) Transitive, to cause to be weak, make stumble: ἠσθενήσατε πολλοὺς ἐν νόμῳ (Malachi 2:8), the priests who \"made many weak in law\". The intransitive \"be weak\" cannot take the object. Chosen by form row.")))
 
 (lemma "ἀσθενής" (sense weak (gloss "weak") (why "Without strength, weak (Genesis 29:17, Leah's eyes; Matthew 26:41; 1 Corinthians 1:25).")))
 
@@ -2761,6 +3111,8 @@
 (lemma "Ἁσούβ" (sense name (person) (gloss "Hasshub") (why "(LXX, supplied.) Hasshub son of Pahath-moab and the Hasshub of 2 Esdras 13:23, wall builders (Nehemiah 3:11, 23). Greek Ἁσούβ, indeclinable, the same name as the Hebrew; traditional English Hasshub. Kept apart from Ἁσώβ (1 Chronicles 9:14).")))
 
 (lemma "Ἁσουβέ" (sense name (person) (gloss "Hashubah") (why "(LXX, supplied.) One of five more sons of Zerubbabel's line (1 Chronicles 3:20), the Hebrew Hashubah: traditional English Hashubah. Indeclinable.")))
+(lemma "Ἀσουήρος" (sense name (person) (gloss "Ahasuerus") (why "(LXX, supplied.) Δαρείου τοῦ υἱοῦ Ἀσουήρου (Daniel 9:1, Theodotion), the father of Darius the Mede; the Hebrew Ahasuerus. Declined: genitive Ἀσουήρου. The same name as Ἀσθηρού (2 Esdras 4:6), traditional English Ahasuerus.")))
+
 (lemma "Ἁσούθ" (sense name (person) (gloss "Hasshub") (why "(LXX, supplied.) A sealer (2 Esdras 20:23), the Hebrew Hasshub. Greek Ἁσούθ, indeclinable, θ for the final β (Ἁσούβ 21:15, Ἁσώβ 1 Chronicles 9:14); read as the same name, traditional English Hasshub. Perhaps a misprint for Ἁσούβ; for the owner.")))
 
 (lemma "Ἀσουιά" (sense name (person) (gloss "Asuia") (why "(LXX, supplied.) Temple servants (2 Esdras 17:47), where the Hebrew has Sia (2:44 Σωήλ, Siaha). The Greek is not plainly that name, so it is transliterated: Asuia. For the owner.")))
@@ -2799,6 +3151,8 @@
 
 (lemma "Ἀστίν" (sense name (person) (gloss "Vashti") (why "(LXX, supplied.) The queen deposed by Artaxerxes (Esther 1:9-19; 2:1). Indeclinable. Recognizably the Hebrew Vashti; traditional English Vashti.")))
 
+(lemma "ἀστράγαλος" (sense knuckle (gloss "knuckle" "knuckles") (why "(LXX, supplied.) A joint, knucklebone, and of a hand its knuckles, finger joints: ἐθεώρει τοὺς ἀστραγάλους τῆς χειρὸς τῆς γραφούσης (Daniel 5:5, Theodotion; also 5:24), the king watching the knuckles of the writing hand.")))
+
 (lemma "ἀστράπτω" (sense flash-forth (verb "flash forth" "flashed forth" "flashed forth") (gloss "flash forth" "flashed forth" "flashes forth" "flashing forth") (why "(LXX form supplied.) To lighten, send out lightning (ἀστραπή \"lightning\"): ἄστραψον ἀστραπὴν καὶ σκορπιεῖς αὐτούς (Psalm 143:6); Luke 17:24; 24:4. \"Flash forth\" because πυρσεύω has \"flash\" and \"lighten\" is κουφίζω's.")))
 
 (lemma "ἄσυλος" (sense inviolate (gloss "inviolate") (why "(LXX, supplied.) Not to be plundered, safe from seizure: ῥύσεται τὴν σὴν ἄσυλον ψυχήν (Proverbs 22:23). From ἀ- and συλάω \"plunder\". Two endings.")))
@@ -2812,6 +3166,8 @@
 (lemma "Ἁσφά" (sense name (person) (gloss "Hasupha") (why "(LXX, supplied.) Temple servants (2 Esdras 17:46; 2:43 Ἁσουφέ), the Hebrew Hasupha. Greek Ἁσφά, indeclinable; traditional English Hasupha.")))
 
 (lemma "ἀσφαλής" (sense safe (gloss "safe") (why "Firm, safe, certain (ἀ- + σφάλλω \"trip\"): ὡς ἀσφαλεῖς ἐτίθει πηγὰς (Proverbs 8:28), as he was setting springs safe; Philippians 3:1 ὑμῖν δὲ ἀσφαλές; Hebrews 6:19. \"Safe\" keeps it apart from βέβαιος \"firm\" and ἀσφάλεια \"security\". (LXX form supplied.)")))
+
+(lemma "Ἀσφανέζ" (sense name (person) (gloss "Ashpenaz") (why "(LXX, supplied.) Theodotion's name for Nebuchadnezzar's chief eunuch (Daniel 1:3), indeclinable; the Hebrew Ashpenaz, recognizably the same name, traditional English Ashpenaz. The Old Greek has Ἀβιεσδρί there.")))
 
 (lemma "Ἀσχώ" (sense name (person) (gloss "Ashhur") (why "(LXX, supplied.) Hezron's posthumous son, father of Tekoa (1 Chronicles 2:24 τὸν Ἀσχὼ πατέρα Θεκῶε). Greek Ἀσχώ, indeclinable, the Hebrew Ashhur without its last letter: the same name, traditional English Ashhur. For the owner.")))
 (lemma "Ἁσώβ" (sense name (person) (gloss "Hasshub") (why "(LXX, supplied.) A Levite of Merari, father of Shemaiah (1 Chronicles 9:14). Greek Ἁσώβ, indeclinable, the same name as the Hebrew; traditional English Hasshub.")))
@@ -2845,6 +3201,8 @@
 
 (lemma "ἀστραπή" (sense lightning (gloss "lightning" "lightnings") (why "A flash of lightning (Exodus 19:16, φωναὶ καὶ ἀστραπαί at Sinai; Matthew 24:27; Revelation 4:5, the same pair). (LXX form supplied.)")))
 
+(lemma "ἀστρολόγος" (sense astrologer (person) (gloss "astrologer" "astrologers") (why "(LXX, supplied.) One who tells the stars (ἄστρον + λέγω): σωσάτωσάν σε οἱ ἀστρολόγοι τοῦ οὐρανοῦ (Isaiah 47:13), Babylon's stargazers.")))
+
 (lemma "ἄστρον" (sense star (gloss "star" "stars") (why "A star, a heavenly body (Exodus 32:13, ὡσεὶ τὰ ἄστρα τοῦ οὐρανοῦ τῷ πλήθει, the promise to Abraham; Hebrews 11:12 quoting it; Luke 21:25; Acts 27:20). It shares \"star\" with ἀστήρ: English has no other plain word, and the promise reads ἀστήρ in Genesis 15:5 and 22:17, ἄστρον here, the same stars.")))
 
 (lemma "ἀσύνετος" (sense unintelligent (gloss "unintelligent") (why "Without understanding, the negative of συνετός \"intelligent\": ἐπ’ ἔθνει ἀσυνέτῳ παροργιῶ αὐτούς (Deuteronomy 32:21, quoted in Romans 10:19); Romans 1:21, 31; Matthew 15:16. (LXX form supplied.)")))
@@ -2852,7 +3210,11 @@
 (lemma "ἀσπίς" (sense asp (gloss "asp" "asps") (why "The asp, a venomous serpent: θυμὸς ἀσπίδων ἀνίατος (Deuteronomy 32:33); Romans 3:13 ἰὸς ἀσπίδων. Kept apart from ὄφις and δράκων \"dragon\". (LXX form supplied.)"))
   (sense shield (owner person) (gloss "shield" "shields") (why "(LXX sense.) A round shield, the soldier's armor (1 Kingdoms 17:6 ἀσπὶς χαλκῆ between Goliath's shoulders; 17:45 ἐν ἀσπίδι). The same word as the asp, a different thing: chosen by the form rows. It shares \"shield\" with the verb ὑπερασπίζω \"shield\", its compound; ἀσπιδίσκη is \"little shield\".")))
 
+(lemma "ἀσύνθετος" (sense treacherous (gloss "treacherous") (why "(LXX, supplied.) Not keeping a covenant, faithless (ἀ- + συντίθημι \"agree\"): ἡ ἀσύνθετος Ἰουδά (Jeremiah 3:7, 8, 10, 11), beside ἀσυνθεσία \"faithlessness\" and ἀσυνθετέω \"break faith\"; Romans 1:31 ἀσυνθέτους. \"Treacherous\" because \"faithless\" is ἄπιστος.")))
+
 (lemma "ἀσφάλεια" (sense security (gloss "security") (why "(LXX form supplied.) Safety, security, certainty (Deuteronomy 12:10, κατοικήσετε μετὰ ἀσφαλείας \"you will reside with security\"; Luke 1:4 \"certainty\"; Acts 5:23; 1 Thessalonians 5:3). \"Security\" matches ἀσφαλῶς \"securely\"; \"safety\" is σωτηρία. The English word is also ἐνεχύρασμα's gloss (a pledge given as security), a different sense of it; unavoidable without a rarer word.")))
+
+(lemma "ἀσφαλίζω" (sense make-secure (verb "make secure" "made secure" "made secure") (gloss "make secure" "made secure" "makes secure" "making secure") (why "(LXX, supplied.) To make safe, secure (ἀσφαλής \"secure\"): ἠσφαλισάμην σε τῇ δεξιᾷ τῇ δικαίᾳ μου (Isaiah 41:10); Matthew 27:64-66, Acts 16:24. \"Make secure\" keeps the root it shares with ἀσφαλῶς \"securely\".")))
 
 (lemma "ἀσφαλτόπισσα"(sense asphalt-pitch (dative "with") (gloss "asphalt-pitch") (why "(LXX, supplied.) Asphalt and pitch together, bitumen-pitch (ἄσφαλτος + πίσσα), with which the basket was daubed (Exodus 2:3). The dative is the means, \"with asphalt-pitch\"; the English keeps both parts of the compound.")))
 
@@ -2869,6 +3231,8 @@
 (lemma "Ἀσχαζεί" (sense name (gloss "Achzib") (why "(LXX, supplied.) A town of Asher in the list of Judges 1:31 (τὸν Ἀσχαζεί), standing where the Hebrew has Achzib; the Greek spelling differs a little, so traditional English Achzib. Indeclinable.")))
 
 (lemma "Ἀσχανάζ" (sense name (gloss "Ashkenaz") (why "(LXX, supplied.) Gomer's son (Genesis 10:3), traditional English Ashkenaz.")))
+
+(lemma "Ἀσχαναζαῖος" (sense name (person) (gloss "Ashkenazite" "Ashkenazites") (why "(LXX, supplied.) A people of Ashkenaz (Ἀσχανάζ, Genesis 10:3): καὶ τοῖς Ἀσχαναζέοις (Jeremiah 51:27), where the Hebrew names the kingdom Ashkenaz. Swete prints only the dative, with ε for αι; the nominative is supplied as the usual gentilic in -αῖος (unsure). The Greek gives a people, so the English is the gentilic, Ashkenazite.")))
 
 (lemma "ἀσχημονέω" (sense be-unseemly (intransitive) (verb "be unseemly" "was unseemly" "been unseemly") (gloss "be unseemly" "was unseemly" "were unseemly" "is unseemly" "are unseemly" "been unseemly" "being unseemly") (why "To be or act unseemly, be put to disgrace: of a man beaten past forty stripes, ἀσχημονήσει ὁ ἀδελφός σου ἐναντίον σου (Deuteronomy 25:3); 1 Corinthians 7:36; 13:5. The verb of ἀσχήμων \"unseemly\", so the English keeps that word. (LXX form supplied.)")))
 
@@ -2934,6 +3298,8 @@
 
 (lemma "Ἀττάν" (sense name (gloss "Attan") (why "(LXX, supplied.) A town given to Aaron's sons (1 Chronicles 6:59), where the Hebrew has (no town here; Juttah in Joshua 21:16). Greek Ἀττάν, indeclinable, not plainly the same name, so it is transliterated (ει as i): Attan. For the owner. Possibly Juttah (Ἰτάν, Joshua 15:55).")))
 
+(lemma "ἀττέλεβος" (sense young-locust (gloss "young locust" "young locusts") (why "(LXX, supplied.) A wingless locust, a locust not yet grown: ἐξήλατο ὡς ἀττέλεβος ὁ σύμμικτός σου (Nahum 3:17), beside ἀκρίς \"locust\" and βροῦχος \"grasshopper\". \"Young locust\" because ἀττάκης has \"cricket\"; which insect is meant is not certain. For the owner.")))
+
 (lemma "ἀτυχέω" (sense fare-ill (intransitive) (verb "fare ill" "fared ill" "fared ill") (gloss "fare ill" "fared ill" "fares ill" "faring ill") (why "(LXX, supplied.) To be unlucky, meet misfortune (ἀ- + τύχη \"fortune\"): μὴ εἰσέλθῃς ἀτυχῶν (Proverbs 27:10), \"faring ill\".")))
 
 (lemma "Ἀυάθ" (sense name (gloss "Naioth") (why "(LXX, supplied.) Where David and Samuel stay in Ramah, ἐκάθισαν ἐν Ἀυὰθ ἐν Ῥαμά (1 Kingdoms 19:18-23), indeclinable. Taken as Swete's spelling of Naioth, traditional English, the initial N lost. For the owner: if Ἀυάθ is read as another name, the English would be Auath.")))
@@ -2941,6 +3307,8 @@
 (lemma "αὐγέω" (sense glow (intransitive) (gloss "glow" "glowed" "glows" "glowing") (why "(LXX, supplied.) To shine, give light (αὐγή): ὡς ὅτε ηὔγει ὁ λύχνος αὐτοῦ ὑπὲρ κεφαλῆς μου (Job 29:3). \"Glow\" because φαίνω has \"shine\" and αὐγάζω \"gleam\".")))
 
 (lemma "αὐθημερινός" (sense same-day (gloss "same-day") (why "(LXX, supplied.) Of the same day, by the day: ὥσπερ μισθίου αὐθημερινοῦ (Job 7:1), a hired man paid by the day. Same-day, the literal \"same-day\" of αὐθ-ημερ-.")))
+
+(lemma "αὐθωρί" (sense instantly (gloss "instantly") (why "(LXX, supplied.) In that very hour, instantly (αὐτῇ τῇ ὥρᾳ run together): μὴ προσκυνησάντων ὑμῶν αὐθωρὶ ἐμβληθήσεσθε εἰς τὴν κάμινον (Daniel 3:15). \"Instantly\" because παραχρῆμα has \"immediately\".")))
 
 (lemma "αὐλαρχία" (sense court-rule (gloss "court rule") (why "(LXX, supplied.) The office of the court ruler (αὐλάρχης \"court ruler\"), charge of the palace: Benaiah ἐπὶ τῆς αὐλαρχίας (3 Kingdoms 2:46h). \"Court rule\" keeps it with αὐλάρχης.")))
 
@@ -2962,6 +3330,10 @@
 (lemma "αὐγάζω" (sense gleam (intransitive) (gloss "gleam" "gleamed" "gleams" "gleaming") (why "(LXX, supplied.) To shine, gleam, of a bright patch on the skin: τὸ αὐγάζον \"the [thing] gleaming\" (Leviticus 13:24-28, 38-39; 14:56); 2 Corinthians 4:4 of light shining. \"Gleam\" keeps it apart from λάμπω and φαίνω.")))
 
 (lemma "αὔγασμα" (sense sheen (gloss "sheen" "sheens") (why "(LXX, supplied.) A gleaming patch on the skin, the noun of αὐγάζω \"gleam\" (Leviticus 13:38-39 αὐγάσματα αὐγάζοντα). \"Sheen\" keeps the noun apart from the verb's \"gleam\".")))
+
+(lemma "αὐγή" (sense dawn-light (gloss "dawn-light") (why "The first light, brightness of day: μείναντες αὐγὴν ἐν ἀωρίᾳ περιεπάτησαν (Isaiah 59:9); Acts 20:11 ἄχρι αὐγῆς, until daybreak. \"Dawn-light\" because ἑωθινός has \"daybreak\", αὐγάζω \"gleam\", τηλαύγησις \"radiance\" and φέγγος \"brightness\". (LXX form supplied.)")))
+
+(lemma "αὐθάδεια" (sense self-will (gloss "self-will") (why "(LXX, supplied.) Arrogance, the noun of αὐθάδης \"self-willed\" (Titus 1:7): πέπαυται αὐθαδία (Isaiah 24:8), Swete's spelling αὐθαδία.")))
 
 (lemma "αὐθάδης" (sense self-willed (gloss "self-willed") (why "(LXX form supplied.) Self-pleasing, stubborn, arrogant (Genesis 49:3, 7, of Reuben and of the fury of Simeon and Levi; Titus 1:7; 2 Peter 2:10).")))
 
@@ -2990,6 +3362,9 @@
     (why "(Supplied in Genesis 1:22, 28.) To grow, increase (Matthew 6:28; Luke 2:40; Acts 6:7). Genesis 1:22, 28 αὐξάνεσθε is \"grow\", where translations from the Hebrew have \"be fruitful\". The middle/passive forms are rendered with intransitive English \"grow\".")))
 
 (lemma "αὔρα" (sense breeze (gloss "breeze" "breezes") (why "(LXX, supplied.) A breath of air, breeze: after wind, quake and fire, φωνὴ αὔρας λεπτῆς \"voice of thin breeze\" (3 Kingdoms 19:12). Kept apart from πνεῦμα \"spirit\"/\"wind\" and πνοή \"breath\".")))
+
+(lemma "Αὑρανῖτις" (sense name (gloss "Hauran") (why "(LXX, supplied.) The region of Hauran east of the Jordan as a feminine noun: ἐπάνω τῶν ὁρίων Αὑρανείτιδος (Ezekiel 47:16; Swete's rough breathing and -εῖτις), the Hebrew Hauran. Formed like Γαλααδῖτις \"Gilead\"; traditional English Hauran.")))
+
 (lemma "Αὐρημώθ" (sense name (person) (gloss "Jeremoth") (why "(LXX, supplied.) Benjamin's line (1 Chronicles 7:8), the Hebrew Jeremoth. Greek Αὐρημώθ, indeclinable; the same name, traditional English Jeremoth.")))
 
 (lemma "αὔριον" (sense tomorrow (gloss "tomorrow") (why "Tomorrow, on the next day (Genesis 30:33 ἐν τῇ ἡμέρᾳ τῇ αὔριον; Matthew 6:30; James 4:13-14).")))
@@ -3024,6 +3399,8 @@
 
 (lemma "αὐχήν" (sense nape (owner body) (gloss "nape" "napes") (why "(LXX, supplied.) The neck, the nape: Joshua 7:8 μετέβαλεν Ἰσραὴλ αὐχένα and 7:12 αὐχένα ὑποστρέψουσιν, turning the back of the neck to the enemy in flight. \"Nape\" because τράχηλος has \"neck\".")))
 
+(lemma "αὐχμός" (sense aridity (gloss "aridity") (why "(LXX, supplied.) Dryness, drought: ἐπ’ ἄνδρας Κεὶρ Ἅδας αὐχμοῦ (Jeremiah 48:31), \"of aridity\". The noun of αὐχμώδης \"arid\". \"Aridity\" because ἀβροχία has \"drought\".")))
+
 (lemma "αὐχμώδης" (sense arid (gloss "arid") (why "(LXX, supplied.) Dry, parched with drought (αὐχμός \"drought\"): the wilderness of Ziph, ἐν τῇ γῇ τῇ αὐχμώδει, ἐν τῷ ὄρει τῷ αὐχμώδει (1 Kingdoms 23:14-15), and as a noun ἐκ τῆς αὐχμώδους (23:19). \"Arid\" keeps it apart from κατάξηρος \"parched\" and ξηρός.")))
 
 (lemma "Αὑώθ" (sense name (gloss "Havvoth") (why "(LXX, supplied.) Deuteronomy 3:14 τὴν Βασσεμὰθ Αὑὼθ Ἰαείρ, the name Jair gave his villages: the Hebrew Havvoth-jair, \"villages of Jair\", which the Greek keeps as a name. Greek Αὑώθ, indeclinable; traditional English Havvoth.")))
@@ -3036,12 +3413,14 @@
 
 (lemma "Ἀφαλήχ" (sense name (person) (gloss "Aphalech") (why "(LXX, supplied.) Asher's line, υἱοὶ Ἀφαλήχ (1 Chronicles 7:33), where the Hebrew has Japhlet. Greek Ἀφαλήχ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Aphalech. For the owner. The same man as Ἰαφαλήλ at the end of the verse and Ἰφαμήλ in 7:32.")))
 
+(lemma "ἀφάλλομαι" (sense bound-away (intransitive) (verb "bound away" "bounded away" "bounded away") (gloss "bound away" "bounded away" "bounds away" "bounding away") (why "(LXX, supplied.) To leap off, spring away (ἀπό + ἅλλομαι \"leap\"), of locusts when the sun rises: ὁ ἥλιος ἀνέτειλεν, καὶ ἀφήλατο (Nahum 3:17). \"Bound away\" because ἀποπηδάω has \"leap away\" and ἐξάλλομαι \"leap forth\".")))
+
 (lemma "Ἀφαμήλ" (sense name (person) (gloss "Ephlal") (why "(LXX, supplied.) Zabad's son (1 Chronicles 2:37). Greek Ἀφαμήλ, indeclinable, the Hebrew Ephlal with μ for one λ: read as the same name, traditional English Ephlal. For the owner: a transliteration, Aphamel, could be argued.")))
 (lemma "ἀφανής" (sense unseen (gloss "unseen") (why "Not seen, vanished: ὥσπερ δὲ ὁμίχλη δρόσου ἀφανὴς ἐγένετο (Job 24:20); Hebrews 4:13 οὐκ ἔστιν κτίσις ἀφανὴς ἐνώπιον αὐτοῦ. \"Unseen\" because ἀόρατος has \"invisible\" and κρυπτός \"hidden\".")))
 
 (lemma "ἀφανίζω" (sense obliterate (gloss "obliterate" "obliterated" "obliterates" "obliterating") (why "To make unseen (ἀ- + φαίνω), do away with, destroy (Exodus 8:9, to obliterate the frogs; Matthew 6:19-20, where moth and rust obliterate; James 4:14, passive, a vapor obliterated). \"Obliterate\" keeps it apart from ἀπόλλυμι \"destroy\" and ἐξολεθρεύω \"destroy utterly\".")))
 
-(lemma "ἀφανισμός" (sense obliteration (dative "with") (gloss "obliteration") (why "(LXX, supplied.) Obliteration, utter doing away; the noun of ἀφανίζω \"obliterate\" (Deuteronomy 7:2, ἀφανισμῷ ἀφανιεῖς αὐτούς, \"with obliteration you will obliterate them\", the noun beside its verb).")))
+(lemma "ἀφανισμός" (sense obliteration (dative "with") (gloss "obliteration" "obliterations") (why "(LXX, supplied.) Obliteration, utter doing away; the noun of ἀφανίζω \"obliterate\" (Deuteronomy 7:2, ἀφανισμῷ ἀφανιεῖς αὐτούς, \"with obliteration you will obliterate them\", the noun beside its verb).")))
 
 (lemma "ἀφάπτω" (sense fasten (gloss "fasten" "fastened" "fastens" "fastening") (why "(LXX, supplied.) To fasten on, tie on (ἀπο- + ἅπτω): the words fastened for a sign on the hand (Deuteronomy 6:8 ἀφάψεις αὐτὰ εἰς σημεῖον ἐπὶ τῆς χειρός σου; 11:18). \"Fasten\" keeps it apart from δέω \"tie\", δεσμεύω \"bind\" and ἅπτω \"touch\".")))
 
@@ -3088,6 +3467,8 @@
 
 (lemma "ἀφόβως" (sense fearlessly (gloss "fearlessly") (why "(LXX form supplied.) Without fear (Proverbs 1:33 καὶ ἡσυχάσει ἀφόβως; Luke 1:74; Philippians 1:14). The adverb of ἄφοβος \"fearless\".")))
 
+(lemma "ἀφορία" (sense crop-failure (gloss "crop failure" "crop failures") (why "(LXX, supplied.) Barrenness of the land, a failure of the harvest (ἀ- + φέρω \"bear\"): ἐπάταξα ὑμᾶς ἐν ἀφορίᾳ καὶ ἐν ἀνεμοφθορίᾳ καὶ ἐν χαλάζῃ (Haggai 2:17). \"Crop failure\" because στεῖρα has \"barren\" and ἀκαρπία \"fruitlessness\".")))
+
 (lemma "ἀφορίζω"
   (sense set-apart
     (gloss "set apart" "sets apart" "setting apart")
@@ -3095,9 +3476,13 @@
 
 (lemma "ἀφόρισμα" (sense set-apart-portion (gloss "set-apart portion" "set-apart portions") (plural "set-apart portions") (why "(LXX, supplied.) What is marked off, set apart (ἀφορίζω \"set apart\") for God, the portion the English tradition calls the wave offering: ἀφοριεῖς αὐτοῖς ἀφόρισμα \"you will set apart for them set-apart portion\" (Exodus 29:24, 26-28). \"Set-apart portion\" keeps the link with its verb; kept apart from ἀφαίρεμα \"removed portion\" and μερίς \"portion\". Use this English in every tabernacle chapter.")))
 
+(lemma "ἀφορισμός" (sense set-apart-gift (gloss "set-apart gift" "set-apart gifts") (plural "set-apart gifts") (why "(LXX, supplied.) A setting apart, and what is set apart for God (ἀφορίζω \"set apart\"): ἐν τοῖς ἀφορισμοῖς (Ezekiel 20:31), τὰς ἀπαρχὰς τῶν ἀφορισμῶν ὑμῶν (20:40), \"the firstfruits of your set-apart gifts\". \"Set-apart gift\" keeps the link with its verb and stays apart from ἀφόρισμα \"set-apart portion\" (a different noun) and δόμα \"present\".")))
+
 (lemma "ἀφορμή" (sense occasion (gloss "occasion" "occasions") (why "A starting point, a base of operations, and so an occasion, opportunity: δίδου σοφῷ ἀφορμήν, καὶ σοφώτερος ἔσται (Proverbs 9:9); Romans 7:8, Galatians 5:13 μὴ τὴν ἐλευθερίαν εἰς ἀφορμὴν τῇ σαρκί. (LXX form supplied.)")))
 
 (lemma "Ἀφρασαῖος" (sense name (person) (gloss "Apharsite" "Apharsites") (why "(LXX, supplied.) One of the peoples settled in Samaria, Ἀφρασαῖοι (2 Esdras 4:9), the Aramaic Apharsites. Recognizably the same; traditional English Apharsite (KJV). Declined; lemma singular as Πέρσης. For the owner.")))
+
+(lemma "ἀφρονεύομαι" (sense act-senselessly (verb "act senselessly" "acted senselessly" "acted senselessly") (gloss "act senselessly" "acted senselessly" "acts senselessly" "acting senselessly") (why "(LXX, supplied.) To behave as an ἄφρων, without sense: οἱ ποιμένες ἠφρονεύσαντο (Jeremiah 10:21). Deponent (aorist middle). \"Foolishly\" is ἀφρόνως's, so \"act senselessly\".")))
 
 (lemma "ἀφρόνως" (sense foolishly (gloss "foolishly") (why "(LXX, supplied.) Senselessly, foolishly (Genesis 31:28 νῦν δὲ ἀφρόνως ἔπραξας), the adverb of ἄφρων (Luke 12:20).")))
 
@@ -3105,11 +3490,15 @@
 
 (lemma "ἄφρων" (sense witless (gloss "witless") (why "Without sense (φρήν), foolish: 2 Kingdoms 13:13 ὡς εἷς τῶν ἀφρόνων ἐν Ἰσραήλ; Luke 11:40; 12:20; 1 Corinthians 15:36. \"Witless\" because ἀνόητος has \"senseless\" and μωρός \"foolish\"; ἀφροσύνη \"folly\" and ἀφρόνως \"foolishly\" are its kin.")))
 
+(lemma "ἀφυλάκτως" (sense unguardedly (gloss "unguardedly") (why "(LXX, supplied.) Adverb of ἀφύλακτος \"unguarded\": strangers will go into the Lord's sanctuary ἀφυλάκτως, with no guard to stop them (Ezekiel 7:22).")))
+
 (lemma "ἀφυστερέω" (sense stint (gloss "stint" "stinted" "stints" "stinting") (why "(LXX, supplied.) To hold back, withhold, be sparing (ὑστερέω \"lag behind\"): τὸ μάννα σου οὐκ ἀφυστέρησας ἀπὸ στόματος αὐτῶν (2 Esdras 19:20). \"Stint\" because \"withhold\" is ὑπεξαιρέω's, \"hold back\" ἐγκρατεύομαι's and \"keep away\" another verb's.")))
 
 (lemma "ἁφφουσώθ" (sense haphphousoth (gloss "haphphousoth") (why "(LXX, supplied.) A Hebrew word left untranslated in the Greek, indeclinable: the leprous king ἐβασίλευσεν ἐν οἴκῳ ἁφφουσώθ (4 Kingdoms 15:5), the Hebrew's separate house; the Greek gives no meaning, so the literal layer transliterates it.")))
 
 (lemma "ἀφφώ" (sense aphpho (gloss "aphpho") (why "(LXX, supplied.) Hebrew words the Greek keeps in its own letters, lowercase in Swete: Elisha striking the Jordan, Ποῦ ὁ θεὸς Ἠλειοὺ ἀφφώ; (4 Kingdoms 2:14), the Hebrew aph hu, \"even he\". Indeclinable. Transliterated, since the Greek does not translate it.")))
+
+(lemma "ἄφωνος" (sense silent (gloss "silent") (why "(LXX, supplied.) Without a voice, making no sound: ὡς ἀμνὸς ἐναντίον τοῦ κείροντος αὐτὸν ἄφωνος (Isaiah 53:7), quoted in Acts 8:32; 1 Corinthians 14:10; 2 Peter 2:16. \"Silent\" because ἄλαλος has \"voiceless\", ἐνεός \"dumb\" and κωφός \"mute\".")))
 
 (lemma "Ἀχά"(sense name (gloss "Acha") (why "(LXX, supplied.) πᾶσαν τὴν Βασανεῖτιν ἕως Ἀχά (Joshua 13:11), the edge of Bashan, where the Hebrew has Salecah (Σεκχαί at Joshua 12:5, Ἐλχά at Deuteronomy 3:10). Greek Ἀχά, indeclinable, keeps only the χ of that name, too little to take its English, so the Greek is transliterated, Acha. For the owner: the owner may prefer Salecah, as for Ἐλχά.")))
 
@@ -3187,6 +3576,8 @@
 
 (lemma "ἁχεχάρ" (sense hachechar (gloss "hachechar") (why "(LXX, supplied.) The Hebrew hakkikkar, \"the plain\" (of the Jordan), kept in Greek letters, lowercase in Swete, indeclinable: οἱ ἱερεῖς ἄνδρες ἁχεχάρ (2 Esdras 13:22, Nehemiah 3:22). The Greek transliterates, so the English transliterates it. For the owner.")))
 
+(lemma "Ἀχιάβ" (sense name (person) (gloss "Ahab") (why "(LXX, supplied.) Ahab son of Kolaiah, a false prophet in Babylon (Jeremiah 29:21-22). Greek Ἀχιάβ, indeclinable; the Hebrew Ahab, the same name as the king's (Ἀχαάβ) spelled otherwise: traditional English Ahab.")))
+
 (lemma "Ἀχιεζειρεί"(sense name (gloss "Ahiezerite") (why "(LXX, supplied.) The clan of Gilead's son, Ἀχιέζερ, δῆμος ὁ Ἀχιεζειρεί (Numbers 26:30), where the Hebrew has Iezer and the Iezerites; the Greek gives the name Ahiezer (Ἀχιέζερ, as the leader of Dan), so the English follows the Greek: Ahiezerite.")))
 
 (lemma "Ἀχιέζερ" (sense name (gloss "Ahiezer") (why "(LXX, supplied.) Ammishaddai's son, leader of Dan (Numbers 1:12; 2:25); the Hebrew Ahiezer; traditional English Ahiezer.")))
@@ -3208,6 +3599,8 @@
 (lemma "Ἁχραθαῖος" (sense name (person) (gloss "Hachrathaeus") (why "(LXX, supplied.) The eunuch Esther sends to Mordecai (Esther 4:5-13), where the Hebrew has Hathach. The Greek name is not recognizably the Hebrew one, so the English follows the Greek (rule 8), transliterated with Swete's rough breathing (Hachrathaeus, as Ἁγείν Hagein). Declined (-ον, -ος). For the owner: the identification and the spelling.")))
 
 (lemma "ἀχρειόω" (sense make-useless (verb "make useless" "made useless" "made useless") (gloss "make useless" "made useless" "makes useless" "making useless") (why "(LXX form supplied.) To make useless, spoil (ἀχρεῖος \"useless\"): πᾶσαν μερίδα ἀγαθὴν ἀχρειώσετε ἐν λίθοις (4 Kingdoms 3:19), of the good fields of Moab; Romans 3:12 ἠχρεώθησαν quoting Psalm 13:3.")))
+
+(lemma "ἄχρηστος" (sense unusable (gloss "unusable") (why "Of no use (ἀ- + χρηστός; Philemon 11): ὡς σκεῦος ἄχρηστον (Hosea 8:8). \"Unusable\" keeps it apart from ἀχρεῖος \"useless\".")))
 
 (lemma "Ἀχωνεί" (sense name (gloss "Ahohite") (why "(LXX, supplied.) The clan name of Ilai among David's thirty (1 Chronicles 11:29 ὁ Ἀχωνεί), the gentilic kept as an indeclinable name. A spelling of the Hebrew Ahohite; traditional English Ahohite (as Ἀωείτης).")))
 (lemma "Ἀχώρ"(sense name (gloss "Achor") (why "(LXX, supplied.) The valley where Achar was stoned, φάραγξ Ἀχώρ (Joshua 7:24). Greek Ἀχώρ, indeclinable: the same name as the Hebrew; traditional English Achor.")))

@@ -1162,3 +1162,4 @@
 (word "gen.3.23#14" (sense earth) (why "τὴν γῆν ἐξ ἧς ἐλήμφθη: the ground Adam was taken from, as 3:19, not a land (the relative rule)."))
 (word "gen.5.29#25" (sense earth) (why "τῆς γῆς ἧς κατηράσατο: the cursed ground of 3:17, not a land."))
 (word "gen.14.23#11" (tag "S-2SGPN") (why "ἀπὸ πάντων τῶν σῶν: your things, neuter; the masculine σῶν row added for Prov 3:9 was picked by agreement with πάντων τῶν and gave \"your [ones]\"."))
+(word "gen.3.18#4" (sense raise) (why "ἀκάνθας καὶ τριβόλους ἀνατελεῖ σοι: transitive, the ground will raise thorns. The ἀνατελεῖ form row now leaves the default sense rise, which every other use wants (Num 24:17, Deut 29:23, Ps 71:7, Prov 11:28, Job 11:17, Isaiah)."))

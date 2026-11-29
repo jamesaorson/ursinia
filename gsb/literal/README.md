@@ -67,8 +67,11 @@ lowercase, grave as acute, an enclitic's thrown-back accent dropped
 Tab-separated, header row, at most five columns (`check` rejects a row with
 more: an extra tab would drop the note), one row per reading; several rows for one form are
 several readings, the first the default. Rows for a form replace the New
-Testament's readings of it. A form is analyzed in one file only (the first
-book that needs it, or `00-common.tsv`); `check` reports duplicates.
+Testament's readings of it. A form is normally analyzed in the first book that needs it (or
+`00-common.tsv`). A reading repeated in one file is an error; the same
+reading in a later book's file is dropped, so books can be analyzed in
+parallel. A form's readings may span files, the earliest file's first row
+the default.
 
 | column | |
 |---|---|

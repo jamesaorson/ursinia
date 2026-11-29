@@ -100,12 +100,16 @@
 
 (lemma "ὡραιόω" (sense make-beautiful (verb "make beautiful" "made beautiful" "made beautiful") (gloss "make beautiful" "made beautiful" "makes beautiful" "making beautiful") (why "(LXX, supplied.) To make beautiful (ὡραῖος \"beautiful\"); passive, to be made beautiful, be lovely: ὡραιώθης μοι σφόδρα (2 Kingdoms 1:26, David to Jonathan). Kept apart from καλλωπίζω \"beautify\".")))
 
-(lemma "Ὠρήρ" (sense name (person) (gloss "Orer") (why "(LXX, supplied.) A Benjaminite, son of Beriah (1 Chronicles 8:15), where the Hebrew has Arad. The Greek gives a different name, so the English follows the Greek: Orer. Indeclinable. For the owner.")))
+(lemma "ὡραϊσμός" (sense finery (gloss "finery") (why "(LXX, supplied.) Beautifying, adornment (ὡραΐζω \"make beautiful\"): εἰς μάταιον ὁ ὡραισμός σου (Jeremiah 4:30, Swete without the diaeresis). \"Finery\" because \"adornment\" is κόσμος, \"embellish\" καλλιόω and \"make beautiful\" ὡραιόω.")))
+
+(lemma "Ὠρήρ"(sense name (person) (gloss "Orer") (why "(LXX, supplied.) A Benjaminite, son of Beriah (1 Chronicles 8:15), where the Hebrew has Arad. The Greek gives a different name, so the English follows the Greek: Orer. Indeclinable. For the owner.")))
 (lemma "ὥριμος" (sense timely (gloss "timely") (why "(LXX, supplied.) In season, ripe: ὥσπερ σῖτος ὥριμος κατὰ καιρὸν θεριζόμενος (Job 5:26). Timely, from ὥρα \"season\", kept apart from πέπειρος \"ripe\".")))
 
 (lemma "Ὠρίων" (sense name (gloss "Orion") (why "(LXX, supplied.) The constellation: καὶ φραγμὸν Ὠρίωνος ἤνοιξας; (Job 38:31), genitive. The English form of the Greek name, as in English Old Testaments.")))
 
-(lemma "Ὡρωνείν" (sense name (gloss "Horonin") (why "(LXX, supplied.) The pass down which the kings fled, ὁδὸν ἀναβάσεως Ὡρωνείν and ἐπὶ τῆς καταβάσεως Ὡρωνείν, \"ascent\" and \"descent of Horonin\" (Joshua 10:10-11). The Hebrew has Beth-horon; the Greek gives the name without its \"Beth\" and with another ending, so the English follows the Greek, Horonin. For the owner.")))
+(lemma "Ὡρωνάιμ" (sense name (gloss "Horonaim") (why "(LXX, supplied.) ἐν ὁδῷ Ὡρωνάιμ (Jeremiah 48:3, 5, 34), the Hebrew Horonaim in Moab; Greek Ὡρωνάιμ, indeclinable, recognizably the same name: traditional English Horonaim.")))
+
+(lemma "Ὡρωνείν"(sense name (gloss "Horonin") (why "(LXX, supplied.) The pass down which the kings fled, ὁδὸν ἀναβάσεως Ὡρωνείν and ἐπὶ τῆς καταβάσεως Ὡρωνείν, \"ascent\" and \"descent of Horonin\" (Joshua 10:10-11). The Hebrew has Beth-horon; the Greek gives the name without its \"Beth\" and with another ending, so the English follows the Greek, Horonin. For the owner.")))
 
 (lemma "Ὠρήβ" (sense name (person) (gloss "Oreb") (why "(LXX, supplied.) A ruler of Midian, taken with Zeeb and killed ἐν Σούρ (Judges 7:25; 8:3). Greek Ὠρήβ, indeclinable; traditional English Oreb.")))
 
@@ -135,7 +139,9 @@
 (lemma "ὡσεί" (sense about (gloss "about") (why "As it were, about, with a measure (Genesis 21:16 ὡσεὶ τόξου βολήν; Luke 3:23 ὡσεὶ ἐτῶν τριάκοντα; Acts 2:41). \"About\" keeps it apart from ὡς \"as\"."))
   (sense as-it-were (gloss "as it were") (why "Of likeness, not of a measure: as it were, like (Genesis 19:28 ὡσεὶ ἀτμὶς καμίνου; Matthew 3:16 ὡσεὶ περιστεράν; Luke 22:44). Chosen by word override.")))
 
-(lemma "Ὡσή" (sense name (person) (gloss "Hoshea") (why "(LXX, supplied.) Hoshea son of Azaziah, over Ephraim (1 Chronicles 27:20 Ὡσὴ ὁ τοῦ Ὀζειού), the Hebrew Hoshea. Indeclinable; traditional English Hoshea, as Αὑσή (Numbers 13:8), another man.")))
+(lemma "Ὠσερημά" (sense name (gloss "Oserema") (why "(LXX, supplied.) ἄμπελος Ὠσερημά (Jeremiah 48:32), where the Hebrew has \"vine of Sibmah\" (Σεβαμά). The Greek spells something else, so it is transliterated: Oserema. Indeclinable. For the owner.")))
+
+(lemma "Ὡσή"(sense name (person) (gloss "Hoshea") (why "(LXX, supplied.) Hoshea son of Azaziah, over Ephraim (1 Chronicles 27:20 Ὡσὴ ὁ τοῦ Ὀζειού), the Hebrew Hoshea. Indeclinable; traditional English Hoshea, as Αὑσή (Numbers 13:8), another man.")))
 
 (lemma "Ὡσηέ"(sense name (gloss "Hosea") (why "(LXX, supplied.) The owner of the field at Beth-shemesh where the ark's wagon stopped (1 Kingdoms 6:14, 18 ἀγρὸν Ὡσῆε τὸν ἐν Βαιθσάμυς), indeclinable; Swete prints Ὡσῆε. Translations from the Hebrew have Joshua here; the Greek gives a different name, the one Romans 9:25 uses for the prophet Hosea, so the English follows the Greek. For the owner: Hosea, or Hoshea, or Joshua.")))
 
@@ -149,6 +155,8 @@
     (gloss "so as")
     (why "Result or purpose with the infinitive: \"so as to\" (Genesis 1:15, 17). \"So that\" is kept for ἵνα.")))
 
+(lemma "ὤρυμα" (sense roar (gloss "roar" "roars") (why "(LXX, supplied.) A roar, the noun of ὠρύομαι \"roar\": of the young lion, ἀπὸ φωνῆς ὠρύματος αὐτοῦ (Ezekiel 19:7), \"from [the] sound of his roar\". It shares \"roar\" with its verb, the same word as noun; \"howl\" is ὀλολύζω's.")))
+
 (lemma "ὠρύομαι" (sense roar (intransitive) (gloss "roar" "roared" "roars" "roaring") (why "To roar, howl, as a beast (1 Peter 5:8, ὡς λέων ὠρυόμενος): σκύμνος λέοντος ὠρυόμενος εἰς συνάντησιν αὐτοῦ (Judges 14:5), a lion's whelp roaring to meet Samson. Deponent, rendered active.")))
 
 (lemma "ὡσανεί" (sense as-though (gloss "as though") (why "(LXX, supplied.) As if, as it were (ὡς + ἄν + εἰ): ἐγένετο ὡσανεὶ ἀπὸ μικρᾶς πηγῆς ποταμὸς μέγας (Esther A:9). \"As it were\" is ὡσεί's and \"as if\" ὥσπερ's.")))
@@ -159,10 +167,14 @@
 
 (lemma "ὠτότμητος" (sense ear-cut (gloss "ear-cut") (why "(LXX, supplied.) With the ear cut (οὖς, ὠτός \"ear\" + τέμνω \"cut\"), a blemish of a priest (Leviticus 21:18) or a beast (22:23). Made as γλωσσότμητος \"tongue-cut\" is.")))
 
-(lemma "ὠφέλεια" (sense benefit (gloss "benefit" "benefits") (why "(LXX form supplied.) Use, advantage, benefit: οὐκ ἔστιν σοι εὐαγγελία εἰς ὠφελίαν (2 Kingdoms 18:22, Swete's spelling ὠφελία), Joab to Ahimaaz; Romans 3:1 τίς ἡ ὠφέλεια τῆς περιτομῆς; Jude 16. \"Benefit\" keeps it apart from συμφέρω \"profit\".")))
+(lemma "Ὠφάζ" (sense name (gloss "Uphaz") (why "(LXX, supplied.) The land of fine gold: ὀσφὺς αὐτοῦ περιεζωσμένη ἐν χρυσίῳ Ὠφάζ (Daniel 10:5 Theodotion), the Hebrew Uphaz. Greek Ὠφάζ, indeclinable, recognizably the same name: traditional English Uphaz, as for Μωφάζ (Jeremiah 10:9).")))
+
+(lemma "ὠφέλεια"(sense benefit (gloss "benefit" "benefits") (why "(LXX form supplied.) Use, advantage, benefit: οὐκ ἔστιν σοι εὐαγγελία εἰς ὠφελίαν (2 Kingdoms 18:22, Swete's spelling ὠφελία), Joab to Ahimaaz; Romans 3:1 τίς ἡ ὠφέλεια τῆς περιτομῆς; Jude 16. \"Benefit\" keeps it apart from συμφέρω \"profit\".")))
 
 (lemma "ὠφελέω" (sense avail (gloss "avail" "availed" "avails" "availing") (why "To help, be of use: οὐκ ὠφελήσουσιν θησαυροὶ ἀνόμους (Proverbs 10:2); Matthew 16:26 τί γὰρ ὠφεληθήσεται ἄνθρωπος, John 6:63. \"Avail\" because \"profit\" is συμφέρω's and \"benefit\" ὠφέλεια's. (LXX form supplied.)")))
 
-(lemma "Ὠχαιά" (sense name (person) (gloss "Ochaia") (why "(LXX, supplied.) A son of Ashhur (1 Chronicles 4:6 τὸν Ὠχαιὰ), where the Hebrew has Ahuzzam. The Greek gives a different name, so it is transliterated, Ochaia. Indeclinable. For the owner.")))
+(lemma "ὠφέλημα" (sense gain (gloss "gain" "gains") (why "(LXX, supplied.) A thing of use, a profit (ὠφελέω \"avail\"): ὡς ψευδῆ ἐκτήσαντο οἱ πατέρες ἡμῶν εἴδωλα, καὶ οὐκ ἔστιν ἐν αὐτοῖς ὠφέλημα (Jeremiah 16:19). \"Benefit\" is ὠφέλεια's and \"profit\" συμφέρω's, so \"gain\".")))
+
+(lemma "Ὠχαιά"(sense name (person) (gloss "Ochaia") (why "(LXX, supplied.) A son of Ashhur (1 Chronicles 4:6 τὸν Ὠχαιὰ), where the Hebrew has Ahuzzam. The Greek gives a different name, so it is transliterated, Ochaia. Indeclinable. For the owner.")))
 
 (lemma "ὤχρα" (sense yellowness (dative "with") (gloss "yellowness") (why "(LXX, supplied.) Pale yellow color (ὠχρός \"pale\"), a sickly yellowing, of men or of grain: πατάξαι σε Κύριος ... ἀνεμοφθορίᾳ καὶ τῇ ὤχρᾳ (Deuteronomy 28:22). The dative is the means of striking, \"with\".")))

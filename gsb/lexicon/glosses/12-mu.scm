@@ -30,6 +30,8 @@
 
 (lemma "Μαασσαιά" (sense name (person) (gloss "Maaseiah") (why "(LXX, supplied.) A Levite gatekeeper and harpist (1 Chronicles 15:18), the Hebrew Maaseiah; at 15:20 Swete prints him declined, Μασσαίας, which has its own lemma with the same English. The same name: traditional English Maaseiah.")))
 
+(lemma "Μαασσαίας" (sense name (person) (gloss "Maaseiah") (why "(LXX, supplied.) Ἀζαρίας υἱὸς Μαασσαίου (Jeremiah 43:2), where the Hebrew has Hoshaiah. The Greek gives the name Maaseiah (declined, with σσ, as Μαασσαιά, 1 Chronicles 15:18), so the English follows the Greek: Maaseiah.")))
+
 (lemma "Μααταρωθορέχ"(sense name (gloss "Maatarothorech") (why "(LXX, supplied.) καὶ καταβήσεται τὰ ὅρια Μααταρωθορέχ (Joshua 18:13), where the Hebrew has Ataroth-addar; the Greek runs a name together with more letters, indeclinable, so the Greek is transliterated, Maatarothorech. For the owner: perhaps Ataroth-addar.")))
 
 (lemma "Μααχάμ" (sense name (person) (gloss "Maacham") (why "(LXX, supplied.) Rehoboam's mother, τὸ ὄνομα τῆς μητρὸς αὐτοῦ Μααχὰμ Ἀμμανεῖτις (3 Kingdoms 14:21), where the Hebrew names Naamah. The Greek gives a different name (near Μααχά \"Maacah\", Abijam's mother at 15:2), so the English follows the Greek, transliterated. Indeclinable. For the owner.")))
@@ -64,6 +66,10 @@
 
 (lemma "Μαγεδώ"(sense name (gloss "Megiddo") (why "(LXX, supplied.) A town Manasseh did not remove (Judges 1:27 τοὺς κατοικοῦντας Μαγεδώ). Indeclinable; traditional English Megiddo.")))
 
+(lemma "μαγειρεῖον" (sense kitchen (gloss "kitchen" "kitchens") (why "(LXX, supplied.) The place where the cooks (μάγειρος \"butcher\") dress and boil the meat, a kitchen: μαγειρεῖα γεγονότα ὑποκάτω τῶν ἐξεδρῶν κύκλῳ (Ezekiel 46:23), where the sacrifices of the people are boiled (46:24 οἱ οἶκοι τῶν μαγείρων).")))
+
+(lemma "μαγειρεύω" (sense butcher (gloss "butcher" "butchered" "butchers" "butchering") (why "(LXX, supplied.) To slaughter and dress meat as a cook does, the verb of μάγειρος, which has \"butcher\": ἀπέκτεινας ἐν ἡμέρᾳ ὀργῆς σου, ἐμαγείρευσας (Lamentations 2:21). The verb shares the noun's English as the Greek shares its stem, because σφάζω has \"slaughter\" and πέσσω \"cook\".")))
+
 (lemma "μαγείρισσα" (sense kitchen-woman (person) (gloss "kitchen woman" "kitchen women") (why "(LXX, supplied.) A woman cook, the feminine of μάγειρος \"cook\" (one who prepares meat): the king will take your daughters εἰς μυρεψοὺς καὶ εἰς μαγειρίσσας καὶ εἰς πεσσούσας (1 Kingdoms 8:13). \"Kitchen woman\" because πέσσω has \"cook\" (πεσσούσας, beside it) and ἅβρα \"maid\".")))
 
 (lemma "Μαγθάν" (sense name (person) (gloss "Mattan") (why "(LXX, supplied.) The priest of Baal killed before the altars: τὸν Μαγθὰν τὸν ἱερέα τοῦ Βάαλ (4 Kingdoms 11:18). Greek Μαγθάν, indeclinable, the Hebrew Mattan (γθ for the doubled t); traditional English Mattan.")))
@@ -71,6 +77,8 @@
 (lemma "μαγίς"(sense kneaded-cake (gloss "kneaded cake" "kneaded cakes") (why "(LXX, supplied.) A kneaded cake or round of dough (from μάσσω \"knead\"): in the Midianite's dream, μαγὶς ἄρτου κριθίνου στρεφομένη (Judges 7:13), \"kneaded cake of barley bread rolling\". \"Kneaded cake\" because κολλυρίς has \"cake\" and ἄρτος \"bread\".")))
 
 (lemma "μάγειρος" (sense butcher (person) (gloss "butcher" "butchers") (why "(LXX, supplied.) One who slaughters and cooks the meat of a sacrifice or feast: εἶπεν Σαμουὴλ τῷ μαγείρῳ (1 Kingdoms 9:23-24), who boils the ham. \"Butcher\" because πέσσω has \"cook\" and μαγείρισσα \"kitchen woman\".")))
+
+(lemma "μάγος" (sense magus (person) (plural "magi") (gloss "magus" "magi") (why "A magus, one of the Babylonian and Persian class of wise men and readers of dreams: ἐπέταξεν ὁ βασιλεὺς εἰσενεχθῆναι τοὺς ἐπαοιδοὺς καὶ τοὺς μάγους (Daniel 2:2); Matthew 2:1 μάγοι ἀπὸ ἀνατολῶν; Acts 13:6, 8 of Bar-Jesus. \"Magus\" keeps the Greek word and keeps it apart from ἐπαοιδός and φαρμακός, its companions in Daniel.")))
 
 (lemma "Μαγώγ"(sense name (gloss "Magog") (why "Japheth's son (Genesis 10:2; Revelation 20:8, Gog and Magog), traditional English Magog.")))
 
@@ -85,6 +93,8 @@
 (lemma "Μαδασήλ" (sense name (person) (gloss "Madasel") (why "(LXX, supplied.) Father of Azariah, a wall builder (2 Esdras 13:23, Nehemiah 3:23), where the Hebrew has Maaseiah. The Greek gives a different name, so the English transliterates it, Madasel. For the owner.")))
 
 (lemma "Μαδβαρεῖτις" (sense name (gloss "Madbaritis") (why "(LXX, supplied.) ἐν τῇ ἐρήμῳ τῇ Μαδβαρείτιδι (Joshua 5:6): a feminine adjective of place agreeing with ἔρημος, made from a Hebrew word for wilderness taken as a name, \"the Madbarite [wilderness]\". There is no traditional English form, since translations from the Hebrew have no name here; the English keeps the Greek's form. For the owner: a name only the Greek has.")))
+
+(lemma "Μαδεβηνά" (sense name (gloss "Madmenah") (why "(LXX, supplied.) καὶ ἐξέστη Μαδεβηνά (Isaiah 10:31), the Hebrew Madmenah, a town on the Assyrian's march north of Jerusalem. Greek Μαδεβηνά, indeclinable, with β for μ; recognizably the same name, traditional English Madmenah. For the owner.")))
 
 (lemma "Μαδιάμ" (sense name (gloss "Midian") (why "A son of Abraham and Keturah (Genesis 25:2, 4), and the land of his descendants (Exodus 2:15; Acts 7:29, γῇ Μαδιάμ); traditional English Midian.")))
 
@@ -120,6 +130,8 @@
 
 (lemma "Μαθανιά" (sense name (person) (gloss "Mattaniah") (why "(LXX, supplied.) Several men named Mattaniah among those with foreign wives (2 Esdras 10:26, 27 [as Ἀλαθανιά], 30, 37, Ezra 10), and the Levite of Nehemiah 11:17 (2 Esdras 21:17). Greek Μαθανιά, indeclinable; traditional English Mattaniah (as Μαθθανίας, Μανθανίας). At 10:33 the Hebrew has Mattenai: the Greek gives the name Mattaniah, so the English follows the Greek. For the owner.")))
 
+(lemma "μάθημα" (sense study (gloss "study" "studies") (why "(LXX, supplied.) A thing learned (μανθάνω \"learn\"): σὺ ἐδίδαξας αὐτοὺς ἐπὶ σὲ μαθήματα εἰς ἀρχήν (Jeremiah 13:21). \"Lesson\" is διδαχή's, \"teaching\" διδάσκω's and \"learning\" μανθάνω's, so \"study\" (a thing studied).")))
+
 (lemma "Μαθθάν" (sense name (person) (gloss "Mattaniah") (why "(LXX, supplied.) τὸν Μαθθὰν υἱὸν αὐτοῦ (4 Kingdoms 24:17), the Hebrew Mattaniah, renamed Zedekiah; the Greek name shortened, traditional English Mattaniah. Not Ματθάν, Matthan of Matthew 1:15. Indeclinable. For the owner.")))
 
 (lemma "Μαθθανίας" (sense name (person) (gloss "Mattaniah") (why "(LXX, supplied.) A Levite of the sons of Asaph under Hezekiah (2 Chronicles 29:13 Ἀζαρίας καὶ Μαθθανίας), the Hebrew Mattaniah; traditional English. Declined. Not the king Μαθθάν (4 Kingdoms 24:17), whose Greek name is shortened.")))
@@ -138,10 +150,14 @@
 
 (lemma "Μαινάμ" (sense name (gloss "Mainam") (why "(LXX, supplied.) A town of Judah's south (Joshua 15:23), not plainly a Hebrew name of the list (Ziph and Telem follow in the Hebrew). Greek Μαινάμ, indeclinable; transliterated, Mainam. For the owner.")))
 
+(lemma "μαίνομαι" (sense be-mad (intransitive) (actor person) (verb "be mad" "was mad" "been mad") (gloss "be mad" "is mad" "are mad" "was mad" "were mad" "been mad" "being mad") (why "To be out of one's mind, rave: those who drink the cup μανήσονται (Jeremiah 25:16); τῷ ἀνθρώπῳ τῷ μαινομένῳ (29:26); John 10:20 δαιμόνιον ἔχει καὶ μαίνεται; Acts 26:24-25. \"Be mad\" because ἐπιλημπτεύομαι has \"rave\". The future μανήσομαι is passive in form, deponent in sense.")))
+
 (lemma "Μαισά" (sense name (person) (gloss "Moza") (why "(LXX, supplied.) Son of Zimri in Saul's line (1 Chronicles 8:36-37). Greek Μαισά, indeclinable, a spelling of the same name as the Hebrew; traditional English Moza.")))
 (lemma "Μαιφάαθ" (sense name (gloss "Mephaath") (why "(LXX, supplied.) A town of Reuben, καὶ Μαιφάαθ (Joshua 13:18), the Hebrew Mephaath; the Greek spelling differs a little. Traditional English Mephaath. Indeclinable.")))
 
 (lemma "Μαιχά" (sense name (gloss "Maicha") (why "(LXX, supplied.) πατὴρ Μαιχά (1 Chronicles 4:21), where the Hebrew has Mareshah. The Greek gives a different name, so it is transliterated, Maicha. Indeclinable. For the owner.")))
+
+(lemma "Μαιωδάκ" (sense name (gloss "Merodach") (why "(LXX, supplied.) ἡ τρυφερὰ παρεδόθη Μαιωδάκ (Jeremiah 50:2), the Hebrew Merodach, god of Babylon; Greek Μαιωδάκ, indeclinable, recognizably the same name: traditional English Merodach, as in Μαρωδαχβαλδάν \"Merodach-baladan\".")))
 
 (lemma "Μαιών" (sense name (person) (gloss "Maion") (why "(LXX, supplied.) καὶ ἐγέννησεν Ἰέθερ τὸν Μαιὼν (1 Chronicles 4:17), where the Hebrew has Miriam. The Greek gives a different name, so it is transliterated, Maion. Indeclinable. For the owner.")))
 
@@ -167,6 +183,8 @@
 (lemma "Μακηλώθ" (sense name (gloss "Makheloth") (why "(LXX, supplied.) A camp of the wandering (Numbers 33:25-26). Greek Μακηλώθ, indeclinable; traditional English Makheloth.")))
 
 (lemma "μακράν" (sense far-off (gloss "far off") (why "Far, far off, at a distance (Genesis 44:4 οὐκ ἀπέσχον μακράν, \"they were not distant far off\"; Luke 15:20; Acts 2:39). The adverb of μακρός; \"far off\" keeps it apart from μακρόθεν \"from afar\".")))
+
+(lemma "μακρόβιος" (sense long-living (gloss "long-living") (why "(LXX, supplied.) Long-lived, of long life (μακρός + βίος): ὄψεται σπέρμα μακρόβιον (Isaiah 53:10). \"Long-living\" because μακροχρόνιος has \"long-lived\".")))
 
 (lemma "μακροημερεύω" (sense prolong-days (intransitive) (verb "prolong days" "prolonged days" "prolonged days") (gloss "prolong days" "prolonged days" "prolongs days" "prolonging days") (why "(LXX, supplied.) To be long of days, live long (μακρός \"long\" + ἡμέρα \"day\"): ἵνα μακροημερεύσητε (Deuteronomy 6:2; 5:33; 11:9). \"Prolong days\" keeps the two parts of the compound and keeps it apart from μακροχρόνιος \"long-lived\".")))
 
@@ -196,6 +214,8 @@
 (lemma "Μάλ" (sense name (person) (gloss "Mahol") (why "(LXX, supplied.) The father of Darda (3 Kingdoms 4:31), the Hebrew Mahol shortened; read as the same name, traditional English Mahol. Indeclinable. For the owner.")))
 
 (lemma "μάλα" (sense certainly (gloss "certainly") (why "(LXX, supplied.) Very, exceedingly; in an answer, certainly: 2 Kingdoms 14:5 Καὶ μάλα γυνὴ χήρα ἐγώ εἰμι. \"Certainly\" because σφόδρα has \"exceedingly\", ἀληθῶς \"truly\" and δή \"indeed\".")))
+
+(lemma "μάλαγμα" (sense poultice (gloss "poultice" "poultices") (why "(LXX, supplied.) A softening application for a wound, a poultice (μαλάσσω \"soften\"): οὐκ ἔστιν μάλαγμα ἐπιθεῖναι (Isaiah 1:6). \"Poultice\" keeps it apart from ἄλειμμα \"salve\" and ἔλαιον \"oil\".")))
 
 (lemma "Μαλαθεί" (sense name (person) (gloss "Malathi") (why "(LXX, supplied.) 1 Chronicles 2:54 καὶ ἥμισυ τῆς Μαλαθεί, where the Hebrew has \"half of the Manahathites\". The Greek is not clearly the same name, so it is transliterated, Malathi (ει as i). Indeclinable. For the owner.")))
 
@@ -252,11 +272,17 @@
 
 (lemma "Μαναθεί" (sense name (person) (gloss "Meonothai") (why "(LXX, supplied.) καὶ Μαναθεὶ ἐγέννησεν τὸν Γοφερά (1 Chronicles 4:14), the Hebrew Meonothai. Greek Μαναθεί has its consonants; traditional English Meonothai. Indeclinable.")))
 
+(lemma "Μανασσαίας" (sense name (person) (gloss "Maaseiah") (why "(LXX, supplied.) Father of the priest Zephaniah: Σοφονίαν υἱὸν Μανασσαίου (Jeremiah 21:1), the Hebrew Maaseiah. Greek Μανασσαίας, declined, the name with a ν as if Manasseh were in it; read as the same name, traditional English Maaseiah (as Μαασαίας). Unsure; for the owner: perhaps a different Greek name.")))
+
 (lemma "Μανασσῆ" (sense name (gloss "Manasseh") (why "Joseph's firstborn (Genesis 41:51; 46:20; 48:1-20), indeclinable; Swete spells Μανασσή and Μαννασσή. The same name as King Manasseh (Matthew 1:10) and the tribe (Revelation 7:6); traditional English Manasseh.")))
+(lemma "Μανή" (sense name (gloss "Mene") (why "(LXX, supplied.) The first word of the writing on the wall: Μανή, φαρές, θεκέλ ... μανή, ἠρίθμηται (the Old Greek's preface to Daniel 5); Theodotion 5:25-26. An Aramaic word (\"numbered\") that the Greek transliterates and then interprets; rendered as transliterated, Mene, the traditional English form. Indeclinable.")))
+
 (lemma "Μανθανίας" (sense name (person) (gloss "Mattaniah") (why "(LXX, supplied.) Mattaniah, a Levite, son of Mica (1 Chronicles 9:15), and other Levites of Chronicles. Greek Μανθανίας, declined, the Hebrew Mattaniah with ν before θ; the same name, traditional English Mattaniah (as Μαθθάν, Zedekiah's first name).")))
 (lemma "Μανθεί" (sense name (person) (gloss "Manthi") (why "(LXX, supplied.) A son of Heman (1 Chronicles 25:4), where the Hebrew has Mallothi: the Greek has ν for λλ, a different form, so the English follows it (rule 8), transliterated (ει as i). Indeclinable. For the owner.")))
 
 (lemma "μανία" (sense madness (gloss "madness" "madnesses") (why "(LXX, supplied.) Frenzy, madness: οὐκ ἐνέβλεψεν εἰς ματαιότητας καὶ μανίας ψευδεῖς (Psalm 39:5); Acts 26:24 εἰς μανίαν περιτρέπει, Festus to Paul. \"Madness\" is the plain word.")))
+
+(lemma "μανιάκης" (sense neck-chain (gloss "neck chain" "neck chains") (why "(LXX, supplied.) A torque, a chain of gold worn around the neck as a mark of honor: στολιῶ σε πορφύραν καὶ μανιάκην χρυσοῦν περιθήσω σοι (Daniel 5:16 Old Greek; 5:7, 29; Theodotion 5:7, 16, 29). \"Neck chain\" because κλοιός has \"collar\" and ὁρμίσκος \"necklace\".")))
 
 (lemma "Μανῶε" (sense name (person) (gloss "Manoah") (why "(LXX, supplied.) Samson's father, a man of Zorah of the clan of the Danite (Judges 13:2-23). Greek Μανῶε, indeclinable; traditional English Manoah.")))
 (lemma "μάνδρα" (sense fold (gloss "fold" "folds") (why "(LXX, supplied.) An enclosure for animals, a fold, sheepfold: Ἔλαβόν σε ἐκ τῆς μάνδρας τῶν προβάτων (2 Kingdoms 7:8), David taken from the fold of the sheep. \"Fold\" keeps it apart from αὐλή \"court\" (John 10:1, the sheepfold) and ἔπαυλις.")))
@@ -297,6 +323,8 @@
 
 (lemma "μαραίνω" (sense wither (voice active) (verb "wither" "withered" "withered") (gloss "wither" "withered" "withers" "withering") (why "(LXX form supplied.) To make waste away, wither: τὸν δὲ βλαστὸν αὐτοῦ μαράναι ἄνεμος (Job 15:30); James 1:11 μαρανθήσεται. \"Wither\" because ξηραίνω has \"dry up\".")))
 
+(lemma "Μαργανασάρ" (sense name (person) (gloss "Marganasar") (why "(LXX, supplied.) The first of the king of Babylon's officers in the middle gate (Jeremiah 39:3), Greek Μαργανασάρ, indeclinable. The Hebrew list runs Nergal-sharezer, Samgar-nebo, Sarsechim the Rab-saris, Nergal-sharezer the Rab-mag; the Greek names do not line up with it clearly, so each is transliterated. For the owner.")))
+
 (lemma "Μαρδοχαῖος" (sense name (person) (gloss "Mordecai") (why "(LXX, supplied.) Mordecai the Jew of Susa, Esther's cousin (Esther A:1-17; 2:5-3:6), and the man of that name among the returned exiles (2 Esdras 2:2). Declined: -ου, -ῳ, -ον, vocative -ε. Recognizably the Hebrew Mordecai; traditional English Mordecai.")))
 
 (lemma "Μαρεά" (sense name (person) (gloss "Meraiah") (why "(LXX, supplied.) Head of Seraiah's priestly house under Joiakim, τῷ Σαραιὰ Μαρεά (2 Esdras 22:12), the Hebrew Meraiah. Greek Μαρεά, indeclinable, the same name; traditional English Meraiah.")))
@@ -321,6 +349,8 @@
 
 (lemma "Μαρίας" (sense name (person) (gloss "Amariah") (why "(LXX, supplied.) A priest distributing the portions under Hezekiah (2 Chronicles 31:15 καὶ Μαρίας καὶ Σεχονίας), where the Hebrew has Amariah. Greek Μαρίας, a man's name in -ας, taken as the same name without its first vowel: traditional English Amariah. Not Μαρία \"Mary\". For the owner.")))
 
+(lemma "Μαριμώθ" (sense name (gloss "Meriboth") (why "(LXX, supplied.) ἕως ὕδατος Μαριμὼθ Καδήμ (Ezekiel 47:19), the southern border at the waters of Meriboth-kadesh: the Hebrew Meriboth (plural of Meribah, \"strife\"), with μ for β; traditional English Meriboth (48:28 spells it Βαριμώθ). Indeclinable. For the owner: Meriboth or Meribah.")))
+
 (lemma "μαρμάρινος" (sense marble (gloss "marble") (why "(LXX, supplied.) Of marble (μάρμαρος): κνῆμαι αὐτοῦ στῦλοι μαρμάρινοι (Song 5:15).")))
 
 (lemma "Μαρμασιμά" (sense name (person) (gloss "Marmasima") (why "(LXX, supplied.) One of Haman's ten sons (Esther 9:9), where the Hebrew list has Parmashta. The Greek gives a different name, so it is transliterated, Marmasima. Indeclinable. For the owner.")))
@@ -339,6 +369,8 @@
 (lemma "μαρτυρία" (sense testimony (gloss "testimony") (why "Testimony, witness borne.")))
 
 (lemma "μαρυκάομαι" (sense chew (gloss "chew" "chewed" "chews" "chewing") (why "(LXX, supplied.) To chew the cud, ruminate (a by-form of μηρυκάομαι): μηρυκισμὸν οὐ μαρυκᾶται, \"does not chew cud\" (Leviticus 11:26; Deuteronomy 14:8).")))
+
+(lemma "Μαρωδάχ" (sense name (person) (gloss "Merodach") (why "(LXX, supplied.) ἀπέστειλεν Μαρωδὰχ Βαλαδὰν ὁ υἱὸς τοῦ Βαλαδάν (Isaiah 39:1), the Hebrew Merodach-baladan son of Baladan, king of Babylon. Swete prints two words, so each has its own lemma: traditional English Merodach (as Μαιωδάκ, Jeremiah 50:2) and Βαλαδάν \"Baladan\"; 4 Kingdoms 20:12 prints one word, Μαρωδαχβαλδάν \"Merodach-baladan\". Indeclinable; no New Testament form.")))
 
 (lemma "Μαρωδαχβαλδάν" (sense name (person) (gloss "Merodach-baladan") (why "(LXX, supplied.) King of Babylon's son who sent letters to Hezekiah (4 Kingdoms 20:12), the Hebrew Berodach-baladan; traditional English Merodach-baladan. Indeclinable.")))
 
@@ -382,6 +414,8 @@
 (lemma "Μασευμάν" (sense name (gloss "Maseuman") (why "(LXX, supplied.) τοὺς Χετταίους τοὺς ὑπὸ τὴν ἔρημον εἰς τὴν Μασευμάν (Joshua 11:3), where the Hebrew has the Hivites under Hermon in the land of Mizpah. Greek Μασευμάν, indeclinable, is too far from Mizpah to take its English, so the Greek is transliterated, Maseuman. For the owner.")))
 
 (lemma "Μασμά"(sense name (gloss "Mishma") (why "(LXX, supplied.) A son of Ishmael (Genesis 25:14), traditional English Mishma.")))
+
+(lemma "μασμαρώθ" (sense masmaroth (plural "masmaroth") (gloss "masmaroth") (why "(LXX, supplied.) A Hebrew word the Greek keeps in its own letters, lower case in Swete, among the temple vessels the Chaldeans took: καὶ τὰ σαφφὼθ καὶ τὰ μασμαρώθ (Jeremiah 52:19), the Hebrew word usually taken as snuffers. The Greek does not translate it, so the English keeps it transliterated (as σαφφώθ). Indeclinable.")))
 
 (lemma "Μασσάμ" (sense name (gloss "Mibsam") (why "(LXX, supplied.) A son of Ishmael (Genesis 25:13); Greek Μασσάμ for the Hebrew Mibsam, traditional English Mibsam."))
   (sense moza (person) (gloss "Moza") (why "(LXX sense.) Son of Zimri in Saul's line, Swete's Μασσά (1 Chronicles 9:42-43), the Hebrew Moza; the same man is Μαισά \"Moza\" at 8:36-37. Not Ishmael's son. Chosen by word override.")))
@@ -483,6 +517,10 @@
 
 (lemma "Μάψαρ" (sense name (gloss "Mapsar") (why "(LXX, supplied.) ἦλθαν εἰς Μάψαρ Τύρου (2 Kingdoms 24:7), the Hebrew mibzar, \"the fortress of Tyre\", taken by the Greek as a place name; so the English follows the Greek: Mapsar. Indeclinable. For the owner.")))
 
+(lemma "Μαωζείν" (sense name (gloss "Maozin") (why "(LXX, supplied.) καὶ θεὸν μαωζεὶν ἐπὶ τόπου αὐτοῦ δοξάσει (Daniel 11:38 Theodotion): Theodotion transliterates the Hebrew word for \"fortresses\" (the god of fortresses) instead of translating it, and Swete prints it lower case. Taken as a name and transliterated, Maozin, since the Greek gives no translation (rule 8). Indeclinable. For the owner: keep the transliteration, or render the Hebrew sense.")))
+
+(lemma "Μαών" (sense name (gloss "Meon") (why "(LXX, supplied.) ἐπ’ οἶκον Μαών (Jeremiah 48:23), the Hebrew Beth-meon, with οἶκος \"house\" for Beth-. Greek Μαών, indeclinable; the Moabite Meon, traditional English Meon (not Maon of Judah, Μαάν). For the owner.")))
+
 (lemma "Μεαζώθ" (sense name (person) (gloss "Mahazioth") (why "(LXX, supplied.) The twenty-third lot of the singers (1 Chronicles 25:30). Greek Μεαζώθ, indeclinable, the Hebrew Mahazioth with other vowels; traditional English Mahazioth. At 25:4 Swete prints Μελζώθ for the same man, kept as its own lemma.")))
 
 (lemma "Μεβαάλ" (sense name (person) (gloss "Mibhar") (why "(LXX, supplied.) One of David's thirty (1 Chronicles 11:38 Μεβαὰλ υἱὸς Ἁγαρεί). Greek Μεβαάλ, indeclinable, the Hebrew Mibhar with λ for ρ; read as the same name, traditional English Mibhar. For the owner.")))
@@ -494,9 +532,15 @@
 
 (lemma "μεγαλεῖος" (sense magnificent (gloss "magnificent") (why "Magnificent, grand; in the neuter plural with the article, the great deeds (Deuteronomy 11:2, τὰ μεγαλεῖα αὐτοῦ, God's mighty works in Egypt; Acts 2:11, τὰ μεγαλεῖα τοῦ θεοῦ). \"Magnificent\" keeps it apart from μέγας \"great\".")))
 
+(lemma "μεγαλειότης" (sense magnificence (gloss "magnificence") (why "(LXX, supplied.) Greatness, splendor (μεγαλεῖος): Jeremiah 33:9 (as the table reads it); Luke 9:43; Acts 19:27; 2 Peter 1:16. \"Magnificence\" because μεγαλωσύνη has \"majesty\", μέγεθος \"greatness\" and μεγαλοπρέπεια \"grandeur\".")))
+
 (lemma "μεγαλοπρέπεια" (sense grandeur (gloss "grandeur") (why "(LXX, supplied.) Splendor befitting greatness, the noun of μεγαλοπρεπής \"majestic\": φωνὴ Κυρίου ἐν μεγαλοπρεπίᾳ (Psalm 28:4; Swete spells -ία). \"Grandeur\" because μεγαλωσύνη has \"majesty\" and μεγαλειότης its own word.")))
 
 (lemma "μεγαλοπρεπής" (sense majestic (gloss "majestic") (why "Fit for greatness, majestic (2 Peter 1:17 ὑπὸ τῆς μεγαλοπρεποῦς δόξης); Deuteronomy 33:26 ὁ μεγαλοπρεπὴς τοῦ στερεώματος, \"the majestic [one] of the firmament\". \"Majestic\" keeps it apart from μεγαλεῖος \"magnificent\" and μέγας \"great\". (LXX form supplied.)")))
+
+(lemma "μεγαλοπτέρυγος" (sense great-winged (gloss "great-winged") (why "(LXX, supplied.) Having great wings (μέγας + πτέρυξ \"wing\"), of the eagles of the parable: Ἀετὸς ὁ μέγας ὁ μεγαλοπτέρυγος (Ezekiel 17:3), ἀετὸς ἕτερος μέγας μεγαλοπτέρυγος (17:7). Read as an adjective in -ος, nominative in both places.")))
+
+(lemma "μεγαλόσαρκος" (sense great-fleshed (gloss "great-fleshed") (why "(LXX, supplied.) Of great flesh (μέγας + σάρξ), gross of body: τοὺς υἱοὺς Αἰγύπτου ... τοὺς μεγαλοσάρκους (Ezekiel 16:26), of Jerusalem's Egyptian lovers. \"Great-fleshed\" keeps both parts and the word σάρξ \"flesh\" visible.")))
 
 (lemma "μεγαλορημονέω" (sense speak-big (verb "speak big" "spoke big" "spoken big") (gloss "speak big" "spoke big" "spoken big" "speaks big" "speaking big") (why "(LXX, supplied.) To speak great words, boast (μέγας + ῥῆμα; the verb of μεγαλορημοσύνη \"grandiloquence\"): οἱ μεγαλορημονοῦντες ἐπ’ ἐμέ (Psalm 34:26), ἐπ’ ἐμὲ ἐμεγαλορημόνησαν (37:17). \"Speak big\" keeps the \"great utterance\" and stays apart from μεγαλαυχέω \"talk big\", ἀλαζονεύομαι \"brag\" and καυχάομαι.")))
 
@@ -507,6 +551,10 @@
 (lemma "μεγαλόφρων" (sense high-minded (gloss "high-minded") (why "(LXX, supplied.) Of great thoughts of oneself, proud: μεγαλόφρων ἐφ’ ὕβρει θρασυκάρδιος (Proverbs 21:4). From μέγας and φρήν. Kept apart from ὑπερήφανος \"arrogant\".")))
 
 (lemma "μεγαλύνω" (sense magnify (gloss "magnify" "magnified" "magnifies" "magnifying") (why "To make great, magnify (Genesis 12:2, \"I will magnify your name\"; Luke 1:46, My soul magnifies the Lord). The verb of μέγας \"great\".")))
+
+(lemma "μεγάλωμα" (sense eminence (gloss "eminence") (why "(LXX, supplied.) Greatness, magnificence (μεγαλύνω \"magnify\"): ῥάβδος μεγαλώματος (Jeremiah 48:17), a staff of eminence. \"Eminence\" because μεγαλωσύνη has \"majesty\" and μεγαλοπρέπεια \"grandeur\".")))
+
+(lemma "μεγαλώνυμος" (sense great-named (gloss "great-named") (why "(LXX, supplied.) Having a great name (μέγας + ὄνομα): ὁ θεὸς ὁ μέγας ὁ παντοκράτωρ καὶ μεγαλώνυμος Κύριος (Jeremiah 32:19). \"Great-named\" because ὀνομαστός has \"renowned\".")))
 
 (lemma "μεγάλως" (sense greatly (gloss "greatly") (why "The adverb of μέγας \"great\": greatly (Numbers 6:2 ὃς ἐὰν μεγάλως εὔξηται εὐχήν, a vow made in a great way; Philippians 4:10). The compound gloss \"greatly multiply\" of πολυπληθύνω is another word.")))
 
@@ -579,6 +627,8 @@
 
 (lemma "μελαθρόω" (sense rafter (verb "rafter" "raftered" "raftered") (gloss "rafter" "raftered" "rafters" "raftering") (why "(LXX, supplied.) To furnish with rafters (μέλαθρον): αἱ χῶραι τετράγωνοι μεμελαθρωμέναι (3 Kingdoms 7:5). Shares \"rafter\" with its noun μέλαθρον, as the verb is made from it.")))
 
+(lemma "μελάνθιον" (sense black-cumin (gloss "black-cumin") (why "(LXX, supplied.) Black cumin (nigella), a seed sown and beaten out with a rod: σπείρει μικρὸν μελάνθιον καὶ κύμινον (Isaiah 28:25, 27). \"Black-cumin\", written as one word, keeps it apart from κύμινον \"cumin\" and μέλας \"black\".")))
+
 (lemma "μελανόω" (sense blacken (gloss "blacken" "blackened" "blackens" "blackening") (why "(LXX, supplied.) To make black (μέλας \"black\"): μὴ βλέψητέ με ὅτι ἐγώ εἰμι μεμελανωμένη (Song 1:6). \"Blacken\" keeps the link with μέλας.")))
 
 (lemma "μέλας" (sense black (gloss "black") (why "(LXX, supplied.) Black, dark: θρὶξ μέλαινα \"black hair\" (Leviticus 13:37; Matthew 5:36; Revelation 6:5, 12).")))
@@ -601,7 +651,8 @@
 
 (lemma "μέλλω" (sense be-about (verb "be about" "was about" "been about") (gloss "be about" "is about" "are about" "am about" "was about" "were about" "been about" "being about") (why "To be about to, be going to, with an infinitive (Genesis 25:22 Εἰ οὕτως μοι μέλλει γίνεσθαι, \"If thus to me it is about to come to be\"; Matthew 2:13; Romans 8:18).")))
 
-(lemma "μέλος" (sense limb (gloss "limb" "limbs") (why "A limb, member of a body (Matthew 5:29-30; Romans 12:4-5; 1 Corinthians 12:12-27): τὸν κριὸν διχοτομήσεις κατὰ μέλη \"you will cut in two the ram according to limbs\" (Exodus 29:17). \"Limb\" in both testaments (\"the limbs of the body\"); the readable layer may prefer \"member\" in Paul.")))
+(lemma "μέλος" (sense limb (gloss "limb" "limbs") (why "A limb, member of a body (Matthew 5:29-30; Romans 12:4-5; 1 Corinthians 12:12-27): τὸν κριὸν διχοτομήσεις κατὰ μέλη \"you will cut in two the ram according to limbs\" (Exodus 29:17). \"Limb\" in both testaments (\"the limbs of the body\"); the readable layer may prefer \"member\" in Paul."))
+  (sense melody (gloss "melody" "melodies") (why "(LXX sense.) A song, a melody, a strain of music: in Ezekiel's scroll ἐγέγραπτο θρῆνος καὶ μέλος καὶ οὐαί (Ezekiel 2:10), dirge and melody and woe. \"Melody\" keeps it apart from ᾠδή \"song\".")))
 
 (lemma "Μεισαδαί" (sense name (gloss "Misadai") (why "(LXX, supplied.) A station of the wandering, where Aaron died (Deuteronomy 10:6, ἐκ Βηρὼθ υἱῶν Ἰακεὶμ Μεισαδαί). The Hebrew has Moserah, a different name, so the English follows the Greek: Μεισαδαί, Swete's ει for long ι, \"Misadai\".")))
 
@@ -641,6 +692,8 @@
 (lemma "Μεμβρά" (sense name (gloss "Membra") (why "(LXX, supplied.) A town of the lowland (Joshua 15:35), with no counterpart in the Hebrew list. Greek Μεμβρά, indeclinable; transliterated, Membra. For the owner.")))
 
 (lemma "Μεμφιβόσθε" (sense name (person) (gloss "Mephibosheth") (why "(LXX, supplied.) Swete's text gives this one name to two men: Saul's son whom Abner made king and Rechab and Baanah killed (2 Kingdoms 2:8-4:12), and Jonathan's lame son (4:4; 9; 19). Greek Μεμφιβόσθε, indeclinable; traditional English Mephibosheth. For the owner: for Saul's son the Hebrew has another name, Ishbosheth; the Greek gives Mephibosheth, so the English follows the Greek (as for Μαθουσαλά), and the two men share the English as they share the Greek.")))
+
+(lemma "Μέμφις" (sense name (gloss "Memphis") (why "(LXX, supplied.) The Egyptian city: οἱ ἄρχοντες Μέμφεως (Isaiah 19:13; Jeremiah 2:16), where the Hebrew has Noph. The Greek gives the city's Greek name, so the English follows it: Memphis. Declined (genitive Μέμφεως).")))
 
 (lemma "μέμψις" (sense complaint (gloss "complaint" "complaints") (why "(LXX, supplied.) Blame, a ground of complaint (μέμφομαι): μέμψιν δὲ κατ’ ἐμοῦ εὗρεν (Job 33:10); τὴν ἑαυτοῦ μέμψιν (33:23); μέμψιν δὲ φορολόγου (39:7). \"Complaint\" because ψόγος has \"blame\" and ἀπομέμφομαι \"find fault\".")))
 
@@ -697,6 +750,8 @@
 
 (lemma "μεσονύκτιον"(sense midnight (gloss "midnight") (why "(LXX form supplied.) Midnight (μέσος + νύξ): ἐγένετο δὲ ἐν τῷ μεσονυκτίῳ (Ruth 3:8); Mark 13:35; Acts 16:25.")))
 
+(lemma "μεσοπόρφυρος" (sense purple-striped (gloss "purple-striped") (why "(LXX, supplied.) With purple in the middle, purple-striped (μέσος + πορφύρα): τὰ μεσοπόρφυρα (Isaiah 3:21), ἀντὶ τοῦ χιτῶνος τοῦ μεσοπορφύρου (3:24). \"Purple-striped\" keeps it apart from περιπόρφυρος \"purple-bordered\" and πορφυροῦς \"purple\".")))
+
 (lemma "Μεσοποταμία" (sense name (gloss "Mesopotamia") (why "\"Between the rivers\", the Greek name for the land of Haran, where the Hebrew has Aram-naharaim (Genesis 24:10) and Paddan-aram (Genesis 28:2, 5-7, Μεσοποταμία Συρίας). The Greek gives a different name from the Hebrew, so the English follows the Greek, as in Acts 2:9 and 7:2.")))
 
 (lemma "μέσος"
@@ -716,6 +771,8 @@
 (lemma "Μεσουάμ" (sense name (person) (gloss "Mesuam") (why "(LXX, supplied.) One of the men Ezra sent for (2 Esdras 8:16 τῷ Μεσουάμ), where the Hebrew has Meshullam. The Greek lacks the λ, not plainly the same name, so it is transliterated: Mesuam. Indeclinable. For the owner.")))
 
 (lemma "Μεσουλάμ" (sense name (person) (gloss "Meshullam") (why "(LXX, supplied.) Meshullam, who stood with Jonathan against the plan (2 Esdras 10:15, Ezra 10:15), and the other men of the name in Nehemiah (2 Esdras 13:6, 30; 16:18; 20:7, 20; 22:13, 33). Greek Μεσουλάμ, indeclinable; traditional English Meshullam (as Μοσολλάμ and the other spellings).")))
+
+(lemma "Μέσοχ" (sense name (gloss "Meshech") (why "(LXX, supplied.) Meshech, with Rosh and Tubal under Gog: ἄρχοντα Ῥὼς Μέσοχ καὶ Θοβέλ (Ezekiel 38:2-3; 39:1); Japheth's son and his people (Genesis 10:2, there Greek Μόσοχ). Greek Μέσοχ, indeclinable, another spelling of the same name; traditional English Meshech.")))
 
 (lemma "Μεσράιν" (sense name (gloss "Mizraim") (why "(LXX, supplied.) Ham's son (Genesis 10:6, 13), the ancestor of Egypt; Greek Μεσράιν, traditional English Mizraim. Elsewhere the Greek says Αἴγυπτος \"Egypt\".")))
 
@@ -747,11 +804,15 @@
 
 (lemma "μεταβολή" (sense alteration (gloss "alteration" "alterations") (why "(LXX, supplied.) A change, alteration, reversal (μεταβάλλω \"transform\"): οὐκ εὐφράνθη ἡ δούλη σου ... ἀπὸ ἡμέρας μεταβολῆς μου, from the day of my alteration, Esther's change of life when taken to the palace (Esther C:29); χρώμενοι ταῖς μεταβολαῖς (E:9). \"Alteration\" because \"change\" is ἀλλάσσω's.")))
 
+(lemma "μεταβόλος" (sense trader (person) (gloss "trader" "traders") (why "(LXX, supplied.) A dealer who exchanges goods (μεταβάλλω): μεταβόλοι Φοινίκης (Isaiah 23:2, 3). \"Trader\" keeps it apart from ἔμπορος \"merchant\".")))
+
 (lemma "μετάγω" (sense deport (gloss "deport" "deported" "deports" "deporting") (why "To move to another place, carry off as captives: τῇ γῇ οὗ μετήχθησαν ἐκεῖ (3 Kingdoms 8:47), οὗ μετήγαγες αὐτούς (8:48); James 3:3-4, of horses and ships turned about. \"Deport\" pairs with μετοικία \"deportation\" in the same prayer.")))
 
 (lemma "μεταδίδωμι" (sense impart (gloss "impart" "imparted" "imparts" "imparting") (why "To give a share of: καὶ οὐχὶ ὀρφανῷ μετέδωκα (Job 31:17); Luke 3:11; Romans 1:11 ἵνα τι μεταδῶ χάρισμα; 12:8. \"Impart\" keeps it apart from δίδωμι \"give\". (LXX form supplied.)")))
 
 (lemma "μεταίρω" (sense lift-away (verb "lift away" "lifted away" "lifted away") (gloss "lift away" "lifted away" "lifts away" "lifting away") (why "To lift from one place to another (μετά + αἴρω): Ahaz μετῆρεν ἀπ’ αὐτῶν τὸν λουτῆρα (4 Kingdoms 16:17). The New Testament uses it without an object, \"go away\" (Matthew 13:53; 19:1); a sense for that when needed.")))
+
+(lemma "μετακαλέω" (sense call-away (verb "call away" "called away" "called away") (gloss "call away" "called away" "calls away" "calling away") (why "To call from one place to another, summon (Acts 7:14 middle; 10:32): ἐξ Αἰγύπτου μετεκάλεσα τὰ τέκνα αὐτοῦ (Hosea 11:1). For the owner: Matthew 2:15 quotes this verse from the Hebrew (ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου), a rule 18 place.")))
 
 (lemma "μετακινέω" (sense shift-away (verb "shift away" "shifted away" "shifted away") (gloss "shift away" "shifted away" "shifts away" "shifting away") (why "To move from its place: Οὐ μετακινήσεις ὅρια τοῦ πλησίον (Deuteronomy 19:14), a neighbor's boundary stones; Colossians 1:23 μὴ μετακινούμενοι, not shifted away from the hope. \"Shift away\" keeps it apart from κινέω \"move\" and μεταπίπτω \"shift\".")))
 
@@ -760,6 +821,8 @@
 (lemma "μεταλλάσσω" (sense change-over (verb "change over" "changed over" "changed over") (gloss "change over" "changed over" "changes over" "changing over") (why "To change one thing for another, exchange (μετά + ἀλλάσσω; Romans 1:25-26): Ἐσθὴρ οὐ μετήλλαξεν τὴν ἀγωγὴν αὐτῆς (Esther 2:20); absolutely, to change [life], die: ἐν τῷ μεταλλάξαι αὐτῆς τοὺς γονεῖς (2:7). \"Exchange\" and \"change\" are ἀλλάσσω's, \"alter\" ἀλλοιόω's.")))
 
 (lemma "μεταλλεύω" (sense mine (gloss "mine" "mined" "mines" "mining") (why "(LXX, supplied.) To dig out of a mine, mine (Deuteronomy 8:9, ἐκ τῶν ὀρέων αὐτῆς μεταλλεύσεις χαλκόν, \"out of its mountains you will mine bronze\", the ore χαλκός). The verb of μέταλλον \"mine\".")))
+
+(lemma "μεταμέλεια" (sense rue (gloss "rue") (why "(LXX, supplied.) Regret, change of mind (μεταμέλομαι \"regret\"): συνεταράχθη ἡ μεταμέλεια μου (Hosea 11:8). \"Rue\" because μεταμέλομαι has \"regret\" and μετάμελος \"remorse\".")))
 
 (lemma "μεταμέλομαι" (sense regret (gloss "regret" "regretted" "regrets" "regretting") (why "To regret, think better of it afterwards (Matthew 21:29, 32; 27:3; 2 Corinthians 7:8). Also the impersonal active μεταμελεῖ τινι, \"it is a regret to someone\" (Exodus 13:17, μή ποτε μεταμελήσῃ τῷ λαῷ).")))
 
@@ -777,6 +840,8 @@
 (lemma "μεταπέμπω" (sense send-for (gloss "send for" "sent for" "sends for" "sending for") (why "Middle: to send for, summon (Genesis 27:45 ἀποστείλασα μεταπέμψομαί σε ἐκεῖθεν; Acts 10:5, 22; 24:24). The middle is rendered active. (LXX form supplied.)")))
 
 (lemma "μεταπίπτω" (sense shift (intransitive) (gloss "shift" "shifted" "shifts" "shifting") (why "(LXX, supplied.) To fall into another state, shift, of a mark on the skin that changes: οὐ μετέπεσεν ἡ ἁφή (Leviticus 13:5-8). \"Shift\" keeps it apart from μεταβάλλω \"transform\", beside which it stands (13:7 μεταβαλοῦσα μεταπέσῃ).")))
+
+(lemma "μετασκευάζω" (sense refashion (gloss "refashion" "refashioned" "refashions" "refashioning") (why "(LXX, supplied.) To remodel, change the form of (μετά + σκευάζω \"prepare\"): ὁ ποιῶν πάντα καὶ μετασκευάζων (Amos 5:8).")))
 
 (lemma "μεταστρέφω" (sense turn-about (verb "turn about" "turned about" "turned about") (gloss "turn about" "turned about" "turns about" "turning about") (why "To turn about, turn to the opposite, change (Exodus 14:5, μετεστράφη ἡ καρδία Φαραώ, Pharaoh's heart was turned about; Acts 2:20; Galatians 1:7). \"Turn\" is στρέφω and \"turn around\" περιστρέφω.")))
 
@@ -809,6 +874,8 @@
 (lemma "μετοικία" (sense deportation (gloss "deportation" "deportations") (why "(LXX, supplied.) A removal to another home, exile: ἐν γῇ μετοικίας αὐτῶν (3 Kingdoms 8:47), beside μετάγω \"deport\". \"Deportation\" keeps it apart from ἀποικία \"exile\".")))
 
 (lemma "μετοικίζω" (sense resettle (gloss "resettle" "resettled" "resettles" "resettling") (why "To move people to another home, resettle (μετά + οἰκίζω \"settle\"): μετῴκισαν αὐτοὺς εἰς Μαχαναθεί (1 Chronicles 8:6); Acts 7:4 μετῴκισεν αὐτόν, of Abraham moved into this land; Acts 7:43 μετοικιῶ ὑμᾶς ἐπέκεινα Βαβυλῶνος. \"Resettle\" keeps it apart from μετάγω \"deport\", ἀποικίζω \"exile\" and the noun μετοικεσία \"deportation\".")))
+
+(lemma "μέτοικος" (sense deportee (person) (gloss "deportee" "deportees") (why "(LXX, supplied.) One moved to live elsewhere, beside μετοικία \"deportation\" and μετοικίζω: the name the Lord gives Pashhur, Οὐχὶ Πασχὼρ ἐκάλεσεν Κύριος τὸ ὄνομά σου, ἀλλ’ ἢ Μέτοικον (Jeremiah 20:3), where the Hebrew has Magor-missabib. Rendered as the word, as the Greek means it. \"Sojourner\" is πάροικος's and \"migrant\" περάτης's. For the owner: whether a name-gloss (capital) is wanted.")))
 
 (lemma "μετοχή" (sense sharing (gloss "sharing") (why "A having a share together, partnership (μετέχω \"partake\"): πόλις ἧς ἡ μετοχὴ αὐτῆς ἐπὶ τὸ αὐτό (Psalm 121:3); 2 Corinthians 6:14 τίς γὰρ μετοχὴ δικαιοσύνῃ καὶ ἀνομίᾳ. \"Sharing\" because κοινωνία has \"partnership\" and μετέχω \"partaking\". (LXX form supplied.)")))
 
@@ -857,6 +924,8 @@
   (sense no-one (gloss "no one") (why "The masculine μηδείς, no person (Exodus 22:10 καὶ μηδεὶς γνῷ, \"and no one know\"; Luke 3:14; Acts 9:7). \"Nothing\" would deny a thing, not a witness. Shares \"no one\" with οὐδείς, the same word with the other negative, as μηδέ shares \"nor\" with οὐδέ. Chosen by word override."))
   (sense anyone (person) (gloss "anyone") (why "The masculine after another negative in its clause (Numbers 16:40 ὅπως ἂν μὴ προσέλθῃ μηθεὶς ἀλλογενής, Swete's θ spelling, \"in order that anyone foreign may not approach\"): the Greek doubles the negation, English takes one, as οὐδείς sense anyone, whose English it shares.")))
 
+(lemma "Μηδικός" (sense median (gloss "Median") (why "(LXX, supplied.) Of the Medes (Μῆδος \"Mede\"): Δαρείου τοῦ Ξέρξου ἀπὸ τῆς γενεᾶς τῆς Μηδικῆς (Daniel 9:1 Old Greek).")))
+
 (lemma "Μῆδος" (sense name (person) (gloss "Mede" "Medes") (why "(LXX, supplied.) A Mede, a man of Media: Ὀρὴ Μήδων (4 Kingdoms 17:6; 18:11). Acts 2:9 Μῆδοι. Traditional English Mede.")))
 
 (lemma "Μηδώθ" (sense name (gloss "Medoth") (why "(LXX, supplied.) ἀπὸ Θαιμὰν τὴν ὑπὸ Μηδὼθ Φασγά (Joshua 12:3), where the Hebrew has the slopes (Ashdoth) of Pisgah, Greek Ἀσηδώθ at Deuteronomy 3:17. Greek Μηδώθ, indeclinable, differs from Ἀσηδώθ in its first letters, so the Greek is transliterated, Medoth. For the owner.")))
@@ -867,9 +936,14 @@
 
 (lemma "μῆκος" (sense length (gloss "length") (why "Length (Genesis 6:15; Revelation 21:16).")))
 
+(lemma "μηκύνω" (sense make-long (verb "make long" "made long" "made long") (gloss "make long" "made long" "makes long" "making long") (why "(LXX, supplied.) To lengthen, make grow tall (μῆκος \"length\"): ἐφύτευσεν πίτυν ... καὶ ὑετὸς ἐμήκυνεν (Isaiah 44:14), rain made [it] long; Mark 4:27 the seed μηκύνεται, grows long. \"Make long\" keeps it apart from μακρύνω \"lengthen\" (a sense of that verb).")))
+
 (lemma "μῆλον" (sense apple (gloss "apple" "apples") (why "(LXX, supplied.) An apple, or any tree fruit of its kind (Genesis 30:14 μῆλα μανδραγόρου, the mandrake's fruit).")))
 
 (lemma "μηλωτή" (sense sheepskin (owner person) (gloss "sheepskin" "sheepskins") (why "A sheepskin, a cloak of sheep's fleece, Elijah's mantle: ἐπεκάλυψεν τὸ πρόσωπον αὐτοῦ ἐν τῇ μηλωτῇ ἑαυτοῦ (3 Kingdoms 19:13), ἐπέρριψε τὴν μηλωτὴν αὐτοῦ ἐπ’ αὐτόν (19:19); Hebrews 11:37 ἐν μηλωταῖς. From μῆλον \"sheep\". (LXX form supplied.)")))
+
+(lemma "Μήμ" (sense name (gloss "Mem") (why "(LXX, supplied.) The Hebrew letter mem, an acrostic letter heading in Lamentations (1:13; 2:13; 3:39; 4:13). Indeclinable; the traditional English letter name.")))
+
 (lemma "Μημών" (sense name (person) (gloss "Memon") (why "(LXX, supplied.) Of the sons of Bani (2 Esdras 10:29, Ezra 10:29), where the Hebrew has Ramoth (Jeremoth). The Greek gives a different name, so the English follows the Greek: Memon. Indeclinable. For the owner.")))
 
 (lemma "μήν" (sense month (gloss "month" "months") (why "(LXX, supplied.) A month (Genesis 7:11; 8:4-5, 13-14; Luke 1:24, 26). The table's lemma is \"μήν (II)\", to keep it apart from the particle μήν (Hebrews 6:14), which will be its own entry or sense.")))
@@ -933,6 +1007,10 @@
 
 (lemma "μικρότης" (sense smallness (gloss "smallness") (why "(LXX, supplied.) Smallness, littleness (μικρός \"small\"): Ἡ μικρότης μου παχυτέρα τῆς ὀσφύος τοῦ πατρός μου (3 Kingdoms 12:10; 12:24r), Rehoboam's boast, my smallness thicker than my father's loin.")))
 
+(lemma "Μίλητος" (sense name (gloss "Miletus") (why "(LXX, supplied.) The Ionian city: ἔρια ἐκ Μειλήτου (Ezekiel 27:18), wool from Miletus, where the Hebrew has \"white wool\" (tsachar). The Greek names a city, so the English follows the Greek: Miletus, as in Acts 20:15, 17 and 2 Timothy 4:20 (Μίλητος, the lemma kept in the New Testament spelling; Swete prints Μείλητος).")))
+
+(lemma "μίλτος" (sense vermilion (gloss "vermilion") (why "(LXX, supplied.) Red earth, red paint: κεχρισμένα ἐν μίλτῳ (Jeremiah 22:14), the king's paneled house. \"Vermilion\" for the red pigment.")))
+
 (lemma "μιμνῄσκω" (sense remember (voice active) (genitive "") (gloss "remember" "remembered" "remembers" "remembering") (why "Middle/passive: to remember (Exodus 20:8 Μνήσθητι).")))
 
 (lemma "Μιναῖος" (sense name (person) (gloss "Meunite" "Meunites") (why "(LXX, supplied.) καὶ τοὺς Μιναίους οὓς εὕροσαν ἐκεῖ (1 Chronicles 4:41), the people the Hebrew calls the Meunim. Greek Μιναῖος, the Minaean, is recognizably the same name; traditional English Meunite. For the owner.")))
@@ -940,6 +1018,8 @@
 (lemma "Μισά" (sense name (person) (gloss "Mesha") (why "(LXX, supplied.) A Benjaminite (1 Chronicles 8:9), the Hebrew Mesha. Greek Μισά, indeclinable; the same name, traditional English Mesha. Μωσά is Mesha too.")))
 
 (lemma "Μισαδαί" (sense name (gloss "Misadai") (why "(LXX, supplied.) A son of Uzziel (Ἀζιήλ), cousin of Aaron, who with Elzaphan carried out Nadab and Abihu (Leviticus 10:4). The Hebrew has Mishael; the Greek gives another name, Μισαδαί, so the English follows the Greek (rule 8). Open for the owner.")))
+
+(lemma "Μισάχ" (sense name (person) (gloss "Meshach") (why "(LXX, supplied.) The Babylonian name the chief eunuch gave Mishael: τῷ Μισαὴλ Μισάχ (Daniel 1:7 Old Greek); Theodotion spells it Μεισάχ, read as this lemma by a form row. Indeclinable; traditional English Meshach.")))
 
 (lemma "μισοπόνηρος" (sense evil-hating (gloss "evil-hating") (why "(LXX, supplied.) Hating evil (μισέω + πονηρός): μισοπόνηρον ... δίκην (Esther E:4), the justice of God that hates evil.")))
 
@@ -989,6 +1069,8 @@
 
 (lemma "μνηστεύω" (sense espouse (gloss "espouse" "espoused" "espouses" "espousing") (why "To woo, betroth; the middle, to engage a woman to oneself: ὅστις μεμνήστευται γυναῖκα καὶ οὐκ ἔλαβεν αὐτήν (Deuteronomy 20:7); Matthew 1:18 and Luke 1:27 ἐμνηστευμένη, of Mary. \"Espouse\" keeps it apart from καθομολογέω \"betroth\" (Exodus 21:8); its negative ἀμνήστευτος is \"unbetrothed\".")))
 
+(lemma "μογιλάλος" (sense tongue-tied (gloss "tongue-tied") (why "(LXX, supplied.) Speaking with difficulty: τρανὴ ἔσται γλῶσσα μογιλάλων (Isaiah 35:6); Mark 7:32 κωφὸν καὶ μογιλάλον, the same word. \"Tongue-tied\" keeps it apart from ψελλίζω \"stammer\" and βραδύγλωσσος.")))
+
 (lemma "Μοδεδειά" (sense name (person) (gloss "Modedia") (why "(LXX, supplied.) Of the sons of Bani (2 Esdras 10:34, Ezra 10:34), where the Hebrew has Maadai. The Greek gives a different name, so the English follows the Greek: Modedia (ει as i). Indeclinable. For the owner.")))
 
 (lemma "Μοζέ" (sense name (gloss "Mizzah") (why "(LXX, supplied.) A son of Reuel, Esau's grandson, and a chief (Genesis 36:13, 17), Greek Μοζέ; traditional English Mizzah.")))
@@ -996,6 +1078,10 @@
 (lemma "Μοήλ" (sense name (person) (gloss "Moel") (why "(LXX, supplied.) The father of Eleazar and Kish (1 Chronicles 23:21 υἱοὶ Μοήλ· Ἐλεαζὰρ καὶ Κείς), where the Hebrew has Mahli, as Μοολεί in the same verse: the Greek here lacks the λ of the name and its last syllable, a different form, so the English follows it (rule 8), transliterated. Indeclinable. For the owner.")))
 
 (lemma "μοιχαλίς" (sense adulteress (person) (gloss "adulteress" "adulteresses") (why "(LXX form supplied.) An adulteress: ὁ δὲ κατέχων μοιχαλίδα ἄφρων καὶ ἀσεβής (Proverbs 18:22a); Romans 7:3; Matthew 12:39 γενεὰ ... μοιχαλίς.")))
+
+(lemma "μοιχάομαι" (sense be-adulterous (intransitive) (verb "be adulterous" "was adulterous" "been adulterous") (gloss "be adulterous" "am adulterous" "is adulterous" "are adulterous" "was adulterous" "were adulterous" "been adulterous" "being adulterous") (why "To commit adultery, the deponent beside μοιχεύω: ἐν οἷς ἐμοιχᾶτο (Jeremiah 3:8; 5:7; 7:9; 9:2; 23:14); Matthew 5:32; Mark 10:11. \"Be adulterous\" keeps it apart from μοιχεύω \"commit adultery\" and the nouns μοιχός \"adulterer\", μοιχαλίς \"adulteress\". For the owner: the New Testament may want one English for both verbs.")))
+
+(lemma "μοιχεία" (sense adultery (gloss "adultery" "adulteries") (why "(LXX form supplied.) Adultery, the noun of μοιχεύω \"commit adultery\": ἡ μοιχεία σου καὶ χρεμετισμός σου (Jeremiah 13:27); Matthew 15:19; John 8:3.")))
 
 (lemma "μοιχεύω"(sense commit-adultery (gloss "commit adultery" "committed adultery" "commits adultery" "committing adultery") (why "To commit adultery.")))
 
@@ -1011,7 +1097,11 @@
 
 (lemma "μολόχη" (sense mallow (gloss "mallow" "mallows") (why "(LXX, supplied.) The mallow, a plant that wilts in heat: ὥσπερ μολόχη ἐν καύματι (Job 24:24).")))
 
+(lemma "μόλυνσις" (sense pollution (gloss "pollution") (why "(LXX, supplied.) A staining, defiling (μολύνω \"stain\"): τὸ πρᾶγμα τῆς μολύνσεως ταύτης (Jeremiah 44:4). \"Pollution\" because μίασμα has \"defilement\" and μολύνω \"stain\".")))
+
 (lemma "μολύνω" (sense stain (gloss "stain" "stained" "stains" "staining") (why "To stain, soil, defile (Genesis 37:31, ἐμόλυναν τὸν χιτῶνα αἵματι, \"they stained the tunic with blood\"; 1 Corinthians 8:7; Revelation 3:4; 14:4). \"Stain\" keeps it apart from μιαίνω \"defile\".")))
+
+(lemma "μολυσμός" (sense contamination (gloss "contamination" "contaminations") (why "A staining, defilement (μολύνω \"stain\"): ἀπὸ τῶν προφητῶν Ἰερουσαλὴμ ἐξῆλθεν μολυσμός (Jeremiah 23:15); 2 Corinthians 7:1 ἀπὸ παντὸς μολυσμοῦ σαρκὸς καὶ πνεύματος. \"Contamination\" because μίασμα has \"defilement\" and μόλυνσις \"pollution\".")))
 
 (lemma "Μολχά" (sense name (person) (gloss "Maacah") (why "(LXX, supplied.) The wife of the father of Gibeon (1 Chronicles 8:29 ὄνομα γυναικὶ αὐτοῦ Μολχά). Greek Μολχά, indeclinable, the Hebrew Maacah with an added λ (Μααχά elsewhere); read as the same name, traditional English Maacah. For the owner.")))
 (lemma "Μολχόλ" (sense name (gloss "Molchol") (why "(LXX, supplied.) τῷ Μολχὸλ βδελύγματι υἱῶν Ἀμμών (4 Kingdoms 23:13), where the Hebrew has Milcom; the Greek gives another name, so the English follows the Greek: Molchol. Indeclinable. For the owner.")))
@@ -1075,7 +1165,11 @@
 
 (lemma "Μοσωβάβ" (sense name (person) (gloss "Meshobab") (why "(LXX, supplied.) A Simeonite chief (1 Chronicles 4:34), the Hebrew Meshobab. Greek Μοσωβάβ, indeclinable; traditional English Meshobab.")))
 
+(lemma "μοτόω" (sense bandage-up (verb "bandage up" "bandaged up" "bandaged up") (gloss "bandage up" "bandaged up" "bandages up" "bandaging up") (why "(LXX, supplied.) To dress a wound with lint (μοτός): πατάξει καὶ μοτώσει ἡμᾶς (Hosea 6:1). \"Bandage up\" because τελαμών has \"bandage\" and ἀποδέω \"bind up\".")))
+
 (lemma "Μουχαῖος" (sense name (person) (gloss "Muchaeus") (why "(LXX, supplied.) The ruler who answers the king about Vashti (Esther 1:16, 21), where the Hebrew has Memucan. Declined. The Greek gives a different name, so the English transliterates it.")))
+
+(lemma "Μοχατεί" (sense name (person) (gloss "Maacathite") (why "(LXX, supplied.) Ἰεζονίας υἱὸς τοῦ Μοχατεί (Jeremiah 40:8), the Hebrew \"son of the Maacathite\". Greek Μοχατεί, indeclinable, the gentilic in Greek letters (Swete's ει); traditional English Maacathite.")))
 
 (lemma "μοχθέω" (sense endure-hardship (intransitive) (actor person) (verb "endure hardship" "endured hardship" "endured hardship") (gloss "endure hardship" "endured hardship" "endures hardship" "enduring hardship") (why "(LXX, supplied.) To toil, labor hard, the verb of μόχθος \"hardship\": ἐν παντὶ μόχθῳ αὐτοῦ ᾧ μοχθεῖ (Ecclesiastes 1:3 and throughout). \"Endure hardship\" keeps the noun's English, because κοπιάω and πονέω already have \"toil\" and ἐργάζομαι \"work\".")))
 
@@ -1103,6 +1197,10 @@
 (lemma "μυκτηρισμός" (sense derision (gloss "derision") (why "(LXX, supplied.) Derision, sneering (μυκτηρίζω \"deride\", from μυκτήρ \"nostril\"): ἐγενήθημεν εἰς μυκτηρισμόν (2 Esdras 14:4-5, Nehemiah 4:4-5).")))
 
 (lemma "μύλη" (sense molar (gloss "molar" "molars") (why "(LXX, supplied.) A mill; of teeth, the grinders: τὰς μύλας ... καὶ τὰς τομίδας (Proverbs 30:14). \"Molar\" (the grinding tooth) keeps it apart from μύλος \"millstone\" and τομίς \"incisor\".")))
+
+(lemma "μύλων" (sense mill-house (gloss "mill-house" "mill-houses") (why "(LXX, supplied.) A mill-house, the place where grain is ground (μύλος \"mill\"): ἔδωκεν αὐτὸν εἰς οἰκίαν μύλωνος (Jeremiah 52:11), Zedekiah set to grinding.")))
+
+(lemma "μυξωτήρ" (sense nozzle (gloss "nozzle" "nozzles") (why "(LXX, supplied.) Properly a nostril (μύξα \"mucus\"), and so the spout of a lamp: οἱ δύο κλάδοι τῶν ἐλαιῶν οἱ ἐν ταῖς χερσὶν τῶν δύο μυξωτήρων τῶν χρυσῶν (Zechariah 4:12), where the Hebrew has pipes. \"Nozzle\" (itself from \"nose\") keeps the image and the use, and stays apart from μυκτήρ \"nostril\". For the owner: \"nostril\" would be more literal.")))
 
 (lemma "μυρεψικός" (sense perfumers (gloss "perfumer's") (why "(LXX, supplied.) Of the perfumer, prepared by perfumer's art (Exodus 30:25 μύρον μυρεψικόν; 30:35 θυμίαμα μυρεψικόν). Adjective of μυρεψός \"perfumer\"; \"perfumer's\" keeps the link.")))
 
@@ -1134,17 +1232,22 @@
 
 (lemma "μῦς" (sense mouse (gloss "mouse" "mice") (plural "mice") (why "(LXX, supplied.) The mouse, among the unclean creeping things on the ground (Leviticus 11:29).")))
 
+(lemma "μυστήριον" (sense mystery (gloss "mystery" "mysteries") (why "A secret, a hidden thing made known only by revelation: the king's dream in Daniel 2 (περὶ τοῦ μυστηρίου τούτου 2:18; ἀνακαλύπτων μυστήρια 2:28); Matthew 13:11; Romans 16:25; Ephesians 3:3. \"Mystery\" as in the New Testament, so Daniel and Paul read alike.")))
+
 (lemma "Μωάβ" (sense name (gloss "Moab") (why "(LXX, supplied.) The elder daughter's son (Genesis 19:37) and the people and land named after him; traditional English Moab.")))
 
 (lemma "Μωαβίτης" (sense name (person) (gloss "Moabite" "Moabites") (why "(LXX, supplied.) The people descended from Μωάβ (Genesis 19:37 πατὴρ Μωαβιτῶν); traditional English Moabites.")))
 
-(lemma "Μωαβῖτις" (sense name (person) (gloss "Moabitess" "Moabitesses") (why "(LXX, supplied.) The feminine of Μωαβίτης \"Moabite\", a woman of Moab: Ruth ἡ Μωαβεῖτις (Ruth 1:22; 2:2, 6, 21), γυναῖκας Μωαβείτιδας (1:4), Swete's -ει- spelling. Traditional English Moabitess.")))
+(lemma "Μωαβῖτις" (sense name (person) (gloss "Moabitess" "Moabitesses") (why "(LXX, supplied.) The feminine of Μωαβίτης \"Moabite\", a woman of Moab: Ruth ἡ Μωαβεῖτις (Ruth 1:22; 2:2, 6, 21), γυναῖκας Μωαβείτιδας (1:4), Swete's -ει- spelling. Traditional English Moabitess."))
+  (sense land (gloss "Moabitis") (why "(LXX, supplied.) The feminine used of the country, ἡ Μωαβῖτις (χώρα), the Moabite land, in a list of lands: καὶ τὴν Ἰδουμαίαν καὶ τὴν Μωαβεῖτιν καὶ τοὺς υἱοὺς Ἀμμών (Jeremiah 25:21); Isaiah 15:1. \"Moabitess\" would make it a woman. English keeps the Greek form, as Ἰδουμαία \"Idumea\" beside it; Μωάβ is \"Moab\". A gloss for the owner to confirm.")))
 
 (lemma "Μωαλδά" (sense name (gloss "Moladah") (why "(LXX, supplied.) A town of Simeon (1 Chronicles 4:28), the Hebrew Moladah. Greek Μωαλδά, indeclinable; traditional English Moladah, as Μωλαδά (Joshua 15:26).")))
 
 (lemma "Μωδάδ" (sense name (gloss "Medad") (why "(LXX, supplied.) The second of the two men who prophesied in the camp (Numbers 11:26-27). Swete's Μωδάδ is the same name as the Hebrew Medad; traditional English Medad.")))
 
 (lemma "Μωήλ" (sense name (person) (gloss "Molid") (why "(LXX, supplied.) A son of Abishur and Abihail (1 Chronicles 2:29 καὶ τὸν Μωήλ). Greek Μωήλ, indeclinable, the Hebrew Molid without its last letter: read as the same name, traditional English Molid. For the owner: a transliteration, Moel, could be argued.")))
+
+(lemma "μωκάομαι" (sense make-sport-of (verb "make sport of" "made sport of" "made sport of") (gloss "make sport of" "made sport of" "makes sport of" "making sport of") (why "(LXX, supplied.) To mock, make a jest of (μῶκος \"mockery\"): μάταιά ἐστιν, ἔργα μεμωκημένα (Jeremiah 51:18), of idols. \"Make sport of\" because ἐμπαίζω has \"mock\", καταμωκάομαι \"scoff\", καταπαίζω \"jeer\", ὀνειδίζω \"taunt\" and ἐκγελάω \"ridicule\".")))
 
 (lemma "Μωλά" (sense name (gloss "Mola") (why "(LXX, supplied.) On Naphtali's border (Joshua 19:33), where the Hebrew has \"the oak (Allon)\". The Greek gives a different name, so it is transliterated, Mola. Indeclinable. For the owner.")))
 
@@ -1162,12 +1265,22 @@
 
 (lemma "Μωουλαθεί" (sense name (gloss "Meholathite") (why "(LXX, supplied.) The clan name of Barzillai, father of the husband of Saul's daughter (2 Kingdoms 21:8 τῷ Σερεὶ υἱῷ Βερζελλεὶ τῷ Μωουλαθεί). Greek Μωουλαθεί, indeclinable: the Hebrew Meholathite; traditional English Meholathite.")))
 
+(lemma "Μωραθείτης" (sense name (person) (gloss "Morasthite") (why "(LXX, supplied.) Μειχαίας ὁ Μωραθείτης (Jeremiah 26:18), Micah the man of Moresheth (Micah 1:1 τὸν τοῦ Μωρασθεί). Declined gentilic; the same name as the Hebrew, traditional English (KJV) Morasthite. For the owner: modern Bibles write Moreshite or \"of Moresheth\".")))
+
 (lemma "μωραίνω" (sense make-foolish (verb "make foolish" "made foolish" "made foolish") (gloss "make foolish" "made foolish" "makes foolish" "making foolish") (why "To make foolish (μωρός \"foolish\"); passive, to be made foolish, act foolishly: David's ὅτι ἐμωράνθην σφόδρα (2 Kingdoms 24:10); Romans 1:22 ἐμωράνθησαν; 1 Corinthians 1:20. It shares \"foolish\" with μωρός, its own root.")))
+
+(lemma "Μωρασθεί" (sense name (gloss "Moresheth") (why "(LXX, supplied.) Micah's home, Μειχαίαν τὸν τοῦ Μωρασθεί (Micah 1:1), \"Micah the Morasthite\", of Moresheth(-gath); the article τοῦ makes it \"the [one] of Moresheth\". Indeclinable.")))
+
+(lemma "μωρεύω" (sense befool (gloss "befool" "befooled" "befools" "befooling") (why "(LXX, supplied.) To make foolish, turn to folly (μωρός \"foolish\"): καὶ τὴν βουλὴν αὐτῶν μωρεύων (Isaiah 44:25), befooling their counsel. \"Befool\" keeps it apart from μωραίνω \"make foolish\", a different verb from the same root.")))
 
 (lemma "μωρός" (sense foolish (gloss "foolish") (why "Foolish, dull: λαὸς μωρὸς καὶ οὐχὶ σοφός (Deuteronomy 32:6); Matthew 7:26; 25:2; 1 Corinthians 1:25, 27. (LXX form supplied.)")))
 
 (lemma "Μωσά" (sense name (person) (gloss "Mesha") (why "(LXX, supplied.) The king of Moab who paid tribute and rebelled, Καὶ Μωσὰ βασιλεὺς Μωάβ (4 Kingdoms 3:4). Greek Μωσά, indeclinable, recognizably the Hebrew Mesha; traditional English Mesha (shared with Μασσηέ, a place, Genesis 10:30). For the owner: the Greek vowels differ.")))
 
 (lemma "Μωϋσῆς"(sense name (gloss "Moses") (why "Traditional English form; Swete spells Μωυσῆς and Μωσῆς.")))
+
+(lemma "Μωφάζ" (sense name (gloss "Uphaz") (why "(LXX, supplied.) Where gold comes from: χρυσίον Μωφάζ (Jeremiah 10:9), the Hebrew \"from Uphaz\", whose preposition the Greek has run into the name. Indeclinable; recognizably the same name, traditional English Uphaz. For the owner.")))
+
+(lemma "Μωφάς" (sense name (gloss "Mephaath") (why "(LXX, supplied.) ἐπὶ ... Μωφάς (Jeremiah 48:21), the Hebrew Mephaath in Moab; Greek Μωφάς, indeclinable, recognizably the same name, as Μαιφάαθ: traditional English Mephaath. Kept apart from Μωφάζ \"Uphaz\".")))
 
 (lemma "Μωχά" (sense name (gloss "Maacah") (why "(LXX, supplied.) Son of Nahor and Reumah (Genesis 22:24); the Greek form of the Hebrew Maacah. Traditional English Maacah.")))

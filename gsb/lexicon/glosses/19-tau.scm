@@ -26,9 +26,13 @@
 
 (lemma "Ταιβάθα" (sense name (gloss "Jotbathah") (why "(LXX, supplied.) A station of the wandering, a land of torrents of water (Deuteronomy 10:7, ἀπὸ Γαδγὰδ εἰς Ταιβάθα). Greek Ταιβάθα, indeclinable, a spelling of the Hebrew Jotbathah; traditional English Jotbathah.")))
 
+(lemma "ταινία" (sense slat (gloss "slat" "slats") (why "(LXX, supplied.) A band, a narrow strip: ταινίαι σανίδων κυπαρίσσου (Ezekiel 27:5), strips of cypress planks for Tyre the ship. \"Slat\" because σύστρεμμα has \"band\" and ἐκδύω \"strip\".")))
+
 (lemma "τάγμα" (sense division (gloss "division" "divisions") (why "(LXX, supplied.) A body drawn up in order (τάσσω), a division of the camp: κατὰ τάγμα, \"according to division\" (Numbers 2:2); τάγμα παρεμβολῆς Ἰούδα, \"division of encampment of Judah\" (2:3, 10, 18, 25); 1 Corinthians 15:23 ἕκαστος ἐν τῷ ἰδίῳ τάγματι. \"Division\" keeps it apart from τάξις \"rank\".")))
 
-(lemma "τακτός" (sense prescribed (gloss "prescribed") (why "(LXX form supplied.) Ordered, fixed: εἰς χρόνον γὰρ τακτὸν ἡτοίμαστο πεσεῖν (Job 12:5); Acts 12:21 τακτῇ δὲ ἡμέρᾳ. \"Prescribed\" because its verb τάσσω has \"appoint\" and ἐρείδω \"fix\".")))
+(lemma "τακτικός" (sense marshal (person) (gloss "marshal" "marshals") (why "(LXX, supplied.) One who sets things in order (τάσσω \"appoint\"), used as a noun of the three officers over the satraps: καὶ ἐπάνω αὐτῶν τακτικοὺς τρεῖς (Daniel 6:2 Theodotion; 6:4, 6). \"Marshal\", one who orders ranks, because τριστάτης has \"officer\".")))
+
+(lemma "τακτός"(sense prescribed (gloss "prescribed") (why "(LXX form supplied.) Ordered, fixed: εἰς χρόνον γὰρ τακτὸν ἡτοίμαστο πεσεῖν (Job 12:5); Acts 12:21 τακτῇ δὲ ἡμέρᾳ. \"Prescribed\" because its verb τάσσω has \"appoint\" and ἐρείδω \"fix\".")))
 
 (lemma "ταλαιπωρέω" (sense be-miserable (intransitive) (verb "be miserable" "was miserable" "been miserable") (gloss "be miserable" "am miserable" "is miserable" "are miserable" "was miserable" "were miserable" "been miserable" "being miserable") (why "(LXX form supplied.) To suffer hardship, be wretched (ταλαιπωρία \"misery\"): ἐταλαιπώρησα καὶ κατεκάμφθην ἕως τέλους (Psalm 37:7); James 4:9 ταλαιπωρήσατε. \"Be miserable\" keeps it beside its noun \"misery\"."))
   (sense make-miserable (verb "make miserable" "made miserable" "made miserable") (gloss "make miserable" "made miserable" "makes miserable" "making miserable") (why "(LXX sense.) Transitive, to bring misery on someone: ἀπὸ προσώπου ἀσεβῶν τῶν ταλαιπωρησάντων με (Psalm 16:9). The form row ταλαιπωρησάντων carries it.")))
@@ -39,12 +43,18 @@
 
 (lemma "τάλαντον" (sense talent (gloss "talent" "talents") (why "A talent, the largest weight and sum of money (Matthew 18:24; 25:15-28): the lampstand and its vessels weigh τάλαντον χρυσίου καθαροῦ, \"talent of pure gold\" (Exodus 25:39; 38:24-27).")))
 
-(lemma "Τάμαλ" (sense name (gloss "Tamal") (why "(LXX, supplied.) ἄνδρες Ἁραμὰ καὶ Τάμαλ (2 Esdras 17:30), where the Hebrew has Geba (2:26 Γάβαα). The Greek gives a different name, so it is transliterated: Tamal. For the owner.")))
+(lemma "τάλας" (sense miserable (gloss "miserable") (why "(LXX, supplied.) Wretched, miserable, in a cry of woe: Ὦ τάλας ἐγώ (Isaiah 6:5). \"Miserable\" keeps it apart from ταλαίπωρος \"wretched\", its compound (Romans 7:24 Ταλαίπωρος ἐγὼ ἄνθρωπος).")))
 
-(lemma "ταμιεύω" (sense store-up (verb "store up" "stored up" "stored up") (gloss "store up" "stored up" "stores up" "storing up") (why "(LXX, supplied.) To be steward (ταμίας), keep in store, dispense with care: σοφὸς δὲ ταμιεύεται κατὰ μέρος (Proverbs 29:11), the wise man keeps his anger back part by part. \"Store up\" because θησαυρίζω has the treasure-words.")))
+(lemma "Τάμαλ"(sense name (gloss "Tamal") (why "(LXX, supplied.) ἄνδρες Ἁραμὰ καὶ Τάμαλ (2 Esdras 17:30), where the Hebrew has Geba (2:26 Γάβαα). The Greek gives a different name, so it is transliterated: Tamal. For the owner.")))
+
+(lemma "ταμίας" (sense storekeeper (person) (gloss "storekeeper" "storekeepers") (why "(LXX, supplied.) A steward of stores, treasurer: πρὸς Σομνὰν τὸν ταμίαν (Isaiah 22:15), Shebna over the house. \"Storekeeper\" keeps it apart from οἰκονόμος \"steward\" and γαζοφύλαξ \"treasurer\".")))
+
+(lemma "ταμιεύω"(sense store-up (verb "store up" "stored up" "stored up") (gloss "store up" "stored up" "stores up" "storing up") (why "(LXX, supplied.) To be steward (ταμίας), keep in store, dispense with care: σοφὸς δὲ ταμιεύεται κατὰ μέρος (Proverbs 29:11), the wise man keeps his anger back part by part. \"Store up\" because θησαυρίζω has the treasure-words.")))
 
 (lemma "Ταμμάμ" (sense name (person) (gloss "Tammam") (why "(LXX, supplied.) A gatekeeper (1 Chronicles 9:17), where the Hebrew has Talmon. The Greek gives a different name, so the English follows the Greek: Tammam. Indeclinable. For the owner.")))
-(lemma "Τάναχ" (sense name (gloss "Tahan") (why "(LXX, supplied.) A son of Ephraim (Numbers 26:35), Greek Τάναχ, standing where the Hebrew has Tahan: a spelling of the same name, so traditional English Tahan (not the city Taanach).")))
+(lemma "Ταναθάν" (sense name (person) (gloss "Tartan") (why "(LXX, supplied.) The Assyrian commander who took Ashdod: ὅτε εἰσῆλθεν Ταναθὰν εἰς Ἄζωτον (Isaiah 20:1), the Hebrew Tartan (a title, kept as a name as the KJV does). Greek Ταναθάν, indeclinable, another spelling of the name 4 Kingdoms 18:17 spells Θανθάν: traditional English Tartan, as there. For the owner.")))
+
+(lemma "Τάναχ"(sense name (gloss "Tahan") (why "(LXX, supplied.) A son of Ephraim (Numbers 26:35), Greek Τάναχ, standing where the Hebrew has Tahan: a spelling of the same name, so traditional English Tahan (not the city Taanach).")))
 
 (lemma "Ταναχεί" (sense name (gloss "Tahanite") (why "(LXX, supplied.) The clan of Tahan (Τάναχ), δῆμος ὁ Ταναχεί (Numbers 26:35); traditional English Tahanites.")))
 
@@ -101,11 +111,19 @@
 
 (lemma "ταφή" (sense burial (gloss "burial" "burials") (why "(LXX form supplied.) Burial, the rites of burial (Genesis 50:3, the days of the burial; Matthew 27:7). Kept apart from τάφος \"tomb\".")))
 
-(lemma "τάφος" (sense grave (gloss "grave" "graves") (why "A burial, a grave (Genesis 23:4, 20, κτῆσιν τάφου; Matthew 23:27; 27:61). \"Grave\" keeps it apart from μνημεῖον \"tomb\".")))
+(lemma "Τάφναι" (sense name (plural "Tahpanhes") (gloss "Tahpanhes") (why "(LXX, supplied.) καὶ ἐν Τάφναις συσκοτάσει ἡ ἡμέρα (Ezekiel 30:18), declined as a feminine plural (dative), where Jeremiah has the indeclinable Ταφνάς. The Hebrew Tehaphnehes, Tahpanhes: the same name, so traditional English Tahpanhes, as for Ταφνάς. No New Testament form.")))
+
+(lemma "Ταφνάς" (sense name (gloss "Tahpanhes") (why "(LXX, supplied.) The Egyptian frontier city where the Judeans fled with Jeremiah: εἰσῆλθαν εἰς Ταφνάς (Jeremiah 43:7-9; 2:16; 44:1). Greek Ταφνάς, indeclinable, the Hebrew Tahpanhes: the same name, traditional English Tahpanhes.")))
+
+(lemma "τάφος"(sense grave (gloss "grave" "graves") (why "A burial, a grave (Genesis 23:4, 20, κτῆσιν τάφου; Matthew 23:27; 27:61). \"Grave\" keeps it apart from μνημεῖον \"tomb\".")))
 
 (lemma "Ταφού" (sense name (gloss "Tappuah") (why "(LXX, supplied.) ἀπὸ Ταφού (Joshua 16:8), the Hebrew Tappuah. Greek Ταφού, indeclinable; traditional English Tappuah (as Ἀταφούτ, Joshua 12:17).")))
 
-(lemma "τάχος" (sense speed (gloss "speed" "speeds") (why "Quickness, speed; the accusative τὸ τάχος used as an adverb, \"with speed\" (Exodus 32:7, Βάδιζε τὸ τάχος ἐντεῦθεν); ἐν τάχει \"with speed\" (Luke 18:8; Acts 12:7). The noun of ταχύς \"quick\". (LXX form supplied.)")))
+(lemma "τάφρος" (sense moat (gloss "moat" "moats") (why "(LXX, supplied.) A ditch, moat: τὴν γῆν τοῦ Νεβρὼδ ἐν τῇ τάφρῳ αὐτῆς (Micah 5:6).")))
+
+(lemma "ταχινός" (sense swift (gloss "swift") (why "(LXX, supplied.) Swift, quick: πόδες ... ταχινοὶ ἐκχέαι αἷμα (Isaiah 59:7); 2 Peter 1:14; 2:1 ταχινή. \"Swift\" because ταχύς has \"quick\".")))
+
+(lemma "τάχος"(sense speed (gloss "speed" "speeds") (why "Quickness, speed; the accusative τὸ τάχος used as an adverb, \"with speed\" (Exodus 32:7, Βάδιζε τὸ τάχος ἐντεῦθεν); ἐν τάχει \"with speed\" (Luke 18:8; Acts 12:7). The noun of ταχύς \"quick\". (LXX form supplied.)")))
 
 (lemma "ταχύνω" (sense hurry (gloss "hurry" "hurried" "hurries" "hurrying") (why "(LXX, supplied.) To make haste, hurry (Genesis 18:7 ἐτάχυνεν τοῦ ποιῆσαι αὐτό). From ταχύς \"quick\"; kept apart from σπεύδω \"hasten\" (18:6).")))
 
@@ -118,7 +136,10 @@
     (why "τε ... καί, \"both ... and\" (Genesis 2:25; 3:8)."))
   (sense and
     (gloss "and")
-    (why "τε alone, a light \"and\" joining a clause (Genesis 2:20). It shares \"and\" with καί; the alignment shows which.")))
+    (why "τε alone, a light \"and\" joining a clause (Genesis 2:20). It shares \"and\" with καί; the alignment shows which."))
+  (sense name-te
+    (gloss "Te")
+    (why "Ezekiel 39:11 only: κληθήσεται Τὸ τέ, the name given to the burial place, as Swete prints it (scan checked, leaf 494; 39:15 has τὸ γαί). Not the particle: rendered as the name the Greek gives, \"The Te\". Chosen by word override. Owner question.")))
 
 (lemma "τείνω" (sense strain (gloss "strain" "strained" "strains" "straining") (why "(LXX, supplied.) To stretch tight, of a bow: τείνοντες τόξον (1 Chronicles 5:18; 8:40), drawing the bow. \"Strain\" keeps it apart from its compound ἐπιτείνω \"stretch\", κάμπτω \"bend\" and σπάω \"draw\".")))
 
@@ -177,6 +198,8 @@
 
 (lemma "Τεμά" (sense name (gloss "Tema") (why "(LXX, supplied.) A Levite town of Judah (Joshua 21:14 καὶ τὴν Τεμὰ καὶ τὰ ἀφωρισμένα αὐτῇ), where the Hebrew has Eshtemoa. The Greek gives a different, shorter name, so the English follows it (rule 8). Not Θαιμάν \"Teman\". For the owner: perhaps (Esh)temoa shortened. Indeclinable.")))
 
+(lemma "τέμενος" (sense precinct (gloss "precinct" "precincts") (why "(LXX, supplied.) A piece of ground cut off (τέμνω \"cut\") and set apart for a god, a sacred precinct; the idol shrines of Israel: συντριβήσονται τὰ θυσιαστήρια ὑμῶν καὶ τὰ τεμένη ὑμῶν (Ezekiel 6:4, 6).")))
+
 (lemma "τέμνω"(sense cut (verb "cut" "cut" "cut") (gloss "cut" "cuts" "cutting") (why "To cut (Exodus 39:3 ἐτμήθη τὰ πέταλα τοῦ χρυσίου τρίχες, the gold plates cut into threads, \"hairs\"). The simple verb of περιτέμνω and the -τομέω compounds; κατακόπτω is \"cut down\", ἐκκόπτω \"cut off\". (LXX form supplied.)")))
 
 (lemma "τέρας" (sense wonder (gloss "wonder" "wonders") (why "A portent, wonder (Exodus 7:3 τὰ σημεῖά μου καὶ τὰ τέρατα; 7:9 σημεῖον ἢ τέρας; Acts 2:19, 22, 43, \"signs and wonders\"). Kept apart from σημεῖον \"sign\".")))
@@ -191,7 +214,9 @@
 
 (lemma "τέλος" (sense end (gloss "end" "ends") (why "End, goal, completion (Genesis 46:4 εἰς τέλος, \"into end\"; Matthew 10:22; 24:6; Romans 10:4). It shares \"end\" with τελευτή, the end of life: English has no second plain word; the alignment shows which Greek word stands behind it.")) (sense levy (gloss "levy" "levies") (why "A due paid, a tax or toll (Matthew 17:25 τέλη ἢ κῆνσον; Romans 13:7): the Lord's levy taken from the spoil of Midian, one in five hundred (Numbers 31:28 ἀφελεῖτε τέλος Κυρίῳ; 31:37-41). \"Levy\" because \"end\" would say the opposite of a share paid; chosen by word override.")))
 
-(lemma "τερπνός" (sense delightful (gloss "delightful") (why "(LXX, supplied.) Pleasant, delightful (τέρπω \"delight\"): λάβετε ψαλμὸν ... ψαλτήριον τερπνὸν μετὰ κιθάρας (Psalm 80:3). \"Delightful\" keeps it apart from τρυφή \"delight\" and τερπνότης \"loveliness\".")))
+(lemma "τέρετρον" (sense auger (gloss "auger" "augers") (why "(LXX, supplied.) A borer, auger: ἐν τερέτρῳ ἔστησεν αὐτό (Isaiah 44:12), the smith's tools.")))
+
+(lemma "τερπνός"(sense delightful (gloss "delightful") (why "(LXX, supplied.) Pleasant, delightful (τέρπω \"delight\"): λάβετε ψαλμὸν ... ψαλτήριον τερπνὸν μετὰ κιθάρας (Psalm 80:3). \"Delightful\" keeps it apart from τρυφή \"delight\" and τερπνότης \"loveliness\".")))
 
 (lemma "τερπνότης" (sense loveliness (gloss "loveliness" "lovelinesses") (why "(LXX, supplied.) Delightfulness, pleasantness (τερπνός, τέρπω \"gratify\"): τοῦ θεωρεῖν με τὴν τερπνότητα τοῦ κυρίου (Psalm 26:4). \"Loveliness\" because ἡδύς has \"pleasant\", τρυφή \"delight\" and προσφιλής \"lovely\" (an adjective, the nearest English).")))
 
@@ -240,17 +265,22 @@
     (gloss "four-footed")
     (why "Four-footed; as a noun, a quadruped (Genesis 1:24; Acts 10:12; Romans 1:23).")))
 
-(lemma "τετράς" (sense fourth-day (dative "on") (gloss "fourth day" "fourth days") (why "(LXX, supplied.) The number four; in dates, the fourth day: Ψαλμὸς τῷ Δαυείδ, τετράδι σαββάτων (Psalm 93:1, title), the fourth day of the week, as μιᾷ σαββάτων is the first. \"Fourth day\" keeps it apart from τέταρτος \"fourth\"; the dative of time is \"on\".")))
+(lemma "τετράς" (sense fourth-day (dative "on") (gloss "fourth day" "fourth days") (why "(LXX, supplied.) The number four; in dates, the fourth day: Ψαλμὸς τῷ Δαυείδ, τετράδι σαββάτων (Psalm 93:1, title), the fourth day of the week, as μιᾷ σαββάτων is the first. \"Fourth day\" keeps it apart from τέταρτος \"fourth\"; the dative of time is \"on\"."))
+  (sense fourth (gloss "fourth") (why "(LXX sense, supplied.) Of a fast named by its month: Νηστεία ἡ τετρὰς καὶ νηστεία ἡ πέμπτη (Zechariah 8:19), beside the ordinals πέμπτη, ἑβδόμη, δεκάτη, the fast of the fourth month (no day is meant, so \"fourth day\" would be false). It shares \"fourth\" with τέταρτος, as English has no other ordinal; the alignment shows the Greek word. Chosen by its form row.")))
 
 (lemma "τετράστιχος" (sense four-rowed (gloss "four-rowed") (why "(LXX, supplied.) Of four rows (τέσσαρες + στίχος \"row\"): ὕφασμα κατάλιθον τετράστιχον \"weaving set with stones, four-rowed\" (Exodus 28:17; 36:17).")))
 
-(lemma "τέχνη" (sense craft (gloss "craft" "crafts") (why "Craft, art, skill of hand (Acts 17:29; 18:3; Revelation 18:22): ἔργον λιθουργικῆς τέχνης \"work of stoneworking craft\" (Exodus 28:11). \"Craft\" keeps it apart from ἔργον \"work\".")))
+(lemma "τεχνάζω" (sense use-craft (verb "use craft" "used craft" "used craft") (gloss "use craft" "used craft" "uses craft" "using craft") (why "(LXX, supplied.) To contrive by art, use craft (τέχνη \"craft\"): ἴδετε, τεχνάσασθε, οἱ πλανώμενοι (Isaiah 46:5). \"Use craft\" keeps it apart from μηχανεύομαι \"contrive\", μηχανάομαι \"devise\" and μεθοδεύω \"scheme\", and keeps the τέχνη of the Greek.")))
+
+(lemma "τέχνη"(sense craft (gloss "craft" "crafts") (why "Craft, art, skill of hand (Acts 17:29; 18:3; Revelation 18:22): ἔργον λιθουργικῆς τέχνης \"work of stoneworking craft\" (Exodus 28:11). \"Craft\" keeps it apart from ἔργον \"work\".")))
 
 (lemma "τεχνίτης" (sense craftsman (person) (plural "craftsmen") (gloss "craftsman" "craftsmen") (why "One who practices a craft (τέχνη), a craftsman: the carved image, ἔργον χειρῶν τεχνιτῶν (Deuteronomy 27:15); Acts 19:24, 38; Hebrews 11:10. (LXX form supplied.)")))
 
 (lemma "τήγανον" (sense pan (gloss "pan" "pans") (why "(LXX, supplied.) A shallow pan for frying or baking (Leviticus 2:5 θυσία ἀπὸ τηγάνου, the grain offering made on a pan). \"Pan\" alone; πυρεῖον \"firepan\" and θυΐσκη \"incense-pan\" are other vessels.")))
 
-(lemma "τήκω" (sense melt (voice active) (intransitive) (gloss "melt" "melted" "melts" "melting") (why "To melt; passive, to melt away, rendered active (Exodus 15:15 ἐτάκησαν, the inhabitants of Canaan melted; 16:21, the manna was melting in the sun; 2 Peter 3:12).")))
+(lemma "Τήθ" (sense name (gloss "Teth") (why "(LXX, supplied.) The Hebrew letter teth, an acrostic letter heading in Lamentations (1:9; 2:9; 3:27; 4:9). Indeclinable; the traditional English letter name.")))
+
+(lemma "τήκω"(sense melt (voice active) (intransitive) (gloss "melt" "melted" "melts" "melting") (why "To melt; passive, to melt away, rendered active (Exodus 15:15 ἐτάκησαν, the inhabitants of Canaan melted; 16:21, the manna was melting in the sun; 2 Peter 3:12).")))
 
 (lemma "τηλαύγημα" (sense bright-spot (plural "bright spots") (gloss "bright spot" "bright spots") (why "(LXX, supplied.) A spot shining from afar, the noun of τηλαυγής \"bright\": ἐὰν δὲ κατὰ χώραν μείνῃ τὸ τηλαύγημα (Leviticus 13:23).")))
 
@@ -267,12 +297,18 @@
     (gloss "keep" "kept" "keeps" "keeping")
     (why "To keep a word or command, hold to it (John 14:15 τὰς ἐντολὰς τὰς ἐμὰς τηρήσετε; 1 John 2:3): τοὺς λόγους μου οὐκ ἐτήρησεν, God of Saul (1 Kingdoms 15:11). \"Watched\" there would say he only looked on. Chosen by word override.")))
 
+(lemma "Τιαδή" (sense name (gloss "Tsade") (why "(LXX, supplied.) The Hebrew letter tsade, an acrostic letter heading in Lamentations (1:18; 2:18; 3:52; 4:18). Indeclinable; the traditional English letter name.")))
+
 (lemma "Τίγρις"
   (sense name
     (gloss "Tigris")
     (why "(LXX, supplied.) The river, by its Greek and traditional English name (Genesis 2:14), where the Hebrew has Hiddekel.")))
 
-(lemma "τιθηνός" (sense fosterer (person) (gloss "fosterer" "fosterers") (why "(LXX, supplied.) One who nurses and rears a child, a nurse of either sex: ὡσεὶ ἄραι τιθηνὸς τὸν θηλάζοντα (Numbers 11:12, Moses of himself). \"Fosterer\" because τροφός has \"nurse\".")))
+(lemma "τιάρα" (sense tiara (gloss "tiara" "tiaras") (why "(LXX, supplied.) A Persian headdress: the three were bound with τὰς τιάρας αὐτῶν ἐπὶ τῶν κεφαλῶν αὐτῶν (Daniel 3:21 Old Greek; Theodotion τιάραις). \"Tiara\" is the Greek word in English, in its old sense of a headdress.")))
+
+(lemma "τιθηνέω"(sense foster (gloss "foster" "fostered" "fosters" "fostering") (why "(LXX, supplied.) To nurse, rear, the verb of τιθηνός \"fosterer\": οἱ τιθηνούμενοι ἐπὶ κόκκου (Lamentations 4:5), those reared on scarlet. Kept apart from τρέφω and ἐκτρέφω \"rear\" and τροφεύω \"nurse\".")))
+
+(lemma "τιθηνός"(sense fosterer (person) (gloss "fosterer" "fosterers") (why "(LXX, supplied.) One who nurses and rears a child, a nurse of either sex: ὡσεὶ ἄραι τιθηνὸς τὸν θηλάζοντα (Numbers 11:12, Moses of himself). \"Fosterer\" because τροφός has \"nurse\".")))
 
 (lemma "τίθημι"
   (sense put
@@ -300,11 +336,13 @@
 
 (lemma "τιμωρέω" (sense punish (gloss "punish" "punished" "punishes" "punishing") (why "To punish: πανοῦργος ἰδὼν πονηρὸν τιμωρούμενον (Proverbs 22:3); Acts 22:5, 26:11. The verb of τιμωρία \"punishment\". Kept apart from ἐκδικέω \"avenge\" and τίνω \"pay\".")))
 
-(lemma "τιμωρία" (sense punishment (gloss "punishment" "punishments") (why "Penalty, retribution: τιμωρίαι ὤμοις ἀφρόνων (Proverbs 19:29), τὰς τιμωρίας ἀμφοτέρων (24:22); Hebrews 10:29 πόσῳ χείρονος ... τιμωρίας. Kept apart from ἐκδίκησις \"vengeance\"; τιμωρέω is \"punish\".")))
+(lemma "τιμωρία" (sense punishment (gloss "punishment" "punishments") (why "Penalty, retribution: τιμωρίαι ὤμοις ἀφρόνων (Proverbs 19:29), τὰς τιμωρίας ἀμφοτέρων (24:22); Hebrews 10:29 πόσῳ χείρονος ... τιμωρίας. Kept apart from ἐκδίκησις \"vengeance\"; τιμωρέω is \"punish\".")) (sense succor (gloss "succor") (why "(LXX, supplied.) Help, aid, the older meaning of τιμωρία (from τιμωρός, a helper or avenger): καὶ παρήγγειλε νηστείαν καὶ δέησιν καὶ τιμωρίαν ζητῆσαι παρὰ τοῦ κυρίου (Daniel 2:18 OG), what Daniel's companions seek from the Lord, where \"punishment\" would misread. Chosen by word override. For the owner: \"help\" is βοήθεια's word elsewhere.")))
 
 (lemma "τίναγμα" (sense jolt (gloss "jolt" "jolts") (why "(LXX, supplied.) A shaking, a shock (τινάσσω): ὁδὸν ἐν τινάγματι φωνάς (Job 28:26), the way for the thunder. \"Jolt\" because σαλεύω, ἀποτινάσσω and ἐκτινάσσω have \"shake\" words and σεισμός \"earthquake\".")))
 
-(lemma "τίνω" (sense pay (middle make-pay) (gloss "pay" "paid" "pays" "paying") (why "To pay a price or penalty: 2 Thessalonians 1:9 οἵτινες δίκην τίσουσιν. Its middle is its own sense, make-pay. Kept apart from ἀποδίδωμι \"repay\", ἀποτίνω \"make good\" and ἀνταποτίνω \"requite\"."))
+(lemma "τινάσσω" (sense brandish (gloss "brandish" "brandished" "brandishes" "brandishing") (why "(LXX, supplied.) To shake, brandish; of grain beaten out: ῥάβδῳ τινάσσεται τὸ μελάνθιον (Isaiah 28:27). \"Brandish\" keeps it apart from σαλεύω, ἐκτινάσσω \"shake off\", ἀποτινάσσω \"shake away\" and ἐλαύνω \"beat out\".")))
+
+(lemma "τίνω"(sense pay (middle make-pay) (gloss "pay" "paid" "pays" "paying") (why "To pay a price or penalty: 2 Thessalonians 1:9 οἵτινες δίκην τίσουσιν. Its middle is its own sense, make-pay. Kept apart from ἀποδίδωμι \"repay\", ἀποτίνω \"make good\" and ἀνταποτίνω \"requite\"."))
   (sense make-pay (verb "make pay" "made pay" "made pay") (gloss "make pay" "made pay" "makes pay" "making pay") (why "(LXX sense.) The middle, to exact payment from, take vengeance on: μὴ εἴπῃς Τίσομαι τὸν ἐχθρόν (Proverbs 20:22), ἐξαίφνης γὰρ τίσονται τοὺς ἀσεβεῖς (24:22). \"Make pay\" keeps the stem of the active \"pay\" and stays apart from ἐκδικέω \"avenge\" and τιμωρέω \"punish\".")))
 
 (lemma "τίς"
@@ -318,7 +356,8 @@
 (lemma "τὶς" (sense one (gloss "one") (why "The indefinite pronoun, someone, anyone, a certain one. Genesis 6:5 πᾶς τις is \"every one\"; it shares \"one\" with the numeral εἷς there, and the alignment shows which. \"Someone\" and \"a certain\" (Luke 10:30) will be their own senses."))
   (sense with-relative (gloss "") (why "The τι of ὅ τι printed apart (the neuter of ὅστις): rendered with ὅ as \"whatever\" (ὅς, sense whatever) and left unrendered itself, as the article is (Exodus 22:9). Chosen by word override."))
   (sense certain (gloss "certain") (why "With a noun, \"certain\", some (Genesis 27:44 ἡμέρας τινάς, \"days certain\"; Luke 10:30 ἄνθρωπός τις; Acts 9:19 ἡμέρας τινάς). Chosen by word override."))
-  (sense anything (gloss "anything") (why "The neuter τι with μή, \"[not] anything\", \"[in] anything\" (Genesis 18:30, 32 Μή τι, κύριε; 20:9 μή τι ἡμάρτομεν): \"one\" there would assert that no one is meant. Shares \"anything\" with οὐδείς/μηδείς after a negation. Chosen by word override.")))
+  (sense anything (gloss "anything") (why "The neuter τι with μή, \"[not] anything\", \"[in] anything\" (Genesis 18:30, 32 Μή τι, κύριε; 20:9 μή τι ἡμάρτομεν): \"one\" there would assert that no one is meant. Shares \"anything\" with οὐδείς/μηδείς after a negation. Chosen by word override."))
+  (sense something (gloss "something") (why "(LXX sense.) The neuter τι as an object in a plain statement or purpose, \"something\": ἵνα τοῦ πλησίον ἀφέλωνταί τι (Isaiah 5:8), δυνατὸν συντελέσασθαί τι (8:8). \"One\" there would read as a person; \"anything\" is kept for the negated and questioned uses. Chosen by word override.")))
 
 (lemma "Τιτάν" (sense name (plural "Titans") (gloss "Titan" "Titans") (why "(LXX, supplied.) εἰς τὴν κοιλάδα τῶν Τιτάνων (2 Kingdoms 5:18, 22), the valley the Hebrew names after the Rephaim: the Greek gives the giants of Greek story, a clearly different name, so the English follows the Greek, Titans. For the owner: traditional English \"valley of Rephaim\".")))
 
@@ -342,7 +381,8 @@
 
 (lemma "τοκάς" (sense breeding (gloss "breeding") (why "(LXX, supplied.) Of female animals, breeding, with young (τίκτω \"bear\"): τεσσεράκοντα χιλιάδες τοκάδες ἵπποι (3 Kingdoms 2:46i), breeding mares.")))
 
-(lemma "τόκος" (sense interest (gloss "interest" "interests") (why "What money brings forth, interest on a loan (Exodus 22:25 οὐκ ἐπιθήσεις αὐτῷ τόκον; Matthew 25:27; Luke 19:23). Kept apart from τοκετός \"childbirth\".")))
+(lemma "τόκος" (sense interest (gloss "interest" "interests") (why "What money brings forth, interest on a loan (Exodus 22:25 οὐκ ἐπιθήσεις αὐτῷ τόκον; Matthew 25:27; Luke 19:23). Kept apart from τοκετός \"childbirth\"."))
+  (sense birth (gloss "birthing" "birthings") (why "The plain sense, a bringing forth of young (τίκτω \"bear\"): αἱ δόξαι αὐτῶν ἐκ τόκων καὶ ὠδίνων καὶ συνλήμψεων (Hosea 9:11). \"Birthing\" because γενετή has \"birth\" and τοκετός \"childbirth\". Chosen by override.")))
 
 (lemma "τόλμα" (sense temerity (gloss "temerity" "temerities") (why "(LXX, supplied.) Daring, boldness: τόλμῃ ἐπίκεισθέ μοι (Job 21:27); 39:20. \"Temerity\" because παρρησία has \"boldness\", θράσος \"audacity\", and \"daring\" is a form of τολμάω's \"dare\".")))
 
@@ -356,7 +396,9 @@
 
 (lemma "Τομμάν"(sense name (gloss "Tomman") (why "(LXX, supplied.) A town of Issachar (Joshua 19:21), where the Hebrew has En-haddah. The Greek gives a different name, so it is transliterated, Tomman. Indeclinable. For the owner.")))
 
-(lemma "τόξευμα" (sense arrow (gloss "arrow" "arrows") (why "(LXX, supplied.) An arrow, a shot (Genesis 49:23, κύριοι τοξευμάτων, \"lords of arrows\"). The noun of τοξεύω; beside τόξον \"bow\" and τοξότης \"archer\".")))
+(lemma "τόμος" (sense tome (gloss "tome" "tomes") (why "(LXX, supplied.) A cut piece, a roll of papyrus, a volume (τέμνω \"cut\"): Λάβε σεαυτῷ τόμον καινοῦ μεγάλου (Isaiah 8:1). \"Tome\" keeps it apart from βιβλίον \"book\", the \"scroll\" of another lemma and κυλίω \"roll\".")))
+
+(lemma "τόξευμα"(sense arrow (gloss "arrow" "arrows") (why "(LXX, supplied.) An arrow, a shot (Genesis 49:23, κύριοι τοξευμάτων, \"lords of arrows\"). The noun of τοξεύω; beside τόξον \"bow\" and τοξότης \"archer\".")))
 
 (lemma "τοκετός" (sense childbirth (gloss "childbirth" "childbirths") (why "(LXX, supplied.) Childbirth, delivery (Genesis 35:16 ἐδυστόκησεν ἐν τῷ τοκετῷ; 38:27). The noun of τίκτω \"bear\".")))
 
@@ -391,15 +433,23 @@
 
 (lemma "Τόχος" (sense name (gloss "Tahash") (why "(LXX, supplied.) Son of Nahor and Reumah (Genesis 22:24); the Greek form of the Hebrew Tahash. Traditional English Tahash.")))
 
-(lemma "τριακονταετής" (sense thirty-years-old (gloss "thirty years old") (why "(LXX, supplied.) Thirty years old (τριάκοντα + ἔτος): ἀπὸ τριακονταετοῦς καὶ ἐπάνω (1 Chronicles 23:3), \"from thirty years old and upward\". One adjective rendered by the English phrase, as εἰκοσαετής \"twenty years old\".")))
+(lemma "τρανός" (sense distinct (gloss "distinct") (why "(LXX, supplied.) Clear, distinct, of speech: τρανὴ ἔσται γλῶσσα μογιλάλων (Isaiah 35:6). \"Distinct\" keeps it apart from δῆλος \"clear\".")))
+
+(lemma "τριακονταετής"(sense thirty-years-old (gloss "thirty years old") (why "(LXX, supplied.) Thirty years old (τριάκοντα + ἔτος): ἀπὸ τριακονταετοῦς καὶ ἐπάνω (1 Chronicles 23:3), \"from thirty years old and upward\". One adjective rendered by the English phrase, as εἰκοσαετής \"twenty years old\".")))
 
 (lemma "τριακοστός" (sense thirtieth (gloss "thirtieth") (why "(LXX, supplied.) The ordinal of τριάκοντα \"thirty\": ἐν τῷ ἔτει τῷ τριακοστῷ καὶ πρώτῳ τοῦ βασιλέως Ἀσά (3 Kingdoms 16:23).")))
 
+(lemma "τριημερία" (sense three-day-period (gloss "three-day period") (why "(LXX, supplied.) A space of three days: εἰς τὴν τριημερίαν τὰ ἐπιδέκατα ὑμῶν (Amos 4:4).")))
+
 (lemma "τρισσόω" (sense triple (gloss "triple" "tripled" "triples" "tripling") (why "(LXX, supplied.) To do a third time: Elijah's Τρισσώσατε (3 Kingdoms 18:34), answered by ἐτρίσσευσαν from τρισσεύω \"do thrice\". The two verbs side by side get two English words.")))
 
-(lemma "Τύριος" (sense name (gloss "Tyrian" "Tyrians") (why "A man of Tyre, Τύριος; the plural οἱ Τύριοι, \"the Tyrians\" (Acts 12:20 Τυρίοις; Joshua 19:29, 35). The adjective of Τύρος, Tyre.")))
+(lemma "τρυγητής" (sense vintager (person) (gloss "vintager" "vintagers") (why "(LXX, supplied.) A grape-gatherer (τρυγάω \"gather the vintage\"): τρυγηταῖς (Jeremiah 48:32), εἰ τρυγηταὶ ἦλθον (49:9). \"Vintager\" keeps the root apart from τρύγητος \"vintage\".")))
 
-(lemma "Τωαδάς" (sense name (person) (gloss "Jehoiada") (why "(LXX, supplied.) Leader of the house of Aaron who came to David at Hebron, Τωαδὰς ὁ ἡγούμενος τῷ Ἀαρών (1 Chronicles 12:27), the Hebrew Jehoiada. Declined. Swete prints Τ where Ἰωαδάς would be expected (as Τωζαβάθ, 12:20); read as the same name, traditional English Jehoiada. Check the scan.")))
+(lemma "Τύριος"(sense name (gloss "Tyrian" "Tyrians") (why "A man of Tyre, Τύριος; the plural οἱ Τύριοι, \"the Tyrians\" (Acts 12:20 Τυρίοις; Joshua 19:29, 35). The adjective of Τύρος, Tyre.")))
+
+(lemma "τυφλόω" (sense make-sightless (verb "make sightless" "made sightless" "made sightless") (gloss "make sightless" "made sightless" "makes sightless" "making sightless") (why "(LXX, supplied.) To blind (τυφλός \"blind\"): καὶ ἐτυφλώθησαν οἱ δοῦλοι τοῦ θεοῦ (Isaiah 42:19); John 12:40 τετύφλωκεν, 2 Corinthians 4:4, 1 John 2:11. \"Make sightless\" because \"blind\" is ἀποτυφλόω's and \"make blind\" ἐκτυφλόω's. For the owner: the New Testament verb will read so too.")))
+
+(lemma "Τωαδάς"(sense name (person) (gloss "Jehoiada") (why "(LXX, supplied.) Leader of the house of Aaron who came to David at Hebron, Τωαδὰς ὁ ἡγούμενος τῷ Ἀαρών (1 Chronicles 12:27), the Hebrew Jehoiada. Declined. Swete prints Τ where Ἰωαδάς would be expected (as Τωζαβάθ, 12:20); read as the same name, traditional English Jehoiada. Check the scan.")))
 
 (lemma "Τώβ" (sense name (gloss "Tob") (why "(LXX, supplied.) The land Jephthah fled to, ἐν γῇ Τώβ (Judges 11:3, 5). Traditional English Tob. Indeclinable.")))
 
@@ -460,6 +510,8 @@
 
 (lemma "τρίς" (sense three-times (gloss "three times") (why "Three times (Matthew 26:34 τρὶς ἀπαρνήσῃ με; 2 Corinthians 11:25): προσεκύνησεν αὐτῷ τρίς (1 Kingdoms 20:41). (LXX form supplied.)")))
 
+(lemma "τριπλοῦς" (sense treble (gloss "treble") (why "(LXX, supplied.) Threefold, triple, in three stories (τρίς + -πλοῦς \"-fold\"): διότι τριπλαῖ ἦσαν (Ezekiel 42:6), the halls of the temple. \"Treble\" keeps it apart from τρισσός and τρισσῶς \"threefold\" and τρισσόω \"triple\".")))
+
 (lemma "τρισαλιτήριος" (sense thrice-guilty (gloss "thrice-guilty") (why "(LXX, supplied.) Thrice-sinful, an utter wretch (τρίς + ἀλιτήριος \"sinner\"), Haman: τοὺς ὑπὸ τοῦ τρισαλιτηρίου παραδεδομένους (Esther E:15).")))
 
 (lemma "τρισκαίδεκα" (sense thirteen (gloss "thirteen") (why "(LXX, supplied.) The numeral thirteen, indeclinable (Numbers 29:14, τοῖς τρισκαίδεκα μόσχοις, the thirteen calves of the first day of the feast, counted in 29:13 as τρεῖς καὶ δέκα).")))
@@ -485,6 +537,8 @@
     (gloss "third")
     (why "The ordinal \"third\".")))
 
+(lemma "τρίχαπτον" (sense hair-weave (gloss "hair-weave" "hair-weaves") (why "(LXX, supplied.) A fine fabric or net woven as thin as hair (θρίξ + ἅπτω), among the clothes the Lord gave Jerusalem: περιέβαλόν σε τριχάπτῳ (Ezekiel 16:10); τὰ περιβόλαιά σου βύσσινα καὶ τρίχαπτα (16:13). What fabric is meant is unsure; \"hair-weave\" keeps the parts and stays apart from τρίχινος \"haircloth\" and κόσυμβος \"hairnet\". For the owner.")))
+
 (lemma "τρίχινος" (sense haircloth (gloss "haircloth") (why "Made of hair (θρίξ), of haircloth: the δέρρεις τρίχιναι over the tabernacle (Exodus 26:7; 36), the sackcloth τρίχινος (Revelation 6:12). \"Haircloth\", used as an adjective, keeps it apart from the noun θρίξ.")))
 
 (lemma "τρίχωμα" (sense head-of-hair (gloss "head of hair" "heads of hair") (why "(LXX, supplied.) The growth of hair on the head (θρίξ \"hair\"): τρίχωμά σου ὡς ἀγέλαι τῶν αἰγῶν (Song 4:1; 6:5). \"Head of hair\" shares \"hair\" with θρίξ, as πολιά \"gray hair\" does.")))
@@ -507,6 +561,8 @@
 (lemma "τροφοφορέω" (sense nurse-carry (verb "nurse-carry" "nurse-carried" "nurse-carried") (gloss "nurse-carry" "nurse-carried" "nurse-carries" "nurse-carrying") (why "(LXX, supplied.) To carry and feed as a nurse does a child (τροφός + φορέω): Deuteronomy 1:31 ὡς ἐτροφοφόρησέν σε Κύριος ὁ θεός σου ὡς εἴ τις τροφοφορήσει ἄνθρωπος τὸν υἱὸν αὐτοῦ; Acts 13:18 in some witnesses. \"Nurse-carry\" keeps both parts of the compound and is apart from τροφεύω \"nurse\".")))
 
 (lemma "τροχιά" (sense wheel-track (gloss "wheel track" "wheel tracks") (why "(LXX form supplied.) A wheel rut, track: ὀρθὰς τροχιὰς ποίει σοῖς ποσίν (Proverbs 4:26, quoted at Hebrews 12:13); 2:15; 4:11; 5:6, 21. \"Wheel track\" because τρίβος has \"path\", ἴχνος \"track\" and ὁδός \"way\"; from τροχός \"wheel\".")))
+
+(lemma "τροχίσκος" (sense little-wheel (gloss "little wheel" "little wheels") (why "(LXX, supplied.) A small wheel, a round disk, the diminutive of τροχός \"wheel\"; worn as an earring: καὶ τροχίσκους ἐπὶ τὰ ὦτά σου (Ezekiel 16:12). \"Little wheel\" keeps the diminutive and the root; \"earring\" belongs to other lemmas.")))
 
 (lemma "τροχός" (sense wheel (gloss "wheel" "wheels") (why "A wheel (τρέχω \"run\"): Ornan's offer, οἱ τροχοὶ καὶ τὰ σκεύη τῶν βοῶν εἰς ξύλα (2 Kingdoms 24:22), the wheels of the threshing carts; James 3:6.")))
 
