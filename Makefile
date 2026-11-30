@@ -150,16 +150,20 @@ wwwroot/bible/versions/gsb/index.html: $(GSB_SITE_INPUTS)
 
 ##@ Rendering
 
+# The Greek Source Bible moved to openlxx.org: its old pages only redirect there.
+.PHONY: gsb/redirects
+gsb/redirects: ## Writes redirect pages from the old /bible/versions/gsb/ URLs to openlxx.org
+	./scripts/redirect-gsb.sh
+
 SCM_TEMPLATES := $(shell find templates/ -type f -not -path '*/.*' -name '*.html.scm')
 _MD_TEMPLATES_ALL := $(shell find templates/ -type f -not -path '*/.*' -name '*.md')
-# templates/bible/versions/gsb/index.md only names the page for the version list; gsb/site renders it.
-MD_TEMPLATES := $(filter-out %body.md %README.md %AGENTS.md %CLAUDE.md templates/bible/versions/gsb/index.md,$(_MD_TEMPLATES_ALL))
+MD_TEMPLATES := $(filter-out %body.md %README.md %AGENTS.md %CLAUDE.md,$(_MD_TEMPLATES_ALL))
 SCM_RENDERS := $(patsubst templates/%.html.scm,wwwroot/%.html,$(SCM_TEMPLATES))
 MD_RENDERS := $(patsubst templates/%.md,wwwroot/%.html,$(MD_TEMPLATES))
 RENDERS := $(SCM_RENDERS) $(MD_RENDERS)
 
 .PHONY: render
-render: assets $(RENDERS) gsb/site ## Mirrors assets/ into wwwroot/assets/, then renders the template files into their new home
+render: assets $(RENDERS) gsb/redirects ## Mirrors assets/ into wwwroot/assets/, then renders the template files into their new home
 
 # wwwroot/assets/ is a mirror of assets/ made of hard links (rsync --link-dest):
 # fast, no copied data, and files removed from assets/ are removed here too.
