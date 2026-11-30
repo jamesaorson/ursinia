@@ -129,4 +129,4 @@ bd prime                # Refresh Beads context
 
 ## Greek Source Bible
 
-Before any work touching `gsb/`, `scripts/gsb-*`, or the `/bible/versions/gsb` page, read `gsb/AGENTS.md` in full. It holds the owner's standing decisions (public-domain-only sources, translation standards, workflow) for that project.
+The Greek Source Bible moved out of this repository to https://github.com/openlxx/openlxx.org and is published at https://openlxx.org. Do GSB work there. Here, only `scripts/redirect-gsb.sh` (`make gsb/redirects`, part of `make render`) remains: it writes redirect pages from the old `/bible/versions/gsb/` URLs to openlxx.org.
