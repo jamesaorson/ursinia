@@ -66,14 +66,198 @@
     });
   }
   var AUDIO = "/assets/bible/gsb/audio/word/";
-  var player = null;
+  // One Audio element per file, made (and loading) as soon as a popup shows
+  // its button, so a click plays at once. Files are about 4 kB; the oldest
+  // are dropped past SOUNDS_MAX.
+  var sounds = new Map();
+  var SOUNDS_MAX = 200;
+  var playing = null;
+  function sound(file) {
+    var a = sounds.get(file);
+    if (!a) {
+      a = new Audio(AUDIO + file);
+      a.preload = "auto";
+      sounds.set(file, a);
+      if (sounds.size > SOUNDS_MAX) sounds.delete(sounds.keys().next().value);
+    }
+    return a;
+  }
   function play(file) {
-    if (!player) player = new Audio();
-    player.pause();
-    player.src = AUDIO + file;
-    player.play().catch(function () {
+    if (playing) playing.pause();
+    playing = sound(file);
+    playing.currentTime = 0;
+    return playing.play().catch(function () {
       /* blocked or missing: nothing to do */
     });
+  }
+
+  // Robinson parsing codes (gsb/sources/nestle1904/parsing.txt) spelled out:
+  // "V-AAI-3S" -> "verb, aorist active indicative, 3rd person singular".
+  // null for a code it cannot read, which is then shown alone.
+  var PARSE = {
+    whole: {
+      ADV: "adverb",
+      CONJ: "conjunction",
+      COND: "conditional particle",
+      PRT: "particle",
+      PREP: "preposition",
+      INJ: "interjection",
+      ARAM: "Aramaic word",
+      HEB: "Hebrew word",
+      "N-PRI": "proper noun, indeclinable",
+      "A-NUI": "numeral, indeclinable",
+      "N-LI": "letter, indeclinable",
+      "N-OI": "noun, indeclinable",
+    },
+    pos: {
+      N: "noun",
+      A: "adjective",
+      T: "article",
+      V: "verb",
+      P: "personal pronoun",
+      R: "relative pronoun",
+      C: "reciprocal pronoun",
+      D: "demonstrative pronoun",
+      K: "correlative pronoun",
+      I: "interrogative pronoun",
+      X: "indefinite pronoun",
+      Q: "correlative or interrogative pronoun",
+      F: "reflexive pronoun",
+      S: "possessive pronoun",
+    },
+    kase: {
+      N: "nominative",
+      V: "vocative",
+      G: "genitive",
+      D: "dative",
+      A: "accusative",
+    },
+    number: { S: "singular", P: "plural" },
+    gender: { M: "masculine", F: "feminine", N: "neuter" },
+    person: { 1: "1st person", 2: "2nd person", 3: "3rd person" },
+    tense: {
+      P: "present",
+      I: "imperfect",
+      F: "future",
+      A: "aorist",
+      R: "perfect",
+      L: "pluperfect",
+      X: "no tense stated",
+    },
+    voice: {
+      A: "active",
+      M: "middle",
+      P: "passive",
+      E: "middle or passive",
+      D: "middle deponent",
+      O: "passive deponent",
+      N: "middle or passive deponent",
+      Q: "impersonal active",
+      X: "no voice stated",
+    },
+    mood: {
+      I: "indicative",
+      S: "subjunctive",
+      O: "optative",
+      M: "imperative",
+      N: "infinitive",
+      P: "participle",
+      R: "imperative participle",
+    },
+    suffix: {
+      S: "superlative",
+      C: "comparative",
+      ABB: "abbreviated",
+      I: "interrogative",
+      N: "negative",
+      ATT: "Attic form",
+      P: "particle attached",
+      K: "crasis",
+      M: "middle significance",
+      T: "transitive",
+      A: "Aeolic form",
+      AP: "apocopated form",
+      IRR: "irregular form",
+    },
+  };
+  function parsing(code) {
+    if (!code) return null;
+    if (PARSE.whole[code]) return PARSE.whole[code];
+    var parts = code.split("-");
+    var head = parts.shift();
+    var out = [];
+    // ADV-I, PRT-N, CONJ-N: a word class with a suffix
+    if (PARSE.whole[head]) {
+      out.push(PARSE.whole[head]);
+    } else {
+      var pos = PARSE.pos[head];
+      var body = parts.shift();
+      if (!pos || !body) return null;
+      out.push(pos);
+      var m;
+      if (head === "V") {
+        // tense (2 = second aorist etc.) voice mood, then person number or
+        // case number gender
+        m = /^(2?)([A-Z])([A-Z])([A-Z])$/.exec(body);
+        if (!m || !PARSE.tense[m[2]] || !PARSE.voice[m[3]] || !PARSE.mood[m[4]])
+          return null;
+        out.push(
+          (m[1] ? "second " : "") +
+            PARSE.tense[m[2]] +
+            " " +
+            PARSE.voice[m[3]] +
+            " " +
+            PARSE.mood[m[4]],
+        );
+        var form = parts[0];
+        if (form && /^[123][SP]$/.test(form)) {
+          out.push(PARSE.person[form[0]] + " " + PARSE.number[form[1]]);
+          parts.shift();
+        } else if (form && /^[NVGDA][SP][MFN]$/.test(form)) {
+          out.push(
+            PARSE.kase[form[0]] +
+              " " +
+              PARSE.number[form[1]] +
+              " " +
+              PARSE.gender[form[2]],
+          );
+          parts.shift();
+        }
+      } else if (head === "S") {
+        // possessor's person and number, then the possessed word's case
+        // number gender
+        m = /^([123])([SP])([NVGDA])([SP])([MFN])$/.exec(body);
+        if (!m) return null;
+        out.push(
+          PARSE.person[m[1]] + " " + PARSE.number[m[2]] + " possessor",
+          PARSE.kase[m[3]] +
+            " " +
+            PARSE.number[m[4]] +
+            " " +
+            PARSE.gender[m[5]],
+        );
+      } else {
+        // [person] case number [gender]
+        m = /^([123]?)([NVGDA])([SP])([MFN]?)$/.exec(body);
+        if (!m) return null;
+        out.push(
+          [
+            m[1] && PARSE.person[m[1]],
+            PARSE.kase[m[2]],
+            PARSE.number[m[3]],
+            m[4] && PARSE.gender[m[4]],
+          ]
+            .filter(Boolean)
+            .join(" "),
+        );
+      }
+    }
+    for (var i = 0; i < parts.length; i++) {
+      var s = PARSE.suffix[parts[i]];
+      if (!s) return null;
+      out.push(s);
+    }
+    return out.join(", ");
   }
   function glosses() {
     return get(DATA + "glosses.json", JSON.parse);
@@ -364,6 +548,7 @@
           [sayLemma, lemma, "the dictionary form"],
         ].forEach(function (x) {
           if (!x[0]) return;
+          sound(x[0][1]); // start loading now
           var b = el("button", null, "▶ " + x[1]);
           b.lang = "grc";
           b.type = "button";
@@ -383,6 +568,8 @@
       }
       var facts = [strong, r[7]].filter(Boolean).join(" · ");
       if (facts) line(pop, null, facts);
+      var parsed = parsing(r[7]);
+      if (parsed) line(pop, "parse", parsed);
       if (lex && lex[3]) line(pop, null, "Gloss: " + lex[3]);
       senses.forEach(function (s) {
         var e = line(pop, null, "");
