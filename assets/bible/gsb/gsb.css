@@ -252,6 +252,14 @@ body.c-pos .px,
 }
 .pop .say .ipa {
   color: var(--muted);
+  /* Fonts that are often installed and draw IPA well (the stress mark ˈ,
+     ɛ ɣ ð θ ʝ ŋ). Named only, never shipped: they are not public domain
+     (gsb/AGENTS.md rule 1). */
+  font-family: "Charis SIL", "Doulos SIL", "Gentium Plus", "Gentium",
+    "Noto Sans", "DejaVu Sans", "Segoe UI", "Lucida Sans Unicode", sans-serif;
+}
+.pop .parse {
+  color: var(--muted);
 }
 
 /* Sticky bar: book and chapter pickers and the display switches. */
