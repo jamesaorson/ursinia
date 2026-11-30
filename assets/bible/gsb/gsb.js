@@ -671,6 +671,13 @@
     }
   });
 
+  // Any <button data-audio="file.mp3"> on a GSB page plays that word
+  // (study/listen/).
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button[data-audio]");
+    if (b) play(b.dataset.audio);
+  });
+
   document.addEventListener("click", function (e) {
     if (pop.contains(e.target)) return;
     var v = verseOf(e.target);

@@ -304,3 +304,25 @@ html {
 .notes dd {
   margin-left: 1.5em;
 }
+
+/* Listening page (study/listen/): one word per line, a play button, its IPA. */
+ul.listen {
+  list-style: none;
+  padding-left: 0;
+}
+ul.listen li {
+  margin: 0.25em 0;
+}
+ul.listen button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 0.05em 0.5em;
+  cursor: pointer;
+}
+ul.listen .ipa,
+ul.listen .muted {
+  color: var(--muted);
+}
