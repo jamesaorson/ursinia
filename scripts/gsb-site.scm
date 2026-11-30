@@ -11,6 +11,7 @@
 ;;     progress, introduction; forwards old /study/#<verse> links to the book page
 ;;   wwwroot/bible/versions/gsb/study/<slug>/index.html  one book, Greek and English side by side
 ;;   wwwroot/bible/versions/gsb/study/concordance/index.html  every gloss with its reasoning
+;;   wwwroot/bible/versions/gsb/study/listen/index.html  the audio's sound rules with real words
 ;;   wwwroot/bible/versions/gsb/data/index.html   the dataset page; beside it
 ;;     schema.sql, and the files the study pages' script loads on demand
 ;;     (NN-<id>.tsv, strongs.tsv, glosses.json, audio/NN-<id>.tsv,
@@ -576,13 +577,121 @@ the study edition was one page, and from the reading text, working."
    "else if(h.indexOf('lemma-')===0)location.replace('" %study "concordance/'+location.hash)}"
    "go();addEventListener('hashchange',go)})()</script>\n"))
 
+;;; ---------------------------------------------------------------------------
+;;; Listening page: the audio's sound rules with real words, to check by ear
+;;; ---------------------------------------------------------------------------
+
+;; Each rule of scripts/lib/gsb-koine.scm, as a pattern on a spelling with its
+;; accents, breathings and iota subscripts removed (the diaeresis kept, as
+;; "+"), or a test on the full spelling. Kept in step with gsb-koine.scm and
+;; gsb/audio/README.md by hand.
+(define %listen-rules
+  `(("η is a close e" "Not yet i (it had not merged with ι)." "η([^υ]|$)")
+    ("ε and αι are an open ɛ" "" "αι|ε[^ιυ]")
+    ("ει and ι are i" "" "ει")
+    ("ο and ω are both o" "Vowel length was lost." "ω")
+    ("ου is u" "" "ου")
+    ("υ and οι are ü (IPA y)" "" "οι|(^|[^αεηου])υ")
+    ("αυ, ευ before a voiceless consonant: af, ɛf" "" "[αεη]υ[θκξπστφχψ]")
+    ("αυ, ευ before a vowel or voiced consonant: av, ɛv" "" "[αεη]υ[αεηιοωβγδζλμνρ]")
+    ("β is v" "" "β")
+    ("γ before a front vowel is ʝ (a y-like sound)" "" "γ(ε|η|ι|υ|αι|οι)")
+    ("γ elsewhere is ɣ (a soft, voiced g)" "" "γ[αοωρλ]")
+    ("γγ, γκ, γχ, γξ: ŋg, ŋk, ŋx, ŋks" "" "γ[γκχξ]")
+    ("δ is ð (as in English this)" "" "δ")
+    ("θ is θ (as in English thin)" "" "θ")
+    ("φ is f, χ is x (as in German Bach)" "" "φ|χ")
+    ("ζ is z" "" "ζ")
+    ("σ before a voiced consonant is z" "κόσμος is ˈkozmos." "σ[βγδμνλρ]")
+    ("Rough breathing is silent" "The h had been lost." rough)
+    ("Iota subscript is silent" "" iota)
+    ("Doubled consonants are said once" "" "λλ|μμ|νν|σσ|ρρ|ττ|ππ|κκ")
+    ("A diaeresis splits a vowel pair" "" "\\+")
+    ("No written accent: stress on the last syllable" "Mostly Hebrew names and enclitics." unaccented)))
+
+(define (plain-spelling s)
+  "S without accents, breathings or iota subscripts; a diaeresis as +."
+  (string-concatenate
+   (map (lambda (c) (case c ((#\x0308) "+") ((#\x0301 #\x0300 #\x0342 #\x0313 #\x0314 #\x0345) "") (else (string c))))
+        (string->list (string-normalize-nfd s)))))
+
+(define (listen-rule-matches? test spelling ipa)
+  (let ((d (string-normalize-nfd spelling)))
+    (case test
+      ((rough) (and (> (string-length d) 1) (char=? (string-ref d 1) #\x0314)))
+      ((iota) (string-index d #\x0345))
+      ;; several syllables: the IPA marks a stress only then
+      ((unaccented) (and (not (string-index d (lambda (c) (memv c '(#\x0301 #\x0342)))))
+                         (string-index ipa #\ˈ)))
+      (else (string-match test (plain-spelling spelling))))))
+
+(define* (listen-words #:optional (column "word"))
+  "Septuagint spellings with audio, most used first: (spelling printed ipa audio count),
+PRINTED being the spelling's most common printed form. COLUMN \"lemma\" counts
+lemmas (each word with that lemma) instead of printed words."
+  (let ((rows (q (string-append "SELECT k.spelling, w." column ", p.ipa, p.audio, count(*)
+                  FROM words w
+                  JOIN books b ON b.id = w.book AND b.testament = 'OT'
+                  JOIN pronunciation_keys k ON k.text = w." column "
+                  JOIN pronunciations p ON p.spelling = k.spelling
+                  GROUP BY k.spelling, w." column))))
+    (let ((by (make-hash-table)))
+      (for-each
+       (match-lambda
+         ((spelling word ipa audio n)
+          (let* ((n (string->number n))
+                 (old (hash-ref by spelling)))
+            (hash-set! by spelling
+                       (match old
+                         (#f (list spelling word ipa audio n n))
+                         ((s w i a total best)
+                          (if (> n best) (list s word i a (+ total n) n) (list s w i a (+ total n) best))))))))
+       rows)
+      (sort (filter (lambda (r) (file-exists? (string-append %audio (fourth r))))
+                    (map (match-lambda ((s w i a total _) (list s w i a total))) (hash-map->list (lambda (_ v) v) by)))
+            (lambda (a b) (or (> (fifth a) (fifth b)) (and (= (fifth a) (fifth b)) (string<? (car a) (car b)))))))))
+
+(define (listen-row r)
+  (match r
+    ((_ word ipa audio n)
+     (string-append "<li><button type=\"button\" data-audio=\"" (esc audio) "\" lang=\"grc\">▶ " (esc word) "</button> "
+                    "<span class=\"ipa\">/" (esc ipa) "/</span> <span class=\"muted\">(" (num n) "×)</span></li>\n"))))
+
+(define (listen-page-html)
+  (let ((words (listen-words))
+        (lemmas (listen-words "lemma")))
+    (string-append
+     (page-head "Greek Source Bible: listen" #:back %study #:back-name "study" #:extra (study-assets))
+     "<h1>Greek Source Bible: listen</h1>\n"
+     %links
+     "<p>Every Septuagint word and lemma in the study edition has a recording of how it sounded in Imperial Koine, the Greek of about the first century AD. The recordings are made by a speech synthesizer from rules, listed below with the most used words that follow each rule, so each rule can be checked by ear. The rules and their sources are in <a href=\"https://github.com/jamesaorson/ursinia/blob/main/gsb/audio/README.md\">gsb/audio/README.md</a>. The number after a word is how often it occurs in the Septuagint text so far.</p>\n"
+     (string-concatenate
+      (map (match-lambda
+             ((title note test)
+              (let* ((matching (lambda (xs) (take-while* 6 (filter (lambda (r) (listen-rule-matches? test (car r) (third r))) xs))))
+                     (printed (matching words))
+                     ;; a rule no printed word shows yet (the diaeresis): its lemmas
+                     (examples (if (null? printed) (matching lemmas) printed)))
+                (string-append "<h2>" (esc title) "</h2>\n"
+                               (if (string-null? note) "" (string-append "<p>" (esc note) "</p>\n"))
+                               (if (and (null? printed) (pair? examples))
+                                   "<p>No printed word in the text yet; these are lemmas, counted by the words that have them.</p>\n" "")
+                               (if (null? examples) "<p>No example in the text yet.</p>\n"
+                                   (string-append "<ul class=\"listen\">\n" (string-concatenate (map listen-row examples)) "</ul>\n"))))))
+           %listen-rules))
+     "<h2>The most common words</h2>\n<ul class=\"listen\">\n"
+     (string-concatenate (map listen-row (take-while* 40 words)))
+     "</ul>\n</body></html>\n")))
+
+(define (take-while* n xs) (if (> (length xs) n) (take xs n) xs))
+
 (define (study-index-html books)
   (string-append
    (page-head "Greek Source Bible: study edition" #:extra (study-assets))
    (options-html books)
    "<h1>Greek Source Bible: study edition</h1>\n"
    %links
-   "<p>The whole Bible translated from Greek: the Old Testament from the Septuagint, the New Testament from the Greek New Testament. Greek and English side by side, one page per book; every verse can be linked (<code>/bible/versions/gsb/study/john/#john-3-16</code>), with the same anchors as the other versions on this site. For the English alone, see <a href=\"/bible/versions/gsb/text/\">the reading text</a>; for every English gloss and the reason for it, <a href=\"" %study "concordance/\">the concordance</a>.</p>\n"
+   "<p>The whole Bible translated from Greek: the Old Testament from the Septuagint, the New Testament from the Greek New Testament. Greek and English side by side, one page per book; every verse can be linked (<code>/bible/versions/gsb/study/john/#john-3-16</code>), with the same anchors as the other versions on this site. For the English alone, see <a href=\"/bible/versions/gsb/text/\">the reading text</a>; for every English gloss and the reason for it, <a href=\"" %study "concordance/\">the concordance</a>; to hear how the Greek sounded and check the pronunciation rules, <a href=\"" %study "listen/\">listen</a>.</p>\n"
    (book-list-html books)
    %intro
    %legend
@@ -1123,6 +1232,7 @@ the concordance); [cont n...], present only when non-empty, lists the words of
     (emit (string-append %out "/text/index.html") (reading-html books (load-readable)))
     (emit (string-append %out "/study/index.html") (study-index-html books))
     (emit (string-append %out "/study/concordance/index.html") (concordance-page-html glosses))
+    (emit (string-append %out "/study/listen/index.html") (listen-page-html))
     (emit (string-append data "index.html") (data-html books))
     (emit (string-append data "schema.sql") (meta "schema"))
     ;; One page and two data files per book with Greek; skipped while the
