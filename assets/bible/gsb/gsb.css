@@ -337,3 +337,54 @@ ol.hits mark {
   color: inherit;
   border-radius: 2px;
 }
+
+/* Verse playback: a small ▶ under each Old Testament verse number, and the
+   word being said. */
+/* room for the button under the number in a one-line verse */
+.v.has-play {
+  min-height: 2.9em;
+}
+.vplay {
+  position: absolute;
+  left: 0.4em;
+  top: 1.7em;
+  font: inherit;
+  font-size: 0.75em;
+  line-height: 1;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 0.15em 0.35em;
+  cursor: pointer;
+}
+.vplay:hover,
+.vplay:focus-visible {
+  color: inherit;
+}
+.w.speaking {
+  background: var(--c3);
+  border-radius: 2px;
+}
+
+/* Listening page (study/listen/): one word per line, a play button, its IPA. */
+ul.listen {
+  list-style: none;
+  padding-left: 0;
+}
+ul.listen li {
+  margin: 0.25em 0;
+}
+ul.listen button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 0.05em 0.5em;
+  cursor: pointer;
+}
+ul.listen .ipa,
+ul.listen .muted {
+  color: var(--muted);
+}
