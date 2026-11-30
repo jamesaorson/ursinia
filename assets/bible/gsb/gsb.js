@@ -83,6 +83,7 @@
     return a;
   }
   function play(file) {
+    stopVerse(); // a word played on its own ends a verse being played
     if (playing) playing.pause();
     playing = sound(file);
     playing.currentTime = 0;
@@ -730,6 +731,87 @@
       if (!next) quiet = w;
       (next || w).focus();
     }
+  });
+
+  // ---- Verse playback: each Septuagint word in turn ------------------------
+
+  // A ▶ under each Old Testament verse number plays the verse's words as
+  // printed, one after another, marking the word being said. A second click,
+  // or playing another verse, stops it. Words with no audio (Swete's
+  // unaccented capitals, numerals) are skipped.
+  var GAP = 120; // ms between words
+  var verseRun = null;
+  function stopVerse() {
+    var run = verseRun;
+    if (!run) return;
+    verseRun = null;
+    run.stopped = true;
+    if (playing) playing.pause();
+    run.v.querySelectorAll(".w.speaking").forEach(function (e) {
+      e.classList.remove("speaking");
+    });
+    run.btn.textContent = "▶";
+    run.btn.setAttribute("aria-label", "Listen to this verse in Koine Greek");
+  }
+  function playVerse(v, btn) {
+    var again = verseRun && verseRun.v === v;
+    stopVerse();
+    if (again) return;
+    var run = { v: v, btn: btn, stopped: false };
+    verseRun = run;
+    btn.textContent = "■";
+    btn.setAttribute("aria-label", "Stop");
+    var file = info(v).file;
+    Promise.all([wrap(v), pronunciations(file)]).then(function (d) {
+      if (run.stopped) return;
+      var say = d[1];
+      var queue = [];
+      v.querySelectorAll("p[lang=grc] .w").forEach(function (w) {
+        var s = w._row && say.get(w._row[3].normalize("NFC"));
+        if (s) queue.push([w, s[1]]);
+      });
+      queue.forEach(function (q) {
+        sound(q[1]); // start loading every word now
+      });
+      var i = 0;
+      function next() {
+        if (run.stopped) return;
+        if (i > 0) queue[i - 1][0].classList.remove("speaking");
+        if (i >= queue.length) {
+          stopVerse();
+          return;
+        }
+        var q = queue[i++];
+        q[0].classList.add("speaking");
+        var a = sound(q[1]);
+        if (playing && playing !== a) playing.pause();
+        playing = a;
+        a.currentTime = 0;
+        a.onended = function () {
+          if (playing === a) setTimeout(next, GAP);
+        };
+        a.play().catch(function () {
+          next(); // missing or blocked: go on to the next word
+        });
+      }
+      next();
+    });
+  }
+  document.querySelectorAll("#text .book").forEach(function (book) {
+    // Old Testament books are numbered 01-59 (gsb/books.tsv)
+    if (!(parseInt(book.dataset.f, 10) < 60)) return;
+    book.querySelectorAll(".v").forEach(function (v) {
+      var b = el("button", "vplay", "▶");
+      b.type = "button";
+      b.setAttribute("aria-label", "Listen to this verse in Koine Greek");
+      b.title = "Listen to this verse in Koine Greek, word by word";
+      b.addEventListener("click", function (e) {
+        e.stopPropagation(); // not a tap on the verse
+        playVerse(v, b);
+      });
+      v.firstChild.after(b);
+      v.classList.add("has-play");
+    });
   });
 
   // ---- Color modes: split verses as they come into view ---------------------

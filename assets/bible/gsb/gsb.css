@@ -304,3 +304,32 @@ html {
 .notes dd {
   margin-left: 1.5em;
 }
+
+/* Verse playback: a small ▶ under each Old Testament verse number, and the
+   word being said. */
+/* room for the button under the number in a one-line verse */
+.v.has-play {
+  min-height: 2.9em;
+}
+.vplay {
+  position: absolute;
+  left: 0.4em;
+  top: 1.7em;
+  font: inherit;
+  font-size: 0.75em;
+  line-height: 1;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 0.15em 0.35em;
+  cursor: pointer;
+}
+.vplay:hover,
+.vplay:focus-visible {
+  color: inherit;
+}
+.w.speaking {
+  background: var(--c3);
+  border-radius: 2px;
+}
