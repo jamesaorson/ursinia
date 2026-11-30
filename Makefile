@@ -62,12 +62,20 @@ bible: ## Regenerates the amalgamated Bible markdown from the plain-text sources
 bible/check: ## Verifies the committed Bible markdown matches its plain-text sources
 	./scripts/generate-bible.sh --check
 
-##@ Rendering
+# The Greek Source Bible is developed at openlxx.org. Its plain text is fetched
+# here and committed like kjv.txt and bsb.txt, so builds stay offline; run
+# this, then `make bible`, to pick up a newer text.
+.PHONY: bible/gsb
+bible/gsb: ## Fetches the Greek Source Bible's plain text from openlxx.org (then run `make bible`)
+	curl -fsSL https://openlxx.org/data/gsb.txt -o assets/bible/data/versions/gsb.txt.tmp || {
+		rm -f assets/bible/data/versions/gsb.txt.tmp
+		echo "Could not fetch https://openlxx.org/data/gsb.txt. Check your network and that the URL loads in a browser, then run \`make bible/gsb\` again." >&2
+		exit 1
+	}
+	mv -f assets/bible/data/versions/gsb.txt.tmp assets/bible/data/versions/gsb.txt
+	echo "Fetched assets/bible/data/versions/gsb.txt. Run \`make bible\` to regenerate its page."
 
-# The Greek Source Bible moved to openlxx.org: its old pages only redirect there.
-.PHONY: gsb/redirects
-gsb/redirects: ## Writes redirect pages from the old /bible/versions/gsb/ URLs to openlxx.org
-	./scripts/redirect-gsb.sh
+##@ Rendering
 
 SCM_TEMPLATES := $(shell find templates/ -type f -not -path '*/.*' -name '*.html.scm')
 _MD_TEMPLATES_ALL := $(shell find templates/ -type f -not -path '*/.*' -name '*.md')
@@ -77,7 +85,7 @@ MD_RENDERS := $(patsubst templates/%.md,wwwroot/%.html,$(MD_TEMPLATES))
 RENDERS := $(SCM_RENDERS) $(MD_RENDERS)
 
 .PHONY: render
-render: assets $(RENDERS) gsb/redirects ## Mirrors assets/ into wwwroot/assets/, then renders the template files into their new home
+render: assets $(RENDERS) ## Mirrors assets/ into wwwroot/assets/, then renders the template files into their new home
 
 # wwwroot/assets/ is a mirror of assets/ made of hard links (rsync --link-dest):
 # fast, no copied data, and files removed from assets/ are removed here too.
