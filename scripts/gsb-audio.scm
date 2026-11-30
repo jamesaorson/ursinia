@@ -1,19 +1,19 @@
 ;; Copyright (C) 2026
 ;;
-;; Make the Greek Source Bible's lemma audio (gsb/audio/README.md): one MP3
-;; per Septuagint lemma, in Imperial Koine pronunciation, under
-;; assets/bible/gsb/audio/lemma/. What to say comes from the database's
+;; Make the Greek Source Bible's word audio (gsb/audio/README.md): one MP3
+;; per spelling of a Septuagint word or lemma, in Imperial Koine
+;; pronunciation, under assets/bible/gsb/audio/word/. What to say comes from the database's
 ;; pronunciations table (scripts/lib/gsb-koine.scm, loaded by make gsb/db);
 ;; espeak-ng says it from phonemes and ffmpeg encodes it.
 ;;
-;; gsb/audio/lemmas.tsv records what each file was made from (phonemes and
+;; gsb/audio/words.tsv records what each file was made from (phonemes and
 ;; settings). A file is made again only when that changes, and a file no
-;; lemma uses any more is deleted, so the run is incremental and the files
+;; spelling uses any more is deleted, so the run is incremental and the files
 ;; stay the same from one run to the next.
 ;;
 ;;   ./scripts/gsb-audio.sh          make missing or changed files
 ;;   ./scripts/gsb-audio.sh check    fail if a file is missing, stale or extra
-;;   ./scripts/gsb-audio.sh say ΛΕΜΜΑ  print one lemma's IPA and phonemes
+;;   ./scripts/gsb-audio.sh say WORD...  print the IPA, phonemes and file of a word or lemma
 ;;
 ;; Needs espeak-ng (with its grc voice) and ffmpeg built with libmp3lame.
 
@@ -30,8 +30,8 @@
 (fluid-set! %default-port-encoding "UTF-8")
 
 (define %db "build/gsb/gsb.sqlite")
-(define %dir "assets/bible/gsb/audio/lemma/")
-(define %manifest "gsb/audio/lemmas.tsv")
+(define %dir "assets/bible/gsb/audio/word/")
+(define %manifest "gsb/audio/words.tsv")
 
 ;; Changing any of these remakes every file (they are recorded per file).
 (define %voice "grc")      ; espeak-ng's Ancient Greek voice: its phoneme table has ü, ɛ, ɣ, ð, θ
@@ -44,11 +44,11 @@
 (define (say . args) (apply format (current-error-port) args))
 
 (define (pronunciations)
-  "Rows (audio said espeak ipa), one per audio file, sorted by file."
+  "Rows (audio spelling espeak ipa), one per audio file, sorted by file."
   (unless (file-exists? %db)
     (say "gsb-audio: ~a is missing; run `make gsb/db` first~%" %db)
     (exit 1))
-  (sql-query %db "SELECT audio, min(said), min(espeak), min(ipa) FROM pronunciations GROUP BY audio ORDER BY audio"))
+  (sql-query %db "SELECT audio, spelling, espeak, ipa FROM pronunciations ORDER BY audio"))
 
 (define (read-manifest)
   "Hash file name -> (espeak settings)."
@@ -70,7 +70,7 @@
   (let ((tmp (string-append %manifest ".tmp")))
     (call-with-output-file tmp
       (lambda (port)
-        (display "audio\tsaid\tespeak\tipa\tsettings\n" port)
+        (display "audio\tspelling\tespeak\tipa\tsettings\n" port)
         (for-each (lambda (r) (format port "~a\t~a\t~a\t~a\t~a~%" (first r) (second r) (third r) (fourth r) %settings)) rows)))
     (rename-file tmp %manifest)))
 
@@ -128,7 +128,7 @@
     (let mk ((d (string-trim-right %dir #\/)))
       (unless (file-exists? d) (mk (dirname d)) (mkdir d)))
     (for-each (lambda (f) (delete-file (string-append %dir f))) extra)
-    (say "gsb-audio: ~a lemma files, ~a to make, ~a removed~%" (length rows) (length todo) (length extra))
+    (say "gsb-audio: ~a files, ~a to make, ~a removed~%" (length rows) (length todo) (length extra))
     (let ((failed (filter-map
                    (lambda (r ok) (and (not ok) r))
                    todo
@@ -153,9 +153,9 @@
          (wanted (let ((h (make-hash-table))) (for-each (lambda (r) (hash-set! h (first r) #t)) rows) h))
          (extra (remove (lambda (f) (hash-ref wanted f)) (audio-files))))
     (for-each (lambda (r) (say "missing or stale: ~a (~a)~%" (first r) (second r))) (take stale (min 20 (length stale))))
-    (for-each (lambda (f) (say "no lemma uses: ~a~%" f)) (take extra (min 20 (length extra))))
+    (for-each (lambda (f) (say "no spelling uses: ~a~%" f)) (take extra (min 20 (length extra))))
     (if (and (null? stale) (null? extra))
-        (say "gsb-audio: ~a lemma files, all current~%" (length rows))
+        (say "gsb-audio: ~a files, all current~%" (length rows))
         (begin (say "gsb-audio: ~a missing or stale, ~a extra; run `make gsb/audio`~%" (length stale) (length extra))
                (exit 1)))))
 

@@ -51,10 +51,11 @@
       return m;
     });
   }
-  // Lemma audio (Imperial Koine, made by make gsb/audio): lemma -> [ipa, file].
-  // Missing data (an older build) only hides the play button.
-  function pronunciations() {
-    return get(DATA + "pronunciations.tsv", function (t) {
+  // Audio (Imperial Koine, made by make gsb/audio), per book: a word or lemma
+  // as printed -> [ipa, file]. Missing data (an older build, a book with none)
+  // only hides the play buttons.
+  function pronunciations(file) {
+    return get(DATA + "audio/" + file + ".tsv", function (t) {
       var m = new Map();
       rows(t).forEach(function (r) {
         m.set(r[0].normalize("NFC"), [r[1], r[2]]);
@@ -64,7 +65,7 @@
       return new Map();
     });
   }
-  var AUDIO = "/assets/bible/gsb/audio/lemma/";
+  var AUDIO = "/assets/bible/gsb/audio/word/";
   var player = null;
   function play(file) {
     if (!player) player = new Audio();
@@ -333,7 +334,12 @@
     pinned = pin;
     if (popWord === w) return;
     popWord = w;
-    Promise.all([strongs(), glosses(), pronunciations()]).then(function (d) {
+    var book = w.closest(".book");
+    Promise.all([
+      strongs(),
+      glosses(),
+      book ? pronunciations(book.dataset.f) : new Map(),
+    ]).then(function (d) {
       if (popWord !== w) return;
       var r = w._row;
       var lemma = (r[5] || "").normalize("NFC");
@@ -346,18 +352,34 @@
       head.append(el("b", null, r[3]));
       if (lemma) head.append(" ", el("span", null, "· " + lemma));
       head.lang = "grc";
-      var say = lemma && d[2].get(lemma);
-      if (say) {
+      // Play buttons: the word as printed, then its lemma when that sounds
+      // different (another file).
+      var sayWord = d[2].get(r[3].normalize("NFC"));
+      var sayLemma = lemma && d[2].get(lemma);
+      if (sayLemma && sayWord && sayLemma[1] === sayWord[1]) sayLemma = null;
+      if (sayWord || sayLemma) {
         var listen = line(pop, "say", "");
-        var b = el("button", null, "▶ Listen");
-        b.type = "button";
-        b.setAttribute("aria-label", "Listen to " + lemma + " in Koine Greek");
-        b.title =
-          "The lemma as it sounded in Koine Greek (about the 1st century AD)";
-        b.addEventListener("click", function () {
-          play(say[1]);
+        [
+          [sayWord, r[3], "the word as printed"],
+          [sayLemma, lemma, "the dictionary form"],
+        ].forEach(function (x) {
+          if (!x[0]) return;
+          var b = el("button", null, "▶ " + x[1]);
+          b.lang = "grc";
+          b.type = "button";
+          b.setAttribute(
+            "aria-label",
+            "Listen to " + x[1] + ", " + x[2] + ", in Koine Greek",
+          );
+          b.title =
+            "Listen to " +
+            x[2] +
+            " as it sounded in Koine Greek (about the 1st century AD)";
+          b.addEventListener("click", function () {
+            play(x[0][1]);
+          });
+          listen.append(b, " ", el("span", "ipa", "/" + x[0][0] + "/"), " ");
         });
-        listen.append(b, " ", el("span", "ipa", "/" + say[0] + "/"));
       }
       var facts = [strong, r[7]].filter(Boolean).join(" · ");
       if (facts) line(pop, null, facts);
