@@ -21,7 +21,7 @@ check: ## Checks formatting
 	npm run check
 
 .PHONY: test
-test: gsb/lint ## Runs all test.scm files under test/ directories, after gsb/lint
+test: ## Runs all test.scm files under test/ directories
 	TEST_FILES=$$(find . -type f -path '*/test/*/test.scm' -not -path '*/.*')
 	if [[ -z "$${TEST_FILES}" ]]; then
 		echo "No test.scm files found under test/ directories"
@@ -62,104 +62,22 @@ bible: ## Regenerates the amalgamated Bible markdown from the plain-text sources
 bible/check: ## Verifies the committed Bible markdown matches its plain-text sources
 	./scripts/generate-bible.sh --check
 
-.PHONY: gsb/fetch
-gsb/fetch: ## Downloads the pinned Greek Source Bible source texts into gsb/sources/
-	./scripts/gsb-fetch.sh
-
-.PHONY: gsb
-gsb: ## Rebuilds the Greek Source Bible word tables (gsb/greek/) and reports from gsb/sources/
-	./scripts/gsb-build.sh
-
-.PHONY: gsb/check
-gsb/check: ## Verifies the committed gsb/greek/ tables and reports match their sources
-	./scripts/gsb-build.sh --check
-
-.PHONY: gsb/swete/doctor gsb/swete/status gsb/swete/merge
-gsb/swete/doctor: ## Checks the Swete transcription prerequisites
-	./scripts/gsb-swete-fetch.sh doctor
-
-gsb/swete/status: ## Shows done/missing/failing Swete leaves (BOOK=gen)
-	./scripts/gsb-swete.sh status $(or $(BOOK),gen)
-
-gsb/swete/merge: ## Rebuilds the Swete verse tables, decisions.tsv, provenance.tsv from per-leaf files
-	./scripts/gsb-swete.sh merge
-
-.PHONY: gsb/lint
-gsb/lint: ## Checks the Greek Source Bible translation files (gsb/translation/) and concordance
-	./scripts/gsb-check.sh
-
-.PHONY: gsb/uses
-gsb/uses: ## Lists every literal-layer use of a lemma with its sense and English (LEMMA=ἀρχή)
-	@if [ -z "$(LEMMA)" ]; then echo "Usage: make gsb/uses LEMMA=<lemma as in gsb/greek/>, e.g. make gsb/uses LEMMA=ἀρχή" >&2; exit 2; fi
-	./scripts/gsb-check.sh --uses "$(LEMMA)"
-
-.PHONY: gsb/literal gsb/literal/check
-gsb/literal: ## Regenerates the scripted hyper-literal English (gsb/literal/) from the Greek, form analyses, glosses and overrides
-	./scripts/gsb-literal.sh generate
-
-gsb/literal/check: ## Checks the data behind the scripted literal layer and lints its output
-	./scripts/gsb-literal.sh check
-
-# The database is built under build/ (gitignored) and published into data/:
-# always gzipped, and as the plain file too while it is at most GSB_PLAIN_MAX
-# bytes (90 MiB; static hosting refuses files over 100 MB).
-GSB_DB := build/gsb/gsb.sqlite
-GSB_DATA := wwwroot/bible/versions/gsb/data
-GSB_PLAIN_MAX := 94371840
-GSB_DB_INPUTS := $(wildcard gsb/books.tsv gsb/README.md gsb/schema.sql gsb/greek/*.tsv gsb/lexicon/* \
-	gsb/translation/*.md gsb/translation/*/*.scm gsb/reports/*.tsv gsb/sources/*/README.md \
-	gsb/sources/swete/*.tsv gsb/sources/swete/pages/*/*.txt gsb/lexicon/glosses/*.scm \
-	gsb/literal/*.scm gsb/literal/*/*.scm gsb/literal/*/*.tsv) \
-	scripts/gsb-db.scm scripts/gsb-db.sh scripts/lib/gsb-db.scm scripts/lib/gsb.scm scripts/lib/gsb-translation.scm \
-	scripts/lib/gsb-literal.scm scripts/lib/gsb-koine.scm scripts/lib/swete.scm scripts/lib/bible.scm
-
-.PHONY: gsb/audio gsb/audio/check
-gsb/audio: $(GSB_DB) ## Makes the missing or changed word and lemma audio (assets/bible/gsb/audio/word/) from the database; needs espeak-ng and ffmpeg
-	./scripts/gsb-audio.sh
-
-gsb/audio/check: $(GSB_DB) ## Fails if a Septuagint word or lemma audio file is missing or stale, or a file is unused
-	./scripts/gsb-audio.sh check
-
-.PHONY: gsb/db
-gsb/db: $(GSB_DATA)/gsb.sqlite.gz ## Builds the Greek Source Bible database from gsb/ (only when an input changed) and publishes it into wwwroot/bible/versions/gsb/data/
-
-$(GSB_DB): $(GSB_DB_INPUTS)
-	./scripts/gsb-db.sh $@
-
-$(GSB_DATA)/gsb.sqlite.gz: $(GSB_DB)
-	mkdir -p $(@D)
-	gzip -6 -n -c $< > $@.tmp
-	mv -f $@.tmp $@
-	if [[ $$(wc -c < $<) -le $(GSB_PLAIN_MAX) ]]; then
-		cp -f $< $(GSB_DATA)/gsb.sqlite
-	else
-		echo "GSB: $< is over $(GSB_PLAIN_MAX) bytes: publishing only $@"
-		rm -f $(GSB_DATA)/gsb.sqlite
-	fi
-
-GSB_SITE_INPUTS := $(GSB_DB) $(GSB_DATA)/gsb.sqlite.gz scripts/gsb-site.scm scripts/gsb-site.sh scripts/lib/gsb-db.scm scripts/lib/gsb.scm \
-	scripts/lib/md.scm scripts/lib/dirs.scm assets/bible/gsb/gsb.css assets/bible/gsb/gsb.js assets/bible/gsb/search.js assets/bible/gsb/copy.css assets/bible/gsb/copy.js \
-	$(wildcard gsb/audio/words.tsv) $(wildcard templates/bible/versions/*/index.md)
-
-.PHONY: gsb/site
-gsb/site: wwwroot/bible/versions/gsb/index.html ## Renders every Greek Source Bible page from the database into wwwroot/bible/versions/gsb/
-
-wwwroot/bible/versions/gsb/index.html: $(GSB_SITE_INPUTS)
-	./scripts/gsb-site.sh
-	touch $@
-
 ##@ Rendering
+
+# The Greek Source Bible moved to openlxx.org: its old pages only redirect there.
+.PHONY: gsb/redirects
+gsb/redirects: ## Writes redirect pages from the old /bible/versions/gsb/ URLs to openlxx.org
+	./scripts/redirect-gsb.sh
 
 SCM_TEMPLATES := $(shell find templates/ -type f -not -path '*/.*' -name '*.html.scm')
 _MD_TEMPLATES_ALL := $(shell find templates/ -type f -not -path '*/.*' -name '*.md')
-# templates/bible/versions/gsb/index.md only names the page for the version list; gsb/site renders it.
-MD_TEMPLATES := $(filter-out %body.md %README.md %AGENTS.md %CLAUDE.md templates/bible/versions/gsb/index.md,$(_MD_TEMPLATES_ALL))
+MD_TEMPLATES := $(filter-out %body.md %README.md %AGENTS.md %CLAUDE.md,$(_MD_TEMPLATES_ALL))
 SCM_RENDERS := $(patsubst templates/%.html.scm,wwwroot/%.html,$(SCM_TEMPLATES))
 MD_RENDERS := $(patsubst templates/%.md,wwwroot/%.html,$(MD_TEMPLATES))
 RENDERS := $(SCM_RENDERS) $(MD_RENDERS)
 
 .PHONY: render
-render: assets $(RENDERS) gsb/site ## Mirrors assets/ into wwwroot/assets/, then renders the template files into their new home
+render: assets $(RENDERS) gsb/redirects ## Mirrors assets/ into wwwroot/assets/, then renders the template files into their new home
 
 # wwwroot/assets/ is a mirror of assets/ made of hard links (rsync --link-dest):
 # fast, no copied data, and files removed from assets/ are removed here too.
@@ -171,7 +89,7 @@ assets: ## Mirrors assets/ into wwwroot/assets/ as hard links (rsync --delete)
 	mkdir -p wwwroot/assets
 	rsync -a --delete --delete-excluded --exclude='.*' --link-dest="$(CURDIR)/assets/" assets/ wwwroot/assets/
 
-$(RENDERS) wwwroot/bible/versions/gsb/index.html: | assets
+$(RENDERS): | assets
 
 .PHONY: clean
 clean: ## Removes generated site output from wwwroot
