@@ -138,7 +138,7 @@ $(GSB_DATA)/gsb.sqlite.gz: $(GSB_DB)
 	fi
 
 GSB_SITE_INPUTS := $(GSB_DB) $(GSB_DATA)/gsb.sqlite.gz scripts/gsb-site.scm scripts/gsb-site.sh scripts/lib/gsb-db.scm scripts/lib/gsb.scm \
-	scripts/lib/md.scm scripts/lib/dirs.scm assets/bible/gsb/gsb.css assets/bible/gsb/gsb.js assets/bible/gsb/copy.css assets/bible/gsb/copy.js \
+	scripts/lib/md.scm scripts/lib/dirs.scm assets/bible/gsb/gsb.css assets/bible/gsb/gsb.js assets/bible/gsb/search.js assets/bible/gsb/copy.css assets/bible/gsb/copy.js \
 	$(wildcard gsb/audio/words.tsv) $(wildcard templates/bible/versions/*/index.md)
 
 .PHONY: gsb/site
