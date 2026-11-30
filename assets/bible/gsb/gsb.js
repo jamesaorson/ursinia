@@ -579,11 +579,20 @@
           " (" + s[0] + (s[0] === w._sense ? ", used here" : "") + ") " + s[2],
         );
       });
+      var refs = line(pop, null, "");
       if (senses.length) {
         var c = el("a", null, "Concordance entry");
         c.href = STUDY + "concordance/#lemma-" + lemma;
-        line(pop, null, "").append(c);
+        refs.append(c);
       }
+      if (lemma) {
+        // every verse with this lemma (study/search/)
+        var u = el("a", null, "Every use");
+        u.href = STUDY + "search/?kind=lemma&q=" + encodeURIComponent(lemma);
+        if (refs.firstChild) refs.append(" · ");
+        refs.append(u);
+      }
+      if (!refs.firstChild) refs.remove();
       var flags = r[8].split(",").filter(Boolean);
       if (flags.indexOf("tr") >= 0)
         line(

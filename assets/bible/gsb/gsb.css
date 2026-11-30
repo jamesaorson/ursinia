@@ -305,6 +305,39 @@ html {
   margin-left: 1.5em;
 }
 
+/* Search page (study/search/). */
+form.search {
+  margin: 1em 0;
+}
+form.search input,
+form.search select,
+form.search button,
+#results button.more {
+  font: inherit;
+}
+form.search input {
+  width: min(22em, 60vw);
+}
+.search-help,
+#results .status,
+#results .lemmas {
+  color: var(--muted);
+}
+ol.hits {
+  padding-left: 1.5em;
+}
+ol.hits li {
+  margin: 0 0 0.8em;
+}
+ol.hits p {
+  margin: 0.1em 0;
+}
+ol.hits mark {
+  background: var(--c3);
+  color: inherit;
+  border-radius: 2px;
+}
+
 /* Verse playback: a small ▶ under each Old Testament verse number, and the
    word being said. */
 /* room for the button under the number in a one-line verse */

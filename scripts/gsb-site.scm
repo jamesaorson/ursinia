@@ -11,6 +11,7 @@
 ;;     progress, introduction; forwards old /study/#<verse> links to the book page
 ;;   wwwroot/bible/versions/gsb/study/<slug>/index.html  one book, Greek and English side by side
 ;;   wwwroot/bible/versions/gsb/study/concordance/index.html  every gloss with its reasoning
+;;   wwwroot/bible/versions/gsb/study/search/index.html  search by lemma, Greek or English (index in data/search/)
 ;;   wwwroot/bible/versions/gsb/study/listen/index.html  the audio's sound rules with real words
 ;;   wwwroot/bible/versions/gsb/data/index.html   the dataset page; beside it
 ;;     schema.sql, and the files the study pages' script loads on demand
@@ -542,7 +543,7 @@ Choosing a book opens its page; CURRENT is the book of this page, if any."
   (number->string (string-hash (call-with-input-file path get-string-all) 4294967296) 16))
 
 (define %links
-  "<p class=\"gsb-links\"><a href=\"/bible/versions/gsb/\">Greek Source Bible</a> · <a href=\"/bible/versions/gsb/text/\">Read the text</a> · <a href=\"/bible/versions/gsb/study/\">Study edition</a> · <a href=\"/bible/versions/gsb/data/\">Download the data</a></p>\n")
+  "<p class=\"gsb-links\"><a href=\"/bible/versions/gsb/\">Greek Source Bible</a> · <a href=\"/bible/versions/gsb/text/\">Read the text</a> · <a href=\"/bible/versions/gsb/study/\">Study edition</a> · <a href=\"/bible/versions/gsb/study/search/\">Search</a> · <a href=\"/bible/versions/gsb/data/\">Download the data</a></p>\n")
 
 (define* (page-head title #:key (back "/bible/versions/gsb/") (back-name "gsb") (extra ""))
   (string-append
@@ -1209,6 +1210,133 @@ the concordance); [cont n...], present only when non-empty, lists the words of
            (let ((m (string-match "^<!-- gsb-source (.*) -->$" (let ((l (read-line port))) (if (eof-object? l) "" l)))))
              (and m (match:substring m 1)))))))
 
+;;; ---------------------------------------------------------------------------
+;;; Search (study/search/): a static index, loaded in shards on demand
+;;; ---------------------------------------------------------------------------
+;;
+;; data/search/
+;;   verses.tsv          id book chapter verse (verses.id, the ids the shards use)
+;;   books.tsv           id slug english file (the books with Greek)
+;;   l-<a>.json          lemmas whose plain form starts with <a>: {"κῆτος": [ids]}
+;;   g-<a>.json          Greek words as printed, plain (no accents, lowercase, σ):
+;;                       {"κητη": [ids]}
+;;   e-<a>.json          English words of either layer, lowercase: {"sea": [ids]}
+;;   text/NN-<id>.tsv    id greek english: the verse text shown with a result
+;;   key.txt             what the files were made from; unchanged, they are not rebuilt
+;;
+;; Id lists are sorted and delta-coded ([3,1,5] is 3,4,9). <a> is the first
+;; letter in ASCII (Greek letters as in Beta Code), else x. The plain form is
+;; the same in assets/bible/gsb/search.js: keep the two in step.
+
+(define (plain-greek s)
+  "S without accents, breathings or elision marks, lowercase, ς as σ."
+  (string-normalize-nfc
+   (list->string
+    (filter-map (lambda (c)
+                  (cond ((<= #x0300 (char->integer c) #x036F) #f)
+                        ((memv c '(#\x2019 #\x02BC #\x1FBD #\')) #f)
+                        ((char=? c #\x03C2) #\x03C3)
+                        (else (char-downcase c))))
+                (string->list (string-normalize-nfd s))))))
+
+(define %shard-letters
+  '((#\α . "a") (#\β . "b") (#\γ . "g") (#\δ . "d") (#\ε . "e") (#\ζ . "z") (#\η . "h") (#\θ . "q")
+    (#\ι . "i") (#\κ . "k") (#\λ . "l") (#\μ . "m") (#\ν . "n") (#\ξ . "c") (#\ο . "o") (#\π . "p")
+    (#\ρ . "r") (#\σ . "s") (#\τ . "t") (#\υ . "u") (#\φ . "f") (#\χ . "x") (#\ψ . "y") (#\ω . "w")))
+
+(define (shard-letter plain)
+  "The shard of a plain Greek or lowercase English term."
+  (if (string-null? plain) "x"
+      (let ((c (string-ref plain 0)))
+        (or (assv-ref %shard-letters c)
+            (and (char<=? #\a c #\z) (string c))
+            "x"))))
+
+(define (english-words text)
+  (filter (lambda (w) (not (string-null? w)))
+          (string-split (string-map (lambda (c) (if (char-alphabetic? c) (char-downcase c) #\space)) text) #\space)))
+
+(define (sorted-unique ns)
+  "NS sorted, each number once."
+  (let loop ((ns (sort ns <)) (acc '()))
+    (cond ((null? ns) (reverse acc))
+          ((and (pair? acc) (= (car ns) (car acc))) (loop (cdr ns) acc))
+          (else (loop (cdr ns) (cons (car ns) acc))))))
+
+(define (search-index! data hashes renderer)
+  "Write data/search/ unless what it was made from is unchanged."
+  (let* ((dir (string-append data "search/"))
+         (key-file (string-append dir "key.txt"))
+         (key (number->string
+               (string-hash (string-append renderer (string-join (sort (hash-map->list (lambda (k v) (string-append k " " v)) hashes) string<?) "\n"))
+                            4294967296)
+               16)))
+    (unless (and (file-exists? key-file) (equal? (slurp key-file) key))
+      (let ((shards (make-hash-table))) ; "l-a" -> hash term -> list of ids
+        (define (add! kind term plain id)
+          (let* ((name (string-append kind "-" (shard-letter plain)))
+                 (h (or (hash-ref shards name) (let ((h (make-hash-table))) (hash-set! shards name h) h))))
+            (hash-set! h term (cons id (hash-ref h term '())))))
+        (for-each (match-lambda ((id lemma) (add! "l" lemma (plain-greek lemma) (string->number id))))
+                  (q "SELECT DISTINCT v.id, w.lemma FROM words w JOIN verses v ON v.ref = w.ref WHERE w.lemma <> ''"))
+        (for-each (match-lambda ((id word) (let ((p (plain-greek word))) (unless (string-null? p) (add! "g" p p (string->number id))))))
+                  (q "SELECT DISTINCT v.id, w.word FROM words w JOIN verses v ON v.ref = w.ref"))
+        (for-each (match-lambda ((id text) (for-each (lambda (w) (add! "e" w w (string->number id))) (english-words text))))
+                  (q "SELECT v.id, t.text FROM translation t JOIN verses v ON v.ref = t.ref"))
+        (for-each
+         (lambda (name)
+           (let ((h (hash-ref shards name)))
+             (emit (string-append dir name ".json")
+                   (string-append
+                    "{"
+                    (string-join
+                     (map (lambda (term)
+                            (let ((ids (sorted-unique (hash-ref h term))))
+                              (string-append (json term) ":["
+                                             (string-join (map number->string (map - ids (cons 0 (drop-right ids 1)))) ",")
+                                             "]")))
+                          (sort (hash-map->list (lambda (k _) k) h) string<?))
+                     ",\n")
+                    "}\n"))))
+         (sort (hash-map->list (lambda (k _) k) shards) string<?))
+        (emit (string-append dir "verses.tsv")
+              (tsv '("id" "book" "chapter" "verse") (q "SELECT id, book, chapter, verse FROM verses ORDER BY id")))
+        (emit (string-append dir "books.tsv")
+              (tsv '("id" "slug" "english" "file")
+                   (q "SELECT id, slug, english, nn || '-' || id FROM books WHERE id IN (SELECT DISTINCT book FROM verses) ORDER BY ord")))
+        (let ((texts (group-by car (q "SELECT v.book, v.id, v.greek, ifnull(t.text, '')
+                                       FROM verses v LEFT JOIN translation t ON t.ref = v.ref AND t.layer = 'literal'
+                                       ORDER BY v.id"))))
+          (for-each (match-lambda
+                      ((book file)
+                       (emit (string-append dir "text/" file ".tsv")
+                             (tsv '("id" "greek" "english") (map cdr (hash-ref texts book '()))))))
+                    (q "SELECT id, nn || '-' || id FROM books WHERE id IN (SELECT DISTINCT book FROM verses)")))
+        (emit key-file key)))))
+
+(define (search-page-html)
+  (string-append
+   (page-head "Greek Source Bible: search" #:back %study #:back-name "study"
+              #:extra (string-append (study-assets)
+                                     "<script src=\"/assets/bible/gsb/search.js?v=" (asset-version "assets/bible/gsb/search.js") "\" defer></script>"))
+   "<h1>Greek Source Bible: search</h1>\n"
+   %links
+   "<form id=\"search\" class=\"search\" role=\"search\">"
+   "<label>Find <select name=\"kind\">"
+   "<option value=\"greek\">Greek words</option>"
+   "<option value=\"lemma\">lemmas (dictionary forms)</option>"
+   "<option value=\"english\">English words</option>"
+   "</select></label> "
+   "<input name=\"q\" type=\"search\" lang=\"grc\" aria-label=\"Search for\" placeholder=\"κῆτος\" autocomplete=\"off\"> "
+   "<button type=\"submit\">Search</button>"
+   "</form>\n"
+   "<p class=\"search-help\">Greek is matched without accents or breathings, and capitals do not matter: κητη finds κήτη. "
+   "End a word with * to match every word that starts with it: ποιε* finds ποιεῖν and ποιεῖτε. Several words find the verses that have all of them. "
+   "A lemma finds every form of the word: λέγω finds εἶπεν. English is searched in the chapters translated so far, word for word: sea monster* finds the sea monsters.</p>\n"
+   "<div id=\"results\" aria-live=\"polite\"></div>\n"
+   "<noscript><p>Search needs JavaScript.</p></noscript>\n"
+   "</body></html>\n"))
+
 (define (main args)
   (when (or (member "-h" args) (member "--help" args))
     (usage (current-output-port))
@@ -1232,6 +1360,7 @@ the concordance); [cont n...], present only when non-empty, lists the words of
     (emit (string-append %out "/text/index.html") (reading-html books (load-readable)))
     (emit (string-append %out "/study/index.html") (study-index-html books))
     (emit (string-append %out "/study/concordance/index.html") (concordance-page-html glosses))
+    (emit (string-append %out "/study/search/index.html") (search-page-html))
     (emit (string-append %out "/study/listen/index.html") (listen-page-html))
     (emit (string-append data "index.html") (data-html books))
     (emit (string-append data "schema.sql") (meta "schema"))
@@ -1276,6 +1405,7 @@ the concordance); [cont n...], present only when non-empty, lists the words of
        books))
     (let ((old (string-append data "pronunciations.tsv")))   ; before 2026-11-29: one file for all lemmas
       (when (file-exists? old) (delete-file old)))
+    (search-index! data hashes renderer)
     (emit (string-append data "glosses.json") (glosses-json glosses))))
 
 (main (command-line))
