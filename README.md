@@ -5,9 +5,6 @@
 - [Website](https://ursinia.net)
 - [Source Repository](https://git.sr.ht/~jamesaorson/ursinia.net)
 - [CI/CD Deployment](https://builds.sr.ht/~jamesaorson/ursinia.net/commits/main/deploy.yml)
-- The Greek Source Bible is developed at
-  [openlxx/openlxx.org](https://github.com/openlxx/openlxx.org); ursinia hosts
-  its plain text (`make bible/gsb`)
 
 ## Developing
 

@@ -62,19 +62,6 @@ bible: ## Regenerates the amalgamated Bible markdown from the plain-text sources
 bible/check: ## Verifies the committed Bible markdown matches its plain-text sources
 	./scripts/generate-bible.sh --check
 
-# The Greek Source Bible is developed at openlxx.org. Its plain text is fetched
-# here and committed like kjv.txt and bsb.txt, so builds stay offline; run
-# this, then `make bible`, to pick up a newer text.
-.PHONY: bible/gsb
-bible/gsb: ## Fetches the Greek Source Bible's plain text from openlxx.org (then run `make bible`)
-	curl -fsSL https://openlxx.org/data/gsb.txt -o assets/bible/data/versions/gsb.txt.tmp || {
-		rm -f assets/bible/data/versions/gsb.txt.tmp
-		echo "Could not fetch https://openlxx.org/data/gsb.txt. Check your network and that the URL loads in a browser, then run \`make bible/gsb\` again." >&2
-		exit 1
-	}
-	mv -f assets/bible/data/versions/gsb.txt.tmp assets/bible/data/versions/gsb.txt
-	echo "Fetched assets/bible/data/versions/gsb.txt. Run \`make bible\` to regenerate its page."
-
 ##@ Rendering
 
 SCM_TEMPLATES := $(shell find templates/ -type f -not -path '*/.*' -name '*.html.scm')

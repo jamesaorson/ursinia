@@ -149,12 +149,10 @@ chapter heading and its verses share a consistent anchor namespace."
   (text verse-text))
 
 (define (verse-anchor-id verse)
-  "Return the anchor id for VERSE, e.g. \"1-samuel-3-10\", \"esther-a-1\".
-The chapter and verse are numbers, or labels (strings) for the GSB."
-  (text->id (format #f "~a-~a-~a"
-                    (book-display-name (verse-book verse))
-                    (verse-chapter verse)
-                    (verse-number verse))))
+  "Return the anchor id for VERSE, e.g. \"1-samuel-3-10\"."
+  (string-append (book-slug (verse-book verse))
+                 "-" (number->string (verse-chapter verse))
+                 "-" (number->string (verse-number verse))))
 
 ;;; ---------------------------------------------------------------------------
 ;;; Versions
@@ -185,12 +183,6 @@ The chapter and verse are numbers, or labels (strings) for the GSB."
                  "King James Version"
                  "assets/bible/data/versions/kjv.txt"
                  "templates/bible/versions/kjv/text/index.md"
-                 1
-                 1)
-   (make-version "gsb"
-                 "Greek Source Bible"
-                 "assets/bible/data/versions/gsb.txt"
-                 "templates/bible/versions/gsb/text/index.md"
                  1
                  1)))
 
@@ -257,38 +249,10 @@ the chapter digits, which leaves the book name as whatever precedes them."
                      (format #f "unrecognized book abbreviation ~s" (car parts))))
       (make-verse book (cadr parts) (caddr parts) text))))
 
-(define %gsb-books
-  ;; The Septuagint's books, by name as the GSB file gives them ("3 Kingdoms",
-  ;; "Daniel Theodotion"), made on first sight in file order.
-  (make-hash-table))
-
-(define (gsb-book name)
-  (or (hash-ref %gsb-books name)
-      (let ((book (make-book (+ 1 (hash-count (const #t) %gsb-books)) name name)))
-        (hash-set! %gsb-books name book)
-        book)))
-
-(define (parse-gsb-line path line-number line)
-  "Parse a tab-separated GSB line: \"Esther A:1\\tOf year second...\".
-The book name runs to the last space before the colon. Chapters can be letters
-\(Esther A-F, Daniel A) and verses lettered or combined (\"35a\", \"4-5\",
-\"34,36b\"), so both are kept as strings."
-  (let* ((tab (string-index line #\tab))
-         (reference (if tab (substring line 0 tab) ""))
-         (colon (string-index reference #\:))
-         (space (and colon (string-rindex reference #\space 0 colon))))
-    (unless space
-      (parse-error path line-number line "expected \"<book> <chapter>:<verse>\" then a tab"))
-    (make-verse (gsb-book (substring reference 0 space))
-                (substring reference (+ space 1) colon)
-                (substring reference (+ colon 1))
-                (string-trim-both (substring line (+ tab 1))))))
-
 (define (line-parser-for version path)
   (cond
    ((string=? (version-id version) "bsb") parse-bsb-line)
    ((string=? (version-id version) "kjv") parse-kjv-line)
-   ((string=? (version-id version) "gsb") parse-gsb-line)
    (else (error (format #f "no line parser for version ~s (~a)"
                         (version-id version) path)))))
 
@@ -298,17 +262,8 @@ The book name runs to the last space before the colon. Chapters can be letters
   ;; silently producing mangled output if a source text ever grows one.
   (string->char-set "*_[]`{}"))
 
-(define %gsb-markdown-active-chars
-  ;; The GSB marks every supplied word in [brackets]. A lone [word] renders as
-  ;; text (no reference definition matches it); only "](", "][" and "[^" would
-  ;; make a link or footnote, and those are still refused below.
-  (string->char-set "*_`{}"))
-
 (define (check-verse-text path line-number line verse)
-  (when (if (string? (verse-chapter verse))
-            (or (string-index (verse-text verse) %gsb-markdown-active-chars)
-                (any (lambda (s) (string-contains (verse-text verse) s)) '("](" "][" "[^")))
-            (string-index (verse-text verse) %markdown-active-chars))
+  (when (string-index (verse-text verse) %markdown-active-chars)
     (parse-error path line-number line
                  "verse text contains a markdown-active character (*_[]`{}) which the renderer cannot escape"))
   verse)

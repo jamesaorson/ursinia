@@ -10,9 +10,8 @@ and download at their leisure.
   [read the full text](/bible/versions/kjv/text/)
 - [Berean Standard Bible](/bible/versions/bsb) —
   [read the full text](/bible/versions/bsb/text/)
-- [Greek Source Bible](/bible/versions/gsb) (incomplete) —
-  [read the full text](/bible/versions/gsb/text/), from
-  [openlxx.org](https://openlxx.org)
+- [OpenLXX](https://openlxx.org) — our own translation of the Greek Old
+  Testament, on its own site
 
 The full-text versions carry an anchor on every verse, so any verse can be
 linked directly: `/bible/versions/bsb/text/#genesis-1-1`. All of them share
