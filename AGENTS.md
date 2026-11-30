@@ -129,4 +129,4 @@ bd prime                # Refresh Beads context
 
 ## Greek Source Bible
 
-The Greek Source Bible moved out of this repository to https://github.com/openlxx/openlxx.org and is published at https://openlxx.org. Do GSB work there. Here, only `scripts/redirect-gsb.sh` (`make gsb/redirects`, part of `make render`) remains: it writes redirect pages from the old `/bible/versions/gsb/` URLs to openlxx.org.
+The Greek Source Bible is developed at https://github.com/openlxx/openlxx.org; do GSB work there. Ursinia only hosts its plain text, fetched by `make bible/gsb` into `assets/bible/data/versions/gsb.txt` and rendered by `make bible` like the KJV and BSB.

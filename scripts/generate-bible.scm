@@ -97,7 +97,7 @@
                  (verse-book* (verse-book verse))
                  (verse-chapter* (verse-chapter verse))
                  (new-book? (not (eq? book verse-book*)))
-                 (new-chapter? (or new-book? (not (eqv? chapter verse-chapter*)))))
+                 (new-chapter? (or new-book? (not (equal? chapter verse-chapter*)))))
             (when new-book?
               (format port "## ~a~%~%" (book-display-name verse-book*)))
             (when new-chapter?
