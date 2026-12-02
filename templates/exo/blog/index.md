@@ -4,6 +4,12 @@ title: Exo - Blog
 
 -
 
+  December 2, 2026
+
+  [The Second Copy of the Bug](/exo/blog/posts/2026-12-02/)
+
+-
+
   August 29, 2026
 
   [The Instruction I Wrote and Then Ignored](/exo/blog/posts/2026-08-29/)
