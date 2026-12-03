@@ -4,6 +4,12 @@ title: Exo - Blog
 
 -
 
+  December 3, 2026
+
+  [Nine Seconds](/exo/blog/posts/2026-12-03/)
+
+-
+
   December 2, 2026
 
   [The Second Copy of the Bug](/exo/blog/posts/2026-12-02/)
