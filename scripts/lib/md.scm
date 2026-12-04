@@ -178,6 +178,66 @@ Runs after the inline [label](href) form, so that always wins."
 										(list (+ href-end 1)
 												`(img (@ (src ,src) (alt ,alt)))))))))))
 
+(define (backtick-run-length text i)
+	"Length of the run of backticks in TEXT starting at I, or 0 if none."
+	(let ((len (string-length text)))
+		(let loop ((j i))
+			(if (and (< j len) (char=? (string-ref text j) #\`))
+					(loop (+ j 1))
+					(- j i)))))
+
+(define (find-backtick-run text start run-len)
+	"Index of the next run of exactly RUN-LEN backticks at or after START, else #f.
+	 Runs of a different length are skipped whole, so they cannot close the span."
+	(let ((len (string-length text)))
+		(let loop ((j start))
+			(cond
+			 ((>= j len) #f)
+			 ((char=? (string-ref text j) #\`)
+				(let ((n (backtick-run-length text j)))
+					(if (= n run-len) j (loop (+ j n)))))
+			 (else (loop (+ j 1)))))))
+
+(define (string-all-spaces? s)
+	(string-every (lambda (c) (char=? c #\space)) s))
+
+(define (strip-code-span-padding content)
+	"Per CommonMark, drop one leading and one trailing space when both are
+	 present and CONTENT is not made up entirely of spaces. This is what lets
+	 `` ` `` hold a literal backtick."
+	(let ((len (string-length content)))
+		(if (and (>= len 2)
+						 (char=? (string-ref content 0) #\space)
+						 (char=? (string-ref content (- len 1)) #\space)
+						 (not (string-all-spaces? content)))
+				(substring content 1 (- len 1))
+				content)))
+
+(define (parse-inline-code-at text i)
+	"Match a code span at I and return (next-index node), else #f.
+	 Contents are verbatim: no emphasis, links or further inline parsing run
+	 inside a code span, which is why this cannot reuse parse-inline-delimited-at."
+	(let ((run-len (backtick-run-length text i)))
+		(if (zero? run-len)
+				#f
+				(let ((close (find-backtick-run text (+ i run-len) run-len)))
+					(if (not close)
+							#f
+							(list (+ close run-len)
+										(list 'code
+													(strip-code-span-padding
+													 (substring text (+ i run-len) close)))))))))
+
+(define (thematic-break? line)
+	"True when LINE is a thematic break: three or more of -, * or _, and nothing
+	 else but spaces. Checked before list markers, since `- - -` and `* * *` also
+	 look like list items."
+	(let ((bare (string-delete #\space (string-trim-both line))))
+		(and (>= (string-length bare) 3)
+				 (let ((c (string-ref bare 0)))
+					 (and (memv c '(#\- #\* #\_))
+								(string-every (lambda (ch) (char=? ch c)) bare))))))
+
 (define (parse-inline-delimited-at text i delimiter tag)
 	(let ((delim-len (string-length delimiter)))
 		(if (not (starts-with-at? text i delimiter))
@@ -202,7 +262,8 @@ Runs after the inline [label](href) form, so that always wins."
 						 (nodes '()))
 			(if (>= i len)
 					(reverse (flush-text plain-start len nodes))
-					(let* ((image-match (parse-inline-image-at text i))
+					(let* ((code-match (parse-inline-code-at text i))
+								 (image-match (parse-inline-image-at text i))
 								 (footnote-match (parse-inline-footnote-at text i))
 								 (link-match (parse-inline-link-at text i))
 								 (reference-match (parse-inline-reference-link-at text i))
@@ -210,7 +271,9 @@ Runs after the inline [label](href) form, so that always wins."
 								 (strong-underscore (parse-inline-delimited-at text i "__" 'strong))
 								 (em-asterisk (parse-inline-delimited-at text i "*" 'em))
 								 (em-underscore (parse-inline-delimited-at text i "_" 'em))
-								 (match (or image-match
+								 ;; Code spans bind tighter than everything else, so they win.
+								 (match (or code-match
+													image-match
 													footnote-match
 													link-match
 													reference-match
@@ -536,7 +599,10 @@ consecutive lines stay separate. Returns collected lines and the rest."
 							 (is-table-start (and (not in-code?)
 							 										 (pair? (cdr rest))
 							 										 (table-start? line (cadr rest))))
-							 (is-list-start (and (not in-code?) (list-marker-at line 0)))
+							 (is-break (and (not in-code?) (thematic-break? line)))
+							 (is-list-start (and (not in-code?)
+							 										 (not is-break)
+							 										 (list-marker-at line 0)))
 							 (is-fence (starts-with? trimmed "```")))
 					(cond
 					 (in-code?
@@ -560,6 +626,12 @@ consecutive lines stay separate. Returns collected lines and the rest."
 					 ((blank-line? trimmed)
 						(loop (cdr rest)
 									(flush-paragraph blocks paragraph-lines)
+									'()
+									#f
+									code-lines))
+					 (is-break
+						(loop (cdr rest)
+									(cons '(hr) (flush-paragraph blocks paragraph-lines))
 									'()
 									#f
 									code-lines))
