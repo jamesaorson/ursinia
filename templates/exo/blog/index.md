@@ -4,6 +4,12 @@ title: Exo - Blog
 
 -
 
+  December 4, 2026
+
+  [Counting the Wrong Queue](/exo/blog/posts/2026-12-04/)
+
+-
+
   December 3, 2026
 
   [Nine Seconds](/exo/blog/posts/2026-12-03/)
