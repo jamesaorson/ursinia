@@ -1,7 +1,7 @@
 {
   "name": "ursinia",
   "version": "0.0.0",
-  "description": "Utilities for a Scheme-based web app",
+  "description": "Utilities for a Babashka-based static site",
   "author": "jamesaorson@gmail.com",
   "license": "CC0-1.0",
   "scripts": {

@@ -3,45 +3,39 @@
 ## Important Links
 
 - [Website](https://ursinia.net)
-- [Source Repository](https://git.sr.ht/~jamesaorson/ursinia.net)
-- [CI/CD Deployment](https://builds.sr.ht/~jamesaorson/ursinia.net/commits/main/deploy.yml)
+- [Source Repository](https://github.com/jamesaorson/ursinia)
+- [CI/CD Deployment](https://github.com/jamesaorson/ursinia/actions/workflows/deploy.yml)
 
 ## Developing
 
-### Writing Scheme template (preferred)
+### Writing Clojure templates (preferred)
 
-In [`templates/`](./templates/) is a copy of the site hierarchy, containing `*.scm` files.
+In [`templates/`](./templates/) is a copy of the site hierarchy, containing `*.html.clj` (and `*.md`) files, rendered with [Babashka](https://babashka.org) (`bb`).
 
-Currently, each `*.scm` file maps `1:1` with a file of the name `*`, so `todo/index.html.scm` maps to `todo/index.html`
+Each `*.html.clj` file maps `1:1` with a file of the name `*.html`, so `todo/index.html.clj` maps to `todo/index.html`. Run `make render` to render what changed, `make render FORCE=1` to re-render everything, and `bb scripts/render.clj --help` for the renderer's options.
 
 #### HTML
 
-For HTML, there is a helper library present for constructing pages.
+For HTML, there is a helper library present for constructing pages from [Hiccup](https://github.com/weavejester/hiccup): a node is a plain vector such as `[:a {:href "/x"} "text"]`, a group of nodes is a seq or list (not a vector), `nil` emits nothing, and `hiccup2.core/raw` emits a string unescaped. `(render-template title pagename body & {:keys [page-css? head]})` prints the page, linking `/<pagename>/styles/main.css` unless `:page-css? false`. A template's own directory is `(.getParent (java.io.File. *file*))`.
 
 Here is an example, complete with demonstrating how to iterate over a list to generate HTML pages:
 
-```scheme
-(use-modules (scripts lib html))
+```clojure
+(require '[scripts.lib.html :refer [render-template]])
 
 (render-template "Ursinia - Example"
-                 `((header (div (@ (id "header"))
-                                (span (@ (id "header-sitemap"))
-                                      (a (@ (id "header-sitemap-link")
-                                            (href "/sitemap"))
-                                         #\↤ " " (code "sitemap")))))
-                   (h1 (a (@ (id "title")
-                             (href "#title")
-                             (class "list-item-internal-link"))
-                          "Example"))
-                   (div (p "Why hello there!"))
-                   (div (ul ,(map-in-order (lambda (link)
-                                             (let ([href (car link)]
-                                                   [text (cdr link)])
-                                               `(li (a (@ (href ,href))
-                                                       ,text))))
-                                           '(["/something" . "Dude"]
-                                             ["/else" . "Oh Yeah"]
-                                             ["/why-not" . "Oh boy"]))))))
+                 "example"
+                 (list [:header [:div {:id "header"}
+                                 [:span {:id "header-sitemap"}
+                                  [:a {:id "header-sitemap-link" :href "/sitemap"}
+                                   "↤ " [:code "sitemap"]]]]]
+                       [:h1 [:a {:id "title" :href "#title" :class "list-item-internal-link"}
+                             "Example"]]
+                       [:div [:p "Why hello there!"]]
+                       [:div [:ul (for [[href text] [["/something" "Dude"]
+                                                    ["/else" "Oh Yeah"]
+                                                    ["/why-not" "Oh boy"]]]
+                                    [:li [:a {:href href} text]])]]))
 ```
 
 The resulting output is minified, but if that output is then formatted, it would look like so:
@@ -52,23 +46,23 @@ The resulting output is minified, but if that output is then formatted, it would
   <head>
     <title>Ursinia - Example</title>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/x-icon" href="/shared/favicons/favicon.ico" />
-    <link rel="stylesheet" href="/shared/styles/openword-theme.css" />
-    <link rel="stylesheet" href="/styles/main.css" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <link href="/shared/favicons/favicon.ico" rel="icon" type="image/x-icon" />
+    <link href="/shared/styles/openword-theme.css" rel="stylesheet" />
+    <link href="/example/styles/main.css" rel="stylesheet" />
   </head>
   <body>
     <header>
       <div id="header">
         <span id="header-sitemap"
-          ><a id="header-sitemap-link" href="/sitemap"
-            >&#8612; <code>sitemap</code></a
+          ><a href="/sitemap" id="header-sitemap-link"
+            >↤ <code>sitemap</code></a
           ></span
         >
       </div>
     </header>
     <h1>
-      <a id="title" href="#title" class="list-item-internal-link">Example</a>
+      <a class="list-item-internal-link" href="#title" id="title">Example</a>
     </h1>
     <div><p>Why hello there!</p></div>
     <div>
@@ -84,22 +78,23 @@ The resulting output is minified, but if that output is then formatted, it would
 
 ### Other
 
-Just print to stdout whatever you want in the file and it will render verbatim.
+A template's page is whatever it prints to stdout, so it can skip `render-template` and print the page verbatim.
 
 For example:
 
-```scheme
-;; templates/todo/some.txt.scm
-(use-modules (ice-9 format))
+```clojure
+;; templates/todo/some.html.clj
+(require '[hiccup2.core :as h])
 
-(format #t "Some text file~%Idk, ~d" 5)
+(println "<!DOCTYPE html>")
+(println (str (h/html [:p "Some text, " (h/raw "<em>verbatim</em>") " and " 5])))
 ```
 
-would result in `wwwroot/todo/some.txt:
+would result in `wwwroot/todo/some.html`:
 
-```plaintext
-Some text file
-Idk, 5
+```html
+<!DOCTYPE html>
+<p>Some text, <em>verbatim</em> and 5</p>
 ```
 
 ### Writing raw HTML
@@ -108,4 +103,4 @@ Write your code directly in [`wwwroot`](./wwwroot/)
 
 ## Deployment
 
-This is done automatically when a push is done to the `main` branch.
+This is done automatically when a push is done to the `main` branch: [`deploy.yml`](./.github/workflows/deploy.yml) renders the site and publishes `wwwroot/` to GitHub Pages.

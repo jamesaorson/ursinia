@@ -17,33 +17,11 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Install - guile, rsync
+      - name: Install - babashka, rsync
         run: |
-          sudo apt-get install -y \
-            guile-3.0 \
-            rsync
-
-      # The compiled Scheme is restored only on an exact key (a hash of its
-      # sources), with the sources pinned to the epoch so Guile sees it as
-      # current (as in the ursinia.net deploy).
-      - name: Pin source mtimes for Guile compile cache
-        run: |
-          find scripts templates -name '*.scm' -exec touch -d @0 {} +
-
-      - name: Cache - compiled Scheme
-        uses: actions/cache@v6
-        with:
-          path: ~/.cache/guile
-          key: guile-${{ runner.os }}-${{ hashFiles('scripts/**/*.scm', 'templates/**/*.scm') }}
-
-      # Compile every library module once, so the parallel jobs of make -j
-      # find them compiled instead of each compiling them again.
-      - name: Compile Scheme modules
-        run: |
-          for f in $(find scripts/lib -name '*.scm' -not -path '*/test/*'); do
-            module=$(echo "${f%.scm}" | tr / ' ')
-            guile -L . -c "(use-modules (${module}))"
-          done
+          curl -sSfL https://raw.githubusercontent.com/babashka/babashka/v1.3.189/install \
+            | sudo bash -s -- --version 1.3.189
+          sudo apt-get install -y rsync
 
       - name: Test
         run: |

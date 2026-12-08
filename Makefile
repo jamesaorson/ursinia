@@ -21,27 +21,27 @@ check: ## Checks formatting
 	npm run check
 
 .PHONY: test
-test: ## Runs all test.scm files under test/ directories
-	TEST_FILES=$$(find . -type f -path '*/test/*/test.scm' -not -path '*/.*')
+test: ## Runs all test.clj files under test/ directories
+	TEST_FILES=$$(find . -type f -path '*/test/*/test.clj' -not -path '*/.*')
 	if [[ -z "$${TEST_FILES}" ]]; then
-		echo "No test.scm files found under test/ directories"
+		echo "No test.clj files found under test/ directories"
 		exit 0
 	fi
 	for test_file in $${TEST_FILES}; do
 		echo "TEST: $${test_file}"
-		guile -L ${PWD} -s "$${test_file}"
+		bb "$${test_file}"
 	done
 
 .PHONY: test/regenerate
 test/regenerate: ## Regenerates markdown .html fixtures from coordinated .md files
-	TEST_FILES=$$(find . -type f -path '*/test/*/test.scm' -not -path '*/.*')
+	TEST_FILES=$$(find . -type f -path '*/test/*/test.clj' -not -path '*/.*')
 	if [[ -z "$${TEST_FILES}" ]]; then
-		echo "No test.scm files found under test/ directories"
+		echo "No test.clj files found under test/ directories"
 		exit 0
 	fi
 	for test_file in $${TEST_FILES}; do
 		echo "REGENERATE: $${test_file}"
-		guile -L ${PWD} -s "$${test_file}" --regenerate
+		bb "$${test_file}" --regenerate
 	done
 
 .PHONY: fix
@@ -64,15 +64,11 @@ bible/check: ## Verifies the committed Bible markdown matches its plain-text sou
 
 ##@ Rendering
 
-SCM_TEMPLATES := $(shell find templates/ -type f -not -path '*/.*' -name '*.html.scm')
-_MD_TEMPLATES_ALL := $(shell find templates/ -type f -not -path '*/.*' -name '*.md')
-MD_TEMPLATES := $(filter-out %body.md %README.md %AGENTS.md %CLAUDE.md,$(_MD_TEMPLATES_ALL))
-SCM_RENDERS := $(patsubst templates/%.html.scm,wwwroot/%.html,$(SCM_TEMPLATES))
-MD_RENDERS := $(patsubst templates/%.md,wwwroot/%.html,$(MD_TEMPLATES))
-RENDERS := $(SCM_RENDERS) $(MD_RENDERS)
-
+# scripts/render.clj renders every *.md page and *.html.clj template in one bb
+# process, skipping pages newer than their source. FORCE=1 renders everything.
 .PHONY: render
-render: assets $(RENDERS) ## Mirrors assets/ into wwwroot/assets/, then renders the template files into their new home
+render: assets ## Mirrors assets/ into wwwroot/assets/, then renders templates/ into wwwroot/ (FORCE=1 re-renders all)
+	bb scripts/render.clj $(if $(filter 1,$(FORCE)),--force)
 
 # wwwroot/assets/ is a mirror of assets/ made of hard links (rsync --link-dest):
 # fast, no copied data, and files removed from assets/ are removed here too.
@@ -84,28 +80,10 @@ assets: ## Mirrors assets/ into wwwroot/assets/ as hard links (rsync --delete)
 	mkdir -p wwwroot/assets
 	rsync -a --delete --delete-excluded --exclude='.*' --link-dest="$(CURDIR)/assets/" assets/ wwwroot/assets/
 
-$(RENDERS): | assets
-
 .PHONY: clean
 clean: ## Removes generated site output from wwwroot
 	find wwwroot -type f -name '*.html' -delete
 	rm -rf wwwroot/assets
-
-wwwroot/%.html: templates/%.html.scm 
-	echo "RENDER: $< -> $@"
-	mkdir -p $$(dirname $@)
-	: > $@
-	guile \
-		-L ${PWD} \
-		-s $< >> $@
-
-wwwroot/%.html: templates/%.md
-	echo "RENDER: $< -> $@"
-	mkdir -p $$(dirname $@)
-	: > $@
-	guile \
-		-L ${PWD} \
-		./scripts/render-md.scm $< >> $@
 
 .PHONY: serve
 serve: ## Serve the application locally
