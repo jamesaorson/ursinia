@@ -63,6 +63,9 @@
                    default-html)
         (assert-true "title-only page <title> is title"
                      (str/includes? page-html "<title>Only Title</title>"))
+        (assert-true "title-only page puts h1 inside header-title and body inside main"
+                     (and (str/includes? page-html "<header><div id=\"header\"><div id=\"header-title\"><h1><a class=\"list-item-internal-link\" href=\"#only-title\" id=\"only-title\">Only Title</a></h1></div></div></header>")
+                          (str/includes? page-html "<main tabindex=\"-1\"><p>Body text.</p></main>")))
         (assert-eq "display-title falls back to title"
                    "Only Title"
                    (dirs/read-frontmatter-display-title path)))))
@@ -83,9 +86,19 @@
                    default-html)
         (assert-true "title+subtitle page <title> combines title and subtitle"
                      (str/includes? page-html "<title>Scripture Reading - 1 Kings 1:1-27</title>"))
+        (assert-true "title+subtitle page puts h1 and h2 inside header-title and list inside main"
+                     (and (str/includes? page-html "<header><div id=\"header\"><div id=\"header-title\"><h1><a class=\"list-item-internal-link\" href=\"#scripture-reading\" id=\"scripture-reading\">Scripture Reading</a></h1><h2><a class=\"list-item-internal-link\" href=\"#1-kings-1:1-27\" id=\"1-kings-1:1-27\">1 Kings 1:1-27</a></h2></div></div></header>")
+                          (str/includes? page-html "<main tabindex=\"-1\"><ol><li>First point.</li></ol></main>")))
         (assert-eq "display-title prefers subtitle"
                    "1 Kings 1:1-27"
                    (dirs/read-frontmatter-display-title path)))))
+
+  (with-temp-md "# Hoisted Heading\n\nBody paragraph.\n"
+    (fn [path]
+      (let [page-html (render-page path)]
+        (assert-true "body h1 is hoisted into header-title when no frontmatter title"
+                     (and (str/includes? page-html "<header><div id=\"header\"><div id=\"header-title\"><h1><a class=\"list-item-internal-link\" href=\"#hoisted-heading\" id=\"hoisted-heading\">Hoisted Heading</a></h1></div></div></header>")
+                          (str/includes? page-html "<main tabindex=\"-1\"><p>Body paragraph.</p></main>"))))))
 
   (with-temp-md "No frontmatter here.\n"
     (fn [path]

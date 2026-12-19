@@ -113,7 +113,26 @@
         (assert-true "NT verse omits Brenton link and links back across testaments"
                      (and (not (str/includes? mat-v1-html "/bible/versions/brenton/"))
                           (str/includes? mat-v1-html "href=\"/bible/commentaries/john-gill/genesis/1/1/\"")
-                          (not (str/includes? mat-v1-html "id=\"nav-next\"")))))
+                          (not (str/includes? mat-v1-html "id=\"nav-next\""))))
+        (assert-true "root/book/chapter/verse titles live in header-title inside header"
+                     (and (str/includes? root-html "<div id=\"header-title\"><h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">John Gill&#39;s Exposition of the Entire Bible</a></h1></div></div></header>")
+                          (str/includes? book-html "<div id=\"header-title\"><h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">Genesis</a></h1></div></div></header>")
+                          (str/includes? ch1-html "<div id=\"header-title\"><h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">Genesis 1</a></h1></div></div></header>")
+                          (str/includes? gen-v1-html "<div id=\"header-title\"><h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">Genesis 1:1</a></h1><h2>John Gill&#39;s Exposition of the Entire Bible</h2></div></div></header>")))
+        (assert-true "bodies are wrapped in main and page-nav follows </main> without float: right or inline #page-nav CSS"
+                     (every? (fn [h]
+                               (and (str/includes? h "<main tabindex=\"-1\">")
+                                    (str/includes? h "</main>")
+                                    (not (str/includes? h "float: right"))
+                                    (let [style-start (str/index-of h "<style>")
+                                          style-end (str/index-of h "</style>")]
+                                      (not (str/includes? (subs h style-start style-end) "#page-nav")))))
+                             [root-html book-html ch1-html ch2-html gen-v1-html mat-v1-html]))
+        (assert-true "page-nav appears after </main> on pages with neighbor links"
+                     (every? (fn [h]
+                               (< (str/index-of h "</main>")
+                                  (str/index-of h "<nav id=\"page-nav\">")))
+                             [book-html ch1-html ch2-html gen-v1-html mat-v1-html])))
       (finally
         (delete-recursive! tmp-dir))))
 

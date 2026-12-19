@@ -43,15 +43,22 @@
                             (or (dirs/read-frontmatter-display-title (str parent-dir "/" name "/index.md"))
                                 (dirs/dir-name->display-name name)))
             prev-link (when prev-name
-                        [:a {:id "nav-prev" :href (str parent-url "/" prev-name "/")}
-                         "←" " " (sibling-title prev-name)])
+                        (let [t (sibling-title prev-name)]
+                          [:a {:id "nav-prev"
+                               :href (str parent-url "/" prev-name "/")
+                               :title t}
+                           [:span {:class "nav-arrow" :aria-hidden "true"} "←"]
+                           [:span {:class "nav-label"} t]]))
             next-link (when next-name
-                        [:a {:id "nav-next" :href (str parent-url "/" next-name "/") :style "float: right;"}
-                         (sibling-title next-name) " " "→"])]
+                        (let [t (sibling-title next-name)]
+                          [:a {:id "nav-next"
+                               :href (str parent-url "/" next-name "/")
+                               :title t}
+                           [:span {:class "nav-label"} t]
+                           [:span {:class "nav-arrow" :aria-hidden "true"} "→"]]))]
         (if (or prev-link next-link)
           [(cond-> [:nav {:id "page-nav"}]
              prev-link (conj prev-link)
-             (and prev-link next-link) (conj " ")
              next-link (conj next-link))
            (h/raw nav-js)]
           [])))))
