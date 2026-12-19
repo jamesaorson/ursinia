@@ -10,6 +10,7 @@
   (:require [clojure.string :as str]
             [hiccup2.core :as h]
             [scripts.lib.bible :as bible]
+            [scripts.lib.html :as html]
             [scripts.lib.text :as text]))
 
 (def text->id text/text->id)
@@ -959,32 +960,62 @@ Options:
    (let [lines (read-lines in)
          fm (parse-frontmatter lines)
          nodes (resolve-footnotes (resolve-reference-links (parse-markdown (drop-frontmatter lines))))
-         title-nodes (when frontmatter-title?
-                       (cond-> []
-                         (seq (:title fm)) (conj [:h1 (:title fm)])
-                         (seq (:subtitle fm)) (conj [:h2 (:subtitle fm)])))
-         body-nodes (concat extra-body-prefix
-                            title-nodes
-                            nodes
-                            extra-body-suffix)
-         ;; A page opts out with "scripture-links: false" in its frontmatter --
-         ;; the generated Bible pages do, since linking scripture to itself
-         ;; would add tens of thousands of self-references.
-         scripture-nodes (if (and scripture-links? (not= "false" (:scripture-links fm)))
-                           (linkify-nodes linkify-scripture-string body-nodes)
-                           body-nodes)
-         ;; Confessional citations ("LBCF 23.4", "WCF 22") link out the same way;
-         ;; a page opts out with "confession-links: false" in its frontmatter.
-         linked-nodes (if (and confession-links? (not= "false" (:confession-links fm)))
-                        (linkify-nodes linkify-confession-string scripture-nodes)
-                        scripture-nodes)
-         processed-nodes (seq (if add-heading-anchors?
-                                (mapv add-heading-anchors linked-nodes)
-                                linked-nodes))]
-     (.write out (str (h/html
-                       (if full-page?
-                         (list (h/raw "<!DOCTYPE html>")
-                               [:html {:lang "en"}
-                                (into [:head] head)
-                                (into [:body] processed-nodes)])
-                         processed-nodes)))))))
+         process-nodes (fn [ns-to-process]
+                         ;; A page opts out with "scripture-links: false" in its frontmatter --
+                         ;; the generated Bible pages do, since linking scripture to itself
+                         ;; would add tens of thousands of self-references.
+                         (let [scripture-nodes (if (and scripture-links? (not= "false" (:scripture-links fm)))
+                                                 (linkify-nodes linkify-scripture-string ns-to-process)
+                                                 ns-to-process)
+                               ;; Confessional citations ("LBCF 23.4", "WCF 22") link out the same way;
+                               ;; a page opts out with "confession-links: false" in its frontmatter.
+                               linked-nodes (if (and confession-links? (not= "false" (:confession-links fm)))
+                                              (linkify-nodes linkify-confession-string scripture-nodes)
+                                              scripture-nodes)]
+                           (if add-heading-anchors?
+                             (mapv add-heading-anchors linked-nodes)
+                             (vec linked-nodes))))]
+     (if full-page?
+       (let [[title-nodes content-nodes]
+             (cond
+               (and frontmatter-title? (or (seq (:title fm)) (seq (:subtitle fm))))
+               [(cond-> []
+                  (seq (:title fm)) (conj [:h1 (:title fm)])
+                  (seq (:subtitle fm)) (conj [:h2 (:subtitle fm)]))
+                nodes]
+
+               (and (seq nodes) (vector? (first nodes)) (= :h1 (ffirst nodes)))
+               [[(first nodes)] (rest nodes)]
+
+               :else
+               [[] nodes])
+             processed-title (process-nodes title-nodes)
+             processed-content (process-nodes content-nodes)
+             prefix-vec (vec (remove nil? extra-body-prefix))
+             [header-node rest-prefix] (if (and (seq prefix-vec)
+                                                (vector? (first prefix-vec))
+                                                (= :header (ffirst prefix-vec)))
+                                         [(first prefix-vec) (subvec prefix-vec 1)]
+                                         [nil prefix-vec])
+             final-header (html/merge-title-into-header header-node processed-title)
+             main-node (into [:main {:tabindex "-1"}]
+                             (concat rest-prefix processed-content))
+             body-nodes (cond-> []
+                          final-header (conj final-header)
+                          true (conj main-node)
+                          (seq extra-body-suffix) (into (remove nil? extra-body-suffix))
+                          true (conj (h/raw html/focus-main-js)))]
+         (.write out (str (h/html (list (h/raw "<!DOCTYPE html>")
+                                        [:html {:lang "en"}
+                                         (into [:head] head)
+                                         (into [:body] body-nodes)])))))
+       (let [title-nodes (when frontmatter-title?
+                           (cond-> []
+                             (seq (:title fm)) (conj [:h1 (:title fm)])
+                             (seq (:subtitle fm)) (conj [:h2 (:subtitle fm)])))
+             body-nodes (concat extra-body-prefix
+                                title-nodes
+                                nodes
+                                extra-body-suffix)
+             processed-nodes (seq (process-nodes body-nodes))]
+         (.write out (str (h/html processed-nodes))))))))

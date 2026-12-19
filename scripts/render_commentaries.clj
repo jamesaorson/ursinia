@@ -7,7 +7,8 @@
   (:require [cheshire.core :as json]
             [clojure.java.io :as io]
             [clojure.string :as str]
-            [scripts.lib.bible :as bible])
+            [scripts.lib.bible :as bible]
+            [scripts.lib.html :as html])
   (:import [java.io BufferedReader InputStreamReader]
            [java.util.concurrent Executors]
            [java.util.zip GZIPInputStream]))
@@ -19,7 +20,7 @@
   "<script>document.addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowLeft'){var a=document.getElementById('nav-prev');if(a)a.click();}if(e.key==='ArrowRight'){var a=document.getElementById('nav-next');if(a)a.click();}});</script>")
 
 (def ^:private inline-nav-style
-  "<style>.compact-links{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:0.4rem 0.65rem;margin:0.5rem 0 1rem;}.compact-links li{margin:0;}.verse-text{border-left:3px solid var(--link-color-start);margin:1rem 0;padding:0.25rem 0 0.25rem 1rem;}.verse-links{font-size:0.85em;margin-top:0.25rem;}#page-nav{margin-top:2rem;padding-top:0.75rem;border-top:1px solid var(--color-secondary);overflow:hidden;}</style>")
+  "<style>.compact-links{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:0.4rem 0.65rem;margin:0.5rem 0 1rem;}.compact-links li{margin:0;}.verse-text{border-left:3px solid var(--link-color-start);margin:1rem 0;padding:0.25rem 0 0.25rem 1rem;}.verse-links{font-size:0.85em;margin-top:0.25rem;}</style>")
 
 (defn- escape-html [^String s]
   (-> (or s "")
@@ -65,32 +66,47 @@
   (.append sb (escape-html title))
   (.append sb "</title></head><body>")
   (.append sb body)
+  (.append sb html/focus-main-js)
   (.append sb "</body></html>"))
 
-(defn- append-header! [^StringBuilder sb ^String href ^String label]
-  (.append sb "<header><div id=\"header\"><span id=\"header-back\"><a id=\"header-back-link\" href=\"")
-  (.append sb href)
-  (.append sb "\">↤ <code>")
-  (.append sb (escape-html label))
-  (.append sb "</code></a></span></div></header>"))
+(defn- append-header!
+  ([^StringBuilder sb ^String href ^String label ^String title]
+   (append-header! sb href label title nil))
+  ([^StringBuilder sb ^String href ^String label ^String title subtitle]
+   (.append sb "<header><div id=\"header\"><span id=\"header-back\"><a id=\"header-back-link\" href=\"")
+   (.append sb href)
+   (.append sb "\">↤ <code>")
+   (.append sb (escape-html label))
+   (.append sb "</code></a></span><div id=\"header-title\"><h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">")
+   (.append sb (escape-html title))
+   (.append sb "</a></h1>")
+   (when subtitle
+     (.append sb "<h2>")
+     (.append sb (escape-html subtitle))
+     (.append sb "</h2>"))
+   (.append sb "</div></div></header>")))
 
 (defn- append-nav! [^StringBuilder sb prev-href prev-label next-href next-label]
   (when (or prev-href next-href)
     (.append sb "<nav id=\"page-nav\">")
     (when prev-href
-      (.append sb "<a id=\"nav-prev\" href=\"")
-      (.append sb prev-href)
-      (.append sb "\">← ")
-      (.append sb (escape-html prev-label))
-      (.append sb "</a>"))
-    (when (and prev-href next-href)
-      (.append sb " "))
+      (let [esc (escape-html prev-label)]
+        (.append sb "<a id=\"nav-prev\" href=\"")
+        (.append sb prev-href)
+        (.append sb "\" title=\"")
+        (.append sb esc)
+        (.append sb "\"><span class=\"nav-arrow\" aria-hidden=\"true\">←</span><span class=\"nav-label\">")
+        (.append sb esc)
+        (.append sb "</span></a>")))
     (when next-href
-      (.append sb "<a id=\"nav-next\" href=\"")
-      (.append sb next-href)
-      (.append sb "\" style=\"float: right;\">")
-      (.append sb (escape-html next-label))
-      (.append sb " →</a>"))
+      (let [esc (escape-html next-label)]
+        (.append sb "<a id=\"nav-next\" href=\"")
+        (.append sb next-href)
+        (.append sb "\" title=\"")
+        (.append sb esc)
+        (.append sb "\"><span class=\"nav-label\">")
+        (.append sb esc)
+        (.append sb "</span><span class=\"nav-arrow\" aria-hidden=\"true\">→</span></a>")))
     (.append sb "</nav>")
     (.append sb nav-js)))
 
@@ -118,10 +134,8 @@
         ch-vec (vec chapters)]
     ;; Book index
     (.setLength body 0)
-    (append-header! body (str base-url "/") commentary-id)
-    (.append body "<h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">")
-    (.append body (escape-html name))
-    (.append body "</a></h1>")
+    (append-header! body (str base-url "/") commentary-id name)
+    (.append body "<main tabindex=\"-1\">")
     (.append body "<h2><a id=\"chapters\" href=\"#chapters\" class=\"list-item-internal-link\">Chapters</a></h2>")
     (.append body "<ul class=\"compact-links\">")
     (doseq [{ch-num :number} ch-vec]
@@ -135,6 +149,7 @@
       (when (seq intro-paras)
         (.append body "<h2><a id=\"introduction\" href=\"#introduction\" class=\"list-item-internal-link\">Introduction</a></h2>")
         (append-paragraphs! body intro-paras)))
+    (.append body "</main>")
     (append-nav! body
                  (when prev-book (str base-url "/" (:slug prev-book) "/"))
                  (when prev-book (:name prev-book))
@@ -162,10 +177,8 @@
               verses-vec (vec verses)]
           ;; Chapter index
           (.setLength body 0)
-          (append-header! body (str base-url "/" slug "/") slug)
-          (.append body "<h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">")
-          (.append body (escape-html (str name " " ch-num)))
-          (.append body "</a></h1>")
+          (append-header! body (str base-url "/" slug "/") slug (str name " " ch-num))
+          (.append body "<main tabindex=\"-1\">")
           (.append body "<p class=\"verse-links\">Read chapter: ")
           (.append body (str "<a href=\"/bible/versions/bsb/text/#" ch-anchor "\">BSB</a> · "
                              "<a href=\"/bible/versions/kjv/text/#" ch-anchor "\">KJV</a>"))
@@ -193,6 +206,7 @@
                 (.append body "</li>"))
               (.append body "</ul>"))
             (.append body "<p><em>John Gill provides no separate verse-by-verse notes for this chapter (parallel passages are covered in 2 Samuel).</em></p>"))
+          (.append body "</main>")
           (append-nav! body
                        (when prev-ch (str base-url "/" (:book-slug prev-ch) "/" (:number prev-ch) "/"))
                        (when prev-ch (str (:book-name prev-ch) " " (:number prev-ch)))
@@ -212,13 +226,8 @@
                     v-anchor (anchor-for slug ch-num v-num)
                     kjv-line (get kjv-map [slug (long ch-num) (long v-num)])]
                 (.setLength body 0)
-                (append-header! body (str base-url "/" slug "/" ch-num "/") (str slug " " ch-num))
-                (.append body "<h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">")
-                (.append body (escape-html (str name " " ch-num ":" v-num)))
-                (.append body "</a></h1>")
-                (.append body "<h2>")
-                (.append body (escape-html full-title))
-                (.append body "</h2>")
+                (append-header! body (str base-url "/" slug "/" ch-num "/") (str slug " " ch-num) (str name " " ch-num ":" v-num) full-title)
+                (.append body "<main tabindex=\"-1\">")
                 (when kjv-line
                   (.append body "<blockquote class=\"verse-text\"><p>")
                   (.append body (escape-html kjv-line))
@@ -229,6 +238,7 @@
                     (.append body (str " · <a href=\"/bible/versions/brenton/text/#" v-anchor "\">Brenton LXX</a>")))
                   (.append body "</p></blockquote>"))
                 (append-paragraphs! body (split-paragraphs v-text))
+                (.append body "</main>")
                 (append-nav! body
                              (when prev-v (str base-url "/" (:slug prev-v) "/" (:ch prev-v) "/" (:v prev-v) "/"))
                              (when prev-v (str (:name prev-v) " " (:ch prev-v) ":" (:v prev-v)))
@@ -299,10 +309,8 @@ Returns {:books n :chapters n :verses n :files n}."
           author (or (:author commentary-data) "")
           license (or (:license commentary-data) "Public Domain")
           license-url (:licenseUrl commentary-data)]
-      (append-header! body "/bible/commentaries/" "commentaries")
-      (.append body "<h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">")
-      (.append body (escape-html full-title))
-      (.append body "</a></h1>")
+      (append-header! body "/bible/commentaries/" "commentaries" full-title)
+      (.append body "<main tabindex=\"-1\">")
       (.append body "<p>")
       (.append body (escape-html author))
       (.append body " — ")
@@ -321,6 +329,7 @@ Returns {:books n :chapters n :verses n :files n}."
         (doseq [b nt]
           (.append body (str "<li><a href=\"" base-url "/" (:slug b) "/\">" (escape-html (:name b)) "</a></li>")))
         (.append body "</ul>"))
+      (.append body "</main>")
       (append-page! sb full-title (str body))
       (write-file! (str base-dir "/index.html") (str sb)))
 
