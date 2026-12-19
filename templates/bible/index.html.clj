@@ -19,7 +19,7 @@
                                           [:li [:a {:href href}
                                                 text]])
                                         [["/bible/versions" "Full Text Bibles"]
-                                             ["/bible/commentaries" "My own commentaries"]
+                                             ["/bible/commentaries" "Commentaries"]
                                              ["/bible/reading-plans" "Bible Reading Plans"]
                                              ["/bible/scripture-readings" "Scripture Readings"]
                                              ["/bible/theology" "Theology"]
