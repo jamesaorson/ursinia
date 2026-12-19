@@ -2,4 +2,13 @@
 title: Ursinia - Home
 ---
 
-## Are you lost? Check out the [Sitemap](/sitemap)
+- [Home](/home)
+- [Charter](/charter)
+- [Bible](/bible)
+- [Todo](/todo)
+- [Food](/food)
+- [Papa](/papa)
+- [Mama](/mama)
+- [Sunshine](/sunshine)
+- [Harmony](/harmony)
+- [Exo](/exo)

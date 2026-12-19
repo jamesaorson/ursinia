@@ -3,10 +3,10 @@
 (html/render-template "Ursinia - Home" "home"
                  (list [:header
                      [:div {:id "header"}
-                          [:span {:id "header-sitemap"}
+                          [:span {:id "header-back"}
                                 [:a {:id "header-back-link"
-                                      :href "/sitemap"}
-                                   "↤" " " [:code "sitemap"]]]]]
+                                      :href "/"}
+                                   "↤" " " [:code "ursinia"]]]]]
                    [:h1
                      [:a {:id "title"
                            :href "#title"
@@ -19,7 +19,7 @@
                         [:ul
                           [:li "Mama will be pregnant by end-of-year"]
                           [:li "My work stock will breach $100 a share"]]]
-                     [:h2 "Are you lost? Check out the " [:a {:href "/sitemap"}
-                                                           "Sitemap"]]])
+                     [:h2 "Are you lost? Check out the " [:a {:href "/"}
+                                                           "Home page"]]])
                  :page-css? false)
 
