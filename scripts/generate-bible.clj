@@ -54,13 +54,19 @@
 ;; resolves on either version's page.
 (def ^:private omitted-verse-note "*Not found in the earliest manuscripts.*")
 
+(def ^:private omitted-verse-notes
+  ;; Brenton's LXX places Proverbs 30 inside chapter 24 rather than omitting it.
+  {"brenton" "*Not placed at this location in the Septuagint; see chapter 24.*"})
+
 ;; The verse number is itself a link to the verse's own anchor: it renders as an
 ;; ordinary link, so it is visibly clickable and a reader can lift a shareable
 ;; URL straight out of the address bar. The id stays on the paragraph so the
 ;; whole verse remains the scroll target.
-(defn- write-verse [^StringBuilder sb verse]
+(defn- write-verse [^StringBuilder sb version verse]
   (let [text (bible/verse-text verse)
-        body (if (= "" text) omitted-verse-note text)
+        body (if (= "" text)
+               (get omitted-verse-notes (bible/version-id version) omitted-verse-note)
+               text)
         anchor (bible/verse-anchor-id verse)]
     (.append sb (str "**[" (bible/verse-number verse) "](#" anchor ")** " body " {#" anchor "}\n\n"))))
 
@@ -86,7 +92,7 @@
             (.append sb (str "## " (bible/book-display-name verse-book) "\n\n")))
           (when new-chapter?
             (.append sb (str "### " (bible/book-display-name verse-book) " " verse-chapter "\n\n")))
-          (write-verse sb verse)
+          (write-verse sb version verse)
           (recur more verse-book verse-chapter))))
     (str sb)))
 

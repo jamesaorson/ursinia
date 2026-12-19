@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 30 - Ziklag Burned and All Recovered
+title: Scripture Reading
+subtitle: 1 Samuel 30 - Ziklag Burned and All Recovered
 # YYYY-MM-DD
 date: 2026-08-30
 author: James Orson

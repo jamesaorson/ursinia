@@ -1,5 +1,6 @@
 ---
-title: Acts 27:1-28:10 - Paul is Shipwrecked and Arrives at Malta
+title: Scripture Reading
+subtitle: Acts 27:1-28:10 - Paul is Shipwrecked and Arrives at Malta
 # YYYY-MM-DD
 date: 2025-10-12
 author: James Orson
@@ -19,10 +20,10 @@ tags:
       storm that would destroy the ship.
    1. They left from the harbor in Crete too late for safe travel, as Luke notes, it was past the fast, referring to the
       day of atonement. This puts the time sometime in September or October.
-1. Once their mistake was clearly known, Luke is determined to recount to us Paul's resolute leadership on the ship,
-   notably leading even his own captors to act rightfully by the Lord in following Paul's commands in the storm.
-1. Once all of the passengers arrive safely to Malta, by God's providence, we are made witness to a scene famous among
-   the modern "snake handling Christians", where Paul is bit by a venomous snake.
+1. Once their mistake was clearly known, Luke is determined to recount to us Paul’s resolute leadership on the ship,
+   notably leading even his own captors to act rightfully by the Lord in following Paul’s commands in the storm.
+1. Once all of the passengers arrive safely to Malta, by God’s providence, we are made witness to a scene famous among
+   the modern “snake handling Christians”, where Paul is bit by a venomous snake.
    1. He not only experiences no ill effects from the snake, but the Maltans believe him to be a God.
    1. It is here that Paul provides for us an example of how to rightly call for miracles to be done, by appealing not
       to any special power given to us, but by appealing to God Himself to do the work.

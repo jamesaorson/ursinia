@@ -45,3 +45,12 @@ name like 'Ruth' or '2 Corinthians', stripping a leading numeric catalog prefix.
 Returns a string, or nil if no frontmatter or no title key is found."
   [path]
   (:title (md/read-frontmatter path)))
+
+(defn read-frontmatter-display-title
+  "Read the display title from YAML frontmatter in the file at PATH: prefers
+'subtitle:' when present and non-empty, otherwise falls back to 'title:'.
+Returns a string, or nil if neither is found."
+  [path]
+  (let [fm (md/read-frontmatter path)]
+    (or (not-empty (:subtitle fm))
+        (not-empty (:title fm)))))

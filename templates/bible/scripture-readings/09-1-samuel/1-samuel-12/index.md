@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 12 - Samuel's Farewell and the Covenant Warning
+title: Scripture Reading
+subtitle: 1 Samuel 12 - Samuel's Farewell and the Covenant Warning
 # YYYY-MM-DD
 date: 2026-06-21
 author: James Orson

@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 19 - David Escapes; Saul Undone by the Spirit
+title: Scripture Reading
+subtitle: 1 Samuel 19 - David Escapes; Saul Undone by the Spirit
 # YYYY-MM-DD
 date: 2026-07-19
 author: James Orson

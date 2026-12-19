@@ -40,7 +40,7 @@
       (let [prev-name (when (pos? pos) (siblings (dec pos)))
             next-name (when (< pos (dec (count siblings))) (siblings (inc pos)))
             sibling-title (fn [name]
-                            (or (dirs/read-frontmatter-title (str parent-dir "/" name "/index.md"))
+                            (or (dirs/read-frontmatter-display-title (str parent-dir "/" name "/index.md"))
                                 (dirs/dir-name->display-name name)))
             prev-link (when prev-name
                         [:a {:id "nav-prev" :href (str parent-url "/" prev-name "/")}
@@ -88,10 +88,17 @@ as a full HTML document to the writer OUT."
                      (sibling-nav parent-dir self-name parent-url)
                      [])
         fm (md/read-frontmatter input-file)
+        page-title (let [t (not-empty (:title fm))
+                         s (not-empty (:subtitle fm))]
+                     (cond
+                       (and t s) (str t " - " s)
+                       t t
+                       s s
+                       :else "Page"))
         head [[:meta {:charset "UTF-8"}]
               [:meta {:name "viewport" :content "width=device-width, initial-scale=1"}]
               [:link {:rel "stylesheet" :href "/shared/styles/openword-theme.css"}]
-              [:title (or (:title fm) "Page")]]]
+              [:title page-title]]]
     (md/md->html input-file out true
                  :head head
                  :frontmatter-title? true

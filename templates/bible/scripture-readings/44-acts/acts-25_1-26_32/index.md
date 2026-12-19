@@ -1,5 +1,6 @@
 ---
-title: Acts 25-26 - Paul before Festus, Herod, and Bernice
+title: Scripture Reading
+subtitle: Acts 25-26 - Paul before Festus, Herod, and Bernice
 # YYYY-MM-DD
 date: 2025-10-05
 author: James Orson
@@ -18,13 +19,13 @@ tags:
    1. Paul has continually been appealing to God every time he goes to trial, showing repeatedly that he is above
       reproach in moral character, and that God is the true judge of man.
    1. And secondly, and unique to this trial, Paul appeals to Caesar through the lower magistrates of the region, so
-      that he may "testify in Rome" as Christ instructed him and escape the corrupt politics of the leaders he is being
+      that he may “testify in Rome” as Christ instructed him and escape the corrupt politics of the leaders he is being
       held by.
-   1. Paul appealed before three important figures: Porcius Festus (Roman governor of Judea), Herod Agrippa II (Last
-      king of Judea) and Bernice (Herod's sister, who according to historical record had an affair with the Roman
-      emperor who would destroy the temple in 70 AD)
-   1. It was God's providence that Paul was able to give his testimony of conversion before the king of Judea, for he
-      could be confident that his arguments would be well-understood by the political king of the Jews.
+      1. Paul appealed before three important figures: Porcius Festus (Roman governor of Judea), Herod Agrippa II (Last
+         king of Judea) and Bernice (Herod’s sister, who according to historical record had an affair with the Roman
+         emperor who would destroy the temple in 70 AD)
+      1. It was God’s providence that Paul was able to give his testimony of conversion before the king of Judea, for he
+         could be confident that his arguments would be well-understood by the political king of the Jews.
 1. The presence of Herod helps Paul to gain credibility before Festus that he has done nothing wrong, even though the
    testimony fails to convert any present.
 1. Paul's appeal to Caesar and testimony should encourage us to trust divine plans over earthly politics, and use

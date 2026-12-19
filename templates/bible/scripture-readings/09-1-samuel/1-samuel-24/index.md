@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 24 - David Spares Saul in the Cave
+title: Scripture Reading
+subtitle: 1 Samuel 24 - David Spares Saul in the Cave
 # YYYY-MM-DD
 date: 2026-08-09
 author: James Orson

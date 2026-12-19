@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 23 - God Does Not Deliver David into Saul's Hand
+title: Scripture Reading
+subtitle: 1 Samuel 23 - God Does Not Deliver David into Saul's Hand
 # YYYY-MM-DD
 date: 2026-08-02
 author: James Orson

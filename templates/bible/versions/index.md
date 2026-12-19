@@ -10,6 +10,8 @@ and download at their leisure.
   [read the full text](/bible/versions/kjv/text/)
 - [Berean Standard Bible](/bible/versions/bsb) —
   [read the full text](/bible/versions/bsb/text/)
+- [Brenton Septuagint Translation](/bible/versions/brenton) —
+  [read the full text](/bible/versions/brenton/text/)
 - [OpenLXX](https://openlxx.org) — our own translation of the Greek Old
   Testament, on its own site
 
