@@ -51,12 +51,12 @@ walk and have to be picked up here."
 (defn- md-file->link-item [url-prefix dir filename]
   (let [stem (md-stem filename)]
     [:li [:a {:href (str url-prefix "/" stem)}
-          (or (dirs/read-frontmatter-title (str dir "/" filename)) stem)]]))
+          (or (dirs/read-frontmatter-display-title (str dir "/" filename)) stem)]]))
 
 (defn- subdir-title [root-dir subdir]
   (let [index-md (str root-dir "/" subdir "/index.md")]
     (or (and (.exists (io/file index-md))
-             (dirs/read-frontmatter-title index-md))
+             (dirs/read-frontmatter-display-title index-md))
         (dirs/dir-name->display-name subdir))))
 
 (defn- subdir->link-item [url-prefix root-dir subdir]

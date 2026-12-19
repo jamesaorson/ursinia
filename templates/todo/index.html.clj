@@ -3,10 +3,10 @@
 (html/render-template "Ursinia - Todo" "todo"
                  (list [:header
                      [:div {:id "header"}
-                          [:span {:id "header-sitemap"}
+                          [:span {:id "header-back"}
                                 [:a {:id "header-back-link"
-                                      :href "/sitemap"}
-                                   "↤" " " [:code "sitemap"]]]]]
+                                      :href "/"}
+                                   "↤" " " [:code "ursinia"]]]]]
                    [:div
                      [:h2 {:id "renovation"}
                          [:a {:href "#renovation"}

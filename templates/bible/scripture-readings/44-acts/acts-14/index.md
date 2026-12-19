@@ -1,5 +1,6 @@
 ---
-title: Acts 14 - Paul and Barnabas's Missionary Journey
+title: Scripture Reading
+subtitle: Acts 14 - Paul and Barnabas's Missionary Journey
 # YYYY-MM-DD
 date: 2025-07-20
 author: James Orson
@@ -10,7 +11,7 @@ tags:
 1. In this passage, we get to witness what evangelism was like for the apostles early on in the church, after gentiles
    had entered the picture. Throughout the last few chapters, Luke has been detailing to us the events in the church
    which solidified Gentiles as an audience of the Gospel and equal members of the church.
-1. Paul and Barnabas, following the command from Christ to "bring salvation to the ends of the earth", have travelled
+1. Paul and Barnabas, following the command from Christ to “bring salvation to the ends of the earth”, have travelled
    north of Cyprus into modern-day Turkey, to teach the gospel, still showing up first in the synagogues to do so,
    finding both Jews and Gentiles responding with belief.
 1. In each location in chapter 14, we see a pattern emerge: Paul and Barnabas proclaim the gospel, resulting in some who

@@ -3,9 +3,9 @@
 (html/render-template "OMSCS" "papa"
                  (list [:header
                      [:div {:id "header"}
-                          [:span {:id "header-sitemap"}
+                          [:span {:id "header-back"}
                                 [:a {:id "header-back-link"
-                                      :href "/sitemap"}
+                                      :href "/papa"}
                                    "↤" " " [:code "papa"]]]]]
                    [:h1
                      [:a {:id "title"

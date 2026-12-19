@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 29 - David Dismissed from the Philistine Line
+title: Scripture Reading
+subtitle: 1 Samuel 29 - David Dismissed from the Philistine Line
 # YYYY-MM-DD
 date: 2026-08-23
 author: James Orson

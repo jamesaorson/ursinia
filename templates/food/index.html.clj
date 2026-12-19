@@ -10,10 +10,10 @@
   (html/render-template "Ursinia - Food" "food"
                    (list [:header
                        [:div {:id "header"}
-                            [:span {:id "header-sitemap"}
+                            [:span {:id "header-back"}
                                   [:a {:id "header-back-link"
-                                        :href "/sitemap"}
-                                     "↤" " " [:code "sitemap"]]]]]
+                                        :href "/"}
+                                     "↤" " " [:code "ursinia"]]]]]
                      [:h1
                        [:a {:id "title"
                              :href "#title"

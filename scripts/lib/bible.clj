@@ -90,10 +90,77 @@
    ["Jude" "Jude"]
    ["Revelation" "Rev"]])
 
+(def ^:private deuterocanonical-book-table
+  ;; [display-name brenton-vpl-abbrev] for books absent from the 66-book canon.
+  ;; Kept out of `bible-books` so scripts.lib.md does not auto-link these names
+  ;; to /bible/versions/bsb/text/, where they do not exist.
+  [["Tobit" "TOB"]
+   ["Judith" "JDT"]
+   ["Wisdom of Solomon" "WIS"]
+   ["Sirach" "SIR"]
+   ["Baruch" "BAR"]
+   ["Epistle of Jeremy" "EPJ"]
+   ["Susanna" "SUS"]
+   ["Bel and the Dragon" "BEL"]
+   ["1 Maccabees" "1MA"]
+   ["2 Maccabees" "2MA"]
+   ["1 Esdras" "1ES"]
+   ["Prayer of Manasseh" "PRM"]
+   ["3 Maccabees" "3MA"]
+   ["4 Maccabees" "4MA"]])
+
+(def ^:private brenton-canonical-abbrevs
+  ;; Maps Brenton VPL codes for overlapping OT books to canonical display names
+  ;; in `book-table`. Brenton's EZR combines Ezra (ch. 1-10) and Nehemiah
+  ;; (ch. 11-23), and ESG/DNG include the Greek additions to Esther/Daniel.
+  {"GEN" "Genesis"
+   "EXO" "Exodus"
+   "LEV" "Leviticus"
+   "NUM" "Numbers"
+   "DEU" "Deuteronomy"
+   "JOS" "Joshua"
+   "JDG" "Judges"
+   "RUT" "Ruth"
+   "1SA" "1 Samuel"
+   "2SA" "2 Samuel"
+   "1KI" "1 Kings"
+   "2KI" "2 Kings"
+   "1CH" "1 Chronicles"
+   "2CH" "2 Chronicles"
+   "EZR" "Ezra"
+   "JOB" "Job"
+   "PSA" "Psalm"
+   "PRO" "Proverbs"
+   "ECC" "Ecclesiastes"
+   "SOL" "Song of Solomon"
+   "ISA" "Isaiah"
+   "JER" "Jeremiah"
+   "LAM" "Lamentations"
+   "EZE" "Ezekiel"
+   "HOS" "Hosea"
+   "JOE" "Joel"
+   "AMO" "Amos"
+   "OBA" "Obadiah"
+   "JON" "Jonah"
+   "MIC" "Micah"
+   "NAH" "Nahum"
+   "HAB" "Habakkuk"
+   "ZEP" "Zephaniah"
+   "HAG" "Haggai"
+   "ZEC" "Zechariah"
+   "MAL" "Malachi"
+   "ESG" "Esther"
+   "DNG" "Daniel"})
+
 (def bible-books
   (mapv (fn [[display-name kjv-abbrev] order] (->Book order display-name kjv-abbrev))
         book-table
         (iterate inc 1)))
+
+(def deuterocanonical-books
+  (mapv (fn [[display-name _] order] (->Book order display-name nil))
+        deuterocanonical-book-table
+        (iterate inc (inc (count bible-books)))))
 
 (defn book-slug
   "Return the URL slug for BOOK, e.g. \"1 Samuel\" -> \"1-samuel\".
@@ -111,6 +178,22 @@ chapter heading and its verses share a consistent anchor namespace."
   "Look up a book by its KJV source abbreviation, or nil."
   [abbrev]
   (some #(when (= (book-kjv-abbrev %) abbrev) %) bible-books))
+
+(def ^:private brenton-books-by-abbrev
+  (merge
+   (into {} (map (fn [[abbrev display-name]]
+                   [abbrev (or (book-by-display-name display-name)
+                               (throw (ex-info (str "unknown canonical book for Brenton abbrev " (pr-str abbrev))
+                                               {:abbrev abbrev :display-name display-name})))]))
+         brenton-canonical-abbrevs)
+   (into {} (map (fn [[_ abbrev] book] [abbrev book])
+                 deuterocanonical-book-table
+                 deuterocanonical-books))))
+
+(defn book-by-brenton-abbrev
+  "Look up a book by its Brenton VPL abbreviation (e.g. \"GEN\", \"ESG\", \"1MA\"), or nil."
+  [abbrev]
+  (get brenton-books-by-abbrev abbrev))
 
 ;;; ---------------------------------------------------------------------------
 ;;; Verses
@@ -160,10 +243,16 @@ chapter heading and its verses share a consistent anchor namespace."
               "assets/bible/data/versions/kjv.txt"
               "templates/bible/versions/kjv/text/index.md"
               1
+              1)
+   (->Version "brenton"
+              "Brenton Septuagint Translation"
+              "assets/bible/data/versions/brenton.txt"
+              "templates/bible/versions/brenton/text/index.md"
+              1
               1)])
 
 (defn version-by-id
-  "Look up a version by its short id (\"bsb\", \"kjv\"), or nil."
+  "Look up a version by its short id (\"bsb\", \"kjv\", \"brenton\"), or nil."
   [id]
   (some #(when (= (version-id %) id) %) bible-versions))
 
@@ -226,10 +315,35 @@ the chapter digits, which leaves the book name as whatever precedes them."
                               (str "unrecognized book abbreviation " (pr-str book-name))))]
     (make-verse book chapter verse verse-text)))
 
+(defn- parse-brenton-line
+  "Parse a Brenton VPL line: \"GEN 1:1 In the beginning...\" or \"PRO 30:1\".
+Accepts lettered LXX verses such as \"1KI 2:35a\" and keeps the suffix so
+each verse retains a unique anchor id."
+  [path line-number line]
+  (let [book-end (or (index-of line " ")
+                     (parse-error path line-number line "expected a space after book abbreviation"))
+        abbrev (subs line 0 book-end)
+        rest-line (subs line (inc book-end))
+        text-sep (index-of rest-line " ")
+        cv (if text-sep (subs rest-line 0 text-sep) rest-line)
+        verse-text (if text-sep (text/trim (subs rest-line (inc text-sep))) "")
+        colon (or (index-of cv ":")
+                  (parse-error path line-number line "verse reference has no ':' separator"))
+        chapter (parse-long (subs cv 0 colon))
+        verse-str (subs cv (inc colon))]
+    (when-not (and chapter (re-matches #"\d+[a-z]?" verse-str))
+      (parse-error path line-number line "verse reference has an invalid chapter or verse"))
+    (let [verse (if (re-matches #"\d+" verse-str) (parse-long verse-str) verse-str)
+          book (or (book-by-brenton-abbrev abbrev)
+                   (parse-error path line-number line
+                                (str "unrecognized book abbreviation " (pr-str abbrev))))]
+      (make-verse book chapter verse verse-text))))
+
 (defn- line-parser-for [version path]
   (case (version-id version)
     "bsb" parse-bsb-line
     "kjv" parse-kjv-line
+    "brenton" parse-brenton-line
     (throw (ex-info (str "no line parser for version " (pr-str (version-id version)) " (" path ")")
                     {:version (version-id version)}))))
 

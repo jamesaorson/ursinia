@@ -1,5 +1,6 @@
 ---
-title: Romans 2 - A Jew inwardly
+title: Scripture Reading
+subtitle: Romans 2 - A Jew inwardly
 # YYYY-MM-DD
 date: 2025-11-02
 author: James Orson
@@ -17,4 +18,4 @@ tags:
    1. Rather than rest in any outward righteousness of our own
 1. To truly be circumcised of heart and show we rest in Christ, we must be repentant and seek the glory found in Christ
 1. And so we again see there is no longer a distinction between Jew and Gentile, for we all must have the inward
-   circumcision of faith, given to us only by God's providence.
+   circumcision of faith, given to us only by God’s providence.

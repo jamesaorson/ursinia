@@ -944,7 +944,7 @@ Options:
   :add-heading-anchors?  wrap heading tags with clickable anchor links (default true).
   :scripture-links?      link bare scripture citations in prose (default true).
   :confession-links?     link bare confession citations in prose (default true).
-  :frontmatter-title?    prepend an h1 from the frontmatter title field.
+  :frontmatter-title?    prepend an h1 from title and h2 from subtitle in frontmatter.
   :extra-body-prefix     Hiccup nodes prepended before the content (e.g. a backlink header).
   :extra-body-suffix     Hiccup nodes appended after the content."
   ([in] (md->html in *out* false))
@@ -959,10 +959,12 @@ Options:
    (let [lines (read-lines in)
          fm (parse-frontmatter lines)
          nodes (resolve-footnotes (resolve-reference-links (parse-markdown (drop-frontmatter lines))))
-         title-node (when (and frontmatter-title? (:title fm))
-                      [:h1 (:title fm)])
+         title-nodes (when frontmatter-title?
+                       (cond-> []
+                         (seq (:title fm)) (conj [:h1 (:title fm)])
+                         (seq (:subtitle fm)) (conj [:h2 (:subtitle fm)])))
          body-nodes (concat extra-body-prefix
-                            (when title-node [title-node])
+                            title-nodes
                             nodes
                             extra-body-suffix)
          ;; A page opts out with "scripture-links: false" in its frontmatter --

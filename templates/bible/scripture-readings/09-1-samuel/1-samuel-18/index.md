@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 18 - The Rise of David and the Fear of Saul
+title: Scripture Reading
+subtitle: 1 Samuel 18 - The Rise of David and the Fear of Saul
 # YYYY-MM-DD
 date: 2026-07-19
 author: James Orson

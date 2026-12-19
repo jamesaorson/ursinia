@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 27 - David Among the Philistines
+title: Scripture Reading
+subtitle: 1 Samuel 27 - David Among the Philistines
 # YYYY-MM-DD
 date: 2026-08-16
 author: James Orson

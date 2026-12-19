@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 16 - The Anointing of the Overlooked Shepherd
+title: Scripture Reading
+subtitle: 1 Samuel 16 - The Anointing of the Overlooked Shepherd
 # YYYY-MM-DD
 date: 2026-07-12
 author: James Orson

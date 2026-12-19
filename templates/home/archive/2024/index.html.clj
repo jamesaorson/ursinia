@@ -3,10 +3,10 @@
 (html/render-template "Ursinia - Home" "home"
                  (list [:header
                      [:div {:id "header"}
-                          [:span {:id "header-sitemap"}
+                          [:span {:id "header-back"}
                                 [:a {:id "header-back-link"
-                                      :href "/sitemap"}
-                                   "↤" " " [:code "sitemap"]]]]]
+                                      :href "/"}
+                                   "↤" " " [:code "ursinia"]]]]]
                    [:h1
                      [:a {:id "title"
                            :href "#title"
@@ -23,7 +23,7 @@
                         [:ul [:li [:em "Under Construction"]]]
                         [:h3 "Third-Order Predictions (Events with direct effect from us)"]
                         [:ul [:li [:em "Under Construction"]]]]
-                     [:h2 "Are you lost? Check out the " [:a {:href "/sitemap"}
-                                                           "Sitemap"]]])
+                     [:h2 "Are you lost? Check out the " [:a {:href "/"}
+                                                           "Home page"]]])
                  :page-css? false)
 

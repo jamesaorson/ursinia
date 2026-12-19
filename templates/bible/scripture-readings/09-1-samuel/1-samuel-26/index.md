@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 26 - David Spares Saul Again
+title: Scripture Reading
+subtitle: 1 Samuel 26 - David Spares Saul Again
 # YYYY-MM-DD
 date: 2026-08-16
 author: James Orson

@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 13 - Saul's Presumption and the Rejection of His Dynasty
+title: Scripture Reading
+subtitle: 1 Samuel 13 - Saul's Presumption and the Rejection of His Dynasty
 # YYYY-MM-DD
 date: 2026-06-28
 author: James Orson

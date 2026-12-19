@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 14:1-23 - Jonathan's Faith and the Philistine Rout
+title: Scripture Reading
+subtitle: 1 Samuel 14:1-23 - Jonathan's Faith and the Philistine Rout
 # YYYY-MM-DD
 date: 2026-06-28
 author: James Orson

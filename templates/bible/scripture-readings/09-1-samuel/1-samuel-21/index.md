@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 21 - David Alone, Stripped, and Preserved
+title: Scripture Reading
+subtitle: 1 Samuel 21 - David Alone, Stripped, and Preserved
 # YYYY-MM-DD
 date: 2026-07-25
 author: James Orson

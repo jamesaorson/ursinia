@@ -26,9 +26,9 @@ Here is an example, complete with demonstrating how to iterate over a list to ge
 (render-template "Ursinia - Example"
                  "example"
                  (list [:header [:div {:id "header"}
-                                 [:span {:id "header-sitemap"}
-                                  [:a {:id "header-sitemap-link" :href "/sitemap"}
-                                   "↤ " [:code "sitemap"]]]]]
+                                 [:span {:id "header-back"}
+                                  [:a {:id "header-back-link" :href "/"}
+                                   "↤ " [:code "ursinia"]]]]]
                        [:h1 [:a {:id "title" :href "#title" :class "list-item-internal-link"}
                              "Example"]]
                        [:div [:p "Why hello there!"]]
@@ -54,9 +54,9 @@ The resulting output is minified, but if that output is then formatted, it would
   <body>
     <header>
       <div id="header">
-        <span id="header-sitemap"
-          ><a href="/sitemap" id="header-sitemap-link"
-            >↤ <code>sitemap</code></a
+        <span id="header-back"
+          ><a href="/" id="header-back-link"
+            >↤ <code>ursinia</code></a
           ></span
         >
       </div>

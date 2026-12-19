@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 22 - The Massacre at Nob
+title: Scripture Reading
+subtitle: 1 Samuel 22 - The Massacre at Nob
 # YYYY-MM-DD
 date: 2026-08-02
 author: James Orson

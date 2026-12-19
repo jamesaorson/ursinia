@@ -1,5 +1,6 @@
 ---
-title: Ruth 1 - Ruth Stays with Israel
+title: Scripture Reading
+subtitle: Ruth 1 - Ruth Stays with Israel
 # YYYY-MM-DD
 date: 2026-04-26
 author: James Orson
@@ -8,11 +9,10 @@ tags:
 ---
 
 1. Naomi had two daughter-in-laws: Orpah and Ruth
-1. Naomi laments the loss of her sons on behalf of Orpah and Ruth, and encourages them both to move on and return to their
-   mother’s houses
+1. Naomi laments the loss of her sons on behalf of Orpah and Ruth, and encourages them both to move on and return to
+   their mother’s houses
    1. Orpah leaves Israel to return to Moab, forsaking the Lord and returning to her gods
-   1. Ruth stays with Naomi, committing herself to Israel and, particularly, to the Lord
-      ([v. 16](/bible/versions/bsb/text/#ruth-1-16)\)
+   1. Ruth stays with Naomi, committing herself to Israel and, particularly, to the Lord (v. 16)
       1. Orpah represents the people of Israel who have rejected the Lord
       1. Ruth represents the persistent remnant of Israel, forsaking her foreign identity for the sake of the Lord
          1. Reminiscent of Exodus 6:7, Deuteronomy 29:13, and Jeremiah 11:4

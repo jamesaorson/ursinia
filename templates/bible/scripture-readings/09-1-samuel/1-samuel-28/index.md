@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 28 - Saul at Endor
+title: Scripture Reading
+subtitle: 1 Samuel 28 - Saul at Endor
 # YYYY-MM-DD
 date: 2026-08-23
 author: James Orson

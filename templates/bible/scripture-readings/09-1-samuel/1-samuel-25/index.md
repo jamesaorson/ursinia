@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 25 - Nabal, Abigail, and the LORD's Vengeance
+title: Scripture Reading
+subtitle: 1 Samuel 25 - Nabal, Abigail, and the LORD's Vengeance
 # YYYY-MM-DD
 date: 2026-08-09
 author: James Orson

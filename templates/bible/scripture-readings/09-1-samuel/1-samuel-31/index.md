@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 31 - The Death of Saul on Gilboa
+title: Scripture Reading
+subtitle: 1 Samuel 31 - The Death of Saul on Gilboa
 # YYYY-MM-DD
 date: 2026-08-30
 author: James Orson

@@ -1,5 +1,6 @@
 ---
-title: 1 Samuel 20 - Jonathan's Covenant and Farewell
+title: Scripture Reading
+subtitle: 1 Samuel 20 - Jonathan's Covenant and Farewell
 # YYYY-MM-DD
 date: 2026-07-25
 author: James Orson
