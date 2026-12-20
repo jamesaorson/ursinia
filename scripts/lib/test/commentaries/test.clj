@@ -50,9 +50,97 @@
     (assert-eq "dataset book order/slugs/names match bible-books" canon actual)
     (assert-eq "dataset has 1189 chapters" 1189 ch-count)
     (assert-eq "dataset has 29707 verses" 29707 v-count)
-    (assert-true "all 66 book introductions are non-empty" intros-ok))
+    (assert-true "all 66 book introductions are non-empty" intros-ok)
+    (let [idx (rc/build-verse-index books)]
+      (assert-eq "verse index has 29707 entries" 29707 (count idx))
+      (assert-true "verse index contains genesis 1:1" (contains? idx ["genesis" 1 1]))
+      (assert-true "verse index excludes empty chapter 1 chronicles 11:1"
+                   (not (contains? idx ["1-chronicles" 11 1])))))
 
-  ;; 2. Fixture rendering into a temp directory
+  ;; 2. Scripture verse-reference linkification unit tests
+  (let [base-url "/bible/commentaries/john-gill"
+        valid #{["genesis" 1 1] ["genesis" 1 3] ["genesis" 3 24]
+                ["job" 38 6] ["psalm" 23 1]
+                ["song-of-solomon" 1 5] ["song-of-solomon" 5 1]
+                ["1-kings" 16 34] ["2-chronicles" 34 14]
+                ["zephaniah" 1 2] ["zephaniah" 1 6]
+                ["john" 1 1] ["john" 1 14] ["john" 15 18] ["john" 16 4]
+                ["acts" 13 9] ["philemon" 1 9]
+                ["1-john" 1 1] ["jude" 1 14]}
+        link (fn [slug ch v label]
+               (str "<a href=\"" base-url "/" slug "/" ch "/" v "/\">" label "</a>"))
+        linkify (fn [s] (rc/linkify-scripture-html s base-url valid))]
+    ;; Single colon and dot references, including double space
+    (assert-eq "single colon references"
+               (str "See " (link "job" 38 6 "Job 38:6") " and See Gill on " (link "acts" 13 9 "Acts 13:9") ".")
+               (linkify "See Job 38:6 and See Gill on Acts 13:9."))
+    (assert-eq "numbered book reference"
+               (str "Also " (link "1-john" 1 1 "1 John 1:1") ".")
+               (linkify "Also 1 John 1:1."))
+    (assert-eq "double space after book name"
+               (str "Note on " (link "genesis" 1 1 "Gen  1:1") ".")
+               (linkify "Note on Gen  1:1."))
+    (assert-eq "single dot-separated reference"
+               (str "Targum in " (link "genesis" 3 24 "Genesis 3.24") ".")
+               (linkify "Targum in Genesis 3.24."))
+    ;; Within-chapter and cross-chapter ranges
+    (assert-eq "within-chapter hyphen range"
+               (str "See " (link "genesis" 1 1 "Genesis 1:1") "-" (link "genesis" 1 3 "3") ".")
+               (linkify "See Genesis 1:1-3."))
+    (assert-eq "within-chapter en-dash range"
+               (str "See " (link "genesis" 1 1 "Genesis 1:1") "\u2013" (link "genesis" 1 3 "3") ".")
+               (linkify "See Genesis 1:1\u20133."))
+    (assert-eq "within-chapter dot range"
+               (str "See " (link "genesis" 1 1 "Genesis 1.1") "-" (link "genesis" 1 3 "3") ".")
+               (linkify "See Genesis 1.1-3."))
+    (assert-eq "e-Sword abbreviation range"
+               (str "See " (link "zephaniah" 1 2 "Zep 1:2") "-" (link "zephaniah" 1 6 "6") ".")
+               (linkify "See Zep 1:2-6."))
+    (assert-eq "cross-chapter range"
+               (str "See " (link "john" 15 18 "John 15:18") "-" (link "john" 16 4 "16:4") ".")
+               (linkify "See John 15:18-16:4."))
+    ;; Partial-invalid and fully invalid ranges
+    (assert-eq "valid start with invalid end links start only (within-chapter)"
+               (str "See " (link "genesis" 1 1 "Genesis 1:1") "-99.")
+               (linkify "See Genesis 1:1-99."))
+    (assert-eq "valid start with invalid end links start only (cross-chapter)"
+               (str "See " (link "john" 15 18 "John 15:18") "-16:99.")
+               (linkify "See John 15:18-16:99."))
+    (assert-eq "fully invalid range left unlinked"
+               "See Genesis 99:1-3."
+               (linkify "See Genesis 99:1-3."))
+    ;; Book aliases and Gill e-Sword abbreviations
+    (assert-eq "prose aliases and e-Sword abbreviations"
+               (str (link "psalm" 23 1 "Psalms 23:1") "; "
+                    (link "song-of-solomon" 1 5 "Song of Songs 1:5") "; "
+                    (link "song-of-solomon" 1 5 "Sol 1:5") "; "
+                    (link "jude" 1 14 "Jde 1:14") "; "
+                    (link "philemon" 1 9 "Plm 1:9") "; "
+                    (link "1-kings" 16 34 "Kg1 16:34") "; "
+                    (link "2-chronicles" 34 14 "Ch2 34:14"))
+               (linkify "Psalms 23:1; Song of Songs 1:5; Sol 1:5; Jde 1:14; Plm 1:9; Kg1 16:34; Ch2 34:14"))
+    ;; Invalid / non-existent references left unlinked
+    (assert-eq "digitization artifacts and non-verse refs left unlinked"
+               "Golius, Colossians 144; ib. Colossians 70; Acts 1, scen. 1; Genesis 1.2.3; 1 Chronicles 11:1"
+               (linkify "Golius, Colossians 144; ib. Colossians 70; Acts 1, scen. 1; Genesis 1.2.3; 1 Chronicles 11:1"))
+    (assert-eq "invalid numbered book does not partially link shorter book"
+               "See 1 John 1:14."
+               (linkify "See 1 John 1:14."))
+    (assert-eq "adjacent citations do not borrow trailing digit"
+               (str (link "song-of-solomon" 5 1 "Sol 5:1") " " (link "john" 1 1 "John 1:1")
+                    "; 1 Chronicles 11:1 " (link "john" 1 1 "John 1:1")
+                    "; 5:1 " (link "john" 1 1 "John 1:1"))
+               (linkify "Sol 5:1 John 1:1; 1 Chronicles 11:1 John 1:1; 5:1 John 1:1"))
+    (assert-eq "lowercase and word-embedded refs left unlinked"
+               "genesis 1:1; seePsa 23:1; Jobs 38:6"
+               (linkify "genesis 1:1; seePsa 23:1; Jobs 38:6"))
+    ;; HTML escaping around linked references
+    (assert-eq "HTML escaping preserved around links without double-escaping"
+               (str "&lt;tag&gt; &amp; &quot;" (link "genesis" 1 1 "Genesis 1:1")
+                    "&quot; &#39;" (link "john" 1 14 "John 1:14") "&#39; &gt; 0")
+               (linkify "<tag> & \"Genesis 1:1\" 'John 1:14' > 0")))
+
+  ;; 3. Fixture rendering into a temp directory
   (let [tmp-dir (.toFile (Files/createTempDirectory "gill-test-" (into-array FileAttribute [])))
         fixture {:id "john-gill"
                  :title "John Gill's Exposition of the Entire Bible"
@@ -63,9 +151,9 @@
                           :id "GEN"
                           :slug "genesis"
                           :name "Genesis"
-                          :introduction "INTRODUCTION TO GENESIS\n\nFirst intro paragraph."
+                          :introduction "INTRODUCTION TO GENESIS\n\nFirst intro paragraph.\n\nSee Mat 1:1 and Genesis 2:1."
                           :chapters [{:number 1
-                                      :verses [{:number 1 :text "Alpha <tag> & \"quote\" 'apos'.\n\nSecond paragraph."}]}
+                                      :verses [{:number 1 :text "Alpha <tag> & \"quote\" 'apos'.\n\nSecond paragraph.\n\nCompare Matthew 1:1 and Colossians 70."}]}
                                      {:number 2
                                       :verses []}]}
                          {:order 40
@@ -93,9 +181,11 @@
                           (str/includes? root-html "New Testament")
                           (str/includes? root-html "/bible/commentaries/john-gill/genesis/")
                           (str/includes? root-html "/bible/commentaries/john-gill/matthew/")))
-        (assert-true "book page strips redundant INTRODUCTION TO heading"
+        (assert-true "book page strips redundant INTRODUCTION TO heading and links valid intro refs"
                      (and (not (str/includes? book-html "INTRODUCTION TO GENESIS"))
                           (str/includes? book-html "<p>First intro paragraph.</p>")
+                          (str/includes? book-html "<a href=\"/bible/commentaries/john-gill/matthew/1/1/\">Mat 1:1</a>")
+                          (str/includes? book-html "and Genesis 2:1.</p>")
                           (str/includes? book-html "/bible/commentaries/john-gill/matthew/")))
         (assert-true "chapter 1 page links verse 1 and Brenton LXX"
                      (and (str/includes? ch1-html "/bible/commentaries/john-gill/genesis/1/1/")
@@ -103,9 +193,11 @@
         (assert-true "empty chapter renders notice and cross-book next link"
                      (and (str/includes? ch2-html "no separate verse-by-verse notes")
                           (str/includes? ch2-html "href=\"/bible/commentaries/john-gill/matthew/1/\"")))
-        (assert-true "verse page escapes HTML, splits paragraphs, shows KJV banner + Brenton link"
+        (assert-true "verse page escapes HTML, splits paragraphs, links valid refs, shows KJV banner + Brenton link"
                      (and (str/includes? gen-v1-html "Alpha &lt;tag&gt; &amp; &quot;quote&quot; &#39;apos&#39;.")
                           (str/includes? gen-v1-html "<p>Second paragraph.</p>")
+                          (str/includes? gen-v1-html "<a href=\"/bible/commentaries/john-gill/matthew/1/1/\">Matthew 1:1</a>")
+                          (str/includes? gen-v1-html "and Colossians 70.</p>")
                           (str/includes? gen-v1-html "In the beginning God created the heaven and the earth.")
                           (str/includes? gen-v1-html "/bible/versions/brenton/text/#genesis-1-1")
                           (str/includes? gen-v1-html "href=\"/bible/commentaries/john-gill/matthew/1/1/\"")

@@ -30,6 +30,169 @@
       (str/replace "\"" "&quot;")
       (str/replace "'" "&#39;")))
 
+(def ^:private commentary-book-aliases
+  ;; Prose aliases (matching scripts.lib.md) plus the 3-character e-Sword book
+  ;; codes present in John Gill's book introductions and verse notes (e.g. Sol,
+  ;; Jde, Plm, Act, Mat, Kg1, Ch2). "Job" is omitted because it is canonical.
+  [["Psalms" "Psalm"]
+   ["Song of Songs" "Song of Solomon"]
+   ["Gen" "Genesis"] ["Exo" "Exodus"] ["Lev" "Leviticus"] ["Num" "Numbers"] ["Deu" "Deuteronomy"]
+   ["Jos" "Joshua"] ["Jdg" "Judges"] ["Rut" "Ruth"]
+   ["Sa1" "1 Samuel"] ["Sa2" "2 Samuel"] ["Kg1" "1 Kings"] ["Kg2" "2 Kings"]
+   ["Ch1" "1 Chronicles"] ["Ch2" "2 Chronicles"]
+   ["Ezr" "Ezra"] ["Neh" "Nehemiah"] ["Est" "Esther"] ["Psa" "Psalm"]
+   ["Pro" "Proverbs"] ["Ecc" "Ecclesiastes"] ["Sol" "Song of Solomon"]
+   ["Isa" "Isaiah"] ["Jer" "Jeremiah"] ["Lam" "Lamentations"] ["Eze" "Ezekiel"] ["Dan" "Daniel"]
+   ["Hos" "Hosea"] ["Joe" "Joel"] ["Amo" "Amos"] ["Oba" "Obadiah"] ["Jon" "Jonah"]
+   ["Mic" "Micah"] ["Nah" "Nahum"] ["Hab" "Habakkuk"] ["Zep" "Zephaniah"] ["Hag" "Haggai"]
+   ["Zac" "Zechariah"] ["Zec" "Zechariah"] ["Mal" "Malachi"]
+   ["Mat" "Matthew"] ["Mar" "Mark"] ["Luk" "Luke"] ["Joh" "John"] ["Act" "Acts"]
+   ["Rom" "Romans"] ["Co1" "1 Corinthians"] ["Co2" "2 Corinthians"]
+   ["Gal" "Galatians"] ["Eph" "Ephesians"] ["Php" "Philippians"] ["Phi" "Philippians"] ["Col" "Colossians"]
+   ["Th1" "1 Thessalonians"] ["Th2" "2 Thessalonians"] ["Ti1" "1 Timothy"] ["Ti2" "2 Timothy"]
+   ["Tit" "Titus"] ["Plm" "Philemon"] ["Phm" "Philemon"] ["Heb" "Hebrews"] ["Jam" "James"] ["Jas" "James"]
+   ["Pe1" "1 Peter"] ["Pe2" "2 Peter"] ["Jo1" "1 John"] ["Jo2" "2 John"] ["Jo3" "3 John"]
+   ["Jde" "Jude"] ["Rev" "Revelation"]])
+
+(def ^:private commentary-books
+  (vec
+   (sort-by #(- (count (first %)))
+            (concat
+             (map (fn [book] [(bible/book-display-name book) (bible/book-slug book)])
+                  bible/bible-books)
+             (map (fn [[alias canonical]]
+                    (let [book (or (bible/book-by-display-name canonical)
+                                   (throw (ex-info (str "unknown canonical book " (pr-str canonical))
+                                                   {:alias alias :canonical canonical})))]
+                      [alias (bible/book-slug book)]))
+                  commentary-book-aliases)))))
+
+(def ^:private commentary-books-by-last-char
+  (group-by (fn [[^String name _]] (.charAt name (dec (count name))))
+            commentary-books))
+
+(def ^:private verse-ref-re
+  ;; Matches chapter[:.]verse with an optional hyphen/en-dash range (within-chapter
+  ;; or cross-chapter using the same separator). Anchoring on digit+sep+digit avoids
+  ;; scanning millions of capitalized prose words in Babashka/SCI.
+  #"(\d+)([:.])(\d+)(?:([-\u2013])(\d+)(?:\2(\d+))?)?")
+
+(defn build-verse-index
+  "Return the set of [book-slug chapter verse] tuples present in BOOKS."
+  [books]
+  (into #{}
+        (for [b books
+              :let [slug (:slug b)]
+              ch (:chapters b)
+              :let [ch-num (long (:number ch))]
+              v (:verses ch)]
+          [slug ch-num (long (:number v))])))
+
+(defn- match-book-before
+  "Return [start-idx slug] for the longest book name ending at BOOK-END
+(with start >= MIN-START and a non-alphanumeric boundary before it), or nil."
+  [^String s ^long book-end ^long min-start]
+  (when (> book-end min-start)
+    (when-let [cands (get commentary-books-by-last-char (.charAt s (dec book-end)))]
+      (some (fn [[^String name slug]]
+              (let [nlen (count name)
+                    start (- book-end nlen)]
+                (when (and (>= start min-start)
+                           (.regionMatches s start name 0 nlen)
+                           (or (zero? start)
+                               (let [prev (.charAt s (dec start))]
+                                 (not (or (Character/isLetter prev)
+                                          (Character/isDigit prev))))))
+                  [start slug])))
+            cands))))
+
+(defn- append-verse-link! [^StringBuilder sb ^String base-url ^String slug ch v ^String label]
+  (.append sb "<a href=\"")
+  (.append sb base-url)
+  (.append sb "/")
+  (.append sb slug)
+  (.append sb "/")
+  (.append sb ch)
+  (.append sb "/")
+  (.append sb v)
+  (.append sb "/\">")
+  (.append sb (escape-html label))
+  (.append sb "</a>"))
+
+(defn- append-linkified-html!
+  "Append HTML-escaped TEXT to SB while hyperlinking every Scripture verse reference
+whose [book-slug chapter verse] exists in VALID-VERSES."
+  [^StringBuilder sb ^String text ^String base-url valid-verses]
+  (let [s (or text "")
+        len (count s)
+        m (re-matcher verse-ref-re s)]
+    (loop [cursor 0 min-book-start 0]
+      (if-not (.find m)
+        (when (< cursor len)
+          (.append sb (escape-html (subs s cursor len))))
+        (let [ch-start (.start m 1)
+              primary-end (.end m 3)
+              match-end (.end m)
+              sep (.group m 2)
+              ;; Reject dotted triplets like "1.2.3"
+              dotted-triplet? (and (= "." sep)
+                                   (< (inc primary-end) len)
+                                   (= \. (.charAt s primary-end))
+                                   (Character/isDigit (.charAt s (inc primary-end))))]
+          (if (and (not dotted-triplet?)
+                   (pos? ch-start)
+                   (= \space (.charAt s (dec ch-start))))
+            (let [book-end (loop [k (dec ch-start)]
+                             (if (and (pos? k) (= \space (.charAt s (dec k))))
+                               (recur (dec k))
+                               k))]
+              (if-let [[book-start slug] (match-book-before s book-end min-book-start)]
+                (let [ch (parse-long (.group m 1))
+                      v (parse-long (.group m 3))]
+                  (if (and ch v (contains? valid-verses [slug ch v]))
+                    (do
+                      (when (< cursor book-start)
+                        (.append sb (escape-html (subs s cursor book-start))))
+                      (append-verse-link! sb base-url slug ch v (subs s book-start primary-end))
+                      (if-let [dash (.group m 4)]
+                        (let [n2-str (.group m 5)
+                              v2-str (.group m 6)
+                              n2 (parse-long n2-str)
+                              v2 (when v2-str (parse-long v2-str))]
+                          (cond
+                            (and v2 n2 (contains? valid-verses [slug n2 v2]))
+                            (do
+                              (.append sb dash)
+                              (append-verse-link! sb base-url slug n2 v2 (subs s (.start m 5) match-end)))
+
+                            (and (nil? v2-str) n2 (contains? valid-verses [slug ch n2]))
+                            (do
+                              (.append sb dash)
+                              (append-verse-link! sb base-url slug ch n2 n2-str))
+
+                            :else
+                            (.append sb (escape-html (subs s primary-end match-end)))))
+                        nil)
+                      (recur match-end match-end))
+                    ;; Syntactically valid book ref whose verse is absent from valid-verses:
+                    ;; leave unlinked and advance min-book-start past match-end so adjacent
+                    ;; refs cannot borrow trailing digits (e.g., "1 Chronicles 11:1 John 1:1")
+                    ;; and invalid "1 John 1:14" never partially links "John 1:14".
+                    (recur cursor match-end)))
+                ;; No book name before this ch:v; advance min-book-start past primary-end
+                ;; (not match-end, in case "-1" belonged to "10:15-1 John 1:1") so a later
+                ;; "John 1:1" cannot borrow a digit from "5:1 John 1:1".
+                (recur cursor primary-end)))
+            (recur cursor primary-end)))))))
+
+(defn linkify-scripture-html
+  "HTML-escape TEXT while hyperlinking valid Scripture verse references to
+BASE-URL/<book-slug>/<chapter>/<verse>/."
+  [^String text ^String base-url valid-verses]
+  (let [sb (StringBuilder.)]
+    (append-linkified-html! sb text base-url valid-verses)
+    (str sb)))
+
 (defn- split-paragraphs [^String s]
   (when (and s (not (str/blank? s)))
     (->> (str/split s #"\r?\n\s*\r?\n")
@@ -110,10 +273,10 @@
     (.append sb "</nav>")
     (.append sb nav-js)))
 
-(defn- append-paragraphs! [^StringBuilder sb paras]
+(defn- append-paragraphs! [^StringBuilder sb paras base-url valid-verses]
   (doseq [p paras]
     (.append sb "<p>")
-    (.append sb (escape-html p))
+    (append-linkified-html! sb p base-url valid-verses)
     (.append sb "</p>")))
 
 (defn- write-file! [path ^String content]
@@ -126,7 +289,7 @@
 
 (defn- render-book-pages!
   [base-dir base-url commentary-id short-title full-title
-   book-entry prev-book next-book kjv-map brenton-anchors]
+   book-entry prev-book next-book kjv-map brenton-anchors valid-verses]
   (let [{:keys [slug name introduction chapters]} book-entry
         book-dir (str base-dir "/" slug)
         sb (StringBuilder.)
@@ -148,7 +311,7 @@
     (let [intro-paras (strip-redundant-intro-heading (split-paragraphs introduction))]
       (when (seq intro-paras)
         (.append body "<h2><a id=\"introduction\" href=\"#introduction\" class=\"list-item-internal-link\">Introduction</a></h2>")
-        (append-paragraphs! body intro-paras)))
+        (append-paragraphs! body intro-paras base-url valid-verses)))
     (.append body "</main>")
     (append-nav! body
                  (when prev-book (str base-url "/" (:slug prev-book) "/"))
@@ -237,7 +400,7 @@
                   (when (contains? brenton-anchors v-anchor)
                     (.append body (str " · <a href=\"/bible/versions/brenton/text/#" v-anchor "\">Brenton LXX</a>")))
                   (.append body "</p></blockquote>"))
-                (append-paragraphs! body (split-paragraphs v-text))
+                (append-paragraphs! body (split-paragraphs v-text) base-url valid-verses)
                 (.append body "</main>")
                 (append-nav! body
                              (when prev-v (str base-url "/" (:slug prev-v) "/" (:ch prev-v) "/" (:v prev-v) "/"))
@@ -283,6 +446,7 @@ Returns {:books n :chapters n :verses n :files n}."
         base-url (str "/bible/commentaries/" commentary-id)
         base-dir (str out-dir "/bible/commentaries/" commentary-id)
         books (annotate-verse-neighbors (:books commentary-data))
+        valid-verses (build-verse-index books)
         book-count (count books)
         pool (Executors/newFixedThreadPool (.availableProcessors (Runtime/getRuntime)))]
     (try
@@ -295,7 +459,7 @@ Returns {:books n :chapters n :verses n :files n}."
                                          (render-book-pages! base-dir base-url commentary-id
                                                              short-title full-title
                                                              book prev-book next-book
-                                                             kjv-map brenton-anchors)))))
+                                                             kjv-map brenton-anchors valid-verses)))))
                           (range book-count))]
         (doseq [fut futures] (.get fut)))
       (finally
