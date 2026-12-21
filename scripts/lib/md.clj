@@ -111,10 +111,35 @@ and bare punctuation (list markers, dashes) are not counted."
           (into [tag {:id id}] (parse-inline body))
           (into [tag] (parse-inline body)))))))
 
+;; A run of N backticks closed by the next run of exactly N.
+(def ^:private code-span-re #"(?<!`)(`+)(?!`)(.+?)(?<!`)\1(?!`)")
+
+(defn- parse-inline-code-at
+  "Match a code span at I. Its content is literal, so it is never parsed further.
+One space of padding is dropped from each side, so a span can hold backticks."
+  [^String text i]
+  (when (starts-with-at? text i "`")
+    (let [m (doto (re-matcher code-span-re text)
+              (.useTransparentBounds true)
+              (.region (int i) (count text)))]
+      (when (.lookingAt m)
+        (let [content (.group m 2)]
+          [(.end m) [:code (or (second (re-matches #" (.*\S.*) " content)) content)]])))))
+
+(defn- index-of-outside-code
+  "Like index-of, but ignores a NEEDLE inside a code span."
+  [text needle from]
+  (loop [from from]
+    (when-let [end (index-of text needle from)]
+      (let [tick (index-of text "`" from)]
+        (if (and tick (< tick end))
+          (recur (or (first (parse-inline-code-at text tick)) (inc tick)))
+          end)))))
+
 (defn- parse-inline-link-at [text i]
   (when (starts-with-at? text i "[")
     (let [len (count text)
-          label-end (index-of text "]" (inc i))]
+          label-end (index-of-outside-code text "]" (inc i))]
       (when (and label-end
                  (< (+ label-end 2) len)
                  (= \( (char-at text (inc label-end))))
@@ -140,12 +165,13 @@ Emits a [:footnote-ref label] marker; numbering happens later, in document order
 
 (defn- parse-inline-reference-link-at
   "Match a reference link: [label][key], [label][] or the shortcut [label].
-Emits a [:link-ref key raw label ...] marker; the definition map is applied later.
+Emits a [:link-ref key suffix label ...] marker, SUFFIX being the source text after
+the label; the definition map is applied later.
 Runs after the inline [label](href) form, so that always wins."
   [text i]
   (when (and (starts-with-at? text i "[")
              (not (starts-with-at? text i "[^")))
-    (let [label-end (index-of text "]" (inc i))]
+    (let [label-end (index-of-outside-code text "]" (inc i))]
       (when (and label-end (> label-end (inc i)))
         (let [label (subs text (inc i) label-end)
               bracketed? (and (< (inc label-end) (count text))
@@ -156,14 +182,14 @@ Runs after the inline [label](href) form, so that always wins."
             (let [key (subs text (+ label-end 2) key-end)]
               [(inc key-end)
                (into [:link-ref (text/downcase (if (= "" key) label key))
-                      (subs text i (inc key-end))]
+                      (subs text label-end (inc key-end))]
                      (parse-inline label))])
 
             bracketed? nil
 
             :else
             [(inc label-end)
-             (into [:link-ref (text/downcase label) (subs text i (inc label-end))]
+             (into [:link-ref (text/downcase label) "]"]
                    (parse-inline label))]))))))
 
 (defn- parse-inline-image-at [text i]
@@ -181,14 +207,14 @@ Runs after the inline [label](href) form, so that always wins."
 (defn- parse-inline-delimited-at [text i delimiter tag]
   (let [delim-len (count delimiter)]
     (when (starts-with-at? text i delimiter)
-      (let [end (index-of text delimiter (+ i delim-len))]
+      (let [end (index-of-outside-code text delimiter (+ i delim-len))]
         (when (and end (not= end (+ i delim-len)))
           [(+ end delim-len)
            (into [tag] (parse-inline (subs text (+ i delim-len) end)))])))))
 
 ;; Every inline construct starts with one of these characters, so the scan can
 ;; jump straight to the next one instead of trying each matcher at every index.
-(def ^:private inline-start-re #"[\[!*_]")
+(def ^:private inline-start-re #"[\[!*_`]")
 
 (defn- parse-inline [^String text]
   (let [len (count text)
@@ -199,7 +225,8 @@ Runs after the inline [label](href) form, so that always wins."
       (if (or (>= i len) (not (.find m (int i))))
         (seq (flush-text nodes plain-start len))
         (let [c (.start m)]
-          (if-let [[next-i node] (or (parse-inline-image-at text c)
+          (if-let [[next-i node] (or (parse-inline-code-at text c)
+                                     (parse-inline-image-at text c)
                                      (parse-inline-footnote-at text c)
                                      (parse-inline-link-at text c)
                                      (parse-inline-reference-link-at text c)
@@ -234,13 +261,19 @@ Runs after the inline [label](href) form, so that always wins."
             [:ol (text/trim (subs line (+ i 2)))]
             :else nil))))))
 
+(defn- thematic-break?
+  "True if LINE is only three or more of the same -, * or _, optionally spaced."
+  [line]
+  (boolean (re-matches #"([-*_])(?:[ \t]*\1){2,}\s*" line)))
+
 (defn- collect-list-block
   "Consume lines belonging to a list starting at BASE-INDENT (no blank lines, indent >= base).
+An unindented thematic break ends the list.
 Returns [collected-lines remaining-lines]."
   [lines base-indent]
   (loop [rest-lines lines acc []]
     (if-let [[line & more] (seq rest-lines)]
-      (if (or (blank-line? line) (< (line-indent line) base-indent))
+      (if (or (blank-line? line) (thematic-break? line) (< (line-indent line) base-indent))
         [acc rest-lines]
         (recur more (conj acc line)))
       [acc nil])))
@@ -472,6 +505,9 @@ consecutive lines stay separate. Returns [collected-lines remaining-lines]."
             (= "" trimmed)
             (recur more (flush-paragraph blocks paragraph-lines) [] false code-lines)
 
+            (thematic-break? trimmed)
+            (recur more (conj (flush-paragraph blocks paragraph-lines) [:hr]) [] false code-lines)
+
             :else
             (if-let [heading (heading-line->node trimmed)]
               (recur more (conj (flush-paragraph blocks paragraph-lines) heading) [] false code-lines)
@@ -595,16 +631,17 @@ document order."
         (conj resolved (footnote-list-node numbers defs))))))
 
 (defn- resolve-link-refs
-  "Replace [:link-ref key raw label ...] markers using DEFINITIONS.
-An unresolved key keeps its original bracketed text, so ordinary prose that
+  "Replace [:link-ref key suffix label ...] markers using DEFINITIONS.
+An unresolved key keeps its brackets around the parsed label, so ordinary prose that
 happens to use brackets -- \"**[CLAIM]**\" and the like -- is left alone."
   [definitions node]
   (cond
     (and (tagged? :link-ref node) (>= (count node) 3))
-    (let [[_ key raw & label] node]
+    (let [[_ key suffix & raw-label] node
+          label (map #(resolve-link-refs definitions %) raw-label)]
       (if-let [[url title] (definitions key)]
         (into [:a (if title {:href url :title title} {:href url})] label)
-        raw))
+        (concat ["["] label [suffix])))
     (string? node) node
     (element? node) (into [(first node)] (map #(resolve-link-refs definitions %)) (rest node))
     (sequential? node) (seq (mapv #(resolve-link-refs definitions %) node))
@@ -778,11 +815,11 @@ either end of \"Genesis 1:1-3\" can be followed to the verse it names."
                                      (chapter-anchor slug chapter) head-label)))))))))
 
 (defn- candidate-re
-  "Pattern for the positions a linker must look at: a backtick (code spans are
-skipped) or a word start whose character can begin one of NAMES. Every other
-index is one the original char-by-char scan would just step past."
+  "Pattern for the positions a linker must look at: a word start whose character
+can begin one of NAMES. Every other index is one the original char-by-char scan
+would just step past."
   [names]
-  (re-pattern (str "`|(?<![\\p{L}\\p{Nd}])["
+  (re-pattern (str "(?<![\\p{L}\\p{Nd}])["
                    (apply str (map #(format "\\u%04X" (int (first %))) (distinct names)))
                    "]")))
 
@@ -799,15 +836,9 @@ for a match, or nil."
       (if (or (>= i len) (not (.find m (int i))))
         (flush-text nodes plain-start len)
         (let [c (.start m)]
-          (if (= \` (char-at text c))
-            ;; Inline code spans are not a node type in this renderer --
-            ;; backticks survive as literal text -- so skip over them here instead.
-            (if-let [close (index-of text "`" (inc c))]
-              (recur (inc close) plain-start nodes)
-              (recur (inc c) plain-start nodes))
-            (if-let [[matched end] (match-at text c)]
-              (recur end end (into (flush-text nodes plain-start c) matched))
-              (recur (inc c) plain-start nodes))))))))
+          (if-let [[matched end] (match-at text c)]
+            (recur end end (into (flush-text nodes plain-start c) matched))
+            (recur (inc c) plain-start nodes)))))))
 
 (def ^:private scripture-start-re (candidate-re (map first scripture-books)))
 
