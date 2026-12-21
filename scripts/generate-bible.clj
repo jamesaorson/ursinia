@@ -47,17 +47,6 @@
 ;;; Markdown rendering
 ;;; ---------------------------------------------------------------------------
 
-;; Some sources keep a placeholder row for verses their editors judge to be later
-;; additions -- the reference is present, the text is empty (16 such rows in the
-;; BSB, none in the KJV). Keeping the slot preserves both the surrounding verse
-;; numbering and cross-version anchor parity, so a link to the reference still
-;; resolves on either version's page.
-(def ^:private omitted-verse-note "*Not found in the earliest manuscripts.*")
-
-(def ^:private omitted-verse-notes
-  ;; Brenton's LXX places Proverbs 30 inside chapter 24 rather than omitting it.
-  {"brenton" "*Not placed at this location in the Septuagint; see chapter 24.*"})
-
 ;; The verse number is itself a link to the verse's own anchor: it renders as an
 ;; ordinary link, so it is visibly clickable and a reader can lift a shareable
 ;; URL straight out of the address bar. The id stays on the paragraph so the
@@ -65,7 +54,7 @@
 (defn- write-verse [^StringBuilder sb version verse]
   (let [text (bible/verse-text verse)
         body (if (= "" text)
-               (get omitted-verse-notes (bible/version-id version) omitted-verse-note)
+               (str "*" (bible/omitted-verse-note version) "*")
                text)
         anchor (bible/verse-anchor-id verse)]
     (.append sb (str "**[" (bible/verse-number verse) "](#" anchor ")** " body " {#" anchor "}\n\n"))))
@@ -82,6 +71,13 @@
     (.append sb "---\n\n")
     (doseq [line (take (bible/version-attribution-line-count version) headers)]
       (.append sb (str line "\n\n")))
+    ;; Drill-down links to the pages scripts/render_bible.clj writes. They sit
+    ;; beside the headings rather than in them, which keeps the #anchor links.
+    (.append sb (str "Read by book: "
+                     (str/join " · " (map #(str "[" (bible/book-display-name %) "]("
+                                                (bible/text-url version (bible/book-slug %)) ")")
+                                          (distinct (map bible/verse-book verses))))
+                     "\n\n"))
     (loop [rest verses book nil chapter nil]
       (when-let [[verse & more] (seq rest)]
         (let [verse-book (bible/verse-book verse)
@@ -89,9 +85,13 @@
               new-book? (not= book verse-book)
               new-chapter? (or new-book? (not= chapter verse-chapter))]
           (when new-book?
-            (.append sb (str "## " (bible/book-display-name verse-book) "\n\n")))
+            (.append sb (str "## " (bible/book-display-name verse-book) "\n\n"
+                             "[Open " (bible/book-display-name verse-book) " on its own page]("
+                             (bible/text-url version (bible/book-slug verse-book)) ")\n\n")))
           (when new-chapter?
-            (.append sb (str "### " (bible/book-display-name verse-book) " " verse-chapter "\n\n")))
+            (.append sb (str "### " (bible/book-display-name verse-book) " " verse-chapter "\n\n"
+                             "[Open " (bible/book-display-name verse-book) " " verse-chapter " on its own page]("
+                             (bible/text-url version (bible/book-slug verse-book) verse-chapter) ")\n\n")))
           (write-verse sb version verse)
           (recur more verse-book verse-chapter))))
     (str sb)))

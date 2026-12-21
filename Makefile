@@ -69,6 +69,7 @@ bible/check: ## Verifies the committed Bible markdown matches its plain-text sou
 .PHONY: render
 render: assets ## Mirrors assets/ into wwwroot/assets/, then renders templates/ into wwwroot/ (FORCE=1 re-renders all)
 	bb scripts/render.clj $(if $(filter 1,$(FORCE)),--force)
+	bb scripts/render_bible.clj $(if $(filter 1,$(FORCE)),--force)
 	bb scripts/render_commentaries.clj $(if $(filter 1,$(FORCE)),--force)
 
 # wwwroot/assets/ is a mirror of assets/ made of hard links (rsync --link-dest):
@@ -86,6 +87,7 @@ clean: ## Removes generated site output from wwwroot
 	find wwwroot -type f -name '*.html' -delete
 	rm -rf wwwroot/assets
 	rm -rf wwwroot/bible/commentaries/john-gill
+	rm -rf wwwroot/bible/versions
 
 .PHONY: serve
 serve: ## Serve the application locally

@@ -5,9 +5,15 @@ scripture-links: false
 
 The Septuagint Version of the Old Testament and Apocrypha, translated into English by Sir Lancelot Charles Lee Brenton (1851), Public Domain. Source: eBible.org (eng-Brenton).
 
+Read by book: [Genesis](/bible/versions/brenton/text/genesis/) · [Exodus](/bible/versions/brenton/text/exodus/) · [Leviticus](/bible/versions/brenton/text/leviticus/) · [Numbers](/bible/versions/brenton/text/numbers/) · [Deuteronomy](/bible/versions/brenton/text/deuteronomy/) · [Joshua](/bible/versions/brenton/text/joshua/) · [Judges](/bible/versions/brenton/text/judges/) · [Ruth](/bible/versions/brenton/text/ruth/) · [1 Samuel](/bible/versions/brenton/text/1-samuel/) · [2 Samuel](/bible/versions/brenton/text/2-samuel/) · [1 Kings](/bible/versions/brenton/text/1-kings/) · [2 Kings](/bible/versions/brenton/text/2-kings/) · [1 Chronicles](/bible/versions/brenton/text/1-chronicles/) · [2 Chronicles](/bible/versions/brenton/text/2-chronicles/) · [Ezra](/bible/versions/brenton/text/ezra/) · [Job](/bible/versions/brenton/text/job/) · [Psalm](/bible/versions/brenton/text/psalm/) · [Proverbs](/bible/versions/brenton/text/proverbs/) · [Ecclesiastes](/bible/versions/brenton/text/ecclesiastes/) · [Song of Solomon](/bible/versions/brenton/text/song-of-solomon/) · [Isaiah](/bible/versions/brenton/text/isaiah/) · [Jeremiah](/bible/versions/brenton/text/jeremiah/) · [Lamentations](/bible/versions/brenton/text/lamentations/) · [Ezekiel](/bible/versions/brenton/text/ezekiel/) · [Hosea](/bible/versions/brenton/text/hosea/) · [Joel](/bible/versions/brenton/text/joel/) · [Amos](/bible/versions/brenton/text/amos/) · [Obadiah](/bible/versions/brenton/text/obadiah/) · [Jonah](/bible/versions/brenton/text/jonah/) · [Micah](/bible/versions/brenton/text/micah/) · [Nahum](/bible/versions/brenton/text/nahum/) · [Habakkuk](/bible/versions/brenton/text/habakkuk/) · [Zephaniah](/bible/versions/brenton/text/zephaniah/) · [Haggai](/bible/versions/brenton/text/haggai/) · [Zechariah](/bible/versions/brenton/text/zechariah/) · [Malachi](/bible/versions/brenton/text/malachi/) · [Tobit](/bible/versions/brenton/text/tobit/) · [Judith](/bible/versions/brenton/text/judith/) · [Esther](/bible/versions/brenton/text/esther/) · [Wisdom of Solomon](/bible/versions/brenton/text/wisdom-of-solomon/) · [Sirach](/bible/versions/brenton/text/sirach/) · [Baruch](/bible/versions/brenton/text/baruch/) · [Epistle of Jeremy](/bible/versions/brenton/text/epistle-of-jeremy/) · [Susanna](/bible/versions/brenton/text/susanna/) · [Bel and the Dragon](/bible/versions/brenton/text/bel-and-the-dragon/) · [1 Maccabees](/bible/versions/brenton/text/1-maccabees/) · [2 Maccabees](/bible/versions/brenton/text/2-maccabees/) · [1 Esdras](/bible/versions/brenton/text/1-esdras/) · [Prayer of Manasseh](/bible/versions/brenton/text/prayer-of-manasseh/) · [3 Maccabees](/bible/versions/brenton/text/3-maccabees/) · [4 Maccabees](/bible/versions/brenton/text/4-maccabees/) · [Daniel](/bible/versions/brenton/text/daniel/)
+
 ## Genesis
 
+[Open Genesis on its own page](/bible/versions/brenton/text/genesis/)
+
 ### Genesis 1
+
+[Open Genesis 1 on its own page](/bible/versions/brenton/text/genesis/1/)
 
 **[1](#genesis-1-1)** In the beginning God made the heaven and the earth. {#genesis-1-1}
 
@@ -73,6 +79,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 2
 
+[Open Genesis 2 on its own page](/bible/versions/brenton/text/genesis/2/)
+
 **[1](#genesis-2-1)** And the heavens and the earth were finished, and the whole world of them. {#genesis-2-1}
 
 **[2](#genesis-2-2)** And God finished on the sixth day his works which he made, and he ceased on the seventh day from all his works which he made. {#genesis-2-2}
@@ -125,6 +133,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 3
 
+[Open Genesis 3 on its own page](/bible/versions/brenton/text/genesis/3/)
+
 **[1](#genesis-3-1)** Now the serpent was the most crafty of all the brutes on the earth, which the Lord God made, and the serpent said to the woman, Wherefore has God said, Eat not of every tree of the garden? {#genesis-3-1}
 
 **[2](#genesis-3-2)** And the woman said to the serpent, We may eat of the fruit of the trees of the garden, {#genesis-3-2}
@@ -174,6 +184,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#genesis-3-24)** And he cast out Adam and caused him to dwell over against the garden of Delight, and stationed the cherubs and the fiery sword that turns about to keep the way of the tree of life. {#genesis-3-24}
 
 ### Genesis 4
+
+[Open Genesis 4 on its own page](/bible/versions/brenton/text/genesis/4/)
 
 **[1](#genesis-4-1)** And Adam knew Eve his wife, and she conceived and brought forth Cain and said, I have gained a man through God. {#genesis-4-1}
 
@@ -228,6 +240,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[26](#genesis-4-26)** And Seth had a son, and he called his name Enos: he hoped to call on the name of the Lord God. {#genesis-4-26}
 
 ### Genesis 5
+
+[Open Genesis 5 on its own page](/bible/versions/brenton/text/genesis/5/)
 
 **[1](#genesis-5-1)** This is the genealogy of men in the day in which God made Adam; in the image of God he made him: {#genesis-5-1}
 
@@ -295,6 +309,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 6
 
+[Open Genesis 6 on its own page](/bible/versions/brenton/text/genesis/6/)
+
 **[1](#genesis-6-1)** And it came to pass when men began to be numerous upon the earth, and daughters were born to them, {#genesis-6-1}
 
 **[2](#genesis-6-2)** that the sons of God having seen the daughters of men that they were beautiful, took to themselves wives of all whom they chose. {#genesis-6-2}
@@ -340,6 +356,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#genesis-6-22)** And Noe did all things whatever the Lord God commanded him, so did he. {#genesis-6-22}
 
 ### Genesis 7
+
+[Open Genesis 7 on its own page](/bible/versions/brenton/text/genesis/7/)
 
 **[1](#genesis-7-1)** And the Lord God said to Noe, Enter thou and all thy family into the ark, for thee have I seen righteous before me in this generation. {#genesis-7-1}
 
@@ -391,6 +409,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 8
 
+[Open Genesis 8 on its own page](/bible/versions/brenton/text/genesis/8/)
+
 **[1](#genesis-8-1)** And God remembered Noe, and all the wild beasts, and all the cattle, and all the birds, and all the reptiles that creep, as many as were with him in the ark, and God brought a wind upon the earth, and the water stayed. {#genesis-8-1}
 
 **[2](#genesis-8-2)** And the fountains of the deep were closed up, and the flood-gates of heaven, and the rain from heaven was withheld. {#genesis-8-2}
@@ -436,6 +456,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#genesis-8-22)** All the days of the earth, seed and harvest, cold and heat, summer and spring, shall not cease by day or night. {#genesis-8-22}
 
 ### Genesis 9
+
+[Open Genesis 9 on its own page](/bible/versions/brenton/text/genesis/9/)
 
 **[1](#genesis-9-1)** And God blessed Noe and his sons, and said to them, Increase and multiply, and fill the earth and have dominion over it. {#genesis-9-1}
 
@@ -496,6 +518,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#genesis-9-29)** And all the days of Noe were nine hundred and fifty years, and he died. {#genesis-9-29}
 
 ### Genesis 10
+
+[Open Genesis 10 on its own page](/bible/versions/brenton/text/genesis/10/)
 
 **[1](#genesis-10-1)** Now these are the generations of the sons of Noe, Sem, Cham, Japheth; and sons were born to them after the flood. {#genesis-10-1}
 
@@ -563,6 +587,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 11
 
+[Open Genesis 11 on its own page](/bible/versions/brenton/text/genesis/11/)
+
 **[1](#genesis-11-1)** And all the earth was one lip, and there was one language to all. {#genesis-11-1}
 
 **[2](#genesis-11-2)** And it came to pass as they moved from the east, they found a plain in the land of Senaar, and they dwelt there. {#genesis-11-2}
@@ -629,6 +655,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 12
 
+[Open Genesis 12 on its own page](/bible/versions/brenton/text/genesis/12/)
+
 **[1](#genesis-12-1)** And the Lord said to Abram, Go forth out of thy land and out of thy kindred, and out of the house of thy father, and come into the land which I shall shew thee. {#genesis-12-1}
 
 **[2](#genesis-12-2)** And I will make thee a great nation, and I will bless thee and magnify thy name, and thou shalt be blessed. {#genesis-12-2}
@@ -671,6 +699,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 13
 
+[Open Genesis 13 on its own page](/bible/versions/brenton/text/genesis/13/)
+
 **[1](#genesis-13-1)** And Abram went up out of Egypt, he and his wife, and all that he had, and Lot with him, into the wilderness. {#genesis-13-1}
 
 **[2](#genesis-13-2)** And Abram was very rich in cattle, and silver, and gold. {#genesis-13-2}
@@ -708,6 +738,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#genesis-13-18)** And Abram having removed his tent, came and dwelt by the oak of Mambre, which was in Chebrom, and he there built an altar to the Lord. {#genesis-13-18}
 
 ### Genesis 14
+
+[Open Genesis 14 on its own page](/bible/versions/brenton/text/genesis/14/)
 
 **[1](#genesis-14-1)** And it came to pass in the reign of Amarphal king of Sennaar, and Arioch king of Ellasar, that Chodollogomor king of Elam, and Thargal king of nations, {#genesis-14-1}
 
@@ -759,6 +791,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 15
 
+[Open Genesis 15 on its own page](/bible/versions/brenton/text/genesis/15/)
+
 **[1](#genesis-15-1)** And after these things the word of the Lord came to Abram in a vision, saying, Fear not, Abram, I shield thee, thy reward shall be very great. {#genesis-15-1}
 
 **[2](#genesis-15-2)** And Abram said, Master and Lord, what wilt thou give me? whereas I am departing without a child, but the son of Masek my home-born female slave, this Eliezer of Damascus is mine heir. {#genesis-15-2}
@@ -803,6 +837,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 16
 
+[Open Genesis 16 on its own page](/bible/versions/brenton/text/genesis/16/)
+
 **[1](#genesis-16-1)** And Sara the wife of Abram bore him no children; and she had an Egyptian maid, whose name was Agar. {#genesis-16-1}
 
 **[2](#genesis-16-2)** And Sara said to Abram, Behold, the Lord has restrained me from bearing, go therefore in to my maid, that I may get children for myself through her. And Abram hearkened to the voice of Sara. {#genesis-16-2}
@@ -836,6 +872,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#genesis-16-16)** And Abram was eighty-six years old, when Agar bore Ismael to Abram. {#genesis-16-16}
 
 ### Genesis 17
+
+[Open Genesis 17 on its own page](/bible/versions/brenton/text/genesis/17/)
 
 **[1](#genesis-17-1)** And Abram was ninety-nine years old, and the Lord appeared to Abram and said to him, I am thy God, be well-pleasing before me, and be blameless. {#genesis-17-1}
 
@@ -892,6 +930,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#genesis-17-27)** and all the men of his house, both those born in the house, and those bought with money of foreign nations. {#genesis-17-27}
 
 ### Genesis 18
+
+[Open Genesis 18 on its own page](/bible/versions/brenton/text/genesis/18/)
 
 **[1](#genesis-18-1)** And God appeared to him by the oak of Mambre, as he sat by the door of his tent at noon. {#genesis-18-1}
 
@@ -960,6 +1000,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[33](#genesis-18-33)** And the Lord departed, when he left off speaking to Abraam, and Abraam returned to his place. {#genesis-18-33}
 
 ### Genesis 19
+
+[Open Genesis 19 on its own page](/bible/versions/brenton/text/genesis/19/)
 
 **[1](#genesis-19-1)** And the two angels came to Sodom at evening. And Lot sat by the gate of Sodom, and Lot having seen them, rose up to meet them, and he worshipped with his face to the ground, and said, {#genesis-19-1}
 
@@ -1039,6 +1081,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 20
 
+[Open Genesis 20 on its own page](/bible/versions/brenton/text/genesis/20/)
+
 **[1](#genesis-20-1)** And Abraam removed thence to the southern country, and dwelt between Cades and Sur, and sojourned in Gerara. {#genesis-20-1}
 
 **[2](#genesis-20-2)** And Abraam said concerning Sarrha his wife, She is my sister, for he feared to say, She is my wife, lest at any time the men of the city should kill him for her sake. So Abimelech king of Gerara sent and took Sarrha. {#genesis-20-2}
@@ -1076,6 +1120,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#genesis-20-18)** Because the Lord had fast closed from without every womb in the house of Abimelech, because of Sarrha Abraam's wife. {#genesis-20-18}
 
 ### Genesis 21
+
+[Open Genesis 21 on its own page](/bible/versions/brenton/text/genesis/21/)
 
 **[1](#genesis-21-1)** And the Lord visited Sarrha, as he said, and the Lord did to Sarrha, as he spoke. {#genesis-21-1}
 
@@ -1147,6 +1193,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 22
 
+[Open Genesis 22 on its own page](/bible/versions/brenton/text/genesis/22/)
+
 **[1](#genesis-22-1)** And it came to pass after these things that God tempted Abraam, and said to him, Abraam, Abraam; and he said, Lo! I am here. {#genesis-22-1}
 
 **[2](#genesis-22-2)** And he said, Take thy son, the beloved one, whom thou hast loved—Isaac, and go into the high land, and offer him there for a whole-burnt-offering on one of the mountains which I will tell thee of. {#genesis-22-2}
@@ -1197,6 +1245,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 23
 
+[Open Genesis 23 on its own page](/bible/versions/brenton/text/genesis/23/)
+
 **[1](#genesis-23-1)** And the life of Sarrha was an hundred and twenty-seven years. {#genesis-23-1}
 
 **[2](#genesis-23-2)** And Sarrha died in the city of Arboc, which is in the valley, this is Chebron in the land of Chanaan; and Abraam came to lament for Sarrha and to mourn. {#genesis-23-2}
@@ -1238,6 +1288,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#genesis-23-20)** So the field and the cave which was in it were made sure to Abraam for possession of a burying place, by the sons of Chet. {#genesis-23-20}
 
 ### Genesis 24
+
+[Open Genesis 24 on its own page](/bible/versions/brenton/text/genesis/24/)
 
 **[1](#genesis-24-1)** And Abraam was old, advanced in days, and the Lord blessed Abraam in all things. {#genesis-24-1}
 
@@ -1375,6 +1427,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 25
 
+[Open Genesis 25 on its own page](/bible/versions/brenton/text/genesis/25/)
+
 **[1](#genesis-25-1)** And Abraam again took a wife, whose name was Chettura. {#genesis-25-1}
 
 **[2](#genesis-25-2)** And she bore to him Zombran, and Jezan, and Madal, and Madiam, and Jesboc, and Soie. {#genesis-25-2}
@@ -1444,6 +1498,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[34](#genesis-25-34)** And Jacob gave bread to Esau, and pottage of lentiles; and he ate and drank, and he arose and departed; so Esau slighted his birthright. {#genesis-25-34}
 
 ### Genesis 26
+
+[Open Genesis 26 on its own page](/bible/versions/brenton/text/genesis/26/)
 
 **[1](#genesis-26-1)** And there was a famine in the land, besides the former famine, which was in the time of Abraam; and Isaac went to Abimelech the king of the Phylistines to Gerara. {#genesis-26-1}
 
@@ -1516,6 +1572,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[35](#genesis-26-35)** And they were provoking to Isaac and Rebecca. {#genesis-26-35}
 
 ### Genesis 27
+
+[Open Genesis 27 on its own page](/bible/versions/brenton/text/genesis/27/)
 
 **[1](#genesis-27-1)** And it came to pass after Isaac was old, that his eyes were dimmed so that he could not see; and he called Esau, his elder son, and said to him, My son; and he said, Behold, I am here. {#genesis-27-1}
 
@@ -1611,6 +1669,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 28
 
+[Open Genesis 28 on its own page](/bible/versions/brenton/text/genesis/28/)
+
 **[1](#genesis-28-1)** And Isaac having called for Jacob, blessed him, and charged him, saying, Thou shalt not take a wife of the daughters of the Chananites. {#genesis-28-1}
 
 **[2](#genesis-28-2)** Rise and depart quickly into Mesopotamia, to the house of Bathuel the father of thy mother, and take to thyself thence a wife of the daughters of Laban thy mother's brother. {#genesis-28-2}
@@ -1656,6 +1716,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#genesis-28-22)** And this stone, which I have set up for a pillar, shall be to me a house of God; and of all whatsoever thou shalt give me, I will tithe a tenth for thee. {#genesis-28-22}
 
 ### Genesis 29
+
+[Open Genesis 29 on its own page](/bible/versions/brenton/text/genesis/29/)
 
 **[1](#genesis-29-1)** And Jacob started and went to the land of the east to Laban, the son of Bathuel the Syrian, and the brother of Rebecca, mother of Jacob and Esau. {#genesis-29-1}
 
@@ -1728,6 +1790,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[35](#genesis-29-35)** And having conceived yet again, she bore a son, and said, Now yet again this time will I give thanks to the Lord; therefore she called his name, Juda; and ceased bearing. {#genesis-29-35}
 
 ### Genesis 30
+
+[Open Genesis 30 on its own page](/bible/versions/brenton/text/genesis/30/)
 
 **[1](#genesis-30-1)** And Rachel having perceived that she bore Jacob no children, was jealous of her sister; and said to Jacob, Give me children; and if not, I shall die. {#genesis-30-1}
 
@@ -1816,6 +1880,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[43](#genesis-30-43)** And the man became very rich, and he had many cattle, and oxen, and servants, and maid-servants, and camels, and asses. {#genesis-30-43}
 
 ### Genesis 31
+
+[Open Genesis 31 on its own page](/bible/versions/brenton/text/genesis/31/)
 
 **[1](#genesis-31-1)** And Jacob heard the words of the sons of Laban, saying, Jacob has taken all that was our father's, and of our father's property has he gotten all this glory. {#genesis-31-1}
 
@@ -1927,6 +1993,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 32
 
+[Open Genesis 32 on its own page](/bible/versions/brenton/text/genesis/32/)
+
 **[1](#genesis-32-1)** And Laban rose up in the morning, and kissed his sons and his daughters, and blessed them; and Laban having turned back, departed to his place. {#genesis-32-1}
 
 **[2](#genesis-32-2)** And Jacob departed for his journey; and having looked up, he saw the host of God encamped; and the angels of God met him. {#genesis-32-2}
@@ -1995,6 +2063,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 33
 
+[Open Genesis 33 on its own page](/bible/versions/brenton/text/genesis/33/)
+
 **[1](#genesis-33-1)** And Jacob lifted up his eyes, and beheld, and lo! Esau his brother coming, and four hundred men with him; and Jacob divided the children to Lea and to Rachel, and the two handmaidens. {#genesis-33-1}
 
 **[2](#genesis-33-2)** And he put the two handmaidens and their children with the first, and Lea and her children behind, and Rachel and Joseph last. {#genesis-33-2}
@@ -2036,6 +2106,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#genesis-33-20)** And he set up there an altar, and called on the God of Israel. {#genesis-33-20}
 
 ### Genesis 34
+
+[Open Genesis 34 on its own page](/bible/versions/brenton/text/genesis/34/)
 
 **[1](#genesis-34-1)** And Dina, the daughter of Lea, whom she bore to Jacob, went forth to observe the daughters of the inhabitants. {#genesis-34-1}
 
@@ -2101,6 +2173,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 35
 
+[Open Genesis 35 on its own page](/bible/versions/brenton/text/genesis/35/)
+
 **[1](#genesis-35-1)** And God said to Jacob, Arise, go up to the place, Bæthel, and dwell there; and make there an altar to the God that appeared to thee, when thou fleddest from the face of Esau thy brother. {#genesis-35-1}
 
 **[2](#genesis-35-2)** And Jacob said to his house, and to all that were with him, Remove the strange gods that are with you from the midst of you, and purify yourselves, and change your clothes. {#genesis-35-2}
@@ -2158,6 +2232,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#genesis-35-29)** And Isaac gave up the ghost and died, and was laid to his family, old and full of days; and Esau and Jacob his sons buried him. {#genesis-35-29}
 
 ### Genesis 36
+
+[Open Genesis 36 on its own page](/bible/versions/brenton/text/genesis/36/)
 
 **[1](#genesis-36-1)** And these are the generations of Esau; this is Edom. {#genesis-36-1}
 
@@ -2247,6 +2323,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 37
 
+[Open Genesis 37 on its own page](/bible/versions/brenton/text/genesis/37/)
+
 **[1](#genesis-37-1)** And Jacob dwelt in the land where his father sojourned, in the land of Chanaan. {#genesis-37-1}
 
 **[2](#genesis-37-2)** And these are the generations of Jacob. And Joseph was seventeen years old, feeding the sheep of his father with his brethren, being young; with the sons of Balla, and with the sons of Zelpha, the wives of his father; and Joseph brought to Israel their father their evil reproach. {#genesis-37-2}
@@ -2321,6 +2399,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 38
 
+[Open Genesis 38 on its own page](/bible/versions/brenton/text/genesis/38/)
+
 **[1](#genesis-38-1)** And it came to pass at that time that Judas went down from his brethren, and came as far as to a certain man of Odollam, whose name was Iras. {#genesis-38-1}
 
 **[2](#genesis-38-2)** And Judas saw there the daughter of a Chananitish man, whose name was Sava; and he took her, and went in to her. {#genesis-38-2}
@@ -2383,6 +2463,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 39
 
+[Open Genesis 39 on its own page](/bible/versions/brenton/text/genesis/39/)
+
 **[1](#genesis-39-1)** And Joseph was brought down to Egypt; and Petephres the eunuch of Pharao, the captain of the guard, an Egyptian, bought him of the hands of the Ismaelites, who brought him down thither. {#genesis-39-1}
 
 **[2](#genesis-39-2)** And the Lord was with Joseph, and he was a prosperous man; and he was in the house with his lord the Egyptian. {#genesis-39-2}
@@ -2431,6 +2513,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 40
 
+[Open Genesis 40 on its own page](/bible/versions/brenton/text/genesis/40/)
+
 **[1](#genesis-40-1)** And it came to pass after these things, that the chief cupbearer of the king of Egypt and the chief baker trespassed against their lord the king of Egypt. {#genesis-40-1}
 
 **[2](#genesis-40-2)** And Pharao was wroth with his two eunuchs, with his chief cupbearer, and with his chief baker. {#genesis-40-2}
@@ -2478,6 +2562,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#genesis-40-23)** Yet did not the chief cupbearer remember Joseph, but forgot him. {#genesis-40-23}
 
 ### Genesis 41
+
+[Open Genesis 41 on its own page](/bible/versions/brenton/text/genesis/41/)
 
 **[1](#genesis-41-1)** And it came to pass after two full years that Pharao had a dream. He thought he stood upon the bank of the river. {#genesis-41-1}
 
@@ -2595,6 +2681,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 42
 
+[Open Genesis 42 on its own page](/bible/versions/brenton/text/genesis/42/)
+
 **[1](#genesis-42-1)** And Jacob having seen that there was a sale of corn in Egypt, said to his sons, Why are ye indolent? {#genesis-42-1}
 
 **[2](#genesis-42-2)** Behold, I have heard that there is corn in Egypt; go down thither, and buy for us a little food, that we may live, and not die. {#genesis-42-2}
@@ -2673,6 +2761,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 43
 
+[Open Genesis 43 on its own page](/bible/versions/brenton/text/genesis/43/)
+
 **[1](#genesis-43-1)** But the famine prevailed in the land. {#genesis-43-1}
 
 **[2](#genesis-43-2)** And it came to pass, when they had finished eating the corn which they had brought out of Egypt, that their father said to them, Go again; buy us a little food. {#genesis-43-2}
@@ -2742,6 +2832,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[34](#genesis-43-34)** And they took their portions from him to themselves; but Benjamin's portion was five times as much as the portions of the others. And they drank and were filled with drink with him. {#genesis-43-34}
 
 ### Genesis 44
+
+[Open Genesis 44 on its own page](/bible/versions/brenton/text/genesis/44/)
 
 **[1](#genesis-44-1)** And Joseph charged the steward of his house, saying, Fill the men's sacks with food, as much as they can carry, and put the money of each in the mouth of his sack. {#genesis-44-1}
 
@@ -2813,6 +2905,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 45
 
+[Open Genesis 45 on its own page](/bible/versions/brenton/text/genesis/45/)
+
 **[1](#genesis-45-1)** And Joseph could not refrain himself when all were standing by him, but said, Dismiss all from me; and no one stood near Joseph, when he made himself known to his brethren. {#genesis-45-1}
 
 **[2](#genesis-45-2)** And he uttered his voice with weeping; and all the Egyptians heard, and it was reported to the house of Pharao. {#genesis-45-2}
@@ -2870,6 +2964,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#genesis-45-28)** And Israel said, It is a great thing for me if Joseph my son is yet alive, I will go and see him before I die. {#genesis-45-28}
 
 ### Genesis 46
+
+[Open Genesis 46 on its own page](/bible/versions/brenton/text/genesis/46/)
 
 **[1](#genesis-46-1)** And Israel departed, he and all that he had, and came to the well of the oath; and he offered sacrifice to the God of his father Isaac. {#genesis-46-1}
 
@@ -2941,6 +3037,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 47
 
+[Open Genesis 47 on its own page](/bible/versions/brenton/text/genesis/47/)
+
 **[1](#genesis-47-1)** And Joseph came and told Pharao, saying, My father, and my brethren, and their cattle, and their oxen, and all their possessions, are come out of the land of Chanaan, and, behold, they are in the land of Gesem. {#genesis-47-1}
 
 **[2](#genesis-47-2)** And he took of his brethren five men, and set them before Pharao. {#genesis-47-2}
@@ -3005,6 +3103,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 48
 
+[Open Genesis 48 on its own page](/bible/versions/brenton/text/genesis/48/)
+
 **[1](#genesis-48-1)** And it came to pass after these things, that it was reported to Joseph, Behold, thy father is ill; and, having taken his two sons, Manasse and Ephraim, he came to Jacob. {#genesis-48-1}
 
 **[2](#genesis-48-2)** And it was reported to Jacob, saying, Behold, thy son Joseph cometh to thee; and Israel having strengthened himself, sat upon the bed. {#genesis-48-2}
@@ -3050,6 +3150,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#genesis-48-22)** And I give to thee Sicima, a select portion above thy brethren, which I took out of the hand of the Amorites with my sword and bow. {#genesis-48-22}
 
 ### Genesis 49
+
+[Open Genesis 49 on its own page](/bible/versions/brenton/text/genesis/49/)
 
 **[1](#genesis-49-1)** And Jacob called his sons, and said to them, Assemble yourselves, that I may tell you what shall happen to you in the last days. {#genesis-49-1}
 
@@ -3119,6 +3221,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Genesis 50
 
+[Open Genesis 50 on its own page](/bible/versions/brenton/text/genesis/50/)
+
 **[1](#genesis-50-1)** And Joseph fell upon his father's face, and wept on him, and kissed him. {#genesis-50-1}
 
 **[2](#genesis-50-2)** And Joseph commanded his servants the embalmers to embalm his father; and the embalmers embalmed Israel. {#genesis-50-2}
@@ -3173,7 +3277,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Exodus
 
+[Open Exodus on its own page](/bible/versions/brenton/text/exodus/)
+
 ### Exodus 1
+
+[Open Exodus 1 on its own page](/bible/versions/brenton/text/exodus/1/)
 
 **[1](#exodus-1-1)** These are the names of the sons of Israel that came into Egypt together with Jacob their father; they came in each with their whole family. {#exodus-1-1}
 
@@ -3220,6 +3328,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#exodus-1-22)** And Pharao charged all his people, saying, Whatever male child shall be born to the Hebrews, cast into the river; and every female, save it alive. {#exodus-1-22}
 
 ### Exodus 2
+
+[Open Exodus 2 on its own page](/bible/versions/brenton/text/exodus/2/)
 
 **[1](#exodus-2-1)** And there was a certain man of the tribe of Levi, who took to wife one of the daughters of Levi. {#exodus-2-1}
 
@@ -3273,6 +3383,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 3
 
+[Open Exodus 3 on its own page](/bible/versions/brenton/text/exodus/3/)
+
 **[1](#exodus-3-1)** And Moses was feeding the flock of Jothor his father-in-law, the priest of Madiam; and he brought the sheep nigh to the wilderness, and came to the mount of Choreb. {#exodus-3-1}
 
 **[2](#exodus-3-2)** And an angel of the Lord appeared to him in flaming fire out of the bush, and he sees that the bush burns with fire,—but the bush was not consumed. {#exodus-3-2}
@@ -3318,6 +3430,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#exodus-3-22)** But every woman shall ask of her neighbour and fellow lodger, articles of gold and silver, and apparel; and ye shall put them upon your sons and upon your daughters,—and spoil ye the Egyptians. {#exodus-3-22}
 
 ### Exodus 4
+
+[Open Exodus 4 on its own page](/bible/versions/brenton/text/exodus/4/)
 
 **[1](#exodus-4-1)** And Moses answered and said, If they believe me not, and do not hearken to my voice (for they will say, God has not appeared to thee), what shall I say to them? {#exodus-4-1}
 
@@ -3383,6 +3497,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 5
 
+[Open Exodus 5 on its own page](/bible/versions/brenton/text/exodus/5/)
+
 **[1](#exodus-5-1)** And after this went in Moses and Aaron to Pharao, and they said to him, These things says the Lord God of Israel, Send my people away, that they may keep a feast to me in the wilderness. {#exodus-5-1}
 
 **[2](#exodus-5-2)** And Pharao said, Who is he that I should hearken to his voice, so that I should send away the children of Israel? I do not know the Lord, and I will not let Israel go. {#exodus-5-2}
@@ -3430,6 +3546,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#exodus-5-23)** For from the time that I went to Pharao to speak in thy name, he has afflicted this people, and thou hast not delivered thy people. {#exodus-5-23}
 
 ### Exodus 6
+
+[Open Exodus 6 on its own page](/bible/versions/brenton/text/exodus/6/)
 
 **[1](#exodus-6-1)** And the Lord said to Moses, Now thou shalt see what I will do to Pharao; for he shall send them forth with a mighty hand, and with a high arm shall he cast them out of his land. {#exodus-6-1}
 
@@ -3493,6 +3611,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 7
 
+[Open Exodus 7 on its own page](/bible/versions/brenton/text/exodus/7/)
+
 **[1](#exodus-7-1)** And the Lord spoke to Moses, saying, Behold, I have made thee a god to Pharao, and Aaron thy brother shall be thy prophet. {#exodus-7-1}
 
 **[2](#exodus-7-2)** And thou shalt say to him all things that I charge thee, and Aaron thy brother shall speak to Pharao, that he should send forth the children of Israel out of his land. {#exodus-7-2}
@@ -3553,6 +3673,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 8
 
+[Open Exodus 8 on its own page](/bible/versions/brenton/text/exodus/8/)
+
 **[1](#exodus-8-1)** And the Lord said to Moses, Say to Aaron thy brother, Stretch forth with the hand thy rod over the rivers, and over the canals, and over the pools, and bring up the frogs. {#exodus-8-1}
 
 **[2](#exodus-8-2)** And Aaron stretched forth his hand over the waters of Egypt, and brought up the frogs: and the frog was brought up, and covered the land of Egypt. {#exodus-8-2}
@@ -3610,6 +3732,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#exodus-8-28)** And Pharao hardened his heart, even on this occasion, and he would not send the people away. {#exodus-8-28}
 
 ### Exodus 9
+
+[Open Exodus 9 on its own page](/bible/versions/brenton/text/exodus/9/)
 
 **[1](#exodus-9-1)** And the Lord said to Moses, Go in to Pharao, and thou shalt say to him, These things saith the Lord God of the Hebrews; Send my people away that they may serve me. {#exodus-9-1}
 
@@ -3683,6 +3807,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 10
 
+[Open Exodus 10 on its own page](/bible/versions/brenton/text/exodus/10/)
+
 **[1](#exodus-10-1)** And the Lord spoke to Moses, saying, Go in to Pharao: for I have hardened his heart and the heart of his servants, that these signs may come upon them; in order {#exodus-10-1}
 
 **[2](#exodus-10-2)** that ye may relate in the ears of your children, and to your children's children, in how many things I have mocked the Egyptians, and my wonders which I wrought among them; and ye shall know that I am the Lord. {#exodus-10-2}
@@ -3743,6 +3869,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 11
 
+[Open Exodus 11 on its own page](/bible/versions/brenton/text/exodus/11/)
+
 **[1](#exodus-11-1)** And the Lord said to Moses, I will yet bring one plague upon Pharao and upon Egypt, and after that he will send you forth thence; and whenever he sends you forth with every thing, he will indeed drive you out. {#exodus-11-1}
 
 **[2](#exodus-11-2)** Speak therefore secretly in the ears of the people, and let every one ask of his neighbour jewels of silver and gold, and raiment. {#exodus-11-2}
@@ -3764,6 +3892,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#exodus-11-10)** And Moses and Aaron wrought all these signs and wonders in the land of Egypt before Pharao; and the Lord hardened the heart of Pharao, and he did not hearken to send forth the children of Israel out of the land of Egypt. {#exodus-11-10}
 
 ### Exodus 12
+
+[Open Exodus 12 on its own page](/bible/versions/brenton/text/exodus/12/)
 
 **[1](#exodus-12-1)** And the Lord spoke to Moses and Aaron in the land of Egypt, saying, {#exodus-12-1}
 
@@ -3869,6 +3999,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 13
 
+[Open Exodus 13 on its own page](/bible/versions/brenton/text/exodus/13/)
+
 **[1](#exodus-13-1)** And the Lord spoke to Moses, saying, {#exodus-13-1}
 
 **[2](#exodus-13-2)** Sanctify to me every first-born, first produced, opening every womb among the children of Israel both of man and beast: it is mine. {#exodus-13-2}
@@ -3914,6 +4046,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#exodus-13-22)** And the pillar of cloud failed not by day, nor the pillar of fire by night, before all the people. {#exodus-13-22}
 
 ### Exodus 14
+
+[Open Exodus 14 on its own page](/bible/versions/brenton/text/exodus/14/)
 
 **[1](#exodus-14-1)** And the Lord spoke to Moses, saying, {#exodus-14-1}
 
@@ -3979,6 +4113,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 15
 
+[Open Exodus 15 on its own page](/bible/versions/brenton/text/exodus/15/)
+
 **[1](#exodus-15-1)** Then sang Moses and the children of Israel this song to God, and spoke, saying, Let us sing to the Lord, for he is very greatly glorified: horse and rider he has thrown into the sea. {#exodus-15-1}
 
 **[2](#exodus-15-2)** He was to me a helper and protector for salvation: this is my God, and I will glorify him; my father's God, and I will exalt him. {#exodus-15-2}
@@ -4034,6 +4170,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#exodus-15-27)** And they came to Ælim, and there were there twelve fountains of water, and seventy stems of palm-trees; and they encamped there by the waters. {#exodus-15-27}
 
 ### Exodus 16
+
+[Open Exodus 16 on its own page](/bible/versions/brenton/text/exodus/16/)
 
 **[1](#exodus-16-1)** And they departed from Ælim, and all the congregation of the children of Israel came to the wilderness of Sin, which is between Ælim and Sina; and on the fifteenth day, in the second month after their departure from the land of Egypt, {#exodus-16-1}
 
@@ -4109,6 +4247,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 17
 
+[Open Exodus 17 on its own page](/bible/versions/brenton/text/exodus/17/)
+
 **[1](#exodus-17-1)** And all the congregation of the children of Israel departed from the wilderness of Sin, according to their encampments, by the word of the Lord; and they encamped in Raphidin: and there was no water for the people to drink. {#exodus-17-1}
 
 **[2](#exodus-17-2)** And the people reviled Moses, saying, Give us water, that we may drink; and Moses said to them, Why do ye revile me, and why tempt ye the Lord? {#exodus-17-2}
@@ -4142,6 +4282,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#exodus-17-16)** For with a secret hand the Lord wages war upon Amalec to all generations. {#exodus-17-16}
 
 ### Exodus 18
+
+[Open Exodus 18 on its own page](/bible/versions/brenton/text/exodus/18/)
 
 **[1](#exodus-18-1)** And Jothor the priest of Madiam, the father-in-law of Moses, heard of all that the Lord did to his people Israel; for the Lord brought Israel out of Egypt. {#exodus-18-1}
 
@@ -4199,6 +4341,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 19
 
+[Open Exodus 19 on its own page](/bible/versions/brenton/text/exodus/19/)
+
 **[1](#exodus-19-1)** And in the third month of the departure of the children of Israel out of the land of Egypt, on the same day, they came into the wilderness of Sina. {#exodus-19-1}
 
 **[2](#exodus-19-2)** And they departed from Raphidin, and came into the wilderness of Sina, and there Israel encamped before the mountain. {#exodus-19-2}
@@ -4250,6 +4394,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#exodus-19-25)** And Moses went down to the people, and spoke to them. {#exodus-19-25}
 
 ### Exodus 20
+
+[Open Exodus 20 on its own page](/bible/versions/brenton/text/exodus/20/)
 
 **[1](#exodus-20-1)** And the Lord spoke all these words, saying: {#exodus-20-1}
 
@@ -4304,6 +4450,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[26](#exodus-20-26)** Thou shalt not go up to my altar by steps, that thou mayest not uncover thy nakedness upon it. {#exodus-20-26}
 
 ### Exodus 21
+
+[Open Exodus 21 on its own page](/bible/versions/brenton/text/exodus/21/)
 
 **[1](#exodus-21-1)** And these are the ordinances which thou shalt set before them. {#exodus-21-1}
 
@@ -4381,6 +4529,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 22
 
+[Open Exodus 22 on its own page](/bible/versions/brenton/text/exodus/22/)
+
 **[1](#exodus-22-1)** And if the thief be found in the breach made by himself and be smitten and die, there shall not be blood shed for him. {#exodus-22-1}
 
 **[2](#exodus-22-2)** But if the sun be risen upon him, he is guilty, he shall die instead; and if a thief have nothing, let him be sold in compensation for what he has stolen. {#exodus-22-2}
@@ -4442,6 +4592,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[30](#exodus-22-30)** And ye shall be holy men to me; and ye shall not eat flesh taken of beasts, ye shall cast it to the dog. {#exodus-22-30}
 
 ### Exodus 23
+
+[Open Exodus 23 on its own page](/bible/versions/brenton/text/exodus/23/)
 
 **[1](#exodus-23-1)** Thou shalt not receive a vain report: thou shalt not agree with the unjust man to become an unjust witness. {#exodus-23-1}
 
@@ -4511,6 +4663,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 24
 
+[Open Exodus 24 on its own page](/bible/versions/brenton/text/exodus/24/)
+
 **[1](#exodus-24-1)** And to Moses he said, Go up to the Lord, thou and Aaron and Nadab and Abiud, and seventy of the elders of Israel: and they shall worship the Lord from a distance. {#exodus-24-1}
 
 **[2](#exodus-24-2)** And Moses alone shall draw nigh to God; and they shall not draw nigh, and the people shall not come up with them. {#exodus-24-2}
@@ -4548,6 +4702,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#exodus-24-18)** And Moses went into the midst of the cloud, and went up to the mountain, and was there in the mountain forty days and forty nights. {#exodus-24-18}
 
 ### Exodus 25
+
+[Open Exodus 25 on its own page](/bible/versions/brenton/text/exodus/25/)
 
 **[1](#exodus-25-1)** And the Lord spoke to Moses, saying, {#exodus-25-1}
 
@@ -4631,6 +4787,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 26
 
+[Open Exodus 26 on its own page](/bible/versions/brenton/text/exodus/26/)
+
 **[1](#exodus-26-1)** And thou shalt make the tabernacle, ten curtains of fine linen spun, and blue and purple, and scarlet spun with cherubs; thou shalt make them with work of a weaver. {#exodus-26-1}
 
 **[2](#exodus-26-2)** The length of one curtain shall be eight and twenty cubits, and one curtain shall be the breadth of four cubits: there shall be the same measure to all the curtains. {#exodus-26-2}
@@ -4707,6 +4865,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 27
 
+[Open Exodus 27 on its own page](/bible/versions/brenton/text/exodus/27/)
+
 **[1](#exodus-27-1)** And thou shalt make an altar of incorruptible wood, of five cubits in the length, and five cubits in the breadth; the altar shall be square, and the height of it shall be of three cubits. {#exodus-27-1}
 
 **[2](#exodus-27-2)** And thou shalt make the horns on the four corners; the horns shall be of the same piece, and thou shalt overlay them with brass. {#exodus-27-2}
@@ -4750,6 +4910,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#exodus-27-21)** in the tabernacle of the testimony, without the veil that is before the ark of the covenant, shall Aaron and his sons burn it from evening until morning, before the Lord: it is a perpetual ordinance throughout your generations of the children of Israel. {#exodus-27-21}
 
 ### Exodus 28
+
+[Open Exodus 28 on its own page](/bible/versions/brenton/text/exodus/28/)
 
 **[1](#exodus-28-1)** And do thou take to thyself both Aaron thy brother, and his sons, even them of the children of Israel; so that Aaron, and Nadab and Abiud, and Eleazar and Ithamar, sons of Aaron, may minister to me. {#exodus-28-1}
 
@@ -4828,6 +4990,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[43](#exodus-28-43)** And Aaron shall have them, and his sons, whenever they enter into the tabernacle of witness, or when they shall advance to the altar of the sanctuary to minister, so they shall not bring sin upon themselves, lest they die: it is a perpetual statute for him, and for his seed after him. {#exodus-28-43}
 
 ### Exodus 29
+
+[Open Exodus 29 on its own page](/bible/versions/brenton/text/exodus/29/)
 
 **[1](#exodus-29-1)** And these are the things which thou shalt do to them: thou shalt sanctify them, so that they shall serve me in the priesthood; and thou shalt take one young calf from the herd, and two unblemished rams; {#exodus-29-1}
 
@@ -4923,6 +5087,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 30
 
+[Open Exodus 30 on its own page](/bible/versions/brenton/text/exodus/30/)
+
 **[1](#exodus-30-1)** And thou shalt make the altar of incense of incorruptible wood. {#exodus-30-1}
 
 **[2](#exodus-30-2)** And thou shalt make it a cubit in length, and a cubit in breadth: it shall be square; and the height of it shall be of two cubits, its horns shall be of the same piece. {#exodus-30-2}
@@ -5001,6 +5167,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 31
 
+[Open Exodus 31 on its own page](/bible/versions/brenton/text/exodus/31/)
+
 **[1](#exodus-31-1)** And the Lord spoke to Moses, saying, {#exodus-31-1}
 
 **[2](#exodus-31-2)** Behold, I have called by name Beseleel the son of Urias the son of Or, of the tribe of Juda. {#exodus-31-2}
@@ -5038,6 +5206,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#exodus-31-18)** And he gave to Moses when he left off speaking to him in mount Sina the two tables of testimony, tables of stone written upon with the finger of God. {#exodus-31-18}
 
 ### Exodus 32
+
+[Open Exodus 32 on its own page](/bible/versions/brenton/text/exodus/32/)
 
 **[1](#exodus-32-1)** And when the people saw that Moses delayed to come down from the mountain, the people combined against Aaron, and said to him, Arise and make us gods who shall go before us; for this Moses, the man who brought us forth out of the land of Egypt—we do not know what is become of him. {#exodus-32-1}
 
@@ -5109,6 +5279,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 33
 
+[Open Exodus 33 on its own page](/bible/versions/brenton/text/exodus/33/)
+
 **[1](#exodus-33-1)** And the Lord said to Moses, Go forward, go up hence, thou and thy people, whom thou broughtest out of the land of Egypt, into the land which I swore to Abraam, and Isaac, and Jacob, saying, I will give it to your seed. {#exodus-33-1}
 
 **[2](#exodus-33-2)** And I will send at the same time my angel before thy face, and he shall cast out the Amorite and the Chettite, and the Pherezite and Gergesite, and Evite, and Jebusite, and Chananite. {#exodus-33-2}
@@ -5156,6 +5328,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#exodus-33-23)** And I will remove my hand, and then shalt thou see my back parts; but my face shall not appear to thee. {#exodus-33-23}
 
 ### Exodus 34
+
+[Open Exodus 34 on its own page](/bible/versions/brenton/text/exodus/34/)
 
 **[1](#exodus-34-1)** And the Lord said to Moses, Hew for thyself two tables of stone, as also the first were, and come up to me to the mountain; and I will write upon the tables the words, which were on the first tables, which thou brokest. {#exodus-34-1}
 
@@ -5229,6 +5403,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 35
 
+[Open Exodus 35 on its own page](/bible/versions/brenton/text/exodus/35/)
+
 **[1](#exodus-35-1)** And Moses gathered all the congregation of the children of Israel together, and said, These are the words which the Lord has spoken for you to do them. {#exodus-35-1}
 
 **[2](#exodus-35-2)** Six days shalt thou perform works, but on the seventh day shall be rest—a holy sabbath—a rest for the Lord: every one that does work on it, let him die. {#exodus-35-2}
@@ -5294,6 +5470,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[35](#exodus-35-35)** And God filled them with wisdom, understanding and perception, to understand to work all the works of the sanctuary, and to weave the woven and embroidered work with scarlet and fine linen, to do all work of curious workmanship and embroidery. {#exodus-35-35}
 
 ### Exodus 36
+
+[Open Exodus 36 on its own page](/bible/versions/brenton/text/exodus/36/)
 
 **[1](#exodus-36-1)** And Beseleel wrought, and Eliab and every one wise in understanding, to whom was given wisdom and knowledge, to understand to do all the works according to the holy offices, according to all things which the Lord appointed. {#exodus-36-1}
 
@@ -5373,6 +5551,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 37
 
+[Open Exodus 37 on its own page](/bible/versions/brenton/text/exodus/37/)
+
 **[1](#exodus-37-1)** And they made ten curtains for the tabernacle; {#exodus-37-1}
 
 **[2](#exodus-37-2)** of eight and twenty cubits the length of one curtain: the same measure was to all, and the breadth of one curtain was of four cubits. {#exodus-37-2}
@@ -5416,6 +5596,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#exodus-37-21)** And Eliab the son of Achisamach of the tribe of Dan was there, who was chief artificer in the woven works and needle-works and embroideries, in weaving with the scarlet and fine linen. {#exodus-37-21}
 
 ### Exodus 38
+
+[Open Exodus 38 on its own page](/bible/versions/brenton/text/exodus/38/)
 
 **[1](#exodus-38-1)** And Beseleel made the ark, {#exodus-38-1}
 
@@ -5473,6 +5655,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Exodus 39
 
+[Open Exodus 39 on its own page](/bible/versions/brenton/text/exodus/39/)
+
 **[1](#exodus-39-1)** All the gold that was employed for the works according to all the fabrication of the holy things, was of the gold of the offerings, twenty-nine talents, and seven hundred and twenty shekels according to the holy shekel. {#exodus-39-1}
 
 **[2](#exodus-39-2)** And the offering of silver from the men that were numbered of the congregation a hundred talents, and a thousand seven hundred and seventy-five shekels, one drachm apiece, even the half shekel, according to the holy shekel. {#exodus-39-2}
@@ -5520,6 +5704,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#exodus-39-23)** And Moses saw all the works; and they had done them all as the Lord commanded Moses, so had they made them; and Moses blessed them. {#exodus-39-23}
 
 ### Exodus 40
+
+[Open Exodus 40 on its own page](/bible/versions/brenton/text/exodus/40/)
 
 **[1](#exodus-40-1)** And the Lord spoke to Moses, saying, {#exodus-40-1}
 
@@ -5587,7 +5773,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Leviticus
 
+[Open Leviticus on its own page](/bible/versions/brenton/text/leviticus/)
+
 ### Leviticus 1
+
+[Open Leviticus 1 on its own page](/bible/versions/brenton/text/leviticus/1/)
 
 **[1](#leviticus-1-1)** And the Lord called Moses again and spoke to him out of the tabernacle of witness, saying, Speak to the children of Israel, and thou shalt say to them, {#leviticus-1-1}
 
@@ -5625,6 +5815,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 2
 
+[Open Leviticus 2 on its own page](/bible/versions/brenton/text/leviticus/2/)
+
 **[1](#leviticus-2-1)** And if a soul bring a gift, a sacrifice to the Lord, his gift shall be fine flour; and he shall pour oil upon it, and shall put frankincense on it: it is a sacrifice. {#leviticus-2-1}
 
 **[2](#leviticus-2-2)** And he shall bring it to the priests the sons of Aaron: and having taken from it a handful of the fine flour with the oil, and all its frankincense, then the priest shall put the memorial of it on the altar: it is a sacrifice, an odour of sweet savour to the Lord. {#leviticus-2-2}
@@ -5658,6 +5850,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#leviticus-2-16)** And the priest shall offer the memorial of it taken from the grains with the oil, and all its frankincense: it is a burnt-offering to the Lord. {#leviticus-2-16}
 
 ### Leviticus 3
+
+[Open Leviticus 3 on its own page](/bible/versions/brenton/text/leviticus/3/)
 
 **[1](#leviticus-3-1)** And if his gift to the Lord be a peace-offering, if he should bring it of the oxen, whether it be male or whether it be female, he shall bring it unblemished before the Lord. {#leviticus-3-1}
 
@@ -5694,6 +5888,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#leviticus-3-17)** It is a perpetual statute throughout your generations, in all your habitations; ye shall eat no fat and no blood. {#leviticus-3-17}
 
 ### Leviticus 4
+
+[Open Leviticus 4 on its own page](/bible/versions/brenton/text/leviticus/4/)
 
 **[1](#leviticus-4-1)** And the Lord spoke to Moses, saying, {#leviticus-4-1}
 
@@ -5767,6 +5963,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 5
 
+[Open Leviticus 5 on its own page](/bible/versions/brenton/text/leviticus/5/)
+
 **[1](#leviticus-5-1)** And if a soul sin, and hear the voice of swearing, and he is a witness or has seen or been conscious, if he do not report it, he shall bear his iniquity. {#leviticus-5-1}
 
 **[2](#leviticus-5-2)** That soul which shall touch any unclean thing, or carcase, or that which is unclean being taken of beasts, or the dead bodies of abominable reptiles which are unclean, or carcases of unclean cattle, {#leviticus-5-2}
@@ -5821,6 +6019,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 6
 
+[Open Leviticus 6 on its own page](/bible/versions/brenton/text/leviticus/6/)
+
 **[1](#leviticus-6-1)** And the Lord spoke to Moses, saying, {#leviticus-6-1}
 
 **[2](#leviticus-6-2)** Charge Aaron and his sons, saying, This is the law of whole-burnt-offering; this is the whole-burnt-offering in its burning on the altar all the night till the morning; and the fire of the altar shall burn on it, it shall not be put out. {#leviticus-6-2}
@@ -5868,6 +6068,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#leviticus-6-23)** And no offerings for sin, of whose blood there shall be brought any into the tabernacle of witness to make atonement in the holy place, shall be eaten: they shall be burned with fire. {#leviticus-6-23}
 
 ### Leviticus 7
+
+[Open Leviticus 7 on its own page](/bible/versions/brenton/text/leviticus/7/)
 
 **[1](#leviticus-7-1)** And this is the law of the ram for the trespass-offering; it is most holy. {#leviticus-7-1}
 
@@ -5947,6 +6149,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 8
 
+[Open Leviticus 8 on its own page](/bible/versions/brenton/text/leviticus/8/)
+
 **[1](#leviticus-8-1)** And the Lord spoke to Moses, saying, {#leviticus-8-1}
 
 **[2](#leviticus-8-2)** Take Aaron and his sons, and his robes and the anointing oil, and the calf for the sin-offering, and the two rams, and the basket of unleavened bread, {#leviticus-8-2}
@@ -6021,6 +6225,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 9
 
+[Open Leviticus 9 on its own page](/bible/versions/brenton/text/leviticus/9/)
+
 **[1](#leviticus-9-1)** And it came to pass on the eighth day, that Moses called Aaron and his sons, and the elders of Israel, {#leviticus-9-1}
 
 **[2](#leviticus-9-2)** and Moses said to Aaron, Take to thyself a young calf of the herd for a sin-offering, and a ram for a whole-burnt-offering, unblemished, and offer them before the Lord. {#leviticus-9-2}
@@ -6071,6 +6277,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 10
 
+[Open Leviticus 10 on its own page](/bible/versions/brenton/text/leviticus/10/)
+
 **[1](#leviticus-10-1)** And the two sons of Aaron, Nadab and Abiud, took each his censer, and put fire therein, and threw incense thereon, and offered strange fire before the Lord, which the Lord did not command them, {#leviticus-10-1}
 
 **[2](#leviticus-10-2)** and fire came forth from the Lord, and devoured them, and they died before the Lord. {#leviticus-10-2}
@@ -6112,6 +6320,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#leviticus-10-20)** And Moses heard it, and it pleased him. {#leviticus-10-20}
 
 ### Leviticus 11
+
+[Open Leviticus 11 on its own page](/bible/versions/brenton/text/leviticus/11/)
 
 **[1](#leviticus-11-1)** And the Lord spoke to Moses and Aaron, saying, {#leviticus-11-1}
 
@@ -6209,6 +6419,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 12
 
+[Open Leviticus 12 on its own page](/bible/versions/brenton/text/leviticus/12/)
+
 **[1](#leviticus-12-1)** And the Lord spoke to Moses, saying, {#leviticus-12-1}
 
 **[2](#leviticus-12-2)** Speak to the children of Israel, and thou shalt say to them, Whatsoever woman shall have conceived and born a male child shall be unclean seven days, she shall be unclean according to the days of separation for her monthly courses. {#leviticus-12-2}
@@ -6226,6 +6438,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#leviticus-12-8)** And if she cannot afford a lamb, then shall she take two turtle-doves or two young pigeons, one for a whole-burnt-offering, and one for a sin-offering; and the priest shall make atonement for her, and she shall be purified. {#leviticus-12-8}
 
 ### Leviticus 13
+
+[Open Leviticus 13 on its own page](/bible/versions/brenton/text/leviticus/13/)
 
 **[1](#leviticus-13-1)** And the Lord spoke to Moses and Aaron, saying, {#leviticus-13-1}
 
@@ -6347,6 +6561,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 14
 
+[Open Leviticus 14 on its own page](/bible/versions/brenton/text/leviticus/14/)
+
 **[1](#leviticus-14-1)** And the Lord spoke to Moses, saying, {#leviticus-14-1}
 
 **[2](#leviticus-14-2)** This is the law of the leper: in whatsoever day he shall have been cleansed, then shall he be brought to the priest. {#leviticus-14-2}
@@ -6463,6 +6679,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 15
 
+[Open Leviticus 15 on its own page](/bible/versions/brenton/text/leviticus/15/)
+
 **[1](#leviticus-15-1)** And the Lord spoke to Moses and Aaron, saying, {#leviticus-15-1}
 
 **[2](#leviticus-15-2)** Speak to the children of Israel, and thou shalt say to them, Whatever man shall have an issue out of his body, his issue is unclean. {#leviticus-15-2}
@@ -6530,6 +6748,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[33](#leviticus-15-33)** And this is the law for her that has the issue of blood in her separation, and as to the person who has an issue of seed, in his issue: it is a law for the male and the female, and for the man who shall have lain with her that is set apart. {#leviticus-15-33}
 
 ### Leviticus 16
+
+[Open Leviticus 16 on its own page](/bible/versions/brenton/text/leviticus/16/)
 
 **[1](#leviticus-16-1)** And the Lord spoke to Moses after the two sons of Aaron died in bringing strange fire before the Lord, so they died. {#leviticus-16-1}
 
@@ -6601,6 +6821,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 17
 
+[Open Leviticus 17 on its own page](/bible/versions/brenton/text/leviticus/17/)
+
 **[1](#leviticus-17-1)** And the Lord spoke to Moses, saying, {#leviticus-17-1}
 
 **[2](#leviticus-17-2)** Speak to Aaron and to his sons, and to all the children of Israel, and thou shalt say to them, This is the word which the Lord has commanded, saying, {#leviticus-17-2}
@@ -6634,6 +6856,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#leviticus-17-16)** But if he do not wash his garments, and do not bathe his body in water, then shall he bear his iniquity. {#leviticus-17-16}
 
 ### Leviticus 18
+
+[Open Leviticus 18 on its own page](/bible/versions/brenton/text/leviticus/18/)
 
 **[1](#leviticus-18-1)** And the Lord spoke to Moses, saying, {#leviticus-18-1}
 
@@ -6696,6 +6920,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[30](#leviticus-18-30)** And ye shall keep mine ordinances, that ye may not do any of the abominable practices, which have taken place before your time: and ye shall not be polluted in them; for I am the Lord your God. {#leviticus-18-30}
 
 ### Leviticus 19
+
+[Open Leviticus 19 on its own page](/bible/versions/brenton/text/leviticus/19/)
 
 **[1](#leviticus-19-1)** And the Lord spoke to Moses, saying, {#leviticus-19-1}
 
@@ -6773,6 +6999,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 20
 
+[Open Leviticus 20 on its own page](/bible/versions/brenton/text/leviticus/20/)
+
 **[1](#leviticus-20-1)** And the Lord spoke to Moses, saying, {#leviticus-20-1}
 
 **[2](#leviticus-20-2)** Thou shalt also say to the children of Israel, If there shall be any of the children of Israel, or of those who have become proselytes in Israel, who shall give of his seed to Moloch, let him be surely put to death; the nation upon the land shall stone him with stones. {#leviticus-20-2}
@@ -6829,6 +7057,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 21
 
+[Open Leviticus 21 on its own page](/bible/versions/brenton/text/leviticus/21/)
+
 **[1](#leviticus-21-1)** And the Lord spoke to Moses, saying, Speak to the priests the sons of Aaron, and thou shalt tell them that they shall not defile themselves in their nation for the dead, {#leviticus-21-1}
 
 **[2](#leviticus-21-2)** but they may mourn for a relative who is very near to them, for a father and mother, and sons and daughters, for a brother, {#leviticus-21-2}
@@ -6878,6 +7108,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#leviticus-21-24)** And Moses spoke to Aaron and his sons, and to all the children of Israel. {#leviticus-21-24}
 
 ### Leviticus 22
+
+[Open Leviticus 22 on its own page](/bible/versions/brenton/text/leviticus/22/)
 
 **[1](#leviticus-22-1)** And the Lord spoke to Moses, saying, {#leviticus-22-1}
 
@@ -6946,6 +7178,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[33](#leviticus-22-33)** who brought you out of the land of Egypt, to be your God: I am the Lord. {#leviticus-22-33}
 
 ### Leviticus 23
+
+[Open Leviticus 23 on its own page](/bible/versions/brenton/text/leviticus/23/)
 
 **[1](#leviticus-23-1)** And the Lord spoke to Moses, saying, {#leviticus-23-1}
 
@@ -7037,6 +7271,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 24
 
+[Open Leviticus 24 on its own page](/bible/versions/brenton/text/leviticus/24/)
+
 **[1](#leviticus-24-1)** And the Lord spoke to Moses, saying, {#leviticus-24-1}
 
 **[2](#leviticus-24-2)** Charge the children of Israel, and let them take for thee pure olive oil beaten for the light, to burn a lamp continually, {#leviticus-24-2}
@@ -7084,6 +7320,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#leviticus-24-23)** And Moses spoke to the children of Israel, and they brought him that had cursed out of the camp, and stoned him with stones: and the children of Israel did as the Lord commanded Moses. {#leviticus-24-23}
 
 ### Leviticus 25
+
+[Open Leviticus 25 on its own page](/bible/versions/brenton/text/leviticus/25/)
 
 **[1](#leviticus-25-1)** And the Lord spoke to Moses in the mount Sina, saying, {#leviticus-25-1}
 
@@ -7197,6 +7435,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 26
 
+[Open Leviticus 26 on its own page](/bible/versions/brenton/text/leviticus/26/)
+
 **[1](#leviticus-26-1)** I am the Lord your God: ye shall not make to yourselves gods made with hands, or graven; neither shall ye rear up a pillar for yourselves, neither shall ye set up a stone for an object in your land to worship it: I am the Lord your God. {#leviticus-26-1}
 
 **[2](#leviticus-26-2)** Ye shall keep my sabbaths, and reverence my sanctuaries: I am the Lord. {#leviticus-26-2}
@@ -7291,6 +7531,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Leviticus 27
 
+[Open Leviticus 27 on its own page](/bible/versions/brenton/text/leviticus/27/)
+
 **[1](#leviticus-27-1)** And the Lord spoke to Moses, saying, {#leviticus-27-1}
 
 **[2](#leviticus-27-2)** Speak to the children of Israel, and thou shalt say to them, Whosoever shall vow a vow as the valuation of his soul for the Lord, {#leviticus-27-2}
@@ -7361,7 +7603,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Numbers
 
+[Open Numbers on its own page](/bible/versions/brenton/text/numbers/)
+
 ### Numbers 1
+
+[Open Numbers 1 on its own page](/bible/versions/brenton/text/numbers/1/)
 
 **[1](#numbers-1-1)** And the Lord spoke to Moses in the wilderness of Sina, in the tabernacle of witness, on the first day of the second month, in the second year of their departure from the land of Egypt, saying, {#numbers-1-1}
 
@@ -7473,6 +7719,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 2
 
+[Open Numbers 2 on its own page](/bible/versions/brenton/text/numbers/2/)
+
 **[1](#numbers-2-1)** And the Lord spoke to Moses and Aaron, saying, {#numbers-2-1}
 
 **[2](#numbers-2-2)** Let the children of Israel encamp fronting each other, every man keeping his own rank, according to their standards, according to the houses of their families; the children of Israel shall encamp round about the tabernacle of witness. {#numbers-2-2}
@@ -7542,6 +7790,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[34](#numbers-2-34)** And the children of Israel did all things that the Lord commanded Moses; thus they encamped in their order, and thus they began their march in succession each according to their divisions, according to the houses of their families. {#numbers-2-34}
 
 ### Numbers 3
+
+[Open Numbers 3 on its own page](/bible/versions/brenton/text/numbers/3/)
 
 **[1](#numbers-3-1)** And these are the generations of Aaron and Moses, in the day in which the Lord spoke to Moses in mount Sina. {#numbers-3-1}
 
@@ -7647,6 +7897,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 4
 
+[Open Numbers 4 on its own page](/bible/versions/brenton/text/numbers/4/)
+
 **[1](#numbers-4-1)** And the Lord spoke to Moses and Aaron, saying, {#numbers-4-1}
 
 **[2](#numbers-4-2)** Take the sum of the children of Caath from the midst of the sons of Levi, after their families, according to the houses of their fathers' households; {#numbers-4-2}
@@ -7747,6 +7999,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 5
 
+[Open Numbers 5 on its own page](/bible/versions/brenton/text/numbers/5/)
+
 **[1](#numbers-5-1)** And the Lord spoke to Moses, saying, {#numbers-5-1}
 
 **[2](#numbers-5-2)** Charge the children of Israel, and let them send forth out of the camp every leper, and every one who has an issue of the reins, and every one who is unclean from a dead body. {#numbers-5-2}
@@ -7811,6 +8065,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 6
 
+[Open Numbers 6 on its own page](/bible/versions/brenton/text/numbers/6/)
+
 **[1](#numbers-6-1)** And the Lord spoke to Moses, saying, {#numbers-6-1}
 
 **[2](#numbers-6-2)** Speak to the children of Israel, and thou shalt say to them, Whatsoever man or woman shall specially vow a vow to separate oneself with purity to the Lord, {#numbers-6-2}
@@ -7866,6 +8122,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#numbers-6-27)** And they shall put my name upon the children of Israel, and I the Lord will bless them. {#numbers-6-27}
 
 ### Numbers 7
+
+[Open Numbers 7 on its own page](/bible/versions/brenton/text/numbers/7/)
 
 **[1](#numbers-7-1)** And it came to pass in the day in which Moses finished the setting-up of the tabernacle, that he anointed it, and consecrated it, and all its furniture, and the altar and all its furniture, he even anointed them, and consecrated them. {#numbers-7-1}
 
@@ -8047,6 +8305,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 8
 
+[Open Numbers 8 on its own page](/bible/versions/brenton/text/numbers/8/)
+
 **[1](#numbers-8-1)** And the Lord spoke to Moses, saying, {#numbers-8-1}
 
 **[2](#numbers-8-2)** Speak to Aaron, and thou shalt say to him, Whenever thou shalt set the lamps in order, the seven lamps shall give light opposite the candlestick. {#numbers-8-2}
@@ -8101,6 +8361,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 9
 
+[Open Numbers 9 on its own page](/bible/versions/brenton/text/numbers/9/)
+
 **[1](#numbers-9-1)** And the Lord spoke to Moses in the wilderness of Sina in the second year after they had gone forth from the land of Egypt, in the first month, saying, {#numbers-9-1}
 
 **[2](#numbers-9-2)** Speak, and let the children of Israel keep the passover in its season. {#numbers-9-2}
@@ -8148,6 +8410,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#numbers-9-23)** For they shall depart by the command of the Lord:—they kept the charge of the Lord by the command of the Lord by the hand of Moses. {#numbers-9-23}
 
 ### Numbers 10
+
+[Open Numbers 10 on its own page](/bible/versions/brenton/text/numbers/10/)
 
 **[1](#numbers-10-1)** And the Lord spoke to Moses, saying, {#numbers-10-1}
 
@@ -8223,6 +8487,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 11
 
+[Open Numbers 11 on its own page](/bible/versions/brenton/text/numbers/11/)
+
 **[1](#numbers-11-1)** And the people murmured sinfully before the Lord; and the Lord heard them and was very angry; and fire was kindled among them from the Lord, and devoured a part of the camp. {#numbers-11-1}
 
 **[2](#numbers-11-2)** And the people cried to Moses: and Moses prayed to the Lord, and the fire was quenched. {#numbers-11-2}
@@ -8295,6 +8561,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 12
 
+[Open Numbers 12 on its own page](/bible/versions/brenton/text/numbers/12/)
+
 **[1](#numbers-12-1)** And Mariam and Aaron spoke against Moses, because of the Ethiopian woman whom Moses took; for he had taken an Ethiopian woman. {#numbers-12-1}
 
 **[2](#numbers-12-2)** And they said, Has the Lord spoken to Moses only? has he not also spoken to us? and the Lord heard it. {#numbers-12-2}
@@ -8328,6 +8596,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#numbers-12-16)** And afterwards the people set forth from Aseroth, and encamped in the wilderness of Pharan. {#numbers-12-16}
 
 ### Numbers 13
+
+[Open Numbers 13 on its own page](/bible/versions/brenton/text/numbers/13/)
 
 **[1](#numbers-13-1)** And the Lord spoke to Moses, saying, {#numbers-13-1}
 
@@ -8396,6 +8666,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[33](#numbers-13-33)** And there we saw the giants; and we were before them as locusts, yea even so were we before them. {#numbers-13-33}
 
 ### Numbers 14
+
+[Open Numbers 14 on its own page](/bible/versions/brenton/text/numbers/14/)
 
 **[1](#numbers-14-1)** And all the congregation lifted up their voice and cried; and the people wept all that night. {#numbers-14-1}
 
@@ -8489,6 +8761,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 15
 
+[Open Numbers 15 on its own page](/bible/versions/brenton/text/numbers/15/)
+
 **[1](#numbers-15-1)** And the Lord spoke to Moses, saying, {#numbers-15-1}
 
 **[2](#numbers-15-2)** Speak to the children of Israel, and thou shalt say to them, When ye are come into the land of your habitation, which I give to you, {#numbers-15-2}
@@ -8573,6 +8847,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 16
 
+[Open Numbers 16 on its own page](/bible/versions/brenton/text/numbers/16/)
+
 **[1](#numbers-16-1)** And Core the son of Isaar the son of Caath the son of Levi, and Dathan and Abiron, sons of Eliab, and Aun the son of Phaleth the son of Ruben, spoke; {#numbers-16-1}
 
 **[2](#numbers-16-2)** and rose up before Moses, and two hundred and fifty men of the sons of Israel, chiefs of the assembly, chosen councillors, and men of renown. {#numbers-16-2}
@@ -8645,6 +8921,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 17
 
+[Open Numbers 17 on its own page](/bible/versions/brenton/text/numbers/17/)
+
 **[1](#numbers-17-1)** And the Lord said to Moses, {#numbers-17-1}
 
 **[2](#numbers-17-2)** and to Eleazar the son of Aaron the priest, Take up the brazen censers out of the midst of the men that have been burnt, and scatter the strange fire yonder, for they have sanctified the censers {#numbers-17-2}
@@ -8702,6 +8980,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#numbers-17-28)** Every one that touches the tabernacle of the Lord, dies: shall we die utterly? {#numbers-17-28}
 
 ### Numbers 18
+
+[Open Numbers 18 on its own page](/bible/versions/brenton/text/numbers/18/)
 
 **[1](#numbers-18-1)** And the Lord spoke to Aaron, saying, Thou and thy sons and thy father's house shall bear the sins of the holy things, and thou and thy sons shall bear the iniquity of your priesthood. {#numbers-18-1}
 
@@ -8769,6 +9049,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 19
 
+[Open Numbers 19 on its own page](/bible/versions/brenton/text/numbers/19/)
+
 **[1](#numbers-19-1)** And the Lord spoke to Moses and Aaron, saying, {#numbers-19-1}
 
 **[2](#numbers-19-2)** This is the constitution of the law, as the Lord has commanded, saying, Speak to the sons of Israel, and let them take for thee a red heifer without spot, which has no spot on her, and on which no yoke has been put. {#numbers-19-2}
@@ -8814,6 +9096,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#numbers-19-22)** And whatsoever the unclean man shall touch shall be unclean, and the soul that touches it shall be unclean till evening. {#numbers-19-22}
 
 ### Numbers 20
+
+[Open Numbers 20 on its own page](/bible/versions/brenton/text/numbers/20/)
 
 **[1](#numbers-20-1)** And the children of Israel, even the whole congregation, came into the wilderness of Sin, in the first month, and the people abode in Cades; and Mariam died there, and was buried there. {#numbers-20-1}
 
@@ -8874,6 +9158,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#numbers-20-29)** And all the congregation saw that Aaron was dead: and they wept for Aaron thirty days, even all the house of Israel. {#numbers-20-29}
 
 ### Numbers 21
+
+[Open Numbers 21 on its own page](/bible/versions/brenton/text/numbers/21/)
 
 **[1](#numbers-21-1)** And Arad the Chananitish king who dwelt by the wilderness, heard that Israel came by the way of Atharin; and he made war on Israel, and carried off some of them captives. {#numbers-21-1}
 
@@ -8946,6 +9232,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[35](#numbers-21-35)** And he smote him and his sons, and all his people, until he left none of his to be taken alive; and they inherited his land. {#numbers-21-35}
 
 ### Numbers 22
+
+[Open Numbers 22 on its own page](/bible/versions/brenton/text/numbers/22/)
 
 **[1](#numbers-22-1)** And the children of Israel departed, and encamped on the west of Moab by Jordan toward Jericho. {#numbers-22-1}
 
@@ -9031,6 +9319,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 23
 
+[Open Numbers 23 on its own page](/bible/versions/brenton/text/numbers/23/)
+
 **[1](#numbers-23-1)** And Balaam said to Balac, Build me here seven altars, and prepare me here seven calves, and seven rams. {#numbers-23-1}
 
 **[2](#numbers-23-2)** And Balac did as Balaam told him; and he offered up a calf and a ram on every altar. {#numbers-23-2}
@@ -9093,6 +9383,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 24
 
+[Open Numbers 24 on its own page](/bible/versions/brenton/text/numbers/24/)
+
 **[1](#numbers-24-1)** And when Balaam saw that it pleased God to bless Israel, he did not go according to his custom to meet the omens, but turned his face toward the wilderness. {#numbers-24-1}
 
 **[2](#numbers-24-2)** And Balaam lifted up his eyes, and sees Israel encamped by their tribes; and the Spirit of God came upon him. {#numbers-24-2}
@@ -9145,6 +9437,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 25
 
+[Open Numbers 25 on its own page](/bible/versions/brenton/text/numbers/25/)
+
 **[1](#numbers-25-1)** And Israel sojourned in Sattin, and the people profaned itself by going a-whoring after the daughters of Moab. {#numbers-25-1}
 
 **[2](#numbers-25-2)** And they called them to the sacrifices of their idols; and the people ate of their sacrifices, and worshipped their idols. {#numbers-25-2}
@@ -9182,6 +9476,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#numbers-25-18)** for they are enemies to you by the treachery wherein they ensnare you through Phogor, and through Chasbi their sister, daughter of a prince of Madiam, who was smitten in the day of the plague because of Phogor. {#numbers-25-18}
 
 ### Numbers 26
+
+[Open Numbers 26 on its own page](/bible/versions/brenton/text/numbers/26/)
 
 **[1](#numbers-26-1)** And it came to pass after the plague, that the Lord spoke to Moses and Eleazar the priest, saying, {#numbers-26-1}
 
@@ -9315,6 +9611,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 27
 
+[Open Numbers 27 on its own page](/bible/versions/brenton/text/numbers/27/)
+
 **[1](#numbers-27-1)** And the daughters of Salpaad the son of Opher, the son of Galaad, the son of Machir, of the tribe of Manasse, of the sons of Joseph, came near; and these were their names, Maala, and Nua, and Egla, and Melcha, and Thersa; {#numbers-27-1}
 
 **[2](#numbers-27-2)** and they stood before Moses, and before Eleazar the priest, and before the princes, and before all the congregation at the door of the tabernacle of witness, saying, {#numbers-27-2}
@@ -9362,6 +9660,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#numbers-27-23)** And he laid his hands on him, and appointed him as the Lord ordered Moses. {#numbers-27-23}
 
 ### Numbers 28
+
+[Open Numbers 28 on its own page](/bible/versions/brenton/text/numbers/28/)
 
 **[1](#numbers-28-1)** And the Lord spoke to Moses, saying, {#numbers-28-1}
 
@@ -9426,6 +9726,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#numbers-28-31)** ye shall offer to me their meat-offering. They shall be to you unblemished, and ye shall offer their drink-offerings. {#numbers-28-31}
 
 ### Numbers 29
+
+[Open Numbers 29 on its own page](/bible/versions/brenton/text/numbers/29/)
 
 **[1](#numbers-29-1)** And in the seventh month, on the first day of the month, there shall be to you a holy convocation: ye shall do no servile work: it shall be to you a day of blowing the trumpets. {#numbers-29-1}
 
@@ -9507,6 +9809,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 30
 
+[Open Numbers 30 on its own page](/bible/versions/brenton/text/numbers/30/)
+
 **[1](#numbers-30-1)** And Moses spoke to the children of Israel according to all that the Lord commanded Moses. {#numbers-30-1}
 
 **[2](#numbers-30-2)** And Moses spoke to the heads of the tribes of the children of Israel, saying, This is the thing which the Lord has commanded. {#numbers-30-2}
@@ -9542,6 +9846,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#numbers-30-17)** These are the ordinances which the Lord commanded Moses, between a man and his wife, and between a father and daughter in her youth in the house of her father. {#numbers-30-17}
 
 ### Numbers 31
+
+[Open Numbers 31 on its own page](/bible/versions/brenton/text/numbers/31/)
 
 **[1](#numbers-31-1)** And the Lord spoke to Moses, saying, {#numbers-31-1}
 
@@ -9653,6 +9959,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 32
 
+[Open Numbers 32 on its own page](/bible/versions/brenton/text/numbers/32/)
+
 **[1](#numbers-32-1)** And the children of Ruben and the children of Gad had a multitude of cattle, very great; and they saw the land of Jazer, and the land of Galaad; and the place was a place for cattle: {#numbers-32-1}
 
 **[2](#numbers-32-2)** and the children of Ruben and the children of Gad came, and spoke to Moses, and to Eleazar the priest, and to the princes of the congregation, saying, {#numbers-32-2}
@@ -9738,6 +10046,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[42](#numbers-32-42)** And Nabau went and took Caath and her villages, and called them Naboth after his name. {#numbers-32-42}
 
 ### Numbers 33
+
+[Open Numbers 33 on its own page](/bible/versions/brenton/text/numbers/33/)
 
 **[1](#numbers-33-1)** And these are the stages of the children of Israel, as they went out from the land of Egypt with their host by the hand of Moses and Aaron. {#numbers-33-1}
 
@@ -9853,6 +10163,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 34
 
+[Open Numbers 34 on its own page](/bible/versions/brenton/text/numbers/34/)
+
 **[1](#numbers-34-1)** And the Lord spoke to Moses, saying, {#numbers-34-1}
 
 **[2](#numbers-34-2)** Charge the children of Israel, and thou shalt say to them, Ye are entering into the land of Chanaan: it shall be to you for an inheritance, the land of Chanaan with its boundaries. {#numbers-34-2}
@@ -9912,6 +10224,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#numbers-34-29)** These did the Lord command to distribute the inheritances to the children of Israel in the land of Chanaan. {#numbers-34-29}
 
 ### Numbers 35
+
+[Open Numbers 35 on its own page](/bible/versions/brenton/text/numbers/35/)
 
 **[1](#numbers-35-1)** And the Lord spoke to Moses to the west of Moab by Jordan near Jericho, saying, {#numbers-35-1}
 
@@ -9983,6 +10297,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Numbers 36
 
+[Open Numbers 36 on its own page](/bible/versions/brenton/text/numbers/36/)
+
 **[1](#numbers-36-1)** And the heads of the tribe of the sons of Galaad the son of Machir the son of Manasse, of the tribe of the sons of Joseph, drew near, and spoke before Moses, and before Eleazar the priest, and before the heads of the houses of the families of the children of Israel: {#numbers-36-1}
 
 **[2](#numbers-36-2)** and they said, The Lord commanded our lord to render the land of inheritance by lot to the children of Israel; and the Lord appointed our lord to give the inheritance of Salpaad our brother to his daughters. {#numbers-36-2}
@@ -10011,7 +10327,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Deuteronomy
 
+[Open Deuteronomy on its own page](/bible/versions/brenton/text/deuteronomy/)
+
 ### Deuteronomy 1
+
+[Open Deuteronomy 1 on its own page](/bible/versions/brenton/text/deuteronomy/1/)
 
 **[1](#deuteronomy-1-1)** These are the words which Moses spoke to all Israel on this side Jordan in the desert towards the west near the Red Sea, between Pharan Tophol, and Lobon, and Aulon, and the gold works. {#deuteronomy-1-1}
 
@@ -10107,6 +10427,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 2
 
+[Open Deuteronomy 2 on its own page](/bible/versions/brenton/text/deuteronomy/2/)
+
 **[1](#deuteronomy-2-1)** And we turned and departed into the wilderness, by the way of the Red Sea, as the Lord spoke to me, and we compassed mount Seir many days. {#deuteronomy-2-1}
 
 **[2](#deuteronomy-2-2)** And the Lord said to me, {#deuteronomy-2-2}
@@ -10183,6 +10505,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 3
 
+[Open Deuteronomy 3 on its own page](/bible/versions/brenton/text/deuteronomy/3/)
+
 **[1](#deuteronomy-3-1)** And we turned and went by the way leading to Basan; and Og the king of Basan came out to meet us, he and all his people, to battle at Edraim. {#deuteronomy-3-1}
 
 **[2](#deuteronomy-3-2)** And the Lord said to me, Fear him not, for I have delivered him, and all his people, and all his land, into thy hands; and thou shalt do to him as thou didst to Seon king of the Amorites who dwelt in Esebon. {#deuteronomy-3-2}
@@ -10242,6 +10566,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#deuteronomy-3-29)** And we abode in the valley near the house of Phogor. {#deuteronomy-3-29}
 
 ### Deuteronomy 4
+
+[Open Deuteronomy 4 on its own page](/bible/versions/brenton/text/deuteronomy/4/)
 
 **[1](#deuteronomy-4-1)** And now, Israel, hear the ordinances and judgments, all that I teach you this day to do: that ye may live, and be multiplied, and that ye may go in and inherit the land, which the Lord God of your fathers gives you. {#deuteronomy-4-1}
 
@@ -10343,6 +10669,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 5
 
+[Open Deuteronomy 5 on its own page](/bible/versions/brenton/text/deuteronomy/5/)
+
 **[1](#deuteronomy-5-1)** And Moses called all Israel, and said to them, Hear, Israel, the ordinances and judgments, all that I speak in your ears this day, and ye shall learn them, and observe to do them. {#deuteronomy-5-1}
 
 **[2](#deuteronomy-5-2)** The Lord your God made a covenant with you in Choreb. {#deuteronomy-5-2}
@@ -10411,6 +10739,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 6
 
+[Open Deuteronomy 6 on its own page](/bible/versions/brenton/text/deuteronomy/6/)
+
 **[1](#deuteronomy-6-1)** And these are the commands, and the ordinances, and the judgments, as many as the Lord our God gave commandment to teach you to do so in the land on which ye enter to inherit it. {#deuteronomy-6-1}
 
 **[2](#deuteronomy-6-2)** That ye may fear the Lord your God, keep ye all his ordinances, and his commandments, which I command thee to-day, thou, and thy sons, and thy sons' sons, all the days of thy life, that ye may live many days. {#deuteronomy-6-2}
@@ -10462,6 +10792,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#deuteronomy-6-25)** And there shall be mercy to us, if we take heed to keep all these commands before the Lord our God, as he has commanded us. {#deuteronomy-6-25}
 
 ### Deuteronomy 7
+
+[Open Deuteronomy 7 on its own page](/bible/versions/brenton/text/deuteronomy/7/)
 
 **[1](#deuteronomy-7-1)** And when the Lord thy God shall bring thee into the land, into which thou goest to possess it, and shall remove great nations from before thee, the Chettite, and Gergesite, and Amorite, and Chananite, and Pherezite, and Evite, and Jebusite, seven nations more numerous and stronger than you, {#deuteronomy-7-1}
 
@@ -10517,6 +10849,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 8
 
+[Open Deuteronomy 8 on its own page](/bible/versions/brenton/text/deuteronomy/8/)
+
 **[1](#deuteronomy-8-1)** Ye shall observe to do all the commands which I charge you to-day, that ye may live and be multiplied, and enter in and inherit the land, which the Lord your God sware to give to your fathers. {#deuteronomy-8-1}
 
 **[2](#deuteronomy-8-2)** And thou shalt remember all the way which the Lord thy God led thee in the wilderness, that he might afflict thee, and try thee, and that the things in thine heart might be made manifest, whether thou wouldest keep his commandments or no. {#deuteronomy-8-2}
@@ -10558,6 +10892,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#deuteronomy-8-20)** As also the other nations which the Lord God destroys before your face, so shall ye perish, because ye hearkened not to the voice of the Lord your God. {#deuteronomy-8-20}
 
 ### Deuteronomy 9
+
+[Open Deuteronomy 9 on its own page](/bible/versions/brenton/text/deuteronomy/9/)
 
 **[1](#deuteronomy-9-1)** Hear, O Israel: Thou goest this day across Jordan to inherit nations greater and stronger than yourselves, cities great and walled up to heaven; {#deuteronomy-9-1}
 
@@ -10619,6 +10955,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 10
 
+[Open Deuteronomy 10 on its own page](/bible/versions/brenton/text/deuteronomy/10/)
+
 **[1](#deuteronomy-10-1)** At that time the Lord said to me, Hew for thyself two stone tables as the first, and come up to me into the mountain, and thou shalt make for thyself an ark of wood. {#deuteronomy-10-1}
 
 **[2](#deuteronomy-10-2)** And thou shalt write upon the tables the words which were on the first tables which thou didst break, and thou shalt put them into the ark. {#deuteronomy-10-2}
@@ -10664,6 +11002,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#deuteronomy-10-22)** With seventy souls your fathers went down into Egypt; but the Lord thy God has made thee as the stars of heaven in multitude. {#deuteronomy-10-22}
 
 ### Deuteronomy 11
+
+[Open Deuteronomy 11 on its own page](/bible/versions/brenton/text/deuteronomy/11/)
 
 **[1](#deuteronomy-11-1)** Therefore thou shalt love the Lord thy God, and shalt observe his appointments, and his ordinances, and his commandments, and his judgments, always. {#deuteronomy-11-1}
 
@@ -10731,6 +11071,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 12
 
+[Open Deuteronomy 12 on its own page](/bible/versions/brenton/text/deuteronomy/12/)
+
 **[1](#deuteronomy-12-1)** And these are the ordinances and the judgments, which ye shall observe to do in the land, which the Lord God of your fathers gives you for an inheritance, all the days which ye live upon the land. {#deuteronomy-12-1}
 
 **[2](#deuteronomy-12-2)** Ye shall utterly destroy all the places in which they served their gods, whose land ye inherit, on the high mountains and on the hills, and under the thick tree. {#deuteronomy-12-2}
@@ -10795,6 +11137,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 13
 
+[Open Deuteronomy 13 on its own page](/bible/versions/brenton/text/deuteronomy/13/)
+
 **[1](#deuteronomy-13-1)** Every word that I command you this day, it shalt thou observe to do: thou shalt not add to it, nor diminish from it. {#deuteronomy-13-1}
 
 **[2](#deuteronomy-13-2)** And if there arise within thee a prophet, or one who dreams a dream, and he gives thee a sign or a wonder, {#deuteronomy-13-2}
@@ -10834,6 +11178,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#deuteronomy-13-19)** if thou wilt hear the voice of the Lord thy God, to keep his commandments, all that I charge thee this day, to do that which is good and pleasing before the Lord thy God. {#deuteronomy-13-19}
 
 ### Deuteronomy 14
+
+[Open Deuteronomy 14 on its own page](/bible/versions/brenton/text/deuteronomy/14/)
 
 **[1](#deuteronomy-14-1)** Ye are the children of the Lord your God: ye shall not make any baldness between your eyes for the dead. {#deuteronomy-14-1}
 
@@ -10893,6 +11239,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 15
 
+[Open Deuteronomy 15 on its own page](/bible/versions/brenton/text/deuteronomy/15/)
+
 **[1](#deuteronomy-15-1)** Every seven years thou shalt make a release. {#deuteronomy-15-1}
 
 **[2](#deuteronomy-15-2)** And this is the ordinance of the release: thou shalt remit every private debt which thy neighbour owes thee, and thou shalt not ask payment of it from thy brother; for it has been called a release to the Lord thy God. {#deuteronomy-15-2}
@@ -10941,6 +11289,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 16
 
+[Open Deuteronomy 16 on its own page](/bible/versions/brenton/text/deuteronomy/16/)
+
 **[1](#deuteronomy-16-1)** Observe the month of new corn, and thou shalt sacrifice the passover to the Lord thy God; because in the month of new corn thou camest out of Egypt by night. {#deuteronomy-16-1}
 
 **[2](#deuteronomy-16-2)** And thou shalt sacrifice the passover to the Lord thy God, sheep and oxen in the place which the Lord thy God shall choose to have his name called upon it. {#deuteronomy-16-2}
@@ -10987,6 +11337,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 17
 
+[Open Deuteronomy 17 on its own page](/bible/versions/brenton/text/deuteronomy/17/)
+
 **[1](#deuteronomy-17-1)** Thou shalt not sacrifice to the Lord thy God a calf or a sheep, in which there is a blemish, or any evil thing; for it is an abomination to the Lord thy God. {#deuteronomy-17-1}
 
 **[2](#deuteronomy-17-2)** And if there should be found in any one of thy cities, which the Lord thy God gives thee, a man or a woman who shall do that which is evil before the Lord thy God, so as to transgress his covenant, {#deuteronomy-17-2}
@@ -11028,6 +11380,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#deuteronomy-17-20)** that his heart be not lifted up above his brethren, that he depart not from the commandments on the right hand or on the left; that he and his sons may reign long in his dominion among the children of Israel. {#deuteronomy-17-20}
 
 ### Deuteronomy 18
+
+[Open Deuteronomy 18 on its own page](/bible/versions/brenton/text/deuteronomy/18/)
 
 **[1](#deuteronomy-18-1)** The priests, the Levites, even the whole tribe of Levi, shall have no part nor inheritance with Israel; the burnt-offerings of the Lord are their inheritance, they shall eat them. {#deuteronomy-18-1}
 
@@ -11075,6 +11429,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 19
 
+[Open Deuteronomy 19 on its own page](/bible/versions/brenton/text/deuteronomy/19/)
+
 **[1](#deuteronomy-19-1)** And when the Lord thy God shall have destroyed the nations, which God gives thee, even the land, and ye shall inherit them, and dwell in their cities, and in their houses, {#deuteronomy-19-1}
 
 **[2](#deuteronomy-19-2)** thou shalt separate for thyself three cities in the midst of thy land, which the Lord thy God gives thee. {#deuteronomy-19-2}
@@ -11119,6 +11475,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 20
 
+[Open Deuteronomy 20 on its own page](/bible/versions/brenton/text/deuteronomy/20/)
+
 **[1](#deuteronomy-20-1)** And if thou shouldest go forth to war against thine enemies, and shouldest see horse, and rider, and a people more numerous than thyself; thou shalt not be afraid of them, for the Lord thy God is with thee, who brought thee up out of the land of Egypt. {#deuteronomy-20-1}
 
 **[2](#deuteronomy-20-2)** And it shall come to pass whenever thou shalt draw nigh to battle, that the priest shall draw nigh and speak to the people, and shall say to them, {#deuteronomy-20-2}
@@ -11160,6 +11518,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#deuteronomy-20-20)** But the tree which thou knowest to be not fruit-bearing, this thou shalt destroy and cut down; and thou shalt construct a mound against the city, which makes war against thee, until it be delivered up. {#deuteronomy-20-20}
 
 ### Deuteronomy 21
+
+[Open Deuteronomy 21 on its own page](/bible/versions/brenton/text/deuteronomy/21/)
 
 **[1](#deuteronomy-21-1)** And if one be found slain with the sword in the land, which the Lord thy God gives thee to inherit, having fallen in the field, and they do not know who has smitten him; {#deuteronomy-21-1}
 
@@ -11208,6 +11568,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#deuteronomy-21-23)** his body shall not remain all night upon the tree, but ye shall by all means bury it in that day; for every one that is hanged on a tree is cursed of God; and ye shall by no means defile the land which the Lord thy God gives thee for an inheritance. {#deuteronomy-21-23}
 
 ### Deuteronomy 22
+
+[Open Deuteronomy 22 on its own page](/bible/versions/brenton/text/deuteronomy/22/)
 
 **[1](#deuteronomy-22-1)** When thou seest the calf of thy brother or his sheep wandering in the way, thou shalt not overlook them; thou shalt by all means turn them back to thy brother, and thou shalt restore them to him. {#deuteronomy-22-1}
 
@@ -11269,6 +11631,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 23
 
+[Open Deuteronomy 23 on its own page](/bible/versions/brenton/text/deuteronomy/23/)
+
 **[1](#deuteronomy-23-1)** A man shall not take his father's wife, and shall not uncover his father's skirt. {#deuteronomy-23-1}
 
 **[2](#deuteronomy-23-2)** He that is fractured or mutilated in his private parts shall not enter into the assembly of the Lord. {#deuteronomy-23-2}
@@ -11323,6 +11687,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 24
 
+[Open Deuteronomy 24 on its own page](/bible/versions/brenton/text/deuteronomy/24/)
+
 **[1](#deuteronomy-24-1)** And if any one should take a wife, and should dwell with her, then it shall come to pass if she should not have found favour before him, because he has found some unbecoming thing in her, that he shall write for her a bill of divorcement, and give it into her hands, and he shall send her away out of his house. {#deuteronomy-24-1}
 
 **[2](#deuteronomy-24-2)** And if she should go away and be married to another man; {#deuteronomy-24-2}
@@ -11369,6 +11735,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 25
 
+[Open Deuteronomy 25 on its own page](/bible/versions/brenton/text/deuteronomy/25/)
+
 **[1](#deuteronomy-25-1)** And if there should be a dispute between men, and they should come forward to judgment, and the judges judge, and justify the righteous, and condemn the wicked: {#deuteronomy-25-1}
 
 **[2](#deuteronomy-25-2)** then it shall come to pass, if the unrighteous should be worthy of stripes, thou shalt lay him down before the judges, and they shall scourge him before them according to his iniquity. {#deuteronomy-25-2}
@@ -11409,6 +11777,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 26
 
+[Open Deuteronomy 26 on its own page](/bible/versions/brenton/text/deuteronomy/26/)
+
 **[1](#deuteronomy-26-1)** And it shall be when thou shalt have entered into the land, which the Lord thy God gives thee to inherit it, and thou shalt have inherited it, and thou shalt have dwelt upon it, {#deuteronomy-26-1}
 
 **[2](#deuteronomy-26-2)** that thou shalt take of the first of the fruits of thy land, which the Lord thy God gives thee, and thou shalt put them into a basket, and thou shalt go to the place which the Lord thy God shall choose to have his name called there. {#deuteronomy-26-2}
@@ -11448,6 +11818,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#deuteronomy-26-19)** and that thou shouldest be above all nations, as he has made thee renowned, and a boast, and glorious, that thou shouldest be a holy people to the Lord thy God, as he has spoken. {#deuteronomy-26-19}
 
 ### Deuteronomy 27
+
+[Open Deuteronomy 27 on its own page](/bible/versions/brenton/text/deuteronomy/27/)
 
 **[1](#deuteronomy-27-1)** And Moses and the elders of Israel commanded, saying, Keep all these commands, all that I command you this day. {#deuteronomy-27-1}
 
@@ -11502,6 +11874,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[26](#deuteronomy-27-26)** Cursed is every man that continues not in all the words of this law to do them: and all the people shall say, So be it. {#deuteronomy-27-26}
 
 ### Deuteronomy 28
+
+[Open Deuteronomy 28 on its own page](/bible/versions/brenton/text/deuteronomy/28/)
 
 **[1](#deuteronomy-28-1)** And it shall come to pass, if thou wilt indeed hear the voice of the Lord thy God, to observe and do all these commands, which I charge thee this day, that the Lord thy God shall set thee on high above all the nations of the earth; {#deuteronomy-28-1}
 
@@ -11641,6 +12015,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 29
 
+[Open Deuteronomy 29 on its own page](/bible/versions/brenton/text/deuteronomy/29/)
+
 **[1](#deuteronomy-29-1)** These are the words of the covenant, which the Lord commanded Moses to make with the children of Israel in the land of Moab, besides the covenant which he made with them in Choreb. {#deuteronomy-29-1}
 
 **[2](#deuteronomy-29-2)** And Moses called all the sons of Israel and said to them, Ye have seen all things that the Lord did in the land of Egypt before you to Pharao and his servants, and all his land; {#deuteronomy-29-2}
@@ -11701,6 +12077,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 30
 
+[Open Deuteronomy 30 on its own page](/bible/versions/brenton/text/deuteronomy/30/)
+
 **[1](#deuteronomy-30-1)** And it shall come to pass when all these things shall have come upon thee, the blessing and the curse, which I have set before thy face, and thou shalt call them to mind among all the nations, wherein the Lord shall have scattered thee, {#deuteronomy-30-1}
 
 **[2](#deuteronomy-30-2)** and shalt return to the Lord thy God, and shalt hearken to his voice, according to all things which I charge thee this day, with all thy heart, and with all thy soul; {#deuteronomy-30-2}
@@ -11742,6 +12120,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#deuteronomy-30-20)** to love the Lord thy God, to hearken to his voice, and cleave to him; for this is thy life, and the length of thy days, that thou shouldest dwell upon the land, which the Lord sware to thy fathers, Abraam, and Isaac, and Jacob, to give to them. {#deuteronomy-30-20}
 
 ### Deuteronomy 31
+
+[Open Deuteronomy 31 on its own page](/bible/versions/brenton/text/deuteronomy/31/)
 
 **[1](#deuteronomy-31-1)** And Moses finished speaking all these words to all the children of Israel; {#deuteronomy-31-1}
 
@@ -11804,6 +12184,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[30](#deuteronomy-31-30)** And Moses spoke all the words of this song even to the end, in the ears of the whole assembly. {#deuteronomy-31-30}
 
 ### Deuteronomy 32
+
+[Open Deuteronomy 32 on its own page](/bible/versions/brenton/text/deuteronomy/32/)
 
 **[1](#deuteronomy-32-1)** Attend, O heaven, and I will speak; and let the earth hear the words out of my mouth. {#deuteronomy-32-1}
 
@@ -11911,6 +12293,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 33
 
+[Open Deuteronomy 33 on its own page](/bible/versions/brenton/text/deuteronomy/33/)
+
 **[1](#deuteronomy-33-1)** And this is the blessing with which Moses the man of God blessed the children of Israel before his death. {#deuteronomy-33-1}
 
 **[2](#deuteronomy-33-2)** And he said, The Lord is come from Sina, and has appeared from Seir to us, and has hasted out of the mount of Pharan, with the ten thousands of Cades; on his right hand were his angels with him. {#deuteronomy-33-2}
@@ -11971,6 +12355,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Deuteronomy 34
 
+[Open Deuteronomy 34 on its own page](/bible/versions/brenton/text/deuteronomy/34/)
+
 **[1](#deuteronomy-34-1)** And Moses went up from Araboth Moab to the mount of Nabau, to the top of Phasga, which is before Jericho; and the Lord shewed him all the mount of Galaad to Dan, and all the land of Nephthali, {#deuteronomy-34-1}
 
 **[2](#deuteronomy-34-2)** and all the land of Ephraim and Manasse, and all the land of Juda to the farthest sea; {#deuteronomy-34-2}
@@ -11997,7 +12383,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Joshua
 
+[Open Joshua on its own page](/bible/versions/brenton/text/joshua/)
+
 ### Joshua 1
+
+[Open Joshua 1 on its own page](/bible/versions/brenton/text/joshua/1/)
 
 **[1](#joshua-1-1)** And it came to pass after the death of Moses, that the Lord spoke to Joshua the son of Naue, the minister of Moses, saying, {#joshua-1-1}
 
@@ -12036,6 +12426,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#joshua-1-18)** And whosoever shall disobey thee, and whosoever shall not hearken to thy words as thou shalt command him, let him die; but be thou strong and courageous. {#joshua-1-18}
 
 ### Joshua 2
+
+[Open Joshua 2 on its own page](/bible/versions/brenton/text/joshua/2/)
 
 **[1](#joshua-2-1)** And Joshua the son of Naue sent out of Sattin two young men to spy the land, saying, Go up and view the land and Jericho: and the two young men went and entered into Jericho; and they entered into the house of a harlot, whose name was Raab, and lodged there. {#joshua-2-1}
 
@@ -12087,6 +12479,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joshua 3
 
+[Open Joshua 3 on its own page](/bible/versions/brenton/text/joshua/3/)
+
 **[1](#joshua-3-1)** And Joshua rose up early in the morning, and departed from Sattin; and they came as far as Jordan, and lodged there before they crossed over. {#joshua-3-1}
 
 **[2](#joshua-3-2)** And it came to pass after three days, that the scribes went through the camp; {#joshua-3-2}
@@ -12122,6 +12516,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#joshua-3-17)** And the priests that bore the ark of the covenant of the Lord stood on dry land in the midst of Jordan; and all the children of Israel went through on dry land, until all the people had completely gone over Jordan. {#joshua-3-17}
 
 ### Joshua 4
+
+[Open Joshua 4 on its own page](/bible/versions/brenton/text/joshua/4/)
 
 **[1](#joshua-4-1)** And when the people had completely passed over Jordan, the Lord spoke to Joshua, saying, {#joshua-4-1}
 
@@ -12173,6 +12569,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joshua 5
 
+[Open Joshua 5 on its own page](/bible/versions/brenton/text/joshua/5/)
+
 **[1](#joshua-5-1)** And it came to pass when the kings of the Amorites who were beyond Jordan heard, and the kings of Phœnicia by the sea, that the Lord God had dried up the river Jordan from before the children of Israel when they passed over, that their hearts failed, and they were terror-stricken, and there was no sense in them because of the children of Israel. {#joshua-5-1}
 
 **[2](#joshua-5-2)** And about this time the Lord said to Joshua, Make thee stone knives of sharp stone, and sit down and circumcise the children of Israel the second time. {#joshua-5-2}
@@ -12204,6 +12602,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#joshua-5-15)** And the captain of the Lord's host said to Joshua, Loose thy shoe off thy feet, for the place whereon thou now standest is holy. {#joshua-5-15}
 
 ### Joshua 6
+
+[Open Joshua 6 on its own page](/bible/versions/brenton/text/joshua/6/)
 
 **[1](#joshua-6-1)** Now Jericho was closely shut up and besieged, and none went out of it, and none came in. {#joshua-6-1}
 
@@ -12259,6 +12659,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joshua 7
 
+[Open Joshua 7 on its own page](/bible/versions/brenton/text/joshua/7/)
+
 **[1](#joshua-7-1)** But the children of Israel committed a great trespass, and purloined part of the accursed thing; and Achar the son of Charmi, the son of Zambri, the son of Zara, of the tribe of Juda, took of the accursed thing; and the Lord was very angry with the children of Israel. {#joshua-7-1}
 
 **[2](#joshua-7-2)** And Joshua sent men to Gai, which is by Bæthel, saying, Spy out Gai: and the men went up and spied Gai. {#joshua-7-2}
@@ -12312,6 +12714,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[26](#joshua-7-26)** And they set up over him a great heap of stones; and the Lord ceased from his fierce anger. Therefore he called the place Emecachor until this day. {#joshua-7-26}
 
 ### Joshua 8
+
+[Open Joshua 8 on its own page](/bible/versions/brenton/text/joshua/8/)
 
 **[1](#joshua-8-1)** And the Lord said to Joshua, Fear not, nor be timorous: take with thee all the men of war, and arise, go up to Gai; behold, I have given into thy hands the king of Gai, and his land. {#joshua-8-1}
 
@@ -12368,6 +12772,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#joshua-8-29)** And he hanged the king of Gai on a gallows; and he remained on the tree till evening: and when the sun went down, Joshua gave charge, and they took down his body from the tree, and cast it into a pit, and they set over him a heap of stones until this day. {#joshua-8-29}
 
 ### Joshua 9
+
+[Open Joshua 9 on its own page](/bible/versions/brenton/text/joshua/9/)
 
 **[1](#joshua-9-1)** And when the kings of the Amorites on the other side of Jordan, who were in the mountain country, and in the plain, and in all the coast of the great sea, and those who were near Antilibanus, and the Chettites, and the Chananites, and the Pherezites, and the Evites, and the Amorites, and the Gergesites, and the Jebusites, heard of it, {#joshua-9-1}
 
@@ -12436,6 +12842,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#joshua-9-27)** And Joshua made them in that day hewers of wood and drawers of water to the whole congregation, and for the altar of God: therefore the inhabitants of Gabaon became hewers of wood and drawers of water for the altar of God until this day, even for the place which the Lord should choose. {#joshua-9-27}
 
 ### Joshua 10
+
+[Open Joshua 10 on its own page](/bible/versions/brenton/text/joshua/10/)
 
 **[1](#joshua-10-1)** And when Adoni-bezec king of Jerusalem heard that Joshua had taken Gai, and had destroyed it, as he did to Jericho and its king, even so they did to Gai and its king, and that the inhabitants of Gabaon had gone over to Joshua and Israel; {#joshua-10-1}
 
@@ -12521,6 +12929,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joshua 11
 
+[Open Joshua 11 on its own page](/bible/versions/brenton/text/joshua/11/)
+
 **[1](#joshua-11-1)** And when Jabis the king of Asor heard, he sent to Jobab king of Maron, and to the king of Symoön, and to the king of Aziph, {#joshua-11-1}
 
 **[2](#joshua-11-2)** and to the kings who were by the great Sidon, to the hill country and to Araba opposite Keneroth, and to the plain, and to Phenaeddor, {#joshua-11-2}
@@ -12568,6 +12978,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#joshua-11-23)** And Joshua took all the land, as the Lord commanded Moses; and Joshua gave them for an inheritance to Israel by division according to their tribes; and the land ceased from war. {#joshua-11-23}
 
 ### Joshua 12
+
+[Open Joshua 12 on its own page](/bible/versions/brenton/text/joshua/12/)
 
 **[1](#joshua-12-1)** And these are the kings of the land, whom the children of Israel slew, and inherited their land beyond Jordan from the east, from the valley of Arnon to the mount of Aermon, and all the land of Araba on the east. {#joshua-12-1}
 
@@ -12618,6 +13030,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#joshua-12-24)** the king of Thersa: all these were twenty-nine kings. {#joshua-12-24}
 
 ### Joshua 13
+
+[Open Joshua 13 on its own page](/bible/versions/brenton/text/joshua/13/)
 
 **[1](#joshua-13-1)** And Joshua was old and very advanced in years; and the Lord said to Joshua, Thou art advanced in years, and there is much land left to inherit. {#joshua-13-1}
 
@@ -12685,6 +13099,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joshua 14
 
+[Open Joshua 14 on its own page](/bible/versions/brenton/text/joshua/14/)
+
 **[1](#joshua-14-1)** And these are they of the children of Israel that received their inheritance in the land of Chanaan, to whom Eleazar the priest, and Joshua the son of Naue, and the heads of the families of the tribes of the children of Israel, gave inheritance. {#joshua-14-1}
 
 **[2](#joshua-14-2)** They inherited according to their lots, as the Lord commanded by the hand of Joshua to the nine tribes and the half tribe, on the other side of Jordan. {#joshua-14-2}
@@ -12716,6 +13132,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#joshua-14-15)** And the name of Chebron before was the city Argob, it is the metropolis of the Enakim: and the land rested from war. {#joshua-14-15}
 
 ### Joshua 15
+
+[Open Joshua 15 on its own page](/bible/versions/brenton/text/joshua/15/)
 
 **[1](#joshua-15-1)** And the borders of the tribe of Juda according to their families were from the borders of Idumea from the wilderness of Sin, as far as Cades southward. {#joshua-15-1}
 
@@ -12847,6 +13265,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joshua 16
 
+[Open Joshua 16 on its own page](/bible/versions/brenton/text/joshua/16/)
+
 **[1](#joshua-16-1)** And the borders of the children of Joseph were from Jordan by Jericho eastward; and they will go up from Jericho to the hill country, to the wilderness, to Bæthel Luza. {#joshua-16-1}
 
 **[2](#joshua-16-2)** And they will go out to Bæthel, and will proceed to the borders of Achatarothi. {#joshua-16-2}
@@ -12868,6 +13288,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#joshua-16-10)** And Ephraim did not destroy the Chananite who dwelt in Gazer; and the Chananite dwelt in Ephraim until this day, until Pharao the king of Egypt went up and took it, and burnt it with fire; and the Chananites, and Pherezites, and the dwellers in Gaza they destroyed, and Pharao gave them for a dowry to his daughter. {#joshua-16-10}
 
 ### Joshua 17
+
+[Open Joshua 17 on its own page](/bible/versions/brenton/text/joshua/17/)
 
 **[1](#joshua-17-1)** And the borders of the tribe of the children of Manasse, (for he was the first-born of Joseph,) assigned to Machir the first-born of Manasse the father of Galaad, for he was a warrior, were in the land of Galaad and of Basan. {#joshua-17-1}
 
@@ -12906,6 +13328,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#joshua-17-18)** For thou shalt have the wood, for there is a wood, and thou shalt clear it, and the land shall be thine; even when thou shalt have utterly destroyed the Chananite, for he has chosen cavalry; yet thou art stronger than he. {#joshua-17-18}
 
 ### Joshua 18
+
+[Open Joshua 18 on its own page](/bible/versions/brenton/text/joshua/18/)
 
 **[1](#joshua-18-1)** And all the congregation of the children of Israel were assembled at Selo, and there they pitched the tabernacle of witness; and the land was subdued by them. {#joshua-18-1}
 
@@ -12964,6 +13388,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#joshua-18-28)** and Jebus (this is Jerusalem); and Gabaoth, Jarim, thirteen cities, and their villages; this is the inheritance of the sons of Benjamin according to their families. {#joshua-18-28}
 
 ### Joshua 19
+
+[Open Joshua 19 on its own page](/bible/versions/brenton/text/joshua/19/)
 
 **[1](#joshua-19-1)** And the second lot came out for the children of Symeon; and their inheritance was in the midst of the lots of the children of Juda. {#joshua-19-1}
 
@@ -13073,6 +13499,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joshua 20
 
+[Open Joshua 20 on its own page](/bible/versions/brenton/text/joshua/20/)
+
 **[1](#joshua-20-1)** And the Lord spoke to Joshua, saying, {#joshua-20-1}
 
 **[2](#joshua-20-2)** Speak to the children of Israel, saying, Assign the cities of refuge, of which I spoke to you by Moses. {#joshua-20-2}
@@ -13086,6 +13514,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#joshua-20-9)** These were the cities selected for the sons of Israel, and for the stranger abiding among them, that every one who smites a soul unintentionally should flee thither, that he should not die by the hand of the avenger of blood, until he should stand before the congregation for judgment. {#joshua-20-9}
 
 ### Joshua 21
+
+[Open Joshua 21 on its own page](/bible/versions/brenton/text/joshua/21/)
 
 **[1](#joshua-21-1)** And the heads of the families of the sons of Levi drew near to Eleazar the priest, and to Joshua the son of Naue, and to the heads of families of the tribes of Israel. {#joshua-21-1}
 
@@ -13187,6 +13617,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joshua 22
 
+[Open Joshua 22 on its own page](/bible/versions/brenton/text/joshua/22/)
+
 **[1](#joshua-22-1)** Then Joshua called together the sons of Ruben, and the sons of Gad, and the half tribe of Manasse, {#joshua-22-1}
 
 **[2](#joshua-22-2)** and said to them, Ye have heard all that Moses the servant of the Lord commanded you, and ye have hearkened to my voice in all that he commanded you. {#joshua-22-2}
@@ -13257,6 +13689,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joshua 23
 
+[Open Joshua 23 on its own page](/bible/versions/brenton/text/joshua/23/)
+
 **[1](#joshua-23-1)** And it came to pass after many days after the Lord had given Israel rest from all his enemies round about, that Joshua was old and advanced in years. {#joshua-23-1}
 
 **[2](#joshua-23-2)** And Joshua called together all the children of Israel, and their elders, and their chiefs, and their judges, and their officers; and said to them, I am old and advanced in years. {#joshua-23-2}
@@ -13290,6 +13724,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#joshua-23-16)** when ye transgress the covenant of the Lord our God, which he has charged us, and go and serve other gods, and bow down to them. {#joshua-23-16}
 
 ### Joshua 24
+
+[Open Joshua 24 on its own page](/bible/versions/brenton/text/joshua/24/)
 
 **[1](#joshua-24-1)** And Joshua gathered all the tribes of Israel to Selo, and convoked their elders, and their officers, and their judges, and set them before God. {#joshua-24-1}
 
@@ -13365,7 +13801,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Judges
 
+[Open Judges on its own page](/bible/versions/brenton/text/judges/)
+
 ### Judges 1
+
+[Open Judges 1 on its own page](/bible/versions/brenton/text/judges/1/)
 
 **[1](#judges-1-1)** And it came to pass after the death of Joshua, that the children of Israel enquired of the Lord, saying, Who shall go up for us first against the Chananites, to fight against them? {#judges-1-1}
 
@@ -13441,6 +13881,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 2
 
+[Open Judges 2 on its own page](/bible/versions/brenton/text/judges/2/)
+
 **[1](#judges-2-1)** And an angel of the Lord went up from Galgal to the place of weeping, and to Bæthel, and to the house of Israel, and said to them, Thus says the Lord, I brought you up out of Egypt, and I brought you into the land which I sware to your fathers; and I said, I will never break my covenant that I have made with you. {#judges-2-1}
 
 **[2](#judges-2-2)** And ye shall make no covenant with them that dwell in this land, neither shall ye worship their gods; but ye shall destroy their graven images, ye shall pull down their altars: but ye hearkened not to my voice, for ye did these things. {#judges-2-2}
@@ -13488,6 +13930,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#judges-2-23)** So the Lord will leave these nations, so as not to cast them out suddenly; and he delivered them not into the hand of Joshua. {#judges-2-23}
 
 ### Judges 3
+
+[Open Judges 3 on its own page](/bible/versions/brenton/text/judges/3/)
 
 **[1](#judges-3-1)** And these are the nations which the Lord left to prove Israel with them, all that had not known the wars of Chanaan. {#judges-3-1}
 
@@ -13553,6 +13997,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 4
 
+[Open Judges 4 on its own page](/bible/versions/brenton/text/judges/4/)
+
 **[1](#judges-4-1)** And the children of Israel continued to do evil against the Lord; and Aod was dead. {#judges-4-1}
 
 **[2](#judges-4-2)** And the Lord sold the children of Israel into the hand of Jabin king of Chanaan, who ruled in Asor; and the chief of his host was Sisara, and he dwelt in Arisoth of the Gentiles. {#judges-4-2}
@@ -13602,6 +14048,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#judges-4-24)** And the hand of the children of Israel prevailed more and more against Jabin king of Chanaan, until they utterly destroyed Jabin king of Chanaan. {#judges-4-24}
 
 ### Judges 5
+
+[Open Judges 5 on its own page](/bible/versions/brenton/text/judges/5/)
 
 **[1](#judges-5-1)** And Debbora and Barac son of Abineem sang in that day, saying, {#judges-5-1}
 
@@ -13666,6 +14114,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#judges-5-31)** Thus let all thine enemies perish, O Lord: and they that love him shall be as the going forth of the sun in his strength. And the land had rest forty years. {#judges-5-31}
 
 ### Judges 6
+
+[Open Judges 6 on its own page](/bible/versions/brenton/text/judges/6/)
 
 **[1](#judges-6-1)** And the children of Israel did evil in the sight of the Lord, and the Lord gave them into the hand of Madiam seven years. {#judges-6-1}
 
@@ -13749,6 +14199,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 7
 
+[Open Judges 7 on its own page](/bible/versions/brenton/text/judges/7/)
+
 **[1](#judges-7-1)** And Jerobaal rose early, the same is Gedeon, and all the people with him, and encamped at the fountain of Arad; and the camp of Madiam was to the north of him, reaching from Gabaathamorai, in the valley. {#judges-7-1}
 
 **[2](#judges-7-2)** And the Lord said to Gedeon, The people with thee are many, so that I may not deliver Madiam into their hand, lest at any time Israel boast against me, saying, My hand has saved me. {#judges-7-2}
@@ -13800,6 +14252,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#judges-7-25)** And they took the princes of Madiam, even Oreb and Zeb; and they slew Oreb in Sur Oreb, and they slew Zeb in Jakephzeph; and they pursued Madiam, and brought the heads of Oreb and Zeb to Gedeon from beyond Jordan. {#judges-7-25}
 
 ### Judges 8
+
+[Open Judges 8 on its own page](/bible/versions/brenton/text/judges/8/)
 
 **[1](#judges-8-1)** And the men of Ephraim said to Gedeon, What is this that thou hast done to us, in that thou didst not call us when thou wentest to fight with Madiam? and they chode with him sharply. {#judges-8-1}
 
@@ -13872,6 +14326,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[35](#judges-8-35)** And they did not deal mercifully with the house of Jerobaal, (the same is Gedeon) according to all the good which he did to Israel. {#judges-8-35}
 
 ### Judges 9
+
+[Open Judges 9 on its own page](/bible/versions/brenton/text/judges/9/)
 
 **[1](#judges-9-1)** And Abimelech son of Jerobaal went to Sychem to his mother's brethren; and he spoke to them and to all the kindred of the house of his mother's father, saying, {#judges-9-1}
 
@@ -13989,6 +14445,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 10
 
+[Open Judges 10 on its own page](/bible/versions/brenton/text/judges/10/)
+
 **[1](#judges-10-1)** And after Abimelech Thola the son of Phua rose up to save Israel, being the son of his father's brother, a man of Issachar; and he dwelt in Samir in mount Ephraim. {#judges-10-1}
 
 **[2](#judges-10-2)** And he judged Israel twenty-three years, and died, and was buried in Samir. {#judges-10-2}
@@ -14026,6 +14484,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#judges-10-18)** And the people the princes of Galaad said every man to his neighbour, Who is he that shall begin to fight against the children of Ammon? he shall even be head over all that dwell in Galaad. {#judges-10-18}
 
 ### Judges 11
+
+[Open Judges 11 on its own page](/bible/versions/brenton/text/judges/11/)
 
 **[1](#judges-11-1)** And Jephthae the Galaadite was a mighty man; and he was the son of a harlot, who bore Jephthae to Galaad. {#judges-11-1}
 
@@ -14109,6 +14569,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 12
 
+[Open Judges 12 on its own page](/bible/versions/brenton/text/judges/12/)
+
 **[1](#judges-12-1)** And the men of Ephraim assembled themselves, and passed on to the north, and said to Jephthae, Wherefore didst thou go over to fight with the children of Ammon, and didst not call us to go with thee? we will burn thy house over thee with fire. {#judges-12-1}
 
 **[2](#judges-12-2)** And Jephthae said to them, I and my people and the children of Ammon were very much engaged in war; and I called for you, and ye did not save me out of their hand. {#judges-12-2}
@@ -14140,6 +14602,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#judges-12-15)** And Abdon the son of Ellel, the Pharathonite, died, and was buried in Pharathon in the land of Ephraim in the mount of Amalec. {#judges-12-15}
 
 ### Judges 13
+
+[Open Judges 13 on its own page](/bible/versions/brenton/text/judges/13/)
 
 **[1](#judges-13-1)** And the children of Israel yet again committed iniquity before the Lord; and the Lord delivered them into the hand of the Phylistines forty years. {#judges-13-1}
 
@@ -14193,6 +14657,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 14
 
+[Open Judges 14 on its own page](/bible/versions/brenton/text/judges/14/)
+
 **[1](#judges-14-1)** And Sampson went down to Thamnatha, and saw a woman in Thamnatha of the daughters of the Philistines. {#judges-14-1}
 
 **[2](#judges-14-2)** And he went up and told his father and his mother, and said, I have seen a woman in Thamnatha of the daughters of the Phylistines; and now take her to me for a wife. {#judges-14-2}
@@ -14235,6 +14701,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 15
 
+[Open Judges 15 on its own page](/bible/versions/brenton/text/judges/15/)
+
 **[1](#judges-15-1)** And it came to pass after a time, in the days of wheat harvest, that Sampson visited his wife with a kid, and said, I will go in to my wife even into the chamber: but her father did not suffer him to go in. {#judges-15-1}
 
 **[2](#judges-15-2)** And her father spoke, saying, I said that thou didst surely hate her, and I gave her to one of thy friends: is not her younger sister better than she? let her be to thee instead of her. {#judges-15-2}
@@ -14276,6 +14744,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#judges-15-20)** And he judged Israel in the days of the Philistines twenty years. {#judges-15-20}
 
 ### Judges 16
+
+[Open Judges 16 on its own page](/bible/versions/brenton/text/judges/16/)
 
 **[1](#judges-16-1)** And Sampson went to Gaza, and saw there a harlot, and went in to her. {#judges-16-1}
 
@@ -14341,6 +14811,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 17
 
+[Open Judges 17 on its own page](/bible/versions/brenton/text/judges/17/)
+
 **[1](#judges-17-1)** And there was a man of mount Ephraim, and his name was Michaias. {#judges-17-1}
 
 **[2](#judges-17-2)** And he said to his mother, The eleven hundred pieces of silver which thou tookest to thyself, and about which thou cursedst me, and spokest in my ears, behold, the silver is with me; I took it: and his mother said, Blessed be my son of the Lord. {#judges-17-2}
@@ -14368,6 +14840,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#judges-17-13)** And Michaias said, Now I know that the Lord will do me good, because a Levite has become my priest. {#judges-17-13}
 
 ### Judges 18
+
+[Open Judges 18 on its own page](/bible/versions/brenton/text/judges/18/)
 
 **[1](#judges-18-1)** In those days there was no king in Israel; and in those days the tribe of Dan sought for itself an inheritance to inhabit, because no inheritance had fallen to it until that day in the midst of the tribes of the children of Israel. {#judges-18-1}
 
@@ -14433,6 +14907,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 19
 
+[Open Judges 19 on its own page](/bible/versions/brenton/text/judges/19/)
+
 **[1](#judges-19-1)** And there was a Levite sojourning in the sides of mount Ephraim, and he took to himself a concubine from Bethleem Juda. {#judges-19-1}
 
 **[2](#judges-19-2)** And his concubine departed from him, and went away from him to the house of her father to Bethleem Juda, and she was there four months. {#judges-19-2}
@@ -14494,6 +14970,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[30](#judges-19-30)** And it was so, that every one who saw it said, Such a day as this has not happened nor has been seen from the day of the going up of the children of Israel out of the land of Egypt until this day: take ye counsel concerning it, and speak. {#judges-19-30}
 
 ### Judges 20
+
+[Open Judges 20 on its own page](/bible/versions/brenton/text/judges/20/)
 
 **[1](#judges-20-1)** And all the children of Israel went out, and all the congregation was gathered as one man, from Dan even to Bersabee, and in the land of Galaad, to the Lord at Massepha. {#judges-20-1}
 
@@ -14593,6 +15071,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judges 21
 
+[Open Judges 21 on its own page](/bible/versions/brenton/text/judges/21/)
+
 **[1](#judges-21-1)** Now the children of Israel swore in Massephath, saying, No man of us shall give his daughter to Benjamin for a wife. {#judges-21-1}
 
 **[2](#judges-21-2)** And the people came to Bæthel, and sat there until evening before God: and they lifted up their voice and wept with a great weeping; {#judges-21-2}
@@ -14645,7 +15125,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Ruth
 
+[Open Ruth on its own page](/bible/versions/brenton/text/ruth/)
+
 ### Ruth 1
+
+[Open Ruth 1 on its own page](/bible/versions/brenton/text/ruth/1/)
 
 **[1](#ruth-1-1)** And it came to pass when the judges ruled, that there was a famine in the land: and a man went from Bethleem Juda to sojourn in the land of Moab, he, and his wife, and his two sons. {#ruth-1-1}
 
@@ -14692,6 +15176,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#ruth-1-22)** So Noemin and Ruth the Moabitess, her daughter-in-law, returned from the country of Moab; and they came to Bethleem in the beginning of barley harvest. {#ruth-1-22}
 
 ### Ruth 2
+
+[Open Ruth 2 on its own page](/bible/versions/brenton/text/ruth/2/)
 
 **[1](#ruth-2-1)** And Noemin had a friend an acquaintance of her husband, and the man was a mighty man of the kindred of Elimelech, and his name was Booz. {#ruth-2-1}
 
@@ -14741,6 +15227,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ruth 3
 
+[Open Ruth 3 on its own page](/bible/versions/brenton/text/ruth/3/)
+
 **[1](#ruth-3-1)** And she lodged with her mother-in-law: and Noemin her mother-in-law said to her, My daughter, shall I not seek rest for thee, that it may be well with thee? {#ruth-3-1}
 
 **[2](#ruth-3-2)** And now is not Booz our kinsman, with whose damsels thou wast? behold, he winnows barley this night in the floor. {#ruth-3-2}
@@ -14778,6 +15266,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#ruth-3-18)** And she said, Sit still, my daughter, until thou shalt know how the matter will fall out; for the man will not rest until the matter be accomplished this day. {#ruth-3-18}
 
 ### Ruth 4
+
+[Open Ruth 4 on its own page](/bible/versions/brenton/text/ruth/4/)
 
 **[1](#ruth-4-1)** And Booz went up to the gate, and sat there; and behold, the relative passed by, of whom Booz spoke: and Booz said to him, Turn aside, sit down here, such a one: and he turned aside and sat down. {#ruth-4-1}
 
@@ -14825,7 +15315,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 1 Samuel
 
+[Open 1 Samuel on its own page](/bible/versions/brenton/text/1-samuel/)
+
 ### 1 Samuel 1
+
+[Open 1 Samuel 1 on its own page](/bible/versions/brenton/text/1-samuel/1/)
 
 **[1](#1-samuel-1-1)** There was a man of Armathaim Sipha, of mount Ephraim, and his name was Helkana, a son of Jeremeel the son of Elias the son of Thoke, in Nasib Ephraim. {#1-samuel-1-1}
 
@@ -14884,6 +15378,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#1-samuel-1-28)** And I lend him to the Lord all his days that he lives, a loan to the Lord: and she said, {#1-samuel-1-28}
 
 ### 1 Samuel 2
+
+[Open 1 Samuel 2 on its own page](/bible/versions/brenton/text/1-samuel/2/)
 
 **[1](#1-samuel-2-1)** My heart is established in the Lord, my horn is exalted in my God; my mouth is enlarged over my enemies, I have rejoiced in thy salvation. {#1-samuel-2-1}
 
@@ -14959,6 +15455,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 3
 
+[Open 1 Samuel 3 on its own page](/bible/versions/brenton/text/1-samuel/3/)
+
 **[1](#1-samuel-3-1)** And the child Samuel ministered to the Lord before Heli the priest: and the word of the Lord was precious in those days, there was no distinct vision. {#1-samuel-3-1}
 
 **[2](#1-samuel-3-2)** And it came to pass at that time that Heli was sleeping in his place; and his eyes began to fail, and could not see. {#1-samuel-3-2}
@@ -15002,6 +15500,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#1-samuel-3-21)** And the Lord manifested himself again in Selom, for the Lord revealed himself to Samuel; and Samuel was accredited to all Israel as a prophet to the Lord from one end of the land to the other: and Heli was very old, and his sons kept advancing in wickedness, and their way was evil before the Lord. {#1-samuel-3-21}
 
 ### 1 Samuel 4
+
+[Open 1 Samuel 4 on its own page](/bible/versions/brenton/text/1-samuel/4/)
 
 **[1](#1-samuel-4-1)** And it came to pass in those days that the Philistines gathered themselves together against Israel to war; and Israel went out to meet them and encamped at Aben-ezer, and the Philistines encamped in Aphec. {#1-samuel-4-1}
 
@@ -15049,6 +15549,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 5
 
+[Open 1 Samuel 5 on its own page](/bible/versions/brenton/text/1-samuel/5/)
+
 **[1](#1-samuel-5-1)** And the Philistines took the ark of God, and brought it from Abenezer to Azotus. {#1-samuel-5-1}
 
 **[2](#1-samuel-5-2)** And the Philistines took the ark of the Lord, and brought it into the house of Dagon, and set it by Dagon. {#1-samuel-5-2}
@@ -15074,6 +15576,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#1-samuel-5-12)** For there was a very great confusion in all the city, when the ark of the God of Israel entered there; and those who lived and died not were smitten with emerods; and the cry of the city went up to heaven. {#1-samuel-5-12}
 
 ### 1 Samuel 6
+
+[Open 1 Samuel 6 on its own page](/bible/versions/brenton/text/1-samuel/6/)
 
 **[1](#1-samuel-6-1)** And the ark was seven months in the country of the Philistines, and their land brought forth swarms of mice. {#1-samuel-6-1}
 
@@ -15119,6 +15623,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 7
 
+[Open 1 Samuel 7 on its own page](/bible/versions/brenton/text/1-samuel/7/)
+
 **[1](#1-samuel-7-1)** And the men of Cariathiarim come, and bring up the ark of the covenant of the Lord: and they bring it into the house of Aminadab in the hill; and they sanctified Eleazar his son to keep the ark of the covenant of the Lord. {#1-samuel-7-1}
 
 **[2](#1-samuel-7-2)** And it came to pass from the time that the ark was in Cariathiarim, the days were multiplied, and the time was twenty years; and all the house of Israel looked after the Lord. {#1-samuel-7-2}
@@ -15154,6 +15660,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#1-samuel-7-17)** And his return was to Armathaim, because there was his house; and there he judged Israel, and built there an altar to the Lord. {#1-samuel-7-17}
 
 ### 1 Samuel 8
+
+[Open 1 Samuel 8 on its own page](/bible/versions/brenton/text/1-samuel/8/)
 
 **[1](#1-samuel-8-1)** And it came to pass when Samuel was old, that he made his sons judges over Israel. {#1-samuel-8-1}
 
@@ -15200,6 +15708,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#1-samuel-8-22)** And the Lord said to Samuel, Hearken to their voice, and appoint them a king. And Samuel said to the men of Israel, Let each man depart to his city. {#1-samuel-8-22}
 
 ### 1 Samuel 9
+
+[Open 1 Samuel 9 on its own page](/bible/versions/brenton/text/1-samuel/9/)
 
 **[1](#1-samuel-9-1)** And there was a man of the sons of Benjamin, and his name was Kis, the son of Abiel, the son of Jared, the son of Bachir, the son of Aphec, the son of a Benjamite, a man of might. {#1-samuel-9-1}
 
@@ -15257,6 +15767,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 10
 
+[Open 1 Samuel 10 on its own page](/bible/versions/brenton/text/1-samuel/10/)
+
 **[1](#1-samuel-10-1)** And Samuel took a vial of oil, and poured it on his head, and kissed him, and said to him, Has not the Lord anointed thee for a ruler over his people, over Israel? and thou shalt rule among the people of the Lord, and thou shalt save them out of the hand of their enemies; and this shall be the sign to thee that the Lord has anointed thee for a ruler over his inheritance. {#1-samuel-10-1}
 
 **[2](#1-samuel-10-2)** As soon as thou shalt have departed this day from me, thou shalt find two men by the burial-place of Rachel on the mount of Benjamin, exulting greatly; and they shall say to thee, The asses are found which ye went to seek; and, behold, thy father has given up the matter of the asses, and he is anxious for you, saying, What shall I do for my son? {#1-samuel-10-2}
@@ -15313,6 +15825,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 11
 
+[Open 1 Samuel 11 on its own page](/bible/versions/brenton/text/1-samuel/11/)
+
 **[1](#1-samuel-11-1)** And it came to pass about a month after this, that Naas the Ammanite went up, and encamped against Jabis Galaad: and all the men of Jabis said to Naas the Ammanite, Make a covenant with us, and we will serve thee. {#1-samuel-11-1}
 
 **[2](#1-samuel-11-2)** And Naas the Ammanite said to them, On these terms will I make a covenant with you, that I should put out all your right eyes, and I will lay a reproach upon Israel. {#1-samuel-11-2}
@@ -15344,6 +15858,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#1-samuel-11-15)** And all the people went to Galgala, and Samuel anointed Saul there to be king before the Lord in Galgala, and there he offered meat-offerings and peace-offerings before the Lord: and Samuel and all Israel rejoiced exceedingly. {#1-samuel-11-15}
 
 ### 1 Samuel 12
+
+[Open 1 Samuel 12 on its own page](/bible/versions/brenton/text/1-samuel/12/)
 
 **[1](#1-samuel-12-1)** And Samuel said to all Israel, Behold, I have hearkened to your voice in all things that ye have said to me, and I have set a king over you. {#1-samuel-12-1}
 
@@ -15397,6 +15913,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 13
 
+[Open 1 Samuel 13 on its own page](/bible/versions/brenton/text/1-samuel/13/)
+
 **[2](#1-samuel-13-2)** And Saul chooses for himself three thousand men of the men of Israel: and there were with Saul two thousand who were in Machmas, and in mount Bæthel, and a thousand were with Jonathan in Gabaa of Benjamin: and he sent the rest of the people every man to his tent. {#1-samuel-13-2}
 
 **[3](#1-samuel-13-3)** And Jonathan smote Nasib the Philistine that dwelt in the hill; and the Philistines hear of it, and Saul sounds the trumpet through all the land, saying, The servants have despised us. {#1-samuel-13-3}
@@ -15442,6 +15960,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#1-samuel-13-23)** And there went out some from the camp of the Philistines to the place beyond Machmas. {#1-samuel-13-23}
 
 ### 1 Samuel 14
+
+[Open 1 Samuel 14 on its own page](/bible/versions/brenton/text/1-samuel/14/)
 
 **[1](#1-samuel-14-1)** And when a certain day arrived, Jonathan the son of Saul said to the young man that bore his armour, Come, and let us go over to Messab of the Philistines that is on the other side yonder; but he told not his father. {#1-samuel-14-1}
 
@@ -15549,6 +16069,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 15
 
+[Open 1 Samuel 15 on its own page](/bible/versions/brenton/text/1-samuel/15/)
+
 **[1](#1-samuel-15-1)** And Samuel said to Saul, The Lord sent me to anoint thee king over Israel: and now hear the voice of the Lord. {#1-samuel-15-1}
 
 **[2](#1-samuel-15-2)** Thus said the Lord of hosts, Now will I take vengeance for what Amalec did to Israel, when he met him in the way as he came up out of Egypt. {#1-samuel-15-2}
@@ -15621,6 +16143,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 16
 
+[Open 1 Samuel 16 on its own page](/bible/versions/brenton/text/1-samuel/16/)
+
 **[1](#1-samuel-16-1)** And the Lord said to Samuel, How long dost thou mourn for Saul, whereas I have rejected him from reigning over Israel? Fill thy horn with oil, and come, I will send thee to Jessæ, to Bethleem; for I have seen among his sons a king for me. {#1-samuel-16-1}
 
 **[2](#1-samuel-16-2)** And Samuel said, How can I go? whereas Saul will hear of it, and slay me: and the Lord said, Take a heifer in thine hand and thou shalt say, I am come to sacrifice to the Lord. {#1-samuel-16-2}
@@ -15668,6 +16192,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#1-samuel-16-23)** And it came to pass when the evil spirit was upon Saul, that David took his harp, and played with his hand: and Saul was refreshed, and it was well with him, and the evil spirit departed from him. {#1-samuel-16-23}
 
 ### 1 Samuel 17
+
+[Open 1 Samuel 17 on its own page](/bible/versions/brenton/text/1-samuel/17/)
 
 **[1](#1-samuel-17-1)** And the Philistines gather their armies to battle, and gather themselves to Socchoth of Judæa, and encamp between Socchoth and Azeca Ephermen. {#1-samuel-17-1}
 
@@ -15775,6 +16301,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 18
 
+[Open 1 Samuel 18 on its own page](/bible/versions/brenton/text/1-samuel/18/)
+
 **[6](#1-samuel-18-6)** And there came out women in dances to meet David out of all the cities of Israel, with timbrels, and with rejoicing, and with cymbals. {#1-samuel-18-6}
 
 **[7](#1-samuel-18-7)** And the women began the strain, and said, Saul has smitten his thousands, and David his ten thousands. {#1-samuel-18-7}
@@ -15812,6 +16340,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#1-samuel-18-29)** And he was yet more afraid of David. {#1-samuel-18-29}
 
 ### 1 Samuel 19
+
+[Open 1 Samuel 19 on its own page](/bible/versions/brenton/text/1-samuel/19/)
 
 **[1](#1-samuel-19-1)** And Saul spoke to Jonathan his son, and to all his servants, to slay David. {#1-samuel-19-1}
 
@@ -15862,6 +16392,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#1-samuel-19-24)** And he took off his clothes, and prophesied before them; and lay down naked all that day and all that night: therefore they said, Is Saul also among the prophets? {#1-samuel-19-24}
 
 ### 1 Samuel 20
+
+[Open 1 Samuel 20 on its own page](/bible/versions/brenton/text/1-samuel/20/)
 
 **[1](#1-samuel-20-1)** And David fled from Navath in Rama, and comes into the presence of Jonathan; and he said, What have I done, and what is my fault, and wherein have I sinned before thy father, that he seeks my life? {#1-samuel-20-1}
 
@@ -15949,6 +16481,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 21
 
+[Open 1 Samuel 21 on its own page](/bible/versions/brenton/text/1-samuel/21/)
+
 **[1](#1-samuel-21-1)** And David arose and departed, and Jonathan went into the city. {#1-samuel-21-1}
 
 **[2](#1-samuel-21-2)** And David comes to Nomba to Abimelech the priest: and Abimelech was amazed at meeting him, and said to him, Why art thou alone, and nobody with thee? {#1-samuel-21-2}
@@ -15982,6 +16516,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#1-samuel-21-16)** Am I in want of madmen, that ye have brought him in to me to play the madman? he shall not come into the house. {#1-samuel-21-16}
 
 ### 1 Samuel 22
+
+[Open 1 Samuel 22 on its own page](/bible/versions/brenton/text/1-samuel/22/)
 
 **[1](#1-samuel-22-1)** And David departed thence, and escaped; and he comes to the cave of Odollam, and his brethren hear, and the house of his father, and they go down to him there. {#1-samuel-22-1}
 
@@ -16030,6 +16566,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#1-samuel-22-23)** Dwell with me; fear not, for wherever I shall seek a place of safety for my life, I will also seek a place for thy life, for thou art safely guarded while with me. {#1-samuel-22-23}
 
 ### 1 Samuel 23
+
+[Open 1 Samuel 23 on its own page](/bible/versions/brenton/text/1-samuel/23/)
 
 **[1](#1-samuel-23-1)** And it was told David, saying, Behold, the Philistines war in Keila, and they rob, they trample on the threshing-floors. {#1-samuel-23-1}
 
@@ -16087,6 +16625,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 24
 
+[Open 1 Samuel 24 on its own page](/bible/versions/brenton/text/1-samuel/24/)
+
 **[1](#1-samuel-24-1)** And David rose up from thence, and dwelt in the narrow passes of Engaddi. {#1-samuel-24-1}
 
 **[2](#1-samuel-24-2)** And it came to pass when Saul returned from pursuing after the Philistines, that it was reported to him, saying, David is in the wilderness of Engaddi. {#1-samuel-24-2}
@@ -16134,6 +16674,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#1-samuel-24-23)** So David swore to Saul: and Saul departed to his place, and David and his men went up to the strong-hold of Messera. {#1-samuel-24-23}
 
 ### 1 Samuel 25
+
+[Open 1 Samuel 25 on its own page](/bible/versions/brenton/text/1-samuel/25/)
 
 **[1](#1-samuel-25-1)** And Samuel died, and all Israel assembled, and bewailed him, and they bury him in his house in Armathaim: and David arose, and went down to the wilderness of Maon. {#1-samuel-25-1}
 
@@ -16225,6 +16767,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 26
 
+[Open 1 Samuel 26 on its own page](/bible/versions/brenton/text/1-samuel/26/)
+
 **[1](#1-samuel-26-1)** And the Ziphites come out of the dry country to Saul to the hill, saying, Behold, David hides himself with us in the hill Echela, opposite Jessemon. {#1-samuel-26-1}
 
 **[2](#1-samuel-26-2)** And Saul arose, and went down to the wilderness of Ziph, and with him went three thousand men chosen out of Israel, to seek David in the wilderness of Ziph. {#1-samuel-26-2}
@@ -16277,6 +16821,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 27
 
+[Open 1 Samuel 27 on its own page](/bible/versions/brenton/text/1-samuel/27/)
+
 **[1](#1-samuel-27-1)** And David said in his heart, Now shall I be one day delivered for death into the hands of Saul; and there is no good thing for me unless I should escape into the land of the Philistines, and Saul should cease from seeking me through every coast of Israel: so I shall escape out of his hand. {#1-samuel-27-1}
 
 **[2](#1-samuel-27-2)** So David arose, and the six hundred men that were with him, and he went to Anchus, son of Ammach, king of Geth. {#1-samuel-27-2}
@@ -16302,6 +16848,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#1-samuel-27-12)** So David had the full confidence of Anchus, who said, He is thoroughly disgraced among his people in Israel, and he shall be my servant for ever. {#1-samuel-27-12}
 
 ### 1 Samuel 28
+
+[Open 1 Samuel 28 on its own page](/bible/versions/brenton/text/1-samuel/28/)
 
 **[1](#1-samuel-28-1)** And it came to pass in those days that the Philistines gathered themselves together with their armies to go out to fight with Israel; and Anchus said to David, Know surely, that thou shalt go forth to battle with me, thou, and thy men. {#1-samuel-28-1}
 
@@ -16355,6 +16903,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 29
 
+[Open 1 Samuel 29 on its own page](/bible/versions/brenton/text/1-samuel/29/)
+
 **[1](#1-samuel-29-1)** And the Philistines gather all their armies to Aphec, and Israel encamped in Aendor, which is in Jezrael. {#1-samuel-29-1}
 
 **[2](#1-samuel-29-2)** And the lords of the Philistines went on by hundreds and thousands, and David and his men went on in the rear with Anchus. {#1-samuel-29-2}
@@ -16378,6 +16928,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#1-samuel-29-11)** So David arose early, he and his men, to depart and guard the land of the Philistines: and the Philistines went up to Jezrael to battle. {#1-samuel-29-11}
 
 ### 1 Samuel 30
+
+[Open 1 Samuel 30 on its own page](/bible/versions/brenton/text/1-samuel/30/)
 
 **[1](#1-samuel-30-1)** And it came to pass when David and his men had entered Sekelac on the third day, that Amalec had made an incursion upon the south, and upon Sekelac, and smitten Sekelac, and burnt it with fire. {#1-samuel-30-1}
 
@@ -16445,6 +16997,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Samuel 31
 
+[Open 1 Samuel 31 on its own page](/bible/versions/brenton/text/1-samuel/31/)
+
 **[1](#1-samuel-31-1)** And the Philistines fought with Israel: and the men of Israel fled from before the Philistines, and they fall down wounded in the mountain of Gelbue. {#1-samuel-31-1}
 
 **[2](#1-samuel-31-2)** And the Philistines press closely on Saul and his sons, and the Philistines smite Jonathan, and Aminadab, and Melchisa son of Saul. {#1-samuel-31-2}
@@ -16473,7 +17027,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 2 Samuel
 
+[Open 2 Samuel on its own page](/bible/versions/brenton/text/2-samuel/)
+
 ### 2 Samuel 1
+
+[Open 2 Samuel 1 on its own page](/bible/versions/brenton/text/2-samuel/1/)
 
 **[1](#2-samuel-1-1)** And it came to pass after Saul was dead, that David returned from smiting Amalec, and David abode two days in Sekelac. {#2-samuel-1-1}
 
@@ -16530,6 +17088,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#2-samuel-1-27)** How are the mighty fallen, and the weapons of war perished! {#2-samuel-1-27}
 
 ### 2 Samuel 2
+
+[Open 2 Samuel 2 on its own page](/bible/versions/brenton/text/2-samuel/2/)
 
 **[1](#2-samuel-2-1)** And it came to pass after this that David enquired of the Lord, saying, Shall I go up into one of the cities of Juda? and the Lord said to him, Go up. And David said, Whither shall I go up? and he said, To Chebron. {#2-samuel-2-1}
 
@@ -16596,6 +17156,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[32](#2-samuel-2-32)** And they take up Asael, and bury him in the tomb of his father in Bethleem. And Joab and the men with him went all the night, and the morning rose upon them in Chebron. {#2-samuel-2-32}
 
 ### 2 Samuel 3
+
+[Open 2 Samuel 3 on its own page](/bible/versions/brenton/text/2-samuel/3/)
 
 **[1](#2-samuel-3-1)** And there was war for a long time between the house of Saul and the house of David; and the house of David grew continually stronger; but the house of Saul grew continually weaker. {#2-samuel-3-1}
 
@@ -16677,6 +17239,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 4
 
+[Open 2 Samuel 4 on its own page](/bible/versions/brenton/text/2-samuel/4/)
+
 **[1](#2-samuel-4-1)** And Jebosthe the son of Saul heard that Abenner the son of Ner had died in Chebron; and his hands were paralysed, and all the men of Israel grew faint. {#2-samuel-4-1}
 
 **[2](#2-samuel-4-2)** And Jebosthe the son of Saul had two men that were captains of bands: the name of the one was Baana, and the name of the other Rechab, sons of Remmon the Berothite of the children of Benjamin; for Beroth was reckoned to the children of Benjamin. {#2-samuel-4-2}
@@ -16702,6 +17266,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#2-samuel-4-12)** And David commanded his young men, and they slay them, and cut off their hands and their feet; and they hung them up at the fountain in Chebron: and they buried the head of Jebosthe in the tomb of Abenner the son of Ner. {#2-samuel-4-12}
 
 ### 2 Samuel 5
+
+[Open 2 Samuel 5 on its own page](/bible/versions/brenton/text/2-samuel/5/)
 
 **[1](#2-samuel-5-1)** And all the tribes of Israel come to David to Chebron, and they said to him, Behold, we are thy bone and thy flesh. {#2-samuel-5-1}
 
@@ -16757,6 +17323,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 6
 
+[Open 2 Samuel 6 on its own page](/bible/versions/brenton/text/2-samuel/6/)
+
 **[1](#2-samuel-6-1)** And David again gathered all the young men of Israel, about seventy thousand. {#2-samuel-6-1}
 
 **[2](#2-samuel-6-2)** And David arose, and went, he and all the people that were with him, and some of the rulers of Juda, on an expedition to a distant place, to bring back thence the ark of God, on which the name of the Lord of Hosts who dwells between the cherubs upon it is called. {#2-samuel-6-2}
@@ -16804,6 +17372,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#2-samuel-6-23)** And Melchol the daughter of Saul had no child till the day of her death. {#2-samuel-6-23}
 
 ### 2 Samuel 7
+
+[Open 2 Samuel 7 on its own page](/bible/versions/brenton/text/2-samuel/7/)
 
 **[1](#2-samuel-7-1)** And it came to pass when the king sat in his house, and the Lord had given him an inheritance on every side free from all his enemies round about him; {#2-samuel-7-1}
 
@@ -16865,6 +17435,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 8
 
+[Open 2 Samuel 8 on its own page](/bible/versions/brenton/text/2-samuel/8/)
+
 **[1](#2-samuel-8-1)** And it came to pass after this, that David smote the Philistines, and put them to flight, and David took the tribute from out of the hand of the Philistines. {#2-samuel-8-1}
 
 **[2](#2-samuel-8-2)** And David smote Moab, and measured them out with lines, having laid them down on the ground: and there were two lines for slaying, and two lines he kept alive: and Moab became servants to David, yielding tribute. {#2-samuel-8-2}
@@ -16903,6 +17475,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 9
 
+[Open 2 Samuel 9 on its own page](/bible/versions/brenton/text/2-samuel/9/)
+
 **[1](#2-samuel-9-1)** And David said, Is there yet any one left in the house of Saul, that I may deal kindly with him for Jonathan's sake? {#2-samuel-9-1}
 
 **[2](#2-samuel-9-2)** And there was a servant of the house of Saul, and his name was Siba: and they call him to David; and the king said to him, Art thou Siba? and he said, I am thy servant. {#2-samuel-9-2}
@@ -16930,6 +17504,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#2-samuel-9-13)** And Memphibosthe dwelt in Jerusalem, for he continually ate at the table of the king; and he was lame in both his feet. {#2-samuel-9-13}
 
 ### 2 Samuel 10
+
+[Open 2 Samuel 10 on its own page](/bible/versions/brenton/text/2-samuel/10/)
 
 **[1](#2-samuel-10-1)** And it came to pass after this that the king of the children of Ammon died, and Annon his son reigned in his stead. {#2-samuel-10-1}
 
@@ -16970,6 +17546,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#2-samuel-10-19)** And all the kings the servants of Adraazar saw that they were put to the worse before Israel, and they went over to Israel, and served them: and Syria was afraid to help the children of Ammon any more. {#2-samuel-10-19}
 
 ### 2 Samuel 11
+
+[Open 2 Samuel 11 on its own page](/bible/versions/brenton/text/2-samuel/11/)
 
 **[1](#2-samuel-11-1)** And it came to pass when the time of the year for kings going out to battle had come round, that David sent Joab, and his servants with him, and all Israel; and they destroyed the children of Ammon, and besieged Rabbath: but David remained at Jerusalem. {#2-samuel-11-1}
 
@@ -17026,6 +17604,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#2-samuel-11-27)** And the time of mourning expired, and David sent and took her into his house, and she became his wife, and bore him a son: but the thing which David did was evil in the eyes of the Lord. {#2-samuel-11-27}
 
 ### 2 Samuel 12
+
+[Open 2 Samuel 12 on its own page](/bible/versions/brenton/text/2-samuel/12/)
 
 **[1](#2-samuel-12-1)** And the Lord sent Nathan the prophet to David; and he went in to him, and said to him, There were two men in one city, one rich and the other poor. {#2-samuel-12-1}
 
@@ -17090,6 +17670,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#2-samuel-12-31)** And he brought forth the people that were in it, and put them under the saw, and under iron harrows, and axes of iron, and made them pass through the brick-kiln: and thus he did to all the cities of the children of Ammon. And David and all the people returned to Jerusalem. {#2-samuel-12-31}
 
 ### 2 Samuel 13
+
+[Open 2 Samuel 13 on its own page](/bible/versions/brenton/text/2-samuel/13/)
 
 **[1](#2-samuel-13-1)** And it happened after this that Abessalom the son of David had a very beautiful sister, and her name was Themar; and Amnon the son of David loved her. {#2-samuel-13-1}
 
@@ -17171,6 +17753,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 14
 
+[Open 2 Samuel 14 on its own page](/bible/versions/brenton/text/2-samuel/14/)
+
 **[1](#2-samuel-14-1)** And Joab the son of Saruia knew that the heart of the king was toward Abessalom. {#2-samuel-14-1}
 
 **[2](#2-samuel-14-2)** And Joab sent to Thecoe, and took thence a cunning woman, and said to her, Mourn, I pray thee, and put on mourning apparel, and anoint thee not with oil, and thou shalt be as a woman mourning for one that is dead thus for many days. {#2-samuel-14-2}
@@ -17238,6 +17822,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[33](#2-samuel-14-33)** And Joab went in to the king, and brought him word: and he called Abessalom, and he went in to the king, and did him obeisance, and fell upon his face to the ground, even in the presence of the king; and the king kissed Abessalom. {#2-samuel-14-33}
 
 ### 2 Samuel 15
+
+[Open 2 Samuel 15 on its own page](/bible/versions/brenton/text/2-samuel/15/)
 
 **[1](#2-samuel-15-1)** And it came to pass after this that Abessalom prepared for himself chariots and horses, and fifty men to run before him. {#2-samuel-15-1}
 
@@ -17315,6 +17901,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 16
 
+[Open 2 Samuel 16 on its own page](/bible/versions/brenton/text/2-samuel/16/)
+
 **[1](#2-samuel-16-1)** And David passed on a little way from Ros; and, behold, Siba the servant of Memphibosthe came to meet him; and he had a couple of asses laden, and upon them two hundred loaves, and a hundred bunches of raisins, and a hundred cakes of dates, and a bottle of wine. {#2-samuel-16-1}
 
 **[2](#2-samuel-16-2)** And the king said to Siba, What meanest thou by these? and Siba said, The asses are for the household of the king to sit upon, and the loaves and the dates are for the young men to eat, and the wine is for them that are faint in the wilderness to drink. {#2-samuel-16-2}
@@ -17362,6 +17950,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#2-samuel-16-23)** And the counsel of Achitophel, which he counselled in former days, was as if one should enquire of the word of God: so was all the counsel of Achitophel both to David and also to Abessalom. {#2-samuel-16-23}
 
 ### 2 Samuel 17
+
+[Open 2 Samuel 17 on its own page](/bible/versions/brenton/text/2-samuel/17/)
 
 **[1](#2-samuel-17-1)** And Achitophel said to Abessalom, Let me now choose out for myself twelve thousand men, and I will arise and follow after David this night: {#2-samuel-17-1}
 
@@ -17422,6 +18012,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#2-samuel-17-29)** and honey, and butter, and sheep, and cheeses of kine: and they brought them to David and to his people with him to eat; for one said, The people is faint and hungry and thirsty in the wilderness. {#2-samuel-17-29}
 
 ### 2 Samuel 18
+
+[Open 2 Samuel 18 on its own page](/bible/versions/brenton/text/2-samuel/18/)
 
 **[1](#2-samuel-18-1)** And David numbered the people with him, and set over them captains of thousands and captains of hundreds. {#2-samuel-18-1}
 
@@ -17488,6 +18080,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[32](#2-samuel-18-32)** And the king said to Chusi, Is it well with the young man Abessalom? and Chusi said, Let the enemies of my lord the king, and all whosoever have risen up against him for evil, be as that young man. {#2-samuel-18-32}
 
 ### 2 Samuel 19
+
+[Open 2 Samuel 19 on its own page](/bible/versions/brenton/text/2-samuel/19/)
 
 **[1](#2-samuel-19-1)** And the king was troubled, and went to the chamber over the gate, and wept: and thus he said as he went, My son Abessalom, my son, my son Abessalom; would God I had died for thee, even I had died for thee, Abessalom, my son, my son! {#2-samuel-19-1}
 
@@ -17579,6 +18173,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 20
 
+[Open 2 Samuel 20 on its own page](/bible/versions/brenton/text/2-samuel/20/)
+
 **[1](#2-samuel-20-1)** And there was a transgressor so called there, and his name was Sabee, a Benjamite, the son of Bochori: and he blew the trumpet, and said, We have no portion in David, neither have we any inheritance in the son of Jessæ: to thy tents, O Israel, every one. {#2-samuel-20-1}
 
 **[2](#2-samuel-20-2)** And all the men of Israel went up from following David after Sabee the son of Bochori: but the men of Juda adhered to their king, from Jordan even to Jerusalem. {#2-samuel-20-2}
@@ -17633,6 +18229,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 21
 
+[Open 2 Samuel 21 on its own page](/bible/versions/brenton/text/2-samuel/21/)
+
 **[1](#2-samuel-21-1)** And there was a famine in the days of David three years, year after year; and David sought the face of the Lord. And the Lord said, There is guilt upon Saul and his house because of his bloody murder, whereby he slew the Gabaonites. {#2-samuel-21-1}
 
 **[2](#2-samuel-21-2)** And king David called the Gabaonites, and said to them;—(now the Gabaonites are not the children of Israel, but are of the remnant of the Amorite, and the children of Israel had sworn to them: but Saul sought to smite them in his zeal for the children of Israel and Juda.) {#2-samuel-21-2}
@@ -17678,6 +18276,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#2-samuel-21-22)** These four were born descendants of the giants in Geth, the family of Rapha; and they fell by the hand of David, and by the hand of his servants. {#2-samuel-21-22}
 
 ### 2 Samuel 22
+
+[Open 2 Samuel 22 on its own page](/bible/versions/brenton/text/2-samuel/22/)
 
 **[1](#2-samuel-22-1)** And David spoke to the Lord the words of this song, in the day in which the Lord rescued him out of the hand of all his enemies, and out of the hand of Saul. {#2-samuel-22-1}
 
@@ -17783,6 +18383,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 23
 
+[Open 2 Samuel 23 on its own page](/bible/versions/brenton/text/2-samuel/23/)
+
 **[1](#2-samuel-23-1)** And these are the last words of David. Faithful is David the son of Jessæ, and faithful the man whom the Lord raised up to be the anointed of the God of Jacob, and beautiful are the psalms of Israel. {#2-samuel-23-1}
 
 **[2](#2-samuel-23-2)** The Spirit of the Lord spoke by me, and his word was upon my tongue. {#2-samuel-23-2}
@@ -17865,6 +18467,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Samuel 24
 
+[Open 2 Samuel 24 on its own page](/bible/versions/brenton/text/2-samuel/24/)
+
 **[1](#2-samuel-24-1)** And the Lord caused his anger to burn forth again in Israel, and Satan stirred up David against them, saying, Go, number Israel and Juda. {#2-samuel-24-1}
 
 **[2](#2-samuel-24-2)** And the king said to Joab commander of the host, who was with him, Go now through all the tribes of Israel and Juda, from Dan even to Bersabee, and number the people, and I will know the number of the people. {#2-samuel-24-2}
@@ -17917,7 +18521,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 1 Kings
 
+[Open 1 Kings on its own page](/bible/versions/brenton/text/1-kings/)
+
 ### 1 Kings 1
+
+[Open 1 Kings 1 on its own page](/bible/versions/brenton/text/1-kings/1/)
 
 **[1](#1-kings-1-1)** And king David was old and advanced in days, and they covered him with clothes, and he was not warmed. {#1-kings-1-1}
 
@@ -18026,6 +18634,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[53](#1-kings-1-53)** And king Solomon sent, and they brought him away from the altar; and he went in and did obeisance to king Solomon: and Solomon said to him, Go to thy house. {#1-kings-1-53}
 
 ### 1 Kings 2
+
+[Open 1 Kings 2 on its own page](/bible/versions/brenton/text/1-kings/2/)
 
 **[1](#1-kings-2-1)** And the days of David drew near that he should die: and he addressed his son Solomon, saying, I go the way of all the earth: {#1-kings-2-1}
 
@@ -18171,6 +18781,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Kings 3
 
+[Open 1 Kings 3 on its own page](/bible/versions/brenton/text/1-kings/3/)
+
 **[2](#1-kings-3-2)** Nevertheless the people burnt incense on the high places, because a house had not yet been built to the Lord. {#1-kings-3-2}
 
 **[3](#1-kings-3-3)** And Solomon loved the Lord, so as to walk in the ordinances of David his father; only he sacrificed and burnt incense on the high places. {#1-kings-3-3}
@@ -18227,6 +18839,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Kings 4
 
+[Open 1 Kings 4 on its own page](/bible/versions/brenton/text/1-kings/4/)
+
 **[1](#1-kings-4-1)** And king Solomon reigned over Israel. {#1-kings-4-1}
 
 **[2](#1-kings-4-2)** And these are the princes which he had; Azarias son of Sadoc. {#1-kings-4-2}
@@ -18266,6 +18880,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#1-kings-4-19)** Josaphat son of Phuasud was in Issachar. {#1-kings-4-19}
 
 ### 1 Kings 5
+
+[Open 1 Kings 5 on its own page](/bible/versions/brenton/text/1-kings/5/)
 
 **[1](#1-kings-5-1)** And thus the officers provided king Solomon: and they execute every one in his month all the orders for the table of the king, they omit nothing. And they carried the barley and the straw for the horses and the chariots to the place where the king might be, each according to his charge. {#1-kings-5-1}
 
@@ -18326,6 +18942,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[32](#1-kings-5-32)** And they prepared the stones and the timber during three years. {#1-kings-5-32}
 
 ### 1 Kings 6
+
+[Open 1 Kings 6 on its own page](/bible/versions/brenton/text/1-kings/6/)
 
 **[1](#1-kings-6-1)** And it came to pass in the four hundred and fortieth year after the departure of the children of Israel out of Egypt, in the fourth year and second month of the reign of king Solomon over Israel, {#1-kings-6-1}
 
@@ -18396,6 +19014,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[36a](#1-kings-6-36a)** and he made the curtain of the court of the porch of the house that was in front of the temple. {#1-kings-6-36a}
 
 ### 1 Kings 7
+
+[Open 1 Kings 7 on its own page](/bible/versions/brenton/text/1-kings/7/)
 
 **[1](#1-kings-7-1)** And king Solomon sent, and took Chiram out of Tyre, {#1-kings-7-1}
 
@@ -18498,6 +19118,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[50](#1-kings-7-50)** and Solomon finished all his house. {#1-kings-7-50}
 
 ### 1 Kings 8
+
+[Open 1 Kings 8 on its own page](/bible/versions/brenton/text/1-kings/8/)
 
 **[1](#1-kings-8-1)** And it came to pass when Solomon had finished building the house of the Lord and his own house after twenty years, then king Solomon assembled all the elders of Israel in Sion, to bring the ark of the covenant of the Lord out of the city of David, this is Sion, {#1-kings-8-1}
 
@@ -18631,6 +19253,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Kings 9
 
+[Open 1 Kings 9 on its own page](/bible/versions/brenton/text/1-kings/9/)
+
 **[1](#1-kings-9-1)** And it came to pass when Solomon had finished building the house of the Lord, and the king's house, and all the work of Solomon, whatever he wished to perform, {#1-kings-9-1}
 
 **[2](#1-kings-9-2)** that the Lord appeared to Solomon a second time, as he appeared in Gabaon. {#1-kings-9-2}
@@ -18668,6 +19292,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#1-kings-9-28)** And they came to Sophira, and took thence a hundred and twenty talents of gold, and brought them to king Solomon. {#1-kings-9-28}
 
 ### 1 Kings 10
+
+[Open 1 Kings 10 on its own page](/bible/versions/brenton/text/1-kings/10/)
 
 **[1](#1-kings-10-1)** And the queen of Saba heard of the name of Solomon, and the name of the Lord, and she came to try him with riddles. {#1-kings-10-1}
 
@@ -18736,6 +19362,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#1-kings-10-29)** And that which proceeded out of Egypt went up thus, even a chariot for a hundred shekels of silver, and a horse for fifty shekels of silver: and thus for all the kings of the Chettians, and the kings of Syria, they came out by sea. {#1-kings-10-29}
 
 ### 1 Kings 11
+
+[Open 1 Kings 11 on its own page](/bible/versions/brenton/text/1-kings/11/)
 
 **[1](#1-kings-11-1)** And king Solomon was a lover of women. And he had seven hundred wives, princesses, and three hundred concubines. And he took strange women, as well as the daughter of Pharao, Moabitish, Ammanitish women, Syrians and Idumeans, Chettites, and Amorites; {#1-kings-11-1}
 
@@ -18816,6 +19444,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[43](#1-kings-11-43)** And Solomon slept with his fathers, and they buried him in the city of David his father. And it came to pass when Jeroboam son of Nabat heard of it, even while he was yet in Egypt as he fled from the face of Solomon and dwelt in Egypt, he straightway comes into his own city, into the land of Sarira in the mount of Ephraim. And king Solomon slept with his fathers, and Roboam his son reigned in his stead. {#1-kings-11-43}
 
 ### 1 Kings 12
+
+[Open 1 Kings 12 on its own page](/bible/versions/brenton/text/1-kings/12/)
 
 **[1](#1-kings-12-1)** And king Roboam goes to Sikima; for all Israel were coming to Sikima to make him king. {#1-kings-12-1}
 
@@ -18927,6 +19557,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Kings 13
 
+[Open 1 Kings 13 on its own page](/bible/versions/brenton/text/1-kings/13/)
+
 **[1](#1-kings-13-1)** And, behold, there came a man of God out of Juda by the word of the Lord to Bæthel, and Jeroboam stood at the altar to sacrifice. {#1-kings-13-1}
 
 **[2](#1-kings-13-2)** And he cried against the altar by the word of the Lord, and said, O altar, altar, thus saith the Lord, Behold, a son is to be born to the house of David, Josias by name; and he shall offer upon thee the priests of the high places, even of them that sacrifice upon thee, and he shall burn men's bones upon thee. {#1-kings-13-2}
@@ -18995,6 +19627,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Kings 14
 
+[Open 1 Kings 14 on its own page](/bible/versions/brenton/text/1-kings/14/)
+
 **[21](#1-kings-14-21)** And Roboam son of Solomon ruled over Juda. Roboam was forty and one years old when he began to reign, and he reigned seventeen years in the city Jerusalem, which the Lord chose to put his name there out of all the tribes of Israel: and his mother's name was Naama the Ammonitess. {#1-kings-14-21}
 
 **[22](#1-kings-14-22)** And Roboam did evil in the sight of the Lord; and he provoked him in all the things which their fathers did in their sins which they sinned. {#1-kings-14-22}
@@ -19018,6 +19652,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#1-kings-14-31)** And Roboam slept with his fathers, and was buried with his fathers in the city of David: and Abiu his son reigned in his stead. {#1-kings-14-31}
 
 ### 1 Kings 15
+
+[Open 1 Kings 15 on its own page](/bible/versions/brenton/text/1-kings/15/)
 
 **[1](#1-kings-15-1)** And in the eighteenth year of the reign of Jeroboam son of Nabat, Abiu son of Roboam reigns over Juda. {#1-kings-15-1}
 
@@ -19084,6 +19720,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[34](#1-kings-15-34)** And he did that which was evil in the sight of the Lord, and walked in the way of Jeroboam the son of Nabat, and in his sins, as he caused Israel to sin. {#1-kings-15-34}
 
 ### 1 Kings 16
+
+[Open 1 Kings 16 on its own page](/bible/versions/brenton/text/1-kings/16/)
 
 **[1](#1-kings-16-1)** And the word of the Lord came by the hand of Ju son of Anani to Baasa, saying, {#1-kings-16-1}
 
@@ -19171,6 +19809,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Kings 17
 
+[Open 1 Kings 17 on its own page](/bible/versions/brenton/text/1-kings/17/)
+
 **[1](#1-kings-17-1)** And Eliu the prophet, the Thesbite of Thesbæ of Galaad, said to Achaab, As the Lord God of hosts, the God of Israel, lives, before whom I stand, there shall not be these years dew nor rain, except by the word of my mouth. {#1-kings-17-1}
 
 **[2](#1-kings-17-2)** And the word of the Lord came to Eliu, saying, {#1-kings-17-2}
@@ -19220,6 +19860,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#1-kings-17-24)** And the woman said to Eliu, Behold, I know that thou art a man of God, and the word of the Lord in thy mouth is true. {#1-kings-17-24}
 
 ### 1 Kings 18
+
+[Open 1 Kings 18 on its own page](/bible/versions/brenton/text/1-kings/18/)
 
 **[1](#1-kings-18-1)** And it came to pass after many days, that the word of the Lord came to Eliu in the third year, saying, Go, and appear before Achaab, and I will bring rain upon the face of the earth. {#1-kings-18-1}
 
@@ -19315,6 +19957,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Kings 19
 
+[Open 1 Kings 19 on its own page](/bible/versions/brenton/text/1-kings/19/)
+
 **[1](#1-kings-19-1)** And Achaab told Jezabel his wife all that Eliu had done, and how he had slain the prophets with the sword. {#1-kings-19-1}
 
 **[2](#1-kings-19-2)** And Jezabel sent to Eliu, and said, If thou art Eliu and I am Jezabel, God do so to me, and more also, if I do not make thy life by this time to-morrow as the life of one of them. {#1-kings-19-2}
@@ -19358,6 +20002,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#1-kings-19-21)** And he returned from following him, and took a yoke of oxen, and slew them, and boiled them with the instruments of the oxen, and gave to the people, and they ate: and he arose, and went after Eliu, and ministered to him. {#1-kings-19-21}
 
 ### 1 Kings 20
+
+[Open 1 Kings 20 on its own page](/bible/versions/brenton/text/1-kings/20/)
 
 **[1](#1-kings-20-1)** And Nabuthai the Jezraelite had a vineyard, near the threshingfloor of Achaab king of Samaria. {#1-kings-20-1}
 
@@ -19418,6 +20064,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#1-kings-20-29)** Hast thou seen how Achaab has been pricked to the heart before me? I will not bring on the evil in his days, but in his son's days will I bring on the evil. {#1-kings-20-29}
 
 ### 1 Kings 21
+
+[Open 1 Kings 21 on its own page](/bible/versions/brenton/text/1-kings/21/)
 
 **[1](#1-kings-21-1)** And the son of Ader gathered all his forces, and went up and besieged Samaria, he and thirty-two kings with him, and all his horse and chariots: and they went up and besieged Samaria, and fought against it. {#1-kings-21-1}
 
@@ -19506,6 +20154,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[43](#1-kings-21-43)** And the king of Israel departed confounded and discouraged, and came to Samaria. {#1-kings-21-43}
 
 ### 1 Kings 22
+
+[Open 1 Kings 22 on its own page](/bible/versions/brenton/text/1-kings/22/)
 
 **[1](#1-kings-22-1)** And he rested three years, and there was no war between Syria and Israel. {#1-kings-22-1}
 
@@ -19609,7 +20259,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 2 Kings
 
+[Open 2 Kings on its own page](/bible/versions/brenton/text/2-kings/)
+
 ### 2 Kings 1
+
+[Open 2 Kings 1 on its own page](/bible/versions/brenton/text/2-kings/1/)
 
 **[1](#2-kings-1-1)** And Moab rebelled against Israel after the death of Achaab. {#2-kings-1-1}
 
@@ -19656,6 +20310,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18d](#2-kings-1-18d)** And the Lord was very angry with the house of Achaab. {#2-kings-1-18d}
 
 ### 2 Kings 2
+
+[Open 2 Kings 2 on its own page](/bible/versions/brenton/text/2-kings/2/)
 
 **[1](#2-kings-2-1)** And it came to pass, when the Lord was going to take Eliu with a whirlwind as it were into heaven, that Eliu and Elisaie went out of Galgala. {#2-kings-2-1}
 
@@ -19708,6 +20364,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#2-kings-2-25)** And he went thence to mount Carmel, and returned thence to Samaria. {#2-kings-2-25}
 
 ### 2 Kings 3
+
+[Open 2 Kings 3 on its own page](/bible/versions/brenton/text/2-kings/3/)
 
 **[1](#2-kings-3-1)** And Joram the son of Achaab began to reign in Israel in the eighteenth year of Josaphat king of Juda, and he reigned twelve years. {#2-kings-3-1}
 
@@ -19764,6 +20422,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#2-kings-3-27)** And he took his eldest son whom he had designed to reign in his stead, and offered him up for a whole-burnt-offering on the walls. And there was a great indignation against Israel; and they departed from him, and returned to their land. {#2-kings-3-27}
 
 ### 2 Kings 4
+
+[Open 2 Kings 4 on its own page](/bible/versions/brenton/text/2-kings/4/)
 
 **[1](#2-kings-4-1)** And one of the wives of the sons of the prophets cried to Elisaie, saying, Thy servant my husband is dead; and thou knowest that thy servant feared the Lord: and the creditor is come to take my two sons to be his servants. {#2-kings-4-1}
 
@@ -19855,6 +20515,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Kings 5
 
+[Open 2 Kings 5 on its own page](/bible/versions/brenton/text/2-kings/5/)
+
 **[1](#2-kings-5-1)** Now Naiman, the captain of the host of Syria, was a great man before his master, and highly respected, because by him the Lord had given deliverance to Syria, and the man was mighty in strength, but a leper. {#2-kings-5-1}
 
 **[2](#2-kings-5-2)** And the Syrians went forth in small bands, and took captive out of the land of Israel a little maid: and she waited on Naiman's wife. {#2-kings-5-2}
@@ -19910,6 +20572,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#2-kings-5-27)** The leprosy also of Naiman shall cleave to thee, and to thy seed for ever. And he went out from his presence leprous, like snow. {#2-kings-5-27}
 
 ### 2 Kings 6
+
+[Open 2 Kings 6 on its own page](/bible/versions/brenton/text/2-kings/6/)
 
 **[1](#2-kings-6-1)** And the sons of the prophets said to Elisaie, Behold now, the place wherein we dwell before thee is too narrow for us. {#2-kings-6-1}
 
@@ -19979,6 +20643,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Kings 7
 
+[Open 2 Kings 7 on its own page](/bible/versions/brenton/text/2-kings/7/)
+
 **[1](#2-kings-7-1)** And Elisaie said, Hear thou the word of the Lord; Thus saith the Lord, As at this time, to-morrow a measure of fine flour shall be sold for a shekel, and two measures of barley for a shekel, in the gates of Samaria. {#2-kings-7-1}
 
 **[2](#2-kings-7-2)** And the officer on whose hand the king rested, answered Elisaie, and said, Behold, if the Lord shall make flood-gates in heaven, might this thing be? and Elisaie said, Behold, thou shalt see with thine eyes, but shalt not eat thereof. {#2-kings-7-2}
@@ -20020,6 +20686,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#2-kings-7-20)** And it was so: for the people trampled on him in the gate, and he died. {#2-kings-7-20}
 
 ### 2 Kings 8
+
+[Open 2 Kings 8 on its own page](/bible/versions/brenton/text/2-kings/8/)
 
 **[1](#2-kings-8-1)** And Elisaie spoke to the woman, whose son he had restored to life, saying, Arise, and go thou and thy house, and sojourn wherever thou mayest sojourn: for the Lord has called for a famine upon the land; indeed it is come upon the land for seven years. {#2-kings-8-1}
 
@@ -20080,6 +20748,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#2-kings-8-29)** And king Joram returned to be healed in Jezrael of the wounds with which they wounded him in Remmoth, when he fought with Azael king of Syria. And Ochozias son of Joram went down to see Joram the son of Achaab in Jezrael, because he was sick. {#2-kings-8-29}
 
 ### 2 Kings 9
+
+[Open 2 Kings 9 on its own page](/bible/versions/brenton/text/2-kings/9/)
 
 **[1](#2-kings-9-1)** And Elisaie the prophet called one of the sons of the prophets, and said to him, Gird up thy loins, and take this cruse of oil in thy hand, and go to Remmoth Galaad. {#2-kings-9-1}
 
@@ -20157,6 +20827,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Kings 10
 
+[Open 2 Kings 10 on its own page](/bible/versions/brenton/text/2-kings/10/)
+
 **[1](#2-kings-10-1)** And Achaab had seventy sons in Samaria. And Ju wrote a letter, and sent it into Samaria to the rulers of Samaria, and to the elders, and to the guardians of the children of Achaab, saying, {#2-kings-10-1}
 
 **[2](#2-kings-10-2)** Now then, as soon as this letter shall have reached you, whereas there are with you the sons of your master, and with you chariots and horses, and strong cities, and arms, {#2-kings-10-2}
@@ -20231,6 +20903,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Kings 11
 
+[Open 2 Kings 11 on its own page](/bible/versions/brenton/text/2-kings/11/)
+
 **[1](#2-kings-11-1)** And Gotholia the mother of Ochozias saw that her son was dead, and she destroyed all the seed royal. {#2-kings-11-1}
 
 **[2](#2-kings-11-2)** And Josabee daughter of king Joram, sister of Ochozias, took Joas the son of her brother, and stole him from among the king's sons that were put to death, secreting him and his nurse in the bedchamber, and hid him from the face of Gotholia, and he was not slain. {#2-kings-11-2}
@@ -20272,6 +20946,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#2-kings-11-20)** And all the people of the land rejoiced, and the city was at rest: and they slew Gotholia with the sword in the house of the king. {#2-kings-11-20}
 
 ### 2 Kings 12
+
+[Open 2 Kings 12 on its own page](/bible/versions/brenton/text/2-kings/12/)
 
 **[1](#2-kings-12-1)** Joas was seven years old when he began to reign. {#2-kings-12-1}
 
@@ -20318,6 +20994,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#2-kings-12-22)** And Jezirchar the son of Jemuath, and Jezabuth Somer's son, his servants, smote him, and he died; and they buried him with his fathers in the city of David: and Amessias his son reigned in his stead. {#2-kings-12-22}
 
 ### 2 Kings 13
+
+[Open 2 Kings 13 on its own page](/bible/versions/brenton/text/2-kings/13/)
 
 **[1](#2-kings-13-1)** In the twenty-third year of Joas son of Ochozias king of Juda began Joachaz the son of Ju to reign in Samaria, and he reigned seventeen years. {#2-kings-13-1}
 
@@ -20370,6 +21048,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#2-kings-13-25)** And Joas the son of Joachaz returned, and took the cities out of the hand of the son of Ader the son of Azael, which he had taken out of the hand of Joachaz his father in the war: thrice did Joas smite him, and he recovered the cities of Israel. {#2-kings-13-25}
 
 ### 2 Kings 14
+
+[Open 2 Kings 14 on its own page](/bible/versions/brenton/text/2-kings/14/)
 
 **[1](#2-kings-14-1)** In the second year of Joas the son of Joachaz king of Israel, did Amessias also the son of Joas the king of Juda begin to reign. {#2-kings-14-1}
 
@@ -20430,6 +21110,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#2-kings-14-29)** And Jeroboam slept with his fathers, even with the kings of Israel; and Zacharias his son reigned in his stead. {#2-kings-14-29}
 
 ### 2 Kings 15
+
+[Open 2 Kings 15 on its own page](/bible/versions/brenton/text/2-kings/15/)
 
 **[1](#2-kings-15-1)** In the twenty-seventh year of Jeroboam king of Israel Azarias the son of Amessias king of Juda began to reign. {#2-kings-15-1}
 
@@ -20509,6 +21191,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Kings 16
 
+[Open 2 Kings 16 on its own page](/bible/versions/brenton/text/2-kings/16/)
+
 **[1](#2-kings-16-1)** In the seventeenth year of Phakee son of Romelias began Achaz the son of Joatham king of Juda to reign. {#2-kings-16-1}
 
 **[2](#2-kings-16-2)** Twenty years old was Achaz when he began to reign, and he reigned sixteen years in Jerusalem; and he did not that which was right in the eyes of the Lord his God faithfully, as David his father had done. {#2-kings-16-2}
@@ -20550,6 +21234,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#2-kings-16-20)** And Achaz slept with his fathers, and was buried in the city of David: and Ezekias his son reigned in his stead. {#2-kings-16-20}
 
 ### 2 Kings 17
+
+[Open 2 Kings 17 on its own page](/bible/versions/brenton/text/2-kings/17/)
 
 **[1](#2-kings-17-1)** In the twelfth year of Achaz king of Juda began Osee the son of Ela to reign in Samaria over Israel nine years. {#2-kings-17-1}
 
@@ -20635,6 +21321,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Kings 18
 
+[Open 2 Kings 18 on its own page](/bible/versions/brenton/text/2-kings/18/)
+
 **[1](#2-kings-18-1)** And it came to pass in the third year of Osee son of Ela king of Israel that Ezekias son of Achaz king of Juda began to reign. {#2-kings-18-1}
 
 **[2](#2-kings-18-2)** Five and twenty years old was he when he began to reign, and he reigned twenty and nine years in Jerusalem: and his mother's name was Abu, daughter of Zacharias. {#2-kings-18-2}
@@ -20710,6 +21398,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[37](#2-kings-18-37)** And Heliakim the son of Chelcias, the steward, and Somnas the scribe, and Joas the son of Saphat the recorder came in to Ezekias, having rent their garments; and they reported to him the words of Rapsakes. {#2-kings-18-37}
 
 ### 2 Kings 19
+
+[Open 2 Kings 19 on its own page](/bible/versions/brenton/text/2-kings/19/)
 
 **[1](#2-kings-19-1)** And it came to pass when king Ezekias heard it, that he rent his clothes, and put on sackcloth, and went into the house of the Lord. {#2-kings-19-1}
 
@@ -20787,6 +21477,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Kings 20
 
+[Open 2 Kings 20 on its own page](/bible/versions/brenton/text/2-kings/20/)
+
 **[1](#2-kings-20-1)** In those days was Ezekias sick even to death. And the prophet Esaias the son of Amos came in to him, and said to him, Thus saith the Lord, Give charge to thy household; for thou shalt die, and not live. {#2-kings-20-1}
 
 **[2](#2-kings-20-2)** And Ezekias turned to the wall, and prayed to the Lord, saying, {#2-kings-20-2}
@@ -20830,6 +21522,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#2-kings-20-21)** And Ezekias slept with his fathers: and Manasses his son reigned in his stead. {#2-kings-20-21}
 
 ### 2 Kings 21
+
+[Open 2 Kings 21 on its own page](/bible/versions/brenton/text/2-kings/21/)
 
 **[1](#2-kings-21-1)** Manasses was twelve years old when he began to reign, and he reigned fifty-five years in Jerusalem: and his mother's name was Apsiba. {#2-kings-21-1}
 
@@ -20885,6 +21579,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Kings 22
 
+[Open 2 Kings 22 on its own page](/bible/versions/brenton/text/2-kings/22/)
+
 **[1](#2-kings-22-1)** Josias was eight years old when he began to reign, and he reigned thirty and one years in Jerusalem: and his mother's name was Jedia, daughter of Edeia of Basuroth. {#2-kings-22-1}
 
 **[2](#2-kings-22-2)** And he did that which was right in the sight of the Lord, and walked in all the way of David his father; he turned not aside to the right hand or to the left. {#2-kings-22-2}
@@ -20926,6 +21622,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#2-kings-22-20)** It shall not be so therefore: behold, I will add thee to thy fathers, and thou shalt be gathered to thy tomb in peace, and thine eyes shall not see any among all the evils which I bring upon this place. {#2-kings-22-20}
 
 ### 2 Kings 23
+
+[Open 2 Kings 23 on its own page](/bible/versions/brenton/text/2-kings/23/)
 
 **[1](#2-kings-23-1)** So they reported the word to the king: and the king sent and gathered all the elders of Juda and Jerusalem to himself. {#2-kings-23-1}
 
@@ -21003,6 +21701,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Kings 24
 
+[Open 2 Kings 24 on its own page](/bible/versions/brenton/text/2-kings/24/)
+
 **[1](#2-kings-24-1)** In his days went up Nabuchodonosor king of Babylon, and Joakim became his servant three years; and then he turned and revolted from him. {#2-kings-24-1}
 
 **[2](#2-kings-24-2)** And the Lord sent against him the bands of the Chaldeans, and the bands of Syria, and the bands of Moab, and the bands of the children of Ammon, and sent them into the land of Juda to prevail against it, according to the word of the Lord, which he spoke by his servants the prophets. {#2-kings-24-2}
@@ -21044,6 +21744,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#2-kings-24-20)** For it was according to the Lord's anger against Jerusalem and on Juda, until he cast them out of his presence, that Sedekias revolted against the king of Babylon. {#2-kings-24-20}
 
 ### 2 Kings 25
+
+[Open 2 Kings 25 on its own page](/bible/versions/brenton/text/2-kings/25/)
 
 **[1](#2-kings-25-1)** And it came to pass in the ninth year of his reign, in the tenth month, that Nabuchodonosor king of Babylon came, and all his host, against Jerusalem; and he encamped against it, and built a mound against it. {#2-kings-25-1}
 
@@ -21107,7 +21809,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 1 Chronicles
 
+[Open 1 Chronicles on its own page](/bible/versions/brenton/text/1-chronicles/)
+
 ### 1 Chronicles 1
+
+[Open 1 Chronicles 1 on its own page](/bible/versions/brenton/text/1-chronicles/1/)
 
 **[1](#1-chronicles-1-1)** Adam, Seth, Enos, {#1-chronicles-1-1}
 
@@ -21194,6 +21900,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[54](#1-chronicles-1-54)** prince Zaphoin. These are the princes of Edom. {#1-chronicles-1-54}
 
 ### 1 Chronicles 2
+
+[Open 1 Chronicles 2 on its own page](/bible/versions/brenton/text/1-chronicles/2/)
 
 **[1](#1-chronicles-2-1)** These are the names of the sons of Israel; {#1-chronicles-2-1}
 
@@ -21307,6 +22015,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 3
 
+[Open 1 Chronicles 3 on its own page](/bible/versions/brenton/text/1-chronicles/3/)
+
 **[1](#1-chronicles-3-1)** Now these were the sons of David that were born to him in Chebron; the first-born Amnon, born of Achinaam the Jezraelitess; the second Damniel, of Abigaia the Carmelitess. {#1-chronicles-3-1}
 
 **[2](#1-chronicles-3-2)** The third, Abessalom, the son of Mocha the daughter of Tholmai king of Gedsur; the fourth, Adonia the son of Aggith. {#1-chronicles-3-2}
@@ -21356,6 +22066,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#1-chronicles-3-24)** And the sons of Elithenan; Odolia, and Heliasebon, and Phadaia, and Akub, and Joanan, and Dalaaïa, and Anan, seven. {#1-chronicles-3-24}
 
 ### 1 Chronicles 4
+
+[Open 1 Chronicles 4 on its own page](/bible/versions/brenton/text/1-chronicles/4/)
 
 **[1](#1-chronicles-4-1)** And the sons of Juda; Phares, Esrom, and Charmi, and Or, Subal, {#1-chronicles-4-1}
 
@@ -21445,6 +22157,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 5
 
+[Open 1 Chronicles 5 on its own page](/bible/versions/brenton/text/1-chronicles/5/)
+
 **[1](#1-chronicles-5-1)** And the sons of Ruben the first-born of Israel (for he was the first-born; but because of his going up to his father's couch, his father gave his blessing to his son Joseph, even the son of Israel; and he was not reckoned as first-born; {#1-chronicles-5-1}
 
 **[2](#1-chronicles-5-2)** for Judas was very mighty even among his brethren, and one was to be a ruler out of him: but the blessing was Joseph's). {#1-chronicles-5-2}
@@ -21528,6 +22242,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[41](#1-chronicles-5-41)** And Josadac went into captivity with Juda and Jerusalem under Nabuchodonosor. {#1-chronicles-5-41}
 
 ### 1 Chronicles 6
+
+[Open 1 Chronicles 6 on its own page](/bible/versions/brenton/text/1-chronicles/6/)
 
 **[1](#1-chronicles-6-1)** The sons of Levi: Gedson, Caath, and Merari. {#1-chronicles-6-1}
 
@@ -21663,6 +22379,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 7
 
+[Open 1 Chronicles 7 on its own page](/bible/versions/brenton/text/1-chronicles/7/)
+
 **[1](#1-chronicles-7-1)** And as to the sons of Issachar, they were Thola, and Phua, and Jasub, and Semeron, four. {#1-chronicles-7-1}
 
 **[2](#1-chronicles-7-2)** And the sons of Thola; Ozi, Raphaia, and Jeriel, and Jamai, and Jemasan, and Samuel, chiefs of their fathers' houses belonging to Thola, men of might according to their generations; their number in the days of David was twenty and two thousand and six hundred. {#1-chronicles-7-2}
@@ -21745,6 +22463,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 8
 
+[Open 1 Chronicles 8 on its own page](/bible/versions/brenton/text/1-chronicles/8/)
+
 **[1](#1-chronicles-8-1)** Now Benjamin begot Bale his first-born, and Asbel his second son, Aara the third, Noa the fourth, {#1-chronicles-8-1}
 
 **[2](#1-chronicles-8-2)** and Rapha the fifth. {#1-chronicles-8-2}
@@ -21826,6 +22546,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[40](#1-chronicles-8-40)** And the sons of Ælam were mighty men, bending the bow, and multiplying sons and grandsons, a hundred and fifty. All these were of the sons of Benjamin. {#1-chronicles-8-40}
 
 ### 1 Chronicles 9
+
+[Open 1 Chronicles 9 on its own page](/bible/versions/brenton/text/1-chronicles/9/)
 
 **[1](#1-chronicles-9-1)** And this is all Israel, even their enrolment: and these are written down in the book of the kings of Israel and Juda, with the names of them that were carried away to Babylon for their transgressions. {#1-chronicles-9-1}
 
@@ -21917,6 +22639,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 10
 
+[Open 1 Chronicles 10 on its own page](/bible/versions/brenton/text/1-chronicles/10/)
+
 **[1](#1-chronicles-10-1)** Now the Philistines warred against Israel; and they fled from before the Philistines, and fell down slain in mount Gelbue. {#1-chronicles-10-1}
 
 **[2](#1-chronicles-10-2)** And the Philistines pursued after Saul, and after his sons; and the Philistines smote Jonathan, and Aminadab, and Melchisue, sons of Saul. {#1-chronicles-10-2}
@@ -21946,6 +22670,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#1-chronicles-10-14)** and he sought not the Lord: so he slew him, and turned the kingdom to David the son of Jesse. {#1-chronicles-10-14}
 
 ### 1 Chronicles 11
+
+[Open 1 Chronicles 11 on its own page](/bible/versions/brenton/text/1-chronicles/11/)
 
 **[1](#1-chronicles-11-1)** And all Israel came to David in Chebron, saying, Behold, we are thy bones and thy flesh. {#1-chronicles-11-1}
 
@@ -22043,6 +22769,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 12
 
+[Open 1 Chronicles 12 on its own page](/bible/versions/brenton/text/1-chronicles/12/)
+
 **[1](#1-chronicles-12-1)** And these are they that came to Sikelag, when he yet kept himself close because of Saul the son of Kis; and these were among the mighty, aiding him in war, {#1-chronicles-12-1}
 
 **[2](#1-chronicles-12-2)** and using the bow with the right hand and with the left, and slingers with stones, and shooters with bows. Of the brethren of Saul of Benjamin, {#1-chronicles-12-2}
@@ -22127,6 +22855,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 13
 
+[Open 1 Chronicles 13 on its own page](/bible/versions/brenton/text/1-chronicles/13/)
+
 **[1](#1-chronicles-13-1)** And David took counsel with the captains of thousands and captains of hundreds, even with every commander. {#1-chronicles-13-1}
 
 **[2](#1-chronicles-13-2)** And David said to the whole congregation of Israel, If it seem good to you, and it should be prospered by the Lord our God, let us send to our brethren that are left in all the land of Israel, and let the priests the Levites who are with them in the cities of their possession come, and let them be gathered to us. {#1-chronicles-13-2}
@@ -22156,6 +22886,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#1-chronicles-13-14)** And the ark of God abode in the house of Abeddara three months: and God blessed Abeddara and all that he had. {#1-chronicles-13-14}
 
 ### 1 Chronicles 14
+
+[Open 1 Chronicles 14 on its own page](/bible/versions/brenton/text/1-chronicles/14/)
 
 **[1](#1-chronicles-14-1)** And Chiram king of Tyre sent messengers to David, and cedar timbers, and masons, and carpenters, to build a house for him. {#1-chronicles-14-1}
 
@@ -22192,6 +22924,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#1-chronicles-14-17)** And the name of David was famous in all the land; and the Lord put the terror of him on all the nations. {#1-chronicles-14-17}
 
 ### 1 Chronicles 15
+
+[Open 1 Chronicles 15 on its own page](/bible/versions/brenton/text/1-chronicles/15/)
 
 **[1](#1-chronicles-15-1)** And David made for himself houses in the city of David, and he prepared a place for the ark of God, and made a tent for it. {#1-chronicles-15-1}
 
@@ -22252,6 +22986,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#1-chronicles-15-29)** And the ark of the covenant of the Lord arrived, and came to the city of David; and Melchol the daughter of Saul looked down through the window, and saw king David dancing and playing: and she despised him in her heart. {#1-chronicles-15-29}
 
 ### 1 Chronicles 16
+
+[Open 1 Chronicles 16 on its own page](/bible/versions/brenton/text/1-chronicles/16/)
 
 **[1](#1-chronicles-16-1)** So they brought in the ark of God, and set it in the midst of the tabernacle which David pitched for it; and they offered whole-burnt-offerings and peace-offerings before God. {#1-chronicles-16-1}
 
@@ -22341,6 +23077,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 17
 
+[Open 1 Chronicles 17 on its own page](/bible/versions/brenton/text/1-chronicles/17/)
+
 **[1](#1-chronicles-17-1)** And it came to pass as David dwelt in his house, that David said to Nathan the prophet, Behold, I dwell in a house of cedar, but the ark of the covenant of the Lord is under curtains of skins. {#1-chronicles-17-1}
 
 **[2](#1-chronicles-17-2)** And Nathan said to David, Do all that is in thy heart; for God is with thee. {#1-chronicles-17-2}
@@ -22397,6 +23135,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 18
 
+[Open 1 Chronicles 18 on its own page](/bible/versions/brenton/text/1-chronicles/18/)
+
 **[1](#1-chronicles-18-1)** And it came to pass afterwards, that David smote the Philistines, and routed them, and took Geth and its villages out of the hand of the Philistines. {#1-chronicles-18-1}
 
 **[2](#1-chronicles-18-2)** And he smote Moab; and the Moabites became servants to David, and tributaries. {#1-chronicles-18-2}
@@ -22432,6 +23172,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#1-chronicles-18-17)** and Banæas the son of Jodae was over the Cherethite and the Phelethite, and the sons of David were the chief deputies of the king. {#1-chronicles-18-17}
 
 ### 1 Chronicles 19
+
+[Open 1 Chronicles 19 on its own page](/bible/versions/brenton/text/1-chronicles/19/)
 
 **[1](#1-chronicles-19-1)** And it came to pass after this, that Naas the king of the children of Ammon died, and Anan his son reigned in his stead. {#1-chronicles-19-1}
 
@@ -22473,6 +23215,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 20
 
+[Open 1 Chronicles 20 on its own page](/bible/versions/brenton/text/1-chronicles/20/)
+
 **[1](#1-chronicles-20-1)** And it came to pass at the return of the year, at the time of the going forth of kings to war, that Joab gathered the whole force of the army, and they ravaged the land of the children of Ammon; and he came and besieged Rabba. But David abode in Jerusalem. And Joab smote Rabba and destroyed it. {#1-chronicles-20-1}
 
 **[2](#1-chronicles-20-2)** And David took the crown of Molchom their king off his head, and the weight of it was found to be a talent of gold, and on it were precious stones; and it was placed on the head of David: and he brought out the spoils of the city which were very great. {#1-chronicles-20-2}
@@ -22490,6 +23234,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#1-chronicles-20-8)** These were born to Rapha in Geth; all four were giants, and they fell by the hand of David, and by the hand of his servants. {#1-chronicles-20-8}
 
 ### 1 Chronicles 21
+
+[Open 1 Chronicles 21 on its own page](/bible/versions/brenton/text/1-chronicles/21/)
 
 **[1](#1-chronicles-21-1)** And the devil stood up against Israel, and moved David to number Israel. {#1-chronicles-21-1}
 
@@ -22553,6 +23299,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 22
 
+[Open 1 Chronicles 22 on its own page](/bible/versions/brenton/text/1-chronicles/22/)
+
 **[1](#1-chronicles-22-1)** And David said, This is the house of the Lord God, and this is the altar for whole-burnt-offering for Israel. {#1-chronicles-22-1}
 
 **[2](#1-chronicles-22-2)** And David gave orders to gather all the strangers that were in the land of Israel; and he appointed stone-hewers to hew polished stones to build the house to God. {#1-chronicles-22-2}
@@ -22592,6 +23340,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#1-chronicles-22-19)** Now set your hearts and souls to seek after the Lord your God: and rise, and build a sanctuary to your God to carry in the ark of the covenant of the Lord, and the holy vessels of God, into the house that is to be built to the name of the Lord. {#1-chronicles-22-19}
 
 ### 1 Chronicles 23
+
+[Open 1 Chronicles 23 on its own page](/bible/versions/brenton/text/1-chronicles/23/)
 
 **[1](#1-chronicles-23-1)** And David was old and full of days; and he made Solomon his son king over Israel in his stead. {#1-chronicles-23-1}
 
@@ -22659,6 +23409,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 24
 
+[Open 1 Chronicles 24 on its own page](/bible/versions/brenton/text/1-chronicles/24/)
+
 **[1](#1-chronicles-24-1)** And they number the sons of Aaron in their division, Nadab, and Abiud, and Eleazar, and Ithamar. {#1-chronicles-24-1}
 
 **[2](#1-chronicles-24-2)** And Nadab and Abiud died before their father, and they had no sons: so Eleazar and Ithamar the sons of Aaron ministered as priests. {#1-chronicles-24-2}
@@ -22723,6 +23475,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 25
 
+[Open 1 Chronicles 25 on its own page](/bible/versions/brenton/text/1-chronicles/25/)
+
 **[1](#1-chronicles-25-1)** And king David and the captains of the host appointed to their services the sons of Asaph, and of Æman, and of Idithun, prophesiers with harps, and lutes, and cymbals: and their number was according to their polls serving in their ministrations. {#1-chronicles-25-1}
 
 **[2](#1-chronicles-25-2)** The sons of Asaph; Sacchur, Joseph, and Nathanias, and Erael: the sons of Asaph were next the king. {#1-chronicles-25-2}
@@ -22786,6 +23540,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#1-chronicles-25-31)** the twenty-fourth Rometthiezer, his sons and his brethren, twelve. {#1-chronicles-25-31}
 
 ### 1 Chronicles 26
+
+[Open 1 Chronicles 26 on its own page](/bible/versions/brenton/text/1-chronicles/26/)
 
 **[1](#1-chronicles-26-1)** And for the divisions of the gates: the sons of the Corites were Mosellemia, of the sons of Asaph. {#1-chronicles-26-1}
 
@@ -22852,6 +23608,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[32](#1-chronicles-26-32)** And his brethren were two thousand seven hundred mighty men, chiefs of their families, and king David set them over the Rubenites, and the Gaddites, and the half-tribe of Manasse, for every ordinance of the Lord, and business of the king. {#1-chronicles-26-32}
 
 ### 1 Chronicles 27
+
+[Open 1 Chronicles 27 on its own page](/bible/versions/brenton/text/1-chronicles/27/)
 
 **[1](#1-chronicles-27-1)** Now the sons of Israel according to their number, heads of families, captains of thousands and captains of hundreds, and scribes ministering to the king, and for every affair of the king according to their divisions, for every ordinance of coming in and going out monthly, for all the months of the year, one division of them was twenty-four thousand. {#1-chronicles-27-1}
 
@@ -22923,6 +23681,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Chronicles 28
 
+[Open 1 Chronicles 28 on its own page](/bible/versions/brenton/text/1-chronicles/28/)
+
 **[1](#1-chronicles-28-1)** And David assembled all the chief men of Israel, the chief of the judges, and all the chief men of the courses of attendance on the person of the king, and the captains of thousands and hundreds, and the treasurers, and the lords of his substance, and of all the king's property, and of his sons, together with the eunuchs, and the mighty men, and the warriors of the army, at Jerusalem. {#1-chronicles-28-1}
 
 **[2](#1-chronicles-28-2)** And David stood in the midst of the assembly, and said, Hear me, my brethren, and my people: it was in my heart to build a house of rest for the ark of the covenant of the Lord, and a place for the feet of our Lord, and I prepared materials suitable for the building: {#1-chronicles-28-2}
@@ -22966,6 +23726,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#1-chronicles-28-21)** And see, here are the courses of the priests and Levites for all the service of the house of the Lord, and there shall be with thee men for every workmanship, and every one of ready skill in every art: also the chief men and all the people, ready for all thy commands. {#1-chronicles-28-21}
 
 ### 1 Chronicles 29
+
+[Open 1 Chronicles 29 on its own page](/bible/versions/brenton/text/1-chronicles/29/)
 
 **[1](#1-chronicles-29-1)** And David the king said to all the congregation, Solomon my son, whom the Lord has chosen, is young and tender, and the work is great; for it is not for man, but for the Lord God. {#1-chronicles-29-1}
 
@@ -23029,7 +23791,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 2 Chronicles
 
+[Open 2 Chronicles on its own page](/bible/versions/brenton/text/2-chronicles/)
+
 ### 2 Chronicles 1
+
+[Open 2 Chronicles 1 on its own page](/bible/versions/brenton/text/2-chronicles/1/)
 
 **[1](#2-chronicles-1-1)** And Solomon the son of David was established over his kingdom, and the Lord his God was with him, and increased him exceedingly. {#2-chronicles-1-1}
 
@@ -23069,6 +23835,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 2
 
+[Open 2 Chronicles 2 on its own page](/bible/versions/brenton/text/2-chronicles/2/)
+
 **[1](#2-chronicles-2-1)** And Solomon gathered seventy thousand men that bore burdens, and eighty thousand hewers of stone in the mountain, and there were three thousand six hundred superintendents over them. {#2-chronicles-2-1}
 
 **[2](#2-chronicles-2-2)** And Solomon sent to Chiram king of Tyre, saying, Whereas thou didst deal favourably with David my father, and didst send him cedars to build for himself a house to dwell in, {#2-chronicles-2-2}
@@ -23105,6 +23873,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 3
 
+[Open 2 Chronicles 3 on its own page](/bible/versions/brenton/text/2-chronicles/3/)
+
 **[1](#2-chronicles-3-1)** And Solomon began to build the house of the Lord in Jerusalem in the mount of Amoria, where the Lord appeared to his father David, in the place which David had prepared in the threshing-floor of Orna the Jebusite. {#2-chronicles-3-1}
 
 **[2](#2-chronicles-3-2)** And he began to build in the second month, in the fourth year of his reign. {#2-chronicles-3-2}
@@ -23138,6 +23908,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#2-chronicles-3-17)** And he set up the pillars in front of the temple, one on the right hand and the other on the left: and he called the name of the one on the right hand ‘Stability,’ and the name of the one on the left ‘Strength.’ {#2-chronicles-3-17}
 
 ### 2 Chronicles 4
+
+[Open 2 Chronicles 4 on its own page](/bible/versions/brenton/text/2-chronicles/4/)
 
 **[1](#2-chronicles-4-1)** And he made a brazen altar, the length of it twenty cubits, and the breadth twenty cubits, and the height ten cubits. {#2-chronicles-4-1}
 
@@ -23185,6 +23957,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 5
 
+[Open 2 Chronicles 5 on its own page](/bible/versions/brenton/text/2-chronicles/5/)
+
 **[1](#2-chronicles-5-1)** And Solomon brought in the holy things of his father David, the silver, and the gold, and the other vessels, and put them in the treasury of the house of the Lord. {#2-chronicles-5-1}
 
 **[2](#2-chronicles-5-2)** Then Solomon assembled all the elders of Israel, and all the heads of the tribes, even the leaders of the families of the children of Israel, to Jerusalem, to bring up the ark of the covenant of the Lord out of the city of David,—this is Sion. {#2-chronicles-5-2}
@@ -23214,6 +23988,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#2-chronicles-5-14)** And the priests could not stand to minister because of the cloud: for the glory of the Lord filled the house of God. {#2-chronicles-5-14}
 
 ### 2 Chronicles 6
+
+[Open 2 Chronicles 6 on its own page](/bible/versions/brenton/text/2-chronicles/6/)
 
 **[1](#2-chronicles-6-1)** Then said Solomon, The Lord said that he would dwell in thick darkness. {#2-chronicles-6-1}
 
@@ -23301,6 +24077,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 7
 
+[Open 2 Chronicles 7 on its own page](/bible/versions/brenton/text/2-chronicles/7/)
+
 **[1](#2-chronicles-7-1)** And when Solomon had finished praying, then the fire came down from heaven, and devoured the whole-burnt-offerings and the sacrifices; and the glory of the Lord filled the house. {#2-chronicles-7-1}
 
 **[2](#2-chronicles-7-2)** And the priests could not enter into the house of the Lord at that time, for the glory of the Lord filled the house. {#2-chronicles-7-2}
@@ -23347,6 +24125,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 8
 
+[Open 2 Chronicles 8 on its own page](/bible/versions/brenton/text/2-chronicles/8/)
+
 **[1](#2-chronicles-8-1)** And it came to pass after twenty years, in which Solomon built the house of the Lord, and his own house, {#2-chronicles-8-1}
 
 **[2](#2-chronicles-8-2)** that Solomon rebuilt the cities which Chiram had given to Solomon, and caused the children of Israel to dwell in them. {#2-chronicles-8-2}
@@ -23384,6 +24164,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#2-chronicles-8-18)** And Chiram sent by the hand of his servants ships, and servants skilled in naval affairs; and they went with the servants of Solomon to Sophira, and brought thence four hundred and fifty talents of gold, and they came to king Solomon. {#2-chronicles-8-18}
 
 ### 2 Chronicles 9
+
+[Open 2 Chronicles 9 on its own page](/bible/versions/brenton/text/2-chronicles/9/)
 
 **[1](#2-chronicles-9-1)** And the queen of Saba heard of the name of Solomon, and she came to Jerusalem with a very large force, to prove Solomon with hard questions, and she had camels bearing spices in abundance, and gold, and precious stones: and she came to Solomon, and told him all that was in her mind. {#2-chronicles-9-1}
 
@@ -23449,6 +24231,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 10
 
+[Open 2 Chronicles 10 on its own page](/bible/versions/brenton/text/2-chronicles/10/)
+
 **[1](#2-chronicles-10-1)** And Roboam came to Sychem: for all Israel came to Sychem to make him king. {#2-chronicles-10-1}
 
 **[2](#2-chronicles-10-2)** And it came to pass when Jeroboam the son of Nabat heard it, (now he was in Egypt, forasmuch as he had fled thither from the face of king Solomon, and Jeroboam dwelt in Egypt,) that Jeroboam returned out of Egypt. {#2-chronicles-10-2}
@@ -23488,6 +24272,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#2-chronicles-10-19)** So Israel rebelled against the house of David until this day. {#2-chronicles-10-19}
 
 ### 2 Chronicles 11
+
+[Open 2 Chronicles 11 on its own page](/bible/versions/brenton/text/2-chronicles/11/)
 
 **[1](#2-chronicles-11-1)** And Roboam came to Jerusalem; and he assembled Juda and Benjamin, a hundred and eighty thousand young men fit for war, and he waged war with Israel to recover the kingdom to Roboam. {#2-chronicles-11-1}
 
@@ -23537,6 +24323,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 12
 
+[Open 2 Chronicles 12 on its own page](/bible/versions/brenton/text/2-chronicles/12/)
+
 **[1](#2-chronicles-12-1)** And it came to pass when the kingdom of Roboam was established, and when he had grown strong, that he forsook the commandments of the Lord, and all Israel with him. {#2-chronicles-12-1}
 
 **[2](#2-chronicles-12-2)** And it came to pass in the fifth year of the reign of Roboam, Susakim king of Egypt came up against Jerusalem, because they had sinned against the Lord, {#2-chronicles-12-2}
@@ -23570,6 +24358,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#2-chronicles-12-16)** And Roboam made war with Jeroboam all his days. And Roboam died with his fathers, and was buried in the city of David: and Abia his son reigned in his stead. {#2-chronicles-12-16}
 
 ### 2 Chronicles 13
+
+[Open 2 Chronicles 13 on its own page](/bible/versions/brenton/text/2-chronicles/13/)
 
 **[1](#2-chronicles-13-1)** In the eighteenth year of the reign of Jeroboam Abia began to reign over Juda. {#2-chronicles-13-1}
 
@@ -23619,6 +24409,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 14
 
+[Open 2 Chronicles 14 on its own page](/bible/versions/brenton/text/2-chronicles/14/)
+
 **[1](#2-chronicles-14-1)** And he did that which was good and right in the sight of the Lord his God. {#2-chronicles-14-1}
 
 **[2](#2-chronicles-14-2)** And he removed the altars of the strange gods, and the high places, and broke the pillars in pieces, and cut down the groves: {#2-chronicles-14-2}
@@ -23648,6 +24440,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#2-chronicles-14-14)** Also they destroyed the tents of cattle, and the Alimazons, and took many sheep and camels, and returned to Jerusalem. {#2-chronicles-14-14}
 
 ### 2 Chronicles 15
+
+[Open 2 Chronicles 15 on its own page](/bible/versions/brenton/text/2-chronicles/15/)
 
 **[1](#2-chronicles-15-1)** And Azarias the son of Oded—upon him came the Spirit of the Lord, {#2-chronicles-15-1}
 
@@ -23689,6 +24483,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 16
 
+[Open 2 Chronicles 16 on its own page](/bible/versions/brenton/text/2-chronicles/16/)
+
 **[1](#2-chronicles-16-1)** And in the thirty-eighth year of the reign of Asa, the king of Israel went up against Juda, and built Rama, so as not to allow egress or ingress to Asa king of Juda. {#2-chronicles-16-1}
 
 **[2](#2-chronicles-16-2)** And Asa took silver and gold out of the treasures of the house of the Lord, and of the king's house, and sent them to the son of Ader king of Syria, which dwelt in Damascus, saying, {#2-chronicles-16-2}
@@ -23718,6 +24514,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#2-chronicles-16-14)** And they buried him in the sepulchre which he had dug for himself in the city of David, and they laid him on a bed, and filled it with spices and all kinds of perfumes of the apothecaries; and they made for him a very great funeral. {#2-chronicles-16-14}
 
 ### 2 Chronicles 17
+
+[Open 2 Chronicles 17 on its own page](/bible/versions/brenton/text/2-chronicles/17/)
 
 **[1](#2-chronicles-17-1)** And Josaphat his son reigned in his stead, and Josaphat strengthened himself against Israel. {#2-chronicles-17-1}
 
@@ -23758,6 +24556,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#2-chronicles-17-19)** These were the king's servants, besides those whom the king put in the strong cities in all Judea. {#2-chronicles-17-19}
 
 ### 2 Chronicles 18
+
+[Open 2 Chronicles 18 on its own page](/bible/versions/brenton/text/2-chronicles/18/)
 
 **[1](#2-chronicles-18-1)** And Josaphat had yet great wealth and glory, and he connected himself by marriage with the house of Achaab. {#2-chronicles-18-1}
 
@@ -23829,6 +24629,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 19
 
+[Open 2 Chronicles 19 on its own page](/bible/versions/brenton/text/2-chronicles/19/)
+
 **[1](#2-chronicles-19-1)** And Josaphat king of Juda returned to his house at Jerusalem. {#2-chronicles-19-1}
 
 **[2](#2-chronicles-19-2)** And there went out to meet him Jeu the prophet the son of Anani, and said to him, King Josaphat, dost thou help a sinner, or act friendly towards one hated of the Lord? Therefore has wrath come upon thee from the Lord. {#2-chronicles-19-2}
@@ -23852,6 +24654,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#2-chronicles-19-11)** And, behold, Amarias the priest is head over you in every matter of the Lord; and Zabdias the son of Ismael is head over the house of Juda in every matter of the king; and the scribes and Levites are before you: be strong and active, and the Lord shall be with the good. {#2-chronicles-19-11}
 
 ### 2 Chronicles 20
+
+[Open 2 Chronicles 20 on its own page](/bible/versions/brenton/text/2-chronicles/20/)
 
 **[1](#2-chronicles-20-1)** And after this came the children of Moab, and the children of Ammon, and with them some of the Minæans, against Josaphat to battle. {#2-chronicles-20-1}
 
@@ -23929,6 +24733,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 21
 
+[Open 2 Chronicles 21 on its own page](/bible/versions/brenton/text/2-chronicles/21/)
+
 **[1](#2-chronicles-21-1)** And Josaphat slept with his fathers, and was buried in the city of David: and Joran his son reigned in his stead. {#2-chronicles-21-1}
 
 **[2](#2-chronicles-21-2)** And he had brothers, the six sons of Josaphat, Azarias, and Jeiel, and Zacharias, and Azarias, and Michael, and Zaphatias: all these were the sons of Josaphat king of Juda. {#2-chronicles-21-2}
@@ -23971,6 +24777,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 22
 
+[Open 2 Chronicles 22 on its own page](/bible/versions/brenton/text/2-chronicles/22/)
+
 **[1](#2-chronicles-22-1)** And the inhabitants of Jerusalem made Ochozias his youngest son king in his stead: for the band of robbers that came against them, even the Arabians and the Alimazonians, had slain all the elder ones. So Ochozias son of Joram king of Juda reigned. {#2-chronicles-22-1}
 
 **[2](#2-chronicles-22-2)** Ochozias began to reign when he was twenty years old, and he reigned one year in Jerusalem: and his mother's name was Gotholia, the daughter of Ambri. {#2-chronicles-22-2}
@@ -23996,6 +24804,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#2-chronicles-22-12)** And he was with him hid in the house of God six years; and Gotholia reigned over the land. {#2-chronicles-22-12}
 
 ### 2 Chronicles 23
+
+[Open 2 Chronicles 23 on its own page](/bible/versions/brenton/text/2-chronicles/23/)
 
 **[1](#2-chronicles-23-1)** And in the eighth year Jodae strengthened himself, and took the captains of hundreds, Azarias the son of Joram, and Ismael the son of Joanan, and Azarias the son of Obed, and Maasæas the son of Adia, and Elisaphan the son of Zacharias, with him into the house of the Lord. {#2-chronicles-23-1}
 
@@ -24040,6 +24850,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#2-chronicles-23-21)** And all the people of the land rejoiced; and the city was quiet: and they slew Gotholia. {#2-chronicles-23-21}
 
 ### 2 Chronicles 24
+
+[Open 2 Chronicles 24 on its own page](/bible/versions/brenton/text/2-chronicles/24/)
 
 **[1](#2-chronicles-24-1)** Joas was seven years old when he began to reign, and he reigned forty years in Jerusalem: and his mother's name was Sabia of Beersabee. {#2-chronicles-24-1}
 
@@ -24096,6 +24908,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#2-chronicles-24-27)** And all his sons, and the five came to him: and the other matters, behold, they are written in the book of the kings. And Amasias his son reigned in his stead. {#2-chronicles-24-27}
 
 ### 2 Chronicles 25
+
+[Open 2 Chronicles 25 on its own page](/bible/versions/brenton/text/2-chronicles/25/)
 
 **[1](#2-chronicles-25-1)** Amasias began to reign when he was twenty and five years old, and he reigned twenty-nine years in Jerusalem; and his mother's name was Joadaen of Jerusalem. {#2-chronicles-25-1}
 
@@ -24155,6 +24969,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 26
 
+[Open 2 Chronicles 26 on its own page](/bible/versions/brenton/text/2-chronicles/26/)
+
 **[1](#2-chronicles-26-1)** Then all the people of the land took Ozias, and he was sixteen years old, and they made him king in the room of his father Amasias. {#2-chronicles-26-1}
 
 **[2](#2-chronicles-26-2)** He built Ælath, he recovered it to Juda, after the king slept with his fathers. {#2-chronicles-26-2}
@@ -24203,6 +25019,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 27
 
+[Open 2 Chronicles 27 on its own page](/bible/versions/brenton/text/2-chronicles/27/)
+
 **[1](#2-chronicles-27-1)** Joatham was twenty and five years old when he began to reign, and he reigned sixteen years in Jerusalem: and his mother's name was Jerusa, daughter of Sadoc. {#2-chronicles-27-1}
 
 **[2](#2-chronicles-27-2)** And he did that which was right in the sight of the Lord, according to all that his father Ozias did: but he went not into the temple of the Lord. And still the people corrupted themselves. {#2-chronicles-27-2}
@@ -24220,6 +25038,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#2-chronicles-27-9)** And Joatham slept with his fathers, and was buried in the city of David: and Achaz his son reigned in his stead. {#2-chronicles-27-9}
 
 ### 2 Chronicles 28
+
+[Open 2 Chronicles 28 on its own page](/bible/versions/brenton/text/2-chronicles/28/)
 
 **[1](#2-chronicles-28-1)** Achaz was five and twenty years old when he began to reign, and he reigned sixteen years in Jerusalem: and he did not that which was right in the sight of the Lord, as David his father. {#2-chronicles-28-1}
 
@@ -24276,6 +25096,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#2-chronicles-28-27)** And Achaz slept with his fathers, and was buried in the city of David; for they did not bring him into the sepulchres of the kings of Israel: and Ezekias his son reigned in his stead. {#2-chronicles-28-27}
 
 ### 2 Chronicles 29
+
+[Open 2 Chronicles 29 on its own page](/bible/versions/brenton/text/2-chronicles/29/)
 
 **[1](#2-chronicles-29-1)** And Ezekias began to reign at the age of twenty-five years, and he reigned twenty-nine years in Jerusalem: and his mother's name was Abia, daughter of Zacharias. {#2-chronicles-29-1}
 
@@ -24351,6 +25173,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 30
 
+[Open 2 Chronicles 30 on its own page](/bible/versions/brenton/text/2-chronicles/30/)
+
 **[1](#2-chronicles-30-1)** And Ezekias sent to all Israel and Juda, and wrote letters to Ephraim and Manasse, that they should come into the house of the Lord to Jerusalem, to keep the passover to the Lord God of Israel. {#2-chronicles-30-1}
 
 **[2](#2-chronicles-30-2)** For the king, and the princes, and all the congregation in Jerusalem, designed to keep the passover in the second month. {#2-chronicles-30-2}
@@ -24407,6 +25231,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 31
 
+[Open 2 Chronicles 31 on its own page](/bible/versions/brenton/text/2-chronicles/31/)
+
 **[1](#2-chronicles-31-1)** And when all these things were finished, all Israel that were found in the cities of Juda went out, and broke in pieces the pillars, and cut down the groves, and tore down the high places and the altars out of all Judea and Benjamin, also of Ephraim and Manasse, till they made an end: and all Israel returned, every one to his inheritance, and to their cities. {#2-chronicles-31-1}
 
 **[2](#2-chronicles-31-2)** And Ezekias appointed the courses of the priests and the Levites, and the courses of each one according to his ministry, to the priests and to the Levites, for the whole-burnt-offering, and for the peace-offering, and to praise, and to give thanks, and to minister in the gates and in the courts of the house of the Lord. {#2-chronicles-31-2}
@@ -24450,6 +25276,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#2-chronicles-31-21)** And in every work which he began in service in the house of the Lord, and in the law, and in the ordinances, he sought his God with all his soul, and wrought, and prospered. {#2-chronicles-31-21}
 
 ### 2 Chronicles 32
+
+[Open 2 Chronicles 32 on its own page](/bible/versions/brenton/text/2-chronicles/32/)
 
 **[1](#2-chronicles-32-1)** And after these things and this faithful dealing, came Sennacherim king of the Assyrians, and he came to Juda, and encamped against the fortified cities, and intended to take them for himself. {#2-chronicles-32-1}
 
@@ -24519,6 +25347,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 33
 
+[Open 2 Chronicles 33 on its own page](/bible/versions/brenton/text/2-chronicles/33/)
+
 **[1](#2-chronicles-33-1)** Manasses was twelve years old when he began to reign, and he reigned fifty-five years in Jerusalem. {#2-chronicles-33-1}
 
 **[2](#2-chronicles-33-2)** And he did that which was evil in the sight of the Lord, according to all the abominations of the heathen, whom the Lord destroyed from before the face of the children of Israel. {#2-chronicles-33-2}
@@ -24570,6 +25400,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#2-chronicles-33-25)** And the people of the land slew the men who had conspired against king Amon; and the people of the land made Josias his son king in his stead. {#2-chronicles-33-25}
 
 ### 2 Chronicles 34
+
+[Open 2 Chronicles 34 on its own page](/bible/versions/brenton/text/2-chronicles/34/)
 
 **[1](#2-chronicles-34-1)** Josias was eight years old when he began to reign, and he reigned thirty-one years in Jerusalem. {#2-chronicles-34-1}
 
@@ -24639,6 +25471,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Chronicles 35
 
+[Open 2 Chronicles 35 on its own page](/bible/versions/brenton/text/2-chronicles/35/)
+
 **[1](#2-chronicles-35-1)** And Josias kept a passover to the Lord his God; and sacrificed the passover on the fourteenth day of the first month. {#2-chronicles-35-1}
 
 **[2](#2-chronicles-35-2)** And he appointed the priests at their charges, and encouraged them for the services of the house of the Lord. {#2-chronicles-35-2}
@@ -24702,6 +25536,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#2-chronicles-35-27)** And his acts, the first and the last, behold, they are written in the book of the kings of Israel and Juda. {#2-chronicles-35-27}
 
 ### 2 Chronicles 36
+
+[Open 2 Chronicles 36 on its own page](/bible/versions/brenton/text/2-chronicles/36/)
 
 **[1](#2-chronicles-36-1)** And the people of the land took Joachaz the son of Josias, and anointed him, and made him king over Jerusalem in the room of his father. {#2-chronicles-36-1}
 
@@ -24767,7 +25603,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Ezra
 
+[Open Ezra on its own page](/bible/versions/brenton/text/ezra/)
+
 ### Ezra 1
+
+[Open Ezra 1 on its own page](/bible/versions/brenton/text/ezra/1/)
 
 **[1](#ezra-1-1)** Now in the first year of Cyrus king of the Persians, that the word of the Lord by the mouth of Jeremias might be fulfilled, the Lord stirred up the spirit of Cyrus king of the Persians, and he issued a proclamation through all his kingdom, and that in writing, saying, {#ezra-1-1}
 
@@ -24792,6 +25632,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#ezra-1-11)** All the gold and silver vessels were five thousand four hundred, even all that went up with Sasabasar from the place of transportation, from Babylon to Jerusalem. {#ezra-1-11}
 
 ### Ezra 2
+
+[Open Ezra 2 on its own page](/bible/versions/brenton/text/ezra/2/)
 
 **[1](#ezra-2-1)** And these are the people of the land that went up, of the number of prisoners who were removed, whom Nabuchodonosor king of Babylon carried away to Babylon, and they returned to Juda and Jerusalem, every man to his city; {#ezra-2-1}
 
@@ -24935,6 +25777,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezra 3
 
+[Open Ezra 3 on its own page](/bible/versions/brenton/text/ezra/3/)
+
 **[1](#ezra-3-1)** And the seventh month came on, and the children of Israel were in their cities, and the people assembled as one man at Jerusalem. {#ezra-3-1}
 
 **[2](#ezra-3-2)** Then stood up Jesus the son of Josedec, and his brethren the priests, and Zorobabel the son of Salathiel, and his brethren, and they built the altar of the God of Israel, to offer upon it whole-burnt-offerings, according to the things that were written in the law of Moses the man of God. {#ezra-3-2}
@@ -24962,6 +25806,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#ezra-3-13)** And the people did not distinguish the voice of the glad shout from the voice of the weeping of the people: for the people shouted with a loud voice, and the voice was heard even from afar off. {#ezra-3-13}
 
 ### Ezra 4
+
+[Open Ezra 4 on its own page](/bible/versions/brenton/text/ezra/4/)
 
 **[1](#ezra-4-1)** And they that afflicted Juda and Benjamin heard, that the children of the captivity were building a house to the Lord God of Israel. {#ezra-4-1}
 
@@ -25013,6 +25859,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezra 5
 
+[Open Ezra 5 on its own page](/bible/versions/brenton/text/ezra/5/)
+
 **[1](#ezra-5-1)** And Aggæus the prophet, and Zacharias the son of Addo, prophesied a prophecy to the Jews in Juda and Jerusalem in the name of the God of Israel, even to them. {#ezra-5-1}
 
 **[2](#ezra-5-2)** Then rose up Zorobabel the son of Salathiel, and Jesus the son of Josedec, and began to build the house of God that was in Jerusalem: and with them were the prophets of God assisting them. {#ezra-5-2}
@@ -25048,6 +25896,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#ezra-5-17)** And now, if it seem good to the king, let search be made in the treasure-house of the king at Babylon, that thou mayest know if it be that a decree was made by king Cyrus to build that house of God that was in Jerusalem, and let the king send to us when he has learnt concerning this matter. {#ezra-5-17}
 
 ### Ezra 6
+
+[Open Ezra 6 on its own page](/bible/versions/brenton/text/ezra/6/)
 
 **[1](#ezra-6-1)** Then Darius the king made a decree, and caused a search to be made in the record-offices, where the treasure is stored in Babylon. {#ezra-6-1}
 
@@ -25094,6 +25944,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#ezra-6-22)** And they kept the feast of unleavened bread seven days with gladness, because the Lord made them glad, and he turned the heart of the king of Assyria to them, to strengthen their hands in the works of the house of the God of Israel. {#ezra-6-22}
 
 ### Ezra 7
+
+[Open Ezra 7 on its own page](/bible/versions/brenton/text/ezra/7/)
 
 **[1](#ezra-7-1)** Now after these things, in the reign of Arthasastha king of the Persians, came up Esdras the son of Saraias, the son of Azarias, the son of Chelcias, {#ezra-7-1}
 
@@ -25152,6 +26004,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#ezra-7-28)** and has given me favour in the eyes of the king, and of his councillors, and all the rulers of the king, the exalted ones. And I was strengthened according to the good hand of God upon me, and I gathered chief men of Israel to go up with me. {#ezra-7-28}
 
 ### Ezra 8
+
+[Open Ezra 8 on its own page](/bible/versions/brenton/text/ezra/8/)
 
 **[1](#ezra-8-1)** And these are the heads of their families, the leaders that went up with me in the reign of Arthasastha the king of Babylon. {#ezra-8-1}
 
@@ -25227,6 +26081,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezra 9
 
+[Open Ezra 9 on its own page](/bible/versions/brenton/text/ezra/9/)
+
 **[1](#ezra-9-1)** And when these things were finished, the princes drew near to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands in their abominations, even the Chananite, the Ethite, the Pherezite, the Jebusite, the Ammonite, the Moabite, and the Moserite and the Amorite. {#ezra-9-1}
 
 **[2](#ezra-9-2)** For they have taken of their daughters for themselves and their sons; and the holy seed has passed among the nations of the lands, and the hand of the rulers has been first in this transgression. {#ezra-9-2}
@@ -25258,6 +26114,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#ezra-9-15)** O Lord God of Israel, thou art righteous; for we remain yet escaped, as at this day: behold, we are before thee in our trespasses: for we cannot stand before thee on this account. {#ezra-9-15}
 
 ### Ezra 10
+
+[Open Ezra 10 on its own page](/bible/versions/brenton/text/ezra/10/)
 
 **[1](#ezra-10-1)** So when Esdras had prayed, and when he had confessed, weeping and praying before the house of God, a very great assembly of Israel came together to him, men and women and youths; for the people wept, and wept aloud. {#ezra-10-1}
 
@@ -25349,6 +26207,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezra 11
 
+[Open Ezra 11 on its own page](/bible/versions/brenton/text/ezra/11/)
+
 **[1](#ezra-11-1)** The words of Neemias the son of Chelcia. And it came to pass in the month Chaseleu, of the twentieth year, that I was in Susan the palace. {#ezra-11-1}
 
 **[2](#ezra-11-2)** And Anani, one of my brethren, came, he and some men of Juda; and I asked them concerning those that had escaped, who had been left of the captivity, and concerning Jerusalem. {#ezra-11-2}
@@ -25372,6 +26232,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#ezra-11-11)** Turn not away, I pray thee, O Lord, but let thine ear be attentive to the prayer of thy servant, and to the prayer of thy servants, who desire to fear thy name: and prosper, I pray thee, thy servant this day, and cause him to find mercy in the sight of this man. Now I was the king's cup-bearer. {#ezra-11-11}
 
 ### Ezra 12
+
+[Open Ezra 12 on its own page](/bible/versions/brenton/text/ezra/12/)
 
 **[1](#ezra-12-1)** And it came to pass in the month Nisan of the twentieth year of king Arthasastha, that the wine was before me: and I took the wine, and gave it to the king: and there was not another before him. {#ezra-12-1}
 
@@ -25414,6 +26276,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#ezra-12-20)** And I answered them, and said to them, The God of heaven, he shall prosper us, and we his servants are pure, and we will build: but ye have no part, nor right, nor memorial, in Jerusalem. {#ezra-12-20}
 
 ### Ezra 13
+
+[Open Ezra 13 on its own page](/bible/versions/brenton/text/ezra/13/)
 
 **[1](#ezra-13-1)** Then Eliasub the high priest, and his brethren the priests, rose up, and built the sheep-gate; they sanctified it, and set up the doors of it; even to the tower of the hundred they sanctified it, to the tower of Anameel. {#ezra-13-1}
 
@@ -25491,6 +26355,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezra 14
 
+[Open Ezra 14 on its own page](/bible/versions/brenton/text/ezra/14/)
+
 **[1](#ezra-14-1)** But it came to pass, when Sanaballat and Tobia, and the Arabians, and the Ammanites, heard that the building of the walls of Jerusalem was advancing, and that the breaches began to be stopped, that it appeared very grievous to them. {#ezra-14-1}
 
 **[2](#ezra-14-2)** And all of them assembled together, to come to fight against Jerusalem, and to destroy it utterly. {#ezra-14-2}
@@ -25526,6 +26392,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#ezra-14-17)** And I was there, and the watchmen behind me, and there was not a man of us that put off his garments. {#ezra-14-17}
 
 ### Ezra 15
+
+[Open Ezra 15 on its own page](/bible/versions/brenton/text/ezra/15/)
 
 **[1](#ezra-15-1)** And the cry of the people and their wives was great against their brethren the Jews. {#ezra-15-1}
 
@@ -25567,6 +26435,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezra 16
 
+[Open Ezra 16 on its own page](/bible/versions/brenton/text/ezra/16/)
+
 **[1](#ezra-16-1)** Now it came to pass, when Sanaballat, and Tobias, and Gesam the Arabian, and the rest of our enemies, heard that I had built the wall, and that there was no opening left therein; (but hitherto I had not set up the doors on the gates;) {#ezra-16-1}
 
 **[2](#ezra-16-2)** that Sanaballat and Gesam sent to me, saying, Come and let us meet together in the villages in the plain of Ono. But they were plotting to do me mischief. {#ezra-16-2}
@@ -25606,6 +26476,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#ezra-16-19)** And they reported his words to me, and carried out my words to him: and Tobias sent letters to terrify me. {#ezra-16-19}
 
 ### Ezra 17
+
+[Open Ezra 17 on its own page](/bible/versions/brenton/text/ezra/17/)
 
 **[1](#ezra-17-1)** And it came to pass, when the wall was built, and I had set up the doors, and the porters and the singers and the Levites were appointed, {#ezra-17-1}
 
@@ -25753,6 +26625,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezra 18
 
+[Open Ezra 18 on its own page](/bible/versions/brenton/text/ezra/18/)
+
 **[1](#ezra-18-1)** And the seventh month arrived, and the children of Israel were settled in their cities; and all the people were gathered as one man to the broad place before the water-gate, and they told Esdras the scribe to bring the book of the law of Moses, which the Lord commanded Israel. {#ezra-18-1}
 
 **[2](#ezra-18-2)** So Esdras the priest brought the law before the congregation both of men and women, and every one who had understanding was present to hearken, on the first day of the seventh month. {#ezra-18-2}
@@ -25790,6 +26664,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#ezra-18-18)** And Esdras read in the book of the law of God daily, from the first day even to the last day: and they kept the feast seven days; and on the eighth day a solemn assembly, according to the ordinance. {#ezra-18-18}
 
 ### Ezra 19
+
+[Open Ezra 19 on its own page](/bible/versions/brenton/text/ezra/19/)
 
 **[1](#ezra-19-1)** Now on the twenty-fourth day of this month the children of Israel assembled with fasting, and in sackcloths, and with ashes on their head. {#ezra-19-1}
 
@@ -25866,6 +26742,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[37](#ezra-19-37)** and its produce is abundant for the kings whom thou didst appoint over us because of our sins; and they have dominion over our bodies, and over our cattle, as it pleases them, and we are in great affliction. {#ezra-19-37}
 
 ### Ezra 20
+
+[Open Ezra 20 on its own page](/bible/versions/brenton/text/ezra/20/)
 
 **[1](#ezra-20-1)** And in regard to all these circumstances we make a covenant, and write it, and our princes, our Levites, and our priests, set their seal to it. {#ezra-20-1}
 
@@ -25949,6 +26827,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezra 21
 
+[Open Ezra 21 on its own page](/bible/versions/brenton/text/ezra/21/)
+
 **[1](#ezra-21-1)** And the chiefs of the people dwelt in Jerusalem: and the rest of the people cast lots, to bring one of every ten to dwell in Jerusalem the holy city, and nine parts in the other cities. {#ezra-21-1}
 
 **[2](#ezra-21-2)** And the people blessed all the men that volunteered to dwell in Jerusalem. {#ezra-21-2}
@@ -26004,6 +26884,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[36](#ezra-21-36)** And of the Levites there were divisions to Juda and to Benjamin. {#ezra-21-36}
 
 ### Ezra 22
+
+[Open Ezra 22 on its own page](/bible/versions/brenton/text/ezra/22/)
 
 **[1](#ezra-22-1)** Now these are the priests and the Levites that went up with Zorobabel the son of Salathiel and Jesus: Saraia, Jeremia, Esdra, {#ezra-22-1}
 
@@ -26089,6 +26971,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezra 23
 
+[Open Ezra 23 on its own page](/bible/versions/brenton/text/ezra/23/)
+
 **[1](#ezra-23-1)** In that day they read in the book of Moses in the ears of the people; and it was found written in it, that the Ammonites and Moabites should not enter into the congregation of God for ever; {#ezra-23-1}
 
 **[2](#ezra-23-2)** because they met not the children of Israel with bread and water, but hired Balaam against them to curse them: but our God turned the curse into a blessing. {#ezra-23-2}
@@ -26153,7 +27037,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Job
 
+[Open Job on its own page](/bible/versions/brenton/text/job/)
+
 ### Job 1
+
+[Open Job 1 on its own page](/bible/versions/brenton/text/job/1/)
 
 **[1](#job-1-1)** There was a certain man in the land of Ausis, whose name was Job; and that man was true, blameless, righteous, and godly, abstaining from everything evil. {#job-1-1}
 
@@ -26201,6 +27089,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 2
 
+[Open Job 2 on its own page](/bible/versions/brenton/text/job/2/)
+
 **[1](#job-2-1)** And it came to pass on a certain day, that the angels of God came to stand before the Lord, and the devil came among them to stand before the Lord. {#job-2-1}
 
 **[2](#job-2-2)** And the Lord said to the devil, Whence comest thou? Then the devil said before the Lord, I am come from going through the world, and walking about the whole earth. {#job-2-2}
@@ -26238,6 +27128,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#job-2-13)** and they sat down beside him seven days and seven nights, and no one of them spoke; for they saw that his affliction was dreadful and very great. {#job-2-13}
 
 ### Job 3
+
+[Open Job 3 on its own page](/bible/versions/brenton/text/job/3/)
 
 **[1](#job-3-1)** After this Job opened his mouth, and cursed his day, {#job-3-1}
 
@@ -26293,6 +27185,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 4
 
+[Open Job 4 on its own page](/bible/versions/brenton/text/job/4/)
+
 **[1](#job-4-1)** Then Eliphaz the Thæmanite answered and said, {#job-4-1}
 
 **[2](#job-4-2)** Hast thou been often spoken to in distress? but who shall endure the force of thy words? {#job-4-2}
@@ -26336,6 +27230,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#job-4-21)** For he blows upon them, and they are withered: they have perished for lack of wisdom. {#job-4-21}
 
 ### Job 5
+
+[Open Job 5 on its own page](/bible/versions/brenton/text/job/5/)
 
 **[1](#job-5-1)** But call, if any one will hearken to thee, or if thou shalt see any of the holy angels. {#job-5-1}
 
@@ -26392,6 +27288,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#job-5-27)** Behold, we have thus sought out these matters; these are what we have heard: but do thou reflect with thyself, if thou hast done anything wrong. {#job-5-27}
 
 ### Job 6
+
+[Open Job 6 on its own page](/bible/versions/brenton/text/job/6/)
 
 **[1](#job-6-1)** But Job answered and said, {#job-6-1}
 
@@ -26455,6 +27353,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 7
 
+[Open Job 7 on its own page](/bible/versions/brenton/text/job/7/)
+
 **[1](#job-7-1)** Is not the life of man upon earth a state of trial? and his existence as that of a hireling by the day? {#job-7-1}
 
 **[2](#job-7-2)** Or as a servant that fears his master, and one who has grasped a shadow? or as a hireling waiting for his pay? {#job-7-2}
@@ -26498,6 +27398,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#job-7-21)** Why hast thou not forgotten my iniquity, and purged my sin? but now I shall depart to the earth; and in the morning, I am no more. {#job-7-21}
 
 ### Job 8
+
+[Open Job 8 on its own page](/bible/versions/brenton/text/job/8/)
 
 **[1](#job-8-1)** Then Baldad the Sauchite answered, and said, {#job-8-1}
 
@@ -26544,6 +27446,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#job-8-22)** But their adversaries shall clothe themselves with shame; and the habitation of the ungodly shall perish. {#job-8-22}
 
 ### Job 9
+
+[Open Job 9 on its own page](/bible/versions/brenton/text/job/9/)
 
 **[1](#job-9-1)** Then Job answered and said, {#job-9-1}
 
@@ -26617,6 +27521,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 10
 
+[Open Job 10 on its own page](/bible/versions/brenton/text/job/10/)
+
 **[1](#job-10-1)** Weary in my soul, I will pour my words with groans upon him: I will speak being straitened in the bitterness of my soul. {#job-10-1}
 
 **[2](#job-10-2)** And I will say to the Lord, Do not teach me to be impious; and wherefore hast thou thus judged me? {#job-10-2}
@@ -26663,6 +27569,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 11
 
+[Open Job 11 on its own page](/bible/versions/brenton/text/job/11/)
+
 **[1](#job-11-1)** Then Sophar the Minæan answered and said, {#job-11-1}
 
 **[2](#job-11-2)** He that speaks much, should also hear on the other side: or does the fluent speaker think himself to be righteous? blessed is the short-lived offspring of woman. {#job-11-2}
@@ -26704,6 +27612,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#job-11-20)** But safety shall fail them; for their hope is destruction, and the eyes of the ungodly shall waste away. {#job-11-20}
 
 ### Job 12
+
+[Open Job 12 on its own page](/bible/versions/brenton/text/job/12/)
 
 **[1](#job-12-1)** And Job answered and said, {#job-12-1}
 
@@ -26756,6 +27666,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#job-12-25)** Let them grope in darkness, and let there be no light, and let them wander as a drunken man. {#job-12-25}
 
 ### Job 13
+
+[Open Job 13 on its own page](/bible/versions/brenton/text/job/13/)
 
 **[1](#job-13-1)** Behold, mine eye has seen these things, and mine ear has heard them. {#job-13-1}
 
@@ -26815,6 +27727,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 14
 
+[Open Job 14 on its own page](/bible/versions/brenton/text/job/14/)
+
 **[1](#job-14-1)** For a mortal born of a woman is short-lived, and full of wrath. {#job-14-1}
 
 **[2](#job-14-2)** Or he falls like a flower that has bloomed; and he departs like a shadow, and cannot continue. {#job-14-2}
@@ -26860,6 +27774,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#job-14-22)** But his flesh is in pain, and his soul mourns. {#job-14-22}
 
 ### Job 15
+
+[Open Job 15 on its own page](/bible/versions/brenton/text/job/15/)
 
 **[1](#job-15-1)** Then Eliphaz the Thæmanite answered and said, {#job-15-1}
 
@@ -26933,6 +27849,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 16
 
+[Open Job 16 on its own page](/bible/versions/brenton/text/job/16/)
+
 **[1](#job-16-1)** But Job answered and said, {#job-16-1}
 
 **[2](#job-16-2)** I have heard many such things: poor comforters are ye all. {#job-16-2}
@@ -26979,6 +27897,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 17
 
+[Open Job 17 on its own page](/bible/versions/brenton/text/job/17/)
+
 **[1](#job-17-1)** I perish, carried away by the wind, and I seek for burial, and obtain it not. {#job-17-1}
 
 **[2](#job-17-2)** Weary I intreat; and what have I done? and strangers have stolen my goods. {#job-17-2}
@@ -27012,6 +27932,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#job-17-16)** Will they go down with me to Hades, or shall we go down together to the tomb? {#job-17-16}
 
 ### Job 18
+
+[Open Job 18 on its own page](/bible/versions/brenton/text/job/18/)
 
 **[1](#job-18-1)** Then Baldad the Sauchite answered and said, {#job-18-1}
 
@@ -27056,6 +27978,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#job-18-21)** These are the houses of the unrighteous, and this is the place of them that know not the Lord. {#job-18-21}
 
 ### Job 19
+
+[Open Job 19 on its own page](/bible/versions/brenton/text/job/19/)
 
 **[1](#job-19-1)** Then Job answered and said, {#job-19-1}
 
@@ -27119,6 +28043,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 20
 
+[Open Job 20 on its own page](/bible/versions/brenton/text/job/20/)
+
 **[1](#job-20-1)** Then Sophar the Minæan answered and said, {#job-20-1}
 
 **[2](#job-20-2)** I did not suppose that thou wouldest answer thus: neither do ye understand more than I. {#job-20-2}
@@ -27178,6 +28104,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#job-20-29)** This is the portion of an ungodly man from the Lord, and the possession of his goods appointed him by the all-seeing God. {#job-20-29}
 
 ### Job 21
+
+[Open Job 21 on its own page](/bible/versions/brenton/text/job/21/)
 
 **[1](#job-21-1)** But Job answered and said, {#job-21-1}
 
@@ -27249,6 +28177,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 22
 
+[Open Job 22 on its own page](/bible/versions/brenton/text/job/22/)
+
 **[1](#job-22-1)** Then Eliphaz the Thæmanite answered and said, {#job-22-1}
 
 **[2](#job-22-2)** Is it not the Lord that teaches understanding and knowledge? {#job-22-2}
@@ -27311,6 +28241,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 23
 
+[Open Job 23 on its own page](/bible/versions/brenton/text/job/23/)
+
 **[1](#job-23-1)** Then Job answered and said, {#job-23-1}
 
 **[2](#job-23-2)** Yea, I know that pleading is out of my reach; and his hand has been made heavy upon my groaning. {#job-23-2}
@@ -27346,6 +28278,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#job-23-17)** For I knew not that darkness would come upon me, and thick darkness has covered me before my face. {#job-23-17}
 
 ### Job 24
+
+[Open Job 24 on its own page](/bible/versions/brenton/text/job/24/)
 
 **[1](#job-24-1)** But why have the seasons been hidden from the Lord, {#job-24-1}
 
@@ -27399,6 +28333,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 25
 
+[Open Job 25 on its own page](/bible/versions/brenton/text/job/25/)
+
 **[1](#job-25-1)** Then Baldad the Sauchite answered and said, {#job-25-1}
 
 **[2](#job-25-2)** What beginning or fear is his—even he that makes all things in the highest? {#job-25-2}
@@ -27412,6 +28348,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#job-25-6)** But alas! man is corruption, and the son of man a worm. {#job-25-6}
 
 ### Job 26
+
+[Open Job 26 on its own page](/bible/versions/brenton/text/job/26/)
 
 **[1](#job-26-1)** But Job answered and said, {#job-26-1}
 
@@ -27442,6 +28380,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#job-26-14)** Behold, these are parts of his way; and we will hearken to him at the least intimation of his word: but the strength of his thunder who knows, when he shall employ it? {#job-26-14}
 
 ### Job 27
+
+[Open Job 27 on its own page](/bible/versions/brenton/text/job/27/)
 
 **[1](#job-27-1)** And Job further continued and said in his parable, {#job-27-1}
 
@@ -27490,6 +28430,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#job-27-23)** He shall cause men to clap their hands against them, and shall hiss him out of his place. {#job-27-23}
 
 ### Job 28
+
+[Open Job 28 on its own page](/bible/versions/brenton/text/job/28/)
 
 **[1](#job-28-1)** For there is a place for the silver, whence it comes, and a place for the gold, whence it is refined. {#job-28-1}
 
@@ -27549,6 +28491,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 29
 
+[Open Job 29 on its own page](/bible/versions/brenton/text/job/29/)
+
 **[1](#job-29-1)** And Job continued and said in his parable, {#job-29-1}
 
 **[2](#job-29-2)** Oh that I were as in months past, wherein God preserved me! {#job-29-2}
@@ -27600,6 +28544,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#job-29-25)** I chose out their way, and sat chief, and dwelt as a king in the midst of warriors, as one comforting mourners. {#job-29-25}
 
 ### Job 30
+
+[Open Job 30 on its own page](/bible/versions/brenton/text/job/30/)
 
 **[1](#job-30-1)** But now the youngest have laughed me to scorn, now they reprove me in their turn, whose fathers I set at nought; whom I did not deem worthy to be with my shepherd dogs. {#job-30-1}
 
@@ -27664,6 +28610,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#job-30-31)** My harp also has been turned into mourning, and my song into my weeping. {#job-30-31}
 
 ### Job 31
+
+[Open Job 31 on its own page](/bible/versions/brenton/text/job/31/)
 
 **[1](#job-31-1)** I made a covenant with mine eyes, and I will not think upon a virgin. {#job-31-1}
 
@@ -27747,6 +28695,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 32
 
+[Open Job 32 on its own page](/bible/versions/brenton/text/job/32/)
+
 **[1](#job-32-1)** And his three friends also ceased any longer to answer Job: for Job was righteous before them. {#job-32-1}
 
 **[2](#job-32-2)** Then Elius the son of Barachiel, the Buzite, of the kindred of Ram, of the country of Ausis, was angered: and he was very angry with Job, because he justified himself before the Lord. {#job-32-2}
@@ -27792,6 +28742,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#job-32-22)** For I know not how to respect persons: and if otherwise, even the moths would eat me. {#job-32-22}
 
 ### Job 33
+
+[Open Job 33 on its own page](/bible/versions/brenton/text/job/33/)
 
 **[1](#job-33-1)** Howbeit hear, Job, my words, and hearken to my speech. {#job-33-1}
 
@@ -27860,6 +28812,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[33](#job-33-33)** If not, do thou hear me: be silent, and I will teach thee. {#job-33-33}
 
 ### Job 34
+
+[Open Job 34 on its own page](/bible/versions/brenton/text/job/34/)
 
 **[1](#job-34-1)** And Elius continued, and said, {#job-34-1}
 
@@ -27937,6 +28891,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 35
 
+[Open Job 35 on its own page](/bible/versions/brenton/text/job/35/)
+
 **[1](#job-35-1)** And Elius resumed and said, {#job-35-1}
 
 **[2](#job-35-2)** What is this that thou thinkest to be according to right? who art thou that thou hast said, I am righteous before the Lord? {#job-35-2}
@@ -27968,6 +28924,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#job-35-16)** Yet Job vainly opens his mouth, in ignorance he multiplies words. {#job-35-16}
 
 ### Job 36
+
+[Open Job 36 on its own page](/bible/versions/brenton/text/job/36/)
 
 **[1](#job-36-1)** And Elius further continued, and said, {#job-36-1}
 
@@ -28041,6 +28999,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 37
 
+[Open Job 37 on its own page](/bible/versions/brenton/text/job/37/)
+
 **[1](#job-37-1)** At this also my heart is troubled, and moved out of its place. {#job-37-1}
 
 **[2](#job-37-2)** Hear thou a report by the anger of the Lord's wrath, and a discourse shall come out of his mouth. {#job-37-2}
@@ -28090,6 +29050,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#job-37-24)** Wherefore men shall fear him; and the wise also in heart shall fear him. {#job-37-24}
 
 ### Job 38
+
+[Open Job 38 on its own page](/bible/versions/brenton/text/job/38/)
 
 **[1](#job-38-1)** And after Elius had ceased from speaking, the Lord spoke to Job through the whirlwind and clouds, saying, {#job-38-1}
 
@@ -28175,6 +29137,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 39
 
+[Open Job 39 on its own page](/bible/versions/brenton/text/job/39/)
+
 **[1](#job-39-1)** Say if thou knowest the time of the bringing forth of the wild goats of the rock, and if thou hast marked the calving of the hinds: {#job-39-1}
 
 **[2](#job-39-2)** and if thou hast numbered the full months of their being with young, and if thou hast relieved their pangs: {#job-39-2}
@@ -28236,6 +29200,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[30](#job-39-30)** And his young ones roll themselves in blood, and wherever the carcases may be, immediately they are found. {#job-39-30}
 
 ### Job 40
+
+[Open Job 40 on its own page](/bible/versions/brenton/text/job/40/)
 
 **[1](#job-40-1)** And the Lord God answered Job, and said, {#job-40-1}
 
@@ -28303,6 +29269,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 41
 
+[Open Job 41 on its own page](/bible/versions/brenton/text/job/41/)
+
 **[1](#job-41-1)** Hast thou not seen him? and hast thou not wondered at the things said of him? {#job-41-1}
 
 **[2](#job-41-2)** Dost thou not fear because preparation has been made by me? for who is there that resists me? {#job-41-2}
@@ -28357,6 +29325,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Job 42
 
+[Open Job 42 on its own page](/bible/versions/brenton/text/job/42/)
+
 **[1](#job-42-1)** Then Job answered and said to the Lord, {#job-42-1}
 
 **[2](#job-42-2)** I know that thou canst do all things, and nothing is impossible with thee. {#job-42-2}
@@ -28403,7 +29373,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Psalm
 
+[Open Psalm on its own page](/bible/versions/brenton/text/psalm/)
+
 ### Psalm 1
+
+[Open Psalm 1 on its own page](/bible/versions/brenton/text/psalm/1/)
 
 **[1](#psalm-1-1)** Blessed is the man who has not walked in the counsel of the ungodly, and has not stood in the way of sinners, and has not sat in the seat of evil men. {#psalm-1-1}
 
@@ -28418,6 +29392,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#psalm-1-6)** For the Lord knows the way of the righteous; but the way of the ungodly shall perish. {#psalm-1-6}
 
 ### Psalm 2
+
+[Open Psalm 2 on its own page](/bible/versions/brenton/text/psalm/2/)
 
 **[1](#psalm-2-1)** Wherefore did the heathen rage, and the nations imagine vain things? {#psalm-2-1}
 
@@ -28445,6 +29421,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 3
 
+[Open Psalm 3 on its own page](/bible/versions/brenton/text/psalm/3/)
+
 **[1](#psalm-3-1)** A Psalm of David, when he fled from the presence of his son Abessalom. {#psalm-3-1}
 
 **[2](#psalm-3-2)** O Lord, why are they that afflict me multiplied? many rise up against me. {#psalm-3-2}
@@ -28465,6 +29443,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 4
 
+[Open Psalm 4 on its own page](/bible/versions/brenton/text/psalm/4/)
+
 **[1](#psalm-4-1)** For the end, a Song of David among the Psalms. {#psalm-4-1}
 
 **[2](#psalm-4-2)** When I called upon him, the God of my righteousness heard me: thou hast made room for me in tribulation; pity me, and hearken to my prayer. {#psalm-4-2}
@@ -28484,6 +29464,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#psalm-4-9)** I will both lie down in peace and sleep: for thou, Lord, only hast caused me to dwell securely. {#psalm-4-9}
 
 ### Psalm 5
+
+[Open Psalm 5 on its own page](/bible/versions/brenton/text/psalm/5/)
 
 **[1](#psalm-5-1)** For the end, a Psalm of David, concerning her that inherits. {#psalm-5-1}
 
@@ -28513,6 +29495,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 6
 
+[Open Psalm 6 on its own page](/bible/versions/brenton/text/psalm/6/)
+
 **[1](#psalm-6-1)** For the end, a Psalm of David among the Hymns for the eighth. {#psalm-6-1}
 
 **[2](#psalm-6-2)** O Lord, rebuke me not in thy wrath, neither chasten me in thine anger. {#psalm-6-2}
@@ -28536,6 +29520,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#psalm-6-11)** Let all mine enemies be put to shame and sore troubled: let them be turned back and grievously put to shame speedily. {#psalm-6-11}
 
 ### Psalm 7
+
+[Open Psalm 7 on its own page](/bible/versions/brenton/text/psalm/7/)
 
 **[1](#psalm-7-1)** A Psalm of David, which he sang to the Lord because of the words of Chusi the Benjamite. {#psalm-7-1}
 
@@ -28575,6 +29561,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 8
 
+[Open Psalm 8 on its own page](/bible/versions/brenton/text/psalm/8/)
+
 **[1](#psalm-8-1)** For the end, concerning the wine-presses, a Psalm of David. {#psalm-8-1}
 
 **[2](#psalm-8-2)** O Lord, our Lord, how wonderful is thy name in all the earth! for thy magnificence is exalted above the heavens. {#psalm-8-2}
@@ -28596,6 +29584,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#psalm-8-10)** O Lord our Lord, how wonderful is thy name in all the earth! {#psalm-8-10}
 
 ### Psalm 9
+
+[Open Psalm 9 on its own page](/bible/versions/brenton/text/psalm/9/)
 
 **[1](#psalm-9-1)** For the end, a Psalm of David, concerning the secrets of the Son. {#psalm-9-1}
 
@@ -28677,6 +29667,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 10
 
+[Open Psalm 10 on its own page](/bible/versions/brenton/text/psalm/10/)
+
 **[1](#psalm-10-1)** For the end, a Psalm of David. In the Lord I have put my trust: how will ye say to my soul, Flee to the mountains as a sparrow? {#psalm-10-1}
 
 **[2](#psalm-10-2)** For behold the sinners have bent their bow, they have prepared their arrows for the quiver, to shoot privily at the upright in heart. {#psalm-10-2}
@@ -28692,6 +29684,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[7](#psalm-10-7)** For the Lord is righteous, and loves righteousness; his face beholds uprightness. {#psalm-10-7}
 
 ### Psalm 11
+
+[Open Psalm 11 on its own page](/bible/versions/brenton/text/psalm/11/)
 
 **[1](#psalm-11-1)** For the end, a Psalm of David, upon the eighth. {#psalm-11-1}
 
@@ -28713,6 +29707,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 12
 
+[Open Psalm 12 on its own page](/bible/versions/brenton/text/psalm/12/)
+
 **[1](#psalm-12-1)** For the end, a Psalm of David. {#psalm-12-1}
 
 **[2](#psalm-12-2)** How long, O Lord, wilt thou forget me? for ever? how long wilt thou turn away thy face from me? {#psalm-12-2}
@@ -28726,6 +29722,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#psalm-12-6)** But I have hoped in thy mercy; my heart shall exult in thy salvation. I will sing to the Lord who has dealt bountifully with me, and I will sing psalms to the name of the Lord most high. {#psalm-12-6}
 
 ### Psalm 13
+
+[Open Psalm 13 on its own page](/bible/versions/brenton/text/psalm/13/)
 
 **[1](#psalm-13-1)** For the end, a Psalm of David. The fool has said in his heart, There is no God. They have corrupted themselves, and become abominable in their devices; there is none that does goodness, there is not even so much as one. {#psalm-13-1}
 
@@ -28743,6 +29741,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 14
 
+[Open Psalm 14 on its own page](/bible/versions/brenton/text/psalm/14/)
+
 **[1](#psalm-14-1)** A Psalm of David. O Lord, who shall sojourn in thy tabernacle? and who shall dwell in thy holy mountain? {#psalm-14-1}
 
 **[2](#psalm-14-2)** He that walks blameless, and works righteousness, who speaks truth in his heart. {#psalm-14-2}
@@ -28754,6 +29754,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[5](#psalm-14-5)** He has not lent his money on usury, and has not received bribes against the innocent. He that does these things shall never be moved. {#psalm-14-5}
 
 ### Psalm 15
+
+[Open Psalm 15 on its own page](/bible/versions/brenton/text/psalm/15/)
 
 **[1](#psalm-15-1)** A writing of David. Keep me, O Lord; for I have hoped in thee. {#psalm-15-1}
 
@@ -28778,6 +29780,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#psalm-15-11)** Thou hast made known to me the ways of life; thou wilt fill me with joy with thy countenance: at thy right hand there are delights for ever. {#psalm-15-11}
 
 ### Psalm 16
+
+[Open Psalm 16 on its own page](/bible/versions/brenton/text/psalm/16/)
 
 **[1](#psalm-16-1)** A Prayer of David. Hearken, O Lord of my righteousness, attend to my petition; give ear to my prayer not uttered with deceitful lips. {#psalm-16-1}
 
@@ -28810,6 +29814,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#psalm-16-15)** But I shall appear in righteousness before thy face: I shall be satisfied when thy glory appears. {#psalm-16-15}
 
 ### Psalm 17
+
+[Open Psalm 17 on its own page](/bible/versions/brenton/text/psalm/17/)
 
 **[1](#psalm-17-1)** For the end, a Psalm of David the servant of the Lord; the words which he spoke to the Lord, even the words of this Song, in the day in which the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul: and he said: {#psalm-17-1}
 
@@ -28915,6 +29921,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 18
 
+[Open Psalm 18 on its own page](/bible/versions/brenton/text/psalm/18/)
+
 **[1](#psalm-18-1)** For the end, a Psalm of David. {#psalm-18-1}
 
 **[2](#psalm-18-2)** The heavens declare the glory of God; and the firmament proclaims the work of his hands. {#psalm-18-2}
@@ -28947,6 +29955,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 19
 
+[Open Psalm 19 on its own page](/bible/versions/brenton/text/psalm/19/)
+
 **[1](#psalm-19-1)** For the end, a Psalm of David. {#psalm-19-1}
 
 **[2](#psalm-19-2)** The Lord hear thee in the day of trouble; the name of the God of Jacob defend thee. {#psalm-19-2}
@@ -28968,6 +29978,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#psalm-19-10)** O Lord, save the king: and hear us in whatever day we call upon thee. {#psalm-19-10}
 
 ### Psalm 20
+
+[Open Psalm 20 on its own page](/bible/versions/brenton/text/psalm/20/)
 
 **[1](#psalm-20-1)** For the end, a Psalm of David. {#psalm-20-1}
 
@@ -28998,6 +30010,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#psalm-20-14)** Be thou exalted, O Lord, in thy strength: we will sing and praise thy mighty acts. {#psalm-20-14}
 
 ### Psalm 21
+
+[Open Psalm 21 on its own page](/bible/versions/brenton/text/psalm/21/)
 
 **[1](#psalm-21-1)** For the end, concerning the morning aid, a Psalm of David. {#psalm-21-1}
 
@@ -29065,6 +30079,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 22
 
+[Open Psalm 22 on its own page](/bible/versions/brenton/text/psalm/22/)
+
 **[1](#psalm-22-1)** A Psalm of David. The Lord tends me as a shepherd, and I shall want nothing. {#psalm-22-1}
 
 **[2](#psalm-22-2)** In a place of green grass, there he has made me dwell: he has nourished me by the water of rest. {#psalm-22-2}
@@ -29078,6 +30094,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#psalm-22-6)** Thy mercy also shall follow me all the days of my life: and my dwelling shall be in the house of the Lord for a very long time. {#psalm-22-6}
 
 ### Psalm 23
+
+[Open Psalm 23 on its own page](/bible/versions/brenton/text/psalm/23/)
 
 **[1](#psalm-23-1)** A Psalm for David on the first day of the week. The earth is the Lord's and the fulness thereof; the world, and all that dwell in it. {#psalm-23-1}
 
@@ -29100,6 +30118,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#psalm-23-10)** Who is this king of glory? The Lord of hosts, he is this king of glory. {#psalm-23-10}
 
 ### Psalm 24
+
+[Open Psalm 24 on its own page](/bible/versions/brenton/text/psalm/24/)
 
 **[1](#psalm-24-1)** A Psalm of David. To thee, O Lord, have I lifted up my soul. {#psalm-24-1}
 
@@ -29147,6 +30167,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 25
 
+[Open Psalm 25 on its own page](/bible/versions/brenton/text/psalm/25/)
+
 **[1](#psalm-25-1)** A Psalm of David. Judge me, O Lord; for I have walked in my innocence: and hoping in the Lord I shall not be moved. {#psalm-25-1}
 
 **[2](#psalm-25-2)** Prove me, O Lord, and try me; purify as with fire my reins and my heart. {#psalm-25-2}
@@ -29172,6 +30194,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#psalm-25-12)** My foot stands in an even place: in the congregations will I bless thee, O Lord. {#psalm-25-12}
 
 ### Psalm 26
+
+[Open Psalm 26 on its own page](/bible/versions/brenton/text/psalm/26/)
 
 **[1](#psalm-26-1)** A Psalm of David, before he was anointed. The Lord is my light and my Saviour; whom shall I fear? the Lord is the defender of my life; of whom shall I be afraid? {#psalm-26-1}
 
@@ -29203,6 +30227,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 27
 
+[Open Psalm 27 on its own page](/bible/versions/brenton/text/psalm/27/)
+
 **[1](#psalm-27-1)** A Psalm of David. To thee, O Lord, have I cried; my God, be not silent toward me: lest thou be silent toward me, and so I should be likened to them that go down to the pit. {#psalm-27-1}
 
 **[2](#psalm-27-2)** Hearken to the voice of my supplication, when I pray to thee, when I lift up my hands toward thy holy temple. {#psalm-27-2}
@@ -29222,6 +30248,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#psalm-27-9)** Save thy people, and bless thine inheritance: and take care of them, and lift them up for ever. {#psalm-27-9}
 
 ### Psalm 28
+
+[Open Psalm 28 on its own page](/bible/versions/brenton/text/psalm/28/)
 
 **[1](#psalm-28-1)** A Psalm of David on the occasion of the solemn assembly of the Tabernacle. Bring to the Lord, ye sons of God, bring to the Lord young rams; bring to the Lord glory and honour. {#psalm-28-1}
 
@@ -29246,6 +30274,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#psalm-28-11)** The Lord will give strength to his people; the Lord will bless his people with peace. {#psalm-28-11}
 
 ### Psalm 29
+
+[Open Psalm 29 on its own page](/bible/versions/brenton/text/psalm/29/)
 
 **[1](#psalm-29-1)** For the end, a Psalm and Song at the dedication of the house of David. {#psalm-29-1}
 
@@ -29274,6 +30304,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#psalm-29-13)** that my glory may sing praise to thee, and I may not be pierced with sorrow. O Lord my God, I will give thanks to thee for ever. {#psalm-29-13}
 
 ### Psalm 30
+
+[Open Psalm 30 on its own page](/bible/versions/brenton/text/psalm/30/)
 
 **[1](#psalm-30-1)** For the end, a Psalm of David, an utterance of extreme fear. {#psalm-30-1}
 
@@ -29327,6 +30359,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 31
 
+[Open Psalm 31 on its own page](/bible/versions/brenton/text/psalm/31/)
+
 **[1](#psalm-31-1)** A Psalm of instruction by David. Blessed are they whose transgressions are forgiven, and whose sins are covered. {#psalm-31-1}
 
 **[2](#psalm-31-2)** Blessed is the man to whom the Lord will not impute sin, and in whose mouth there is no guile. {#psalm-31-2}
@@ -29350,6 +30384,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#psalm-31-11)** Be glad in the Lord, and exult, ye righteous: and glory, all ye that are upright in heart. {#psalm-31-11}
 
 ### Psalm 32
+
+[Open Psalm 32 on its own page](/bible/versions/brenton/text/psalm/32/)
 
 **[1](#psalm-32-1)** A Psalm of David. Rejoice in the Lord, ye righteous; praise becomes the upright. {#psalm-32-1}
 
@@ -29396,6 +30432,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#psalm-32-22)** Let thy mercy, O Lord, be upon us, according as we have hoped in thee. {#psalm-32-22}
 
 ### Psalm 33
+
+[Open Psalm 33 on its own page](/bible/versions/brenton/text/psalm/33/)
 
 **[1](#psalm-33-1)** A Psalm of David, when he changed his countenance before Abimelech; and he let him go, and he departed. {#psalm-33-1}
 
@@ -29444,6 +30482,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#psalm-33-23)** The Lord will redeem the souls of his servants: and none of those that hope in him shall go wrong. {#psalm-33-23}
 
 ### Psalm 34
+
+[Open Psalm 34 on its own page](/bible/versions/brenton/text/psalm/34/)
 
 **[1](#psalm-34-1)** A Psalm of David. Judge thou, O Lord, them that injure me, fight against them that fight against me. {#psalm-34-1}
 
@@ -29503,6 +30543,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 35
 
+[Open Psalm 35 on its own page](/bible/versions/brenton/text/psalm/35/)
+
 **[1](#psalm-35-1)** For the end, by David the servant of the Lord. {#psalm-35-1}
 
 **[2](#psalm-35-2)** The transgressor, that he may sin, says within himself, that there is no fear of God before his eyes. {#psalm-35-2}
@@ -29530,6 +30572,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#psalm-35-13)** There have all the workers of iniquity fallen: they are cast out, and shall not be able to stand. {#psalm-35-13}
 
 ### Psalm 36
+
+[Open Psalm 36 on its own page](/bible/versions/brenton/text/psalm/36/)
 
 **[1](#psalm-36-1)** A Psalm of David. Fret not thyself because of evil-doers, neither be envious of them that do iniquity. {#psalm-36-1}
 
@@ -29613,6 +30657,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 37
 
+[Open Psalm 37 on its own page](/bible/versions/brenton/text/psalm/37/)
+
 **[1](#psalm-37-1)** A Psalm of David for remembrance concerning the Sabbath-day. {#psalm-37-1}
 
 **[2](#psalm-37-2)** O Lord, rebuke me not in thy wrath, neither chasten me in thine anger. {#psalm-37-2}
@@ -29661,6 +30707,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 38
 
+[Open Psalm 38 on its own page](/bible/versions/brenton/text/psalm/38/)
+
 **[1](#psalm-38-1)** For the end, a Song of David, to Idithun. {#psalm-38-1}
 
 **[2](#psalm-38-2)** I said, I will take heed to my ways, that I sin not with my tongue: I set a guard on my mouth, while the sinner stood in my presence. {#psalm-38-2}
@@ -29690,6 +30738,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#psalm-38-14)** Spare me, that I may be refreshed, before I depart, and be no more. {#psalm-38-14}
 
 ### Psalm 39
+
+[Open Psalm 39 on its own page](/bible/versions/brenton/text/psalm/39/)
 
 **[1](#psalm-39-1)** For the end, a Psalm of David. {#psalm-39-1}
 
@@ -29729,6 +30779,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 40
 
+[Open Psalm 40 on its own page](/bible/versions/brenton/text/psalm/40/)
+
 **[1](#psalm-40-1)** For the end, a Psalm of David. {#psalm-40-1}
 
 **[2](#psalm-40-2)** Blessed is the man who thinks on the poor and needy: the Lord shall deliver him in an evil day. {#psalm-40-2}
@@ -29759,6 +30811,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 41
 
+[Open Psalm 41 on its own page](/bible/versions/brenton/text/psalm/41/)
+
 **[1](#psalm-41-1)** For the end, a Psalm for instruction, for the sons of Core. {#psalm-41-1}
 
 **[2](#psalm-41-2)** As the hart earnestly desires the fountains of water, so my soul earnestly longs for thee, O God. {#psalm-41-2}
@@ -29785,6 +30839,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 42
 
+[Open Psalm 42 on its own page](/bible/versions/brenton/text/psalm/42/)
+
 **[1](#psalm-42-1)** A Psalm of David. Judge me, O God, and plead my cause, against an ungodly nation: deliver me from the unjust and crafty man. {#psalm-42-1}
 
 **[2](#psalm-42-2)** For thou, O God, art my strength: wherefore hast thou cast me off? and why do I go sad of countenance, while the enemy oppresses me? {#psalm-42-2}
@@ -29796,6 +30852,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[5](#psalm-42-5)** Wherefore art thou very sad, O my soul? and wherefore dost thou trouble me? Hope in God; for I will give thanks to him, who is the health of my countenance, and my God. {#psalm-42-5}
 
 ### Psalm 43
+
+[Open Psalm 43 on its own page](/bible/versions/brenton/text/psalm/43/)
 
 **[1](#psalm-43-1)** For the end, a Psalm for instruction, for the sons of Core. {#psalm-43-1}
 
@@ -29853,6 +30911,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 44
 
+[Open Psalm 44 on its own page](/bible/versions/brenton/text/psalm/44/)
+
 **[1](#psalm-44-1)** For the end, for alternate strains by the sons of Core; for instruction, a Song concerning the beloved. {#psalm-44-1}
 
 **[2](#psalm-44-2)** My heart has uttered a good matter: I declare my works to the king: my tongue is the pen of a quick writer. {#psalm-44-2}
@@ -29891,6 +30951,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 45
 
+[Open Psalm 45 on its own page](/bible/versions/brenton/text/psalm/45/)
+
 **[1](#psalm-45-1)** For the end, for the sons of Core; a Psalm concerning secret things. {#psalm-45-1}
 
 **[2](#psalm-45-2)** God is our refuge and strength, a help in the afflictions that have come heavily upon us. {#psalm-45-2}
@@ -29917,6 +30979,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 46
 
+[Open Psalm 46 on its own page](/bible/versions/brenton/text/psalm/46/)
+
 **[1](#psalm-46-1)** For the end, a Psalm for the sons of Core. {#psalm-46-1}
 
 **[2](#psalm-46-2)** Clap your hands, all ye nations; shout to God with a voice of exultation. {#psalm-46-2}
@@ -29938,6 +31002,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#psalm-46-10)** The rulers of the people are assembled with the God of Abraam: for God's mighty ones of the earth have been greatly exalted. {#psalm-46-10}
 
 ### Psalm 47
+
+[Open Psalm 47 on its own page](/bible/versions/brenton/text/psalm/47/)
 
 **[1](#psalm-47-1)** A Psalm of praise for the sons of Core on the second day of the week. {#psalm-47-1}
 
@@ -29970,6 +31036,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#psalm-47-15)** For this is our God for ever and ever: he will be our guide for evermore. {#psalm-47-15}
 
 ### Psalm 48
+
+[Open Psalm 48 on its own page](/bible/versions/brenton/text/psalm/48/)
 
 **[1](#psalm-48-1)** For the end, a Psalm for the sons of Core. {#psalm-48-1}
 
@@ -30014,6 +31082,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#psalm-48-21)** Man that is in honour, understands not: he is compared to the senseless cattle, and is like them. {#psalm-48-21}
 
 ### Psalm 49
+
+[Open Psalm 49 on its own page](/bible/versions/brenton/text/psalm/49/)
 
 **[1](#psalm-49-1)** A Psalm for Asaph. The God of gods, the Lord, has spoken, and called the earth from the rising of the sun to the going down thereof. {#psalm-49-1}
 
@@ -30063,6 +31133,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 50
 
+[Open Psalm 50 on its own page](/bible/versions/brenton/text/psalm/50/)
+
 **[1](#psalm-50-1)** For the end, a Psalm of David, {#psalm-50-1}
 
 **[2](#psalm-50-2)** when Nathan the prophet came to him, when he had gone in to Bersabee. {#psalm-50-2}
@@ -30107,6 +31179,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 51
 
+[Open Psalm 51 on its own page](/bible/versions/brenton/text/psalm/51/)
+
 **[1](#psalm-51-1)** For the end, a Psalm of instruction by David, {#psalm-51-1}
 
 **[2](#psalm-51-2)** when Doec the Idumean came and told Saul, and said to him, David is gone to the house of Abimelech. {#psalm-51-2}
@@ -30131,6 +31205,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 52
 
+[Open Psalm 52 on its own page](/bible/versions/brenton/text/psalm/52/)
+
 **[1](#psalm-52-1)** For the end, a Psalm of David upon Maeleth, of instruction. {#psalm-52-1}
 
 **[2](#psalm-52-2)** The fool has said in his heart, There is no God. They have corrupted themselves, and become abominable in iniquities: there is none that does good. {#psalm-52-2}
@@ -30146,6 +31222,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[7](#psalm-52-7)** Who will bring the salvation of Israel out of Sion? When the Lord turns the captivity of his people, Jacob shall exult, and Israel shall be glad. {#psalm-52-7}
 
 ### Psalm 53
+
+[Open Psalm 53 on its own page](/bible/versions/brenton/text/psalm/53/)
 
 **[1](#psalm-53-1)** For the end, among the Hymns of instruction by David, {#psalm-53-1}
 
@@ -30166,6 +31244,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#psalm-53-9)** For thou hast delivered me out of all affliction, and mine eye has seen my desire upon mine enemies. {#psalm-53-9}
 
 ### Psalm 54
+
+[Open Psalm 54 on its own page](/bible/versions/brenton/text/psalm/54/)
 
 **[1](#psalm-54-1)** For the end, among Hymns of instruction by David. {#psalm-54-1}
 
@@ -30217,6 +31297,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 55
 
+[Open Psalm 55 on its own page](/bible/versions/brenton/text/psalm/55/)
+
 **[1](#psalm-55-1)** For the end, concerning the people that were removed from the sanctuary, by David for a memorial, when the Philistines caught him in Geth. {#psalm-55-1}
 
 **[2](#psalm-55-2)** Have mercy upon me, O God; for man has trodden me down; all the day long he warring has afflicted me. {#psalm-55-2}
@@ -30247,6 +31329,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 56
 
+[Open Psalm 56 on its own page](/bible/versions/brenton/text/psalm/56/)
+
 **[1](#psalm-56-1)** For the end. Destroy not: by David, for a memorial, when he fled from the presence of Saul to the cave. {#psalm-56-1}
 
 **[2](#psalm-56-2)** Have mercy, upon me, O God, have mercy upon me: for my soul has trusted in thee: and in the shadow of thy wings will I hope, until the iniquity have passed away. {#psalm-56-2}
@@ -30273,6 +31357,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 57
 
+[Open Psalm 57 on its own page](/bible/versions/brenton/text/psalm/57/)
+
 **[1](#psalm-57-1)** For the end. Destroy not: by David, for a memorial. {#psalm-57-1}
 
 **[2](#psalm-57-2)** If ye do indeed speak righteousness, then do ye judge rightly, ye sons of men. {#psalm-57-2}
@@ -30298,6 +31384,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#psalm-57-12)** And a man shall say, Verily then there is a reward for the righteous: verily there is a God that judges them in the earth. {#psalm-57-12}
 
 ### Psalm 58
+
+[Open Psalm 58 on its own page](/bible/versions/brenton/text/psalm/58/)
 
 **[1](#psalm-58-1)** For the end. Destroy not: by David for a memorial, when Saul sent, and watched his house to kill him. {#psalm-58-1}
 
@@ -30337,6 +31425,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 59
 
+[Open Psalm 59 on its own page](/bible/versions/brenton/text/psalm/59/)
+
 **[1](#psalm-59-1)** For the end, for them that shall yet be changed; for an inscription by David for instruction, {#psalm-59-1}
 
 **[2](#psalm-59-2)** when he had burned Mesopotamia of Syria, and Syria Sobal, and Joab had returned and smitten in the valley of salt twelve thousand. {#psalm-59-2}
@@ -30367,6 +31457,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 60
 
+[Open Psalm 60 on its own page](/bible/versions/brenton/text/psalm/60/)
+
 **[1](#psalm-60-1)** For the end, among the Hymns of David. {#psalm-60-1}
 
 **[2](#psalm-60-2)** O God, hearken to my petition; attend to my prayer. {#psalm-60-2}
@@ -30386,6 +31478,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#psalm-60-9)** So will I sing to thy name for ever and ever, that I may daily perform my vows. {#psalm-60-9}
 
 ### Psalm 61
+
+[Open Psalm 61 on its own page](/bible/versions/brenton/text/psalm/61/)
 
 **[1](#psalm-61-1)** For the end, a Psalm of David for Idithun. {#psalm-61-1}
 
@@ -30415,6 +31509,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 62
 
+[Open Psalm 62 on its own page](/bible/versions/brenton/text/psalm/62/)
+
 **[1](#psalm-62-1)** A Psalm of David, when he was in the wilderness of Idumea. {#psalm-62-1}
 
 **[2](#psalm-62-2)** O God, my God, I cry to thee early; my soul has thirsted for thee: how often has my flesh longed after thee, in a barren and trackless and dry land! {#psalm-62-2}
@@ -30441,6 +31537,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 63
 
+[Open Psalm 63 on its own page](/bible/versions/brenton/text/psalm/63/)
+
 **[1](#psalm-63-1)** For the end, a Psalm of David. {#psalm-63-1}
 
 **[2](#psalm-63-2)** Hear my prayer, O God, when I make my petition to thee; deliver my soul from fear of the enemy. {#psalm-63-2}
@@ -30464,6 +31562,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#psalm-63-11)** The righteous shall rejoice in the Lord, and hope on him, and all the upright in heart shall be praised. {#psalm-63-11}
 
 ### Psalm 64
+
+[Open Psalm 64 on its own page](/bible/versions/brenton/text/psalm/64/)
 
 **[1](#psalm-64-1)** For the end, a Psalm and Song of David. {#psalm-64-1}
 
@@ -30494,6 +31594,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#psalm-64-14)** The rams of the flock are clothed with wool, and the valleys shall abound in corn; they shall cry aloud, yea they shall sing hymns. {#psalm-64-14}
 
 ### Psalm 65
+
+[Open Psalm 65 on its own page](/bible/versions/brenton/text/psalm/65/)
 
 **[1](#psalm-65-1)** For the end, a Song of a Psalm of resurrection. Shout unto God, all the earth. {#psalm-65-1}
 
@@ -30537,6 +31639,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 66
 
+[Open Psalm 66 on its own page](/bible/versions/brenton/text/psalm/66/)
+
 **[1](#psalm-66-1)** For the end, a Psalm of David among the Hymns. {#psalm-66-1}
 
 **[2](#psalm-66-2)** God be merciful to us, and bless us; and cause his face to shine upon us. Pause. {#psalm-66-2}
@@ -30554,6 +31658,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#psalm-66-8)** Let God bless us; and let all the ends of the earth fear him. {#psalm-66-8}
 
 ### Psalm 67
+
+[Open Psalm 67 on its own page](/bible/versions/brenton/text/psalm/67/)
 
 **[1](#psalm-67-1)** For the end, a Psalm of a Song by David. {#psalm-67-1}
 
@@ -30628,6 +31734,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[36](#psalm-67-36)** God is wonderful in his holy places, the God of Israel: he will give power and strength to his people: blessed be God. {#psalm-67-36}
 
 ### Psalm 68
+
+[Open Psalm 68 on its own page](/bible/versions/brenton/text/psalm/68/)
 
 **[1](#psalm-68-1)** For the end, a Psalm of David, for alternate strains. {#psalm-68-1}
 
@@ -30705,6 +31813,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 69
 
+[Open Psalm 69 on its own page](/bible/versions/brenton/text/psalm/69/)
+
 **[1](#psalm-69-1)** For the end, by David for a remembrance, that the Lord may save me. {#psalm-69-1}
 
 **[2](#psalm-69-2)** Draw nigh, O God, to my help. {#psalm-69-2}
@@ -30718,6 +31828,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#psalm-69-6)** But I am poor and needy; O God, help me: thou art my helper and deliverer, O Lord, delay not. {#psalm-69-6}
 
 ### Psalm 70
+
+[Open Psalm 70 on its own page](/bible/versions/brenton/text/psalm/70/)
 
 **[1](#psalm-70-1)** By David, a Psalm sung by the sons of Jonadab, and the first that were taken captive. O Lord, I have hoped in thee: let me never be put to shame. {#psalm-70-1}
 
@@ -30769,6 +31881,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 71
 
+[Open Psalm 71 on its own page](/bible/versions/brenton/text/psalm/71/)
+
 **[1](#psalm-71-1)** For Solomon. O God, give thy judgment to the king, and thy righteousness to the king's son; {#psalm-71-1}
 
 **[2](#psalm-71-2)** that he may judge thy people with righteousness, and thy poor with judgment. {#psalm-71-2}
@@ -30810,6 +31924,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#psalm-71-20)** The hymns of David the son of Jessæ are ended. {#psalm-71-20}
 
 ### Psalm 72
+
+[Open Psalm 72 on its own page](/bible/versions/brenton/text/psalm/72/)
 
 **[1](#psalm-72-1)** A Psalm for Asaph. How good is God to Israel, to the upright in heart! {#psalm-72-1}
 
@@ -30869,6 +31985,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 73
 
+[Open Psalm 73 on its own page](/bible/versions/brenton/text/psalm/73/)
+
 **[1](#psalm-73-1)** A Psalm of instruction for Asaph. Wherefore hast thou rejected us, O God, for ever? wherefore is thy wrath kindled against the sheep of thy pasture? {#psalm-73-1}
 
 **[2](#psalm-73-2)** Remember thy congregation which thou hast purchased from the beginning; thou didst ransom the rod of thine inheritance; this mount Sion wherein thou hast dwelt. {#psalm-73-2}
@@ -30917,6 +32035,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 74
 
+[Open Psalm 74 on its own page](/bible/versions/brenton/text/psalm/74/)
+
 **[1](#psalm-74-1)** For the end, Destroy not, a Psalm of a Song for Asaph. {#psalm-74-1}
 
 **[2](#psalm-74-2)** We will give thanks to thee, O God, we will give thanks, and call upon thy name: I will declare all thy wonderful works. {#psalm-74-2}
@@ -30940,6 +32060,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#psalm-74-11)** And I will break all the horns of sinners; but the horns of the righteous one shall be exalted. {#psalm-74-11}
 
 ### Psalm 75
+
+[Open Psalm 75 on its own page](/bible/versions/brenton/text/psalm/75/)
 
 **[1](#psalm-75-1)** For the end, among the Hymns, a Psalm for Asaph; a Song for the Assyrian. {#psalm-75-1}
 
@@ -30968,6 +32090,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#psalm-75-13)** and that takes away the spirits of princes; to him that is terrible among the kings of the earth. {#psalm-75-13}
 
 ### Psalm 76
+
+[Open Psalm 76 on its own page](/bible/versions/brenton/text/psalm/76/)
 
 **[1](#psalm-76-1)** For the end, for Idithun, a Psalm of Asaph. {#psalm-76-1}
 
@@ -31012,6 +32136,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#psalm-76-21)** Thou didst guide thy people as sheep by the hand of Moses and Aaron. {#psalm-76-21}
 
 ### Psalm 77
+
+[Open Psalm 77 on its own page](/bible/versions/brenton/text/psalm/77/)
 
 **[1](#psalm-77-1)** A Psalm of instruction for Asaph. Give heed, O my people, to my law: incline your ear to the words of my mouth. {#psalm-77-1}
 
@@ -31159,6 +32285,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 78
 
+[Open Psalm 78 on its own page](/bible/versions/brenton/text/psalm/78/)
+
 **[1](#psalm-78-1)** A Psalm for Asaph. O God, the heathen are come into thine inheritance; they have polluted thy holy temple; they have made Jerusalem a storehouse of fruits. {#psalm-78-1}
 
 **[2](#psalm-78-2)** They have given the dead bodies of thy servants to be food for the birds of the sky, the flesh of thy holy ones for the wild beasts of the earth. {#psalm-78-2}
@@ -31186,6 +32314,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#psalm-78-13)** For we are thy people and the sheep of thy pasture; we will give thee thanks for ever; we will declare thy praise throughout all generations. {#psalm-78-13}
 
 ### Psalm 79
+
+[Open Psalm 79 on its own page](/bible/versions/brenton/text/psalm/79/)
 
 **[1](#psalm-79-1)** For the end, for alternate strains, a testimony for Asaph, a Psalm concerning the Assyrian. {#psalm-79-1}
 
@@ -31229,6 +32359,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 80
 
+[Open Psalm 80 on its own page](/bible/versions/brenton/text/psalm/80/)
+
 **[1](#psalm-80-1)** For the end, a Psalm for Asaph, concerning the wine-presses. {#psalm-80-1}
 
 **[2](#psalm-80-2)** Rejoice ye in God our helper; shout aloud to the God of Jacob. {#psalm-80-2}
@@ -31265,6 +32397,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 81
 
+[Open Psalm 81 on its own page](/bible/versions/brenton/text/psalm/81/)
+
 **[1](#psalm-81-1)** A Psalm for Asaph. God stands in the assembly of gods; and in the midst of them will judge gods. {#psalm-81-1}
 
 **[2](#psalm-81-2)** How long will ye judge unrighteously, and accept the persons of sinners? Pause. {#psalm-81-2}
@@ -31282,6 +32416,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#psalm-81-8)** Arise, O God, judge the earth: for thou shalt inherit all nations. {#psalm-81-8}
 
 ### Psalm 82
+
+[Open Psalm 82 on its own page](/bible/versions/brenton/text/psalm/82/)
 
 **[1](#psalm-82-1)** A Song of a Psalm for Asaph. {#psalm-82-1}
 
@@ -31323,6 +32459,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 83
 
+[Open Psalm 83 on its own page](/bible/versions/brenton/text/psalm/83/)
+
 **[1](#psalm-83-1)** For the end, a Psalm for the sons of Core, concerning the wine-presses. {#psalm-83-1}
 
 **[2](#psalm-83-2)** How amiable are thy tabernacles, O Lord of hosts! {#psalm-83-2}
@@ -31350,6 +32488,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#psalm-83-13)** O Lord of hosts, blessed is the man that trusts in thee. {#psalm-83-13}
 
 ### Psalm 84
+
+[Open Psalm 84 on its own page](/bible/versions/brenton/text/psalm/84/)
 
 **[1](#psalm-84-1)** For the end, a Psalm for the sons of Core. {#psalm-84-1}
 
@@ -31380,6 +32520,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#psalm-84-14)** Righteousness shall go before him; and shall set his steps in the way. {#psalm-84-14}
 
 ### Psalm 85
+
+[Open Psalm 85 on its own page](/bible/versions/brenton/text/psalm/85/)
 
 **[1](#psalm-85-1)** A Prayer of David. O Lord, incline thine ear, and hearken to me; for I am poor and needy. {#psalm-85-1}
 
@@ -31417,6 +32559,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 86
 
+[Open Psalm 86 on its own page](/bible/versions/brenton/text/psalm/86/)
+
 **[1](#psalm-86-1)** A Psalm of a Song for the sons of Core. His foundations are in the holy mountains. {#psalm-86-1}
 
 **[2](#psalm-86-2)** The Lord loves the gates of Sion, more than all the tabernacles of Jacob. {#psalm-86-2}
@@ -31432,6 +32576,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[7](#psalm-86-7)** The dwelling of all within thee is as the dwelling of those that rejoice. {#psalm-86-7}
 
 ### Psalm 87
+
+[Open Psalm 87 on its own page](/bible/versions/brenton/text/psalm/87/)
 
 **[1](#psalm-87-1)** A song of a Psalm for the sons of Core for the end, upon Maeleth for responsive strains, of instruction for Æman the Israelite. {#psalm-87-1}
 
@@ -31472,6 +32618,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#psalm-87-19)** Thou hast put far from me every friend, and mine acquaintances because of my wretchedness. {#psalm-87-19}
 
 ### Psalm 88
+
+[Open Psalm 88 on its own page](/bible/versions/brenton/text/psalm/88/)
 
 **[1](#psalm-88-1)** A Psalm of instruction for Ætham the Israelite. {#psalm-88-1}
 
@@ -31581,6 +32729,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 89
 
+[Open Psalm 89 on its own page](/bible/versions/brenton/text/psalm/89/)
+
 **[1](#psalm-89-1)** A Prayer of Moses the man of God. Lord, thou hast been our refuge in all generations. {#psalm-89-1}
 
 **[2](#psalm-89-2)** Before the mountains existed, and before the earth and the world were formed, even from age to age, Thou art. {#psalm-89-2}
@@ -31617,6 +32767,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 90
 
+[Open Psalm 90 on its own page](/bible/versions/brenton/text/psalm/90/)
+
 **[1](#psalm-90-1)** Praise of a Song, by David. He that dwells in the help of the Highest, shall sojourn under the shelter of the God of heaven. {#psalm-90-1}
 
 **[2](#psalm-90-2)** He shall say to the Lord, Thou art my helper and my refuge: my God; I will hope in him. {#psalm-90-2}
@@ -31650,6 +32802,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#psalm-90-16)** I will satisfy him with length of days, and shew him my salvation. {#psalm-90-16}
 
 ### Psalm 91
+
+[Open Psalm 91 on its own page](/bible/versions/brenton/text/psalm/91/)
 
 **[1](#psalm-91-1)** A Psalm of a Song for the Sabbath-day. {#psalm-91-1}
 
@@ -31685,6 +32839,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 92
 
+[Open Psalm 92 on its own page](/bible/versions/brenton/text/psalm/92/)
+
 **[1](#psalm-92-1)** For the day before the Sabbath, when the land was first inhabited, the praise of a Song by David. The Lord reigns; he has clothed himself with honour: the Lord has clothed and girded himself with strength; for he has established the world, which shall not be moved. {#psalm-92-1}
 
 **[2](#psalm-92-2)** Thy throne is prepared of old: thou art from everlasting. {#psalm-92-2}
@@ -31696,6 +32852,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[5](#psalm-92-5)** Thy testimonies are made very sure: holiness becomes thine house, O Lord, for ever. {#psalm-92-5}
 
 ### Psalm 93
+
+[Open Psalm 93 on its own page](/bible/versions/brenton/text/psalm/93/)
 
 **[1](#psalm-93-1)** A Psalm of David for the fourth day of the week. The Lord is a God of vengeance; the God of vengeance has declared himself. {#psalm-93-1}
 
@@ -31745,6 +32903,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 94
 
+[Open Psalm 94 on its own page](/bible/versions/brenton/text/psalm/94/)
+
 **[1](#psalm-94-1)** The praise of a Song by David. Come, let us exult in the Lord; let us make a joyful noise to God our Saviour. {#psalm-94-1}
 
 **[2](#psalm-94-2)** Let us come before his presence with thanksgiving, and make a joyful noise to him with psalms. {#psalm-94-2}
@@ -31768,6 +32928,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#psalm-94-11)** So I sware in my wrath, They shall not enter into my rest. {#psalm-94-11}
 
 ### Psalm 95
+
+[Open Psalm 95 on its own page](/bible/versions/brenton/text/psalm/95/)
 
 **[1](#psalm-95-1)** When the house was built after the Captivity, a Song by David. Sing to the Lord a new song; sing to the Lord, all the earth. {#psalm-95-1}
 
@@ -31797,6 +32959,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 96
 
+[Open Psalm 96 on its own page](/bible/versions/brenton/text/psalm/96/)
+
 **[1](#psalm-96-1)** For David, when his land is established. The Lord reigns, let the earth exult, let many islands rejoice. {#psalm-96-1}
 
 **[2](#psalm-96-2)** Cloud and darkness are round about him; righteousness and judgment are the establishment of his throne. {#psalm-96-2}
@@ -31823,6 +32987,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 97
 
+[Open Psalm 97 on its own page](/bible/versions/brenton/text/psalm/97/)
+
 **[1](#psalm-97-1)** A Psalm of David. Sing to the Lord a new song; for the Lord has wrought wonderful works, his right hand, and his holy arm, have wrought salvation for him. {#psalm-97-1}
 
 **[2](#psalm-97-2)** The Lord has made known his salvation, he has revealed his righteousness in the sight of the nations. {#psalm-97-2}
@@ -31842,6 +33008,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#psalm-97-9)** For he is come to judge the earth; he shall judge the world in righteousness, and the nations in uprightness. {#psalm-97-9}
 
 ### Psalm 98
+
+[Open Psalm 98 on its own page](/bible/versions/brenton/text/psalm/98/)
 
 **[1](#psalm-98-1)** A Psalm of David. The Lord reigns;—let the people rage; it is he that sits upon the cherubs, let the earth be moved. {#psalm-98-1}
 
@@ -31863,6 +33031,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 99
 
+[Open Psalm 99 on its own page](/bible/versions/brenton/text/psalm/99/)
+
 **[1](#psalm-99-1)** A Psalm for Thanksgiving. Make a joyful noise to the Lord, all the earth. {#psalm-99-1}
 
 **[2](#psalm-99-2)** Serve the Lord with gladness; come before his presence with exultation. {#psalm-99-2}
@@ -31874,6 +33044,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[5](#psalm-99-5)** For the Lord is good, his mercy is for ever; and his truth endures to generation and generation. {#psalm-99-5}
 
 ### Psalm 100
+
+[Open Psalm 100 on its own page](/bible/versions/brenton/text/psalm/100/)
 
 **[1](#psalm-100-1)** A Psalm of David. I will sing to thee, O Lord, of mercy and judgment; I will sing a psalm, {#psalm-100-1}
 
@@ -31892,6 +33064,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#psalm-100-8)** Early did I slay all the sinners of the land, that I might destroy out of the city of the Lord all that work iniquity. {#psalm-100-8}
 
 ### Psalm 101
+
+[Open Psalm 101 on its own page](/bible/versions/brenton/text/psalm/101/)
 
 **[1](#psalm-101-1)** A Prayer for the Poor; when he is deeply afflicted, and pours out his supplication before the Lord. {#psalm-101-1}
 
@@ -31953,6 +33127,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 102
 
+[Open Psalm 102 on its own page](/bible/versions/brenton/text/psalm/102/)
+
 **[1](#psalm-102-1)** A Psalm of David. Bless the Lord, O my soul; and all that is within me, bless his holy name. {#psalm-102-1}
 
 **[2](#psalm-102-2)** Bless the Lord, O my soul, and forget not all his praises: {#psalm-102-2}
@@ -31998,6 +33174,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#psalm-102-22)** Bless the Lord, all his works, in every place of his dominion: bless the Lord, O my soul. {#psalm-102-22}
 
 ### Psalm 103
+
+[Open Psalm 103 on its own page](/bible/versions/brenton/text/psalm/103/)
 
 **[1](#psalm-103-1)** A Psalm of David. Bless the Lord, O my soul. O Lord my God, thou art very great; thou hast clothed thyself with praise and honour: {#psalm-103-1}
 
@@ -32070,6 +33248,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[35](#psalm-103-35)** Let the sinners fail from off the earth, and transgressors, so that they shall be no more. Bless the Lord, O my soul. {#psalm-103-35}
 
 ### Psalm 104
+
+[Open Psalm 104 on its own page](/bible/versions/brenton/text/psalm/104/)
 
 **[1](#psalm-104-1)** Alleluia. Give thanks to the Lord, and call upon his name; declare his works among the heathen. {#psalm-104-1}
 
@@ -32162,6 +33342,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[45](#psalm-104-45)** that they might keep his ordinances, and diligently seek his law. {#psalm-104-45}
 
 ### Psalm 105
+
+[Open Psalm 105 on its own page](/bible/versions/brenton/text/psalm/105/)
 
 **[1](#psalm-105-1)** Alleluia. Give thanks to the Lord; for he is good: for his mercy endures for ever. {#psalm-105-1}
 
@@ -32261,6 +33443,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 106
 
+[Open Psalm 106 on its own page](/bible/versions/brenton/text/psalm/106/)
+
 **[1](#psalm-106-1)** Alleluia. Give thanks to the Lord, for he is good; for his mercy endures for ever. {#psalm-106-1}
 
 **[2](#psalm-106-2)** Let them say so who have been redeemed by the Lord, whom he has redeemed from the hand of the enemy; {#psalm-106-2}
@@ -32349,6 +33533,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 107
 
+[Open Psalm 107 on its own page](/bible/versions/brenton/text/psalm/107/)
+
 **[1](#psalm-107-1)** Song of a Psalm by David. {#psalm-107-1}
 
 **[2](#psalm-107-2)** O God, my heart is ready, my heart is ready; I will sing and sing psalms with my glory. {#psalm-107-2}
@@ -32378,6 +33564,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#psalm-107-14)** Through God we shall do valiantly; and he will bring to nought our enemies. {#psalm-107-14}
 
 ### Psalm 108
+
+[Open Psalm 108 on its own page](/bible/versions/brenton/text/psalm/108/)
 
 **[1](#psalm-108-1)** For the end, a Psalm of David. O God, pass not over my praise in silence; {#psalm-108-1}
 
@@ -32443,6 +33631,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 109
 
+[Open Psalm 109 on its own page](/bible/versions/brenton/text/psalm/109/)
+
 **[1](#psalm-109-1)** A Psalm of David. The Lord said to my Lord, Sit thou on my right hand, until I make thine enemies thy footstool. {#psalm-109-1}
 
 **[2](#psalm-109-2)** The Lord shall send out a rod of power for thee out of Sion: rule thou in the midst of thine enemies. {#psalm-109-2}
@@ -32458,6 +33648,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[7](#psalm-109-7)** He shall drink of the brook in the way; therefore shall he lift up the head. {#psalm-109-7}
 
 ### Psalm 110
+
+[Open Psalm 110 on its own page](/bible/versions/brenton/text/psalm/110/)
 
 **[1](#psalm-110-1)** Alleluia. I will give thee thanks, O Lord, with my whole heart, in the council of the upright, and in the congregation. {#psalm-110-1}
 
@@ -32481,6 +33673,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 111
 
+[Open Psalm 111 on its own page](/bible/versions/brenton/text/psalm/111/)
+
 **[1](#psalm-111-1)** Alleluia. Blessed is the man that fears the Lord: he will delight greatly in his commandments. {#psalm-111-1}
 
 **[2](#psalm-111-2)** His seed shall be mighty in the earth: the generation of the upright shall be blessed. {#psalm-111-2}
@@ -32503,6 +33697,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 112
 
+[Open Psalm 112 on its own page](/bible/versions/brenton/text/psalm/112/)
+
 **[1](#psalm-112-1)** Alleluia. Praise the Lord, ye servants of his, praise the name of the Lord. {#psalm-112-1}
 
 **[2](#psalm-112-2)** Let the name of the Lord be blessed, from this present time and for ever. {#psalm-112-2}
@@ -32522,6 +33718,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#psalm-112-9)** who settles the barren woman in a house, as a mother rejoicing over children. {#psalm-112-9}
 
 ### Psalm 113
+
+[Open Psalm 113 on its own page](/bible/versions/brenton/text/psalm/113/)
 
 **[1](#psalm-113-1)** Alleluia. At the going forth of Israel from Egypt, of the house of Jacob from a barbarous people, {#psalm-113-1}
 
@@ -32577,6 +33775,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 114
 
+[Open Psalm 114 on its own page](/bible/versions/brenton/text/psalm/114/)
+
 **[1](#psalm-114-1)** Alleluia. I am well pleased, because the Lord will hearken to the voice of my supplication. {#psalm-114-1}
 
 **[2](#psalm-114-2)** Because he has inclined his ear to me, therefore will I call upon him while I live. {#psalm-114-2}
@@ -32596,6 +33796,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#psalm-114-9)** I shall be well-pleasing before the Lord in the land of the living. {#psalm-114-9}
 
 ### Psalm 115
+
+[Open Psalm 115 on its own page](/bible/versions/brenton/text/psalm/115/)
 
 **[1](#psalm-115-1)** Alleluia. I believed, wherefore I have spoken: but I was greatly afflicted. {#psalm-115-1}
 
@@ -32619,11 +33821,15 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 116
 
+[Open Psalm 116 on its own page](/bible/versions/brenton/text/psalm/116/)
+
 **[1](#psalm-116-1)** Alleluia. Praise the Lord, all ye nations: praise him, all ye peoples. {#psalm-116-1}
 
 **[2](#psalm-116-2)** For his mercy has been abundant toward us: and the truth of the Lord endures for ever. {#psalm-116-2}
 
 ### Psalm 117
+
+[Open Psalm 117 on its own page](/bible/versions/brenton/text/psalm/117/)
 
 **[1](#psalm-117-1)** Alleluia. Give thanks to the Lord; for he is good: for his mercy endures for ever. {#psalm-117-1}
 
@@ -32684,6 +33890,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#psalm-117-29)** Give thanks to the Lord; for he is good: for his mercy endures for ever. {#psalm-117-29}
 
 ### Psalm 118
+
+[Open Psalm 118 on its own page](/bible/versions/brenton/text/psalm/118/)
 
 **[1](#psalm-118-1)** Alleluia. Blessed are the blameless in the way, who walk in the law of the Lord. {#psalm-118-1}
 
@@ -33039,6 +34247,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 119
 
+[Open Psalm 119 on its own page](/bible/versions/brenton/text/psalm/119/)
+
 **[1](#psalm-119-1)** A Song of Degrees. In mine affliction I cried to the Lord, and he hearkened to me. {#psalm-119-1}
 
 **[2](#psalm-119-2)** Deliver my soul, O Lord, from unjust lips, and from a deceitful tongue. {#psalm-119-2}
@@ -33054,6 +34264,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[7](#psalm-119-7)** I was peaceable among them that hated peace; when I spoke to them, they warred against me without a cause. {#psalm-119-7}
 
 ### Psalm 120
+
+[Open Psalm 120 on its own page](/bible/versions/brenton/text/psalm/120/)
 
 **[1](#psalm-120-1)** A Song of Degrees. I lifted up mine eyes to the mountains, whence my help shall come. {#psalm-120-1}
 
@@ -33072,6 +34284,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#psalm-120-8)** The Lord shall keep thy coming in, and thy going out, from henceforth and even for ever. {#psalm-120-8}
 
 ### Psalm 121
+
+[Open Psalm 121 on its own page](/bible/versions/brenton/text/psalm/121/)
 
 **[1](#psalm-121-1)** A Song of Degrees. I was glad when they said to me, Let us go into the house of the Lord. {#psalm-121-1}
 
@@ -33093,6 +34307,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 122
 
+[Open Psalm 122 on its own page](/bible/versions/brenton/text/psalm/122/)
+
 **[1](#psalm-122-1)** A Song of Degrees. Unto thee who dwellest in heaven have I lifted up mine eyes. {#psalm-122-1}
 
 **[2](#psalm-122-2)** Behold, as the eyes of servants are directed to the hands of their masters, and as the eyes of a maid-servant to the hands of her mistress; so our eyes are directed to the Lord our God, until he have mercy upon us. {#psalm-122-2}
@@ -33102,6 +34318,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[4](#psalm-122-4)** Yea, our soul has been exceedingly filled with it: let the reproach be to them that are at ease, and contempt to the proud. {#psalm-122-4}
 
 ### Psalm 123
+
+[Open Psalm 123 on its own page](/bible/versions/brenton/text/psalm/123/)
 
 **[1](#psalm-123-1)** A Song of Degrees. If it had not been that the Lord was among us, let Israel now say; {#psalm-123-1}
 
@@ -33121,6 +34339,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 124
 
+[Open Psalm 124 on its own page](/bible/versions/brenton/text/psalm/124/)
+
 **[1](#psalm-124-1)** A Song of Degrees. They that trust in the Lord shall be as mount Sion: he that dwells in Jerusalem shall never be moved. {#psalm-124-1}
 
 **[2](#psalm-124-2)** The mountains are round about her, and so the Lord is round about his people, from henceforth and even for ever. {#psalm-124-2}
@@ -33132,6 +34352,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[5](#psalm-124-5)** But them that turn aside to crooked ways the Lord will lead away with the workers of iniquity: but peace shall be upon Israel. {#psalm-124-5}
 
 ### Psalm 125
+
+[Open Psalm 125 on its own page](/bible/versions/brenton/text/psalm/125/)
 
 **[1](#psalm-125-1)** A Song of Degrees. When the Lord turned the captivity of Sion, we became as comforted ones. {#psalm-125-1}
 
@@ -33147,6 +34369,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 126
 
+[Open Psalm 126 on its own page](/bible/versions/brenton/text/psalm/126/)
+
 **[1](#psalm-126-1)** A Song of Degrees. Except the Lord build the house, they that build labour in vain: except the Lord keep the city, the watchman watches in vain. {#psalm-126-1}
 
 **[2](#psalm-126-2)** It is vain for you to rise early: ye rise up after resting, ye that eat the bread of grief; while he gives sleep to his beloved. {#psalm-126-2}
@@ -33158,6 +34382,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[5](#psalm-126-5)** Blessed is the man who shall satisfy his desire with them: they shall not be ashamed when they shall speak to their enemies in the gates. {#psalm-126-5}
 
 ### Psalm 127
+
+[Open Psalm 127 on its own page](/bible/versions/brenton/text/psalm/127/)
 
 **[1](#psalm-127-1)** A Song of Degrees. Blessed are all they that fear the Lord; who walk in his ways. {#psalm-127-1}
 
@@ -33172,6 +34398,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#psalm-127-6)** And mayest thou see thy children's children. Peace be upon Israel. {#psalm-127-6}
 
 ### Psalm 128
+
+[Open Psalm 128 on its own page](/bible/versions/brenton/text/psalm/128/)
 
 **[1](#psalm-128-1)** A Song of Degrees. Many a time have they warred against me from my youth, let Israel now say: {#psalm-128-1}
 
@@ -33191,6 +34419,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 129
 
+[Open Psalm 129 on its own page](/bible/versions/brenton/text/psalm/129/)
+
 **[1](#psalm-129-1)** A Song of Degrees. Out of the depths have I cried to thee, O Lord. {#psalm-129-1}
 
 **[2](#psalm-129-2)** O Lord, hearken to my voice; let thine ears be attentive to the voice of my supplication. {#psalm-129-2}
@@ -33209,6 +34439,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 130
 
+[Open Psalm 130 on its own page](/bible/versions/brenton/text/psalm/130/)
+
 **[1](#psalm-130-1)** A Song of Degrees. O Lord, my heart is not exalted, neither have mine eyes been haughtily raised: neither have I exercised myself in great matters, nor in things too wonderful for me. {#psalm-130-1}
 
 **[2](#psalm-130-2)** I shall have sinned if I have not been humble, but have exalted my soul: according to the relation of a weaned child to his mother, so wilt thou recompense my soul. {#psalm-130-2}
@@ -33216,6 +34448,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[3](#psalm-130-3)** Let Israel hope in the Lord, from henceforth and for ever. {#psalm-130-3}
 
 ### Psalm 131
+
+[Open Psalm 131 on its own page](/bible/versions/brenton/text/psalm/131/)
 
 **[1](#psalm-131-1)** A Song of Degrees. Lord, remember David, and all his meekness: {#psalm-131-1}
 
@@ -33255,6 +34489,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 132
 
+[Open Psalm 132 on its own page](/bible/versions/brenton/text/psalm/132/)
+
 **[1](#psalm-132-1)** A Song of Degrees. See now! what is so good, or what so pleasant, as for brethren to dwell together? {#psalm-132-1}
 
 **[2](#psalm-132-2)** It is as ointment on the head, that ran down to the beard, even the beard of Aaron; that ran down to the fringe of his clothing. {#psalm-132-2}
@@ -33263,6 +34499,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 133
 
+[Open Psalm 133 on its own page](/bible/versions/brenton/text/psalm/133/)
+
 **[1](#psalm-133-1)** A Song of Degrees. Behold now, bless ye the Lord, all the servants of the Lord, who stand in the house of the Lord, in the courts of the house of our God. {#psalm-133-1}
 
 **[2](#psalm-133-2)** Lift up your hands by night in the sanctuaries, and bless the Lord. {#psalm-133-2}
@@ -33270,6 +34508,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[3](#psalm-133-3)** May the Lord, who made heaven and earth, bless thee out of Sion. {#psalm-133-3}
 
 ### Psalm 134
+
+[Open Psalm 134 on its own page](/bible/versions/brenton/text/psalm/134/)
 
 **[1](#psalm-134-1)** Alleluia. Praise ye the name of the Lord; praise the Lord, ye his servants, {#psalm-134-1}
 
@@ -33314,6 +34554,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#psalm-134-21)** Blessed in Sion be the Lord, who dwells in Jerusalem. {#psalm-134-21}
 
 ### Psalm 135
+
+[Open Psalm 135 on its own page](/bible/versions/brenton/text/psalm/135/)
 
 **[1](#psalm-135-1)** Alleluia. Give thanks to the Lord: for he is good: for his mercy endures for ever. {#psalm-135-1}
 
@@ -33369,6 +34611,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 136
 
+[Open Psalm 136 on its own page](/bible/versions/brenton/text/psalm/136/)
+
 **[1](#psalm-136-1)** For David, a Psalm of Jeremias. By the rivers of Babylon, there we sat; and wept when we remembered Sion. {#psalm-136-1}
 
 **[2](#psalm-136-2)** We hung our harps on the willows in the midst of it. {#psalm-136-2}
@@ -33389,6 +34633,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 137
 
+[Open Psalm 137 on its own page](/bible/versions/brenton/text/psalm/137/)
+
 **[1](#psalm-137-1)** A Psalm for David, of Aggæus and Zacharias. I will give thee thanks, O Lord, with my whole heart; and I will sing psalms to thee before the angels; for thou hast heard all the words of my mouth. {#psalm-137-1}
 
 **[2](#psalm-137-2)** I will worship toward thy holy temple, and give thanks to thy name, on account of thy mercy and thy truth; for thou hast magnified thy holy name above every thing. {#psalm-137-2}
@@ -33406,6 +34652,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#psalm-137-8)** O Lord, thou shalt recompense them on my behalf: thy mercy, O Lord, endures for ever: overlook not the works of thine hands. {#psalm-137-8}
 
 ### Psalm 138
+
+[Open Psalm 138 on its own page](/bible/versions/brenton/text/psalm/138/)
 
 **[1](#psalm-138-1)** For the end, a Psalm of David. O Lord, thou hast proved me, and known me. {#psalm-138-1}
 
@@ -33457,6 +34705,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 139
 
+[Open Psalm 139 on its own page](/bible/versions/brenton/text/psalm/139/)
+
 **[1](#psalm-139-1)** For the end, a Psalm of David. {#psalm-139-1}
 
 **[2](#psalm-139-2)** Rescue me, O Lord, from the evil man; deliver me from the unjust man. {#psalm-139-2}
@@ -33487,6 +34737,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 140
 
+[Open Psalm 140 on its own page](/bible/versions/brenton/text/psalm/140/)
+
 **[1](#psalm-140-1)** A Psalm of David. O Lord, I have cried to thee; hear me: attend to the voice of my supplication, when I cry to thee. {#psalm-140-1}
 
 **[2](#psalm-140-2)** Let my prayer be set forth before thee as incense; the lifting up of my hands as an evening sacrifice. {#psalm-140-2}
@@ -33509,6 +34761,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 141
 
+[Open Psalm 141 on its own page](/bible/versions/brenton/text/psalm/141/)
+
 **[1](#psalm-141-1)** A Psalm of instruction for David, when he was in the cave,—a Prayer. {#psalm-141-1}
 
 **[2](#psalm-141-2)** I cried to the Lord with my voice; with my voice I made supplication to the Lord. {#psalm-141-2}
@@ -33526,6 +34780,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#psalm-141-8)** Bring my soul out of prison, that I may give thanks to thy name, O Lord; the righteous shall wait for me, until thou recompense me. {#psalm-141-8}
 
 ### Psalm 142
+
+[Open Psalm 142 on its own page](/bible/versions/brenton/text/psalm/142/)
 
 **[1](#psalm-142-1)** A Psalm of David, when his son pursued him. O Lord, attend to my prayer: hearken to my supplication in thy truth; hear me in thy righteousness. {#psalm-142-1}
 
@@ -33552,6 +34808,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#psalm-142-12)** And in thy mercy thou wilt destroy mine enemies, and wilt destroy all those that afflict my soul; for I am thy servant. {#psalm-142-12}
 
 ### Psalm 143
+
+[Open Psalm 143 on its own page](/bible/versions/brenton/text/psalm/143/)
 
 **[1](#psalm-143-1)** A Psalm of David concerning Goliad. Blessed be the Lord my God, who instructs my hands for battle, and my fingers for war. {#psalm-143-1}
 
@@ -33584,6 +34842,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#psalm-143-15)** Men bless the people to whom this lot belongs, but blessed is the people whose God is the Lord. {#psalm-143-15}
 
 ### Psalm 144
+
+[Open Psalm 144 on its own page](/bible/versions/brenton/text/psalm/144/)
 
 **[1](#psalm-144-1)** David's Psalm of praise. I will exalt thee, my God, my king; and I will bless thy name for ever and ever. {#psalm-144-1}
 
@@ -33631,6 +34891,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 145
 
+[Open Psalm 145 on its own page](/bible/versions/brenton/text/psalm/145/)
+
 **[1](#psalm-145-1)** Alleluia, a Psalm of Aggæus and Zacharias. My soul, praise the Lord. {#psalm-145-1}
 
 **[2](#psalm-145-2)** While I live will I praise the Lord: I will sing praises to my God as long as I exist. {#psalm-145-2}
@@ -33652,6 +34914,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#psalm-145-10)** The Lord shall reign for ever, even thy God, O Sion, to all generations. {#psalm-145-10}
 
 ### Psalm 146
+
+[Open Psalm 146 on its own page](/bible/versions/brenton/text/psalm/146/)
 
 **[1](#psalm-146-1)** Alleluia, a Psalm of Aggæus and Zacharias. Praise ye the Lord: for psalmody is a good thing; let praise be sweetly sung to our God. {#psalm-146-1}
 
@@ -33677,6 +34941,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 147
 
+[Open Psalm 147 on its own page](/bible/versions/brenton/text/psalm/147/)
+
 **[1](#psalm-147-1)** Alleluia, a Psalm of Aggæus and Zacharias. Praise the Lord, O Jerusalem; praise thy God, O Sion. {#psalm-147-1}
 
 **[2](#psalm-147-2)** For he has strengthened the bars of thy gates; he has blessed thy children within thee. {#psalm-147-2}
@@ -33696,6 +34962,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#psalm-147-9)** He has not done so to any other nation; and he has not shewn them his judgments. {#psalm-147-9}
 
 ### Psalm 148
+
+[Open Psalm 148 on its own page](/bible/versions/brenton/text/psalm/148/)
 
 **[1](#psalm-148-1)** Alleluia, a Psalm of Aggæus and Zacharias. Praise ye the Lord from the heavens: praise him in the highest. {#psalm-148-1}
 
@@ -33727,6 +34995,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 149
 
+[Open Psalm 149 on its own page](/bible/versions/brenton/text/psalm/149/)
+
 **[1](#psalm-149-1)** Alleluia. Sing to the Lord a new song: his praise is in the assembly of the saints. {#psalm-149-1}
 
 **[2](#psalm-149-2)** Let Israel rejoice in him that made him; and let the children of Sion exult in their king. {#psalm-149-2}
@@ -33747,6 +35017,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Psalm 150
 
+[Open Psalm 150 on its own page](/bible/versions/brenton/text/psalm/150/)
+
 **[1](#psalm-150-1)** Alleluia. Praise God in his holy places: praise him in the firmament of his power. {#psalm-150-1}
 
 **[2](#psalm-150-2)** Praise him on account of his mighty acts: praise him according to his abundant greatness. {#psalm-150-2}
@@ -33760,6 +35032,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#psalm-150-6)** Let every thing that has breath praise the Lord. {#psalm-150-6}
 
 ### Psalm 151
+
+[Open Psalm 151 on its own page](/bible/versions/brenton/text/psalm/151/)
 
 **[1](#psalm-151-1)** This Psalm is a genuine one of David, though supernumerary, composed when he fought in single combat with Goliad. I was small among my brethren, and youngest in my father's house: I tended my father's sheep. {#psalm-151-1}
 
@@ -33777,7 +35051,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Proverbs
 
+[Open Proverbs on its own page](/bible/versions/brenton/text/proverbs/)
+
 ### Proverbs 1
+
+[Open Proverbs 1 on its own page](/bible/versions/brenton/text/proverbs/1/)
 
 **[1](#proverbs-1-1)** The Proverbs of Solomon son of David, who reigned in Israel; {#proverbs-1-1}
 
@@ -33845,6 +35123,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 2
 
+[Open Proverbs 2 on its own page](/bible/versions/brenton/text/proverbs/2/)
+
 **[1](#proverbs-2-1)** My son, if thou wilt receive the utterance of my commandment, and hide it with thee; {#proverbs-2-1}
 
 **[2](#proverbs-2-2)** thine ear shall hearken to wisdom; thou shalt also apply thine heart to understanding, and shalt apply it to the instruction of thy son. {#proverbs-2-2}
@@ -33890,6 +35170,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#proverbs-2-22)** The paths of the ungodly shall perish out of the earth, and transgressors shall be driven away from it. {#proverbs-2-22}
 
 ### Proverbs 3
+
+[Open Proverbs 3 on its own page](/bible/versions/brenton/text/proverbs/3/)
 
 **[1](#proverbs-3-1)** My son, forget not my laws; but let thine heart keep my words: {#proverbs-3-1}
 
@@ -33967,6 +35249,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 4
 
+[Open Proverbs 4 on its own page](/bible/versions/brenton/text/proverbs/4/)
+
 **[1](#proverbs-4-1)** Hear, ye children, the instruction of a father, and attend to know understanding. {#proverbs-4-1}
 
 **[2](#proverbs-4-2)** For I give you a good gift; forsake ye not my law. {#proverbs-4-2}
@@ -34025,6 +35309,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 5
 
+[Open Proverbs 5 on its own page](/bible/versions/brenton/text/proverbs/5/)
+
 **[1](#proverbs-5-1)** My son, attend to my wisdom, and apply thine ear to my words; {#proverbs-5-1}
 
 **[2](#proverbs-5-2)** that thou mayest keep good understanding, and the discretion of my lips gives thee a charge. Give no heed to a worthless woman; {#proverbs-5-2}
@@ -34072,6 +35358,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#proverbs-5-23)** Such a man dies with the uninstructed; and he is cast forth from the abundance of his own substance, and has perished through folly. {#proverbs-5-23}
 
 ### Proverbs 6
+
+[Open Proverbs 6 on its own page](/bible/versions/brenton/text/proverbs/6/)
 
 **[1](#proverbs-6-1)** My son, if thou become surety for thy friend, thou shalt deliver thine hand to an enemy. {#proverbs-6-1}
 
@@ -34153,6 +35441,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 7
 
+[Open Proverbs 7 on its own page](/bible/versions/brenton/text/proverbs/7/)
+
 **[1](#proverbs-7-1)** My son, keep my words, and hide with thee my commandments. {#proverbs-7-1}
 
 **[1a](#proverbs-7-1a)** My son, honour the Lord, and thou shalt be strong; and fear none but him: {#proverbs-7-1a}
@@ -34210,6 +35500,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#proverbs-7-27)** Her house is the way of hell, leading down to the chambers of death. {#proverbs-7-27}
 
 ### Proverbs 8
+
+[Open Proverbs 8 on its own page](/bible/versions/brenton/text/proverbs/8/)
 
 **[1](#proverbs-8-1)** Thou shalt proclaim wisdom, that understanding may be obedient to thee. {#proverbs-8-1}
 
@@ -34285,6 +35577,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 9
 
+[Open Proverbs 9 on its own page](/bible/versions/brenton/text/proverbs/9/)
+
 **[1](#proverbs-9-1)** Wisdom has built a house for herself, and set up seven pillars. {#proverbs-9-1}
 
 **[2](#proverbs-9-2)** She has killed her beasts; she has mingled her wine in a bowl, and prepared her table. {#proverbs-9-2}
@@ -34338,6 +35632,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18d](#proverbs-9-18d)** that thou mayest live long, and years of life may be added to thee. {#proverbs-9-18d}
 
 ### Proverbs 10
+
+[Open Proverbs 10 on its own page](/bible/versions/brenton/text/proverbs/10/)
 
 **[1](#proverbs-10-1)** A wise son makes his father glad: but a foolish son is a grief to his mother. {#proverbs-10-1}
 
@@ -34407,6 +35703,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 11
 
+[Open Proverbs 11 on its own page](/bible/versions/brenton/text/proverbs/11/)
+
 **[1](#proverbs-11-1)** False balances are an abomination before the Lord: but a just weight is acceptable unto him. {#proverbs-11-1}
 
 **[2](#proverbs-11-2)** Wherever pride enters, there will be also disgrace: but the mouth of the lowly meditates wisdom. {#proverbs-11-2}
@@ -34468,6 +35766,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#proverbs-11-31)** If the righteous scarcely be saved, where shall the ungodly and the sinner appear? {#proverbs-11-31}
 
 ### Proverbs 12
+
+[Open Proverbs 12 on its own page](/bible/versions/brenton/text/proverbs/12/)
 
 **[1](#proverbs-12-1)** He that loves instruction loves sense, but he that hates reproofs is a fool. {#proverbs-12-1}
 
@@ -34531,6 +35831,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 13
 
+[Open Proverbs 13 on its own page](/bible/versions/brenton/text/proverbs/13/)
+
 **[1](#proverbs-13-1)** A wise son is obedient to his father: but a disobedient son will be destroyed. {#proverbs-13-1}
 
 **[2](#proverbs-13-2)** A good man shall eat of the fruits of righteousness: but the lives of transgressors shall perish before their time. {#proverbs-13-2}
@@ -34584,6 +35886,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#proverbs-13-25)** A just man eats and satisfies his soul: but the souls of the ungodly are in want. {#proverbs-13-25}
 
 ### Proverbs 14
+
+[Open Proverbs 14 on its own page](/bible/versions/brenton/text/proverbs/14/)
 
 **[1](#proverbs-14-1)** Wise women build houses: but a foolish one digs hers down with her hands. {#proverbs-14-1}
 
@@ -34656,6 +35960,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[35](#proverbs-14-35)** An understanding servant is acceptable to a king; and by his good behaviour he removes disgrace. {#proverbs-14-35}
 
 ### Proverbs 15
+
+[Open Proverbs 15 on its own page](/bible/versions/brenton/text/proverbs/15/)
 
 **[1](#proverbs-15-1)** Anger slays even wise men; yet a submissive answer turns away wrath: but a grievous word stirs up anger. {#proverbs-15-1}
 
@@ -34733,6 +36039,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 16
 
+[Open Proverbs 16 on its own page](/bible/versions/brenton/text/proverbs/16/)
+
 **[2](#proverbs-16-2)** All the works of the humble man are manifest with God; but the ungodly shall perish in an evil day. {#proverbs-16-2}
 
 **[5](#proverbs-16-5)** Every one that is proud in heart is unclean before God, and he that unjustly strikes hands with hand shall not be held guiltless. {#proverbs-16-5}
@@ -34792,6 +36100,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[33](#proverbs-16-33)** All evils come upon the ungodly into their bosoms; but all righteous things come of the Lord. {#proverbs-16-33}
 
 ### Proverbs 17
+
+[Open Proverbs 17 on its own page](/bible/versions/brenton/text/proverbs/17/)
 
 **[1](#proverbs-17-1)** Better is a morsel with pleasure in peace, than a house full of many good things and unjust sacrifices, with strife. {#proverbs-17-1}
 
@@ -34855,6 +36165,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 18
 
+[Open Proverbs 18 on its own page](/bible/versions/brenton/text/proverbs/18/)
+
 **[1](#proverbs-18-1)** A man who wishes to separate from friends seeks excuses; but at all times he will be liable to reproach. {#proverbs-18-1}
 
 **[2](#proverbs-18-2)** A senseless man feels no need of wisdom, for he is rather led by folly. {#proverbs-18-2}
@@ -34902,6 +36214,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22a](#proverbs-18-22a)** He that puts away a good wife, puts away a good thing, and he that keeps an adulteress is foolish and ungodly. {#proverbs-18-22a}
 
 ### Proverbs 19
+
+[Open Proverbs 19 on its own page](/bible/versions/brenton/text/proverbs/19/)
 
 **[3](#proverbs-19-3)** The folly of a man spoils his ways: and he blames God in his heart. {#proverbs-19-3}
 
@@ -34959,6 +36273,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 20
 
+[Open Proverbs 20 on its own page](/bible/versions/brenton/text/proverbs/20/)
+
 **[1](#proverbs-20-1)** Wine is an intemperate thing, and strong drink full of violence: but every fool is entangled with them. {#proverbs-20-1}
 
 **[2](#proverbs-20-2)** The threat of a king differs not from the rage of a lion; and he that provokes him sins against his own soul. {#proverbs-20-2}
@@ -35008,6 +36324,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[30](#proverbs-20-30)** Bruises and contusions befall bad men; and plagues shall come into the inward parts of their belly. {#proverbs-20-30}
 
 ### Proverbs 21
+
+[Open Proverbs 21 on its own page](/bible/versions/brenton/text/proverbs/21/)
 
 **[1](#proverbs-21-1)** As a rush of water, so is the king's heart in God's hand: he turns it whithersoever he may desire to point out. {#proverbs-21-1}
 
@@ -35070,6 +36388,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#proverbs-21-31)** A horse is prepared for the day of battle; but help is of the Lord. {#proverbs-21-31}
 
 ### Proverbs 22
+
+[Open Proverbs 22 on its own page](/bible/versions/brenton/text/proverbs/22/)
 
 **[1](#proverbs-22-1)** A fair name is better than much wealth, and good favour is above silver and gold. {#proverbs-22-1}
 
@@ -35134,6 +36454,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#proverbs-22-29)** It is fit that an observant man and one diligent in his business should attend on kings, and not attend on slothful men. {#proverbs-22-29}
 
 ### Proverbs 23
+
+[Open Proverbs 23 on its own page](/bible/versions/brenton/text/proverbs/23/)
 
 **[1](#proverbs-23-1)** If thou sit to sup at the table of a prince, consider attentively the things set before thee: {#proverbs-23-1}
 
@@ -35204,6 +36526,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[35](#proverbs-23-35)** And thou shalt say, They smote me, and I was not pained; and they mocked me, and I knew it not: when will it be morning, that I may go and seek those with whom I may go in company? {#proverbs-23-35}
 
 ### Proverbs 24
+
+[Open Proverbs 24 on its own page](/bible/versions/brenton/text/proverbs/24/)
 
 **[1](#proverbs-24-1)** My son, envy not bad men, nor desire to be with them. {#proverbs-24-1}
 
@@ -35369,6 +36693,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 25
 
+[Open Proverbs 25 on its own page](/bible/versions/brenton/text/proverbs/25/)
+
 **[1](#proverbs-25-1)** These are the miscellaneous instructions of Solomon, which the friends of Ezekias king of Judea copied out. {#proverbs-25-1}
 
 **[2](#proverbs-25-2)** The glory of God conceals a matter: but the glory of a king honours business. {#proverbs-25-2}
@@ -35431,6 +36757,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 26
 
+[Open Proverbs 26 on its own page](/bible/versions/brenton/text/proverbs/26/)
+
 **[1](#proverbs-26-1)** As dew in harvest, and as rain in summer, so honour is not seemly for a fool. {#proverbs-26-1}
 
 **[2](#proverbs-26-2)** As birds and sparrows fly, so a curse shall not come upon any one without a cause. {#proverbs-26-2}
@@ -35490,6 +36818,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#proverbs-26-28)** A lying tongue hates the truth; and an unguarded mouth causes tumults. {#proverbs-26-28}
 
 ### Proverbs 27
+
+[Open Proverbs 27 on its own page](/bible/versions/brenton/text/proverbs/27/)
 
 **[1](#proverbs-27-1)** Boast not of to-morrow; for thou knowest not what the next day shall bring forth. {#proverbs-27-1}
 
@@ -35551,6 +36881,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 28
 
+[Open Proverbs 28 on its own page](/bible/versions/brenton/text/proverbs/28/)
+
 **[1](#proverbs-28-1)** The ungodly man flees when no one pursues: but the righteous is confident as a lion. {#proverbs-28-1}
 
 **[2](#proverbs-28-2)** By reason of the sins of ungodly men quarrels arise; but a wise man will quell them. {#proverbs-28-2}
@@ -35611,6 +36943,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 29
 
+[Open Proverbs 29 on its own page](/bible/versions/brenton/text/proverbs/29/)
+
 **[1](#proverbs-29-1)** A reprover is better than a stiff-necked man: for when the latter is suddenly set on fire, there shall be no remedy. {#proverbs-29-1}
 
 **[2](#proverbs-29-2)** When the righteous are praised, the people will rejoice: but when the ungodly rule, men mourn. {#proverbs-29-2}
@@ -35667,9 +37001,13 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Proverbs 30
 
+[Open Proverbs 30 on its own page](/bible/versions/brenton/text/proverbs/30/)
+
 **[1](#proverbs-30-1)** *Not placed at this location in the Septuagint; see chapter 24.* {#proverbs-30-1}
 
 ### Proverbs 31
+
+[Open Proverbs 31 on its own page](/bible/versions/brenton/text/proverbs/31/)
 
 **[10](#proverbs-31-10)** Who shall find a virtuous woman? for such a one is more valuable than precious stones. {#proverbs-31-10}
 
@@ -35717,7 +37055,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Ecclesiastes
 
+[Open Ecclesiastes on its own page](/bible/versions/brenton/text/ecclesiastes/)
+
 ### Ecclesiastes 1
+
+[Open Ecclesiastes 1 on its own page](/bible/versions/brenton/text/ecclesiastes/1/)
 
 **[1](#ecclesiastes-1-1)** The words of the Preacher, the son of David, king of Israel in Jerusalem. {#ecclesiastes-1-1}
 
@@ -35756,6 +37098,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#ecclesiastes-1-18)** For in the abundance of wisdom is abundance of knowledge; and he that increases knowledge will increase sorrow. {#ecclesiastes-1-18}
 
 ### Ecclesiastes 2
+
+[Open Ecclesiastes 2 on its own page](/bible/versions/brenton/text/ecclesiastes/2/)
 
 **[1](#ecclesiastes-2-1)** I said in my heart, Come now, I will prove thee with mirth, and behold thou good: and, behold, this is also vanity. {#ecclesiastes-2-1}
 
@@ -35811,6 +37155,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ecclesiastes 3
 
+[Open Ecclesiastes 3 on its own page](/bible/versions/brenton/text/ecclesiastes/3/)
+
 **[1](#ecclesiastes-3-1)** To all things there is a time, and a season for every matter under heaven. {#ecclesiastes-3-1}
 
 **[2](#ecclesiastes-3-2)** A time of birth, and a time to die; a time to plant, and a time to pluck up what has been planted; {#ecclesiastes-3-2}
@@ -35857,6 +37203,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ecclesiastes 4
 
+[Open Ecclesiastes 4 on its own page](/bible/versions/brenton/text/ecclesiastes/4/)
+
 **[1](#ecclesiastes-4-1)** So I returned, and saw all the oppressions that were done under the sun: and behold the tear of the oppressed, and they had no comforter; and on the side of them that oppressed them was power; but they had no comforter: {#ecclesiastes-4-1}
 
 **[2](#ecclesiastes-4-2)** and I praised all the dead that had already died more than the living, as many as are alive until now. {#ecclesiastes-4-2}
@@ -35892,6 +37240,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#ecclesiastes-4-17)** Keep thy foot, whensoever thou goest to the house of God; and when thou art near to hear, let thy sacrifice be better than the gift of fools: for they know not that they are doing evil. {#ecclesiastes-4-17}
 
 ### Ecclesiastes 5
+
+[Open Ecclesiastes 5 on its own page](/bible/versions/brenton/text/ecclesiastes/5/)
 
 **[1](#ecclesiastes-5-1)** Be not hasty with thy mouth, and let not thine heart be swift to utter anything before God; for God is in heaven above, and thou upon earth: therefore let thy words be few. {#ecclesiastes-5-1}
 
@@ -35933,6 +37283,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ecclesiastes 6
 
+[Open Ecclesiastes 6 on its own page](/bible/versions/brenton/text/ecclesiastes/6/)
+
 **[1](#ecclesiastes-6-1)** There is an evil which I have seen under the sun, and it is abundant with man: {#ecclesiastes-6-1}
 
 **[2](#ecclesiastes-6-2)** a man to whom God shall give wealth, and substance, and honour, and he wants nothing for his soul of all things that he shall desire, yet God shall not give him power to eat of it, for a stranger shall devour it: this is vanity, and an evil infirmity. {#ecclesiastes-6-2}
@@ -35958,6 +37310,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#ecclesiastes-6-12)** What advantage has a man? for who knows what is good for a man in his life, during the number of the life of the days of his vanity? and he has spent them as a shadow; for who shall tell a man what shall be after him under the sun? {#ecclesiastes-6-12}
 
 ### Ecclesiastes 7
+
+[Open Ecclesiastes 7 on its own page](/bible/versions/brenton/text/ecclesiastes/7/)
 
 **[1](#ecclesiastes-7-1)** A good name is better than good oil; and the day of death than the day of birth. {#ecclesiastes-7-1}
 
@@ -36019,6 +37373,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ecclesiastes 8
 
+[Open Ecclesiastes 8 on its own page](/bible/versions/brenton/text/ecclesiastes/8/)
+
 **[1](#ecclesiastes-8-1)** A man's wisdom will lighten his countenance; but a man of shameless countenance will be hated. {#ecclesiastes-8-1}
 
 **[2](#ecclesiastes-8-2)** Observe the commandment of the king, and that because of the word of the oath of God. {#ecclesiastes-8-2}
@@ -36054,6 +37410,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#ecclesiastes-8-17)** And I beheld all the works of God, that a man shall not be able to discover the work which is wrought under the sun; whatsoever things a man shall endeavour to seek, however a man may labour to seek it, yet he shall not find it; yea, how much soever a wise man may speak of knowing it, he shall not be able to find it: for I applied all this to my heart, and my heart has seen all this. {#ecclesiastes-8-17}
 
 ### Ecclesiastes 9
+
+[Open Ecclesiastes 9 on its own page](/bible/versions/brenton/text/ecclesiastes/9/)
 
 **[1](#ecclesiastes-9-1)** I saw that the righteous, and the wise, and their works, are in the hand of God: yea, there is no man that knows either love or hatred, though all are before their face. {#ecclesiastes-9-1}
 
@@ -36092,6 +37450,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#ecclesiastes-9-18)** Wisdom is better than weapons of war: and one sinner will destroy much good. {#ecclesiastes-9-18}
 
 ### Ecclesiastes 10
+
+[Open Ecclesiastes 10 on its own page](/bible/versions/brenton/text/ecclesiastes/10/)
 
 **[1](#ecclesiastes-10-1)** Pestilent flies will corrupt a preparation of sweet ointment: and a little wisdom is more precious than great glory of folly. {#ecclesiastes-10-1}
 
@@ -36135,6 +37495,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ecclesiastes 11
 
+[Open Ecclesiastes 11 on its own page](/bible/versions/brenton/text/ecclesiastes/11/)
+
 **[1](#ecclesiastes-11-1)** Send forth thy bread upon the face of the water: for thou shalt find it after many days. {#ecclesiastes-11-1}
 
 **[2](#ecclesiastes-11-2)** Give a portion to seven, and also to eight; for thou knowest not what evil there shall be upon the earth. {#ecclesiastes-11-2}
@@ -36156,6 +37518,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#ecclesiastes-11-10)** Therefore remove sorrow from thy heart, and put away evil from thy flesh: for youth and folly are vanity. {#ecclesiastes-11-10}
 
 ### Ecclesiastes 12
+
+[Open Ecclesiastes 12 on its own page](/bible/versions/brenton/text/ecclesiastes/12/)
 
 **[1](#ecclesiastes-12-1)** And remember thy Creator in the days of thy youth, before the days of evil come, and the years overtake thee in which thou shalt say, I have no pleasure in them. {#ecclesiastes-12-1}
 
@@ -36187,7 +37551,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Song of Solomon
 
+[Open Song of Solomon on its own page](/bible/versions/brenton/text/song-of-solomon/)
+
 ### Song of Solomon 1
+
+[Open Song of Solomon 1 on its own page](/bible/versions/brenton/text/song-of-solomon/1/)
 
 **[1](#song-of-solomon-1-1)** The Song of songs, which is Solomon's. {#song-of-solomon-1-1}
 
@@ -36225,6 +37593,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Song of Solomon 2
 
+[Open Song of Solomon 2 on its own page](/bible/versions/brenton/text/song-of-solomon/2/)
+
 **[1](#song-of-solomon-2-1)** I am a flower of the plain, a lily of the valleys. {#song-of-solomon-2-1}
 
 **[2](#song-of-solomon-2-2)** As a lily among thorns, so is my companion among the daughters. {#song-of-solomon-2-2}
@@ -36261,6 +37631,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Song of Solomon 3
 
+[Open Song of Solomon 3 on its own page](/bible/versions/brenton/text/song-of-solomon/3/)
+
 **[1](#song-of-solomon-3-1)** By night on my bed I sought him whom my soul loves: I sought him, but found him not; I called him, but he hearkened not to me. {#song-of-solomon-3-1}
 
 **[2](#song-of-solomon-3-2)** I will rise now, and go about in the city, in the market-places, and in the streets, and I will seek him whom my soul loves: I sought him, but I found him not. {#song-of-solomon-3-2}
@@ -36284,6 +37656,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#song-of-solomon-3-11)** Go forth, ye daughters of Sion, and behold king Solomon, with the crown wherewith his mother crowned him, in the day of his espousals, and in the day of the gladness of his heart. {#song-of-solomon-3-11}
 
 ### Song of Solomon 4
+
+[Open Song of Solomon 4 on its own page](/bible/versions/brenton/text/song-of-solomon/4/)
 
 **[1](#song-of-solomon-4-1)** Behold, thou art fair, my companion; behold, thou art fair; thine eyes are doves, beside thy veil: thy hair is as flocks of goats, that have appeared from Galaad. {#song-of-solomon-4-1}
 
@@ -36319,6 +37693,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Song of Solomon 5
 
+[Open Song of Solomon 5 on its own page](/bible/versions/brenton/text/song-of-solomon/5/)
+
 **[1](#song-of-solomon-5-1)** Let my kinsman come down into his garden, and eat the fruit of his choice berries. I am come into my garden, my sister, my spouse: I have gathered my myrrh with my spices; I have eaten my bread with my honey; I have drunk my wine with my milk. Eat, O friends, and drink; yea, brethren, drink abundantly. {#song-of-solomon-5-1}
 
 **[2](#song-of-solomon-5-2)** I sleep, but my heart is awake: the voice of my kinsman knocks at the door, saying, Open, open to me, my companion, my sister, my dove, my perfect one: for my head is filled with dew, and my locks with the drops of the night. {#song-of-solomon-5-2}
@@ -36353,6 +37729,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Song of Solomon 6
 
+[Open Song of Solomon 6 on its own page](/bible/versions/brenton/text/song-of-solomon/6/)
+
 **[1](#song-of-solomon-6-1)** Whither is thy kinsman gone, thou beautiful among women? whither has thy kinsman turned aside? tell us, and we will seek him with thee. {#song-of-solomon-6-1}
 
 **[2](#song-of-solomon-6-2)** My kinsman is gone down to his garden, to the beds of spice, to feed his flock in the gardens, and to gather lilies. {#song-of-solomon-6-2}
@@ -36378,6 +37756,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#song-of-solomon-6-12)** There I will give thee my breasts: my soul knew it not: it made me as the chariots of Aminadab. {#song-of-solomon-6-12}
 
 ### Song of Solomon 7
+
+[Open Song of Solomon 7 on its own page](/bible/versions/brenton/text/song-of-solomon/7/)
 
 **[1](#song-of-solomon-7-1)** Return, return, O Sunamite; return, return, and we will look at thee. What will ye see in the Sunamite? She comes as bands of armies. {#song-of-solomon-7-1}
 
@@ -36409,6 +37789,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Song of Solomon 8
 
+[Open Song of Solomon 8 on its own page](/bible/versions/brenton/text/song-of-solomon/8/)
+
 **[1](#song-of-solomon-8-1)** I would that thou, O my kinsman, wert he that sucked the breasts of my mother; when I found thee without, I would kiss thee; yea, they should not despise me. {#song-of-solomon-8-1}
 
 **[2](#song-of-solomon-8-2)** I would take thee, I would bring thee into my mother's house, and into the chamber of her that conceived me; I would make thee to drink of spiced wine, of the juice of my pomegranates. {#song-of-solomon-8-2}
@@ -36439,7 +37821,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Isaiah
 
+[Open Isaiah on its own page](/bible/versions/brenton/text/isaiah/)
+
 ### Isaiah 1
+
+[Open Isaiah 1 on its own page](/bible/versions/brenton/text/isaiah/1/)
 
 **[1](#isaiah-1-1)** The vision which Esaias the son of Amos saw, which he saw against Juda and against Jerusalem, in the reign of Ozias, and Joatham, and Achaz, and Ezekias, who reigned over Judea. {#isaiah-1-1}
 
@@ -36505,6 +37891,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 2
 
+[Open Isaiah 2 on its own page](/bible/versions/brenton/text/isaiah/2/)
+
 **[1](#isaiah-2-1)** The word which came to Esaias the son of Amos concerning Judea, and concerning Jerusalem. {#isaiah-2-1}
 
 **[2](#isaiah-2-2)** For in the last days the mountain of the Lord shall be glorious, and the house of God shall be on the top of the mountains, and it shall be exalted above the hills; and all nations shall come to it. {#isaiah-2-2}
@@ -36548,6 +37936,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#isaiah-2-21)** to enter into the caverns of the solid rock, and into the clefts of the rocks, for fear of the Lord, and by reason of the glory of his might, when he shall arise to strike terribly the earth. {#isaiah-2-21}
 
 ### Isaiah 3
+
+[Open Isaiah 3 on its own page](/bible/versions/brenton/text/isaiah/3/)
 
 **[1](#isaiah-3-1)** Behold now, the Lord, the Lord of hosts, will take away from Jerusalem and from Judea the mighty man and mighty woman, the strength of bread, and the strength of water, {#isaiah-3-1}
 
@@ -36603,6 +37993,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 4
 
+[Open Isaiah 4 on its own page](/bible/versions/brenton/text/isaiah/4/)
+
 **[1](#isaiah-4-1)** And seven women shall take hold of one man, saying, We will eat our own bread, and wear our own raiment: only let thy name be called upon us, and take away our reproach. {#isaiah-4-1}
 
 **[2](#isaiah-4-2)** And in that day God shall shine gloriously in counsel on the earth, to exalt and glorify the remnant of Israel. {#isaiah-4-2}
@@ -36616,6 +38008,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#isaiah-4-6)** And it shall be for a shadow from the heat, and as a shelter and a hiding-place from inclemency of weather and from rain. {#isaiah-4-6}
 
 ### Isaiah 5
+
+[Open Isaiah 5 on its own page](/bible/versions/brenton/text/isaiah/5/)
 
 **[1](#isaiah-5-1)** Now I will sing to my beloved a song of my beloved concerning my vineyard. My beloved had a vineyard on a high hill in a fertile place. {#isaiah-5-1}
 
@@ -36679,6 +38073,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 6
 
+[Open Isaiah 6 on its own page](/bible/versions/brenton/text/isaiah/6/)
+
 **[1](#isaiah-6-1)** And it came to pass in the year in which king Ozias died, that I saw the Lord sitting on a high and exalted throne, and the house was full of his glory. {#isaiah-6-1}
 
 **[2](#isaiah-6-2)** And seraphs stood round about him: each one had six wings: and with two they covered their face, and with two they covered their feet, and with two they flew. {#isaiah-6-2}
@@ -36706,6 +38102,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#isaiah-6-13)** And yet there shall be a tenth upon it, and again it shall be for a spoil, as a turpentine tree, and as an acorn when it falls out of its husk. {#isaiah-6-13}
 
 ### Isaiah 7
+
+[Open Isaiah 7 on its own page](/bible/versions/brenton/text/isaiah/7/)
 
 **[1](#isaiah-7-1)** And it came to pass in the days of Achaz the son of Joatham, the son of Ozias, king of Juda, there came up Rasin king of Aram, and Phakee son of Romelias, king of Israel, against Jerusalem to war against it, but they could not take it. {#isaiah-7-1}
 
@@ -36759,6 +38157,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 8
 
+[Open Isaiah 8 on its own page](/bible/versions/brenton/text/isaiah/8/)
+
 **[1](#isaiah-8-1)** And the Lord said to me, Take to thyself a volume of a great new book, and write in it with a man's pen concerning the making a rapid plunder of spoils; for it is near at hand. {#isaiah-8-1}
 
 **[2](#isaiah-8-2)** And make me witnesses of faithful men, Urias, and Zacharias the son of Barachias. {#isaiah-8-2}
@@ -36807,6 +38207,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 9
 
+[Open Isaiah 9 on its own page](/bible/versions/brenton/text/isaiah/9/)
+
 **[1](#isaiah-9-1)** O people walking in darkness, behold a great light: ye that dwell in the region and shadow of death, a light shall shine upon you. {#isaiah-9-1}
 
 **[2](#isaiah-9-2)** The multitude of the people which thou hast brought down in thy joy, they shall even rejoice before thee as they that rejoice in harvest, and as they that divide the spoil. {#isaiah-9-2}
@@ -36848,6 +38250,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#isaiah-9-20)** For Manasses shall eat the flesh of Ephraim, and Ephraim the flesh of Manasses; for they shall besiege Juda together. For all this his anger is not turned away, but his hand is yet exalted. {#isaiah-9-20}
 
 ### Isaiah 10
+
+[Open Isaiah 10 on its own page](/bible/versions/brenton/text/isaiah/10/)
 
 **[1](#isaiah-10-1)** Woe to them that write wickedness; for when they write they do write wickedness, {#isaiah-10-1}
 
@@ -36919,6 +38323,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 11
 
+[Open Isaiah 11 on its own page](/bible/versions/brenton/text/isaiah/11/)
+
 **[1](#isaiah-11-1)** And there shall come forth a rod out of the root of Jesse, and a blossom shall come up from his root: {#isaiah-11-1}
 
 **[2](#isaiah-11-2)** and the Spirit of God shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and strength, the spirit of knowledge and godliness shall fill him; {#isaiah-11-2}
@@ -36953,6 +38359,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 12
 
+[Open Isaiah 12 on its own page](/bible/versions/brenton/text/isaiah/12/)
+
 **[1](#isaiah-12-1)** And in that day thou shalt say, I will bless thee, O Lord; for thou wast angry with me, but thou hast turned aside thy wrath, and hast pitied me. {#isaiah-12-1}
 
 **[2](#isaiah-12-2)** Behold, my God is my Saviour; I will trust in him, and not be afraid: for the Lord is my glory and my praise, and is become my salvation. {#isaiah-12-2}
@@ -36966,6 +38374,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#isaiah-12-6)** Exalt and rejoice, ye that dwell in Sion: for the Holy One of Israel is exalted in the midst of her. {#isaiah-12-6}
 
 ### Isaiah 13
+
+[Open Isaiah 13 on its own page](/bible/versions/brenton/text/isaiah/13/)
 
 **[1](#isaiah-13-1)** The Vision which Esaias son of Amos saw against Babylon. {#isaiah-13-1}
 
@@ -37012,6 +38422,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#isaiah-13-22)** and satyrs shall dwell there; and hedgehogs shall make their nests in their houses. It will come soon, and will not tarry. {#isaiah-13-22}
 
 ### Isaiah 14
+
+[Open Isaiah 14 on its own page](/bible/versions/brenton/text/isaiah/14/)
 
 **[1](#isaiah-14-1)** And the Lord will have mercy on Jacob, and will yet choose Israel, and they shall rest on their land: and the stranger shall be added to them, yea, shall be added to the house of Jacob. {#isaiah-14-1}
 
@@ -37079,6 +38491,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 15
 
+[Open Isaiah 15 on its own page](/bible/versions/brenton/text/isaiah/15/)
+
 **[1](#isaiah-15-1)** The Word against the Land of Moab. By night the land of Moab shall be destroyed; for by night the wall of the land of Moab shall be destroyed. {#isaiah-15-1}
 
 **[2](#isaiah-15-2)** Grieve for yourselves; for even Debon, where your altar is, shall be destroyed: thither shall ye go up to weep, over Nabau of the land of Moab: howl ye: baldness shall be on every head, and all arms shall be wounded. {#isaiah-15-2}
@@ -37098,6 +38512,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#isaiah-15-9)** And the water of Dimon shall be filled with blood: for I will bring Arabians upon Dimon, and I will take away the seed of Moab, and Ariel, and the remnant of Adama. {#isaiah-15-9}
 
 ### Isaiah 16
+
+[Open Isaiah 16 on its own page](/bible/versions/brenton/text/isaiah/16/)
 
 **[1](#isaiah-16-1)** I will send as it were reptiles on the land: is not the mount of the daughter of Sion a desolate rock? {#isaiah-16-1}
 
@@ -37129,6 +38545,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 17
 
+[Open Isaiah 17 on its own page](/bible/versions/brenton/text/isaiah/17/)
+
 **[1](#isaiah-17-1)** The Word against Damascus. Behold, Damascus shall be taken away from among cities, and shall become a ruin; {#isaiah-17-1}
 
 **[2](#isaiah-17-2)** abandoned for ever, to be a fold and resting-place for flocks, and there shall be none to go after them. {#isaiah-17-2}
@@ -37159,6 +38577,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 18
 
+[Open Isaiah 18 on its own page](/bible/versions/brenton/text/isaiah/18/)
+
 **[1](#isaiah-18-1)** Woe to you, ye wings of the land of ships, beyond the rivers of Ethiopia. {#isaiah-18-1}
 
 **[2](#isaiah-18-2)** He sends messengers by the sea, and paper letters on the water: for swift messengers shall go to a lofty nation, and to a strange and harsh people. Who is beyond it? a nation not looked for, and trodden down. {#isaiah-18-2}
@@ -37174,6 +38594,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[7](#isaiah-18-7)** In that time shall presents be brought to the Lord of hosts from a people afflicted and peeled, and from a people great from henceforth and for ever; a nation hoping and yet trodden down, which is in a part of a river of his land, to the place where is the name of the Lord of hosts, the mount Sion. {#isaiah-18-7}
 
 ### Isaiah 19
+
+[Open Isaiah 19 on its own page](/bible/versions/brenton/text/isaiah/19/)
 
 **[1](#isaiah-19-1)** The Vision of Egypt. Behold, the Lord sits on a swift cloud, and shall come to Egypt: and the idols of Egypt shall be moved at his presence, and their heart shall faint within them. {#isaiah-19-1}
 
@@ -37227,6 +38649,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 20
 
+[Open Isaiah 20 on its own page](/bible/versions/brenton/text/isaiah/20/)
+
 **[1](#isaiah-20-1)** In the year when Tanathan came to Azotus, when he was sent by Arna king of the Assyrians, and warred against Azotus, and took it; {#isaiah-20-1}
 
 **[2](#isaiah-20-2)** then the Lord spoke to Esaias the son of Amos, saying, Go and take the sackcloth off thy loins, and loose thy sandals from off thy feet, and do thus, going naked and barefoot. {#isaiah-20-2}
@@ -37240,6 +38664,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#isaiah-20-6)** And they that dwell in this island shall say in that day, Behold, we trusted to flee to them for help, who could not save themselves from the king of the Assyrians: and how shall we be saved? {#isaiah-20-6}
 
 ### Isaiah 21
+
+[Open Isaiah 21 on its own page](/bible/versions/brenton/text/isaiah/21/)
 
 **[1](#isaiah-21-1)** The Vision of the Desert. As though a whirlwind should pass through the desert, coming from a desert, even from such a land, {#isaiah-21-1}
 
@@ -37276,6 +38702,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#isaiah-21-17)** and the remnant of the strong bows of the sons of Kedar shall be small: for the Lord God of Israel has spoken it. {#isaiah-21-17}
 
 ### Isaiah 22
+
+[Open Isaiah 22 on its own page](/bible/versions/brenton/text/isaiah/22/)
 
 **[1](#isaiah-22-1)** The Word of the Valley of Sion. What has happened to thee, that now ye are all gone up to the housetops which help you not? {#isaiah-22-1}
 
@@ -37329,6 +38757,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 23
 
+[Open Isaiah 23 on its own page](/bible/versions/brenton/text/isaiah/23/)
+
 **[1](#isaiah-23-1)** The Word concerning Tyre. Howl, ye ships of Carthage; for she has perished, and men no longer arrive from the land of the Citians: she is led captive. {#isaiah-23-1}
 
 **[2](#isaiah-23-2)** To whom are the dwellers in the island become like, the merchants of Phœnice, passing over the sea {#isaiah-23-2}
@@ -37366,6 +38796,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#isaiah-23-18)** And her trade and her gain shall be holiness to the Lord: it shall not be gathered for them, but for those that dwell before the Lord, even all her trade, to eat and drink and be filled, and for a covenant and a memorial before the Lord. {#isaiah-23-18}
 
 ### Isaiah 24
+
+[Open Isaiah 24 on its own page](/bible/versions/brenton/text/isaiah/24/)
 
 **[1](#isaiah-24-1)** Behold, the Lord is about to lay waste the world, and will make it desolate, and will lay bare the surface of it, and scatter them that dwell therein. {#isaiah-24-1}
 
@@ -37415,6 +38847,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 25
 
+[Open Isaiah 25 on its own page](/bible/versions/brenton/text/isaiah/25/)
+
 **[1](#isaiah-25-1)** O Lord God, I will glorify thee, I will sing to thy name; for thou hast done wonderful things, even an ancient and faithful counsel. So be it. {#isaiah-25-1}
 
 **[2](#isaiah-25-2)** For thou hast made cities a heap, even cities made strong that their foundations should not fall: the city of ungodly men shall not be built for ever. {#isaiah-25-2}
@@ -37440,6 +38874,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#isaiah-25-12)** And he shall bring down the height of the refuge of the wall, and it shall come down even to the ground. {#isaiah-25-12}
 
 ### Isaiah 26
+
+[Open Isaiah 26 on its own page](/bible/versions/brenton/text/isaiah/26/)
 
 **[1](#isaiah-26-1)** In that day they shall sing this song in the land of Judea; Behold a strong city; and he shall make salvation its wall and bulwark. {#isaiah-26-1}
 
@@ -37485,6 +38921,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 27
 
+[Open Isaiah 27 on its own page](/bible/versions/brenton/text/isaiah/27/)
+
 **[1](#isaiah-27-1)** In that day God shall bring his holy and great and strong sword upon the dragon, even the serpent that flees, upon the dragon, the crooked serpent: he shall destroy the dragon. {#isaiah-27-1}
 
 **[2](#isaiah-27-2)** In that day there shall be a fair vineyard, and a desire to commence a song concerning it. {#isaiah-27-2}
@@ -37512,6 +38950,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#isaiah-27-13)** And it shall come to pass in that day, that they shall blow the great trumpet, and the lost ones in the land of the Assyrians shall come, and the lost ones in Egypt, and shall worship the Lord on the holy mountain in Jerusalem. {#isaiah-27-13}
 
 ### Isaiah 28
+
+[Open Isaiah 28 on its own page](/bible/versions/brenton/text/isaiah/28/)
 
 **[1](#isaiah-28-1)** Woe to the crown of pride, the hirelings of Ephraim, the flower that has fallen from the glory of the top of the fertile mountain, they that are drunken without wine. {#isaiah-28-1}
 
@@ -37573,6 +39013,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 29
 
+[Open Isaiah 29 on its own page](/bible/versions/brenton/text/isaiah/29/)
+
 **[1](#isaiah-29-1)** Alas for the city Ariel, which David besieged. Gather ye fruits year by year; eat ye, for ye shall eat with Moab. {#isaiah-29-1}
 
 **[2](#isaiah-29-2)** For I will grievously afflict Ariel: and her strength and her wealth shall be mine. {#isaiah-29-2}
@@ -37622,6 +39064,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#isaiah-29-24)** And they that erred in spirit shall know understanding, and the murmurers shall learn obedience, and the stammering tongues shall learn to speak peace. {#isaiah-29-24}
 
 ### Isaiah 30
+
+[Open Isaiah 30 on its own page](/bible/versions/brenton/text/isaiah/30/)
 
 **[1](#isaiah-30-1)** Woe to the apostate children, saith the Lord: ye have framed counsel, not by me, and covenants not by my Spirit, to add sins to sins: {#isaiah-30-1}
 
@@ -37691,6 +39135,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 31
 
+[Open Isaiah 31 on its own page](/bible/versions/brenton/text/isaiah/31/)
+
 **[1](#isaiah-31-1)** Woe to them that go down to Egypt for help, who trust in horses and chariots, for they are many; and in horses, which are a great multitude; and have not trusted in the Holy One of Israel, and have not sought the Lord. {#isaiah-31-1}
 
 **[2](#isaiah-31-2)** Therefore he has wisely brought evils upon them, and his word shall not be frustrated; and he shall rise up against the houses of wicked men, and against their vain hope, {#isaiah-31-2}
@@ -37710,6 +39156,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#isaiah-31-9)** for they shall be compassed with rocks as with a trench, and shall be worsted; and he that flees shall be taken. Thus saith the Lord, Blessed is he that has a seed in Sion, and household friends in Jerusalem. {#isaiah-31-9}
 
 ### Isaiah 32
+
+[Open Isaiah 32 on its own page](/bible/versions/brenton/text/isaiah/32/)
 
 **[1](#isaiah-32-1)** For, behold, a righteous king shall reign, and princes shall govern with judgment. {#isaiah-32-1}
 
@@ -37752,6 +39200,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#isaiah-32-20)** Blessed are they that sow by every water, where the ox and ass tread. {#isaiah-32-20}
 
 ### Isaiah 33
+
+[Open Isaiah 33 on its own page](/bible/versions/brenton/text/isaiah/33/)
 
 **[1](#isaiah-33-1)** Woe to them that afflict you; but no one makes you miserable: and he that deals perfidiously with you does not deal perfidiously: they that deal perfidiously shall be taken and given up, and as a moth on a garment, so shall they be spoiled. {#isaiah-33-1}
 
@@ -37803,6 +39253,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 34
 
+[Open Isaiah 34 on its own page](/bible/versions/brenton/text/isaiah/34/)
+
 **[1](#isaiah-34-1)** Draw near, ye nations; and hearken, ye princes; let the earth hear, and they that are in it; the world, and the people that are therein. {#isaiah-34-1}
 
 **[2](#isaiah-34-2)** For the wrath of the Lord is upon all nations, and his anger upon the number of them, to destroy them, and give them up to slaughter. {#isaiah-34-2}
@@ -37839,6 +39291,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 35
 
+[Open Isaiah 35 on its own page](/bible/versions/brenton/text/isaiah/35/)
+
 **[1](#isaiah-35-1)** Be glad, thou thirsty desert: let the wilderness exult, and flower as the lily. {#isaiah-35-1}
 
 **[2](#isaiah-35-2)** And the desert places of Jordan shall blossom and rejoice; the glory of Libanus has been given to it, and the honour of Carmel; and my people shall see the glory of the Lord, and the majesty of God. {#isaiah-35-2}
@@ -37860,6 +39314,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#isaiah-35-10)** and shall return, and come to Sion with joy, and everlasting joy shall be over their head; for on their head shall be praise and exultation, and joy shall take possession of them: sorrow and pain, and groaning have fled away. {#isaiah-35-10}
 
 ### Isaiah 36
+
+[Open Isaiah 36 on its own page](/bible/versions/brenton/text/isaiah/36/)
 
 **[1](#isaiah-36-1)** Now it came to pass in the fourteenth year of the reign of Ezekias, that Sennacherim, king of the Assyrians, came up against the strong cities of Judea, and took them. {#isaiah-36-1}
 
@@ -37906,6 +39362,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#isaiah-36-22)** And Heliakim the son of Chelcias, the steward, and Somnas the military scribe, and Joach the son of Asaph, the recorder, came in to Ezekias, having their garments rent, and they reported to him the words of Rabsaces. {#isaiah-36-22}
 
 ### Isaiah 37
+
+[Open Isaiah 37 on its own page](/bible/versions/brenton/text/isaiah/37/)
 
 **[1](#isaiah-37-1)** And it came to pass, when king Ezekias heard it, that he rent his clothes, and put on sackcloth, and went up to the house of the Lord. {#isaiah-37-1}
 
@@ -37985,6 +39443,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 38
 
+[Open Isaiah 38 on its own page](/bible/versions/brenton/text/isaiah/38/)
+
 **[1](#isaiah-38-1)** And it came to pass at that time, that Ezekias was sick even to death. And Esaias the prophet the son of Amos came to him, and said to him, Thus saith the Lord, Give orders concerning thy house: for thou shalt die, and not live. {#isaiah-38-1}
 
 **[2](#isaiah-38-2)** And Ezekias turned his face to the wall, and prayed to the Lord, saying, {#isaiah-38-2}
@@ -38031,6 +39491,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 39
 
+[Open Isaiah 39 on its own page](/bible/versions/brenton/text/isaiah/39/)
+
 **[1](#isaiah-39-1)** At that time Marodach Baladan, the son of Baladan, the king of Babylonia, sent letters and ambassadors and gifts to Ezekias: for he had heard that he had been sick even to death, and was recovered. {#isaiah-39-1}
 
 **[2](#isaiah-39-2)** And Ezekias was glad of their coming, and he shewed them the house of his spices, and of silver, and gold, and myrrh, and incense, and ointment, and all the houses of his treasures, and all that he had in his stores: and there was nothing in his house, nor in all his dominion, which Ezekias did not shew. {#isaiah-39-2}
@@ -38048,6 +39510,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#isaiah-39-8)** And Ezekias said to Esaias, Good is the word of the Lord, which he hath spoken: let there, I pray, be peace and righteousness in my days. {#isaiah-39-8}
 
 ### Isaiah 40
+
+[Open Isaiah 40 on its own page](/bible/versions/brenton/text/isaiah/40/)
 
 **[1](#isaiah-40-1)** Comfort ye, comfort ye my people, saith God. {#isaiah-40-1}
 
@@ -38113,6 +39577,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 41
 
+[Open Isaiah 41 on its own page](/bible/versions/brenton/text/isaiah/41/)
+
 **[1](#isaiah-41-1)** Hold a feast to me, ye islands: for the princes shall renew their strength: let them draw nigh and speak together: then let them declare judgment. {#isaiah-41-1}
 
 **[2](#isaiah-41-2)** Who raised up righteousness from the east, and called it to his feet, so that it should go? shall appoint it an adversary of Gentiles, and shall dismay kings, and bury their swords in the earth, and cast forth their bows and arrows as sticks? {#isaiah-41-2}
@@ -38173,6 +39639,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 42
 
+[Open Isaiah 42 on its own page](/bible/versions/brenton/text/isaiah/42/)
+
 **[1](#isaiah-42-1)** Jacob is my servant, I will help him: Israel is my chosen, my soul has accepted him; I have put my Spirit upon him; he shall bring forth judgment to the Gentiles. {#isaiah-42-1}
 
 **[2](#isaiah-42-2)** He shall not cry, nor lift up his voice, nor shall his voice be heard without. {#isaiah-42-2}
@@ -38224,6 +39692,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#isaiah-42-25)** So he brought upon them the fury of his wrath; and the war, and those that burnt round about them, prevailed against them; yet no one of them knew it, neither did they lay it to heart. {#isaiah-42-25}
 
 ### Isaiah 43
+
+[Open Isaiah 43 on its own page](/bible/versions/brenton/text/isaiah/43/)
 
 **[1](#isaiah-43-1)** And now thus saith the Lord God that made thee, O Jacob, and formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine. {#isaiah-43-1}
 
@@ -38283,6 +39753,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 44
 
+[Open Isaiah 44 on its own page](/bible/versions/brenton/text/isaiah/44/)
+
 **[1](#isaiah-44-1)** But now hear, Jacob my servant; and Israel, whom I have chosen. {#isaiah-44-1}
 
 **[2](#isaiah-44-2)** Thus saith the Lord God that made thee, and he that formed thee from the womb; Thou shalt yet be helped: fear not, my servant Jacob; and beloved Israel, whom I have chosen. {#isaiah-44-2}
@@ -38341,6 +39813,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 45
 
+[Open Isaiah 45 on its own page](/bible/versions/brenton/text/isaiah/45/)
+
 **[1](#isaiah-45-1)** Thus saith the Lord God to my anointed Cyrus, whose right hand I have held, that nations might be obedient before him; and I will break through the strength of kings; I will open doors before him, and cities shall not be closed. {#isaiah-45-1}
 
 **[2](#isaiah-45-2)** I will go before thee, and will level mountains: I will break to pieces brazen doors, and will burst iron bars. {#isaiah-45-2}
@@ -38393,6 +39867,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 46
 
+[Open Isaiah 46 on its own page](/bible/versions/brenton/text/isaiah/46/)
+
 **[1](#isaiah-46-1)** Bel has fallen, Nabo is broken to pieces, their graven images are gone to the wild beasts and the cattle: ye take them packed up as a burden to the weary, exhausted, hungry, and at the same time helpless man; {#isaiah-46-1}
 
 **[2](#isaiah-46-2)** who will not be able to save themselves from war, but they themselves are led away captive. {#isaiah-46-2}
@@ -38420,6 +39896,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#isaiah-46-13)** I have brought near my righteousness, and I will not be slow with the salvation that is from me: I have given salvation in Sion to Israel for glory. {#isaiah-46-13}
 
 ### Isaiah 47
+
+[Open Isaiah 47 on its own page](/bible/versions/brenton/text/isaiah/47/)
 
 **[1](#isaiah-47-1)** Come down, sit on the ground, O virgin daughter of Babylon: sit on the ground, O daughter of the Chaldeans: for thou shalt no more be called tender and luxurious. {#isaiah-47-1}
 
@@ -38452,6 +39930,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#isaiah-47-15)** these shall be thy help. Thou hast wearied thyself with traffic from thy youth: every man has wandered to his own home, but thou shalt have no deliverance. {#isaiah-47-15}
 
 ### Isaiah 48
+
+[Open Isaiah 48 on its own page](/bible/versions/brenton/text/isaiah/48/)
 
 **[1](#isaiah-48-1)** Hear these words, ye house of Jacob, who are called by the name of Israel, and have come forth out of Juda, who swear by the name of the Lord God of Israel, making mention of it, but not with truth, nor with righteousness; {#isaiah-48-1}
 
@@ -38498,6 +39978,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#isaiah-48-22)** There is no joy, saith the Lord, to the ungodly. {#isaiah-48-22}
 
 ### Isaiah 49
+
+[Open Isaiah 49 on its own page](/bible/versions/brenton/text/isaiah/49/)
 
 **[1](#isaiah-49-1)** Hearken to me, ye islands; and attend, ye Gentiles; after a long time it shall come to pass, saith the Lord: from my mother's womb he has called my name: {#isaiah-49-1}
 
@@ -38553,6 +40035,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 50
 
+[Open Isaiah 50 on its own page](/bible/versions/brenton/text/isaiah/50/)
+
 **[1](#isaiah-50-1)** Thus saith the Lord, Of what kind is your mother's bill of divorcement, by which I put her away? or to which debtor have I sold you? Behold, ye are sold for your sins, and for your iniquities have I put your mother away. {#isaiah-50-1}
 
 **[2](#isaiah-50-2)** Why did I come, and there was no man? why did I call, and there was none to hearken? Is not my hand strong to redeem? or can I not deliver? behold, by my rebuke I will dry up the sea, and make rivers a wilderness; and their fish shall be dried up because there is no water, and shall die for thirst. {#isaiah-50-2}
@@ -38576,6 +40060,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#isaiah-50-11)** Behold, ye all kindle a fire, and feed a flame: walk in the light of your fire, and in the flame which ye have kindled. This has happened to you for my sake; ye shall lie down in sorrow. {#isaiah-50-11}
 
 ### Isaiah 51
+
+[Open Isaiah 51 on its own page](/bible/versions/brenton/text/isaiah/51/)
 
 **[1](#isaiah-51-1)** Hearken to me, ye that follow after righteousness, and seek the Lord: look to the solid rock, which ye have hewn, and to the hole of the pit which ye have dug. {#isaiah-51-1}
 
@@ -38625,6 +40111,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 52
 
+[Open Isaiah 52 on its own page](/bible/versions/brenton/text/isaiah/52/)
+
 **[1](#isaiah-52-1)** Awake, awake, Sion; put on thy strength, O Sion; and do thou put on thy glory, Jerusalem the holy city: there shall no more pass through thee the uncircumcised and unclean. {#isaiah-52-1}
 
 **[2](#isaiah-52-2)** Shake off the dust and arise; sit down, Jerusalem: put off the band of thy neck, captive daughter of Sion. {#isaiah-52-2}
@@ -38657,6 +40145,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 53
 
+[Open Isaiah 53 on its own page](/bible/versions/brenton/text/isaiah/53/)
+
 **[1](#isaiah-53-1)** O Lord, who has believed our report? and to whom has the arm of the Lord been revealed? {#isaiah-53-1}
 
 **[2](#isaiah-53-2)** We brought a report as of a child before him; he is as a root in a thirsty land: he has no form nor comeliness; and we saw him, but he had no form nor beauty. {#isaiah-53-2}
@@ -38682,6 +40172,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#isaiah-53-12)** Therefore he shall inherit many, and he shall divide the spoils of the mighty; because his soul was delivered to death: and he was numbered among the transgressors; and he bore the sins of many, and was delivered because of their iniquities. {#isaiah-53-12}
 
 ### Isaiah 54
+
+[Open Isaiah 54 on its own page](/bible/versions/brenton/text/isaiah/54/)
 
 **[1](#isaiah-54-1)** Rejoice, thou barren that bearest not; break forth and cry, thou that dost not travail: for more are the children of the desolate than of her that has a husband: for the Lord has said, {#isaiah-54-1}
 
@@ -38719,6 +40211,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 55
 
+[Open Isaiah 55 on its own page](/bible/versions/brenton/text/isaiah/55/)
+
 **[1](#isaiah-55-1)** Ye that thirst, go to the water, and all that have no money, go and buy; and eat and drink wine and fat without money or price. {#isaiah-55-1}
 
 **[2](#isaiah-55-2)** Wherefore do ye value at the price of money, and give your labour for that which will not satisfy? hearken to me, and ye shall eat that which is good, and your soul shall feast itself on good things. {#isaiah-55-2}
@@ -38747,6 +40241,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 56
 
+[Open Isaiah 56 on its own page](/bible/versions/brenton/text/isaiah/56/)
+
 **[1](#isaiah-56-1)** Thus saith the Lord, Keep ye judgment, and do justice: for my salvation is near to come, and my mercy to be revealed. {#isaiah-56-1}
 
 **[2](#isaiah-56-2)** Blessed is the man that does these things, and the man that holds by them, and keeps the sabbaths from profaning them, and keeps his hands from doing unrighteousness. {#isaiah-56-2}
@@ -38770,6 +40266,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#isaiah-56-11)** Yea, they are insatiable dogs, that know not what it is to be filled, and they are wicked, having no understanding: all have followed their own ways, each according to his own will. {#isaiah-56-11}
 
 ### Isaiah 57
+
+[Open Isaiah 57 on its own page](/bible/versions/brenton/text/isaiah/57/)
 
 **[1](#isaiah-57-1)** See how the just man has perished, and no one lays it to heart: and righteous men are taken away, and no one considers: for the righteous has been removed out of the way of injustice. {#isaiah-57-1}
 
@@ -38815,6 +40313,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 58
 
+[Open Isaiah 58 on its own page](/bible/versions/brenton/text/isaiah/58/)
+
 **[1](#isaiah-58-1)** Cry aloud, and spare not; lift up thy voice as with a trumpet, and declare to my people their sins, and to the house of Jacob their iniquities. {#isaiah-58-1}
 
 **[2](#isaiah-58-2)** They seek me day by day, and desire to know my ways, as a people that had done righteousness, and had not forsaken the judgment of their God: they now ask of me righteous judgment, and desire to draw nigh to God, {#isaiah-58-2}
@@ -38844,6 +40344,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#isaiah-58-14)** then shalt thou trust on the Lord; and he shall bring thee up to the good places of the land, and feed thee with the heritage of Jacob thy father: for the mouth of the Lord has spoken this. {#isaiah-58-14}
 
 ### Isaiah 59
+
+[Open Isaiah 59 on its own page](/bible/versions/brenton/text/isaiah/59/)
 
 **[1](#isaiah-59-1)** Has the hand of the Lord no power to save? or has he made his ear heavy, so that he should not hear? {#isaiah-59-1}
 
@@ -38888,6 +40390,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#isaiah-59-21)** And this shall be my covenant with them, said the Lord; My Spirit which is upon thee, and the words which I have put in thy mouth, shall never fail from thy mouth, nor from the mouth of thy seed, for the Lord has spoken it, henceforth and for ever. {#isaiah-59-21}
 
 ### Isaiah 60
+
+[Open Isaiah 60 on its own page](/bible/versions/brenton/text/isaiah/60/)
 
 **[1](#isaiah-60-1)** Be enlightened, be enlightened, O Jerusalem, for thy light is come, and the glory of the Lord is risen upon thee. {#isaiah-60-1}
 
@@ -38935,6 +40439,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 61
 
+[Open Isaiah 61 on its own page](/bible/versions/brenton/text/isaiah/61/)
+
 **[1](#isaiah-61-1)** The Spirit of the Lord is upon me, because he has anointed me; he has sent me to preach glad tidings to the poor, to heal the broken in heart, to proclaim liberty to the captives, and recovery of sight to the blind; {#isaiah-61-1}
 
 **[2](#isaiah-61-2)** to declare the acceptable year of the Lord, and the day of recompence; to comfort all that mourn; {#isaiah-61-2}
@@ -38958,6 +40464,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#isaiah-61-11)** And as the earth putting forth her flowers, and as a garden its seed; so shall the Lord, even the Lord, cause righteousness to spring forth, and exultation before all nations. {#isaiah-61-11}
 
 ### Isaiah 62
+
+[Open Isaiah 62 on its own page](/bible/versions/brenton/text/isaiah/62/)
 
 **[1](#isaiah-62-1)** For Sion's sake I will not hold my peace, and for Jerusalem's sake I will not rest, until her righteousness go forth as light, and my salvation burn as a torch. {#isaiah-62-1}
 
@@ -38984,6 +40492,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#isaiah-62-12)** And one shall call them the holy people, the redeemed of the Lord: and thou shalt be called a city sought out, and not forsaken. {#isaiah-62-12}
 
 ### Isaiah 63
+
+[Open Isaiah 63 on its own page](/bible/versions/brenton/text/isaiah/63/)
 
 **[1](#isaiah-63-1)** Who is this that is come from Edom, with red garments from Bosor? thus fair in his apparel, with mighty strength? I speak of righteousness and saving judgment. {#isaiah-63-1}
 
@@ -39025,6 +40535,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 64
 
+[Open Isaiah 64 on its own page](/bible/versions/brenton/text/isaiah/64/)
+
 **[1](#isaiah-64-1)** as wax melts before the fire; and fire shall burn up the enemies, and thy name shall be manifest among the adversaries: at thy presence the nations shall be troubled, {#isaiah-64-1}
 
 **[2](#isaiah-64-2)** whenever thou shalt work gloriously; trembling from thee shall take hold upon the mountains. {#isaiah-64-2}
@@ -39048,6 +40560,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#isaiah-64-11)** And for all these things thou, O Lord, hast withholden thyself, and been silent, and hast brought us very low. {#isaiah-64-11}
 
 ### Isaiah 65
+
+[Open Isaiah 65 on its own page](/bible/versions/brenton/text/isaiah/65/)
 
 **[1](#isaiah-65-1)** I became manifest to them that asked not for me; I was found of them that sought me not: I said, Behold, I am here, to a nation, who called not on my name. {#isaiah-65-1}
 
@@ -39101,6 +40615,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Isaiah 66
 
+[Open Isaiah 66 on its own page](/bible/versions/brenton/text/isaiah/66/)
+
 **[1](#isaiah-66-1)** Thus saith the Lord, Heaven is my throne, and the earth is my footstool: what kind of a house will ye build me? and of what kind is to be the place of my rest? {#isaiah-66-1}
 
 **[2](#isaiah-66-2)** For all these things are mine, saith the Lord: and to whom will I have respect, but to the humble and meek, and the man that trembles at my words? {#isaiah-66-2}
@@ -39151,7 +40667,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Jeremiah
 
+[Open Jeremiah on its own page](/bible/versions/brenton/text/jeremiah/)
+
 ### Jeremiah 1
+
+[Open Jeremiah 1 on its own page](/bible/versions/brenton/text/jeremiah/1/)
 
 **[1](#jeremiah-1-1)** The word of God which came to Jeremias the son of Chelcias, of the priests, who dwelt in Anathoth in the land of Benjamin: {#jeremiah-1-1}
 
@@ -39192,6 +40712,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#jeremiah-1-19)** And they shall fight against thee; but they shall by no means prevail against thee; because I am with thee, to deliver thee, saith the Lord. {#jeremiah-1-19}
 
 ### Jeremiah 2
+
+[Open Jeremiah 2 on its own page](/bible/versions/brenton/text/jeremiah/2/)
 
 **[2](#jeremiah-2-2)** And he said, Thus saith the Lord, I remember the kindness of thy youth, and the love of thine espousals, in following the Holy One of Israel, saith the Lord. {#jeremiah-2-2}
 
@@ -39267,6 +40789,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 3
 
+[Open Jeremiah 3 on its own page](/bible/versions/brenton/text/jeremiah/3/)
+
 **[1](#jeremiah-3-1)** If a man put away his wife, and she depart from him, and become another man's, shall she return to him any more at all? shall not that woman be utterly defiled? yet thou hast gone a-whoring with many shepherds, and hast returned to me, saith the Lord. {#jeremiah-3-1}
 
 **[2](#jeremiah-3-2)** Lift up thine eyes to look straight forward, and see where thou hast not been utterly defiled. Thou hast sat for them by the wayside as a deserted crow, and hast defiled the land with thy fornications and thy wickedness. {#jeremiah-3-2}
@@ -39318,6 +40842,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#jeremiah-3-25)** We have lain down in our shame, and our disgrace has covered us: because we and our fathers have sinned before our God, from our youth until this day; and we have not hearkened to the voice of the Lord our God. {#jeremiah-3-25}
 
 ### Jeremiah 4
+
+[Open Jeremiah 4 on its own page](/bible/versions/brenton/text/jeremiah/4/)
 
 **[1](#jeremiah-4-1)** If Israel will return to me, saith the Lord, he shall return: and if he will remove his abominations out of his mouth, and fear before me, and swear, {#jeremiah-4-1}
 
@@ -39383,6 +40909,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 5
 
+[Open Jeremiah 5 on its own page](/bible/versions/brenton/text/jeremiah/5/)
+
 **[1](#jeremiah-5-1)** Run ye about in the streets of Jerusalem, and see, and know, and seek in her broad places, if ye can find one, if there is any one that does judgment, and seeks faithfulness; and I will pardon them, saith the Lord. {#jeremiah-5-1}
 
 **[2](#jeremiah-5-2)** The Lord lives, they say; do they not therefore swear falsely? {#jeremiah-5-2}
@@ -39447,6 +40975,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 6
 
+[Open Jeremiah 6 on its own page](/bible/versions/brenton/text/jeremiah/6/)
+
 **[1](#jeremiah-6-1)** Strengthen yourselves, ye children of Benjamin, to flee out of the midst of Jerusalem, and sound an alarm with the trumpet in Thecue, and set up a signal over Bæthacharma: for evil threatens from the north, and a great destruction is coming. {#jeremiah-6-1}
 
 **[2](#jeremiah-6-2)** And thy pride, O daughter of Sion, shall be taken away. {#jeremiah-6-2}
@@ -39508,6 +41038,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[30](#jeremiah-6-30)** Call ye them reprobate silver, because the Lord has rejected them. {#jeremiah-6-30}
 
 ### Jeremiah 7
+
+[Open Jeremiah 7 on its own page](/bible/versions/brenton/text/jeremiah/7/)
 
 **[2](#jeremiah-7-2)** Hear ye the word of the Lord, all Judea. {#jeremiah-7-2}
 
@@ -39577,6 +41109,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 8
 
+[Open Jeremiah 8 on its own page](/bible/versions/brenton/text/jeremiah/8/)
+
 **[1](#jeremiah-8-1)** At that time, saith the Lord, they shall bring out the bones of the kings of Juda, and the bones of his princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Jerusalem, out of their graves; {#jeremiah-8-1}
 
 **[2](#jeremiah-8-2)** and they shall spread them out to the sun, and the moon, and to all the stars, and to all the host of heaven, which they have loved, and which they have served, and after which they have walked, and to which they have held, and which they have worshipped; they shall not be mourned for, neither shall they be buried; but they shall be for an example on the face of the earth, {#jeremiah-8-2}
@@ -39620,6 +41154,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#jeremiah-8-23)** Who will give water to my head, and a fountain of tears to my eyes? then would I weep for this my people day and night, even for the slain of the daughter of my people. {#jeremiah-8-23}
 
 ### Jeremiah 9
+
+[Open Jeremiah 9 on its own page](/bible/versions/brenton/text/jeremiah/9/)
 
 **[1](#jeremiah-9-1)** Who would give me a most distant lodge in the wilderness, that I might leave my people, and depart from them? for they all commit adultery, an assembly of treacherous men. {#jeremiah-9-1}
 
@@ -39673,6 +41209,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 10
 
+[Open Jeremiah 10 on its own page](/bible/versions/brenton/text/jeremiah/10/)
+
 **[1](#jeremiah-10-1)** Hear ye the word of the Lord, which he has spoken to you, O house of Israel. {#jeremiah-10-1}
 
 **[2](#jeremiah-10-2)** Thus saith the Lord, Learn ye not the ways of the heathen, and be not alarmed at the signs of the sky; for they are alarmed at them, falling on their faces. {#jeremiah-10-2}
@@ -39718,6 +41256,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#jeremiah-10-25)** Pour out thy wrath upon the nations that have not known thee, and upon the families that have not called upon thy name: for they have devoured Jacob, and consumed him, and have made his pasture desolate. {#jeremiah-10-25}
 
 ### Jeremiah 11
+
+[Open Jeremiah 11 on its own page](/bible/versions/brenton/text/jeremiah/11/)
 
 **[1](#jeremiah-11-1)** The word that came to Jeremias from the Lord, saying, {#jeremiah-11-1}
 
@@ -39765,6 +41305,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 12
 
+[Open Jeremiah 12 on its own page](/bible/versions/brenton/text/jeremiah/12/)
+
 **[1](#jeremiah-12-1)** Righteous art thou, O Lord, that I may make my defence to thee, yea, I will speak to thee of judgments. Why is it that the way of ungodly men prospers? that all that deal very treacherously are flourishing? {#jeremiah-12-1}
 
 **[2](#jeremiah-12-2)** Thou hast planted them, and they have taken root; they have begotten children, and become fruitful; thou art near to their mouth, and far from their reins. {#jeremiah-12-2}
@@ -39800,6 +41342,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#jeremiah-12-17)** But if they will not return, then will I cut off that nation with utter ruin and destruction. {#jeremiah-12-17}
 
 ### Jeremiah 13
+
+[Open Jeremiah 13 on its own page](/bible/versions/brenton/text/jeremiah/13/)
 
 **[1](#jeremiah-13-1)** Thus saith the Lord, Go and procure for thyself a linen girdle, and put it about thy loins, and let it not be put in water. {#jeremiah-13-1}
 
@@ -39857,6 +41401,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 14
 
+[Open Jeremiah 14 on its own page](/bible/versions/brenton/text/jeremiah/14/)
+
 **[1](#jeremiah-14-1)** And the Word of the Lord came to Jeremias concerning the Drought. {#jeremiah-14-1}
 
 **[2](#jeremiah-14-2)** Judea has mourned, and her gates are emptied, and are darkened upon the earth; and the cry of Jerusalem is gone up. {#jeremiah-14-2}
@@ -39903,6 +41449,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 15
 
+[Open Jeremiah 15 on its own page](/bible/versions/brenton/text/jeremiah/15/)
+
 **[1](#jeremiah-15-1)** And the Lord said to me, Though Moses and Samuel stood before my face, my soul could not be toward them: dismiss this people, and let them go forth. {#jeremiah-15-1}
 
 **[2](#jeremiah-15-2)** And it shall be, if they say to thee, Whither shall we go forth? then thou shalt say to them, Thus saith the Lord; As many as are for death, to death; and as many as are for famine, to famine; and as many as are for the sword, to the sword; and as many as are for captivity, to captivity. {#jeremiah-15-2}
@@ -39947,6 +41495,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 16
 
+[Open Jeremiah 16 on its own page](/bible/versions/brenton/text/jeremiah/16/)
+
 **[1](#jeremiah-16-1)** And thou shalt not take a wife, saith the Lord God of Israel: {#jeremiah-16-1}
 
 **[2](#jeremiah-16-2)** and there shall be no son born to thee, nor daughter in this place. {#jeremiah-16-2}
@@ -39990,6 +41540,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#jeremiah-16-21)** Therefore, behold, I will at this time manifest my hand to them, and will make known to them my power; and they shall know that my name is the Lord. {#jeremiah-16-21}
 
 ### Jeremiah 17
+
+[Open Jeremiah 17 on its own page](/bible/versions/brenton/text/jeremiah/17/)
 
 **[5](#jeremiah-17-5)** Cursed is the man who trusts in man, and will lean his arm of flesh upon him, while his heart departs from the Lord. {#jeremiah-17-5}
 
@@ -40039,6 +41591,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 18
 
+[Open Jeremiah 18 on its own page](/bible/versions/brenton/text/jeremiah/18/)
+
 **[1](#jeremiah-18-1)** The word that came from the Lord to {#jeremiah-18-1}
 
 **[2](#jeremiah-18-2)** Jeremias, saying, Arise, and go down to the potter's house, and there thou shalt hear my words. {#jeremiah-18-2}
@@ -40087,6 +41641,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 19
 
+[Open Jeremiah 19 on its own page](/bible/versions/brenton/text/jeremiah/19/)
+
 **[1](#jeremiah-19-1)** Then said the Lord to me, Go and get an earthen bottle, the work of the potter, and thou shalt bring some of the elders of the people, and of the priests; {#jeremiah-19-1}
 
 **[2](#jeremiah-19-2)** and thou shalt go forth to the burial-place of the sons of their children, which is at the entrance of the gate of Charsith; and do thou read there all these words which I shall speak to thee: {#jeremiah-19-2}
@@ -40118,6 +41674,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#jeremiah-19-15)** Behold, I bring upon this city, and upon all the cities belonging to it, and upon the villages of it, all the evils which I have spoken against it, because they have hardened their neck, that they might not hearken to my commands. {#jeremiah-19-15}
 
 ### Jeremiah 20
+
+[Open Jeremiah 20 on its own page](/bible/versions/brenton/text/jeremiah/20/)
 
 **[1](#jeremiah-20-1)** Now Paschor the son of Emmer, the priest, who also had been appointed chief of the house of the Lord, heard Jeremias prophesying these words. {#jeremiah-20-1}
 
@@ -40157,6 +41715,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 21
 
+[Open Jeremiah 21 on its own page](/bible/versions/brenton/text/jeremiah/21/)
+
 **[1](#jeremiah-21-1)** The Word that came from the Lord to Jeremias, when King Sedekias sent to him Paschor the Son of Melchias, and Sophonias Son of Basæas, the Priest, saying, {#jeremiah-21-1}
 
 **[2](#jeremiah-21-2)** Enquire of the Lord for us; for the king of Babylon has risen up against us; if the Lord will do according to all his wonderful works, and the king shall depart from us. {#jeremiah-21-2}
@@ -40186,6 +41746,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#jeremiah-21-14)** And I will kindle a fire in the forest thereof, and it shall devour all things round about it. {#jeremiah-21-14}
 
 ### Jeremiah 22
+
+[Open Jeremiah 22 on its own page](/bible/versions/brenton/text/jeremiah/22/)
 
 **[1](#jeremiah-22-1)** Thus saith the Lord; Go thou, and go down to the house of the king of Juda, and thou shalt speak there this word, {#jeremiah-22-1}
 
@@ -40248,6 +41810,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[30](#jeremiah-22-30)** Write ye this man an outcast: for there shall none of his seed at all grow up to sit on the throne of David, or as a prince yet in Juda. {#jeremiah-22-30}
 
 ### Jeremiah 23
+
+[Open Jeremiah 23 on its own page](/bible/versions/brenton/text/jeremiah/23/)
 
 **[1](#jeremiah-23-1)** Woe to the shepherds that destroy and scatter the sheep of their pasture! {#jeremiah-23-1}
 
@@ -40331,6 +41895,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 24
 
+[Open Jeremiah 24 on its own page](/bible/versions/brenton/text/jeremiah/24/)
+
 **[1](#jeremiah-24-1)** The Lord shewed me two baskets of figs, lying in front of the temple of the Lord, after Nabuchodonosor king of Babylon had carried captive Jechonias son of Joakim king of Juda, and the princes, and the artificers, and the prisoners, and the rich men out of Jerusalem, and had brought them to Babylon. {#jeremiah-24-1}
 
 **[2](#jeremiah-24-2)** The one basket was full of very good figs, as the early figs; and the other basket was full of very bad figs, which could not be eaten, for their badness. {#jeremiah-24-2}
@@ -40352,6 +41918,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#jeremiah-24-10)** And I will send against them famine, and pestilence, and the sword, until they are consumed from off the land which I gave them. {#jeremiah-24-10}
 
 ### Jeremiah 25
+
+[Open Jeremiah 25 on its own page](/bible/versions/brenton/text/jeremiah/25/)
 
 **[1](#jeremiah-25-1)** The Word that came to Jeremias concerning all the people of Juda in the fourth year of Joakim, son of Josias, king of Juda; {#jeremiah-25-1}
 
@@ -40394,6 +41962,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#jeremiah-25-20)** In the beginning of the reign of king Sedekias, there came this word concerning Ælam. {#jeremiah-25-20}
 
 ### Jeremiah 26
+
+[Open Jeremiah 26 on its own page](/bible/versions/brenton/text/jeremiah/26/)
 
 **[2](#jeremiah-26-2)** For Egypt, against the Power of Pharao Nechao King of Egypt, who was by the river Euphrates in Charmis, whom Nabuchodonosor king of Babylon smote in the fourth year of Joakim king of Juda. {#jeremiah-26-2}
 
@@ -40448,6 +42018,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#jeremiah-26-28)** Fear not thou, my servant Jacob, saith the Lord; for I am with thee: she that was without fear and in luxury, has been delivered up: for I will make a full end of every nation among whom I have thrust thee forth; but I will not cause thee to fail: yet will I chastise thee in the way of judgment, and will not hold thee entirely guiltless. {#jeremiah-26-28}
 
 ### Jeremiah 27
+
+[Open Jeremiah 27 on its own page](/bible/versions/brenton/text/jeremiah/27/)
 
 **[1](#jeremiah-27-1)** The Word of the Lord which He spoke against Babylon. {#jeremiah-27-1}
 
@@ -40542,6 +42114,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[46](#jeremiah-27-46)** For at the sound of the taking of Babylon the earth shall quake, and a cry shall be heard among the nations. {#jeremiah-27-46}
 
 ### Jeremiah 28
+
+[Open Jeremiah 28 on its own page](/bible/versions/brenton/text/jeremiah/28/)
 
 **[1](#jeremiah-28-1)** Thus saith the Lord; Behold, I stir up against Babylon, and against the Chaldeans dwelling therein, a deadly burning wind. {#jeremiah-28-1}
 
@@ -40665,6 +42239,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 29
 
+[Open Jeremiah 29 on its own page](/bible/versions/brenton/text/jeremiah/29/)
+
 **[1](#jeremiah-29-1)** Thus saith the Lord against the Philistines; {#jeremiah-29-1}
 
 **[2](#jeremiah-29-2)** Behold, waters come up from the north, and shall become a sweeping torrent, and it shall sweep away the land, and its fulness; the city, and them that dwell in it: and men shall cry and all that dwell in the land shall howl, {#jeremiah-29-2}
@@ -40680,6 +42256,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[7](#jeremiah-29-7)** How shall it be quiet, whereas the Lord has given it a commission against Ascalon, and against the regions on the sea-coast, to awake against the remaining countries! {#jeremiah-29-7}
 
 ### Jeremiah 30
+
+[Open Jeremiah 30 on its own page](/bible/versions/brenton/text/jeremiah/30/)
 
 **[1](#jeremiah-30-1)** Concerning Idumea, thus saith the Lord; There is no longer wisdom in Thæman, counsel has perished from the wise ones, their wisdom is gone, {#jeremiah-30-1}
 
@@ -40746,6 +42324,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[33](#jeremiah-30-33)** And I will kindle a fire in the wall of Damascus, and it shall devour the streets of the son of Ader. {#jeremiah-30-33}
 
 ### Jeremiah 31
+
+[Open Jeremiah 31 on its own page](/bible/versions/brenton/text/jeremiah/31/)
 
 **[1](#jeremiah-31-1)** Thus has the Lord said concerning Moab, Woe to Nabau! for it has perished: Cariathaim is taken: Amath and Agath are put to shame. {#jeremiah-31-1}
 
@@ -40837,6 +42417,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 32
 
+[Open Jeremiah 32 on its own page](/bible/versions/brenton/text/jeremiah/32/)
+
 **[15](#jeremiah-32-15)** Thus said the Lord God of Israel; Take the cup of this unmixed wine from mine hand, and thou shalt cause all the nations to drink, to whom I send thee. {#jeremiah-32-15}
 
 **[16](#jeremiah-32-16)** And they shall drink, and vomit, and be mad, because of the sword which I send among them. {#jeremiah-32-16}
@@ -40886,6 +42468,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[38](#jeremiah-32-38)** He has forsaken his lair, as a lion: for their land is become desolate before the great sword. {#jeremiah-32-38}
 
 ### Jeremiah 33
+
+[Open Jeremiah 33 on its own page](/bible/versions/brenton/text/jeremiah/33/)
 
 **[1](#jeremiah-33-1)** In the beginning of the Reign of King Joakim Son of Josias there came this Word from the Lord. {#jeremiah-33-1}
 
@@ -40937,6 +42521,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 34
 
+[Open Jeremiah 34 on its own page](/bible/versions/brenton/text/jeremiah/34/)
+
 **[2](#jeremiah-34-2)** Thus said the Lord; Make to thyself bonds and yokes, and put them about thy neck, {#jeremiah-34-2}
 
 **[3](#jeremiah-34-3)** and thou shalt send them to the king of Idumea, and to the king of Moab, and to the king of the children of Ammon, and to the king of Tyre, and to the king of Sidon, by the hands of their messengers that come to meet them at Jerusalem to Sedekias king of Juda. {#jeremiah-34-3}
@@ -40973,6 +42559,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 35
 
+[Open Jeremiah 35 on its own page](/bible/versions/brenton/text/jeremiah/35/)
+
 **[1](#jeremiah-35-1)** And it came to pass in the fourth year of Sedekias king of Juda, in the fifth month, that Ananias the false prophet, the son of Azor, from Gabaon, spoke to me in the house of the Lord, in the sight of the priests and all the people, saying, {#jeremiah-35-1}
 
 **[2](#jeremiah-35-2)** Thus saith the Lord; I have broken the yoke of the king of Babylon. {#jeremiah-35-2}
@@ -41008,6 +42596,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#jeremiah-35-17)** So he died in the seventh month. {#jeremiah-35-17}
 
 ### Jeremiah 36
+
+[Open Jeremiah 36 on its own page](/bible/versions/brenton/text/jeremiah/36/)
 
 **[1](#jeremiah-36-1)** And these are the words of the book which Jeremias sent from Jerusalem to the elders of the captivity, and to the priests, and to the false prophets, even an epistle to Babylon for the captivity, and to all the people; {#jeremiah-36-1}
 
@@ -41065,6 +42655,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 37
 
+[Open Jeremiah 37 on its own page](/bible/versions/brenton/text/jeremiah/37/)
+
 **[1](#jeremiah-37-1)** The Word that came to Jeremias from the Lord, saying, {#jeremiah-37-1}
 
 **[2](#jeremiah-37-2)** Thus speaks the Lord God of Israel, saying, Write all the words which I have spoken to thee in a book. {#jeremiah-37-2}
@@ -41106,6 +42698,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#jeremiah-37-24)** The fierce anger of the Lord shall not return, until he shall execute it, and until he shall establish the purpose of his heart: in the latter days ye shall know these things. {#jeremiah-37-24}
 
 ### Jeremiah 38
+
+[Open Jeremiah 38 on its own page](/bible/versions/brenton/text/jeremiah/38/)
 
 **[1](#jeremiah-38-1)** At that time, saith the Lord, I will be a God to the family of Israel, and they shall be to me a people. {#jeremiah-38-1}
 
@@ -41188,6 +42782,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[40](#jeremiah-38-40)** And all the Asaremoth even to Nachal Kedron, as far as the corner of the horse-gate eastward, shall be holiness to the Lord; and it shall not fail any more, and shall not be destroyed for ever. {#jeremiah-38-40}
 
 ### Jeremiah 39
+
+[Open Jeremiah 39 on its own page](/bible/versions/brenton/text/jeremiah/39/)
 
 **[1](#jeremiah-39-1)** The word that came from the Lord to Jeremias in the tenth year of king Sedekias, this is the eighteenth year of king Nabuchodonosor king of Babylon. {#jeremiah-39-1}
 
@@ -41279,6 +42875,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 40
 
+[Open Jeremiah 40 on its own page](/bible/versions/brenton/text/jeremiah/40/)
+
 **[1](#jeremiah-40-1)** And the word of the Lord came to Jeremias the second time, when he was yet bound in the court of the prison, saying, {#jeremiah-40-1}
 
 **[2](#jeremiah-40-2)** Thus saith the Lord, who made the earth and formed it, to establish it; the Lord is his name; {#jeremiah-40-2}
@@ -41306,6 +42904,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#jeremiah-40-13)** In the cities of the hill country, and in the cities of the valley, and in the cities of the south, and in the land of Benjamin, and in the cities round about Jerusalem, and in the cities of Juda, flocks shall yet pass under the hand of him that numbers them, saith the Lord. {#jeremiah-40-13}
 
 ### Jeremiah 41
+
+[Open Jeremiah 41 on its own page](/bible/versions/brenton/text/jeremiah/41/)
 
 **[1](#jeremiah-41-1)** The word that came to Jeremias from the Lord (now Nabuchodonosor king of Babylon, and all his army, and all the country of his dominion, were warring against Jerusalem, and against all the cities of Juda,) saying, {#jeremiah-41-1}
 
@@ -41353,6 +42953,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 42
 
+[Open Jeremiah 42 on its own page](/bible/versions/brenton/text/jeremiah/42/)
+
 **[1](#jeremiah-42-1)** The Word that came to Jeremias from the Lord in the days of Joakim, king of Juda, saying, {#jeremiah-42-1}
 
 **[2](#jeremiah-42-2)** Go to the house of the Archabin, and thou shalt bring them to the house of the Lord, into one of the courts, and give them wine to drink. {#jeremiah-42-2}
@@ -41392,6 +42994,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#jeremiah-42-19)** there shall never be wanting a man of the sons of Jonadab the son of Rechab to stand before my face while the earth remains. {#jeremiah-42-19}
 
 ### Jeremiah 43
+
+[Open Jeremiah 43 on its own page](/bible/versions/brenton/text/jeremiah/43/)
 
 **[1](#jeremiah-43-1)** In the fourth Year of Joakim son of Josias king of Juda, the word of the Lord came to me, saying, {#jeremiah-43-1}
 
@@ -41459,6 +43063,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 44
 
+[Open Jeremiah 44 on its own page](/bible/versions/brenton/text/jeremiah/44/)
+
 **[1](#jeremiah-44-1)** And Sedekias the son of Josias reigned instead of Joakim, whom Nabuchodonosor appointed to reign over Juda. {#jeremiah-44-1}
 
 **[2](#jeremiah-44-2)** And he and his servants and the people of the land hearkened not to the words of the Lord, which he spoke by Jeremias. {#jeremiah-44-2}
@@ -41502,6 +43108,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#jeremiah-44-21)** Then the king commanded, and they cast him into the prison, and gave him a loaf a day out of the place where they bake, until the bread failed out of the city. So Jeremias continued in the court of the prison. {#jeremiah-44-21}
 
 ### Jeremiah 45
+
+[Open Jeremiah 45 on its own page](/bible/versions/brenton/text/jeremiah/45/)
 
 **[1](#jeremiah-45-1)** And Saphanias the son of Nathan, and Godolias the son of Paschor, and Joachal the son of Semelias, heard the words which Jeremias spoke to the people, saying, {#jeremiah-45-1}
 
@@ -41561,6 +43169,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 46
 
+[Open Jeremiah 46 on its own page](/bible/versions/brenton/text/jeremiah/46/)
+
 **[1](#jeremiah-46-1)** And it came to pass in the ninth month of Sedekias king of Juda, that Nabuchodonosor king of Babylon came, and all his host, against Jerusalem, and they besieged it. {#jeremiah-46-1}
 
 **[2](#jeremiah-46-2)** And in the eleventh year of Sedekias, in the fourth month, on the ninth day of the month, the city was broken up. {#jeremiah-46-2}
@@ -41578,6 +43188,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#jeremiah-46-18)** For I will surely save thee, and thou shalt by no means fall by the sword; and thou shalt find thy life, because thou didst trust in me, saith the Lord. {#jeremiah-46-18}
 
 ### Jeremiah 47
+
+[Open Jeremiah 47 on its own page](/bible/versions/brenton/text/jeremiah/47/)
 
 **[1](#jeremiah-47-1)** The word that came from the Lord to Jeremias, after that Nabuzardan the captain of the guard had let him go out of Rama, when he had taken him in manacles in the midst of the captivity of Juda, even those who were carried to Babylon. {#jeremiah-47-1}
 
@@ -41612,6 +43224,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#jeremiah-47-16)** But Godolias said to Joanan, Do not the thing, for thou speakest lies concerning Ismael. {#jeremiah-47-16}
 
 ### Jeremiah 48
+
+[Open Jeremiah 48 on its own page](/bible/versions/brenton/text/jeremiah/48/)
 
 **[1](#jeremiah-48-1)** Now it came to pass in the seventh month that Ismael the son of Nathanias the son of Eleasa of the seed royal, came, and ten men with him, to Godolias to Massepha: and they ate bread there together. {#jeremiah-48-1}
 
@@ -41650,6 +43264,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#jeremiah-48-18)** for they were afraid of them, because Ismael had smitten Godolias, whom the king of Babylon made governor in the land. {#jeremiah-48-18}
 
 ### Jeremiah 49
+
+[Open Jeremiah 49 on its own page](/bible/versions/brenton/text/jeremiah/49/)
 
 **[1](#jeremiah-49-1)** Then came all the leaders of the host, and Joanan, and Azarias the son of Maasæas, and all the people great and small, {#jeremiah-49-1}
 
@@ -41697,6 +43313,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 50
 
+[Open Jeremiah 50 on its own page](/bible/versions/brenton/text/jeremiah/50/)
+
 **[1](#jeremiah-50-1)** And it came to pass, when Jeremias ceased speaking to the people all the words of the Lord, for which the Lord had sent him to them, even all these words, {#jeremiah-50-1}
 
 **[2](#jeremiah-50-2)** that Azarias son of Maasæas spoke, and Joanan, the son of Careë, and all the men who had spoken to Jeremias, saying, It is false: the Lord has not sent thee to us, saying, Enter not into Egypt to dwell there: {#jeremiah-50-2}
@@ -41724,6 +43342,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#jeremiah-50-13)** And he shall break to pieces the pillars of Heliopolis that are in On, and shall burn their houses with fire. {#jeremiah-50-13}
 
 ### Jeremiah 51
+
+[Open Jeremiah 51 on its own page](/bible/versions/brenton/text/jeremiah/51/)
 
 **[1](#jeremiah-51-1)** The Word that came to Jeremias for all the Jews dwelling in the land of Egypt, and for those settled in Magdolo and in Taphnas, and in the land of Pathura, saying, {#jeremiah-51-1}
 
@@ -41797,6 +43417,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jeremiah 52
 
+[Open Jeremiah 52 on its own page](/bible/versions/brenton/text/jeremiah/52/)
+
 **[1](#jeremiah-52-1)** It was the twenty-first year of Sedekias, when he began to reign, and he reigned eleven years in Jerusalem. And his mother's name was Amitaal, the daughter of Jeremias, of Lobena. {#jeremiah-52-1}
 
 **[4](#jeremiah-52-4)** And it came to pass in the ninth year of his reign, in the ninth month, on the tenth day of the month, that Nabuchodonosor king of Babylon came, and all his host, against Jerusalem, and they made a rampart round it, and built a wall round about it with large stones. {#jeremiah-52-4}
@@ -41855,7 +43477,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Lamentations
 
+[Open Lamentations on its own page](/bible/versions/brenton/text/lamentations/)
+
 ### Lamentations 1
+
+[Open Lamentations 1 on its own page](/bible/versions/brenton/text/lamentations/1/)
 
 **[1](#lamentations-1-1)** Aleph. How does the city that was filled with people sit solitary! she is become as a widow: she that was magnified among the nations, and princess among the provinces, has become tributary. {#lamentations-1-1}
 
@@ -41903,6 +43529,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Lamentations 2
 
+[Open Lamentations 2 on its own page](/bible/versions/brenton/text/lamentations/2/)
+
 **[1](#lamentations-2-1)** Aleph. How has the Lord darkened in his wrath the daughter of Sion! he has cast down the glory of Israel from heaven to earth, and has not remembered his footstool. {#lamentations-2-1}
 
 **[2](#lamentations-2-2)** Beth. In the day of his wrath the Lord has overwhelmed her as in the sea, and not spared: he has brought down in his fury all the beautiful things of Jacob; he has brought down to the ground the strong-holds of the daughter of Juda: he has profaned her king and her princes. {#lamentations-2-2}
@@ -41948,6 +43576,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#lamentations-2-22)** Thau. He has called my sojourners round about to a solemn day, and there was not in the day of the wrath of the Lord any one that escaped or was left; whereas I have strengthened and multiplied all mine enemies. {#lamentations-2-22}
 
 ### Lamentations 3
+
+[Open Lamentations 3 on its own page](/bible/versions/brenton/text/lamentations/3/)
 
 **[1](#lamentations-3-1)** Aleph. I am the man that sees poverty, through the rod of his wrath upon me. {#lamentations-3-1}
 
@@ -42081,6 +43711,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Lamentations 4
 
+[Open Lamentations 4 on its own page](/bible/versions/brenton/text/lamentations/4/)
+
 **[1](#lamentations-4-1)** Aleph. How will the gold be tarnished, and the fine silver changed! the sacred stones have been poured forth at the top of all the streets. {#lamentations-4-1}
 
 **[2](#lamentations-4-2)** Beth. The precious sons of Zion, who were equalled in value with gold, how are they counted as earthen vessels, the works of the hands of the potter! {#lamentations-4-2}
@@ -42126,6 +43758,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#lamentations-4-22)** Thau. O daughter of Sion, thine iniquity has come to an end; he shall no more carry thee captive: he has visited thine iniquities, O daughter of Edom; he has discovered thy sins. {#lamentations-4-22}
 
 ### Lamentations 5
+
+[Open Lamentations 5 on its own page](/bible/versions/brenton/text/lamentations/5/)
 
 **[1](#lamentations-5-1)** Remember, O Lord, what has happened to us: behold, and look on our reproach. {#lamentations-5-1}
 
@@ -42173,7 +43807,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Ezekiel
 
+[Open Ezekiel on its own page](/bible/versions/brenton/text/ezekiel/)
+
 ### Ezekiel 1
+
+[Open Ezekiel 1 on its own page](/bible/versions/brenton/text/ezekiel/1/)
 
 **[1](#ezekiel-1-1)** Now it came to pass in the thirtieth year, in the fourth month, on the fifth day of the month, that I was in the midst of the captivity by the river of Chobar; and the heavens were opened, and I saw visions of God. {#ezekiel-1-1}
 
@@ -42231,6 +43869,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 2
 
+[Open Ezekiel 2 on its own page](/bible/versions/brenton/text/ezekiel/2/)
+
 **[1](#ezekiel-2-1)** This was the appearance of the likeness of the glory of the Lord. And I saw and fell upon my face, and heard the voice of one speaking: and he said to me, Son of man, stand upon thy feet, and I will speak to thee. {#ezekiel-2-1}
 
 **[2](#ezekiel-2-2)** And the Spirit came upon me, and took me up, and raised me, and set me on my feet: and I heard him speaking to me. {#ezekiel-2-2}
@@ -42252,6 +43892,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#ezekiel-2-10)** And he unrolled it before me: and in it the front and the back were written upon: and there was written in it Lamentation, and mournful song, and woe. {#ezekiel-2-10}
 
 ### Ezekiel 3
+
+[Open Ezekiel 3 on its own page](/bible/versions/brenton/text/ezekiel/3/)
 
 **[1](#ezekiel-3-1)** And he said to me, Son of man, eat this volume, and go and speak to the children of Israel. {#ezekiel-3-1}
 
@@ -42309,6 +43951,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 4
 
+[Open Ezekiel 4 on its own page](/bible/versions/brenton/text/ezekiel/4/)
+
 **[1](#ezekiel-4-1)** And thou, son of man, take thee a brick, and thou shalt set it before thy face, and shalt portray on it the city, even Jerusalem. {#ezekiel-4-1}
 
 **[2](#ezekiel-4-2)** And thou shalt besiege it, and build works against it, and throw up a mound round about it, and pitch camps against it, and set up engines round about. {#ezekiel-4-2}
@@ -42344,6 +43988,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#ezekiel-4-17)** that they may want bread and water; and a man and his brother shall be brought to ruin, and they shall pine away in their iniquities. {#ezekiel-4-17}
 
 ### Ezekiel 5
+
+[Open Ezekiel 5 on its own page](/bible/versions/brenton/text/ezekiel/5/)
 
 **[1](#ezekiel-5-1)** And thou, son of man, take thee a sword sharper than a barber's razor; thou shalt procure it for thyself, and shalt bring it upon thine head, and upon thy beard: and thou shalt take a pair of scales, and shalt separate the hair. {#ezekiel-5-1}
 
@@ -42381,6 +44027,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 6
 
+[Open Ezekiel 6 on its own page](/bible/versions/brenton/text/ezekiel/6/)
+
 **[1](#ezekiel-6-1)** And the word of the Lord came to me, saying, {#ezekiel-6-1}
 
 **[2](#ezekiel-6-2)** Son of man, set thy face against the mountains of Israel, and prophesy against them; {#ezekiel-6-2}
@@ -42410,6 +44058,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#ezekiel-6-14)** And I will stretch out my hand against them, and I will make the land desolate and ruined from the wilderness of Deblatha, in all their habitations: and ye shall know that I am the Lord. {#ezekiel-6-14}
 
 ### Ezekiel 7
+
+[Open Ezekiel 7 on its own page](/bible/versions/brenton/text/ezekiel/7/)
 
 **[1](#ezekiel-7-1)** Moreover the word of the Lord came to me, saying, Also, thou, son of man, say, {#ezekiel-7-1}
 
@@ -42467,6 +44117,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 8
 
+[Open Ezekiel 8 on its own page](/bible/versions/brenton/text/ezekiel/8/)
+
 **[1](#ezekiel-8-1)** And it came to pass in the sixth year, in the fifth month, on the fifth day of the month, I was sitting in the house, and the elders of Juda were sitting before me: and the hand of the Lord came upon me. {#ezekiel-8-1}
 
 **[2](#ezekiel-8-2)** And I looked, and, behold, the likeness of a man: from his loins and downwards there was fire, and from his loins upwards there was as the appearance of amber. {#ezekiel-8-2}
@@ -42505,6 +44157,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 9
 
+[Open Ezekiel 9 on its own page](/bible/versions/brenton/text/ezekiel/9/)
+
 **[1](#ezekiel-9-1)** And he cried in mine ears with a loud voice, saying, The judgment of the city has drawn nigh; and each had the weapons of destruction in his hand. {#ezekiel-9-1}
 
 **[2](#ezekiel-9-2)** And, behold, six men came from the way of the high gate that looks toward the north, and each one's axe was in his hand; and there was one man in the midst of them clothed with a long robe down to the feet, and a sapphire girdle was on his loins: and they came in and stood near the brazen altar. {#ezekiel-9-2}
@@ -42528,6 +44182,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#ezekiel-9-11)** And, behold, the man clothed with the long robe, and girt with the girdle about his loins, answered and said, I have done as thou didst command me. {#ezekiel-9-11}
 
 ### Ezekiel 10
+
+[Open Ezekiel 10 on its own page](/bible/versions/brenton/text/ezekiel/10/)
 
 **[1](#ezekiel-10-1)** Then I looked, and, behold, over the firmament that was above the head of the cherubs there was a likeness of a throne over them, as a sapphire stone. {#ezekiel-10-1}
 
@@ -42572,6 +44228,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#ezekiel-10-22)** And as for the likeness of their faces, these are the same faces which I saw under the glory of the God of Israel by the river of Chobar: and they went each straight forward. {#ezekiel-10-22}
 
 ### Ezekiel 11
+
+[Open Ezekiel 11 on its own page](/bible/versions/brenton/text/ezekiel/11/)
 
 **[1](#ezekiel-11-1)** Moreover the Spirit took me up, and brought me to the front gate of the house of the Lord, that looks eastward: and behold at the entrance of the gate were about five and twenty men; and I saw in the midst of them Jechonias the son of Ezer, and Phaltias the son of Banæas, the leaders of the people. {#ezekiel-11-1}
 
@@ -42620,6 +44278,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#ezekiel-11-25)** And I spoke to the captivity all the words of the Lord which he had shewed me. {#ezekiel-11-25}
 
 ### Ezekiel 12
+
+[Open Ezekiel 12 on its own page](/bible/versions/brenton/text/ezekiel/12/)
 
 **[1](#ezekiel-12-1)** And the word of the Lord came to me, saying, {#ezekiel-12-1}
 
@@ -42679,6 +44339,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 13
 
+[Open Ezekiel 13 on its own page](/bible/versions/brenton/text/ezekiel/13/)
+
 **[1](#ezekiel-13-1)** And the word of the Lord came to me, saying, {#ezekiel-13-1}
 
 **[2](#ezekiel-13-2)** Son of man, prophesy against the prophets of Israel, and thou shalt prophesy, and shalt say to them, Hear ye the word of the Lord: {#ezekiel-13-2}
@@ -42726,6 +44388,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#ezekiel-13-23)** therefore ye shall not see false visions, and ye shall no more utter prophecies: but I will deliver my people out of your hand; and ye shall know that I am the Lord. {#ezekiel-13-23}
 
 ### Ezekiel 14
+
+[Open Ezekiel 14 on its own page](/bible/versions/brenton/text/ezekiel/14/)
 
 **[1](#ezekiel-14-1)** And there came to me men of the people of Israel, of the elders, and sat before me. {#ezekiel-14-1}
 
@@ -42775,6 +44439,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 15
 
+[Open Ezekiel 15 on its own page](/bible/versions/brenton/text/ezekiel/15/)
+
 **[1](#ezekiel-15-1)** And the word of the Lord came to me, saying, {#ezekiel-15-1}
 
 **[2](#ezekiel-15-2)** And thou, son of man—of all the wood of the branches that are among the trees of the forest, what shall be made of the wood of the vine? {#ezekiel-15-2}
@@ -42792,6 +44458,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[8](#ezekiel-15-8)** And I will give up the land to ruin, because they have utterly transgressed, saith the Lord. {#ezekiel-15-8}
 
 ### Ezekiel 16
+
+[Open Ezekiel 16 on its own page](/bible/versions/brenton/text/ezekiel/16/)
 
 **[1](#ezekiel-16-1)** Moreover the word of the Lord came to me, saying, {#ezekiel-16-1}
 
@@ -42921,6 +44589,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 17
 
+[Open Ezekiel 17 on its own page](/bible/versions/brenton/text/ezekiel/17/)
+
 **[1](#ezekiel-17-1)** And the word of the Lord came to me, saying, {#ezekiel-17-1}
 
 **[2](#ezekiel-17-2)** Son of man, relate a tale, and speak a parable to the house of Israel: {#ezekiel-17-2}
@@ -42970,6 +44640,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#ezekiel-17-24)** And all the trees of the field shall know that I am the Lord that bring low the high tree, and exalt the low tree, and wither the green tree, and cause the dry tree to flourish: I the Lord have spoken, and will do it. {#ezekiel-17-24}
 
 ### Ezekiel 18
+
+[Open Ezekiel 18 on its own page](/bible/versions/brenton/text/ezekiel/18/)
 
 **[1](#ezekiel-18-1)** And the word of the Lord came to me, saying, {#ezekiel-18-1}
 
@@ -43037,6 +44709,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 19
 
+[Open Ezekiel 19 on its own page](/bible/versions/brenton/text/ezekiel/19/)
+
 **[1](#ezekiel-19-1)** Moreover do thou take up a lamentation for the prince of Israel, {#ezekiel-19-1}
 
 **[2](#ezekiel-19-2)** and say, Why is thy mother become a whelp in the midst of lions? in the midst of lions she has multiplied her whelps. {#ezekiel-19-2}
@@ -43066,6 +44740,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#ezekiel-19-14)** And fire is gone out of a rod of her choice boughs, and has devoured her; and there was no rod of strength in her. Her race is become a parable of lamentation, and it shall be for a lamentation. {#ezekiel-19-14}
 
 ### Ezekiel 20
+
+[Open Ezekiel 20 on its own page](/bible/versions/brenton/text/ezekiel/20/)
 
 **[1](#ezekiel-20-1)** And it came to pass in the seventh year, on the fifteenth day of the month, there came men of the elders of the house of Israel to enquire of the Lord, and they sat before me. {#ezekiel-20-1}
 
@@ -43157,6 +44833,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 21
 
+[Open Ezekiel 21 on its own page](/bible/versions/brenton/text/ezekiel/21/)
+
 **[1](#ezekiel-21-1)** And the word of the Lord came to me, saying, {#ezekiel-21-1}
 
 **[2](#ezekiel-21-2)** Son of man, set thy face against Thæman, and look toward Darom, and prophesy against the chief forest of Nageb, {#ezekiel-21-2}
@@ -43233,6 +44911,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 22
 
+[Open Ezekiel 22 on its own page](/bible/versions/brenton/text/ezekiel/22/)
+
 **[1](#ezekiel-22-1)** And the word of the Lord came to me, saying, {#ezekiel-22-1}
 
 **[2](#ezekiel-22-2)** And thou, son of man, wilt thou judge the bloody city? yea, declare thou to her all her iniquities. {#ezekiel-22-2}
@@ -43296,6 +44976,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#ezekiel-22-31)** So I have poured out my wrath upon her in the fury of mine anger, to accomplish it. I have recompensed their ways on their own heads, saith the Lord God. {#ezekiel-22-31}
 
 ### Ezekiel 23
+
+[Open Ezekiel 23 on its own page](/bible/versions/brenton/text/ezekiel/23/)
 
 **[1](#ezekiel-23-1)** And the word of the Lord came to me, saying, {#ezekiel-23-1}
 
@@ -43397,6 +45079,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 24
 
+[Open Ezekiel 24 on its own page](/bible/versions/brenton/text/ezekiel/24/)
+
 **[1](#ezekiel-24-1)** And the word of the Lord came to me, in the ninth year, in the tenth month, on the tenth day of the month, saying, {#ezekiel-24-1}
 
 **[2](#ezekiel-24-2)** Son of man, write for thyself daily from this day, on which the king of Babylon set himself against Jerusalem, even from this day. {#ezekiel-24-2}
@@ -43453,6 +45137,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 25
 
+[Open Ezekiel 25 on its own page](/bible/versions/brenton/text/ezekiel/25/)
+
 **[1](#ezekiel-25-1)** And the word of the Lord came to me, saying, {#ezekiel-25-1}
 
 **[2](#ezekiel-25-2)** Son of man, set thy face steadfastly against the children of Ammon, and prophesy against them; {#ezekiel-25-2}
@@ -43488,6 +45174,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#ezekiel-25-17)** And I will execute great vengeance upon them; and they shall know that I am the Lord, when I have brought my vengeance upon them. {#ezekiel-25-17}
 
 ### Ezekiel 26
+
+[Open Ezekiel 26 on its own page](/bible/versions/brenton/text/ezekiel/26/)
 
 **[1](#ezekiel-26-1)** And it came to pass in the eleventh year, on the first day of the month, that the word of the Lord came to me, saying, {#ezekiel-26-1}
 
@@ -43532,6 +45220,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#ezekiel-26-21)** I will make thee a destruction, and thou shalt be no more for ever, saith the Lord God. {#ezekiel-26-21}
 
 ### Ezekiel 27
+
+[Open Ezekiel 27 on its own page](/bible/versions/brenton/text/ezekiel/27/)
 
 **[1](#ezekiel-27-1)** And the word of the Lord came to me, saying, {#ezekiel-27-1}
 
@@ -43605,6 +45295,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 28
 
+[Open Ezekiel 28 on its own page](/bible/versions/brenton/text/ezekiel/28/)
+
 **[1](#ezekiel-28-1)** And the word of the Lord came to me, saying, {#ezekiel-28-1}
 
 **[2](#ezekiel-28-2)** And thou, son of man, say to the prince of Tyrus, Thus saith the Lord; Because thine heart has been exalted, and thou hast said, I am God, I have inhabited the dwelling of God in the heart of the sea; yet thou art man and not God, though thou hast set thine heart as the heart of God: {#ezekiel-28-2}
@@ -43659,6 +45351,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 29
 
+[Open Ezekiel 29 on its own page](/bible/versions/brenton/text/ezekiel/29/)
+
 **[1](#ezekiel-29-1)** In the twelfth year, in the tenth month, on the first day of the month, the word of the Lord came to me, saying, {#ezekiel-29-1}
 
 **[2](#ezekiel-29-2)** Son of man, set thy face against Pharao king of Egypt, and prophesy against him, and against the whole of Egypt: {#ezekiel-29-2}
@@ -43702,6 +45396,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#ezekiel-29-21)** In that day shall a horn spring forth for all the house of Israel, and I will give thee an open mouth in the midst of them; and they shall know that I am the Lord. {#ezekiel-29-21}
 
 ### Ezekiel 30
+
+[Open Ezekiel 30 on its own page](/bible/versions/brenton/text/ezekiel/30/)
 
 **[1](#ezekiel-30-1)** And the word of the Lord came to me, saying, {#ezekiel-30-1}
 
@@ -43757,6 +45453,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 31
 
+[Open Ezekiel 31 on its own page](/bible/versions/brenton/text/ezekiel/31/)
+
 **[1](#ezekiel-31-1)** And it came to pass in the eleventh year, in the third month, on the first day of the month, the word of the Lord came to me, saying, {#ezekiel-31-1}
 
 **[2](#ezekiel-31-2)** Son of man, say to Pharao king of Egypt, and to his multitude; To whom hast thou compared thyself in thy haughtiness? {#ezekiel-31-2}
@@ -43794,6 +45492,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#ezekiel-31-18)** To whom art thou compared? descend, and be thou debased with the trees of paradise to the depth of the earth: thou shalt lie in the midst of the uncircumcised with them that are slain by the sword. Thus shall Pharao be, and the multitude of his host, saith the Lord God. {#ezekiel-31-18}
 
 ### Ezekiel 32
+
+[Open Ezekiel 32 on its own page](/bible/versions/brenton/text/ezekiel/32/)
 
 **[1](#ezekiel-32-1)** And it came to pass in the twelfth year, in the tenth month, on the first day of the month, that the word of the Lord came to me, saying, {#ezekiel-32-1}
 
@@ -43858,6 +45558,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[32](#ezekiel-32-32)** For I have caused his fear to be upon the land of the living: yet he shall lie in the midst of the uncircumcised with them that are slain with the sword, even Pharao, and all his multitude with him, saith the Lord God. {#ezekiel-32-32}
 
 ### Ezekiel 33
+
+[Open Ezekiel 33 on its own page](/bible/versions/brenton/text/ezekiel/33/)
 
 **[1](#ezekiel-33-1)** And the word of the Lord came to me, saying, {#ezekiel-33-1}
 
@@ -43925,6 +45627,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 34
 
+[Open Ezekiel 34 on its own page](/bible/versions/brenton/text/ezekiel/34/)
+
 **[1](#ezekiel-34-1)** And the word of the Lord came to me, saying, {#ezekiel-34-1}
 
 **[2](#ezekiel-34-2)** Son of man, prophesy against the shepherds of Israel, prophesy, and say to the shepherds, Thus saith the Lord God; O shepherds of Israel, do shepherds feed themselves? do not the shepherds feed the sheep? {#ezekiel-34-2}
@@ -43989,6 +45693,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 35
 
+[Open Ezekiel 35 on its own page](/bible/versions/brenton/text/ezekiel/35/)
+
 **[1](#ezekiel-35-1)** And the word of the Lord came to me, saying, {#ezekiel-35-1}
 
 **[2](#ezekiel-35-2)** Son of man, set thy face against mount Seir, and prophesy against it, {#ezekiel-35-2}
@@ -44020,6 +45726,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#ezekiel-35-15)** Thou shalt be desert, O mount Seir, and all Idumea; and it shall be utterly consumed: and thou shalt know that I am the Lord their God. {#ezekiel-35-15}
 
 ### Ezekiel 36
+
+[Open Ezekiel 36 on its own page](/bible/versions/brenton/text/ezekiel/36/)
 
 **[1](#ezekiel-36-1)** And thou, son of man, prophesy to the mountains of Israel, and say to the mountains of Israel, Hear ye the word of the Lord: {#ezekiel-36-1}
 
@@ -44099,6 +45807,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 37
 
+[Open Ezekiel 37 on its own page](/bible/versions/brenton/text/ezekiel/37/)
+
 **[1](#ezekiel-37-1)** And the hand of the Lord came upon me, and the Lord brought me forth by the Spirit, and set me in the midst of the plain, and it was full of human bones. {#ezekiel-37-1}
 
 **[2](#ezekiel-37-2)** And he led me round about them every way: and, behold, there were very many on the face of the plain, very dry. {#ezekiel-37-2}
@@ -44157,6 +45867,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 38
 
+[Open Ezekiel 38 on its own page](/bible/versions/brenton/text/ezekiel/38/)
+
 **[1](#ezekiel-38-1)** And the word of the Lord came to me, saying, {#ezekiel-38-1}
 
 **[2](#ezekiel-38-2)** Son of man, set thy face against Gog, and the land of Magog, Rhos, prince of Mesoch and Thobel, and prophesy against him, {#ezekiel-38-2}
@@ -44204,6 +45916,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#ezekiel-38-23)** And I will be magnified, and sanctified, and glorified; and I will be known in the presence of many nations, and they shall know that I am the Lord. {#ezekiel-38-23}
 
 ### Ezekiel 39
+
+[Open Ezekiel 39 on its own page](/bible/versions/brenton/text/ezekiel/39/)
 
 **[1](#ezekiel-39-1)** And thou, son of man, prophesy against Gog, and say, Thus saith the Lord; Behold, I am against thee, O Gog, Rhos prince of Mesoch and Thobel: {#ezekiel-39-1}
 
@@ -44264,6 +45978,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#ezekiel-39-29)** And I will no more turn away my face from them, because I have poured out my wrath upon the house of Israel, saith the Lord God. {#ezekiel-39-29}
 
 ### Ezekiel 40
+
+[Open Ezekiel 40 on its own page](/bible/versions/brenton/text/ezekiel/40/)
 
 **[1](#ezekiel-40-1)** And it came to pass in the twenty-fifth year of our captivity, in the first month, on the tenth day of the month, in the fourteenth year after the taking of the city, in that day the hand of the Lord was upon me, and brought me {#ezekiel-40-1}
 
@@ -44363,6 +46079,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 41
 
+[Open Ezekiel 41 on its own page](/bible/versions/brenton/text/ezekiel/41/)
+
 **[1](#ezekiel-41-1)** And he brought me into the temple, the porch of which he measured, six cubits the breadth on one side, and six cubits the breadth of the porch on the other side. {#ezekiel-41-1}
 
 **[2](#ezekiel-41-2)** And the breadth of the gateway was ten cubits, and the side-pieces of the gateway were five cubits on this side, and five cubits on that side: and he measured the length of it, forty cubits, and the breadth, twenty cubits. {#ezekiel-41-2}
@@ -44417,6 +46135,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 42
 
+[Open Ezekiel 42 on its own page](/bible/versions/brenton/text/ezekiel/42/)
+
 **[1](#ezekiel-42-1)** And he brought me into the inner court eastward, opposite the northern gate: and he brought me in, and behold five chambers near the vacant space, and near the northern partition, {#ezekiel-42-1}
 
 **[2](#ezekiel-42-2)** a hundred cubits in length toward the north, and in breadth fifty, {#ezekiel-42-2}
@@ -44458,6 +46178,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#ezekiel-42-20)** The four sides he measured by the same reed, and he marked out the house and the circumference of the parts round about, a space of five hundred cubits eastward, and a breadth of five hundred cubits, to make a division between the sanctuary and the outer wall, that belonged to the design of the house. {#ezekiel-42-20}
 
 ### Ezekiel 43
+
+[Open Ezekiel 43 on its own page](/bible/versions/brenton/text/ezekiel/43/)
 
 **[1](#ezekiel-43-1)** Moreover he brought me to the gate looking eastward, and led me forth. {#ezekiel-43-1}
 
@@ -44514,6 +46236,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#ezekiel-43-27)** And it shall come to pass from the eighth day and onward, that the priests shall offer your whole-burnt-offerings on the altar, and your peace-offerings; and I will accept you, saith the Lord. {#ezekiel-43-27}
 
 ### Ezekiel 44
+
+[Open Ezekiel 44 on its own page](/bible/versions/brenton/text/ezekiel/44/)
 
 **[1](#ezekiel-44-1)** Then he brought me back by the way of the outer gate of the sanctuary that looks eastward; and it was shut. {#ezekiel-44-1}
 
@@ -44579,6 +46303,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 45
 
+[Open Ezekiel 45 on its own page](/bible/versions/brenton/text/ezekiel/45/)
+
 **[1](#ezekiel-45-1)** And when ye measure the land for inheritance, ye shall set apart first-fruits to the Lord, a holy space of the land, in length twenty and five thousand reeds, and in breadth twenty thousand; it shall be holy in all the borders thereof round about. {#ezekiel-45-1}
 
 **[2](#ezekiel-45-2)** And there shall be a sanctuary out of this, five hundred reeds in length by five hundred in breadth, a square round about; and there shall be a vacant space beyond this of fifty cubits round about. {#ezekiel-45-2}
@@ -44631,6 +46357,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 46
 
+[Open Ezekiel 46 on its own page](/bible/versions/brenton/text/ezekiel/46/)
+
 **[1](#ezekiel-46-1)** Thus saith the Lord God; The gate that is in the inner court, that looks eastward, shall be shut the six working days; but let it be opened on the sabbath-day, and it shall be opened on the day of the new moon. {#ezekiel-46-1}
 
 **[2](#ezekiel-46-2)** And the prince shall enter by the way of the porch of the inner gate, and shall stand at the entrance of the gate, and the priests shall prepare his whole-burnt-offerings and his peace-offerings, and he shall worship at the entrance of the gate: then shall he come forth; but the gate shall not be shut till evening. {#ezekiel-46-2}
@@ -44681,6 +46409,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Ezekiel 47
 
+[Open Ezekiel 47 on its own page](/bible/versions/brenton/text/ezekiel/47/)
+
 **[1](#ezekiel-47-1)** And he brought me to the entrance of the house; and, behold, water issued from under the porch eastward, for the front of the house looked eastward; and the water came down from the right side, from the south to the altar. {#ezekiel-47-1}
 
 **[2](#ezekiel-47-2)** And he brought me out by the way of the northern gate, and he led me round by the way outside to the gate of the court that looks eastward; and, behold, water came down from the right side, {#ezekiel-47-2}
@@ -44728,6 +46458,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#ezekiel-47-23)** And they shall be in the tribe of proselytes among the proselytes that are with them: there shall ye give them an inheritance, saith the Lord God. {#ezekiel-47-23}
 
 ### Ezekiel 48
+
+[Open Ezekiel 48 on its own page](/bible/versions/brenton/text/ezekiel/48/)
 
 **[1](#ezekiel-48-1)** And these are the names of the tribes from the northern corner, on the side of the descent that draws a line to the entrance of Emath the palace of Ælam, the border of Damascus northward on the side of Emath the palace; and they shall have the eastern parts as far as the sea, for Dan, one portion. {#ezekiel-48-1}
 
@@ -44801,7 +46533,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Hosea
 
+[Open Hosea on its own page](/bible/versions/brenton/text/hosea/)
+
 ### Hosea 1
+
+[Open Hosea 1 on its own page](/bible/versions/brenton/text/hosea/1/)
 
 **[1](#hosea-1-1)** The word of the Lord which came to Osee the son of Beeri, in the days of Ozias, and Joatham, and Achaz, and Ezekias, kings of Juda, and in the days of Jeroboam son of Joas, king of Israel. {#hosea-1-1}
 
@@ -44822,6 +46558,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#hosea-1-9)** And he said, Call his name, Not my people: for ye are not my people, and I am not your God. {#hosea-1-9}
 
 ### Hosea 2
+
+[Open Hosea 2 on its own page](/bible/versions/brenton/text/hosea/2/)
 
 **[1](#hosea-2-1)** Yet the number of the children of Israel was as the sand of the sea, which shall not be measured nor numbered; and it shall come to pass, that in the place where it was said to them, Ye are not my people, even they shall be called the sons of the living God. {#hosea-2-1}
 
@@ -44875,6 +46613,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Hosea 3
 
+[Open Hosea 3 on its own page](/bible/versions/brenton/text/hosea/3/)
+
 **[1](#hosea-3-1)** And the Lord said to me, Go yet, and love a woman that loves evil things, and an adulteress, even as the Lord loves the children of Israel, and they have respect to strange gods, and love cakes of dried grapes. {#hosea-3-1}
 
 **[2](#hosea-3-2)** So I hired her to myself for fifteen pieces of silver, and a homer of barley, and a flagon of wine. {#hosea-3-2}
@@ -44886,6 +46626,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[5](#hosea-3-5)** And afterward shall the children of Israel return, and shall seek the Lord their God, and David their king; and shall be amazed at the Lord and at his goodness in the latter days. {#hosea-3-5}
 
 ### Hosea 4
+
+[Open Hosea 4 on its own page](/bible/versions/brenton/text/hosea/4/)
 
 **[1](#hosea-4-1)** Hear the word of the Lord, ye children of Israel: for the Lord has a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land. {#hosea-4-1}
 
@@ -44927,6 +46669,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Hosea 5
 
+[Open Hosea 5 on its own page](/bible/versions/brenton/text/hosea/5/)
+
 **[1](#hosea-5-1)** Hear these things, ye priests; and attend, O house of Israel; and hearken, O house of the king; for the controversy is with you, because ye have been a snare in Scopia, and as a net spread on Itabyrium, {#hosea-5-1}
 
 **[2](#hosea-5-2)** which they that hunt the prey have fixed: but I will correct you. {#hosea-5-2}
@@ -44959,6 +46703,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Hosea 6
 
+[Open Hosea 6 on its own page](/bible/versions/brenton/text/hosea/6/)
+
 **[1](#hosea-6-1)** Let us go, and return to the Lord our God; for he has torn, and will heal us; he will smite, and bind us up. {#hosea-6-1}
 
 **[2](#hosea-6-2)** After two days he will heal us: in the third day we shall arise, and live before him, and shall know him: {#hosea-6-2}
@@ -44982,6 +46728,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#hosea-6-11)** begin to gather grapes for thyself, when I turn the captivity of my people. {#hosea-6-11}
 
 ### Hosea 7
+
+[Open Hosea 7 on its own page](/bible/versions/brenton/text/hosea/7/)
 
 **[1](#hosea-7-1)** When I have healed Israel, then shall the iniquity of Ephraim be revealed, and the wickedness of Samaria; for they have wrought falsehood: and a thief shall come in to him, even a robber spoiling in his way; {#hosea-7-1}
 
@@ -45017,6 +46765,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Hosea 8
 
+[Open Hosea 8 on its own page](/bible/versions/brenton/text/hosea/8/)
+
 **[1](#hosea-8-1)** He shall come into their midst as the land, as an eagle against the house of the Lord, because they have transgressed my covenant, and have sinned against my law. {#hosea-8-1}
 
 **[2](#hosea-8-2)** They shall soon cry out to me, saying, O God, we know thee. {#hosea-8-2}
@@ -45046,6 +46796,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#hosea-8-14)** And Israel has forgotten him that made him, and they have built fanes, and Juda has multiplied walled cities: but I will send fire on his cities, and it shall devour their foundations. {#hosea-8-14}
 
 ### Hosea 9
+
+[Open Hosea 9 on its own page](/bible/versions/brenton/text/hosea/9/)
 
 **[1](#hosea-9-1)** Rejoice not, O Israel, neither make merry, as other nations: for thou hast gone a-whoring from thy God; thou hast loved gifts upon every threshing-floor. {#hosea-9-1}
 
@@ -45083,6 +46835,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Hosea 10
 
+[Open Hosea 10 on its own page](/bible/versions/brenton/text/hosea/10/)
+
 **[1](#hosea-10-1)** Israel is a vine with goodly branches, her fruit is abundant: according to the multitude of her fruits she has multiplied her altars; according to the wealth of his land, he has set up pillars. {#hosea-10-1}
 
 **[2](#hosea-10-2)** They have divided their hearts; now shall they be utterly destroyed: he shall dig down their altars, their pillars shall mourn. {#hosea-10-2}
@@ -45115,6 +46869,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Hosea 11
 
+[Open Hosea 11 on its own page](/bible/versions/brenton/text/hosea/11/)
+
 **[1](#hosea-11-1)** Early in the morning were they cast off, the king of Israel has been cast off: for Israel is a child, and I loved him, and out of Egypt have I called his children. {#hosea-11-1}
 
 **[2](#hosea-11-2)** As I called them, so they departed from my presence: they sacrificed to Baalim, and burnt incense to graven images. {#hosea-11-2}
@@ -45138,6 +46894,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#hosea-11-11)** They shall be amazed and fly as a bird out of Egypt, and as a dove out of the land of the Assyrians: and I will restore them to their houses, saith the Lord. {#hosea-11-11}
 
 ### Hosea 12
+
+[Open Hosea 12 on its own page](/bible/versions/brenton/text/hosea/12/)
 
 **[1](#hosea-12-1)** Ephraim has compassed me with falsehood, and the house of Israel and Juda with ungodliness: but now God knows them, and they shall be called God's holy people. {#hosea-12-1}
 
@@ -45171,6 +46929,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Hosea 13
 
+[Open Hosea 13 on its own page](/bible/versions/brenton/text/hosea/13/)
+
 **[1](#hosea-13-1)** According to the word of Ephraim he adopted ordinances for himself in Israel; and he established them for Baal, and died. {#hosea-13-1}
 
 **[2](#hosea-13-2)** And now they have sinned increasingly, and have made for themselves a molten image of their silver, according to the fashion of idols, the work of artificers accomplished for them: they say, Sacrifice men, for the calves have come to an end. {#hosea-13-2}
@@ -45203,6 +46963,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Hosea 14
 
+[Open Hosea 14 on its own page](/bible/versions/brenton/text/hosea/14/)
+
 **[1](#hosea-14-1)** Samaria shall be utterly destroyed: for she has resisted her God; they shall fall by the sword, and their sucklings shall be dashed against the ground, and their women with child ripped up. {#hosea-14-1}
 
 **[2](#hosea-14-2)** Return, O Israel, to the Lord thy God; for the people have fallen through thine iniquities. {#hosea-14-2}
@@ -45225,7 +46987,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Joel
 
+[Open Joel on its own page](/bible/versions/brenton/text/joel/)
+
 ### Joel 1
+
+[Open Joel 1 on its own page](/bible/versions/brenton/text/joel/1/)
 
 **[1](#joel-1-1)** The word of the Lord which came to Joel the son of Bathuel. {#joel-1-1}
 
@@ -45268,6 +47034,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#joel-1-20)** And the cattle of the field have looked up to thee: for the fountains of waters have been dried up, and fire has devoured the fair places of the wilderness. {#joel-1-20}
 
 ### Joel 2
+
+[Open Joel 2 on its own page](/bible/versions/brenton/text/joel/2/)
 
 **[1](#joel-2-1)** Sound the trumpet in Sion, make a proclamation in my holy mountain, and let all the inhabitants of the land be confounded: for the day of the Lord is near; {#joel-2-1}
 
@@ -45325,6 +47093,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Joel 3
 
+[Open Joel 3 on its own page](/bible/versions/brenton/text/joel/3/)
+
 **[1](#joel-3-1)** And it shall come to pass afterward, that I will pour out of my Spirit upon all flesh; and your sons and your daughters shall prophesy, and your old men shall dream dreams, and your young men shall see visions. {#joel-3-1}
 
 **[2](#joel-3-2)** And on my servants and on my handmaids in those days will I pour out of my Spirit. {#joel-3-2}
@@ -45336,6 +47106,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[5](#joel-3-5)** And it shall come to pass that whosoever shall call on the name of the Lord shall be saved: for in mount Sion and in Jerusalem shall the saved one be as the Lord has said, and they that have glad tidings preached to them, whom the Lord has called. {#joel-3-5}
 
 ### Joel 4
+
+[Open Joel 4 on its own page](/bible/versions/brenton/text/joel/4/)
 
 **[1](#joel-4-1)** For, behold, in those days and at that time, when I shall have turned the captivity of Juda and Jerusalem, {#joel-4-1}
 
@@ -45381,7 +47153,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Amos
 
+[Open Amos on its own page](/bible/versions/brenton/text/amos/)
+
 ### Amos 1
+
+[Open Amos 1 on its own page](/bible/versions/brenton/text/amos/1/)
 
 **[1](#amos-1-1)** The words of Amos which came to him in Accarim out of Thecue, which he saw concerning Jerusalem, in the days of Ozias king of Juda, and in the days of Jeroboam the son of Joas king of Israel, two years before the earthquake. {#amos-1-1}
 
@@ -45414,6 +47190,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#amos-1-15)** and her kings shall go into captivity, their priests and their rulers together, saith the Lord. {#amos-1-15}
 
 ### Amos 2
+
+[Open Amos 2 on its own page](/bible/versions/brenton/text/amos/2/)
 
 **[1](#amos-2-1)** Thus saith the Lord; For three sins of Moab, and for four, I will not turn away from it; because they burnt the bones of the king of Idumea to lime. {#amos-2-1}
 
@@ -45449,6 +47227,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Amos 3
 
+[Open Amos 3 on its own page](/bible/versions/brenton/text/amos/3/)
+
 **[1](#amos-3-1)** Hear ye this word, O house of Israel, which the Lord has spoken concerning you, and against the whole family whom I brought up out of the land of Egypt, saying, {#amos-3-1}
 
 **[2](#amos-3-2)** You especially have I known out of all the families of the earth: therefore will I take vengeance upon you for all your sins. {#amos-3-2}
@@ -45481,6 +47261,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Amos 4
 
+[Open Amos 4 on its own page](/bible/versions/brenton/text/amos/4/)
+
 **[1](#amos-4-1)** Hear ye this word, ye heifers of the land of Basan that are in the mountain of Samaria, that oppress the poor, and trample on the needy, which say to their masters, Give us that we may drink. {#amos-4-1}
 
 **[2](#amos-4-2)** The Lord swears by his holiness, that, behold, the days come upon you, when they shall take you with weapons, and fiery destroyers shall cast those with you into boiling caldrons. {#amos-4-2}
@@ -45508,6 +47290,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#amos-4-13)** For, behold, I am he that strengthens the thunder, and creates the wind, and proclaims to men his Christ, forming the morning and the darkness, and mounting on the high places of the earth, The Lord God Almighty is his name. {#amos-4-13}
 
 ### Amos 5
+
+[Open Amos 5 on its own page](/bible/versions/brenton/text/amos/5/)
 
 **[1](#amos-5-1)** Hear ye this word of the Lord, even a lamentation, which I take up against you. The house of Israel is fallen; it shall no more rise. {#amos-5-1}
 
@@ -45565,6 +47349,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Amos 6
 
+[Open Amos 6 on its own page](/bible/versions/brenton/text/amos/6/)
+
 **[1](#amos-6-1)** Woe to them that set at nought Sion, and that trust in the mountain of Samaria: they have gathered the harvest of the heads of the nations, and they have gone in themselves. {#amos-6-1}
 
 **[2](#amos-6-2)** O house of Israel, pass by all of you, and see; and pass by thence to Ematrabba; and thence descend to Geth of the Philistines, the chief of all these kingdoms, see if their coasts are greater than your coasts. {#amos-6-2}
@@ -45594,6 +47380,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#amos-6-14)** For behold, O house of Israel, I will raise up against you a nation, saith the Lord of hosts; and they shall afflict you so that ye shall not enter into Æmath, and as it were from the river of the wilderness. {#amos-6-14}
 
 ### Amos 7
+
+[Open Amos 7 on its own page](/bible/versions/brenton/text/amos/7/)
 
 **[1](#amos-7-1)** Thus has the Lord God shewed me; and, behold, a swarm of locusts coming from the east; and, behold, one caterpillar, king Gog. {#amos-7-1}
 
@@ -45631,6 +47419,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Amos 8
 
+[Open Amos 8 on its own page](/bible/versions/brenton/text/amos/8/)
+
 **[1](#amos-8-1)** And behold a fowler's basket. {#amos-8-1}
 
 **[2](#amos-8-2)** And he said, What seest thou, Amos? And I said, A fowler's basket. And the Lord said to me, The end is come upon my people Israel; I will not pass by them any more. {#amos-8-2}
@@ -45660,6 +47450,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#amos-8-14)** they who swear by the propitiation of Samaria, and who say, Thy god, O Dan, lives; and, Thy god, O Bersabee, lives; and they shall fall, and shall no more rise again. {#amos-8-14}
 
 ### Amos 9
+
+[Open Amos 9 on its own page](/bible/versions/brenton/text/amos/9/)
 
 **[1](#amos-9-1)** I saw the Lord standing on the altar: and he said, Smite the mercy-seat, and the porch shall be shaken: and cut through into the heads of all; and I will slay the remnant of them with the sword: no one of them fleeing shall escape, and no one of them striving to save himself shall be delivered. {#amos-9-1}
 
@@ -45693,7 +47485,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Obadiah
 
+[Open Obadiah on its own page](/bible/versions/brenton/text/obadiah/)
+
 ### Obadiah 1
+
+[Open Obadiah 1 on its own page](/bible/versions/brenton/text/obadiah/1/)
 
 **[1](#obadiah-1-1)** The vision of Obdias. Thus saith the Lord God to Idumea; I have heard a report from the Lord, and he has sent forth a message to the nations. {#obadiah-1-1}
 
@@ -45739,7 +47535,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Jonah
 
+[Open Jonah on its own page](/bible/versions/brenton/text/jonah/)
+
 ### Jonah 1
+
+[Open Jonah 1 on its own page](/bible/versions/brenton/text/jonah/1/)
 
 **[1](#jonah-1-1)** Now the word of the Lord came to Jonas the son of Amathi, saying, {#jonah-1-1}
 
@@ -45775,6 +47575,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jonah 2
 
+[Open Jonah 2 on its own page](/bible/versions/brenton/text/jonah/2/)
+
 **[1](#jonah-2-1)** Now the Lord had commanded a great whale to swallow up Jonas: and Jonas was in the belly of the whale three days and three nights. {#jonah-2-1}
 
 **[2](#jonah-2-2)** And Jonas prayed to the Lord his God out of the belly of the whale, {#jonah-2-2}
@@ -45799,6 +47601,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Jonah 3
 
+[Open Jonah 3 on its own page](/bible/versions/brenton/text/jonah/3/)
+
 **[1](#jonah-3-1)** And the word of the Lord came to Jonas the second time, saying, {#jonah-3-1}
 
 **[2](#jonah-3-2)** Rise, go to Nineve, the great city, and preach in it according to the former preaching which I spoke to thee of. {#jonah-3-2}
@@ -45820,6 +47624,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#jonah-3-10)** And God saw their works, that they turned from their evil ways; and God repented of the evil which he had said he would do to them; and he did it not. {#jonah-3-10}
 
 ### Jonah 4
+
+[Open Jonah 4 on its own page](/bible/versions/brenton/text/jonah/4/)
 
 **[1](#jonah-4-1)** But Jonas was very deeply grieved, and he was confounded. {#jonah-4-1}
 
@@ -45845,7 +47651,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Micah
 
+[Open Micah on its own page](/bible/versions/brenton/text/micah/)
+
 ### Micah 1
+
+[Open Micah 1 on its own page](/bible/versions/brenton/text/micah/1/)
 
 **[1](#micah-1-1)** And the word of the Lord came to Michæas the son of Morasthi, in the days of Joatham, and Achaz, and Ezekias, kings of Juda, concerning what he saw regarding Samaria and Jerusalem. {#micah-1-1}
 
@@ -45881,6 +47691,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Micah 2
 
+[Open Micah 2 on its own page](/bible/versions/brenton/text/micah/2/)
+
 **[1](#micah-2-1)** They meditated troubles, and wrought wickedness on their beds, and they put it in execution with the daylight; for they have not lifted up their hands to God. {#micah-2-1}
 
 **[2](#micah-2-2)** And they desired fields, and plundered orphans, and oppressed families, and spoiled a man and his house, even a man and his inheritance. {#micah-2-2}
@@ -45909,6 +47721,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Micah 3
 
+[Open Micah 3 on its own page](/bible/versions/brenton/text/micah/3/)
+
 **[1](#micah-3-1)** And he shall say, Hear now these words, ye heads of the house of Jacob, and ye remnant of the house of Israel; is it not for you to know judgment? {#micah-3-1}
 
 **[2](#micah-3-2)** who hate good, and seek evil; who tear their skins off them, and their flesh off their bones: {#micah-3-2}
@@ -45934,6 +47748,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#micah-3-12)** Therefore on your account Sion shall be ploughed as a field, and Jerusalem shall be as a storehouse of fruits, and the mountain of the house as a grove of the forest. {#micah-3-12}
 
 ### Micah 4
+
+[Open Micah 4 on its own page](/bible/versions/brenton/text/micah/4/)
 
 **[1](#micah-4-1)** And at the last days the mountain of the Lord shall be manifest, established on the tops of the mountains, and it shall be exalted above the hills; and the peoples shall hasten to it. {#micah-4-1}
 
@@ -45965,6 +47781,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Micah 5
 
+[Open Micah 5 on its own page](/bible/versions/brenton/text/micah/5/)
+
 **[1](#micah-5-1)** And thou, Bethleem, house of Ephratha, art few in number to be reckoned among the thousands of Juda; yet out of thee shall one come forth to me, to be a ruler of Israel; and his goings forth were from the beginning, even from eternity. {#micah-5-1}
 
 **[2](#micah-5-2)** Therefore shall he appoint them to wait till the time of her that travails: she shall bring forth, and then the remnant of their brethren shall return to the children of Israel. {#micah-5-2}
@@ -45994,6 +47812,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#micah-5-14)** And I will execute vengeance on the heathen in anger and wrath, because they hearkened not. {#micah-5-14}
 
 ### Micah 6
+
+[Open Micah 6 on its own page](/bible/versions/brenton/text/micah/6/)
 
 **[1](#micah-6-1)** Hear now a word: the Lord God has said; Arise, plead with the mountains, and let the hills hear thy voice. {#micah-6-1}
 
@@ -46028,6 +47848,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#micah-6-16)** For thou hast kept the statutes of Zambri, and done all the works of the house of Achaab; and ye have walked in their ways, that I might deliver thee to utter destruction, and those that inhabit the city to hissing: and ye shall bear the reproach of nations. {#micah-6-16}
 
 ### Micah 7
+
+[Open Micah 7 on its own page](/bible/versions/brenton/text/micah/7/)
 
 **[1](#micah-7-1)** Alas for me! for I am become as one gathering straw in harvest, and as one gathering grape-gleanings in the vintage, when there is no cluster for me to eat the first-ripe fruit: alas my soul! {#micah-7-1}
 
@@ -46071,7 +47893,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Nahum
 
+[Open Nahum on its own page](/bible/versions/brenton/text/nahum/)
+
 ### Nahum 1
+
+[Open Nahum 1 on its own page](/bible/versions/brenton/text/nahum/1/)
 
 **[1](#nahum-1-1)** The burden of Nineve: the book of the vision of Naum the Elkesite. {#nahum-1-1}
 
@@ -46103,6 +47929,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Nahum 2
 
+[Open Nahum 2 on its own page](/bible/versions/brenton/text/nahum/2/)
+
 **[1](#nahum-2-1)** Behold upon the mountains the feet of him that brings glad tidings, and publishes peace! O Juda, keep thy feasts, pay thy vows: for they shall no more pass through thee to thy decay. {#nahum-2-1}
 
 **[2](#nahum-2-2)** It is all over with him, he has been removed, one who has been delivered from affliction has come up panting into thy presence, watch the way, strengthen thy loins, be very valiant in thy strength. {#nahum-2-2}
@@ -46132,6 +47960,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#nahum-2-14)** Behold, I am against thee, saith the Lord Almighty, and I will burn up thy multitude in the smoke, and the sword shall devour thy lions; and I will utterly destroy thy prey from off the land, and thy deeds shall no more at all be heard of. {#nahum-2-14}
 
 ### Nahum 3
+
+[Open Nahum 3 on its own page](/bible/versions/brenton/text/nahum/3/)
 
 **[1](#nahum-3-1)** O city of blood, wholly false, full of unrighteousness; the prey shall not be handled. {#nahum-3-1}
 
@@ -46173,7 +48003,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Habakkuk
 
+[Open Habakkuk on its own page](/bible/versions/brenton/text/habakkuk/)
+
 ### Habakkuk 1
+
+[Open Habakkuk 1 on its own page](/bible/versions/brenton/text/habakkuk/1/)
 
 **[1](#habakkuk-1-1)** The burden which the prophet Ambacum saw. {#habakkuk-1-1}
 
@@ -46210,6 +48044,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#habakkuk-1-17)** Therefore will he cast his net, and will not spare to slay the nations continually. {#habakkuk-1-17}
 
 ### Habakkuk 2
+
+[Open Habakkuk 2 on its own page](/bible/versions/brenton/text/habakkuk/2/)
 
 **[1](#habakkuk-2-1)** I will stand upon my watch, and mount upon the rock, and watch to see what he will say by me, and what I shall answer when I am reproved. {#habakkuk-2-1}
 
@@ -46253,6 +48089,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Habakkuk 3
 
+[Open Habakkuk 3 on its own page](/bible/versions/brenton/text/habakkuk/3/)
+
 **[1](#habakkuk-3-1)** A Prayer of the Prophet Ambacum, with a Song. {#habakkuk-3-1}
 
 **[2](#habakkuk-3-2)** O Lord, I have heard thy report, and was afraid: I considered thy works, and was amazed: thou shalt be known between the two living creatures, thou shalt be acknowledged when the years draw nigh; thou shalt be manifested when the time is come; when my soul is troubled, thou wilt in wrath remember mercy. {#habakkuk-3-2}
@@ -46293,7 +48131,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Zephaniah
 
+[Open Zephaniah on its own page](/bible/versions/brenton/text/zephaniah/)
+
 ### Zephaniah 1
+
+[Open Zephaniah 1 on its own page](/bible/versions/brenton/text/zephaniah/1/)
 
 **[1](#zephaniah-1-1)** The word of the Lord which came to Sophonias the son of Chusi, the son of Godolias, the son of Amorias, the son of Ezekias, in the days of Josias son of Amon, king of Juda. {#zephaniah-1-1}
 
@@ -46333,6 +48175,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Zephaniah 2
 
+[Open Zephaniah 2 on its own page](/bible/versions/brenton/text/zephaniah/2/)
+
 **[1](#zephaniah-2-1)** Be ye gathered and closely joined together, O unchastened nation; {#zephaniah-2-1}
 
 **[2](#zephaniah-2-2)** before ye become as the flower that passes away, before the anger of the Lord come upon you, before the day of the wrath of the Lord come upon you. {#zephaniah-2-2}
@@ -46364,6 +48208,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#zephaniah-2-15)** This is the scornful city that dwells securely, that says in her heart, I am, and there is no longer any to be after me: how is she become desolate, a habitation of wild beasts! every one that passes through her shall hiss, and shake his hands. {#zephaniah-2-15}
 
 ### Zephaniah 3
+
+[Open Zephaniah 3 on its own page](/bible/versions/brenton/text/zephaniah/3/)
 
 **[1](#zephaniah-3-1)** Alas the glorious and ransomed city. {#zephaniah-3-1}
 
@@ -46407,7 +48253,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Haggai
 
+[Open Haggai on its own page](/bible/versions/brenton/text/haggai/)
+
 ### Haggai 1
+
+[Open Haggai 1 on its own page](/bible/versions/brenton/text/haggai/1/)
 
 **[1](#haggai-1-1)** In the second year of Darius the king, in the sixth month, on the first day of the month, the word of the Lord came by the hand of the prophet Aggæus, saying, Speak to Zorobabel the son of Salathiel, of the tribe of Juda, and to Jesus the son of Josedec, the high priest, saying, {#haggai-1-1}
 
@@ -46440,6 +48290,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#haggai-1-15)** on the four and twentieth day of the sixth month, in the second year of Darius the king. {#haggai-1-15}
 
 ### Haggai 2
+
+[Open Haggai 2 on its own page](/bible/versions/brenton/text/haggai/2/)
 
 **[1](#haggai-2-1)** In the seventh month, on the twenty-first day of the month, the Lord spoke by Aggæus the prophet, saying, {#haggai-2-1}
 
@@ -46489,7 +48341,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Zechariah
 
+[Open Zechariah on its own page](/bible/versions/brenton/text/zechariah/)
+
 ### Zechariah 1
+
+[Open Zechariah 1 on its own page](/bible/versions/brenton/text/zechariah/1/)
 
 **[1](#zechariah-1-1)** In the eighth month, in the second year of the reign of Darius, the word of the Lord came to Zacharias, the son of Barachias, the son of Addo, the prophet, saying, {#zechariah-1-1}
 
@@ -46527,6 +48383,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Zechariah 2
 
+[Open Zechariah 2 on its own page](/bible/versions/brenton/text/zechariah/2/)
+
 **[1](#zechariah-2-1)** And I lifted up mine eyes and looked, and behold four horns. {#zechariah-2-1}
 
 **[2](#zechariah-2-2)** And I said to the angel that spoke with me, What are these things, my lord? And he said to me, These are the horns that have scattered Juda, and Israel, and Jerusalem. {#zechariah-2-2}
@@ -46563,6 +48421,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Zechariah 3
 
+[Open Zechariah 3 on its own page](/bible/versions/brenton/text/zechariah/3/)
+
 **[1](#zechariah-3-1)** And the Lord shewed me Jesus the high priest standing before the angel of the Lord, and the Devil stood on his right hand to resist him. And the Lord said to the Devil, {#zechariah-3-1}
 
 **[2](#zechariah-3-2)** The Lord rebuke thee, O Devil, even the Lord that has chosen Jerusalem rebuke thee: behold! is not this as a brand plucked from the fire? {#zechariah-3-2}
@@ -46584,6 +48444,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#zechariah-3-10)** In that day, saith the Lord Almighty, ye shall call together every man his neighbour under the vine and under the fig-tree. {#zechariah-3-10}
 
 ### Zechariah 4
+
+[Open Zechariah 4 on its own page](/bible/versions/brenton/text/zechariah/4/)
 
 **[1](#zechariah-4-1)** And the angel that talked with me returned, and awakened me, as when a man is awakened out of his sleep. {#zechariah-4-1}
 
@@ -46615,6 +48477,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Zechariah 5
 
+[Open Zechariah 5 on its own page](/bible/versions/brenton/text/zechariah/5/)
+
 **[1](#zechariah-5-1)** And I turned, and lifted up mine eyes, and looked and behold a flying sickle. {#zechariah-5-1}
 
 **[2](#zechariah-5-2)** And he said to me, What seest thou? And I said, I see a flying sickle, of the length of twenty cubits, and of the breadth of ten cubits. {#zechariah-5-2}
@@ -46638,6 +48502,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[11](#zechariah-5-11)** And he said to me, To build it a house in the land of Babylon, and to prepare a place for it; and they shall set it there on its own base. {#zechariah-5-11}
 
 ### Zechariah 6
+
+[Open Zechariah 6 on its own page](/bible/versions/brenton/text/zechariah/6/)
 
 **[1](#zechariah-6-1)** And I turned, and lifted up mine eyes, and looked, and, behold, four chariots coming out from between two mountains; and the mountains were brazen mountains. {#zechariah-6-1}
 
@@ -46671,6 +48537,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Zechariah 7
 
+[Open Zechariah 7 on its own page](/bible/versions/brenton/text/zechariah/7/)
+
 **[1](#zechariah-7-1)** And it came to pass in the fourth year of Darius the king, that the word of the Lord came to Zacharias on the fourth day of the ninth month, which is Chaseleu. {#zechariah-7-1}
 
 **[2](#zechariah-7-2)** And Sarasar and Arbeseer the king and his men sent to Bæthel, and that to propitiate the Lord, {#zechariah-7-2}
@@ -46700,6 +48568,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#zechariah-7-14)** And I will cast them out among all the nations, whom they know not; and the land behind them shall be made utterly destitute of any going through or returning: yea they have made the choice land a desolation. {#zechariah-7-14}
 
 ### Zechariah 8
+
+[Open Zechariah 8 on its own page](/bible/versions/brenton/text/zechariah/8/)
 
 **[1](#zechariah-8-1)** And the word of the Lord Almighty came, saying, {#zechariah-8-1}
 
@@ -46749,6 +48619,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Zechariah 9
 
+[Open Zechariah 9 on its own page](/bible/versions/brenton/text/zechariah/9/)
+
 **[1](#zechariah-9-1)** The burden of the word of the Lord in the land of Sedrach, and his sacrifice shall be in Damascus; for the Lord looks upon men, and upon all the tribes of Israel. {#zechariah-9-1}
 
 **[2](#zechariah-9-2)** And in Emath, even in her coasts, are Tyre and Sidon, because they were very wise. {#zechariah-9-2}
@@ -46785,6 +48657,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Zechariah 10
 
+[Open Zechariah 10 on its own page](/bible/versions/brenton/text/zechariah/10/)
+
 **[1](#zechariah-10-1)** Ask ye of the Lord rain in season, the early and the latter: the Lord has given bright signs, and will give them abundant rain, to every one grass in the field. {#zechariah-10-1}
 
 **[2](#zechariah-10-2)** For the speakers have uttered grievous things, and the diviners have seen false visions, and they have spoken false dreams, they have given vain comfort: therefore have they fallen away like sheep, and been afflicted, because there was no healing. {#zechariah-10-2}
@@ -46810,6 +48684,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#zechariah-10-12)** And I will strengthen them in the Lord their God; and they shall boast in his name, saith the Lord. {#zechariah-10-12}
 
 ### Zechariah 11
+
+[Open Zechariah 11 on its own page](/bible/versions/brenton/text/zechariah/11/)
 
 **[1](#zechariah-11-1)** Open thy doors, O Libanus, and let the fire devour thy cedars. {#zechariah-11-1}
 
@@ -46847,6 +48723,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Zechariah 12
 
+[Open Zechariah 12 on its own page](/bible/versions/brenton/text/zechariah/12/)
+
 **[1](#zechariah-12-1)** The burden of the word of the Lord for Israel; saith the Lord, that stretches out the sky, and lays the foundation of the earth, and forms the spirit of man within him. {#zechariah-12-1}
 
 **[2](#zechariah-12-2)** Behold, I will make Jerusalem as trembling door-posts to all the nations round about, and in Judea there shall be a siege against Jerusalem. {#zechariah-12-2}
@@ -46877,6 +48755,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Zechariah 13
 
+[Open Zechariah 13 on its own page](/bible/versions/brenton/text/zechariah/13/)
+
 **[1](#zechariah-13-1)** In that day every place shall be opened to the house of David and to the inhabitants of Jerusalem for removal and for separation. {#zechariah-13-1}
 
 **[2](#zechariah-13-2)** And it shall come to pass in that day, saith the Lord of hosts, that I will utterly destroy the names of the idols from off the land, and there shall be no longer any remembrance of them: and I will cut off the false prophets and the evil spirit from the land. {#zechariah-13-2}
@@ -46896,6 +48776,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[9](#zechariah-13-9)** And I will bring the third part through the fire, and I will try them as silver is tried, and I will prove them as gold is proved: they shall call upon my name, and I will hear them, and say, This is my people: and they shall say, The Lord is my God. {#zechariah-13-9}
 
 ### Zechariah 14
+
+[Open Zechariah 14 on its own page](/bible/versions/brenton/text/zechariah/14/)
 
 **[1](#zechariah-14-1)** Behold, the days of the Lord come, and thy spoils shall be divided in thee. {#zechariah-14-1}
 
@@ -46941,7 +48823,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Malachi
 
+[Open Malachi on its own page](/bible/versions/brenton/text/malachi/)
+
 ### Malachi 1
+
+[Open Malachi 1 on its own page](/bible/versions/brenton/text/malachi/1/)
 
 **[1](#malachi-1-1)** The burden of the word of the Lord to Israel by the hand of his messenger. Lay it, I pray you, to heart. {#malachi-1-1}
 
@@ -46972,6 +48858,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#malachi-1-14)** And cursed is the man who had the power, and possessed a male in his flock, and whose vow is upon him, and who sacrifices a corrupt thing to the Lord: for I am a great King, saith the Lord Almighty, and my name is glorious among the nations. {#malachi-1-14}
 
 ### Malachi 2
+
+[Open Malachi 2 on its own page](/bible/versions/brenton/text/malachi/2/)
 
 **[1](#malachi-2-1)** And now, O priests, this commandment is to you. {#malachi-2-1}
 
@@ -47008,6 +48896,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#malachi-2-17)** ye that have provoked God with your words. But ye said, Wherein have we provoked him? In that ye say, Every one that does evil is a pleasing object in the sight of the Lord, and he takes pleasure in such; and where is the God of justice? {#malachi-2-17}
 
 ### Malachi 3
+
+[Open Malachi 3 on its own page](/bible/versions/brenton/text/malachi/3/)
 
 **[1](#malachi-3-1)** Behold, I send forth my messenger, and he shall survey the way before me: and the Lord, whom ye seek, shall suddenly come into his temple, even the angel of the covenant, whom ye take pleasure in: behold, he is coming, saith the Lord Almighty. {#malachi-3-1}
 
@@ -47059,7 +48949,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Tobit
 
+[Open Tobit on its own page](/bible/versions/brenton/text/tobit/)
+
 ### Tobit 1
+
+[Open Tobit 1 on its own page](/bible/versions/brenton/text/tobit/1/)
 
 **[1](#tobit-1-1)** The book of the words of Tobit, the son of Tobiel, the son of Ananiel, the son of Aduel, the son of Gabael, of the seed of Asael, of the tribe of Nephthali; {#tobit-1-1}
 
@@ -47107,6 +49001,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Tobit 2
 
+[Open Tobit 2 on its own page](/bible/versions/brenton/text/tobit/2/)
+
 **[1](#tobit-2-1)** Now when I was come home again, and my wife Anna was restored unto me, with my son Tobias, in the feast of Pentecost, which is the holy feast of the seven weeks, there was a good dinner prepared me; and I sat down to eat. {#tobit-2-1}
 
 **[2](#tobit-2-2)** And when I saw abundance of meat, I said to my son, Go and bring what poor man soever thou shalt find out of our brethren, who is mindful of the Lord; and, lo, I tarry for thee. {#tobit-2-2}
@@ -47136,6 +49032,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#tobit-2-14)** But she replied upon me, It was given for a gift more than the wages. Howbeit I did not believe her, but bade her render it to the owners: and I was abashed at her. But she replied upon me, Where are thine alms and thy righteous deeds? behold, thou and all thy works are known. {#tobit-2-14}
 
 ### Tobit 3
+
+[Open Tobit 3 on its own page](/bible/versions/brenton/text/tobit/3/)
 
 **[1](#tobit-3-1)** Then I being grieved did weep, and in my sorrow prayed, saying, {#tobit-3-1}
 
@@ -47172,6 +49070,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#tobit-3-17)** And Raphael was sent to heal them both, that is, to scale away the whiteness of Tobit's eyes, and to give Sara the daughter of Raguel for a wife to Tobias the son of Tobit: and to bind Asmodeus the evil spirit; because she belonged to Tobias by right of inheritance. The self-same time came Tobit home, and entered into his house, and Sara the daughter of Raguel came down from her upper chamber. {#tobit-3-17}
 
 ### Tobit 4
+
+[Open Tobit 4 on its own page](/bible/versions/brenton/text/tobit/4/)
 
 **[1](#tobit-4-1)** In that day Tobit remembered the money which he had committed to Gabael in Rages of Media, {#tobit-4-1}
 
@@ -47216,6 +49116,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#tobit-4-21)** And fear not, my son, that we are made poor: for thou hast much wealth, if thou fear God, and depart from all sin, and do that which is pleasing in his sight. {#tobit-4-21}
 
 ### Tobit 5
+
+[Open Tobit 5 on its own page](/bible/versions/brenton/text/tobit/5/)
 
 **[1](#tobit-5-1)** Tobias then answered and said, Father, I will do all things which thou hast commanded me: {#tobit-5-1}
 
@@ -47263,6 +49165,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Tobit 6
 
+[Open Tobit 6 on its own page](/bible/versions/brenton/text/tobit/6/)
+
 **[1](#tobit-6-1)** And as they went on their journey, they came in the evening to the river Tigris, and they lodged there. {#tobit-6-1}
 
 **[2](#tobit-6-2)** And when the young man went down to wash himself, a fish leaped out of the river, and would have devoured him. {#tobit-6-2}
@@ -47298,6 +49202,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[17](#tobit-6-17)** and the devil shall smell it, and flee away, and never come again any more: but when thou shalt come to her, rise up both of you, and pray to God which is merciful, who will have pity on you, and save you: fear not, for she is appointed unto thee from the beginning; and thou shalt preserve her, and she shall go with thee. Moreover I suppose that she shall bear thee children. Now when Tobias had heard these things, he loved her, and his heart was effectually joined to her. And he came to Ecbatane. {#tobit-6-17}
 
 ### Tobit 7
+
+[Open Tobit 7 on its own page](/bible/versions/brenton/text/tobit/7/)
 
 **[1](#tobit-7-1)** And he came to the house of Raguel; and Sara met him: and saluted him, and he them; and she brought them into the house. {#tobit-7-1}
 
@@ -47336,6 +49242,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#tobit-7-18)** Be of good comfort, my daughter; the Lord of heaven and earth give thee joy for this thy sorrow: be of good comfort, my daughter. {#tobit-7-18}
 
 ### Tobit 8
+
+[Open Tobit 8 on its own page](/bible/versions/brenton/text/tobit/8/)
 
 **[1](#tobit-8-1)** And when they had supped, they brought Tobias in unto her. {#tobit-8-1}
 
@@ -47381,6 +49289,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Tobit 9
 
+[Open Tobit 9 on its own page](/bible/versions/brenton/text/tobit/9/)
+
 **[1](#tobit-9-1)** Then Tobias called Raphael, and said unto him, {#tobit-9-1}
 
 **[2](#tobit-9-2)** Brother Azarias, take with thee a servant, and two camels, and go to Rages of Media to Gabael, and bring me the money, and bring him to the wedding. {#tobit-9-2}
@@ -47394,6 +49304,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[6](#tobit-9-6)** And early in the morning they went forth both together, and came to the wedding: and Tobias blessed his wife. {#tobit-9-6}
 
 ### Tobit 10
+
+[Open Tobit 10 on its own page](/bible/versions/brenton/text/tobit/10/)
 
 **[1](#tobit-10-1)** Now Tobit his father counted every day: and when the days of the journey were expired, and they came not, {#tobit-10-1}
 
@@ -47422,6 +49334,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#tobit-10-13)** And he said to his daughter, Honour thy father and thy mother in law, which are now thy parents, that I may hear good report of thee. And he kissed her. Edna also said to Tobias, The Lord of heaven restore thee, my dear brother, and grant that I may see thy children of my daughter Sara before I die, that I may rejoice before the Lord: behold, I commit my daughter unto thee, of special trust; wherefore do not entreat her evil. {#tobit-10-13}
 
 ### Tobit 11
+
+[Open Tobit 11 on its own page](/bible/versions/brenton/text/tobit/11/)
 
 **[1](#tobit-11-1)** After these things Tobias went his way, praising God that he had given him a prosperous journey, and blessed Raguel and Edna his wife, and went on his way till they drew near unto Nineve. {#tobit-11-1}
 
@@ -47462,6 +49376,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#tobit-11-19)** and Tobias' wedding was kept seven days with great joy. {#tobit-11-19}
 
 ### Tobit 12
+
+[Open Tobit 12 on its own page](/bible/versions/brenton/text/tobit/12/)
 
 **[1](#tobit-12-1)** Then Tobit called his son Tobias, and said unto him, My son, see that the man have his wages, which went with thee, and thou must give him more. {#tobit-12-1}
 
@@ -47509,6 +49425,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Tobit 13
 
+[Open Tobit 13 on its own page](/bible/versions/brenton/text/tobit/13/)
+
 **[1](#tobit-13-1)** Then Tobit wrote a prayer of rejoicing, and said, Blessed be God that liveth for ever, and blessed be his kingdom. {#tobit-13-1}
 
 **[2](#tobit-13-2)** For he doth scourge, and hath mercy: he leadeth down to hell, and bringeth up again: neither is there any that can avoid his hand. {#tobit-13-2}
@@ -47547,6 +49465,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Tobit 14
 
+[Open Tobit 14 on its own page](/bible/versions/brenton/text/tobit/14/)
+
 **[1](#tobit-14-1)** So Tobit made an end of praising God. {#tobit-14-1}
 
 **[2](#tobit-14-2)** And he was eight and fifty years old when he lost his sight, which was restored to him after eight years: and he gave alms, and he increased in the fear of the Lord God, and praised him. {#tobit-14-2}
@@ -47579,7 +49499,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Judith
 
+[Open Judith on its own page](/bible/versions/brenton/text/judith/)
+
 ### Judith 1
+
+[Open Judith 1 on its own page](/bible/versions/brenton/text/judith/1/)
 
 **[1](#judith-1-1)** In the twelfth year of the reign of Nabuchodonosor, who reigned in Nineve, the great city; in the days of Arphaxad, which reigned over the Medes in Ecbatane, {#judith-1-1}
 
@@ -47614,6 +49538,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#judith-1-16)** So he returned afterward to Nineve, both he and all his company of sundry nations, being a very great multitude of men of war, and there he took his ease, and banqueted, both he and his army, an hundred and twenty days. {#judith-1-16}
 
 ### Judith 2
+
+[Open Judith 2 on its own page](/bible/versions/brenton/text/judith/2/)
 
 **[1](#judith-2-1)** And in the eighteenth year, the two and twentieth day of the first month, there was talk in the house of Nabuchodonosor king of the Assyrians, that he should, as he said, avenge himself on all the earth. {#judith-2-1}
 
@@ -47673,6 +49599,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judith 3
 
+[Open Judith 3 on its own page](/bible/versions/brenton/text/judith/3/)
+
 **[1](#judith-3-1)** So they sent ambassadors unto him to treat of peace, saying, {#judith-3-1}
 
 **[2](#judith-3-2)** Behold, we the servants of Nabuchodonosor the great king lie before thee; use us as shall be good in thy sight. {#judith-3-2}
@@ -47694,6 +49622,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#judith-3-10)** And he pitched between Geba and Scythopolis, and there he tarried a whole month, that he might gather together all the carriages of his army. {#judith-3-10}
 
 ### Judith 4
+
+[Open Judith 4 on its own page](/bible/versions/brenton/text/judith/4/)
 
 **[1](#judith-4-1)** Now the children of Israel, that dwelt in Judea, heard all that Holofernes the chief captain of Nabuchodonosor king of the Assyrians had done to the nations, and after what manner he had spoiled all their temples, and brought them to nought. {#judith-4-1}
 
@@ -47726,6 +49656,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#judith-4-15)** and had ashes on their mitres, and cried unto the Lord with all their power, that he would look upon all the house of Israel graciously. {#judith-4-15}
 
 ### Judith 5
+
+[Open Judith 5 on its own page](/bible/versions/brenton/text/judith/5/)
 
 **[1](#judith-5-1)** Then was it declared to Holofernes, the chief captain of the army of Assur, that the children of Israel had prepared for war, and had shut up the passages of the hill country, and had fortified all the tops of the high hills, and had laid impediments in the champaign countries: {#judith-5-1}
 
@@ -47777,6 +49709,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judith 6
 
+[Open Judith 6 on its own page](/bible/versions/brenton/text/judith/6/)
+
 **[1](#judith-6-1)** And when the tumult of men that were about the council was ceased, Holofernes the chief captain of the army of Assur said unto Achior and all the Moabites before all the company of other nations, {#judith-6-1}
 
 **[2](#judith-6-2)** And who art thou, Achior, and the hirelings of Ephraim, that thou hast prophesied among us as to day, and hast said, that we should not make war with the people of Israel, because their God will defend them? and who is God but Nabuchodonosor? {#judith-6-2}
@@ -47820,6 +49754,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#judith-6-21)** And Ozias took him out of the assembly unto his house, and made a feast to the elders; and they called on the God of Israel all that night for help. {#judith-6-21}
 
 ### Judith 7
+
+[Open Judith 7 on its own page](/bible/versions/brenton/text/judith/7/)
 
 **[1](#judith-7-1)** The next day Holofernes commanded all his army, and all his people which were come to take his part, that they should remove their camp against Bethulia, to take aforehand the ascents of the hill country, and to make war against the children of Israel. {#judith-7-1}
 
@@ -47886,6 +49822,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[32](#judith-7-32)** And he dispersed the people, every one to their own charge; and they went unto the walls and towers of their city, and sent the women and children into their houses; and they were brought very low in the city. {#judith-7-32}
 
 ### Judith 8
+
+[Open Judith 8 on its own page](/bible/versions/brenton/text/judith/8/)
 
 **[1](#judith-8-1)** Now at that time Judith heard thereof, which was the daughter of Merari, the son of Ox, the son of Joseph, the son of Oziel, the son of Elcia, the son of Eliu, the son of Chelcias, the son of Eliab, the son of Nathanael, the son of Salamiel, the son of Sarasadai, the son of Israel. {#judith-8-1}
 
@@ -47961,6 +49899,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judith 9
 
+[Open Judith 9 on its own page](/bible/versions/brenton/text/judith/9/)
+
 **[1](#judith-9-1)** Then Judith fell upon her face, and put ashes upon her head, and uncovered the sackcloth wherewith she was clothed; and about the time that the incense of that evening was offered in Jerusalem in the house of the Lord, Judith cried with a loud voice, and said, {#judith-9-1}
 
 **[2](#judith-9-2)** O Lord God of my father Simeon, to whom thou gavest a sword to take vengeance of the strangers, who loosened the girdle of a maid to defile her, and discovered the thigh to her shame, and polluted her virginity to her reproach; for thou saidst, It shall not be so; and yet they did so: {#judith-9-2}
@@ -47990,6 +49930,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[14](#judith-9-14)** And make every nation and tribe to acknowledge that thou art the God of all power and might, and that there is none other that protecteth the people of Israel but thou. {#judith-9-14}
 
 ### Judith 10
+
+[Open Judith 10 on its own page](/bible/versions/brenton/text/judith/10/)
 
 **[1](#judith-10-1)** Now after that she had ceased to cry unto the God of Israel, and had made an end of all these words, {#judith-10-1}
 
@@ -48039,6 +49981,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judith 11
 
+[Open Judith 11 on its own page](/bible/versions/brenton/text/judith/11/)
+
 **[1](#judith-11-1)** Then said Holofernes unto her, Woman, be of good comfort, fear not in thine heart: for I never hurt any that was willing to serve Nabuchodonosor, the king of all the earth. {#judith-11-1}
 
 **[2](#judith-11-2)** Now therefore, if thy people that dwelleth in the mountains had not set light by me, I would not have lifted up my spear against them: but they have done these things to themselves. {#judith-11-2}
@@ -48087,6 +50031,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judith 12
 
+[Open Judith 12 on its own page](/bible/versions/brenton/text/judith/12/)
+
 **[1](#judith-12-1)** Then he commanded to bring her in where his plate was set; and bade that they should prepare for her of his own meats, and that she should drink of his own wine. {#judith-12-1}
 
 **[2](#judith-12-2)** And Judith said, I will not eat thereof, lest there be an offence: but provision shall be made for me of the things that I have brought. {#judith-12-2}
@@ -48128,6 +50074,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#judith-12-20)** And Holofernes took great delight in her, and drank much more wine than he had drunk at any time in one day since he was born. {#judith-12-20}
 
 ### Judith 13
+
+[Open Judith 13 on its own page](/bible/versions/brenton/text/judith/13/)
 
 **[1](#judith-13-1)** Now when the evening was come, his servants made haste to depart, and Bagoas shut his tent without, and dismissed the waiters from the presence of his lord; and they went to their beds: for they were all weary, because the feast had been long. {#judith-13-1}
 
@@ -48171,6 +50119,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judith 14
 
+[Open Judith 14 on its own page](/bible/versions/brenton/text/judith/14/)
+
 **[1](#judith-14-1)** Then said Judith unto them, Hear me now, my brethren, and take this head, and hang it upon the highest place of your walls. {#judith-14-1}
 
 **[2](#judith-14-2)** And so soon as the morning shall appear, and the sun shall come forth upon the earth, take ye every one his weapons, and go forth every valiant man out of the city, and set ye a captain over them, as though ye would go down into the field toward the watch of the Assyrians; but go not down. {#judith-14-2}
@@ -48211,6 +50161,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Judith 15
 
+[Open Judith 15 on its own page](/bible/versions/brenton/text/judith/15/)
+
 **[1](#judith-15-1)** And when they that were in the tents heard, they were astonished at the thing that was done. {#judith-15-1}
 
 **[2](#judith-15-2)** And fear and trembling fell upon them, so that there was no man that durst abide in the sight of his neighbour, but rushing out all together, they fled into every way of the plain, and of the hill country. {#judith-15-2}
@@ -48238,6 +50190,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[13](#judith-15-13)** And they put a garland of olive upon her and her maid that was with her, and she went before all the people in the dance, leading all the women: and all the men of Israel followed in their armour with garlands, and with songs in their mouths. {#judith-15-13}
 
 ### Judith 16
+
+[Open Judith 16 on its own page](/bible/versions/brenton/text/judith/16/)
 
 **[1](#judith-16-1)** Then Judith began to sing this thanksgiving in all Israel, and all the people sang after her this song of praise. {#judith-16-1}
 
@@ -48291,7 +50245,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Esther
 
+[Open Esther on its own page](/bible/versions/brenton/text/esther/)
+
 ### Esther 1
+
+[Open Esther 1 on its own page](/bible/versions/brenton/text/esther/1/)
 
 **[1](#esther-1-1)** In the second year of the reign of Artaxerxes the great king, on the first day of Nisan, Mardochæus the son of Jairus, the son of Semeias, the son of Cisæus, of the tribe of Benjamin, {#esther-1-1}
 
@@ -48373,6 +50331,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Esther 2
 
+[Open Esther 2 on its own page](/bible/versions/brenton/text/esther/2/)
+
 **[1](#esther-2-1)** And after this the king's anger was pacified, and he no more mentioned Astin, bearing in mind what she had said, and how he had condemned her. {#esther-2-1}
 
 **[2](#esther-2-2)** Then the servants of the king said, Let there be sought for the king chaste and beautiful young virgins. {#esther-2-2}
@@ -48421,6 +50381,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Esther 3
 
+[Open Esther 3 on its own page](/bible/versions/brenton/text/esther/3/)
+
 **[1](#esther-3-1)** And after this king Artaxerxes highly honoured Aman son of Amadathes, the Bugæan, and exalted him, and set his seat above all his friends. {#esther-3-1}
 
 **[2](#esther-3-2)** And all in the palace did him obeisance, for so the king had given orders to do: but Mardochæus did not do him obeisance. {#esther-3-2}
@@ -48466,6 +50428,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#esther-3-15)** And the business was hastened, and that at Susa: and the king and Aman began to drink; but the city was troubled. {#esther-3-15}
 
 ### Esther 4
+
+[Open Esther 4 on its own page](/bible/versions/brenton/text/esther/4/)
 
 **[1](#esther-4-1)** But Mardochæus having perceived what was done, rent his garments, and put on sackcloth, and sprinkled dust upon himself; and having rushed forth through the open street of the city, he cried with a loud voice, A nation that has done no wrong is going to be destroyed. {#esther-4-1}
 
@@ -48549,6 +50513,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Esther 5
 
+[Open Esther 5 on its own page](/bible/versions/brenton/text/esther/5/)
+
 **[1](#esther-5-1)** And it came to pass on the third day, when she had ceased praying, that she put off her mean dress, and put on her glorious apparel. {#esther-5-1}
 
 **[1a](#esther-5-1a)** And being splendidly arrayed, and having called upon God the Overseer and Preserver of all things, she took her two maids, and she leaned upon one, as a delicate female, and the other followed bearing her train. {#esther-5-1a}
@@ -48595,6 +50561,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Esther 6
 
+[Open Esther 6 on its own page](/bible/versions/brenton/text/esther/6/)
+
 **[1](#esther-6-1)** But the Lord removed sleep from the king that night: and he told his servant to bring in the books, the registers of daily events, to read to him. {#esther-6-1}
 
 **[2](#esther-6-2)** And he found the records written concerning Mardochæus, how he had told the king concerning the two chamberlains of the king, when they were keeping guard, and sought to lay hands on Artaxerxes. {#esther-6-2}
@@ -48625,6 +50593,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Esther 7
 
+[Open Esther 7 on its own page](/bible/versions/brenton/text/esther/7/)
+
 **[1](#esther-7-1)** So the king and Aman went in to drink with the queen. {#esther-7-1}
 
 **[2](#esther-7-2)** And the king said to Esther at the banquet on the second day, What is it, queen Esther? and what is thy request, and what is thy petition? and it shall be done for thee, to the half of my kingdom. {#esther-7-2}
@@ -48646,6 +50616,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[10](#esther-7-10)** So Aman was hanged on the gallows that had been prepared for Mardochæus: and then the king's wrath was appeased. {#esther-7-10}
 
 ### Esther 8
+
+[Open Esther 8 on its own page](/bible/versions/brenton/text/esther/8/)
 
 **[1](#esther-8-1)** And in that day king Artaxerxes gave to Esther all that belonged to Aman the slanderer: and Mardochæus was called by the king; for Esther had shewn that he was related to her. {#esther-8-1}
 
@@ -48725,6 +50697,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Esther 9
 
+[Open Esther 9 on its own page](/bible/versions/brenton/text/esther/9/)
+
 **[1](#esther-9-1)** For in the twelfth month, on the thirteenth day of the month which is Adar, the letters written by the king arrived. {#esther-9-1}
 
 **[2](#esther-9-2)** In that day the adversaries of the Jews perished: for no one resisted, through fear of them. {#esther-9-2}
@@ -48787,6 +50761,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Esther 10
 
+[Open Esther 10 on its own page](/bible/versions/brenton/text/esther/10/)
+
 **[1](#esther-10-1)** And the king levied a tax upon his kingdom both by land and sea. {#esther-10-1}
 
 **[2](#esther-10-2)** And as for his strength and valour, and the wealth and glory of his kingdom, behold, they are written in the book of the Persians and Medes, for a memorial. {#esther-10-2}
@@ -48817,7 +50793,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Wisdom of Solomon
 
+[Open Wisdom of Solomon on its own page](/bible/versions/brenton/text/wisdom-of-solomon/)
+
 ### Wisdom of Solomon 1
+
+[Open Wisdom of Solomon 1 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/1/)
 
 **[1](#wisdom-of-solomon-1-1)** Love righteousness, ye that be judges of the earth: think of the Lord with a good (heart,) and in simplicity of heart seek him. {#wisdom-of-solomon-1-1}
 
@@ -48852,6 +50832,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#wisdom-of-solomon-1-16)** but ungodly men with their works and words called it to them: for when they thought to have it their friend, they consumed to nought, and made a covenant with it, because they are worthy to take part with it. {#wisdom-of-solomon-1-16}
 
 ### Wisdom of Solomon 2
+
+[Open Wisdom of Solomon 2 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/2/)
 
 **[1](#wisdom-of-solomon-2-1)** For the ungodly said, reasoning with themselves, but not aright, Our life is short and tedious, and in the death of a man there is no remedy: neither was there any man known to have returned from the grave. {#wisdom-of-solomon-2-1}
 
@@ -48903,6 +50885,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Wisdom of Solomon 3
 
+[Open Wisdom of Solomon 3 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/3/)
+
 **[1](#wisdom-of-solomon-3-1)** But the souls of the righteous are in the hand of God, and there shall no torment touch them. {#wisdom-of-solomon-3-1}
 
 **[2](#wisdom-of-solomon-3-2)** In the sight of the unwise they seemed to die: and their departure is taken for misery, {#wisdom-of-solomon-3-2}
@@ -48942,6 +50926,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#wisdom-of-solomon-3-19)** For horrible is the end of the unrighteous generation. {#wisdom-of-solomon-3-19}
 
 ### Wisdom of Solomon 4
+
+[Open Wisdom of Solomon 4 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/4/)
 
 **[1](#wisdom-of-solomon-4-1)** Better it is to have no children, and to have virtue: for the memorial thereof is immortal: because it is known with God, and with men. {#wisdom-of-solomon-4-1}
 
@@ -48984,6 +50970,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#wisdom-of-solomon-4-20)** And when they cast up the account of their sins, they shall come with fear: and their own iniquities shall convince them to their face. {#wisdom-of-solomon-4-20}
 
 ### Wisdom of Solomon 5
+
+[Open Wisdom of Solomon 5 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/5/)
 
 **[1](#wisdom-of-solomon-5-1)** Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours. {#wisdom-of-solomon-5-1}
 
@@ -49032,6 +51020,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#wisdom-of-solomon-5-23)** Yea, a mighty wind shall stand up against them, and like a storm shall blow them away: thus iniquity shall lay waste the whole earth, and ill dealing shall overthrow the thrones of the mighty. {#wisdom-of-solomon-5-23}
 
 ### Wisdom of Solomon 6
+
+[Open Wisdom of Solomon 6 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/6/)
 
 **[1](#wisdom-of-solomon-6-1)** Hear therefore, O ye kings, and understand; learn, ye that be judges of the ends of the earth. {#wisdom-of-solomon-6-1}
 
@@ -49084,6 +51074,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#wisdom-of-solomon-6-25)** Receive therefore instruction through my words, and it shall do you good. {#wisdom-of-solomon-6-25}
 
 ### Wisdom of Solomon 7
+
+[Open Wisdom of Solomon 7 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/7/)
 
 **[1](#wisdom-of-solomon-7-1)** I myself also am a mortal man, like to all, and the offspring of him that was first made of the earth, {#wisdom-of-solomon-7-1}
 
@@ -49147,6 +51139,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Wisdom of Solomon 8
 
+[Open Wisdom of Solomon 8 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/8/)
+
 **[1](#wisdom-of-solomon-8-1)** Wisdom reacheth from one end to another mightily; and sweetly doth she order all things. {#wisdom-of-solomon-8-1}
 
 **[2](#wisdom-of-solomon-8-2)** I loved her, and sought her out from my youth, I desired to make her my spouse, and I was a lover of her beauty. {#wisdom-of-solomon-8-2}
@@ -49191,6 +51185,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Wisdom of Solomon 9
 
+[Open Wisdom of Solomon 9 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/9/)
+
 **[1](#wisdom-of-solomon-9-1)** O God of my fathers, and Lord of mercy, who hast made all things with thy word, {#wisdom-of-solomon-9-1}
 
 **[2](#wisdom-of-solomon-9-2)** and ordained man through thy wisdom, that he should have dominion over the creatures which thou hast made, {#wisdom-of-solomon-9-2}
@@ -49228,6 +51224,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#wisdom-of-solomon-9-18)** For so the ways of them which lived on the earth were reformed, and men were taught the things that are pleasing unto thee, and were saved through wisdom. {#wisdom-of-solomon-9-18}
 
 ### Wisdom of Solomon 10
+
+[Open Wisdom of Solomon 10 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/10/)
 
 **[1](#wisdom-of-solomon-10-1)** She preserved the first formed father of the world, that was created alone, and brought him out of his fall, {#wisdom-of-solomon-10-1}
 
@@ -49272,6 +51270,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#wisdom-of-solomon-10-21)** For wisdom opened the mouth of the dumb, and made the tongues of them that cannot speak eloquent. {#wisdom-of-solomon-10-21}
 
 ### Wisdom of Solomon 11
+
+[Open Wisdom of Solomon 11 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/11/)
 
 **[1](#wisdom-of-solomon-11-1)** She prospered their works in the hand of the holy prophet. {#wisdom-of-solomon-11-1}
 
@@ -49326,6 +51326,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[26](#wisdom-of-solomon-11-26)** But thou sparest all: for they are thine, O Lord, thou lover of souls. {#wisdom-of-solomon-11-26}
 
 ### Wisdom of Solomon 12
+
+[Open Wisdom of Solomon 12 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/12/)
 
 **[1](#wisdom-of-solomon-12-1)** For thine incorruptible Spirit is in all things. {#wisdom-of-solomon-12-1}
 
@@ -49383,6 +51385,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Wisdom of Solomon 13
 
+[Open Wisdom of Solomon 13 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/13/)
+
 **[1](#wisdom-of-solomon-13-1)** Surely vain are all men by nature, who are ignorant of God, and could not out of the good things that are seen know him that is: neither by considering the works did they acknowledge the workmaster; {#wisdom-of-solomon-13-1}
 
 **[2](#wisdom-of-solomon-13-2)** but deemed either fire, or wind, or the swift air, or the circle of the stars, or the violent water, or the lights of heaven, to be the gods which govern the world. {#wisdom-of-solomon-13-2}
@@ -49422,6 +51426,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#wisdom-of-solomon-13-19)** and for gaining and getting, and for good success of his hands, asketh ability to do of him, that is most unable to do any thing. {#wisdom-of-solomon-13-19}
 
 ### Wisdom of Solomon 14
+
+[Open Wisdom of Solomon 14 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/14/)
 
 **[1](#wisdom-of-solomon-14-1)** Again, one preparing himself to sail, and about to pass through the raging waves, calleth upon a piece of wood more rotten than the vessel that carrieth him. {#wisdom-of-solomon-14-1}
 
@@ -49487,6 +51493,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Wisdom of Solomon 15
 
+[Open Wisdom of Solomon 15 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/15/)
+
 **[1](#wisdom-of-solomon-15-1)** But thou, our God, art gracious and true, long-suffering, and in mercy ordering all things. {#wisdom-of-solomon-15-1}
 
 **[2](#wisdom-of-solomon-15-2)** For if we sin, we are thine, knowing thy power: but we will not sin, knowing that we are counted thine. {#wisdom-of-solomon-15-2}
@@ -49526,6 +51534,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[19](#wisdom-of-solomon-15-19)** Neither are they beautiful, so much as to be desired in respect of beasts: but they went without the praise of God and his blessing. {#wisdom-of-solomon-15-19}
 
 ### Wisdom of Solomon 16
+
+[Open Wisdom of Solomon 16 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/16/)
 
 **[1](#wisdom-of-solomon-16-1)** Therefore by the like were they punished worthily, and by the multitude of beasts tormented. {#wisdom-of-solomon-16-1}
 
@@ -49587,6 +51597,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Wisdom of Solomon 17
 
+[Open Wisdom of Solomon 17 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/17/)
+
 **[1](#wisdom-of-solomon-17-1)** For great are thy judgments, and cannot be expressed: therefore unnurtured souls have erred. {#wisdom-of-solomon-17-1}
 
 **[2](#wisdom-of-solomon-17-2)** For when unrighteous men thought to oppress the holy nation; they being shut up in their houses, the prisoners of darkness, and fettered with the bonds of a long night, lay there exiled from the eternal providence. {#wisdom-of-solomon-17-2}
@@ -49630,6 +51642,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#wisdom-of-solomon-17-21)** over them only was spread a heavy night, an image of that darkness which should afterward receive them: but yet were they unto themselves more grievous than the darkness. {#wisdom-of-solomon-17-21}
 
 ### Wisdom of Solomon 18
+
+[Open Wisdom of Solomon 18 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/18/)
 
 **[1](#wisdom-of-solomon-18-1)** Nevertheless thy saints had a very great light, whose voice they hearing, and not seeing their shape, because they also had not suffered the same things, they counted them happy. {#wisdom-of-solomon-18-1}
 
@@ -49683,6 +51697,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Wisdom of Solomon 19
 
+[Open Wisdom of Solomon 19 on its own page](/bible/versions/brenton/text/wisdom-of-solomon/19/)
+
 **[1](#wisdom-of-solomon-19-1)** As for the ungodly, wrath came upon them without mercy unto the end: for he knew before what they would do; {#wisdom-of-solomon-19-1}
 
 **[2](#wisdom-of-solomon-19-2)** how that having given them leave to depart, and sent them hastily away, they would repent and pursue them. {#wisdom-of-solomon-19-2}
@@ -49729,7 +51745,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Sirach
 
+[Open Sirach on its own page](/bible/versions/brenton/text/sirach/)
+
 ### Sirach 1
+
+[Open Sirach 1 on its own page](/bible/versions/brenton/text/sirach/1/)
 
 **[1](#sirach-1-1)** The Prologue to the Wisdom of Jesus the son of Sirach Whereas many and great things have been delivered unto us by the law and the prophets, and by others that have followed their steps, for the which things Israel ought to be commended for learning and wisdom: and whereof not only the readers must needs become skilful themselves, {#sirach-1-1}
 
@@ -49803,6 +51823,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 2
 
+[Open Sirach 2 on its own page](/bible/versions/brenton/text/sirach/2/)
+
 **[1](#sirach-2-1)** My son, if thou come to serve the Lord God, prepare thy soul for temptation. {#sirach-2-1}
 
 **[2](#sirach-2-2)** Set thy heart aright, and constantly endure, and make not haste in time of trouble. {#sirach-2-2}
@@ -49840,6 +51862,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#sirach-2-18)** saying, We will fall into the hands of the Lord, and not into the hands of men: for as his majesty is, so is his mercy. {#sirach-2-18}
 
 ### Sirach 3
+
+[Open Sirach 3 on its own page](/bible/versions/brenton/text/sirach/3/)
 
 **[1](#sirach-3-1)** Hear me your father, O children, and do thereafter, that ye may be safe. {#sirach-3-1}
 
@@ -49900,6 +51924,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#sirach-3-31)** And he that requiteth good turns is mindful of that which may come hereafter; and when he falleth, he shall find a stay. {#sirach-3-31}
 
 ### Sirach 4
+
+[Open Sirach 4 on its own page](/bible/versions/brenton/text/sirach/4/)
 
 **[1](#sirach-4-1)** My son, defraud not the poor of his living, and make not the needy eyes to wait long. {#sirach-4-1}
 
@@ -49965,6 +51991,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 5
 
+[Open Sirach 5 on its own page](/bible/versions/brenton/text/sirach/5/)
+
 **[1](#sirach-5-1)** Set not thy heart upon thy goods; and say not, I have enough for my life. {#sirach-5-1}
 
 **[2](#sirach-5-2)** Follow not thine own mind and thy strength, to walk in the ways of thy heart: {#sirach-5-2}
@@ -49996,6 +52024,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#sirach-5-15)** Be not ignorant of any thing in a great matter or a small. {#sirach-5-15}
 
 ### Sirach 6
+
+[Open Sirach 6 on its own page](/bible/versions/brenton/text/sirach/6/)
 
 **[2a](#sirach-6-2a)** Instead of a friend become not an enemy; for thereby thou shalt inherit an ill name, shame, and reproach: even so shall a sinner that hath a double tongue. {#sirach-6-2a}
 
@@ -50073,6 +52103,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 7
 
+[Open Sirach 7 on its own page](/bible/versions/brenton/text/sirach/7/)
+
 **[1](#sirach-7-1)** Do no evil, so shall no harm come unto thee. {#sirach-7-1}
 
 **[2](#sirach-7-2)** Depart from the unjust, and iniquity shall turn away from thee. {#sirach-7-2}
@@ -50147,6 +52179,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 8
 
+[Open Sirach 8 on its own page](/bible/versions/brenton/text/sirach/8/)
+
 **[1](#sirach-8-1)** Strive not with a mighty man, lest thou fall into his hands. {#sirach-8-1}
 
 **[2](#sirach-8-2)** Be not at variance with a rich man, lest he overweigh thee: for gold hath destroyed many, and perverted the hearts of kings. {#sirach-8-2}
@@ -50187,6 +52221,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 9
 
+[Open Sirach 9 on its own page](/bible/versions/brenton/text/sirach/9/)
+
 **[1](#sirach-9-1)** Be not jealous over the wife of thy bosom, and teach her not an evil lesson against thyself. {#sirach-9-1}
 
 **[2](#sirach-9-2)** Give not thy soul unto a woman to set her foot upon thy substance. {#sirach-9-2}
@@ -50224,6 +52260,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#sirach-9-18)** A man of an ill tongue is dangerous in his city; and he that is rash in his talk shall be hated. {#sirach-9-18}
 
 ### Sirach 10
+
+[Open Sirach 10 on its own page](/bible/versions/brenton/text/sirach/10/)
 
 **[1](#sirach-10-1)** A wise judge will instruct his people; and the government of a prudent man is well ordered. {#sirach-10-1}
 
@@ -50286,6 +52324,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#sirach-10-31)** He that is honoured in poverty, how much more in riches? and he that is dishonourable in riches, how much more in poverty? {#sirach-10-31}
 
 ### Sirach 11
+
+[Open Sirach 11 on its own page](/bible/versions/brenton/text/sirach/11/)
 
 **[1](#sirach-11-1)** Wisdom lifteth up the head of him that is of low degree, and maketh him to sit among great men. {#sirach-11-1}
 
@@ -50353,6 +52393,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 12
 
+[Open Sirach 12 on its own page](/bible/versions/brenton/text/sirach/12/)
+
 **[1](#sirach-12-1)** When thou wilt do good, know to whom thou doest it; so shalt thou be thanked for thy benefits. {#sirach-12-1}
 
 **[2](#sirach-12-2)** Do good to the godly man, and thou shalt find a recompence; and if not from him, yet from the most High. {#sirach-12-2}
@@ -50390,6 +52432,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[18](#sirach-12-18)** He will shake his head, and clap his hands, and whisper much, and change his countenance. {#sirach-12-18}
 
 ### Sirach 13
+
+[Open Sirach 13 on its own page](/bible/versions/brenton/text/sirach/13/)
 
 **[1](#sirach-13-1)** He that toucheth pitch shall be defiled therewith; and he that hath fellowship with a proud man shall be like unto him. {#sirach-13-1}
 
@@ -50442,6 +52486,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[26](#sirach-13-26)** A cheerful countenance is a token of a heart that is in prosperity; and the finding out of parables is a wearisome labour of the mind. {#sirach-13-26}
 
 ### Sirach 14
+
+[Open Sirach 14 on its own page](/bible/versions/brenton/text/sirach/14/)
 
 **[1](#sirach-14-1)** Blessed is the man that hath not slipped with his mouth, and is not pricked with the multitude of sins. {#sirach-14-1}
 
@@ -50499,6 +52545,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 15
 
+[Open Sirach 15 on its own page](/bible/versions/brenton/text/sirach/15/)
+
 **[1](#sirach-15-1)** He that feareth the Lord will do good; and he that hath the knowledge of the law shall obtain her; {#sirach-15-1}
 
 **[2](#sirach-15-2)** and as a mother shall she meet him, and receive him as a wife married of a virgin. {#sirach-15-2}
@@ -50540,6 +52588,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#sirach-15-20)** He hath commanded no man to do wickedly, neither hath he given any man licence to sin. {#sirach-15-20}
 
 ### Sirach 16
+
+[Open Sirach 16 on its own page](/bible/versions/brenton/text/sirach/16/)
 
 **[1](#sirach-16-1)** Desire not a multitude of unprofitable children, neither delight in ungodly sons. {#sirach-16-1}
 
@@ -50599,6 +52649,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 17
 
+[Open Sirach 17 on its own page](/bible/versions/brenton/text/sirach/17/)
+
 **[1](#sirach-17-1)** The Lord created man of the earth, and turned him into it again. {#sirach-17-1}
 
 **[2](#sirach-17-2)** He gave them few days, and a short time, and power also over the things therein. {#sirach-17-2}
@@ -50654,6 +52706,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[32](#sirach-17-32)** He vieweth the power of the height of heaven; and all men are but earth and ashes. {#sirach-17-32}
 
 ### Sirach 18
+
+[Open Sirach 18 on its own page](/bible/versions/brenton/text/sirach/18/)
 
 **[1](#sirach-18-1)** He that liveth for ever created all things in general. {#sirach-18-1}
 
@@ -50721,6 +52775,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 19
 
+[Open Sirach 19 on its own page](/bible/versions/brenton/text/sirach/19/)
+
 **[1](#sirach-19-1)** A labouring man that is given to drunkenness shall not be rich: and he that contemneth small things shall fall by little and little. {#sirach-19-1}
 
 **[2](#sirach-19-2)** Wine and women will make men of understanding to fall away: and he that cleaveth to harlots will become impudent. {#sirach-19-2}
@@ -50776,6 +52832,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[30](#sirach-19-30)** A man's attire, and excessive laughter, and gait, shew what he is. {#sirach-19-30}
 
 ### Sirach 20
+
+[Open Sirach 20 on its own page](/bible/versions/brenton/text/sirach/20/)
 
 **[1](#sirach-20-1)** There is a reproof that is not comely: again, some man holdeth his tongue, and he is wise. {#sirach-20-1}
 
@@ -50841,6 +52899,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 21
 
+[Open Sirach 21 on its own page](/bible/versions/brenton/text/sirach/21/)
+
 **[1](#sirach-21-1)** My son, hast thou sinned? do so no more, but ask pardon for thy former sins. {#sirach-21-1}
 
 **[2](#sirach-21-2)** Flee from sin as from the face of a serpent: for if thou comest too near it, it will bite thee: the teeth thereof are as the teeth of a lion, slaying the souls of men. {#sirach-21-2}
@@ -50899,6 +52959,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 22
 
+[Open Sirach 22 on its own page](/bible/versions/brenton/text/sirach/22/)
+
 **[1](#sirach-22-1)** A slothful man is compared to a filthy stone, and every one will hiss him out to his disgrace. {#sirach-22-1}
 
 **[2](#sirach-22-2)** A slothful man is compared to the filth of a dunghill: every man that takes it up will shake his hand. {#sirach-22-2}
@@ -50950,6 +53012,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#sirach-22-27)** Who shall set a watch before my mouth, and a seal of wisdom upon my lips, that I fall not suddenly by them, and that my tongue destroy me not? {#sirach-22-27}
 
 ### Sirach 23
+
+[Open Sirach 23 on its own page](/bible/versions/brenton/text/sirach/23/)
 
 **[1](#sirach-23-1)** O Lord, Father and Governor of my life, leave me not to their counsels, and let me not fall by them. {#sirach-23-1}
 
@@ -51006,6 +53070,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#sirach-23-27)** And they that remain shall know that there is nothing better than the fear of the Lord, and that there is nothing sweeter than to take heed unto the commandments of the Lord. {#sirach-23-27}
 
 ### Sirach 24
+
+[Open Sirach 24 on its own page](/bible/versions/brenton/text/sirach/24/)
 
 **[1](#sirach-24-1)** Wisdom shall praise herself, and shall glory in the midst of her people. {#sirach-24-1}
 
@@ -51073,6 +53139,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 25
 
+[Open Sirach 25 on its own page](/bible/versions/brenton/text/sirach/25/)
+
 **[1](#sirach-25-1)** In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together. {#sirach-25-1}
 
 **[2](#sirach-25-2)** Three sorts of men my soul hateth, and I am greatly offended at their life: a poor man that is proud, a rich man that is a liar, and an old adulterer that doateth. {#sirach-25-2}
@@ -51125,6 +53193,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 26
 
+[Open Sirach 26 on its own page](/bible/versions/brenton/text/sirach/26/)
+
 **[1](#sirach-26-1)** Blessed is the man that hath a virtuous wife, for the number of his days shall be double. {#sirach-26-1}
 
 **[2](#sirach-26-2)** A virtuous woman rejoiceth her husband, and he shall fulfil the years of his life in peace. {#sirach-26-2}
@@ -51166,6 +53236,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#sirach-26-29)** A merchant shall hardly keep himself from doing wrong; and an huckster shall not be freed from sin. {#sirach-26-29}
 
 ### Sirach 27
+
+[Open Sirach 27 on its own page](/bible/versions/brenton/text/sirach/27/)
 
 **[1](#sirach-27-1)** Many have sinned for a small matter; and he that seeketh for abundance will turn his eyes away. {#sirach-27-1}
 
@@ -51229,6 +53301,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 28
 
+[Open Sirach 28 on its own page](/bible/versions/brenton/text/sirach/28/)
+
 **[1](#sirach-28-1)** He that revengeth shall find vengeance from the Lord, and he will surely keep his sins in remembrance. {#sirach-28-1}
 
 **[2](#sirach-28-2)** Forgive thy neighbour the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest. {#sirach-28-2}
@@ -51282,6 +53356,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[26](#sirach-28-26)** Beware thou slide not by it, lest thou fall before him that lieth in wait. {#sirach-28-26}
 
 ### Sirach 29
+
+[Open Sirach 29 on its own page](/bible/versions/brenton/text/sirach/29/)
 
 **[1](#sirach-29-1)** He that is merciful will lend unto his neighbour; and he that strengtheneth his hand keepeth the commandments. {#sirach-29-1}
 
@@ -51340,6 +53416,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[28](#sirach-29-28)** These things are grievous to a man of understanding; the upbraiding of houseroom, and reproaching of the lender. {#sirach-29-28}
 
 ### Sirach 30
+
+[Open Sirach 30 on its own page](/bible/versions/brenton/text/sirach/30/)
 
 **[1](#sirach-30-1)** He that loveth his son causeth him oft to feel the rod, that he may have joy of him in the end. {#sirach-30-1}
 
@@ -51427,6 +53505,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 31
 
+[Open Sirach 31 on its own page](/bible/versions/brenton/text/sirach/31/)
+
 **[1](#sirach-31-1)** The hopes of a man void of understanding are vain and false: and dreams lift up fools. {#sirach-31-1}
 
 **[2](#sirach-31-2)** Whoso regardeth dreams is like him that catcheth at a shadow, and followeth after the wind. {#sirach-31-2}
@@ -51481,6 +53561,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 32
 
+[Open Sirach 32 on its own page](/bible/versions/brenton/text/sirach/32/)
+
 **[1](#sirach-32-1)** He that keepeth the law bringeth offerings enough: he that taketh heed to the commandment offereth a peace offering. {#sirach-32-1}
 
 **[2](#sirach-32-2)** He that requiteth a good turn offereth fine flour; and he that giveth alms sacrificeth praise. {#sirach-32-2}
@@ -51523,6 +53605,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 33
 
+[Open Sirach 33 on its own page](/bible/versions/brenton/text/sirach/33/)
+
 **[1](#sirach-33-1)** Have mercy upon us, O Lord God of all, and behold us: {#sirach-33-1}
 
 **[2](#sirach-33-2)** and send thy fear upon all the nations that seek not after thee. {#sirach-33-2}
@@ -51548,6 +53632,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[12](#sirach-33-12)** A cheerful and good heart will have a care of his meat and diet. {#sirach-33-12}
 
 ### Sirach 34
+
+[Open Sirach 34 on its own page](/bible/versions/brenton/text/sirach/34/)
 
 **[1](#sirach-34-1)** Watching for riches consumeth the flesh, and the care thereof driveth away sleep. {#sirach-34-1}
 
@@ -51613,6 +53699,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 35
 
+[Open Sirach 35 on its own page](/bible/versions/brenton/text/sirach/35/)
+
 **[1](#sirach-35-1)** If thou be made the master of a feast, lift not thyself up, but be among them as one of the rest; take diligent care for them, and so sit down. {#sirach-35-1}
 
 **[2](#sirach-35-2)** And when thou hast done all thy office, take thy place, that thou mayest be merry with them, and receive a crown for thy well ordering of the feast. {#sirach-35-2}
@@ -51662,6 +53750,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#sirach-35-24)** He that believeth in the Lord taketh heed to the commandment; and he that trusteth in him shall fare never the worse. {#sirach-35-24}
 
 ### Sirach 36
+
+[Open Sirach 36 on its own page](/bible/versions/brenton/text/sirach/36/)
 
 **[1](#sirach-36-1)** There shall no evil happen unto him that feareth the Lord; but in temptation even again he will deliver him. {#sirach-36-1}
 
@@ -51727,6 +53817,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 37
 
+[Open Sirach 37 on its own page](/bible/versions/brenton/text/sirach/37/)
+
 **[1](#sirach-37-1)** Every friend saith, I am his friend also: but there is a friend, which is only a friend in name. {#sirach-37-1}
 
 **[2](#sirach-37-2)** Is it not a grief unto death, when a companion and friend is turned to an enemy? {#sirach-37-2}
@@ -51790,6 +53882,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#sirach-37-31)** By surfeiting have many perished; but he that taketh heed prolongeth his life. {#sirach-37-31}
 
 ### Sirach 38
+
+[Open Sirach 38 on its own page](/bible/versions/brenton/text/sirach/38/)
 
 **[1](#sirach-38-1)** Honour a physician with the honour due unto him for the uses which ye may have of him: for the Lord hath created him. {#sirach-38-1}
 
@@ -51860,6 +53954,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[34](#sirach-38-34)** But they will maintain the state of the world, and all their desire is in the work of their craft. But he that giveth his mind to the law of the most High, and is occupied in the meditation thereof, {#sirach-38-34}
 
 ### Sirach 39
+
+[Open Sirach 39 on its own page](/bible/versions/brenton/text/sirach/39/)
 
 **[1](#sirach-39-1)** will seek out the wisdom of all the ancients, and be occupied in prophecies. {#sirach-39-1}
 
@@ -51933,6 +54029,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 40
 
+[Open Sirach 40 on its own page](/bible/versions/brenton/text/sirach/40/)
+
 **[1](#sirach-40-1)** Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother's womb, till the day that they return to the mother of all things. {#sirach-40-1}
 
 **[2](#sirach-40-2)** Their imagination of things to come, and the day of death, trouble their thoughts, and cause fear of heart; {#sirach-40-2}
@@ -51995,6 +54093,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 41
 
+[Open Sirach 41 on its own page](/bible/versions/brenton/text/sirach/41/)
+
 **[1](#sirach-41-1)** O death, how bitter is the remembrance of thee to a man that liveth at rest in his possessions, unto the man that hath nothing to vex him, and that hath prosperity in all things: yea, unto him that is yet able to receive meat! {#sirach-41-1}
 
 **[2](#sirach-41-2)** O death, acceptable is thy sentence unto the needy, and unto him whose strength faileth, that is now in the last age, and is vexed with all things, and to him that despaireth, and hath lost patience! {#sirach-41-2}
@@ -52044,6 +54144,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#sirach-41-24)** so shalt thou be truly shamefaced, and find favour before all men. {#sirach-41-24}
 
 ### Sirach 42
+
+[Open Sirach 42 on its own page](/bible/versions/brenton/text/sirach/42/)
 
 **[1](#sirach-42-1)** Of these things be not thou ashamed, and accept no person to sin thereby: {#sirach-42-1}
 
@@ -52096,6 +54198,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#sirach-42-25)** One thing establisheth the good of another: and who shall be filled with beholding his glory? {#sirach-42-25}
 
 ### Sirach 43
+
+[Open Sirach 43 on its own page](/bible/versions/brenton/text/sirach/43/)
 
 **[1](#sirach-43-1)** The pride of the height, the clear firmament, the beauty of heaven, with his glorious shew; {#sirach-43-1}
 
@@ -52165,6 +54269,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 44
 
+[Open Sirach 44 on its own page](/bible/versions/brenton/text/sirach/44/)
+
 **[1](#sirach-44-1)** Let us now praise famous men, and our fathers that begat us. {#sirach-44-1}
 
 **[2](#sirach-44-2)** The Lord hath wrought great glory by them through his great power from the beginning. {#sirach-44-2}
@@ -52212,6 +54318,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[23](#sirach-44-23)** and made it rest upon the head of Jacob. He acknowledged him in his blessing, and gave him an heritage, and divided his portions; among the twelve tribes did he part them. {#sirach-44-23}
 
 ### Sirach 45
+
+[Open Sirach 45 on its own page](/bible/versions/brenton/text/sirach/45/)
 
 **[1](#sirach-45-1)** And he brought out of him a merciful man, which found favour in the sight of all flesh; even Moses, beloved of God and men, whose memorial is blessed. {#sirach-45-1}
 
@@ -52267,6 +54375,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 46
 
+[Open Sirach 46 on its own page](/bible/versions/brenton/text/sirach/46/)
+
 **[1](#sirach-46-1)** Jesus the son of Nave was valiant in the wars, and was the successor of Moses in prophecies, who according to his name was made great for the saving of the elect of God, and taking vengeance of the enemies that rose up against them, that he might set Israel in their inheritance. {#sirach-46-1}
 
 **[2](#sirach-46-2)** How great glory gat he, when he did lift up his hands, and stretched out his sword against the cities! {#sirach-46-2}
@@ -52308,6 +54418,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#sirach-46-20)** And after his death he prophesied, and shewed the king his end, and lifted up his voice from the earth in prophecy, to blot out the wickedness of the people. {#sirach-46-20}
 
 ### Sirach 47
+
+[Open Sirach 47 on its own page](/bible/versions/brenton/text/sirach/47/)
 
 **[1](#sirach-47-1)** And after him rose up Nathan to prophesy in the time of David. {#sirach-47-1}
 
@@ -52361,6 +54473,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 48
 
+[Open Sirach 48 on its own page](/bible/versions/brenton/text/sirach/48/)
+
 **[1](#sirach-48-1)** Then stood up Elias the prophet as fire, and his word burned like a lamp. {#sirach-48-1}
 
 **[2](#sirach-48-2)** He brought a sore famine upon them, and by his zeal he diminished their number. {#sirach-48-2}
@@ -52413,6 +54527,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Sirach 49
 
+[Open Sirach 49 on its own page](/bible/versions/brenton/text/sirach/49/)
+
 **[1](#sirach-49-1)** The remembrance of Josias is like the composition of the perfume that is made by the art of the apothecary: it is sweet as honey in all mouths, and as music at a banquet of wine. {#sirach-49-1}
 
 **[2](#sirach-49-2)** He behaved himself uprightly in the conversion of the people, and took away the abominations of iniquity. {#sirach-49-2}
@@ -52446,6 +54562,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[16](#sirach-49-16)** Sem and Seth were in great honour among men, and so was Adam above every living thing in the creation. {#sirach-49-16}
 
 ### Sirach 50
+
+[Open Sirach 50 on its own page](/bible/versions/brenton/text/sirach/50/)
 
 **[1](#sirach-50-1)** Simon the high priest, the son of Onias, who in his life repaired the house again, and in his days fortified the temple: {#sirach-50-1}
 
@@ -52506,6 +54624,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#sirach-50-29)** For if he do them, he shall be strong to all things: for the light of the Lord is his path. {#sirach-50-29}
 
 ### Sirach 51
+
+[Open Sirach 51 on its own page](/bible/versions/brenton/text/sirach/51/)
 
 **[1](#sirach-51-1)** I will thank thee, O Lord and King, and praise thee, O God my Saviour: I do give praise unto thy name: {#sirach-51-1}
 
@@ -52569,7 +54689,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Baruch
 
+[Open Baruch on its own page](/bible/versions/brenton/text/baruch/)
+
 ### Baruch 1
+
+[Open Baruch 1 on its own page](/bible/versions/brenton/text/baruch/1/)
 
 **[1](#baruch-1-1)** And these are the words of the book, which Baruch the son of Nerias, the son of Maasias, the son of Sedecias, the son of Asadias, the son of Chelcias, wrote in Babylon, {#baruch-1-1}
 
@@ -52616,6 +54740,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[22](#baruch-1-22)** but every man followed the imagination of his own wicked heart, to serve strange gods, and to do evil in the sight of the Lord our God. {#baruch-1-22}
 
 ### Baruch 2
+
+[Open Baruch 2 on its own page](/bible/versions/brenton/text/baruch/2/)
 
 **[1](#baruch-2-1)** Therefore the Lord hath made good his word, which he pronounced against us, and against our judges that judged Israel, and against our kings, and against our princes, and against the men of Israel and Juda, {#baruch-2-1}
 
@@ -52688,6 +54814,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[35](#baruch-2-35)** And I will make an everlasting covenant with them to be their God, and they shall be my people: and I will no more drive my people of Israel out of the land that I have given them. {#baruch-2-35}
 
 ### Baruch 3
+
+[Open Baruch 3 on its own page](/bible/versions/brenton/text/baruch/3/)
 
 **[1](#baruch-3-1)** O Lord Almighty, God of Israel, the soul in anguish, the troubled spirit, crieth unto thee. {#baruch-3-1}
 
@@ -52765,6 +54893,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Baruch 4
 
+[Open Baruch 4 on its own page](/bible/versions/brenton/text/baruch/4/)
+
 **[1](#baruch-4-1)** This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die. {#baruch-4-1}
 
 **[2](#baruch-4-2)** Turn thee, O Jacob, and take hold of it: walk in the presence of the light thereof, that thou mayest be illuminated. {#baruch-4-2}
@@ -52841,6 +54971,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Baruch 5
 
+[Open Baruch 5 on its own page](/bible/versions/brenton/text/baruch/5/)
+
 **[1](#baruch-5-1)** Put off, O Jerusalem, the garment of thy mourning and affliction, and put on the comeliness of the glory that cometh from God for ever. {#baruch-5-1}
 
 **[2](#baruch-5-2)** Cast about thee a double garment of the righteousness which cometh from God; and set a diadem on thine head of the glory of the Everlasting. {#baruch-5-2}
@@ -52861,7 +54993,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Epistle of Jeremy
 
+[Open Epistle of Jeremy on its own page](/bible/versions/brenton/text/epistle-of-jeremy/)
+
 ### Epistle of Jeremy 1
+
+[Open Epistle of Jeremy 1 on its own page](/bible/versions/brenton/text/epistle-of-jeremy/1/)
 
 **[1](#epistle-of-jeremy-1-1)** A copy of an epistle, which Jeremy sent unto them which were to be led captives into Babylon by the king of the Babylonians, to certify them, as it was commanded him of God. {#epistle-of-jeremy-1-1}
 
@@ -53011,7 +55147,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Susanna
 
+[Open Susanna on its own page](/bible/versions/brenton/text/susanna/)
+
 ### Susanna 1
+
+[Open Susanna 1 on its own page](/bible/versions/brenton/text/susanna/1/)
 
 **[1](#susanna-1-1)** There dwelt a man in Babylon, called Joacim: {#susanna-1-1}
 
@@ -53143,7 +55283,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Bel and the Dragon
 
+[Open Bel and the Dragon on its own page](/bible/versions/brenton/text/bel-and-the-dragon/)
+
 ### Bel and the Dragon 1
+
+[Open Bel and the Dragon 1 on its own page](/bible/versions/brenton/text/bel-and-the-dragon/1/)
 
 **[1](#bel-and-the-dragon-1-1)** And king Astyages was gathered to his fathers, and Cyrus of Persia received his kingdom. {#bel-and-the-dragon-1-1}
 
@@ -53231,7 +55375,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 1 Maccabees
 
+[Open 1 Maccabees on its own page](/bible/versions/brenton/text/1-maccabees/)
+
 ### 1 Maccabees 1
+
+[Open 1 Maccabees 1 on its own page](/bible/versions/brenton/text/1-maccabees/1/)
 
 **[1](#1-maccabees-1-1)** And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece, {#1-maccabees-1-1}
 
@@ -53362,6 +55510,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[64](#1-maccabees-1-64)** And there was very great wrath upon Israel. {#1-maccabees-1-64}
 
 ### 1 Maccabees 2
+
+[Open 1 Maccabees 2 on its own page](/bible/versions/brenton/text/1-maccabees/2/)
 
 **[1](#1-maccabees-2-1)** In those days arose Mattathias the son of John, the son of Simeon, a priest of the sons of Joarib, from Jerusalem, and dwelt in Modin. {#1-maccabees-2-1}
 
@@ -53505,6 +55655,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Maccabees 3
 
+[Open 1 Maccabees 3 on its own page](/bible/versions/brenton/text/1-maccabees/3/)
+
 **[1](#1-maccabees-3-1)** Then his son Judas, called Maccabeus, rose up in his stead. {#1-maccabees-3-1}
 
 **[2](#1-maccabees-3-2)** And all his brethren helped him, and so did all they that held with his father, and they fought with cheerfulness the battle of Israel. {#1-maccabees-3-2}
@@ -53626,6 +55778,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[60](#1-maccabees-3-60)** Nevertheless, as the will of God is in heaven, so let him do. {#1-maccabees-3-60}
 
 ### 1 Maccabees 4
+
+[Open 1 Maccabees 4 on its own page](/bible/versions/brenton/text/1-maccabees/4/)
 
 **[1](#1-maccabees-4-1)** Then took Gorgias five thousand footmen, and a thousand of the best horsemen, and removed out of the camp by night; {#1-maccabees-4-1}
 
@@ -53750,6 +55904,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[61](#1-maccabees-4-61)** And they set there a garrison to keep it, and fortified Bethsura to preserve it; that the people might have a defence against Idumea. {#1-maccabees-4-61}
 
 ### 1 Maccabees 5
+
+[Open 1 Maccabees 5 on its own page](/bible/versions/brenton/text/1-maccabees/5/)
 
 **[1](#1-maccabees-5-1)** Now when the nations round about heard that the altar was built, and the sanctuary renewed as before, it displeased them very much. {#1-maccabees-5-1}
 
@@ -53889,6 +56045,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Maccabees 6
 
+[Open 1 Maccabees 6 on its own page](/bible/versions/brenton/text/1-maccabees/6/)
+
 **[1](#1-maccabees-6-1)** About that time king Antiochus travelling through the high countries heard say, that Elymais in the country of Persia was a city greatly renowned for riches, silver, and gold; {#1-maccabees-6-1}
 
 **[2](#1-maccabees-6-2)** and that there was in it a very rich temple, wherein were coverings of gold, and breastplates, and shields, which Alexander, son of Philip, the Macedonian king, who reigned first among the Grecians, had left there: {#1-maccabees-6-2}
@@ -54017,6 +56175,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Maccabees 7
 
+[Open 1 Maccabees 7 on its own page](/bible/versions/brenton/text/1-maccabees/7/)
+
 **[1](#1-maccabees-7-1)** In the hundred and one and fiftieth year Demetrius the son of Seleucus departed from Rome, and came up with a few men unto a city of the sea coast, and reigned there. {#1-maccabees-7-1}
 
 **[2](#1-maccabees-7-2)** And as he entered into the palace of his ancestors, so it was, that his forces had taken Antiochus and Lysias, to bring them unto him. {#1-maccabees-7-2}
@@ -54119,6 +56279,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Maccabees 8
 
+[Open 1 Maccabees 8 on its own page](/bible/versions/brenton/text/1-maccabees/8/)
+
 **[1](#1-maccabees-8-1)** Now Judas had heard of the fame of the Romans, that they were mighty and valiant men, and such as would lovingly accept all that joined themselves unto them, and make a league of amity with all that came unto them; {#1-maccabees-8-1}
 
 **[2](#1-maccabees-8-2)** and that they were men of great valour. It was told him also of their wars and noble acts which they had done among the Galatians, and how they had conquered them, and brought them under tribute; {#1-maccabees-8-2}
@@ -54184,6 +56346,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[32](#1-maccabees-8-32)** If therefore they complain any more against thee, we will do them justice, and fight with thee by sea and by land. {#1-maccabees-8-32}
 
 ### 1 Maccabees 9
+
+[Open 1 Maccabees 9 on its own page](/bible/versions/brenton/text/1-maccabees/9/)
 
 **[1](#1-maccabees-9-1)** Furthermore when Demetrius heard that Nicanor and his host were slain in battle, he sent Bacchides and Alcimus into the land of Judea the second time, and with them the chief strength of his host: {#1-maccabees-9-1}
 
@@ -54332,6 +56496,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[73](#1-maccabees-9-73)** Thus the sword ceased from Israel: but Jonathan dwelt at Machmas, and began to govern the people; and he destroyed the ungodly men out of Israel. {#1-maccabees-9-73}
 
 ### 1 Maccabees 10
+
+[Open 1 Maccabees 10 on its own page](/bible/versions/brenton/text/1-maccabees/10/)
 
 **[1](#1-maccabees-10-1)** In the hundred and sixtieth year Alexander, the son of Antiochus surnamed Epiphanes, went up and took Ptolemais: for the people had received him, by means whereof he reigned there. {#1-maccabees-10-1}
 
@@ -54513,6 +56679,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Maccabees 11
 
+[Open 1 Maccabees 11 on its own page](/bible/versions/brenton/text/1-maccabees/11/)
+
 **[1](#1-maccabees-11-1)** And the king of Egypt gathered together a great host, like the sand that lieth upon the sea shore, and many ships, and went about through deceit to get Alexander's kingdom, and join it to his own. {#1-maccabees-11-1}
 
 **[2](#1-maccabees-11-2)** Whereupon he took his journey into Syria in peaceable manner, so as they of the cities opened unto him, and met him: for king Alexander had commanded them so to do, because he was his father in law. {#1-maccabees-11-2}
@@ -54663,6 +56831,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Maccabees 12
 
+[Open 1 Maccabees 12 on its own page](/bible/versions/brenton/text/1-maccabees/12/)
+
 **[1](#1-maccabees-12-1)** Now when Jonathan saw that the time served him, he chose certain men, and sent them to Rome, for to confirm and renew the friendship that they had with them. {#1-maccabees-12-1}
 
 **[2](#1-maccabees-12-2)** He sent letters also to the Lacedemonians, and to other places, for the same purpose. {#1-maccabees-12-2}
@@ -54770,6 +56940,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[53](#1-maccabees-12-53)** Then all the heathen that were round about them sought to destroy them: for said they, They have no captain, nor any to help them: now therefore let us make war upon them, and take away their memorial from among men. {#1-maccabees-12-53}
 
 ### 1 Maccabees 13
+
+[Open 1 Maccabees 13 on its own page](/bible/versions/brenton/text/1-maccabees/13/)
 
 **[1](#1-maccabees-13-1)** Now when Simon heard that Tryphon had gathered together a great host to invade the land of Judea, and destroy it, {#1-maccabees-13-1}
 
@@ -54879,6 +57051,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Maccabees 14
 
+[Open 1 Maccabees 14 on its own page](/bible/versions/brenton/text/1-maccabees/14/)
+
 **[1](#1-maccabees-14-1)** Now in the hundred threescore and twelfth year king Demetrius gathered his forces together, and went into Media, to get him help to fight against Tryphon. {#1-maccabees-14-1}
 
 **[2](#1-maccabees-14-2)** But when Arsaces, the king of Persia and Media, heard that Demetrius was entered within his borders, he sent one of his princes to take him alive: {#1-maccabees-14-2}
@@ -54979,6 +57153,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Maccabees 15
 
+[Open 1 Maccabees 15 on its own page](/bible/versions/brenton/text/1-maccabees/15/)
+
 **[1](#1-maccabees-15-1)** Moreover Antiochus son of Demetrius the king sent letters from the isles of the sea unto Simon the priest and prince of the Jews, and to all the people; {#1-maccabees-15-1}
 
 **[2](#1-maccabees-15-2)** the contents whereof were these: King Antiochus to Simon the high priest and prince of his nation, and to the people of the Jews, greeting: {#1-maccabees-15-2}
@@ -55063,6 +57239,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Maccabees 16
 
+[Open 1 Maccabees 16 on its own page](/bible/versions/brenton/text/1-maccabees/16/)
+
 **[1](#1-maccabees-16-1)** Then came up John from Gazara, and told Simon his father what Cendebeus had done. {#1-maccabees-16-1}
 
 **[2](#1-maccabees-16-2)** Wherefore Simon called his two eldest sons, Judas and John, and said unto them, I, and my brethren, and my father's house, have ever from our youth unto this day fought against the enemies of Israel; and things have prospered so well in our hands, that we have delivered Israel oftentimes. {#1-maccabees-16-2}
@@ -55113,7 +57291,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 2 Maccabees
 
+[Open 2 Maccabees on its own page](/bible/versions/brenton/text/2-maccabees/)
+
 ### 2 Maccabees 1
+
+[Open 2 Maccabees 1 on its own page](/bible/versions/brenton/text/2-maccabees/1/)
 
 **[1](#2-maccabees-1-1)** The brethren, the Jews that be at Jerusalem and in the land of Judea, wish unto the brethren, the Jews that are throughout Egypt, health and peace: {#2-maccabees-1-1}
 
@@ -55189,6 +57371,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Maccabees 2
 
+[Open 2 Maccabees 2 on its own page](/bible/versions/brenton/text/2-maccabees/2/)
+
 **[1](#2-maccabees-2-1)** It is also found in the records, that Jeremy the prophet commanded them that were carried away to take of the fire, as it hath been signified: {#2-maccabees-2-1}
 
 **[2](#2-maccabees-2-2)** and how that the prophet, having given them the law, charged them not to forget the commandments of the Lord, and that they should not err in their minds, when they see images of silver and gold, with their ornaments. {#2-maccabees-2-2}
@@ -55254,6 +57438,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[32](#2-maccabees-2-32)** Here then will we begin the story: only adding thus much to that which hath been said, that it is a foolish thing to make a long prologue, and to be short in the story itself. {#2-maccabees-2-32}
 
 ### 2 Maccabees 3
+
+[Open 2 Maccabees 3 on its own page](/bible/versions/brenton/text/2-maccabees/3/)
 
 **[1](#2-maccabees-3-1)** Now when the holy city was inhabited with all peace, and the laws were kept very well, because of the godliness of Onias the high priest, and his hatred of wickedness, {#2-maccabees-3-1}
 
@@ -55336,6 +57522,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[40](#2-maccabees-3-40)** And the things concerning Heliodorus, and the keeping of the treasury, fell out on this sort. {#2-maccabees-3-40}
 
 ### 2 Maccabees 4
+
+[Open 2 Maccabees 4 on its own page](/bible/versions/brenton/text/2-maccabees/4/)
 
 **[1](#2-maccabees-4-1)** This Simon now, of whom we spake afore, having been a betrayer of the money, and of his country, slandered Onias, as if he had terrified Heliodorus, and been the worker of these evils. {#2-maccabees-4-1}
 
@@ -55439,6 +57627,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Maccabees 5
 
+[Open 2 Maccabees 5 on its own page](/bible/versions/brenton/text/2-maccabees/5/)
+
 **[1](#2-maccabees-5-1)** About the same time Antiochus prepared his second voyage into Egypt: {#2-maccabees-5-1}
 
 **[2](#2-maccabees-5-2)** and then it happened, that through all the city, for the space almost of forty days, there were seen horsemen running in the air, in cloth of gold, and armed with lances, like a band of soldiers, {#2-maccabees-5-2}
@@ -55494,6 +57684,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#2-maccabees-5-27)** But Judas Maccabeus with nine others, or thereabout, withdrew himself into the wilderness, and lived in the mountains after the manner of beasts, with his company, who fed on herbs continually, lest they should be partakers of the pollution. {#2-maccabees-5-27}
 
 ### 2 Maccabees 6
+
+[Open 2 Maccabees 6 on its own page](/bible/versions/brenton/text/2-maccabees/6/)
 
 **[1](#2-maccabees-6-1)** Not long after this the king sent an old man of Athens to compel the Jews to depart from the laws of their fathers, and not to live after the laws of God: {#2-maccabees-6-1}
 
@@ -55558,6 +57750,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[31](#2-maccabees-6-31)** And thus this man died, leaving his death for an example of a noble courage, and a memorial of virtue, not only unto young men, but unto all his nation. {#2-maccabees-6-31}
 
 ### 2 Maccabees 7
+
+[Open 2 Maccabees 7 on its own page](/bible/versions/brenton/text/2-maccabees/7/)
 
 **[1](#2-maccabees-7-1)** It came to pass also, that seven brethren with their mother were taken, and compelled by the king against the law to taste swine's flesh, and were tormented with scourges and whips. {#2-maccabees-7-1}
 
@@ -55645,6 +57839,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Maccabees 8
 
+[Open 2 Maccabees 8 on its own page](/bible/versions/brenton/text/2-maccabees/8/)
+
 **[1](#2-maccabees-8-1)** Then Judas Maccabeus, and they that were with him, went privily into the towns, and called their kinsfolks together, and took unto them all such as continued in the Jews' religion, and assembled about six thousand men. {#2-maccabees-8-1}
 
 **[2](#2-maccabees-8-2)** And they called upon the Lord, that he would look upon the people that was trodden down of all; and also pity the temple profaned of ungodly men; {#2-maccabees-8-2}
@@ -55719,6 +57915,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Maccabees 9
 
+[Open 2 Maccabees 9 on its own page](/bible/versions/brenton/text/2-maccabees/9/)
+
 **[1](#2-maccabees-9-1)** About that time came Antiochus with dishonour out of the country of Persia. {#2-maccabees-9-1}
 
 **[2](#2-maccabees-9-2)** For he had entered the city called Persepolis, and went about to rob the temple, and to hold the city; whereupon the multitude running to defend themselves with their weapons put them to flight; and so it happened, that Antiochus being put to flight of the inhabitants returned with shame. {#2-maccabees-9-2}
@@ -55778,6 +57976,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#2-maccabees-9-29)** And Philip, that was brought up with him, carried away his body, who also fearing the son of Antiochus went into Egypt to Ptolemeus Philometor. {#2-maccabees-9-29}
 
 ### 2 Maccabees 10
+
+[Open 2 Maccabees 10 on its own page](/bible/versions/brenton/text/2-maccabees/10/)
 
 **[1](#2-maccabees-10-1)** Now Maccabeus and his company, the Lord guiding them, recovered the temple and the city: {#2-maccabees-10-1}
 
@@ -55857,6 +58057,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Maccabees 11
 
+[Open 2 Maccabees 11 on its own page](/bible/versions/brenton/text/2-maccabees/11/)
+
 **[1](#2-maccabees-11-1)** Not long after this, Lysias the king's protector and cousin, who also managed the affairs, took sore displeasure for the things that were done. {#2-maccabees-11-1}
 
 **[2](#2-maccabees-11-2)** And when he had gathered about fourscore thousand with all the horsemen, he came against the Jews, thinking to make the city an habitation of the Gentiles, {#2-maccabees-11-2}
@@ -55934,6 +58136,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[38](#2-maccabees-11-38)** Farewell. This hundred and eight and fortieth year, the fifteenth day of the month Xanthicus. {#2-maccabees-11-38}
 
 ### 2 Maccabees 12
+
+[Open 2 Maccabees 12 on its own page](/bible/versions/brenton/text/2-maccabees/12/)
 
 **[1](#2-maccabees-12-1)** When these covenants were made, Lysias went unto the king, and the Jews were about their husbandry. {#2-maccabees-12-1}
 
@@ -56027,6 +58231,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Maccabees 13
 
+[Open 2 Maccabees 13 on its own page](/bible/versions/brenton/text/2-maccabees/13/)
+
 **[1](#2-maccabees-13-1)** In the hundred forty and ninth year it was told Judas, that Antiochus Eupator was coming with a great power into Judea, {#2-maccabees-13-1}
 
 **[2](#2-maccabees-13-2)** and with him Lysias his protector, and ruler of his affairs, having either of them a Grecian power of footmen, an hundred and ten thousand, and horsemen five thousand and three hundred, and elephants two and twenty, and three hundred chariots armed with hooks. {#2-maccabees-13-2}
@@ -56080,6 +58286,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[26](#2-maccabees-13-26)** Lysias went up to the judgment seat, said as much as could be in defence of the cause, persuaded, pacified, made them well affected, returned to Antioch. Thus it went touching the king's coming and departing. {#2-maccabees-13-26}
 
 ### 2 Maccabees 14
+
+[Open 2 Maccabees 14 on its own page](/bible/versions/brenton/text/2-maccabees/14/)
 
 **[1](#2-maccabees-14-1)** After three years was Judas informed, that Demetrius the son of Seleucus, having entered by the haven of Tripolis with a great power and navy, {#2-maccabees-14-1}
 
@@ -56175,6 +58383,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 2 Maccabees 15
 
+[Open 2 Maccabees 15 on its own page](/bible/versions/brenton/text/2-maccabees/15/)
+
 **[1](#2-maccabees-15-1)** But Nicanor, hearing that Judas and his company were in the strong places about Samaria, resolved without any danger to set upon them on the sabbath day. {#2-maccabees-15-1}
 
 **[2](#2-maccabees-15-2)** Nevertheless the Jews that were compelled to go with him said, O destroy not so cruelly and barbarously, but give honour to that day, which he, that seeth all things, hath honoured with holiness above other days. {#2-maccabees-15-2}
@@ -56255,7 +58465,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 1 Esdras
 
+[Open 1 Esdras on its own page](/bible/versions/brenton/text/1-esdras/)
+
 ### 1 Esdras 1
+
+[Open 1 Esdras 1 on its own page](/bible/versions/brenton/text/1-esdras/1/)
 
 **[1](#1-esdras-1-1)** And Josias held the feast of the passover in Jerusalem unto his Lord, and offered the passover the fourteenth day of the first month; {#1-esdras-1-1}
 
@@ -56375,6 +58589,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Esdras 2
 
+[Open 1 Esdras 2 on its own page](/bible/versions/brenton/text/1-esdras/2/)
+
 **[1](#1-esdras-2-1)** In the first year of Cyrus king of the Persians, that the word of the Lord might be accomplished, that he had promised by the mouth of Jeremy; {#1-esdras-2-1}
 
 **[2](#1-esdras-2-2)** the Lord raised up the spirit of Cyrus the king of the Persians, and he made proclamation through all his kingdom, and also by writing, {#1-esdras-2-2}
@@ -56437,6 +58653,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Esdras 3
 
+[Open 1 Esdras 3 on its own page](/bible/versions/brenton/text/1-esdras/3/)
+
 **[1](#1-esdras-3-1)** Now when Darius reigned, he made a great feast unto all his subjects, and unto all his household, and unto all the princes of Media and Persia, {#1-esdras-3-1}
 
 **[2](#1-esdras-3-2)** and to all the governors and captains and lieutenants that were under him, from India unto Ethiopia, in the hundred twenty and seven provinces. {#1-esdras-3-2}
@@ -56486,6 +58704,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#1-esdras-3-24)** O ye men, is not wine the strongest, that enforceth to do thus? And when he had so spoken, he held his peace. {#1-esdras-3-24}
 
 ### 1 Esdras 4
+
+[Open 1 Esdras 4 on its own page](/bible/versions/brenton/text/1-esdras/4/)
 
 **[1](#1-esdras-4-1)** Then the second, that had spoken of the strength of the king, began to say, {#1-esdras-4-1}
 
@@ -56614,6 +58834,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[63](#1-esdras-4-63)** to go up, and to build Jerusalem, and the temple which is called by his name: and they feasted with instruments of musick and gladness seven days. {#1-esdras-4-63}
 
 ### 1 Esdras 5
+
+[Open 1 Esdras 5 on its own page](/bible/versions/brenton/text/1-esdras/5/)
 
 **[1](#1-esdras-5-1)** After this were the principal men of the families chosen according to their tribes, to go up with their wives and sons and daughters, with their menservants and maidservants, and their cattle. {#1-esdras-5-1}
 
@@ -56763,6 +58985,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Esdras 6
 
+[Open 1 Esdras 6 on its own page](/bible/versions/brenton/text/1-esdras/6/)
+
 **[1](#1-esdras-6-1)** Now in the second year of the reign of Darius, Aggeus and Zacharias the son of Addo, the prophets, prophesied unto the Jews in Jewry and Jerusalem in the name of the Lord God of Israel, which was upon them. {#1-esdras-6-1}
 
 **[2](#1-esdras-6-2)** Then stood up Zorobabel the son of Salathiel, and Jesus the son of Josedec, and began to build the house of the Lord at Jerusalem, the prophets of the Lord being with them, and helping them. {#1-esdras-6-2}
@@ -56833,6 +59057,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Esdras 7
 
+[Open 1 Esdras 7 on its own page](/bible/versions/brenton/text/1-esdras/7/)
+
 **[1](#1-esdras-7-1)** Then Sisinnes the governor of Celosyria and Phenice, and Sathrabuzanes, with their companions, following the commandments of king Darius, {#1-esdras-7-1}
 
 **[2](#1-esdras-7-2)** did very carefully oversee the holy works, assisting the ancients of the Jews and governors of the temple. {#1-esdras-7-2}
@@ -56864,6 +59090,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[15](#1-esdras-7-15)** for that he had turned the counsel of the king of Assyria toward them, to strengthen their hands in the works of the Lord God of Israel. {#1-esdras-7-15}
 
 ### 1 Esdras 8
+
+[Open 1 Esdras 8 on its own page](/bible/versions/brenton/text/1-esdras/8/)
 
 **[1](#1-esdras-8-1)** And after these things, when Artaxerxes the king of the Persians reigned, came Esdras the son of Azaraias, the son of Zechrias, the son of Helchias, the son of Salum, {#1-esdras-8-1}
 
@@ -57059,6 +59287,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 1 Esdras 9
 
+[Open 1 Esdras 9 on its own page](/bible/versions/brenton/text/1-esdras/9/)
+
 **[1](#1-esdras-9-1)** Then Esdras rising from the court of the temple went to the chamber of Joanan the son of Eliasib, {#1-esdras-9-1}
 
 **[2](#1-esdras-9-2)** and remained there, and did eat no meat nor drink water, mourning for the great iniquities of the multitude. {#1-esdras-9-2}
@@ -57171,7 +59401,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Prayer of Manasseh
 
+[Open Prayer of Manasseh on its own page](/bible/versions/brenton/text/prayer-of-manasseh/)
+
 ### Prayer of Manasseh 1
+
+[Open Prayer of Manasseh 1 on its own page](/bible/versions/brenton/text/prayer-of-manasseh/1/)
 
 **[1](#prayer-of-manasseh-1-1)** O Lord Almighty, the God of our fathers Abraham and Isaac and Jacob and of their righteous seed; {#prayer-of-manasseh-1-1}
 
@@ -57205,7 +59439,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 3 Maccabees
 
+[Open 3 Maccabees on its own page](/bible/versions/brenton/text/3-maccabees/)
+
 ### 3 Maccabees 1
+
+[Open 3 Maccabees 1 on its own page](/bible/versions/brenton/text/3-maccabees/1/)
 
 **[1](#3-maccabees-1-1)** Now Philopater, on learning from those who came back that Antiochus had made himself master of the places which belonged to himself, sent orders to all his footmen and horsemen, took with him his sister Arsinoe, and marched out as far as the parts of Raphia, where Antiochus and his forces encamped. {#3-maccabees-1-1}
 
@@ -57266,6 +59504,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[29](#3-maccabees-1-29)** Not the men only, the very walls and floor seemed to sound forth; all things preferring dissolution rather than to see the place defiled. {#3-maccabees-1-29}
 
 ### 3 Maccabees 2
+
+[Open 3 Maccabees 2 on its own page](/bible/versions/brenton/text/3-maccabees/2/)
 
 **[1](#3-maccabees-2-1)** Now was it that the high priest Simon bowed his knees over against the holy place, and spread out his hands in reverent form, and uttered the following supplication: {#3-maccabees-2-1}
 
@@ -57335,6 +59575,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 3 Maccabees 3
 
+[Open 3 Maccabees 3 on its own page](/bible/versions/brenton/text/3-maccabees/3/)
+
 **[1](#3-maccabees-3-1)** On discovering this, so incensed was the wicked king, that he no longer confined his rage to the Jews in Alexandria. Laying his hand more heavily upon those who lived in the country, he gave orders that they should be quickly collected into one place, and most cruelly deprived of their lives. {#3-maccabees-3-1}
 
 **[2](#3-maccabees-3-2)** While this was going on, an invidious rumour was uttered abroad by men who had banded together to injure the Jewish race. The purport of their charge was, that the Jews kept them away from the ordinances of the law. {#3-maccabees-3-2}
@@ -57397,6 +59639,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 3 Maccabees 4
 
+[Open 3 Maccabees 4 on its own page](/bible/versions/brenton/text/3-maccabees/4/)
+
 **[1](#3-maccabees-4-1)** Wherever this decree was received, the people kept up a revelry of joy and shouting; as if their long-pent-up, hardened hatred, were now to shew itself openly. {#3-maccabees-4-1}
 
 **[2](#3-maccabees-4-2)** The Jews suffered great throes of sorrow, and wept much; while their hearts, all things around being lamentable, were set on fire as they bewailed the sudden destruction which was decreed against them. {#3-maccabees-4-2}
@@ -57440,6 +59684,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#3-maccabees-4-21)** Now this was the active interference of the unconquerable Providence which assisted the Jews from heaven. {#3-maccabees-4-21}
 
 ### 3 Maccabees 5
+
+[Open 3 Maccabees 5 on its own page](/bible/versions/brenton/text/3-maccabees/5/)
 
 **[1](#3-maccabees-5-1)** Then he called Hermon, who had charge of the elephants. Full of rage, altogether fixed in his furious design, {#3-maccabees-5-1}
 
@@ -57545,6 +59791,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 3 Maccabees 6
 
+[Open 3 Maccabees 6 on its own page](/bible/versions/brenton/text/3-maccabees/6/)
+
 **[1](#3-maccabees-6-1)** And Eleazar, an illustrious priest of the country, who had attained to length of days, and whose life had been adorned with virtue, caused the presbyters who were about him to cease to cry out to the holy God, and prayed thus: {#3-maccabees-6-1}
 
 **[2](#3-maccabees-6-2)** O King, mighty in power, most high, Almighty God, who regulatest the whole creation with thy tender mercy, {#3-maccabees-6-2}
@@ -57629,6 +59877,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 3 Maccabees 7
 
+[Open 3 Maccabees 7 on its own page](/bible/versions/brenton/text/3-maccabees/7/)
+
 **[1](#3-maccabees-7-1)** King Ptolemy Philopator to the commanders throughout Egypt, and to all who are set over affairs, joy and strength. {#3-maccabees-7-1}
 
 **[2](#3-maccabees-7-2)** We, too, and our children are well; and God has directed our affairs as we wish. {#3-maccabees-7-2}
@@ -57677,7 +59927,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## 4 Maccabees
 
+[Open 4 Maccabees on its own page](/bible/versions/brenton/text/4-maccabees/)
+
 ### 4 Maccabees 1
+
+[Open 4 Maccabees 1 on its own page](/bible/versions/brenton/text/4-maccabees/1/)
 
 **[1](#4-maccabees-1-1)** As I am going to demonstrate a most philosophical proposition, namely, that religious reasoning is absolute master of the passions, I would willingly advise you to give the utmost heed to philosophy. {#4-maccabees-1-1}
 
@@ -57751,6 +60005,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 4 Maccabees 2
 
+[Open 4 Maccabees 2 on its own page](/bible/versions/brenton/text/4-maccabees/2/)
+
 **[1](#4-maccabees-2-1)** And what wonder? if the lusts of the soul, after participation with what is beautiful, are frustrated, {#4-maccabees-2-1}
 
 **[2](#4-maccabees-2-2)** on this ground, therefore, the temperate Joseph is praised in that by reasoning, he subdued, on reflection, the indulgence of sense. {#4-maccabees-2-2}
@@ -57801,6 +60057,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 4 Maccabees 3
 
+[Open 4 Maccabees 3 on its own page](/bible/versions/brenton/text/4-maccabees/3/)
+
 **[1](#4-maccabees-3-1)** The argument is exceedingly ridiculous: for reasoning does not appear to bear sway over its own affections, but over those of the body, {#4-maccabees-3-1}
 
 **[2](#4-maccabees-3-2)** in such a way as that any one of you may not be able to root out desire, but reasoning will enable you to avoid being enslaved to it. {#4-maccabees-3-2}
@@ -57844,6 +60102,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#4-maccabees-3-21)** then certain persons, bringing in new things contrary to the general unanimity, in various ways fell into calamities. {#4-maccabees-3-21}
 
 ### 4 Maccabees 4
+
+[Open 4 Maccabees 4 on its own page](/bible/versions/brenton/text/4-maccabees/4/)
 
 **[1](#4-maccabees-4-1)** For a certain man named Simon, who was in opposition to Onias, who once held the high priesthood for life, and was an honourable and good man, after that by slandering him in every way, he could not injure him with the people, went away as an exile, with the intention of betraying his country. {#4-maccabees-4-1}
 
@@ -57898,6 +60158,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[26](#4-maccabees-4-26)** When, therefore, his decrees were disregarded by the people, he himself compelled by means of tortures every one of this race, by tasting forbidden meats, to abjure the Jewish religion. {#4-maccabees-4-26}
 
 ### 4 Maccabees 5
+
+[Open 4 Maccabees 5 on its own page](/bible/versions/brenton/text/4-maccabees/5/)
 
 **[1](#4-maccabees-5-1)** The tyrant Antiochus, therefore, sitting in public state with his assessors upon a certain lofty place, with his armed troops standing in a circle round him, {#4-maccabees-5-1}
 
@@ -57977,6 +60239,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 4 Maccabees 6
 
+[Open 4 Maccabees 6 on its own page](/bible/versions/brenton/text/4-maccabees/6/)
+
 **[1](#4-maccabees-6-1)** When Eleazar had in this manner answered the exhortations of the tyrant, the spearbearers came up, and rudely haled Eleazar to the instruments of torture. {#4-maccabees-6-1}
 
 **[2](#4-maccabees-6-2)** And first, they stripped the old man, adorned as he was with the comeliness of piety. {#4-maccabees-6-2}
@@ -58049,6 +60313,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 4 Maccabees 7
 
+[Open 4 Maccabees 7 on its own page](/bible/versions/brenton/text/4-maccabees/7/)
+
 **[1](#4-maccabees-7-1)** The reasoning of our father Eleazar, like a first-rate pilot, steering the vessel of piety in the sea of passions, {#4-maccabees-7-1}
 
 **[2](#4-maccabees-7-2)** and flouted by the threats of the tyrant, and overwhelmed with the breakers of torture, {#4-maccabees-7-2}
@@ -58100,6 +60366,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[25](#4-maccabees-7-25)** for when the tyrant was manifestly vanquished in his first attempt, in being unable to force the old man to eat the unclean thing,— {#4-maccabees-7-25}
 
 ### 4 Maccabees 8
+
+[Open 4 Maccabees 8 on its own page](/bible/versions/brenton/text/4-maccabees/8/)
 
 **[1](#4-maccabees-8-1)** Then, indeed, vehemently swayed with passion, he commanded to bring others of the adult Hebrews, and if they would eat of the unclean thing, to let them go when they had eaten; but if they objected, to torment them more grievously. {#4-maccabees-8-1}
 
@@ -58156,6 +60424,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#4-maccabees-8-27)** For they were well aware of the sufferings, and masters of the pains. So that as soon as the tyrant had ceased counselling them to eat the unclean, they altogether with one voice, as from the same heart, said: {#4-maccabees-8-27}
 
 ### 4 Maccabees 9
+
+[Open 4 Maccabees 9 on its own page](/bible/versions/brenton/text/4-maccabees/9/)
 
 **[1](#4-maccabees-9-1)** Why delayest thou, O tyrant? for we are readier to die than to transgress the injunctions of our fathers. {#4-maccabees-9-1}
 
@@ -58223,6 +60493,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 4 Maccabees 10
 
+[Open 4 Maccabees 10 on its own page](/bible/versions/brenton/text/4-maccabees/10/)
+
 **[1](#4-maccabees-10-1)** Now this one, having endured this praiseworthy death, the third was brought along, and exhorted by many to taste and save his life. {#4-maccabees-10-1}
 
 **[2](#4-maccabees-10-2)** But he cried out and said, Know ye not, that the father of those who are dead, begat me also; and that the same mother bare me; and that I was brought up in the same tenets? {#4-maccabees-10-2}
@@ -58266,6 +60538,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#4-maccabees-10-21)** But God shall speedily find you, since you cut off the tongue, the instrument of divine melody. {#4-maccabees-10-21}
 
 ### 4 Maccabees 11
+
+[Open 4 Maccabees 11 on its own page](/bible/versions/brenton/text/4-maccabees/11/)
 
 **[1](#4-maccabees-11-1)** And when he had died, disfigured in his torments, the fifth leaped forward, and said, {#4-maccabees-11-1}
 
@@ -58323,6 +60597,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 4 Maccabees 12
 
+[Open 4 Maccabees 12 on its own page](/bible/versions/brenton/text/4-maccabees/12/)
+
 **[1](#4-maccabees-12-1)** When he, too, had undergone blessed martyrdom, and died in the caldron into which he had been thrown, the seventh, the youngest of all, came forward: {#4-maccabees-12-1}
 
 **[2](#4-maccabees-12-2)** whom the tyrant pitying, though he had been dreadfully reproached by his brethren, {#4-maccabees-12-2}
@@ -58364,6 +60640,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#4-maccabees-12-20)** Thus having prayed, he hurled himself into the pans; and so expired. {#4-maccabees-12-20}
 
 ### 4 Maccabees 13
+
+[Open 4 Maccabees 13 on its own page](/bible/versions/brenton/text/4-maccabees/13/)
 
 **[1](#4-maccabees-13-1)** If then, the seven brethren despised troubles even unto death, it is confessed on all sides that righteous reasoning is absolute master over the passions. {#4-maccabees-13-1}
 
@@ -58421,6 +60699,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 4 Maccabees 14
 
+[Open 4 Maccabees 14 on its own page](/bible/versions/brenton/text/4-maccabees/14/)
+
 **[1](#4-maccabees-14-1)** And more than this, they even urged them on to this ill-treatment; so that they not only despised pains themselves, but they even got the better of their affections of brotherly love. {#4-maccabees-14-1}
 
 **[2](#4-maccabees-14-2)** O reasonings more royal than a king, and freer than freemen! {#4-maccabees-14-2}
@@ -58462,6 +60742,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[20](#4-maccabees-14-20)** But sympathy with her children did not turn aside the mother of the young men, who had a spirit kindred with that of Abraham. {#4-maccabees-14-20}
 
 ### 4 Maccabees 15
+
+[Open 4 Maccabees 15 on its own page](/bible/versions/brenton/text/4-maccabees/15/)
 
 **[1](#4-maccabees-15-1)** O reasoning of the sons, lord over the passions, and religion more desirable to a mother than progeny! {#4-maccabees-15-1}
 
@@ -58529,6 +60811,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 4 Maccabees 16
 
+[Open 4 Maccabees 16 on its own page](/bible/versions/brenton/text/4-maccabees/16/)
+
 **[1](#4-maccabees-16-1)** If, then, even a woman, and that an aged one, and the mother of seven children, endured to see her children's torments even unto death, confessedly religious reasoning is master even of the passions. {#4-maccabees-16-1}
 
 **[2](#4-maccabees-16-2)** I have proved, then, that not only men have obtained the mastery of their passions, but also that a woman despised the greatest torments. {#4-maccabees-16-2}
@@ -58581,6 +60865,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### 4 Maccabees 17
 
+[Open 4 Maccabees 17 on its own page](/bible/versions/brenton/text/4-maccabees/17/)
+
 **[1](#4-maccabees-17-1)** And some of the spearbearers said, that when she herself was about to be seized for the purpose of being put to death, she threw herself upon the pile, rather than that they should touch her person. {#4-maccabees-17-1}
 
 **[2](#4-maccabees-17-2)** O thou mother, who together with seven children didst destroy the violence of the tyrant, and render void his wicked intentions, and exhibit the nobleness of faith! {#4-maccabees-17-2}
@@ -58630,6 +60916,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[24](#4-maccabees-17-24)** And they proved to be to him noble and brave for land battles and sieges; and he conquered and stormed the towns of all his enemies. {#4-maccabees-17-24}
 
 ### 4 Maccabees 18
+
+[Open 4 Maccabees 18 on its own page](/bible/versions/brenton/text/4-maccabees/18/)
 
 **[1](#4-maccabees-18-1)** O Israelitish children, descendants of the seed of Abraham, obey this law, and in every way be religious. {#4-maccabees-18-1}
 
@@ -58681,7 +60969,11 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ## Daniel
 
+[Open Daniel on its own page](/bible/versions/brenton/text/daniel/)
+
 ### Daniel 1
+
+[Open Daniel 1 on its own page](/bible/versions/brenton/text/daniel/1/)
 
 **[1](#daniel-1-1)** In the third year of the reign of Joakim king of Juda, came Nabuchodonosor king of Babylon to Jerusalem, and besieged it. {#daniel-1-1}
 
@@ -58726,6 +61018,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#daniel-1-21)** And Daniel continued till the first year of king Cyrus. {#daniel-1-21}
 
 ### Daniel 2
+
+[Open Daniel 2 on its own page](/bible/versions/brenton/text/daniel/2/)
 
 **[1](#daniel-2-1)** In the second year of his reign Nabuchodonosor dreamed a dream, and his spirit was amazed, and his sleep departed from him. {#daniel-2-1}
 
@@ -58826,6 +61120,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[49](#daniel-2-49)** And Daniel asked of the king, and he appointed Sedrach, Misach, and Abdenago, over the affairs of the province of Babylon: but Daniel was in the king's palace. {#daniel-2-49}
 
 ### Daniel 3
+
+[Open Daniel 3 on its own page](/bible/versions/brenton/text/daniel/3/)
 
 **[1](#daniel-3-1)** In his eighteenth year Nabuchodonosor the king made a golden image, its height was sixty cubits, its breadth six cubits: and he set it up in the plain of Deira, in the province of Babylon. {#daniel-3-1}
 
@@ -59019,6 +61315,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Daniel 4
 
+[Open Daniel 4 on its own page](/bible/versions/brenton/text/daniel/4/)
+
 **[1](#daniel-4-1)** King Nabuchodonosor to all nations, tribes, and tongues, who dwell in all the earth; Peace be multiplied to you. {#daniel-4-1}
 
 **[2](#daniel-4-2)** It seemed good to me to declare to you the signs and wonders which the most high God has wrought with me, {#daniel-4-2}
@@ -59095,6 +61393,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Daniel 5
 
+[Open Daniel 5 on its own page](/bible/versions/brenton/text/daniel/5/)
+
 **[1](#daniel-5-1)** Baltasar the king made a great supper for his thousand nobles, and there was wine before the thousand. {#daniel-5-1}
 
 **[2](#daniel-5-2)** And Baltasar drinking gave orders as he tasted the wine that they should bring the gold and silver vessels, which Nabuchodonosor his father had brought forth from the temple in Jerusalem; that the king, and his nobles, and his mistresses, and his concubines, should drink out of them. {#daniel-5-2}
@@ -59157,6 +61457,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Daniel 6
 
+[Open Daniel 6 on its own page](/bible/versions/brenton/text/daniel/6/)
+
 **[1](#daniel-6-1)** And Darius the Mede succeeded to the kingdom, being sixty-two years old. {#daniel-6-1}
 
 **[2](#daniel-6-2)** And it pleased Darius, and he set over the kingdom a hundred and twenty satraps, to be in all his kingdom; {#daniel-6-2}
@@ -59217,6 +61519,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Daniel 7
 
+[Open Daniel 7 on its own page](/bible/versions/brenton/text/daniel/7/)
+
 **[1](#daniel-7-1)** In the first year of Baltasar king of the Chaldeans Daniel had a dream, and visions of his head upon his bed: and he wrote his dream. {#daniel-7-1}
 
 **[2](#daniel-7-2)** I Daniel beheld, and, lo, the four winds of heaven blew violently upon the great sea. {#daniel-7-2}
@@ -59275,6 +61579,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Daniel 8
 
+[Open Daniel 8 on its own page](/bible/versions/brenton/text/daniel/8/)
+
 **[1](#daniel-8-1)** In the third year of the reign of king Baltasar a vision appeared to me, even to me Daniel, after that which appeared to me at the first. {#daniel-8-1}
 
 **[2](#daniel-8-2)** And I was in Susa the palace, which is in the land of Ælam, and I was on the bank of Ubal. {#daniel-8-2}
@@ -59330,6 +61636,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[27](#daniel-8-27)** And I Daniel fell asleep, and was sick: then I arose, and did the king's business; and I wondered at the vision, and there was none that understood it. {#daniel-8-27}
 
 ### Daniel 9
+
+[Open Daniel 9 on its own page](/bible/versions/brenton/text/daniel/9/)
 
 **[1](#daniel-9-1)** In the first year of Darius the son of Assuerus, of the seed of the Medes, who reigned over the kingdom of the Chaldeans, {#daniel-9-1}
 
@@ -59387,6 +61695,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 
 ### Daniel 10
 
+[Open Daniel 10 on its own page](/bible/versions/brenton/text/daniel/10/)
+
 **[1](#daniel-10-1)** In the third year of Cyrus king of the Persians a thing was revealed to Daniel, whose name was called Baltasar; and the thing was true, and great power and understanding in the vision was given to him. {#daniel-10-1}
 
 **[2](#daniel-10-2)** In those days I Daniel was mourning three full weeks. {#daniel-10-2}
@@ -59430,6 +61740,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[21](#daniel-10-21)** But I will tell thee that which is ordained in the scripture of truth: and there is no one that holds with me in these matters but Michael your prince. {#daniel-10-21}
 
 ### Daniel 11
+
+[Open Daniel 11 on its own page](/bible/versions/brenton/text/daniel/11/)
 
 **[1](#daniel-11-1)** And I in the first year of Cyrus stood to strengthen and confirm him. {#daniel-11-1}
 
@@ -59522,6 +61834,8 @@ The Septuagint Version of the Old Testament and Apocrypha, translated into Engli
 **[45](#daniel-11-45)** And he shall pitch the tabernacle of his palace between the seas in the holy mountain of beauty: but he shall come to his portion, and there is none to deliver him. {#daniel-11-45}
 
 ### Daniel 12
+
+[Open Daniel 12 on its own page](/bible/versions/brenton/text/daniel/12/)
 
 **[1](#daniel-12-1)** And at that time Michael the great prince shall stand up, that stands over the children of thy people: and there shall be a time of tribulation, such tribulation as has not been from the time that there was a nation on the earth until that time: at that time thy people shall be delivered, even every one that is written in the book. {#daniel-12-1}
 

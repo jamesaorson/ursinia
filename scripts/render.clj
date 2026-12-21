@@ -9,6 +9,7 @@
             [clojure.string :as str]
             [hiccup2.core :as h]
             [scripts.lib.dirs :as dirs]
+            [scripts.lib.html :as html]
             [scripts.lib.md :as md])
   (:import [java.nio.file Files StandardCopyOption]
            [java.util.concurrent Executors]))
@@ -26,9 +27,6 @@
   (sort (filter #(let [subdir (io/file dir %)]
                    (and (.isDirectory subdir) (.exists (io/file subdir "index.md"))))
                 (.list (io/file dir)))))
-
-(def ^:private nav-js
-  "<script>document.addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowLeft'){var a=document.getElementById('nav-prev');if(a)a.click();}if(e.key==='ArrowRight'){var a=document.getElementById('nav-next');if(a)a.click();}});</script>")
 
 (defn- sibling-nav
   "Build a prev/next nav footer for SELF-NAME within PARENT-DIR."
@@ -60,7 +58,7 @@
           [(cond-> [:nav {:id "page-nav"}]
              prev-link (conj prev-link)
              next-link (conj next-link))
-           (h/raw nav-js)]
+           (h/raw html/nav-js)]
           [])))))
 
 (defn render-md-page
