@@ -302,14 +302,22 @@ Runs after the inline [label](href) form, so that always wins."
   [line]
   (boolean (re-matches #"([-*_])(?:[ \t]*\1){2,}\s*" line)))
 
+(defn- blockquote-line?
+  "True if LINE starts with a > marker, optionally indented."
+  [line]
+  (str/starts-with? (text/trim line) ">"))
+
 (defn- collect-list-block
   "Consume lines belonging to a list starting at BASE-INDENT (no blank lines, indent >= base).
-An unindented thematic break ends the list.
+An unindented thematic break or blockquote ends the list.
 Returns [collected-lines remaining-lines]."
   [lines base-indent]
   (loop [rest-lines lines acc []]
     (if-let [[line & more] (seq rest-lines)]
-      (if (or (blank-line? line) (thematic-break? line) (< (line-indent line) base-indent))
+      (if (or (blank-line? line)
+              (thematic-break? line)
+              (str/starts-with? line ">")
+              (< (line-indent line) base-indent))
         [acc rest-lines]
         (recur more (conj acc line)))
       [acc nil])))
@@ -520,6 +528,18 @@ consecutive lines stay separate. Returns [collected-lines remaining-lines]."
       (into [:p {:id id}] (parse-inline-text body))
       (into [:p] (parse-inline-text body)))))
 
+(declare parse-markdown)
+
+(defn- parse-blockquote
+  "Parse consecutive > LINES into a seq of blocks: the [:blockquote ...] itself,
+then any link or footnote definitions written inside it, which the later passes
+only look for at the top level."
+  [lines]
+  (let [definition? (comp #{:link-def :footnote-def} first)
+        blocks (parse-markdown (map #(str/replace-first % #"^\s*> ?" "") lines))]
+    (cons (into [:blockquote] (remove definition?) blocks)
+          (filter definition? blocks))))
+
 (defn- parse-markdown [lines]
   (let [flush-paragraph (fn [blocks paragraph-lines]
                           (if (seq paragraph-lines)
@@ -547,6 +567,12 @@ consecutive lines stay separate. Returns [collected-lines remaining-lines]."
 
             (thematic-break? trimmed)
             (recur more (conj (flush-paragraph blocks paragraph-lines) [:hr]) [] false code-lines)
+
+            (blockquote-line? line)
+            (let [[quoted remaining] (split-with blockquote-line? rest-lines)]
+              (recur (seq remaining)
+                     (into (flush-paragraph blocks paragraph-lines) (parse-blockquote quoted))
+                     [] false code-lines))
 
             :else
             (if-let [heading (heading-line->node trimmed)]
