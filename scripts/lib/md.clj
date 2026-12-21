@@ -78,6 +78,24 @@ parsed frontmatter as a map."
     (rest (drop-while #(not= "---" (text/trim-right %)) (rest lines)))
     lines))
 
+(declare heading-line->node)
+
+(def ^:private word-count-token "{{word-count}}")
+
+(defn- expand-word-count
+  "Replace {{word-count}} with the number of words on the lines below it. Headings
+and bare punctuation (list markers, dashes) are not counted."
+  [lines]
+  (let [[above [line & below]] (split-with #(not (str/includes? % word-count-token)) lines)]
+    (if-not line
+      lines
+      (let [n (->> below
+                   (remove heading-line->node)
+                   (mapcat #(re-seq #"\S+" %))
+                   (filter #(re-find #"[\p{L}\p{N}]" %))
+                   count)]
+        (concat above [(str/replace line word-count-token (str n))] below)))))
+
 (declare parse-inline split-trailing-anchor)
 
 (defn- heading-line->node [line]
@@ -959,7 +977,7 @@ Options:
                                                confession-links? true}}]
    (let [lines (read-lines in)
          fm (parse-frontmatter lines)
-         nodes (resolve-footnotes (resolve-reference-links (parse-markdown (drop-frontmatter lines))))
+         nodes (resolve-footnotes (resolve-reference-links (parse-markdown (expand-word-count (drop-frontmatter lines)))))
          process-nodes (fn [ns-to-process]
                          ;; A page opts out with "scripture-links: false" in its frontmatter --
                          ;; the generated Bible pages do, since linking scripture to itself
