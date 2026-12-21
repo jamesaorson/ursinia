@@ -107,4 +107,19 @@ Write your code directly in [`wwwroot`](./wwwroot/)
 
 ## Deployment
 
-This is done automatically when a push is done to the `main` branch: [`deploy.yml`](./.github/workflows/deploy.yml) renders the site and publishes `wwwroot/` to GitHub Pages.
+Every push to `main` runs [`deploy.yml`](./.github/workflows/deploy.yml), which connects to the VPS at `ursinia.net` over SSH (as `jamesaorson`, with the `VPS_SSH_PRIVATE_KEY` secret) and runs `make deploy` there. The deploy logic lives in the [`Makefile`](./Makefile), so running it by hand on the server does the same thing:
+
+```bash
+cd /srv/ursinia
+make deploy         # pull main, install bb, render, publish, reload nginx
+make deploy/doctor  # check the host's prerequisites
+```
+
+The site is rendered in `/srv/ursinia`, synced to `/var/www/ursinia` once the render succeeds, and served from there by nginx. The nginx config is generated from the templates in [`etc/nginx/`](./etc/nginx/); edit those, not the copies on the server, because every deploy overwrites them.
+
+### First-time setup
+
+1. Point the DNS records for `ursinia.net` and `www.ursinia.net` at the VPS, and allow inbound TCP 22, 80, and 443 through any firewall.
+2. Give `jamesaorson` passwordless `sudo` on the VPS.
+3. Run the Deploy workflow. It installs the missing packages, clones the repository, and serves the site over HTTP.
+4. On the VPS, run `make -C /srv/ursinia deploy/tls` once to issue the Let's Encrypt certificate and switch to HTTPS. Certbot renews it from then on, and later deploys keep HTTPS.
