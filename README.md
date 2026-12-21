@@ -76,6 +76,10 @@ The resulting output is minified, but if that output is then formatted, it would
 </html>
 ```
 
+### Writing Markdown
+
+Put `{{word-count}}` in a `*.md` page to show the number of words below it, not counting headings. It is filled in on every render.
+
 ### Other
 
 A template's page is whatever it prints to stdout, so it can skip `render-template` and print the page verbatim.
