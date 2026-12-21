@@ -18,7 +18,7 @@ Rows shorter or longer than the header are padded or truncated to fit.
 | only one |
 | a | b | c | d |
 
-Leading and trailing pipes are optional, and \| is a literal pipe.
+Leading and trailing pipes are optional, and \\| is a literal pipe.
 
 Author | Work
 ------ | ----
