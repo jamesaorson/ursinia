@@ -5,9 +5,15 @@ scripture-links: false
 
 Holy Bible, Authorized (King James) Version, Textfile 930105.
 
+Read by book: [Genesis](/bible/versions/kjv/text/genesis/) · [Exodus](/bible/versions/kjv/text/exodus/) · [Leviticus](/bible/versions/kjv/text/leviticus/) · [Numbers](/bible/versions/kjv/text/numbers/) · [Deuteronomy](/bible/versions/kjv/text/deuteronomy/) · [Joshua](/bible/versions/kjv/text/joshua/) · [Judges](/bible/versions/kjv/text/judges/) · [Ruth](/bible/versions/kjv/text/ruth/) · [1 Samuel](/bible/versions/kjv/text/1-samuel/) · [2 Samuel](/bible/versions/kjv/text/2-samuel/) · [1 Kings](/bible/versions/kjv/text/1-kings/) · [2 Kings](/bible/versions/kjv/text/2-kings/) · [1 Chronicles](/bible/versions/kjv/text/1-chronicles/) · [2 Chronicles](/bible/versions/kjv/text/2-chronicles/) · [Ezra](/bible/versions/kjv/text/ezra/) · [Nehemiah](/bible/versions/kjv/text/nehemiah/) · [Esther](/bible/versions/kjv/text/esther/) · [Job](/bible/versions/kjv/text/job/) · [Psalm](/bible/versions/kjv/text/psalm/) · [Proverbs](/bible/versions/kjv/text/proverbs/) · [Ecclesiastes](/bible/versions/kjv/text/ecclesiastes/) · [Song of Solomon](/bible/versions/kjv/text/song-of-solomon/) · [Isaiah](/bible/versions/kjv/text/isaiah/) · [Jeremiah](/bible/versions/kjv/text/jeremiah/) · [Lamentations](/bible/versions/kjv/text/lamentations/) · [Ezekiel](/bible/versions/kjv/text/ezekiel/) · [Daniel](/bible/versions/kjv/text/daniel/) · [Hosea](/bible/versions/kjv/text/hosea/) · [Joel](/bible/versions/kjv/text/joel/) · [Amos](/bible/versions/kjv/text/amos/) · [Obadiah](/bible/versions/kjv/text/obadiah/) · [Jonah](/bible/versions/kjv/text/jonah/) · [Micah](/bible/versions/kjv/text/micah/) · [Nahum](/bible/versions/kjv/text/nahum/) · [Habakkuk](/bible/versions/kjv/text/habakkuk/) · [Zephaniah](/bible/versions/kjv/text/zephaniah/) · [Haggai](/bible/versions/kjv/text/haggai/) · [Zechariah](/bible/versions/kjv/text/zechariah/) · [Malachi](/bible/versions/kjv/text/malachi/) · [Matthew](/bible/versions/kjv/text/matthew/) · [Mark](/bible/versions/kjv/text/mark/) · [Luke](/bible/versions/kjv/text/luke/) · [John](/bible/versions/kjv/text/john/) · [Acts](/bible/versions/kjv/text/acts/) · [Romans](/bible/versions/kjv/text/romans/) · [1 Corinthians](/bible/versions/kjv/text/1-corinthians/) · [2 Corinthians](/bible/versions/kjv/text/2-corinthians/) · [Galatians](/bible/versions/kjv/text/galatians/) · [Ephesians](/bible/versions/kjv/text/ephesians/) · [Philippians](/bible/versions/kjv/text/philippians/) · [Colossians](/bible/versions/kjv/text/colossians/) · [1 Thessalonians](/bible/versions/kjv/text/1-thessalonians/) · [2 Thessalonians](/bible/versions/kjv/text/2-thessalonians/) · [1 Timothy](/bible/versions/kjv/text/1-timothy/) · [2 Timothy](/bible/versions/kjv/text/2-timothy/) · [Titus](/bible/versions/kjv/text/titus/) · [Philemon](/bible/versions/kjv/text/philemon/) · [Hebrews](/bible/versions/kjv/text/hebrews/) · [James](/bible/versions/kjv/text/james/) · [1 Peter](/bible/versions/kjv/text/1-peter/) · [2 Peter](/bible/versions/kjv/text/2-peter/) · [1 John](/bible/versions/kjv/text/1-john/) · [2 John](/bible/versions/kjv/text/2-john/) · [3 John](/bible/versions/kjv/text/3-john/) · [Jude](/bible/versions/kjv/text/jude/) · [Revelation](/bible/versions/kjv/text/revelation/)
+
 ## Genesis
 
+[Open Genesis on its own page](/bible/versions/kjv/text/genesis/)
+
 ### Genesis 1
+
+[Open Genesis 1 on its own page](/bible/versions/kjv/text/genesis/1/)
 
 **[1](#genesis-1-1)** In the beginning God created the heaven and the earth. {#genesis-1-1}
 
@@ -73,6 +79,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 2
 
+[Open Genesis 2 on its own page](/bible/versions/kjv/text/genesis/2/)
+
 **[1](#genesis-2-1)** Thus the heavens and the earth were finished, and all the host of them. {#genesis-2-1}
 
 **[2](#genesis-2-2)** And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made. {#genesis-2-2}
@@ -125,6 +133,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 3
 
+[Open Genesis 3 on its own page](/bible/versions/kjv/text/genesis/3/)
+
 **[1](#genesis-3-1)** Now the serpent was more subtil than any beast of the field which the LORD God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden? {#genesis-3-1}
 
 **[2](#genesis-3-2)** And the woman said unto the serpent, We may eat of the fruit of the trees of the garden: {#genesis-3-2}
@@ -174,6 +184,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#genesis-3-24)** So he drove out the man; and he placed at the east of the garden of Eden Cherubims, and a flaming sword which turned every way, to keep the way of the tree of life. {#genesis-3-24}
 
 ### Genesis 4
+
+[Open Genesis 4 on its own page](/bible/versions/kjv/text/genesis/4/)
 
 **[1](#genesis-4-1)** And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the LORD. {#genesis-4-1}
 
@@ -228,6 +240,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[26](#genesis-4-26)** And to Seth, to him also there was born a son; and he called his name Enos: then began men to call upon the name of the LORD. {#genesis-4-26}
 
 ### Genesis 5
+
+[Open Genesis 5 on its own page](/bible/versions/kjv/text/genesis/5/)
 
 **[1](#genesis-5-1)** This is the book of the generations of Adam. In the day that God created man, in the likeness of God made he him; {#genesis-5-1}
 
@@ -295,6 +309,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 6
 
+[Open Genesis 6 on its own page](/bible/versions/kjv/text/genesis/6/)
+
 **[1](#genesis-6-1)** And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them, {#genesis-6-1}
 
 **[2](#genesis-6-2)** That the sons of God saw the daughters of men that they were fair; and they took them wives of all which they chose. {#genesis-6-2}
@@ -340,6 +356,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#genesis-6-22)** Thus did Noah; according to all that God commanded him, so did he. {#genesis-6-22}
 
 ### Genesis 7
+
+[Open Genesis 7 on its own page](/bible/versions/kjv/text/genesis/7/)
 
 **[1](#genesis-7-1)** And the LORD said unto Noah, Come thou and all thy house into the ark; for thee have I seen righteous before me in this generation. {#genesis-7-1}
 
@@ -391,6 +409,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 8
 
+[Open Genesis 8 on its own page](/bible/versions/kjv/text/genesis/8/)
+
 **[1](#genesis-8-1)** And God remembered Noah, and every living thing, and all the cattle that was with him in the ark: and God made a wind to pass over the earth, and the waters asswaged; {#genesis-8-1}
 
 **[2](#genesis-8-2)** The fountains also of the deep and the windows of heaven were stopped, and the rain from heaven was restrained; {#genesis-8-2}
@@ -436,6 +456,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#genesis-8-22)** While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease. {#genesis-8-22}
 
 ### Genesis 9
+
+[Open Genesis 9 on its own page](/bible/versions/kjv/text/genesis/9/)
 
 **[1](#genesis-9-1)** And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth. {#genesis-9-1}
 
@@ -496,6 +518,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#genesis-9-29)** And all the days of Noah were nine hundred and fifty years: and he died. {#genesis-9-29}
 
 ### Genesis 10
+
+[Open Genesis 10 on its own page](/bible/versions/kjv/text/genesis/10/)
 
 **[1](#genesis-10-1)** Now these are the generations of the sons of Noah, Shem, Ham, and Japheth: and unto them were sons born after the flood. {#genesis-10-1}
 
@@ -563,6 +587,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 11
 
+[Open Genesis 11 on its own page](/bible/versions/kjv/text/genesis/11/)
+
 **[1](#genesis-11-1)** And the whole earth was of one language, and of one speech. {#genesis-11-1}
 
 **[2](#genesis-11-2)** And it came to pass, as they journeyed from the east, that they found a plain in the land of Shinar; and they dwelt there. {#genesis-11-2}
@@ -629,6 +655,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 12
 
+[Open Genesis 12 on its own page](/bible/versions/kjv/text/genesis/12/)
+
 **[1](#genesis-12-1)** Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father's house, unto a land that I will shew thee: {#genesis-12-1}
 
 **[2](#genesis-12-2)** And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing: {#genesis-12-2}
@@ -671,6 +699,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 13
 
+[Open Genesis 13 on its own page](/bible/versions/kjv/text/genesis/13/)
+
 **[1](#genesis-13-1)** And Abram went up out of Egypt, he, and his wife, and all that he had, and Lot with him, into the south. {#genesis-13-1}
 
 **[2](#genesis-13-2)** And Abram was very rich in cattle, in silver, and in gold. {#genesis-13-2}
@@ -708,6 +738,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#genesis-13-18)** Then Abram removed his tent, and came and dwelt in the plain of Mamre, which is in Hebron, and built there an altar unto the LORD. {#genesis-13-18}
 
 ### Genesis 14
+
+[Open Genesis 14 on its own page](/bible/versions/kjv/text/genesis/14/)
 
 **[1](#genesis-14-1)** And it came to pass in the days of Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of nations; {#genesis-14-1}
 
@@ -759,6 +791,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 15
 
+[Open Genesis 15 on its own page](/bible/versions/kjv/text/genesis/15/)
+
 **[1](#genesis-15-1)** After these things the word of the LORD came unto Abram in a vision, saying, Fear not, Abram: I am thy shield, and thy exceeding great reward. {#genesis-15-1}
 
 **[2](#genesis-15-2)** And Abram said, LORD God, what wilt thou give me, seeing I go childless, and the steward of my house is this Eliezer of Damascus? {#genesis-15-2}
@@ -803,6 +837,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 16
 
+[Open Genesis 16 on its own page](/bible/versions/kjv/text/genesis/16/)
+
 **[1](#genesis-16-1)** Now Sarai Abram's wife bare him no children: and she had an handmaid, an Egyptian, whose name was Hagar. {#genesis-16-1}
 
 **[2](#genesis-16-2)** And Sarai said unto Abram, Behold now, the LORD hath restrained me from bearing: I pray thee, go in unto my maid; it may be that I may obtain children by her. And Abram hearkened to the voice of Sarai. {#genesis-16-2}
@@ -836,6 +872,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#genesis-16-16)** And Abram was fourscore and six years old, when Hagar bare Ishmael to Abram. {#genesis-16-16}
 
 ### Genesis 17
+
+[Open Genesis 17 on its own page](/bible/versions/kjv/text/genesis/17/)
 
 **[1](#genesis-17-1)** And when Abram was ninety years old and nine, the LORD appeared to Abram, and said unto him, I am the Almighty God; walk before me, and be thou perfect. {#genesis-17-1}
 
@@ -892,6 +930,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#genesis-17-27)** And all the men of his house, born in the house, and bought with money of the stranger, were circumcised with him. {#genesis-17-27}
 
 ### Genesis 18
+
+[Open Genesis 18 on its own page](/bible/versions/kjv/text/genesis/18/)
 
 **[1](#genesis-18-1)** And the LORD appeared unto him in the plains of Mamre: and he sat in the tent door in the heat of the day; {#genesis-18-1}
 
@@ -960,6 +1000,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#genesis-18-33)** And the LORD went his way, as soon as he had left communing with Abraham: and Abraham returned unto his place. {#genesis-18-33}
 
 ### Genesis 19
+
+[Open Genesis 19 on its own page](/bible/versions/kjv/text/genesis/19/)
 
 **[1](#genesis-19-1)** And there came two angels to Sodom at even; and Lot sat in the gate of Sodom: and Lot seeing them rose up to meet them; and he bowed himself with his face toward the ground; {#genesis-19-1}
 
@@ -1039,6 +1081,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 20
 
+[Open Genesis 20 on its own page](/bible/versions/kjv/text/genesis/20/)
+
 **[1](#genesis-20-1)** And Abraham journeyed from thence toward the south country, and dwelled between Kadesh and Shur, and sojourned in Gerar. {#genesis-20-1}
 
 **[2](#genesis-20-2)** And Abraham said of Sarah his wife, She is my sister: and Abimelech king of Gerar sent, and took Sarah. {#genesis-20-2}
@@ -1076,6 +1120,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#genesis-20-18)** For the LORD had fast closed up all the wombs of the house of Abimelech, because of Sarah Abraham's wife. {#genesis-20-18}
 
 ### Genesis 21
+
+[Open Genesis 21 on its own page](/bible/versions/kjv/text/genesis/21/)
 
 **[1](#genesis-21-1)** And the LORD visited Sarah as he had said, and the LORD did unto Sarah as he had spoken. {#genesis-21-1}
 
@@ -1147,6 +1193,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 22
 
+[Open Genesis 22 on its own page](/bible/versions/kjv/text/genesis/22/)
+
 **[1](#genesis-22-1)** And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, here I am. {#genesis-22-1}
 
 **[2](#genesis-22-2)** And he said, Take now thy son, thine only son Isaac, whom thou lovest, and get thee into the land of Moriah; and offer him there for a burnt offering upon one of the mountains which I will tell thee of. {#genesis-22-2}
@@ -1197,6 +1245,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 23
 
+[Open Genesis 23 on its own page](/bible/versions/kjv/text/genesis/23/)
+
 **[1](#genesis-23-1)** And Sarah was an hundred and seven and twenty years old: these were the years of the life of Sarah. {#genesis-23-1}
 
 **[2](#genesis-23-2)** And Sarah died in Kirjatharba; the same is Hebron in the land of Canaan: and Abraham came to mourn for Sarah, and to weep for her. {#genesis-23-2}
@@ -1238,6 +1288,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#genesis-23-20)** And the field, and the cave that is therein, were made sure unto Abraham for a possession of a buryingplace by the sons of Heth. {#genesis-23-20}
 
 ### Genesis 24
+
+[Open Genesis 24 on its own page](/bible/versions/kjv/text/genesis/24/)
 
 **[1](#genesis-24-1)** And Abraham was old, and well stricken in age: and the LORD had blessed Abraham in all things. {#genesis-24-1}
 
@@ -1375,6 +1427,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 25
 
+[Open Genesis 25 on its own page](/bible/versions/kjv/text/genesis/25/)
+
 **[1](#genesis-25-1)** Then again Abraham took a wife, and her name was Keturah. {#genesis-25-1}
 
 **[2](#genesis-25-2)** And she bare him Zimran, and Jokshan, and Medan, and Midian, and Ishbak, and Shuah. {#genesis-25-2}
@@ -1444,6 +1498,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[34](#genesis-25-34)** Then Jacob gave Esau bread and pottage of lentiles; and he did eat and drink, and rose up, and went his way: thus Esau despised his birthright. {#genesis-25-34}
 
 ### Genesis 26
+
+[Open Genesis 26 on its own page](/bible/versions/kjv/text/genesis/26/)
 
 **[1](#genesis-26-1)** And there was a famine in the land, beside the first famine that was in the days of Abraham. And Isaac went unto Abimelech king of the Philistines unto Gerar. {#genesis-26-1}
 
@@ -1516,6 +1572,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[35](#genesis-26-35)** Which were a grief of mind unto Isaac and to Rebekah. {#genesis-26-35}
 
 ### Genesis 27
+
+[Open Genesis 27 on its own page](/bible/versions/kjv/text/genesis/27/)
 
 **[1](#genesis-27-1)** And it came to pass, that when Isaac was old, and his eyes were dim, so that he could not see, he called Esau his eldest son, and said unto him, My son: and he said unto him, Behold, here am I. {#genesis-27-1}
 
@@ -1611,6 +1669,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 28
 
+[Open Genesis 28 on its own page](/bible/versions/kjv/text/genesis/28/)
+
 **[1](#genesis-28-1)** And Isaac called Jacob, and blessed him, and charged him, and said unto him, Thou shalt not take a wife of the daughters of Canaan. {#genesis-28-1}
 
 **[2](#genesis-28-2)** Arise, go to Padanaram, to the house of Bethuel thy mother's father; and take thee a wife from thence of the daughters of Laban thy mother's brother. {#genesis-28-2}
@@ -1656,6 +1716,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#genesis-28-22)** And this stone, which I have set for a pillar, shall be God's house: and of all that thou shalt give me I will surely give the tenth unto thee. {#genesis-28-22}
 
 ### Genesis 29
+
+[Open Genesis 29 on its own page](/bible/versions/kjv/text/genesis/29/)
 
 **[1](#genesis-29-1)** Then Jacob went on his journey, and came into the land of the people of the east. {#genesis-29-1}
 
@@ -1728,6 +1790,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[35](#genesis-29-35)** And she conceived again, and bare a son: and she said, Now will I praise the LORD: therefore she called his name Judah; and left bearing. {#genesis-29-35}
 
 ### Genesis 30
+
+[Open Genesis 30 on its own page](/bible/versions/kjv/text/genesis/30/)
 
 **[1](#genesis-30-1)** And when Rachel saw that she bare Jacob no children, Rachel envied her sister; and said unto Jacob, Give me children, or else I die. {#genesis-30-1}
 
@@ -1816,6 +1880,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[43](#genesis-30-43)** And the man increased exceedingly, and had much cattle, and maidservants, and menservants, and camels, and asses. {#genesis-30-43}
 
 ### Genesis 31
+
+[Open Genesis 31 on its own page](/bible/versions/kjv/text/genesis/31/)
 
 **[1](#genesis-31-1)** And he heard the words of Laban's sons, saying, Jacob hath taken away all that was our father's; and of that which was our father's hath he gotten all this glory. {#genesis-31-1}
 
@@ -1929,6 +1995,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 32
 
+[Open Genesis 32 on its own page](/bible/versions/kjv/text/genesis/32/)
+
 **[1](#genesis-32-1)** And Jacob went on his way, and the angels of God met him. {#genesis-32-1}
 
 **[2](#genesis-32-2)** And when Jacob saw them, he said, This is God's host: and he called the name of that place Mahanaim. {#genesis-32-2}
@@ -1995,6 +2063,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 33
 
+[Open Genesis 33 on its own page](/bible/versions/kjv/text/genesis/33/)
+
 **[1](#genesis-33-1)** And Jacob lifted up his eyes, and looked, and, behold, Esau came, and with him four hundred men. And he divided the children unto Leah, and unto Rachel, and unto the two handmaids. {#genesis-33-1}
 
 **[2](#genesis-33-2)** And he put the handmaids and their children foremost, and Leah and her children after, and Rachel and Joseph hindermost. {#genesis-33-2}
@@ -2036,6 +2106,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#genesis-33-20)** And he erected there an altar, and called it EleloheIsrael. {#genesis-33-20}
 
 ### Genesis 34
+
+[Open Genesis 34 on its own page](/bible/versions/kjv/text/genesis/34/)
 
 **[1](#genesis-34-1)** And Dinah the daughter of Leah, which she bare unto Jacob, went out to see the daughters of the land. {#genesis-34-1}
 
@@ -2101,6 +2173,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 35
 
+[Open Genesis 35 on its own page](/bible/versions/kjv/text/genesis/35/)
+
 **[1](#genesis-35-1)** And God said unto Jacob, Arise, go up to Bethel, and dwell there: and make there an altar unto God, that appeared unto thee when thou fleddest from the face of Esau thy brother. {#genesis-35-1}
 
 **[2](#genesis-35-2)** Then Jacob said unto his household, and to all that were with him, Put away the strange gods that are among you, and be clean, and change your garments: {#genesis-35-2}
@@ -2160,6 +2234,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#genesis-35-29)** And Isaac gave up the ghost, and died, and was gathered unto his people, being old and full of days: and his sons Esau and Jacob buried him. {#genesis-35-29}
 
 ### Genesis 36
+
+[Open Genesis 36 on its own page](/bible/versions/kjv/text/genesis/36/)
 
 **[1](#genesis-36-1)** Now these are the generations of Esau, who is Edom. {#genesis-36-1}
 
@@ -2249,6 +2325,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 37
 
+[Open Genesis 37 on its own page](/bible/versions/kjv/text/genesis/37/)
+
 **[1](#genesis-37-1)** And Jacob dwelt in the land wherein his father was a stranger, in the land of Canaan. {#genesis-37-1}
 
 **[2](#genesis-37-2)** These are the generations of Jacob. Joseph, being seventeen years old, was feeding the flock with his brethren; and the lad was with the sons of Bilhah, and with the sons of Zilpah, his father's wives: and Joseph brought unto his father their evil report. {#genesis-37-2}
@@ -2323,6 +2401,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 38
 
+[Open Genesis 38 on its own page](/bible/versions/kjv/text/genesis/38/)
+
 **[1](#genesis-38-1)** And it came to pass at that time, that Judah went down from his brethren, and turned in to a certain Adullamite, whose name was Hirah. {#genesis-38-1}
 
 **[2](#genesis-38-2)** And Judah saw there a daughter of a certain Canaanite, whose name was Shuah; and he took her, and went in unto her. {#genesis-38-2}
@@ -2385,6 +2465,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 39
 
+[Open Genesis 39 on its own page](/bible/versions/kjv/text/genesis/39/)
+
 **[1](#genesis-39-1)** And Joseph was brought down to Egypt; and Potiphar, an officer of Pharaoh, captain of the guard, an Egyptian, bought him of the hands of the Ishmeelites, which had brought him down thither. {#genesis-39-1}
 
 **[2](#genesis-39-2)** And the LORD was with Joseph, and he was a prosperous man; and he was in the house of his master the Egyptian. {#genesis-39-2}
@@ -2433,6 +2515,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 40
 
+[Open Genesis 40 on its own page](/bible/versions/kjv/text/genesis/40/)
+
 **[1](#genesis-40-1)** And it came to pass after these things, that the butler of the king of Egypt and his baker had offended their lord the king of Egypt. {#genesis-40-1}
 
 **[2](#genesis-40-2)** And Pharaoh was wroth against two of his officers, against the chief of the butlers, and against the chief of the bakers. {#genesis-40-2}
@@ -2480,6 +2564,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#genesis-40-23)** Yet did not the chief butler remember Joseph, but forgat him. {#genesis-40-23}
 
 ### Genesis 41
+
+[Open Genesis 41 on its own page](/bible/versions/kjv/text/genesis/41/)
 
 **[1](#genesis-41-1)** And it came to pass at the end of two full years, that Pharaoh dreamed: and, behold, he stood by the river. {#genesis-41-1}
 
@@ -2597,6 +2683,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 42
 
+[Open Genesis 42 on its own page](/bible/versions/kjv/text/genesis/42/)
+
 **[1](#genesis-42-1)** Now when Jacob saw that there was corn in Egypt, Jacob said unto his sons, Why do ye look one upon another? {#genesis-42-1}
 
 **[2](#genesis-42-2)** And he said, Behold, I have heard that there is corn in Egypt: get you down thither, and buy for us from thence; that we may live, and not die. {#genesis-42-2}
@@ -2675,6 +2763,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 43
 
+[Open Genesis 43 on its own page](/bible/versions/kjv/text/genesis/43/)
+
 **[1](#genesis-43-1)** And the famine was sore in the land. {#genesis-43-1}
 
 **[2](#genesis-43-2)** And it came to pass, when they had eaten up the corn which they had brought out of Egypt, their father said unto them, Go again, buy us a little food. {#genesis-43-2}
@@ -2744,6 +2834,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[34](#genesis-43-34)** And he took and sent messes unto them from before him: but Benjamin's mess was five times so much as any of theirs. And they drank, and were merry with him. {#genesis-43-34}
 
 ### Genesis 44
+
+[Open Genesis 44 on its own page](/bible/versions/kjv/text/genesis/44/)
 
 **[1](#genesis-44-1)** And he commanded the steward of his house, saying, Fill the men's sacks with food, as much as they can carry, and put every man's money in his sack's mouth. {#genesis-44-1}
 
@@ -2815,6 +2907,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 45
 
+[Open Genesis 45 on its own page](/bible/versions/kjv/text/genesis/45/)
+
 **[1](#genesis-45-1)** Then Joseph could not refrain himself before all them that stood by him; and he cried, Cause every man to go out from me. And there stood no man with him, while Joseph made himself known unto his brethren. {#genesis-45-1}
 
 **[2](#genesis-45-2)** And he wept aloud: and the Egyptians and the house of Pharaoh heard. {#genesis-45-2}
@@ -2872,6 +2966,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#genesis-45-28)** And Israel said, It is enough; Joseph my son is yet alive: I will go and see him before I die. {#genesis-45-28}
 
 ### Genesis 46
+
+[Open Genesis 46 on its own page](/bible/versions/kjv/text/genesis/46/)
 
 **[1](#genesis-46-1)** And Israel took his journey with all that he had, and came to Beersheba, and offered sacrifices unto the God of his father Isaac. {#genesis-46-1}
 
@@ -2943,6 +3039,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 47
 
+[Open Genesis 47 on its own page](/bible/versions/kjv/text/genesis/47/)
+
 **[1](#genesis-47-1)** Then Joseph came and told Pharaoh, and said, My father and my brethren, and their flocks, and their herds, and all that they have, are come out of the land of Canaan; and, behold, they are in the land of Goshen. {#genesis-47-1}
 
 **[2](#genesis-47-2)** And he took some of his brethren, even five men, and presented them unto Pharaoh. {#genesis-47-2}
@@ -3007,6 +3105,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 48
 
+[Open Genesis 48 on its own page](/bible/versions/kjv/text/genesis/48/)
+
 **[1](#genesis-48-1)** And it came to pass after these things, that one told Joseph, Behold, thy father is sick: and he took with him his two sons, Manasseh and Ephraim. {#genesis-48-1}
 
 **[2](#genesis-48-2)** And one told Jacob, and said, Behold, thy son Joseph cometh unto thee: and Israel strengthened himself, and sat upon the bed. {#genesis-48-2}
@@ -3052,6 +3152,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#genesis-48-22)** Moreover I have given to thee one portion above thy brethren, which I took out of the hand of the Amorite with my sword and with my bow. {#genesis-48-22}
 
 ### Genesis 49
+
+[Open Genesis 49 on its own page](/bible/versions/kjv/text/genesis/49/)
 
 **[1](#genesis-49-1)** And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days. {#genesis-49-1}
 
@@ -3121,6 +3223,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Genesis 50
 
+[Open Genesis 50 on its own page](/bible/versions/kjv/text/genesis/50/)
+
 **[1](#genesis-50-1)** And Joseph fell upon his father's face, and wept upon him, and kissed him. {#genesis-50-1}
 
 **[2](#genesis-50-2)** And Joseph commanded his servants the physicians to embalm his father: and the physicians embalmed Israel. {#genesis-50-2}
@@ -3175,7 +3279,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Exodus
 
+[Open Exodus on its own page](/bible/versions/kjv/text/exodus/)
+
 ### Exodus 1
+
+[Open Exodus 1 on its own page](/bible/versions/kjv/text/exodus/1/)
 
 **[1](#exodus-1-1)** Now these are the names of the children of Israel, which came into Egypt; every man and his household came with Jacob. {#exodus-1-1}
 
@@ -3222,6 +3330,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#exodus-1-22)** And Pharaoh charged all his people, saying, Every son that is born ye shall cast into the river, and every daughter ye shall save alive. {#exodus-1-22}
 
 ### Exodus 2
+
+[Open Exodus 2 on its own page](/bible/versions/kjv/text/exodus/2/)
 
 **[1](#exodus-2-1)** And there went a man of the house of Levi, and took to wife a daughter of Levi. {#exodus-2-1}
 
@@ -3275,6 +3385,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 3
 
+[Open Exodus 3 on its own page](/bible/versions/kjv/text/exodus/3/)
+
 **[1](#exodus-3-1)** Now Moses kept the flock of Jethro his father in law, the priest of Midian: and he led the flock to the backside of the desert, and came to the mountain of God, even to Horeb. {#exodus-3-1}
 
 **[2](#exodus-3-2)** And the angel of the LORD appeared unto him in a flame of fire out of the midst of a bush: and he looked, and, behold, the bush burned with fire, and the bush was not consumed. {#exodus-3-2}
@@ -3320,6 +3432,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#exodus-3-22)** But every woman shall borrow of her neighbour, and of her that sojourneth in her house, jewels of silver, and jewels of gold, and raiment: and ye shall put them upon your sons, and upon your daughters; and ye shall spoil the Egyptians. {#exodus-3-22}
 
 ### Exodus 4
+
+[Open Exodus 4 on its own page](/bible/versions/kjv/text/exodus/4/)
 
 **[1](#exodus-4-1)** And Moses answered and said, But, behold, they will not believe me, nor hearken unto my voice: for they will say, The LORD hath not appeared unto thee. {#exodus-4-1}
 
@@ -3385,6 +3499,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 5
 
+[Open Exodus 5 on its own page](/bible/versions/kjv/text/exodus/5/)
+
 **[1](#exodus-5-1)** And afterward Moses and Aaron went in, and told Pharaoh, Thus saith the LORD God of Israel, Let my people go, that they may hold a feast unto me in the wilderness. {#exodus-5-1}
 
 **[2](#exodus-5-2)** And Pharaoh said, Who is the LORD, that I should obey his voice to let Israel go? I know not the LORD, neither will I let Israel go. {#exodus-5-2}
@@ -3432,6 +3548,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#exodus-5-23)** For since I came to Pharaoh to speak in thy name, he hath done evil to this people; neither hast thou delivered thy people at all. {#exodus-5-23}
 
 ### Exodus 6
+
+[Open Exodus 6 on its own page](/bible/versions/kjv/text/exodus/6/)
 
 **[1](#exodus-6-1)** Then the LORD said unto Moses, Now shalt thou see what I will do to Pharaoh: for with a strong hand shall he let them go, and with a strong hand shall he drive them out of his land. {#exodus-6-1}
 
@@ -3495,6 +3613,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 7
 
+[Open Exodus 7 on its own page](/bible/versions/kjv/text/exodus/7/)
+
 **[1](#exodus-7-1)** And the LORD said unto Moses, See, I have made thee a god to Pharaoh: and Aaron thy brother shall be thy prophet. {#exodus-7-1}
 
 **[2](#exodus-7-2)** Thou shalt speak all that I command thee: and Aaron thy brother shall speak unto Pharaoh, that he send the children of Israel out of his land. {#exodus-7-2}
@@ -3546,6 +3666,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#exodus-7-25)** And seven days were fulfilled, after that the LORD had smitten the river. {#exodus-7-25}
 
 ### Exodus 8
+
+[Open Exodus 8 on its own page](/bible/versions/kjv/text/exodus/8/)
 
 **[1](#exodus-8-1)** And the LORD spake unto Moses, Go unto Pharaoh, and say unto him, Thus saith the LORD, Let my people go, that they may serve me. {#exodus-8-1}
 
@@ -3612,6 +3734,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[32](#exodus-8-32)** And Pharaoh hardened his heart at this time also, neither would he let the people go. {#exodus-8-32}
 
 ### Exodus 9
+
+[Open Exodus 9 on its own page](/bible/versions/kjv/text/exodus/9/)
 
 **[1](#exodus-9-1)** Then the LORD said unto Moses, Go in unto Pharaoh, and tell him, Thus saith the LORD God of the Hebrews, Let my people go, that they may serve me. {#exodus-9-1}
 
@@ -3685,6 +3809,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 10
 
+[Open Exodus 10 on its own page](/bible/versions/kjv/text/exodus/10/)
+
 **[1](#exodus-10-1)** And the LORD said unto Moses, Go in unto Pharaoh: for I have hardened his heart, and the heart of his servants, that I might shew these my signs before him: {#exodus-10-1}
 
 **[2](#exodus-10-2)** And that thou mayest tell in the ears of thy son, and of thy son's son, what things I have wrought in Egypt, and my signs which I have done among them; that ye may know how that I am the LORD. {#exodus-10-2}
@@ -3745,6 +3871,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 11
 
+[Open Exodus 11 on its own page](/bible/versions/kjv/text/exodus/11/)
+
 **[1](#exodus-11-1)** And the LORD said unto Moses, Yet will I bring one plague more upon Pharaoh, and upon Egypt; afterwards he will let you go hence: when he shall let you go, he shall surely thrust you out hence altogether. {#exodus-11-1}
 
 **[2](#exodus-11-2)** Speak now in the ears of the people, and let every man borrow of his neighbour, and every woman of her neighbour, jewels of silver, and jewels of gold. {#exodus-11-2}
@@ -3766,6 +3894,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#exodus-11-10)** And Moses and Aaron did all these wonders before Pharaoh: and the LORD hardened Pharaoh's heart, so that he would not let the children of Israel go out of his land. {#exodus-11-10}
 
 ### Exodus 12
+
+[Open Exodus 12 on its own page](/bible/versions/kjv/text/exodus/12/)
 
 **[1](#exodus-12-1)** And the LORD spake unto Moses and Aaron in the land of Egypt, saying, {#exodus-12-1}
 
@@ -3871,6 +4001,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 13
 
+[Open Exodus 13 on its own page](/bible/versions/kjv/text/exodus/13/)
+
 **[1](#exodus-13-1)** And the LORD spake unto Moses, saying, {#exodus-13-1}
 
 **[2](#exodus-13-2)** Sanctify unto me all the firstborn, whatsoever openeth the womb among the children of Israel, both of man and of beast: it is mine. {#exodus-13-2}
@@ -3916,6 +4048,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#exodus-13-22)** He took not away the pillar of the cloud by day, nor the pillar of fire by night, from before the people. {#exodus-13-22}
 
 ### Exodus 14
+
+[Open Exodus 14 on its own page](/bible/versions/kjv/text/exodus/14/)
 
 **[1](#exodus-14-1)** And the LORD spake unto Moses, saying, {#exodus-14-1}
 
@@ -3981,6 +4115,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 15
 
+[Open Exodus 15 on its own page](/bible/versions/kjv/text/exodus/15/)
+
 **[1](#exodus-15-1)** Then sang Moses and the children of Israel this song unto the LORD, and spake, saying, I will sing unto the LORD, for he hath triumphed gloriously: the horse and his rider hath he thrown into the sea. {#exodus-15-1}
 
 **[2](#exodus-15-2)** The LORD is my strength and song, and he is become my salvation: he is my God, and I will prepare him an habitation; my father's God, and I will exalt him. {#exodus-15-2}
@@ -4036,6 +4172,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#exodus-15-27)** And they came to Elim, where were twelve wells of water, and threescore and ten palm trees: and they encamped there by the waters. {#exodus-15-27}
 
 ### Exodus 16
+
+[Open Exodus 16 on its own page](/bible/versions/kjv/text/exodus/16/)
 
 **[1](#exodus-16-1)** And they took their journey from Elim, and all the congregation of the children of Israel came unto the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departing out of the land of Egypt. {#exodus-16-1}
 
@@ -4111,6 +4249,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 17
 
+[Open Exodus 17 on its own page](/bible/versions/kjv/text/exodus/17/)
+
 **[1](#exodus-17-1)** And all the congregation of the children of Israel journeyed from the wilderness of Sin, after their journeys, according to the commandment of the LORD, and pitched in Rephidim: and there was no water for the people to drink. {#exodus-17-1}
 
 **[2](#exodus-17-2)** Wherefore the people did chide with Moses, and said, Give us water that we may drink. And Moses said unto them, Why chide ye with me? wherefore do ye tempt the LORD? {#exodus-17-2}
@@ -4144,6 +4284,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#exodus-17-16)** For he said, Because the LORD hath sworn that the LORD will have war with Amalek from generation to generation. {#exodus-17-16}
 
 ### Exodus 18
+
+[Open Exodus 18 on its own page](/bible/versions/kjv/text/exodus/18/)
 
 **[1](#exodus-18-1)** When Jethro, the priest of Midian, Moses' father in law, heard of all that God had done for Moses, and for Israel his people, and that the LORD had brought Israel out of Egypt; {#exodus-18-1}
 
@@ -4201,6 +4343,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 19
 
+[Open Exodus 19 on its own page](/bible/versions/kjv/text/exodus/19/)
+
 **[1](#exodus-19-1)** In the third month, when the children of Israel were gone forth out of the land of Egypt, the same day came they into the wilderness of Sinai. {#exodus-19-1}
 
 **[2](#exodus-19-2)** For they were departed from Rephidim, and were come to the desert of Sinai, and had pitched in the wilderness; and there Israel camped before the mount. {#exodus-19-2}
@@ -4252,6 +4396,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#exodus-19-25)** So Moses went down unto the people, and spake unto them. {#exodus-19-25}
 
 ### Exodus 20
+
+[Open Exodus 20 on its own page](/bible/versions/kjv/text/exodus/20/)
 
 **[1](#exodus-20-1)** And God spake all these words, saying, {#exodus-20-1}
 
@@ -4306,6 +4452,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[26](#exodus-20-26)** Neither shalt thou go up by steps unto mine altar, that thy nakedness be not discovered thereon. {#exodus-20-26}
 
 ### Exodus 21
+
+[Open Exodus 21 on its own page](/bible/versions/kjv/text/exodus/21/)
 
 **[1](#exodus-21-1)** Now these are the judgments which thou shalt set before them. {#exodus-21-1}
 
@@ -4381,6 +4529,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 22
 
+[Open Exodus 22 on its own page](/bible/versions/kjv/text/exodus/22/)
+
 **[1](#exodus-22-1)** If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep. {#exodus-22-1}
 
 **[2](#exodus-22-2)** If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him. {#exodus-22-2}
@@ -4444,6 +4594,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#exodus-22-31)** And ye shall be holy men unto me: neither shall ye eat any flesh that is torn of beasts in the field; ye shall cast it to the dogs. {#exodus-22-31}
 
 ### Exodus 23
+
+[Open Exodus 23 on its own page](/bible/versions/kjv/text/exodus/23/)
 
 **[1](#exodus-23-1)** Thou shalt not raise a false report: put not thine hand with the wicked to be an unrighteous witness. {#exodus-23-1}
 
@@ -4513,6 +4665,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 24
 
+[Open Exodus 24 on its own page](/bible/versions/kjv/text/exodus/24/)
+
 **[1](#exodus-24-1)** And he said unto Moses, Come up unto the LORD, thou, and Aaron, Nadab, and Abihu, and seventy of the elders of Israel; and worship ye afar off. {#exodus-24-1}
 
 **[2](#exodus-24-2)** And Moses alone shall come near the LORD: but they shall not come nigh; neither shall the people go up with him. {#exodus-24-2}
@@ -4550,6 +4704,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#exodus-24-18)** And Moses went into the midst of the cloud, and gat him up into the mount: and Moses was in the mount forty days and forty nights. {#exodus-24-18}
 
 ### Exodus 25
+
+[Open Exodus 25 on its own page](/bible/versions/kjv/text/exodus/25/)
 
 **[1](#exodus-25-1)** And the LORD spake unto Moses, saying, {#exodus-25-1}
 
@@ -4633,6 +4789,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 26
 
+[Open Exodus 26 on its own page](/bible/versions/kjv/text/exodus/26/)
+
 **[1](#exodus-26-1)** Moreover thou shalt make the tabernacle with ten curtains of fine twined linen, and blue, and purple, and scarlet: with cherubims of cunning work shalt thou make them. {#exodus-26-1}
 
 **[2](#exodus-26-2)** The length of one curtain shall be eight and twenty cubits, and the breadth of one curtain four cubits: and every one of the curtains shall have one measure. {#exodus-26-2}
@@ -4709,6 +4867,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 27
 
+[Open Exodus 27 on its own page](/bible/versions/kjv/text/exodus/27/)
+
 **[1](#exodus-27-1)** And thou shalt make an altar of shittim wood, five cubits long, and five cubits broad; the altar shall be foursquare: and the height thereof shall be three cubits. {#exodus-27-1}
 
 **[2](#exodus-27-2)** And thou shalt make the horns of it upon the four corners thereof: his horns shall be of the same: and thou shalt overlay it with brass. {#exodus-27-2}
@@ -4752,6 +4912,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#exodus-27-21)** In the tabernacle of the congregation without the vail, which is before the testimony, Aaron and his sons shall order it from evening to morning before the LORD: it shall be a statute for ever unto their generations on the behalf of the children of Israel. {#exodus-27-21}
 
 ### Exodus 28
+
+[Open Exodus 28 on its own page](/bible/versions/kjv/text/exodus/28/)
 
 **[1](#exodus-28-1)** And take thou unto thee Aaron thy brother, and his sons with him, from among the children of Israel, that he may minister unto me in the priest's office, even Aaron, Nadab and Abihu, Eleazar and Ithamar, Aaron's sons. {#exodus-28-1}
 
@@ -4840,6 +5002,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[43](#exodus-28-43)** And they shall be upon Aaron, and upon his sons, when they come in unto the tabernacle of the congregation, or when they come near unto the altar to minister in the holy place; that they bear not iniquity, and die: it shall be a statute for ever unto him and his seed after him. {#exodus-28-43}
 
 ### Exodus 29
+
+[Open Exodus 29 on its own page](/bible/versions/kjv/text/exodus/29/)
 
 **[1](#exodus-29-1)** And this is the thing that thou shalt do unto them to hallow them, to minister unto me in the priest's office: Take one young bullock, and two rams without blemish, {#exodus-29-1}
 
@@ -4935,6 +5099,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 30
 
+[Open Exodus 30 on its own page](/bible/versions/kjv/text/exodus/30/)
+
 **[1](#exodus-30-1)** And thou shalt make an altar to burn incense upon: of shittim wood shalt thou make it. {#exodus-30-1}
 
 **[2](#exodus-30-2)** A cubit shall be the length thereof, and a cubit the breadth thereof; foursquare shall it be: and two cubits shall be the height thereof: the horns thereof shall be of the same. {#exodus-30-2}
@@ -5013,6 +5179,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 31
 
+[Open Exodus 31 on its own page](/bible/versions/kjv/text/exodus/31/)
+
 **[1](#exodus-31-1)** And the LORD spake unto Moses, saying, {#exodus-31-1}
 
 **[2](#exodus-31-2)** See, I have called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah: {#exodus-31-2}
@@ -5050,6 +5218,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#exodus-31-18)** And he gave unto Moses, when he had made an end of communing with him upon mount Sinai, two tables of testimony, tables of stone, written with the finger of God. {#exodus-31-18}
 
 ### Exodus 32
+
+[Open Exodus 32 on its own page](/bible/versions/kjv/text/exodus/32/)
 
 **[1](#exodus-32-1)** And when the people saw that Moses delayed to come down out of the mount, the people gathered themselves together unto Aaron, and said unto him, Up, make us gods, which shall go before us; for as for this Moses, the man that brought us up out of the land of Egypt, we wot not what is become of him. {#exodus-32-1}
 
@@ -5123,6 +5293,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 33
 
+[Open Exodus 33 on its own page](/bible/versions/kjv/text/exodus/33/)
+
 **[1](#exodus-33-1)** And the LORD said unto Moses, Depart, and go up hence, thou and the people which thou hast brought up out of the land of Egypt, unto the land which I sware unto Abraham, to Isaac, and to Jacob, saying, Unto thy seed will I give it: {#exodus-33-1}
 
 **[2](#exodus-33-2)** And I will send an angel before thee; and I will drive out the Canaanite, the Amorite, and the Hittite, and the Perizzite, the Hivite, and the Jebusite: {#exodus-33-2}
@@ -5170,6 +5342,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#exodus-33-23)** And I will take away mine hand, and thou shalt see my back parts: but my face shall not be seen. {#exodus-33-23}
 
 ### Exodus 34
+
+[Open Exodus 34 on its own page](/bible/versions/kjv/text/exodus/34/)
 
 **[1](#exodus-34-1)** And the LORD said unto Moses, Hew thee two tables of stone like unto the first: and I will write upon these tables the words that were in the first tables, which thou brakest. {#exodus-34-1}
 
@@ -5243,6 +5417,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 35
 
+[Open Exodus 35 on its own page](/bible/versions/kjv/text/exodus/35/)
+
 **[1](#exodus-35-1)** And Moses gathered all the congregation of the children of Israel together, and said unto them, These are the words which the LORD hath commanded, that ye should do them. {#exodus-35-1}
 
 **[2](#exodus-35-2)** Six days shall work be done, but on the seventh day there shall be to you an holy day, a sabbath of rest to the LORD: whosoever doeth work therein shall be put to death. {#exodus-35-2}
@@ -5314,6 +5490,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[35](#exodus-35-35)** Them hath he filled with wisdom of heart, to work all manner of work, of the engraver, and of the cunning workman, and of the embroiderer, in blue, and in purple, in scarlet, and in fine linen, and of the weaver, even of them that do any work, and of those that devise cunning work. {#exodus-35-35}
 
 ### Exodus 36
+
+[Open Exodus 36 on its own page](/bible/versions/kjv/text/exodus/36/)
 
 **[1](#exodus-36-1)** Then wrought Bezaleel and Aholiab, and every wise hearted man, in whom the LORD put wisdom and understanding to know how to work all manner of work for the service of the sanctuary, according to all that the LORD had commanded. {#exodus-36-1}
 
@@ -5393,6 +5571,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 37
 
+[Open Exodus 37 on its own page](/bible/versions/kjv/text/exodus/37/)
+
 **[1](#exodus-37-1)** And Bezaleel made the ark of shittim wood: two cubits and a half was the length of it, and a cubit and a half the breadth of it, and a cubit and a half the height of it: {#exodus-37-1}
 
 **[2](#exodus-37-2)** And he overlaid it with pure gold within and without, and made a crown of gold to it round about. {#exodus-37-2}
@@ -5452,6 +5632,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#exodus-37-29)** And he made the holy anointing oil, and the pure incense of sweet spices, according to the work of the apothecary. {#exodus-37-29}
 
 ### Exodus 38
+
+[Open Exodus 38 on its own page](/bible/versions/kjv/text/exodus/38/)
 
 **[1](#exodus-38-1)** And he made the altar of burnt offering of shittim wood: five cubits was the length thereof, and five cubits the breadth thereof; it was foursquare; and three cubits the height thereof. {#exodus-38-1}
 
@@ -5516,6 +5698,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#exodus-38-31)** And the sockets of the court round about, and the sockets of the court gate, and all the pins of the tabernacle, and all the pins of the court round about. {#exodus-38-31}
 
 ### Exodus 39
+
+[Open Exodus 39 on its own page](/bible/versions/kjv/text/exodus/39/)
 
 **[1](#exodus-39-1)** And of the blue, and purple, and scarlet, they made cloths of service, to do service in the holy place, and made the holy garments for Aaron; as the LORD commanded Moses. {#exodus-39-1}
 
@@ -5605,6 +5789,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Exodus 40
 
+[Open Exodus 40 on its own page](/bible/versions/kjv/text/exodus/40/)
+
 **[1](#exodus-40-1)** And the LORD spake unto Moses, saying, {#exodus-40-1}
 
 **[2](#exodus-40-2)** On the first day of the first month shalt thou set up the tabernacle of the tent of the congregation. {#exodus-40-2}
@@ -5683,7 +5869,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Leviticus
 
+[Open Leviticus on its own page](/bible/versions/kjv/text/leviticus/)
+
 ### Leviticus 1
+
+[Open Leviticus 1 on its own page](/bible/versions/kjv/text/leviticus/1/)
 
 **[1](#leviticus-1-1)** And the LORD called unto Moses, and spake unto him out of the tabernacle of the congregation, saying, {#leviticus-1-1}
 
@@ -5721,6 +5911,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 2
 
+[Open Leviticus 2 on its own page](/bible/versions/kjv/text/leviticus/2/)
+
 **[1](#leviticus-2-1)** And when any will offer a meat offering unto the LORD, his offering shall be of fine flour; and he shall pour oil upon it, and put frankincense thereon: {#leviticus-2-1}
 
 **[2](#leviticus-2-2)** And he shall bring it to Aaron's sons the priests: and he shall take thereout his handful of the flour thereof, and of the oil thereof, with all the frankincense thereof; and the priest shall burn the memorial of it upon the altar, to be an offering made by fire, of a sweet savour unto the LORD: {#leviticus-2-2}
@@ -5754,6 +5946,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#leviticus-2-16)** And the priest shall burn the memorial of it, part of the beaten corn thereof, and part of the oil thereof, with all the frankincense thereof: it is an offering made by fire unto the LORD. {#leviticus-2-16}
 
 ### Leviticus 3
+
+[Open Leviticus 3 on its own page](/bible/versions/kjv/text/leviticus/3/)
 
 **[1](#leviticus-3-1)** And if his oblation be a sacrifice of peace offering, if he offer it of the herd; whether it be a male or female, he shall offer it without blemish before the LORD. {#leviticus-3-1}
 
@@ -5790,6 +5984,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#leviticus-3-17)** It shall be a perpetual statute for your generations throughout all your dwellings, that ye eat neither fat nor blood. {#leviticus-3-17}
 
 ### Leviticus 4
+
+[Open Leviticus 4 on its own page](/bible/versions/kjv/text/leviticus/4/)
 
 **[1](#leviticus-4-1)** And the LORD spake unto Moses, saying, {#leviticus-4-1}
 
@@ -5863,6 +6059,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 5
 
+[Open Leviticus 5 on its own page](/bible/versions/kjv/text/leviticus/5/)
+
 **[1](#leviticus-5-1)** And if a soul sin, and hear the voice of swearing, and is a witness, whether he hath seen or known of it; if he do not utter it, then he shall bear his iniquity. {#leviticus-5-1}
 
 **[2](#leviticus-5-2)** Or if a soul touch any unclean thing, whether it be a carcase of an unclean beast, or a carcase of unclean cattle, or the carcase of unclean creeping things, and if it be hidden from him; he also shall be unclean, and guilty. {#leviticus-5-2}
@@ -5902,6 +6100,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[19](#leviticus-5-19)** It is a trespass offering: he hath certainly trespassed against the LORD. {#leviticus-5-19}
 
 ### Leviticus 6
+
+[Open Leviticus 6 on its own page](/bible/versions/kjv/text/leviticus/6/)
 
 **[1](#leviticus-6-1)** And the LORD spake unto Moses, saying, {#leviticus-6-1}
 
@@ -5964,6 +6164,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#leviticus-6-30)** And no sin offering, whereof any of the blood is brought into the tabernacle of the congregation to reconcile withal in the holy place, shall be eaten: it shall be burnt in the fire. {#leviticus-6-30}
 
 ### Leviticus 7
+
+[Open Leviticus 7 on its own page](/bible/versions/kjv/text/leviticus/7/)
 
 **[1](#leviticus-7-1)** Likewise this is the law of the trespass offering: it is most holy. {#leviticus-7-1}
 
@@ -6043,6 +6245,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 8
 
+[Open Leviticus 8 on its own page](/bible/versions/kjv/text/leviticus/8/)
+
 **[1](#leviticus-8-1)** And the LORD spake unto Moses, saying, {#leviticus-8-1}
 
 **[2](#leviticus-8-2)** Take Aaron and his sons with him, and the garments, and the anointing oil, and a bullock for the sin offering, and two rams, and a basket of unleavened bread; {#leviticus-8-2}
@@ -6117,6 +6321,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 9
 
+[Open Leviticus 9 on its own page](/bible/versions/kjv/text/leviticus/9/)
+
 **[1](#leviticus-9-1)** And it came to pass on the eighth day, that Moses called Aaron and his sons, and the elders of Israel; {#leviticus-9-1}
 
 **[2](#leviticus-9-2)** And he said unto Aaron, Take thee a young calf for a sin offering, and a ram for a burnt offering, without blemish, and offer them before the LORD. {#leviticus-9-2}
@@ -6167,6 +6373,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 10
 
+[Open Leviticus 10 on its own page](/bible/versions/kjv/text/leviticus/10/)
+
 **[1](#leviticus-10-1)** And Nadab and Abihu, the sons of Aaron, took either of them his censer, and put fire therein, and put incense thereon, and offered strange fire before the LORD, which he commanded them not. {#leviticus-10-1}
 
 **[2](#leviticus-10-2)** And there went out fire from the LORD, and devoured them, and they died before the LORD. {#leviticus-10-2}
@@ -6208,6 +6416,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#leviticus-10-20)** And when Moses heard that, he was content. {#leviticus-10-20}
 
 ### Leviticus 11
+
+[Open Leviticus 11 on its own page](/bible/versions/kjv/text/leviticus/11/)
 
 **[1](#leviticus-11-1)** And the LORD spake unto Moses and to Aaron, saying unto them, {#leviticus-11-1}
 
@@ -6305,6 +6515,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 12
 
+[Open Leviticus 12 on its own page](/bible/versions/kjv/text/leviticus/12/)
+
 **[1](#leviticus-12-1)** And the LORD spake unto Moses, saying, {#leviticus-12-1}
 
 **[2](#leviticus-12-2)** Speak unto the children of Israel, saying, If a woman have conceived seed, and born a man child: then she shall be unclean seven days; according to the days of the separation for her infirmity shall she be unclean. {#leviticus-12-2}
@@ -6322,6 +6534,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#leviticus-12-8)** And if she be not able to bring a lamb, then she shall bring two turtles, or two young pigeons; the one for the burnt offering, and the other for a sin offering: and the priest shall make an atonement for her, and she shall be clean. {#leviticus-12-8}
 
 ### Leviticus 13
+
+[Open Leviticus 13 on its own page](/bible/versions/kjv/text/leviticus/13/)
 
 **[1](#leviticus-13-1)** And the LORD spake unto Moses and Aaron, saying, {#leviticus-13-1}
 
@@ -6443,6 +6657,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 14
 
+[Open Leviticus 14 on its own page](/bible/versions/kjv/text/leviticus/14/)
+
 **[1](#leviticus-14-1)** And the LORD spake unto Moses, saying, {#leviticus-14-1}
 
 **[2](#leviticus-14-2)** This shall be the law of the leper in the day of his cleansing: He shall be brought unto the priest: {#leviticus-14-2}
@@ -6559,6 +6775,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 15
 
+[Open Leviticus 15 on its own page](/bible/versions/kjv/text/leviticus/15/)
+
 **[1](#leviticus-15-1)** And the LORD spake unto Moses and to Aaron, saying, {#leviticus-15-1}
 
 **[2](#leviticus-15-2)** Speak unto the children of Israel, and say unto them, When any man hath a running issue out of his flesh, because of his issue he is unclean. {#leviticus-15-2}
@@ -6626,6 +6844,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#leviticus-15-33)** And of her that is sick of her flowers, and of him that hath an issue, of the man, and of the woman, and of him that lieth with her that is unclean. {#leviticus-15-33}
 
 ### Leviticus 16
+
+[Open Leviticus 16 on its own page](/bible/versions/kjv/text/leviticus/16/)
 
 **[1](#leviticus-16-1)** And the LORD spake unto Moses after the death of the two sons of Aaron, when they offered before the LORD, and died; {#leviticus-16-1}
 
@@ -6697,6 +6917,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 17
 
+[Open Leviticus 17 on its own page](/bible/versions/kjv/text/leviticus/17/)
+
 **[1](#leviticus-17-1)** And the LORD spake unto Moses, saying, {#leviticus-17-1}
 
 **[2](#leviticus-17-2)** Speak unto Aaron, and unto his sons, and unto all the children of Israel, and say unto them; This is the thing which the LORD hath commanded, saying, {#leviticus-17-2}
@@ -6730,6 +6952,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#leviticus-17-16)** But if he wash them not, nor bathe his flesh; then he shall bear his iniquity. {#leviticus-17-16}
 
 ### Leviticus 18
+
+[Open Leviticus 18 on its own page](/bible/versions/kjv/text/leviticus/18/)
 
 **[1](#leviticus-18-1)** And the LORD spake unto Moses, saying, {#leviticus-18-1}
 
@@ -6792,6 +7016,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#leviticus-18-30)** Therefore shall ye keep mine ordinance, that ye commit not any one of these abominable customs, which were committed before you, and that ye defile not yourselves therein: I am the LORD your God. {#leviticus-18-30}
 
 ### Leviticus 19
+
+[Open Leviticus 19 on its own page](/bible/versions/kjv/text/leviticus/19/)
 
 **[1](#leviticus-19-1)** And the LORD spake unto Moses, saying, {#leviticus-19-1}
 
@@ -6869,6 +7095,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 20
 
+[Open Leviticus 20 on its own page](/bible/versions/kjv/text/leviticus/20/)
+
 **[1](#leviticus-20-1)** And the LORD spake unto Moses, saying, {#leviticus-20-1}
 
 **[2](#leviticus-20-2)** Again, thou shalt say to the children of Israel, Whosoever he be of the children of Israel, or of the strangers that sojourn in Israel, that giveth any of his seed unto Molech; he shall surely be put to death: the people of the land shall stone him with stones. {#leviticus-20-2}
@@ -6925,6 +7153,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 21
 
+[Open Leviticus 21 on its own page](/bible/versions/kjv/text/leviticus/21/)
+
 **[1](#leviticus-21-1)** And the LORD said unto Moses, Speak unto the priests the sons of Aaron, and say unto them, There shall none be defiled for the dead among his people: {#leviticus-21-1}
 
 **[2](#leviticus-21-2)** But for his kin, that is near unto him, that is, for his mother, and for his father, and for his son, and for his daughter, and for his brother, {#leviticus-21-2}
@@ -6974,6 +7204,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#leviticus-21-24)** And Moses told it unto Aaron, and to his sons, and unto all the children of Israel. {#leviticus-21-24}
 
 ### Leviticus 22
+
+[Open Leviticus 22 on its own page](/bible/versions/kjv/text/leviticus/22/)
 
 **[1](#leviticus-22-1)** And the LORD spake unto Moses, saying, {#leviticus-22-1}
 
@@ -7042,6 +7274,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#leviticus-22-33)** That brought you out of the land of Egypt, to be your God: I am the LORD. {#leviticus-22-33}
 
 ### Leviticus 23
+
+[Open Leviticus 23 on its own page](/bible/versions/kjv/text/leviticus/23/)
 
 **[1](#leviticus-23-1)** And the LORD spake unto Moses, saying, {#leviticus-23-1}
 
@@ -7133,6 +7367,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 24
 
+[Open Leviticus 24 on its own page](/bible/versions/kjv/text/leviticus/24/)
+
 **[1](#leviticus-24-1)** And the LORD spake unto Moses, saying, {#leviticus-24-1}
 
 **[2](#leviticus-24-2)** Command the children of Israel, that they bring unto thee pure oil olive beaten for the light, to cause the lamps to burn continually. {#leviticus-24-2}
@@ -7180,6 +7416,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#leviticus-24-23)** And Moses spake to the children of Israel, that they should bring forth him that had cursed out of the camp, and stone him with stones. And the children of Israel did as the LORD commanded Moses. {#leviticus-24-23}
 
 ### Leviticus 25
+
+[Open Leviticus 25 on its own page](/bible/versions/kjv/text/leviticus/25/)
 
 **[1](#leviticus-25-1)** And the LORD spake unto Moses in mount Sinai, saying, {#leviticus-25-1}
 
@@ -7293,6 +7531,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 26
 
+[Open Leviticus 26 on its own page](/bible/versions/kjv/text/leviticus/26/)
+
 **[1](#leviticus-26-1)** Ye shall make you no idols nor graven image, neither rear you up a standing image, neither shall ye set up any image of stone in your land, to bow down unto it: for I am the LORD your God. {#leviticus-26-1}
 
 **[2](#leviticus-26-2)** Ye shall keep my sabbaths, and reverence my sanctuary: I am the LORD. {#leviticus-26-2}
@@ -7387,6 +7627,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Leviticus 27
 
+[Open Leviticus 27 on its own page](/bible/versions/kjv/text/leviticus/27/)
+
 **[1](#leviticus-27-1)** And the LORD spake unto Moses, saying, {#leviticus-27-1}
 
 **[2](#leviticus-27-2)** Speak unto the children of Israel, and say unto them, When a man shall make a singular vow, the persons shall be for the LORD by thy estimation. {#leviticus-27-2}
@@ -7457,7 +7699,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Numbers
 
+[Open Numbers on its own page](/bible/versions/kjv/text/numbers/)
+
 ### Numbers 1
+
+[Open Numbers 1 on its own page](/bible/versions/kjv/text/numbers/1/)
 
 **[1](#numbers-1-1)** And the LORD spake unto Moses in the wilderness of Sinai, in the tabernacle of the congregation, on the first day of the second month, in the second year after they were come out of the land of Egypt, saying, {#numbers-1-1}
 
@@ -7569,6 +7815,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 2
 
+[Open Numbers 2 on its own page](/bible/versions/kjv/text/numbers/2/)
+
 **[1](#numbers-2-1)** And the LORD spake unto Moses and unto Aaron, saying, {#numbers-2-1}
 
 **[2](#numbers-2-2)** Every man of the children of Israel shall pitch by his own standard, with the ensign of their father's house: far off about the tabernacle of the congregation shall they pitch. {#numbers-2-2}
@@ -7638,6 +7886,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[34](#numbers-2-34)** And the children of Israel did according to all that the LORD commanded Moses: so they pitched by their standards, and so they set forward, every one after their families, according to the house of their fathers. {#numbers-2-34}
 
 ### Numbers 3
+
+[Open Numbers 3 on its own page](/bible/versions/kjv/text/numbers/3/)
 
 **[1](#numbers-3-1)** These also are the generations of Aaron and Moses in the day that the LORD spake with Moses in mount Sinai. {#numbers-3-1}
 
@@ -7743,6 +7993,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 4
 
+[Open Numbers 4 on its own page](/bible/versions/kjv/text/numbers/4/)
+
 **[1](#numbers-4-1)** And the LORD spake unto Moses and unto Aaron, saying, {#numbers-4-1}
 
 **[2](#numbers-4-2)** Take the sum of the sons of Kohath from among the sons of Levi, after their families, by the house of their fathers, {#numbers-4-2}
@@ -7843,6 +8095,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 5
 
+[Open Numbers 5 on its own page](/bible/versions/kjv/text/numbers/5/)
+
 **[1](#numbers-5-1)** And the LORD spake unto Moses, saying, {#numbers-5-1}
 
 **[2](#numbers-5-2)** Command the children of Israel, that they put out of the camp every leper, and every one that hath an issue, and whosoever is defiled by the dead: {#numbers-5-2}
@@ -7907,6 +8161,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 6
 
+[Open Numbers 6 on its own page](/bible/versions/kjv/text/numbers/6/)
+
 **[1](#numbers-6-1)** And the LORD spake unto Moses, saying, {#numbers-6-1}
 
 **[2](#numbers-6-2)** Speak unto the children of Israel, and say unto them, When either man or woman shall separate themselves to vow a vow of a Nazarite, to separate themselves unto the LORD: {#numbers-6-2}
@@ -7962,6 +8218,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#numbers-6-27)** And they shall put my name upon the children of Israel; and I will bless them. {#numbers-6-27}
 
 ### Numbers 7
+
+[Open Numbers 7 on its own page](/bible/versions/kjv/text/numbers/7/)
 
 **[1](#numbers-7-1)** And it came to pass on the day that Moses had fully set up the tabernacle, and had anointed it, and sanctified it, and all the instruments thereof, both the altar and all the vessels thereof, and had anointed them, and sanctified them; {#numbers-7-1}
 
@@ -8143,6 +8401,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 8
 
+[Open Numbers 8 on its own page](/bible/versions/kjv/text/numbers/8/)
+
 **[1](#numbers-8-1)** And the LORD spake unto Moses, saying, {#numbers-8-1}
 
 **[2](#numbers-8-2)** Speak unto Aaron, and say unto him, When thou lightest the lamps, the seven lamps shall give light over against the candlestick. {#numbers-8-2}
@@ -8197,6 +8457,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 9
 
+[Open Numbers 9 on its own page](/bible/versions/kjv/text/numbers/9/)
+
 **[1](#numbers-9-1)** And the LORD spake unto Moses in the wilderness of Sinai, in the first month of the second year after they were come out of the land of Egypt, saying, {#numbers-9-1}
 
 **[2](#numbers-9-2)** Let the children of Israel also keep the passover at his appointed season. {#numbers-9-2}
@@ -8244,6 +8506,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#numbers-9-23)** At the commandment of the LORD they rested in the tents, and at the commandment of the LORD they journeyed: they kept the charge of the LORD, at the commandment of the LORD by the hand of Moses. {#numbers-9-23}
 
 ### Numbers 10
+
+[Open Numbers 10 on its own page](/bible/versions/kjv/text/numbers/10/)
 
 **[1](#numbers-10-1)** And the LORD spake unto Moses, saying, {#numbers-10-1}
 
@@ -8319,6 +8583,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 11
 
+[Open Numbers 11 on its own page](/bible/versions/kjv/text/numbers/11/)
+
 **[1](#numbers-11-1)** And when the people complained, it displeased the LORD: and the LORD heard it; and his anger was kindled; and the fire of the LORD burnt among them, and consumed them that were in the uttermost parts of the camp. {#numbers-11-1}
 
 **[2](#numbers-11-2)** And the people cried unto Moses; and when Moses prayed unto the LORD, the fire was quenched. {#numbers-11-2}
@@ -8391,6 +8657,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 12
 
+[Open Numbers 12 on its own page](/bible/versions/kjv/text/numbers/12/)
+
 **[1](#numbers-12-1)** And Miriam and Aaron spake against Moses because of the Ethiopian woman whom he had married: for he had married an Ethiopian woman. {#numbers-12-1}
 
 **[2](#numbers-12-2)** And they said, Hath the LORD indeed spoken only by Moses? hath he not spoken also by us? And the LORD heard it. {#numbers-12-2}
@@ -8424,6 +8692,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#numbers-12-16)** And afterward the people removed from Hazeroth, and pitched in the wilderness of Paran. {#numbers-12-16}
 
 ### Numbers 13
+
+[Open Numbers 13 on its own page](/bible/versions/kjv/text/numbers/13/)
 
 **[1](#numbers-13-1)** And the LORD spake unto Moses, saying, {#numbers-13-1}
 
@@ -8492,6 +8762,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#numbers-13-33)** And there we saw the giants, the sons of Anak, which come of the giants: and we were in our own sight as grasshoppers, and so we were in their sight. {#numbers-13-33}
 
 ### Numbers 14
+
+[Open Numbers 14 on its own page](/bible/versions/kjv/text/numbers/14/)
 
 **[1](#numbers-14-1)** And all the congregation lifted up their voice, and cried; and the people wept that night. {#numbers-14-1}
 
@@ -8585,6 +8857,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 15
 
+[Open Numbers 15 on its own page](/bible/versions/kjv/text/numbers/15/)
+
 **[1](#numbers-15-1)** And the LORD spake unto Moses, saying, {#numbers-15-1}
 
 **[2](#numbers-15-2)** Speak unto the children of Israel, and say unto them, When ye be come into the land of your habitations, which I give unto you, {#numbers-15-2}
@@ -8668,6 +8942,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[41](#numbers-15-41)** I am the LORD your God, which brought you out of the land of Egypt, to be your God: I am the LORD your God. {#numbers-15-41}
 
 ### Numbers 16
+
+[Open Numbers 16 on its own page](/bible/versions/kjv/text/numbers/16/)
 
 **[1](#numbers-16-1)** Now Korah, the son of Izhar, the son of Kohath, the son of Levi, and Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben, took men: {#numbers-16-1}
 
@@ -8771,6 +9047,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 17
 
+[Open Numbers 17 on its own page](/bible/versions/kjv/text/numbers/17/)
+
 **[1](#numbers-17-1)** And the LORD spake unto Moses, saying, {#numbers-17-1}
 
 **[2](#numbers-17-2)** Speak unto the children of Israel, and take of every one of them a rod according to the house of their fathers, of all their princes according to the house of their fathers twelve rods: write thou every man's name upon his rod. {#numbers-17-2}
@@ -8798,6 +9076,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#numbers-17-13)** Whosoever cometh any thing near unto the tabernacle of the LORD shall die: shall we be consumed with dying? {#numbers-17-13}
 
 ### Numbers 18
+
+[Open Numbers 18 on its own page](/bible/versions/kjv/text/numbers/18/)
 
 **[1](#numbers-18-1)** And the LORD said unto Aaron, Thou and thy sons and thy father's house with thee shall bear the iniquity of the sanctuary: and thou and thy sons with thee shall bear the iniquity of your priesthood. {#numbers-18-1}
 
@@ -8865,6 +9145,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 19
 
+[Open Numbers 19 on its own page](/bible/versions/kjv/text/numbers/19/)
+
 **[1](#numbers-19-1)** And the LORD spake unto Moses and unto Aaron, saying, {#numbers-19-1}
 
 **[2](#numbers-19-2)** This is the ordinance of the law which the LORD hath commanded, saying, Speak unto the children of Israel, that they bring thee a red heifer without spot, wherein is no blemish, and upon which never came yoke: {#numbers-19-2}
@@ -8910,6 +9192,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#numbers-19-22)** And whatsoever the unclean person toucheth shall be unclean; and the soul that toucheth it shall be unclean until even. {#numbers-19-22}
 
 ### Numbers 20
+
+[Open Numbers 20 on its own page](/bible/versions/kjv/text/numbers/20/)
 
 **[1](#numbers-20-1)** Then came the children of Israel, even the whole congregation, into the desert of Zin in the first month: and the people abode in Kadesh; and Miriam died there, and was buried there. {#numbers-20-1}
 
@@ -8970,6 +9254,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#numbers-20-29)** And when all the congregation saw that Aaron was dead, they mourned for Aaron thirty days, even all the house of Israel. {#numbers-20-29}
 
 ### Numbers 21
+
+[Open Numbers 21 on its own page](/bible/versions/kjv/text/numbers/21/)
 
 **[1](#numbers-21-1)** And when king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies; then he fought against Israel, and took some of them prisoners. {#numbers-21-1}
 
@@ -9042,6 +9328,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[35](#numbers-21-35)** So they smote him, and his sons, and all his people, until there was none left him alive: and they possessed his land. {#numbers-21-35}
 
 ### Numbers 22
+
+[Open Numbers 22 on its own page](/bible/versions/kjv/text/numbers/22/)
 
 **[1](#numbers-22-1)** And the children of Israel set forward, and pitched in the plains of Moab on this side Jordan by Jericho. {#numbers-22-1}
 
@@ -9127,6 +9415,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 23
 
+[Open Numbers 23 on its own page](/bible/versions/kjv/text/numbers/23/)
+
 **[1](#numbers-23-1)** And Balaam said unto Balak, Build me here seven altars, and prepare me here seven oxen and seven rams. {#numbers-23-1}
 
 **[2](#numbers-23-2)** And Balak did as Balaam had spoken; and Balak and Balaam offered on every altar a bullock and a ram. {#numbers-23-2}
@@ -9189,6 +9479,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 24
 
+[Open Numbers 24 on its own page](/bible/versions/kjv/text/numbers/24/)
+
 **[1](#numbers-24-1)** And when Balaam saw that it pleased the LORD to bless Israel, he went not, as at other times, to seek for enchantments, but he set his face toward the wilderness. {#numbers-24-1}
 
 **[2](#numbers-24-2)** And Balaam lifted up his eyes, and he saw Israel abiding in his tents according to their tribes; and the spirit of God came upon him. {#numbers-24-2}
@@ -9241,6 +9533,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 25
 
+[Open Numbers 25 on its own page](/bible/versions/kjv/text/numbers/25/)
+
 **[1](#numbers-25-1)** And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab. {#numbers-25-1}
 
 **[2](#numbers-25-2)** And they called the people unto the sacrifices of their gods: and the people did eat, and bowed down to their gods. {#numbers-25-2}
@@ -9278,6 +9572,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#numbers-25-18)** For they vex you with their wiles, wherewith they have beguiled you in the matter of Peor, and in the matter of Cozbi, the daughter of a prince of Midian, their sister, which was slain in the day of the plague for Peor's sake. {#numbers-25-18}
 
 ### Numbers 26
+
+[Open Numbers 26 on its own page](/bible/versions/kjv/text/numbers/26/)
 
 **[1](#numbers-26-1)** And it came to pass after the plague, that the LORD spake unto Moses and unto Eleazar the son of Aaron the priest, saying, {#numbers-26-1}
 
@@ -9411,6 +9707,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 27
 
+[Open Numbers 27 on its own page](/bible/versions/kjv/text/numbers/27/)
+
 **[1](#numbers-27-1)** Then came the daughters of Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, of the families of Manasseh the son of Joseph: and these are the names of his daughters; Mahlah, Noah, and Hoglah, and Milcah, and Tirzah. {#numbers-27-1}
 
 **[2](#numbers-27-2)** And they stood before Moses, and before Eleazar the priest, and before the princes and all the congregation, by the door of the tabernacle of the congregation, saying, {#numbers-27-2}
@@ -9458,6 +9756,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#numbers-27-23)** And he laid his hands upon him, and gave him a charge, as the LORD commanded by the hand of Moses. {#numbers-27-23}
 
 ### Numbers 28
+
+[Open Numbers 28 on its own page](/bible/versions/kjv/text/numbers/28/)
 
 **[1](#numbers-28-1)** And the LORD spake unto Moses, saying, {#numbers-28-1}
 
@@ -9522,6 +9822,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#numbers-28-31)** Ye shall offer them beside the continual burnt offering, and his meat offering, (they shall be unto you without blemish) and their drink offerings. {#numbers-28-31}
 
 ### Numbers 29
+
+[Open Numbers 29 on its own page](/bible/versions/kjv/text/numbers/29/)
 
 **[1](#numbers-29-1)** And in the seventh month, on the first day of the month, ye shall have an holy convocation; ye shall do no servile work: it is a day of blowing the trumpets unto you. {#numbers-29-1}
 
@@ -9605,6 +9907,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 30
 
+[Open Numbers 30 on its own page](/bible/versions/kjv/text/numbers/30/)
+
 **[1](#numbers-30-1)** And Moses spake unto the heads of the tribes concerning the children of Israel, saying, This is the thing which the LORD hath commanded. {#numbers-30-1}
 
 **[2](#numbers-30-2)** If a man vow a vow unto the LORD, or swear an oath to bind his soul with a bond; he shall not break his word, he shall do according to all that proceedeth out of his mouth. {#numbers-30-2}
@@ -9638,6 +9942,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#numbers-30-16)** These are the statutes, which the LORD commanded Moses, between a man and his wife, between the father and his daughter, being yet in her youth in her father's house. {#numbers-30-16}
 
 ### Numbers 31
+
+[Open Numbers 31 on its own page](/bible/versions/kjv/text/numbers/31/)
 
 **[1](#numbers-31-1)** And the LORD spake unto Moses, saying, {#numbers-31-1}
 
@@ -9749,6 +10055,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 32
 
+[Open Numbers 32 on its own page](/bible/versions/kjv/text/numbers/32/)
+
 **[1](#numbers-32-1)** Now the children of Reuben and the children of Gad had a very great multitude of cattle: and when they saw the land of Jazer, and the land of Gilead, that, behold, the place was a place for cattle; {#numbers-32-1}
 
 **[2](#numbers-32-2)** The children of Gad and the children of Reuben came and spake unto Moses, and to Eleazar the priest, and unto the princes of the congregation, saying, {#numbers-32-2}
@@ -9834,6 +10142,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[42](#numbers-32-42)** And Nobah went and took Kenath, and the villages thereof, and called it Nobah, after his own name. {#numbers-32-42}
 
 ### Numbers 33
+
+[Open Numbers 33 on its own page](/bible/versions/kjv/text/numbers/33/)
 
 **[1](#numbers-33-1)** These are the journeys of the children of Israel, which went forth out of the land of Egypt with their armies under the hand of Moses and Aaron. {#numbers-33-1}
 
@@ -9949,6 +10259,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 34
 
+[Open Numbers 34 on its own page](/bible/versions/kjv/text/numbers/34/)
+
 **[1](#numbers-34-1)** And the LORD spake unto Moses, saying, {#numbers-34-1}
 
 **[2](#numbers-34-2)** Command the children of Israel, and say unto them, When ye come into the land of Canaan; (this is the land that shall fall unto you for an inheritance, even the land of Canaan with the coasts thereof:) {#numbers-34-2}
@@ -10008,6 +10320,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#numbers-34-29)** These are they whom the LORD commanded to divide the inheritance unto the children of Israel in the land of Canaan. {#numbers-34-29}
 
 ### Numbers 35
+
+[Open Numbers 35 on its own page](/bible/versions/kjv/text/numbers/35/)
 
 **[1](#numbers-35-1)** And the LORD spake unto Moses in the plains of Moab by Jordan near Jericho, saying, {#numbers-35-1}
 
@@ -10079,6 +10393,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Numbers 36
 
+[Open Numbers 36 on its own page](/bible/versions/kjv/text/numbers/36/)
+
 **[1](#numbers-36-1)** And the chief fathers of the families of the children of Gilead, the son of Machir, the son of Manasseh, of the families of the sons of Joseph, came near, and spake before Moses, and before the princes, the chief fathers of the children of Israel: {#numbers-36-1}
 
 **[2](#numbers-36-2)** And they said, The LORD commanded my lord to give the land for an inheritance by lot to the children of Israel: and my lord was commanded by the LORD to give the inheritance of Zelophehad our brother unto his daughters. {#numbers-36-2}
@@ -10107,7 +10423,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Deuteronomy
 
+[Open Deuteronomy on its own page](/bible/versions/kjv/text/deuteronomy/)
+
 ### Deuteronomy 1
+
+[Open Deuteronomy 1 on its own page](/bible/versions/kjv/text/deuteronomy/1/)
 
 **[1](#deuteronomy-1-1)** These be the words which Moses spake unto all Israel on this side Jordan in the wilderness, in the plain over against the Red sea, between Paran, and Tophel, and Laban, and Hazeroth, and Dizahab. {#deuteronomy-1-1}
 
@@ -10203,6 +10523,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 2
 
+[Open Deuteronomy 2 on its own page](/bible/versions/kjv/text/deuteronomy/2/)
+
 **[1](#deuteronomy-2-1)** Then we turned, and took our journey into the wilderness by the way of the Red sea, as the LORD spake unto me: and we compassed mount Seir many days. {#deuteronomy-2-1}
 
 **[2](#deuteronomy-2-2)** And the LORD spake unto me, saying, {#deuteronomy-2-2}
@@ -10279,6 +10601,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 3
 
+[Open Deuteronomy 3 on its own page](/bible/versions/kjv/text/deuteronomy/3/)
+
 **[1](#deuteronomy-3-1)** Then we turned, and went up the way to Bashan: and Og the king of Bashan came out against us, he and all his people, to battle at Edrei. {#deuteronomy-3-1}
 
 **[2](#deuteronomy-3-2)** And the LORD said unto me, Fear him not: for I will deliver him, and all his people, and his land, into thy hand; and thou shalt do unto him as thou didst unto Sihon king of the Amorites, which dwelt at Heshbon. {#deuteronomy-3-2}
@@ -10338,6 +10662,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#deuteronomy-3-29)** So we abode in the valley over against Bethpeor. {#deuteronomy-3-29}
 
 ### Deuteronomy 4
+
+[Open Deuteronomy 4 on its own page](/bible/versions/kjv/text/deuteronomy/4/)
 
 **[1](#deuteronomy-4-1)** Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do them, that ye may live, and go in and possess the land which the LORD God of your fathers giveth you. {#deuteronomy-4-1}
 
@@ -10439,6 +10765,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 5
 
+[Open Deuteronomy 5 on its own page](/bible/versions/kjv/text/deuteronomy/5/)
+
 **[1](#deuteronomy-5-1)** And Moses called all Israel, and said unto them, Hear, O Israel, the statutes and judgments which I speak in your ears this day, that ye may learn them, and keep, and do them. {#deuteronomy-5-1}
 
 **[2](#deuteronomy-5-2)** The LORD our God made a covenant with us in Horeb. {#deuteronomy-5-2}
@@ -10507,6 +10835,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 6
 
+[Open Deuteronomy 6 on its own page](/bible/versions/kjv/text/deuteronomy/6/)
+
 **[1](#deuteronomy-6-1)** Now these are the commandments, the statutes, and the judgments, which the LORD your God commanded to teach you, that ye might do them in the land whither ye go to possess it: {#deuteronomy-6-1}
 
 **[2](#deuteronomy-6-2)** That thou mightest fear the LORD thy God, to keep all his statutes and his commandments, which I command thee, thou, and thy son, and thy son's son, all the days of thy life; and that thy days may be prolonged. {#deuteronomy-6-2}
@@ -10558,6 +10888,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#deuteronomy-6-25)** And it shall be our righteousness, if we observe to do all these commandments before the LORD our God, as he hath commanded us. {#deuteronomy-6-25}
 
 ### Deuteronomy 7
+
+[Open Deuteronomy 7 on its own page](/bible/versions/kjv/text/deuteronomy/7/)
 
 **[1](#deuteronomy-7-1)** When the LORD thy God shall bring thee into the land whither thou goest to possess it, and hath cast out many nations before thee, the Hittites, and the Girgashites, and the Amorites, and the Canaanites, and the Perizzites, and the Hivites, and the Jebusites, seven nations greater and mightier than thou; {#deuteronomy-7-1}
 
@@ -10613,6 +10945,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 8
 
+[Open Deuteronomy 8 on its own page](/bible/versions/kjv/text/deuteronomy/8/)
+
 **[1](#deuteronomy-8-1)** All the commandments which I command thee this day shall ye observe to do, that ye may live, and multiply, and go in and possess the land which the LORD sware unto your fathers. {#deuteronomy-8-1}
 
 **[2](#deuteronomy-8-2)** And thou shalt remember all the way which the LORD thy God led thee these forty years in the wilderness, to humble thee, and to prove thee, to know what was in thine heart, whether thou wouldest keep his commandments, or no. {#deuteronomy-8-2}
@@ -10654,6 +10988,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#deuteronomy-8-20)** As the nations which the LORD destroyeth before your face, so shall ye perish; because ye would not be obedient unto the voice of the LORD your God. {#deuteronomy-8-20}
 
 ### Deuteronomy 9
+
+[Open Deuteronomy 9 on its own page](/bible/versions/kjv/text/deuteronomy/9/)
 
 **[1](#deuteronomy-9-1)** Hear, O Israel: Thou art to pass over Jordan this day, to go in to possess nations greater and mightier than thyself, cities great and fenced up to heaven, {#deuteronomy-9-1}
 
@@ -10715,6 +11051,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 10
 
+[Open Deuteronomy 10 on its own page](/bible/versions/kjv/text/deuteronomy/10/)
+
 **[1](#deuteronomy-10-1)** At that time the LORD said unto me, Hew thee two tables of stone like unto the first, and come up unto me into the mount, and make thee an ark of wood. {#deuteronomy-10-1}
 
 **[2](#deuteronomy-10-2)** And I will write on the tables the words that were in the first tables which thou brakest, and thou shalt put them in the ark. {#deuteronomy-10-2}
@@ -10760,6 +11098,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#deuteronomy-10-22)** Thy fathers went down into Egypt with threescore and ten persons; and now the LORD thy God hath made thee as the stars of heaven for multitude. {#deuteronomy-10-22}
 
 ### Deuteronomy 11
+
+[Open Deuteronomy 11 on its own page](/bible/versions/kjv/text/deuteronomy/11/)
 
 **[1](#deuteronomy-11-1)** Therefore thou shalt love the LORD thy God, and keep his charge, and his statutes, and his judgments, and his commandments, alway. {#deuteronomy-11-1}
 
@@ -10827,6 +11167,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 12
 
+[Open Deuteronomy 12 on its own page](/bible/versions/kjv/text/deuteronomy/12/)
+
 **[1](#deuteronomy-12-1)** These are the statutes and judgments, which ye shall observe to do in the land, which the LORD God of thy fathers giveth thee to possess it, all the days that ye live upon the earth. {#deuteronomy-12-1}
 
 **[2](#deuteronomy-12-2)** Ye shall utterly destroy all the places, wherein the nations which ye shall possess served their gods, upon the high mountains, and upon the hills, and under every green tree: {#deuteronomy-12-2}
@@ -10893,6 +11235,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 13
 
+[Open Deuteronomy 13 on its own page](/bible/versions/kjv/text/deuteronomy/13/)
+
 **[1](#deuteronomy-13-1)** If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder, {#deuteronomy-13-1}
 
 **[2](#deuteronomy-13-2)** And the sign or the wonder come to pass, whereof he spake unto thee, saying, Let us go after other gods, which thou hast not known, and let us serve them; {#deuteronomy-13-2}
@@ -10930,6 +11274,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#deuteronomy-13-18)** When thou shalt hearken to the voice of the LORD thy God, to keep all his commandments which I command thee this day, to do that which is right in the eyes of the LORD thy God. {#deuteronomy-13-18}
 
 ### Deuteronomy 14
+
+[Open Deuteronomy 14 on its own page](/bible/versions/kjv/text/deuteronomy/14/)
 
 **[1](#deuteronomy-14-1)** Ye are the children of the LORD your God: ye shall not cut yourselves, nor make any baldness between your eyes for the dead. {#deuteronomy-14-1}
 
@@ -10991,6 +11337,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 15
 
+[Open Deuteronomy 15 on its own page](/bible/versions/kjv/text/deuteronomy/15/)
+
 **[1](#deuteronomy-15-1)** At the end of every seven years thou shalt make a release. {#deuteronomy-15-1}
 
 **[2](#deuteronomy-15-2)** And this is the manner of the release: Every creditor that lendeth ought unto his neighbour shall release it; he shall not exact it of his neighbour, or of his brother; because it is called the LORD's release. {#deuteronomy-15-2}
@@ -11039,6 +11387,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 16
 
+[Open Deuteronomy 16 on its own page](/bible/versions/kjv/text/deuteronomy/16/)
+
 **[1](#deuteronomy-16-1)** Observe the month of Abib, and keep the passover unto the LORD thy God: for in the month of Abib the LORD thy God brought thee forth out of Egypt by night. {#deuteronomy-16-1}
 
 **[2](#deuteronomy-16-2)** Thou shalt therefore sacrifice the passover unto the LORD thy God, of the flock and the herd, in the place which the LORD shall choose to place his name there. {#deuteronomy-16-2}
@@ -11085,6 +11435,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 17
 
+[Open Deuteronomy 17 on its own page](/bible/versions/kjv/text/deuteronomy/17/)
+
 **[1](#deuteronomy-17-1)** Thou shalt not sacrifice unto the LORD thy God any bullock, or sheep, wherein is blemish, or any evilfavouredness: for that is an abomination unto the LORD thy God. {#deuteronomy-17-1}
 
 **[2](#deuteronomy-17-2)** If there be found among you, within any of thy gates which the LORD thy God giveth thee, man or woman, that hath wrought wickedness in the sight of the LORD thy God, in transgressing his covenant, {#deuteronomy-17-2}
@@ -11126,6 +11478,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#deuteronomy-17-20)** That his heart be not lifted up above his brethren, and that he turn not aside from the commandment, to the right hand, or to the left: to the end that he may prolong his days in his kingdom, he, and his children, in the midst of Israel. {#deuteronomy-17-20}
 
 ### Deuteronomy 18
+
+[Open Deuteronomy 18 on its own page](/bible/versions/kjv/text/deuteronomy/18/)
 
 **[1](#deuteronomy-18-1)** The priests the Levites, and all the tribe of Levi, shall have no part nor inheritance with Israel: they shall eat the offerings of the LORD made by fire, and his inheritance. {#deuteronomy-18-1}
 
@@ -11173,6 +11527,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 19
 
+[Open Deuteronomy 19 on its own page](/bible/versions/kjv/text/deuteronomy/19/)
+
 **[1](#deuteronomy-19-1)** When the LORD thy God hath cut off the nations, whose land the LORD thy God giveth thee, and thou succeedest them, and dwellest in their cities, and in their houses; {#deuteronomy-19-1}
 
 **[2](#deuteronomy-19-2)** Thou shalt separate three cities for thee in the midst of thy land, which the LORD thy God giveth thee to possess it. {#deuteronomy-19-2}
@@ -11217,6 +11573,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 20
 
+[Open Deuteronomy 20 on its own page](/bible/versions/kjv/text/deuteronomy/20/)
+
 **[1](#deuteronomy-20-1)** When thou goest out to battle against thine enemies, and seest horses, and chariots, and a people more than thou, be not afraid of them: for the LORD thy God is with thee, which brought thee up out of the land of Egypt. {#deuteronomy-20-1}
 
 **[2](#deuteronomy-20-2)** And it shall be, when ye are come nigh unto the battle, that the priest shall approach and speak unto the people, {#deuteronomy-20-2}
@@ -11258,6 +11616,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#deuteronomy-20-20)** Only the trees which thou knowest that they be not trees for meat, thou shalt destroy and cut them down; and thou shalt build bulwarks against the city that maketh war with thee, until it be subdued. {#deuteronomy-20-20}
 
 ### Deuteronomy 21
+
+[Open Deuteronomy 21 on its own page](/bible/versions/kjv/text/deuteronomy/21/)
 
 **[1](#deuteronomy-21-1)** If one be found slain in the land which the LORD thy God giveth thee to possess it, lying in the field, and it be not known who hath slain him: {#deuteronomy-21-1}
 
@@ -11306,6 +11666,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#deuteronomy-21-23)** His body shall not remain all night upon the tree, but thou shalt in any wise bury him that day; (for he that is hanged is accursed of God;) that thy land be not defiled, which the LORD thy God giveth thee for an inheritance. {#deuteronomy-21-23}
 
 ### Deuteronomy 22
+
+[Open Deuteronomy 22 on its own page](/bible/versions/kjv/text/deuteronomy/22/)
 
 **[1](#deuteronomy-22-1)** Thou shalt not see thy brother's ox or his sheep go astray, and hide thyself from them: thou shalt in any case bring them again unto thy brother. {#deuteronomy-22-1}
 
@@ -11369,6 +11731,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 23
 
+[Open Deuteronomy 23 on its own page](/bible/versions/kjv/text/deuteronomy/23/)
+
 **[1](#deuteronomy-23-1)** He that is wounded in the stones, or hath his privy member cut off, shall not enter into the congregation of the LORD. {#deuteronomy-23-1}
 
 **[2](#deuteronomy-23-2)** A bastard shall not enter into the congregation of the LORD; even to his tenth generation shall he not enter into the congregation of the LORD. {#deuteronomy-23-2}
@@ -11421,6 +11785,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 24
 
+[Open Deuteronomy 24 on its own page](/bible/versions/kjv/text/deuteronomy/24/)
+
 **[1](#deuteronomy-24-1)** When a man hath taken a wife, and married her, and it come to pass that she find no favour in his eyes, because he hath found some uncleanness in her: then let him write her a bill of divorcement, and give it in her hand, and send her out of his house. {#deuteronomy-24-1}
 
 **[2](#deuteronomy-24-2)** And when she is departed out of his house, she may go and be another man's wife. {#deuteronomy-24-2}
@@ -11467,6 +11833,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 25
 
+[Open Deuteronomy 25 on its own page](/bible/versions/kjv/text/deuteronomy/25/)
+
 **[1](#deuteronomy-25-1)** If there be a controversy between men, and they come unto judgment, that the judges may judge them; then they shall justify the righteous, and condemn the wicked. {#deuteronomy-25-1}
 
 **[2](#deuteronomy-25-2)** And it shall be, if the wicked man be worthy to be beaten, that the judge shall cause him to lie down, and to be beaten before his face, according to his fault, by a certain number. {#deuteronomy-25-2}
@@ -11507,6 +11875,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 26
 
+[Open Deuteronomy 26 on its own page](/bible/versions/kjv/text/deuteronomy/26/)
+
 **[1](#deuteronomy-26-1)** And it shall be, when thou art come in unto the land which the LORD thy God giveth thee for an inheritance, and possessest it, and dwellest therein; {#deuteronomy-26-1}
 
 **[2](#deuteronomy-26-2)** That thou shalt take of the first of all the fruit of the earth, which thou shalt bring of thy land that the LORD thy God giveth thee, and shalt put it in a basket, and shalt go unto the place which the LORD thy God shall choose to place his name there. {#deuteronomy-26-2}
@@ -11546,6 +11916,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[19](#deuteronomy-26-19)** And to make thee high above all nations which he hath made, in praise, and in name, and in honour; and that thou mayest be an holy people unto the LORD thy God, as he hath spoken. {#deuteronomy-26-19}
 
 ### Deuteronomy 27
+
+[Open Deuteronomy 27 on its own page](/bible/versions/kjv/text/deuteronomy/27/)
 
 **[1](#deuteronomy-27-1)** And Moses with the elders of Israel commanded the people, saying, Keep all the commandments which I command you this day. {#deuteronomy-27-1}
 
@@ -11600,6 +11972,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[26](#deuteronomy-27-26)** Cursed be he that confirmeth not all the words of this law to do them. And all the people shall say, Amen. {#deuteronomy-27-26}
 
 ### Deuteronomy 28
+
+[Open Deuteronomy 28 on its own page](/bible/versions/kjv/text/deuteronomy/28/)
 
 **[1](#deuteronomy-28-1)** And it shall come to pass, if thou shalt hearken diligently unto the voice of the LORD thy God, to observe and to do all his commandments which I command thee this day, that the LORD thy God will set thee on high above all nations of the earth: {#deuteronomy-28-1}
 
@@ -11739,6 +12113,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 29
 
+[Open Deuteronomy 29 on its own page](/bible/versions/kjv/text/deuteronomy/29/)
+
 **[1](#deuteronomy-29-1)** These are the words of the covenant, which the LORD commanded Moses to make with the children of Israel in the land of Moab, beside the covenant which he made with them in Horeb. {#deuteronomy-29-1}
 
 **[2](#deuteronomy-29-2)** And Moses called unto all Israel, and said unto them, Ye have seen all that the LORD did before your eyes in the land of Egypt unto Pharaoh, and unto all his servants, and unto all his land; {#deuteronomy-29-2}
@@ -11799,6 +12175,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 30
 
+[Open Deuteronomy 30 on its own page](/bible/versions/kjv/text/deuteronomy/30/)
+
 **[1](#deuteronomy-30-1)** And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the LORD thy God hath driven thee, {#deuteronomy-30-1}
 
 **[2](#deuteronomy-30-2)** And shalt return unto the LORD thy God, and shalt obey his voice according to all that I command thee this day, thou and thy children, with all thine heart, and with all thy soul; {#deuteronomy-30-2}
@@ -11840,6 +12218,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#deuteronomy-30-20)** That thou mayest love the LORD thy God, and that thou mayest obey his voice, and that thou mayest cleave unto him: for he is thy life, and the length of thy days: that thou mayest dwell in the land which the LORD sware unto thy fathers, to Abraham, to Isaac, and to Jacob, to give them. {#deuteronomy-30-20}
 
 ### Deuteronomy 31
+
+[Open Deuteronomy 31 on its own page](/bible/versions/kjv/text/deuteronomy/31/)
 
 **[1](#deuteronomy-31-1)** And Moses went and spake these words unto all Israel. {#deuteronomy-31-1}
 
@@ -11902,6 +12282,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#deuteronomy-31-30)** And Moses spake in the ears of all the congregation of Israel the words of this song, until they were ended. {#deuteronomy-31-30}
 
 ### Deuteronomy 32
+
+[Open Deuteronomy 32 on its own page](/bible/versions/kjv/text/deuteronomy/32/)
 
 **[1](#deuteronomy-32-1)** Give ear, O ye heavens, and I will speak; and hear, O earth, the words of my mouth. {#deuteronomy-32-1}
 
@@ -12009,6 +12391,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 33
 
+[Open Deuteronomy 33 on its own page](/bible/versions/kjv/text/deuteronomy/33/)
+
 **[1](#deuteronomy-33-1)** And this is the blessing, wherewith Moses the man of God blessed the children of Israel before his death. {#deuteronomy-33-1}
 
 **[2](#deuteronomy-33-2)** And he said, The LORD came from Sinai, and rose up from Seir unto them; he shined forth from mount Paran, and he came with ten thousands of saints: from his right hand went a fiery law for them. {#deuteronomy-33-2}
@@ -12069,6 +12453,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Deuteronomy 34
 
+[Open Deuteronomy 34 on its own page](/bible/versions/kjv/text/deuteronomy/34/)
+
 **[1](#deuteronomy-34-1)** And Moses went up from the plains of Moab unto the mountain of Nebo, to the top of Pisgah, that is over against Jericho. And the LORD shewed him all the land of Gilead, unto Dan, {#deuteronomy-34-1}
 
 **[2](#deuteronomy-34-2)** And all Naphtali, and the land of Ephraim, and Manasseh, and all the land of Judah, unto the utmost sea, {#deuteronomy-34-2}
@@ -12095,7 +12481,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Joshua
 
+[Open Joshua on its own page](/bible/versions/kjv/text/joshua/)
+
 ### Joshua 1
+
+[Open Joshua 1 on its own page](/bible/versions/kjv/text/joshua/1/)
 
 **[1](#joshua-1-1)** Now after the death of Moses the servant of the LORD it came to pass, that the LORD spake unto Joshua the son of Nun, Moses' minister, saying, {#joshua-1-1}
 
@@ -12134,6 +12524,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#joshua-1-18)** Whosoever he be that doth rebel against thy commandment, and will not hearken unto thy words in all that thou commandest him, he shall be put to death: only be strong and of a good courage. {#joshua-1-18}
 
 ### Joshua 2
+
+[Open Joshua 2 on its own page](/bible/versions/kjv/text/joshua/2/)
 
 **[1](#joshua-2-1)** And Joshua the son of Nun sent out of Shittim two men to spy secretly, saying, Go view the land, even Jericho. And they went, and came into an harlot's house, named Rahab, and lodged there. {#joshua-2-1}
 
@@ -12185,6 +12577,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 3
 
+[Open Joshua 3 on its own page](/bible/versions/kjv/text/joshua/3/)
+
 **[1](#joshua-3-1)** And Joshua rose early in the morning; and they removed from Shittim, and came to Jordan, he and all the children of Israel, and lodged there before they passed over. {#joshua-3-1}
 
 **[2](#joshua-3-2)** And it came to pass after three days, that the officers went through the host; {#joshua-3-2}
@@ -12220,6 +12614,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#joshua-3-17)** And the priests that bare the ark of the covenant of the LORD stood firm on dry ground in the midst of Jordan, and all the Israelites passed over on dry ground, until all the people were passed clean over Jordan. {#joshua-3-17}
 
 ### Joshua 4
+
+[Open Joshua 4 on its own page](/bible/versions/kjv/text/joshua/4/)
 
 **[1](#joshua-4-1)** And it came to pass, when all the people were clean passed over Jordan, that the LORD spake unto Joshua, saying, {#joshua-4-1}
 
@@ -12271,6 +12667,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 5
 
+[Open Joshua 5 on its own page](/bible/versions/kjv/text/joshua/5/)
+
 **[1](#joshua-5-1)** And it came to pass, when all the kings of the Amorites, which were on the side of Jordan westward, and all the kings of the Canaanites, which were by the sea, heard that the LORD had dried up the waters of Jordan from before the children of Israel, until we were passed over, that their heart melted, neither was there spirit in them any more, because of the children of Israel. {#joshua-5-1}
 
 **[2](#joshua-5-2)** At that time the LORD said unto Joshua, Make thee sharp knives, and circumcise again the children of Israel the second time. {#joshua-5-2}
@@ -12302,6 +12700,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#joshua-5-15)** And the captain of the LORD's host said unto Joshua, Loose thy shoe from off thy foot; for the place whereon thou standest is holy. And Joshua did so. {#joshua-5-15}
 
 ### Joshua 6
+
+[Open Joshua 6 on its own page](/bible/versions/kjv/text/joshua/6/)
 
 **[1](#joshua-6-1)** Now Jericho was straitly shut up because of the children of Israel: none went out, and none came in. {#joshua-6-1}
 
@@ -12359,6 +12759,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 7
 
+[Open Joshua 7 on its own page](/bible/versions/kjv/text/joshua/7/)
+
 **[1](#joshua-7-1)** But the children of Israel committed a trespass in the accursed thing: for Achan, the son of Carmi, the son of Zabdi, the son of Zerah, of the tribe of Judah, took of the accursed thing: and the anger of the LORD was kindled against the children of Israel. {#joshua-7-1}
 
 **[2](#joshua-7-2)** And Joshua sent men from Jericho to Ai, which is beside Bethaven, on the east side of Bethel, and spake unto them, saying, Go up and view the country.  And the men went up and viewed Ai. {#joshua-7-2}
@@ -12412,6 +12814,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[26](#joshua-7-26)** And they raised over him a great heap of stones unto this day. So the LORD turned from the fierceness of his anger. Wherefore the name of that place was called, The valley of Achor, unto this day. {#joshua-7-26}
 
 ### Joshua 8
+
+[Open Joshua 8 on its own page](/bible/versions/kjv/text/joshua/8/)
 
 **[1](#joshua-8-1)** And the LORD said unto Joshua, Fear not, neither be thou dismayed: take all the people of war with thee, and arise, go up to Ai: see, I have given into thy hand the king of Ai, and his people, and his city, and his land: {#joshua-8-1}
 
@@ -12485,6 +12889,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 9
 
+[Open Joshua 9 on its own page](/bible/versions/kjv/text/joshua/9/)
+
 **[1](#joshua-9-1)** And it came to pass, when all the kings which were on this side Jordan, in the hills, and in the valleys, and in all the coasts of the great sea over against Lebanon, the Hittite, and the Amorite, the Canaanite, the Perizzite, the Hivite, and the Jebusite, heard thereof; {#joshua-9-1}
 
 **[2](#joshua-9-2)** That they gathered themselves together, to fight with Joshua and with Israel, with one accord. {#joshua-9-2}
@@ -12540,6 +12946,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#joshua-9-27)** And Joshua made them that day hewers of wood and drawers of water for the congregation, and for the altar of the LORD, even unto this day, in the place which he should choose. {#joshua-9-27}
 
 ### Joshua 10
+
+[Open Joshua 10 on its own page](/bible/versions/kjv/text/joshua/10/)
 
 **[1](#joshua-10-1)** Now it came to pass, when Adonizedec king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho and her king, so he had done to Ai and her king; and how the inhabitants of Gibeon had made peace with Israel, and were among them; {#joshua-10-1}
 
@@ -12629,6 +13037,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 11
 
+[Open Joshua 11 on its own page](/bible/versions/kjv/text/joshua/11/)
+
 **[1](#joshua-11-1)** And it came to pass, when Jabin king of Hazor had heard those things, that he sent to Jobab king of Madon, and to the king of Shimron, and to the king of Achshaph, {#joshua-11-1}
 
 **[2](#joshua-11-2)** And to the kings that were on the north of the mountains, and of the plains south of Chinneroth, and in the valley, and in the borders of Dor on the west, {#joshua-11-2}
@@ -12676,6 +13086,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#joshua-11-23)** So Joshua took the whole land, according to all that the LORD said unto Moses; and Joshua gave it for an inheritance unto Israel according to their divisions by their tribes. And the land rested from war. {#joshua-11-23}
 
 ### Joshua 12
+
+[Open Joshua 12 on its own page](/bible/versions/kjv/text/joshua/12/)
 
 **[1](#joshua-12-1)** Now these are the kings of the land, which the children of Israel smote, and possessed their land on the other side Jordan toward the rising of the sun, from the river Arnon unto mount Hermon, and all the plain on the east: {#joshua-12-1}
 
@@ -12726,6 +13138,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#joshua-12-24)** The king of Tirzah, one: all the kings thirty and one. {#joshua-12-24}
 
 ### Joshua 13
+
+[Open Joshua 13 on its own page](/bible/versions/kjv/text/joshua/13/)
 
 **[1](#joshua-13-1)** Now Joshua was old and stricken in years; and the LORD said unto him, Thou art old and stricken in years, and there remaineth yet very much land to be possessed. {#joshua-13-1}
 
@@ -12795,6 +13209,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 14
 
+[Open Joshua 14 on its own page](/bible/versions/kjv/text/joshua/14/)
+
 **[1](#joshua-14-1)** And these are the countries which the children of Israel inherited in the land of Canaan, which Eleazar the priest, and Joshua the son of Nun, and the heads of the fathers of the tribes of the children of Israel, distributed for inheritance to them. {#joshua-14-1}
 
 **[2](#joshua-14-2)** By lot was their inheritance, as the LORD commanded by the hand of Moses, for the nine tribes, and for the half tribe. {#joshua-14-2}
@@ -12826,6 +13242,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#joshua-14-15)** And the name of Hebron before was Kirjatharba; which Arba was a great man among the Anakims. And the land had rest from war. {#joshua-14-15}
 
 ### Joshua 15
+
+[Open Joshua 15 on its own page](/bible/versions/kjv/text/joshua/15/)
 
 **[1](#joshua-15-1)** This then was the lot of the tribe of the children of Judah by their families; even to the border of Edom the wilderness of Zin southward was the uttermost part of the south coast. {#joshua-15-1}
 
@@ -12955,6 +13373,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 16
 
+[Open Joshua 16 on its own page](/bible/versions/kjv/text/joshua/16/)
+
 **[1](#joshua-16-1)** And the lot of the children of Joseph fell from Jordan by Jericho, unto the water of Jericho on the east, to the wilderness that goeth up from Jericho throughout mount Bethel, {#joshua-16-1}
 
 **[2](#joshua-16-2)** And goeth out from Bethel to Luz, and passeth along unto the borders of Archi to Ataroth, {#joshua-16-2}
@@ -12976,6 +13396,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#joshua-16-10)** And they drave not out the Canaanites that dwelt in Gezer: but the Canaanites dwell among the Ephraimites unto this day, and serve under tribute. {#joshua-16-10}
 
 ### Joshua 17
+
+[Open Joshua 17 on its own page](/bible/versions/kjv/text/joshua/17/)
 
 **[1](#joshua-17-1)** There was also a lot for the tribe of Manasseh; for he was the firstborn of Joseph; to wit, for Machir the firstborn of Manasseh, the father of Gilead: because he was a man of war, therefore he had Gilead and Bashan. {#joshua-17-1}
 
@@ -13014,6 +13436,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#joshua-17-18)** But the mountain shall be thine; for it is a wood, and thou shalt cut it down: and the outgoings of it shall be thine: for thou shalt drive out the Canaanites, though they have iron chariots, and though they be strong. {#joshua-17-18}
 
 ### Joshua 18
+
+[Open Joshua 18 on its own page](/bible/versions/kjv/text/joshua/18/)
 
 **[1](#joshua-18-1)** And the whole congregation of the children of Israel assembled together at Shiloh, and set up the tabernacle of the congregation there. And the land was subdued before them. {#joshua-18-1}
 
@@ -13072,6 +13496,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#joshua-18-28)** And Zelah, Eleph, and Jebusi, which is Jerusalem, Gibeath, and Kirjath; fourteen cities with their villages. This is the inheritance of the children of Benjamin according to their families. {#joshua-18-28}
 
 ### Joshua 19
+
+[Open Joshua 19 on its own page](/bible/versions/kjv/text/joshua/19/)
 
 **[1](#joshua-19-1)** And the second lot came forth to Simeon, even for the tribe of the children of Simeon according to their families: and their inheritance was within the inheritance of the children of Judah. {#joshua-19-1}
 
@@ -13177,6 +13603,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 20
 
+[Open Joshua 20 on its own page](/bible/versions/kjv/text/joshua/20/)
+
 **[1](#joshua-20-1)** The LORD also spake unto Joshua, saying, {#joshua-20-1}
 
 **[2](#joshua-20-2)** Speak to the children of Israel, saying, Appoint out for you cities of refuge, whereof I spake unto you by the hand of Moses: {#joshua-20-2}
@@ -13196,6 +13624,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#joshua-20-9)** These were the cities appointed for all the children of Israel, and for the stranger that sojourneth among them, that whosoever killeth any person at unawares might flee thither, and not die by the hand of the avenger of blood, until he stood before the congregation. {#joshua-20-9}
 
 ### Joshua 21
+
+[Open Joshua 21 on its own page](/bible/versions/kjv/text/joshua/21/)
 
 **[1](#joshua-21-1)** Then came near the heads of the fathers of the Levites unto Eleazar the priest, and unto Joshua the son of Nun, and unto the heads of the fathers of the tribes of the children of Israel; {#joshua-21-1}
 
@@ -13289,6 +13719,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 22
 
+[Open Joshua 22 on its own page](/bible/versions/kjv/text/joshua/22/)
+
 **[1](#joshua-22-1)** Then Joshua called the Reubenites, and the Gadites, and the half tribe of Manasseh, {#joshua-22-1}
 
 **[2](#joshua-22-2)** And said unto them, Ye have kept all that Moses the servant of the LORD commanded you, and have obeyed my voice in all that I commanded you: {#joshua-22-2}
@@ -13359,6 +13791,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joshua 23
 
+[Open Joshua 23 on its own page](/bible/versions/kjv/text/joshua/23/)
+
 **[1](#joshua-23-1)** And it came to pass a long time after that the LORD had given rest unto Israel from all their enemies round about, that Joshua waxed old and stricken in age. {#joshua-23-1}
 
 **[2](#joshua-23-2)** And Joshua called for all Israel, and for their elders, and for their heads, and for their judges, and for their officers, and said unto them, I am old and stricken in age: {#joshua-23-2}
@@ -13392,6 +13826,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#joshua-23-16)** When ye have transgressed the covenant of the LORD your God, which he commanded you, and have gone and served other gods, and bowed yourselves to them; then shall the anger of the LORD be kindled against you, and ye shall perish quickly from off the good land which he hath given unto you. {#joshua-23-16}
 
 ### Joshua 24
+
+[Open Joshua 24 on its own page](/bible/versions/kjv/text/joshua/24/)
 
 **[1](#joshua-24-1)** And Joshua gathered all the tribes of Israel to Shechem, and called for the elders of Israel, and for their heads, and for their judges, and for their officers; and they presented themselves before God. {#joshua-24-1}
 
@@ -13461,7 +13897,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Judges
 
+[Open Judges on its own page](/bible/versions/kjv/text/judges/)
+
 ### Judges 1
+
+[Open Judges 1 on its own page](/bible/versions/kjv/text/judges/1/)
 
 **[1](#judges-1-1)** Now after the death of Joshua it came to pass, that the children of Israel asked the LORD, saying, Who shall go up for us against the Canaanites first, to fight against them? {#judges-1-1}
 
@@ -13537,6 +13977,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 2
 
+[Open Judges 2 on its own page](/bible/versions/kjv/text/judges/2/)
+
 **[1](#judges-2-1)** And an angel of the LORD came up from Gilgal to Bochim, and said, I made you to go up out of Egypt, and have brought you unto the land which I sware unto your fathers; and I said, I will never break my covenant with you. {#judges-2-1}
 
 **[2](#judges-2-2)** And ye shall make no league with the inhabitants of this land; ye shall throw down their altars: but ye have not obeyed my voice: why have ye done this? {#judges-2-2}
@@ -13584,6 +14026,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#judges-2-23)** Therefore the LORD left those nations, without driving them out hastily; neither delivered he them into the hand of Joshua. {#judges-2-23}
 
 ### Judges 3
+
+[Open Judges 3 on its own page](/bible/versions/kjv/text/judges/3/)
 
 **[1](#judges-3-1)** Now these are the nations which the LORD left, to prove Israel by them, even as many of Israel as had not known all the wars of Canaan; {#judges-3-1}
 
@@ -13649,6 +14093,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 4
 
+[Open Judges 4 on its own page](/bible/versions/kjv/text/judges/4/)
+
 **[1](#judges-4-1)** And the children of Israel again did evil in the sight of the LORD, when Ehud was dead. {#judges-4-1}
 
 **[2](#judges-4-2)** And the LORD sold them into the hand of Jabin king of Canaan, that reigned in Hazor; the captain of whose host was Sisera, which dwelt in Harosheth of the Gentiles. {#judges-4-2}
@@ -13698,6 +14144,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#judges-4-24)** And the hand of the children of Israel prospered, and prevailed against Jabin the king of Canaan, until they had destroyed Jabin king of Canaan. {#judges-4-24}
 
 ### Judges 5
+
+[Open Judges 5 on its own page](/bible/versions/kjv/text/judges/5/)
 
 **[1](#judges-5-1)** Then sang Deborah and Barak the son of Abinoam on that day, saying, {#judges-5-1}
 
@@ -13762,6 +14210,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#judges-5-31)** So let all thine enemies perish, O LORD: but let them that love him be as the sun when he goeth forth in his might. And the land had rest forty years. {#judges-5-31}
 
 ### Judges 6
+
+[Open Judges 6 on its own page](/bible/versions/kjv/text/judges/6/)
 
 **[1](#judges-6-1)** And the children of Israel did evil in the sight of the LORD: and the LORD delivered them into the hand of Midian seven years. {#judges-6-1}
 
@@ -13845,6 +14295,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 7
 
+[Open Judges 7 on its own page](/bible/versions/kjv/text/judges/7/)
+
 **[1](#judges-7-1)** Then Jerubbaal, who is Gideon, and all the people that were with him, rose up early, and pitched beside the well of Harod: so that the host of the Midianites were on the north side of them, by the hill of Moreh, in the valley. {#judges-7-1}
 
 **[2](#judges-7-2)** And the LORD said unto Gideon, The people that are with thee are too many for me to give the Midianites into their hands, lest Israel vaunt themselves against me, saying, Mine own hand hath saved me. {#judges-7-2}
@@ -13896,6 +14348,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#judges-7-25)** And they took two princes of the Midianites, Oreb and Zeeb; and they slew Oreb upon the rock Oreb, and Zeeb they slew at the winepress of Zeeb, and pursued Midian, and brought the heads of Oreb and Zeeb to Gideon on the other side Jordan. {#judges-7-25}
 
 ### Judges 8
+
+[Open Judges 8 on its own page](/bible/versions/kjv/text/judges/8/)
 
 **[1](#judges-8-1)** And the men of Ephraim said unto him, Why hast thou served us thus, that thou calledst us not, when thou wentest to fight with the Midianites? And they did chide with him sharply. {#judges-8-1}
 
@@ -13968,6 +14422,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[35](#judges-8-35)** Neither shewed they kindness to the house of Jerubbaal, namely, Gideon, according to all the goodness which he had shewed unto Israel. {#judges-8-35}
 
 ### Judges 9
+
+[Open Judges 9 on its own page](/bible/versions/kjv/text/judges/9/)
 
 **[1](#judges-9-1)** And Abimelech the son of Jerubbaal went to Shechem unto his mother's brethren, and communed with them, and with all the family of the house of his mother's father, saying, {#judges-9-1}
 
@@ -14085,6 +14541,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 10
 
+[Open Judges 10 on its own page](/bible/versions/kjv/text/judges/10/)
+
 **[1](#judges-10-1)** And after Abimelech there arose to defend Israel Tola the son of Puah, the son of Dodo, a man of Issachar; and he dwelt in Shamir in mount Ephraim. {#judges-10-1}
 
 **[2](#judges-10-2)** And he judged Israel twenty and three years, and died, and was buried in Shamir. {#judges-10-2}
@@ -14122,6 +14580,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#judges-10-18)** And the people and princes of Gilead said one to another, What man is he that will begin to fight against the children of Ammon? he shall be head over all the inhabitants of Gilead. {#judges-10-18}
 
 ### Judges 11
+
+[Open Judges 11 on its own page](/bible/versions/kjv/text/judges/11/)
 
 **[1](#judges-11-1)** Now Jephthah the Gileadite was a mighty man of valour, and he was the son of an harlot: and Gilead begat Jephthah. {#judges-11-1}
 
@@ -14205,6 +14665,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 12
 
+[Open Judges 12 on its own page](/bible/versions/kjv/text/judges/12/)
+
 **[1](#judges-12-1)** And the men of Ephraim gathered themselves together, and went northward, and said unto Jephthah, Wherefore passedst thou over to fight against the children of Ammon, and didst not call us to go with thee? we will burn thine house upon thee with fire. {#judges-12-1}
 
 **[2](#judges-12-2)** And Jephthah said unto them, I and my people were at great strife with the children of Ammon; and when I called you, ye delivered me not out of their hands. {#judges-12-2}
@@ -14236,6 +14698,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#judges-12-15)** And Abdon the son of Hillel the Pirathonite died, and was buried in Pirathon in the land of Ephraim, in the mount of the Amalekites. {#judges-12-15}
 
 ### Judges 13
+
+[Open Judges 13 on its own page](/bible/versions/kjv/text/judges/13/)
 
 **[1](#judges-13-1)** And the children of Israel did evil again in the sight of the LORD; and the LORD delivered them into the hand of the Philistines forty years. {#judges-13-1}
 
@@ -14289,6 +14753,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 14
 
+[Open Judges 14 on its own page](/bible/versions/kjv/text/judges/14/)
+
 **[1](#judges-14-1)** And Samson went down to Timnath, and saw a woman in Timnath of the daughters of the Philistines. {#judges-14-1}
 
 **[2](#judges-14-2)** And he came up, and told his father and his mother, and said, I have seen a woman in Timnath of the daughters of the Philistines: now therefore get her for me to wife. {#judges-14-2}
@@ -14331,6 +14797,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 15
 
+[Open Judges 15 on its own page](/bible/versions/kjv/text/judges/15/)
+
 **[1](#judges-15-1)** But it came to pass within a while after, in the time of wheat harvest, that Samson visited his wife with a kid; and he said, I will go in to my wife into the chamber. But her father would not suffer him to go in. {#judges-15-1}
 
 **[2](#judges-15-2)** And her father said, I verily thought that thou hadst utterly hated her; therefore I gave her to thy companion: is not her younger sister fairer than she? take her, I pray thee, instead of her. {#judges-15-2}
@@ -14372,6 +14840,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#judges-15-20)** And he judged Israel in the days of the Philistines twenty years. {#judges-15-20}
 
 ### Judges 16
+
+[Open Judges 16 on its own page](/bible/versions/kjv/text/judges/16/)
 
 **[1](#judges-16-1)** Then went Samson to Gaza, and saw there an harlot, and went in unto her. {#judges-16-1}
 
@@ -14437,6 +14907,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 17
 
+[Open Judges 17 on its own page](/bible/versions/kjv/text/judges/17/)
+
 **[1](#judges-17-1)** And there was a man of mount Ephraim, whose name was Micah. {#judges-17-1}
 
 **[2](#judges-17-2)** And he said unto his mother, The eleven hundred shekels of silver that were taken from thee, about which thou cursedst, and spakest of also in mine ears, behold, the silver is with me; I took it. And his mother said, Blessed be thou of the LORD, my son. {#judges-17-2}
@@ -14464,6 +14936,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#judges-17-13)** Then said Micah, Now know I that the LORD will do me good, seeing I have a Levite to my priest. {#judges-17-13}
 
 ### Judges 18
+
+[Open Judges 18 on its own page](/bible/versions/kjv/text/judges/18/)
 
 **[1](#judges-18-1)** In those days there was no king in Israel: and in those days the tribe of the Danites sought them an inheritance to dwell in; for unto that day all their inheritance had not fallen unto them among the tribes of Israel. {#judges-18-1}
 
@@ -14529,6 +15003,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 19
 
+[Open Judges 19 on its own page](/bible/versions/kjv/text/judges/19/)
+
 **[1](#judges-19-1)** And it came to pass in those days, when there was no king in Israel, that there was a certain Levite sojourning on the side of mount Ephraim, who took to him a concubine out of Bethlehemjudah. {#judges-19-1}
 
 **[2](#judges-19-2)** And his concubine played the whore against him, and went away from him unto her father's house to Bethlehemjudah, and was there four whole months. {#judges-19-2}
@@ -14590,6 +15066,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#judges-19-30)** And it was so, that all that saw it said, There was no such deed done nor seen from the day that the children of Israel came up out of the land of Egypt unto this day: consider of it, take advice, and speak your minds. {#judges-19-30}
 
 ### Judges 20
+
+[Open Judges 20 on its own page](/bible/versions/kjv/text/judges/20/)
 
 **[1](#judges-20-1)** Then all the children of Israel went out, and the congregation was gathered together as one man, from Dan even to Beersheba, with the land of Gilead, unto the LORD in Mizpeh. {#judges-20-1}
 
@@ -14689,6 +15167,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Judges 21
 
+[Open Judges 21 on its own page](/bible/versions/kjv/text/judges/21/)
+
 **[1](#judges-21-1)** Now the men of Israel had sworn in Mizpeh, saying, There shall not any of us give his daughter unto Benjamin to wife. {#judges-21-1}
 
 **[2](#judges-21-2)** And the people came to the house of God, and abode there till even before God, and lifted up their voices, and wept sore; {#judges-21-2}
@@ -14741,7 +15221,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Ruth
 
+[Open Ruth on its own page](/bible/versions/kjv/text/ruth/)
+
 ### Ruth 1
+
+[Open Ruth 1 on its own page](/bible/versions/kjv/text/ruth/1/)
 
 **[1](#ruth-1-1)** Now it came to pass in the days when the judges ruled, that there was a famine in the land. And a certain man of Bethlehemjudah went to sojourn in the country of Moab, he, and his wife, and his two sons. {#ruth-1-1}
 
@@ -14788,6 +15272,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#ruth-1-22)** So Naomi returned, and Ruth the Moabitess, her daughter in law, with her, which returned out of the country of Moab: and they came to Bethlehem in the beginning of barley harvest. {#ruth-1-22}
 
 ### Ruth 2
+
+[Open Ruth 2 on its own page](/bible/versions/kjv/text/ruth/2/)
 
 **[1](#ruth-2-1)** And Naomi had a kinsman of her husband's, a mighty man of wealth, of the family of Elimelech; and his name was Boaz. {#ruth-2-1}
 
@@ -14837,6 +15323,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ruth 3
 
+[Open Ruth 3 on its own page](/bible/versions/kjv/text/ruth/3/)
+
 **[1](#ruth-3-1)** Then Naomi her mother in law said unto her, My daughter, shall I not seek rest for thee, that it may be well with thee? {#ruth-3-1}
 
 **[2](#ruth-3-2)** And now is not Boaz of our kindred, with whose maidens thou wast? Behold, he winnoweth barley to night in the threshingfloor. {#ruth-3-2}
@@ -14874,6 +15362,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#ruth-3-18)** Then said she, Sit still, my daughter, until thou know how the matter will fall: for the man will not be in rest, until he have finished the thing this day. {#ruth-3-18}
 
 ### Ruth 4
+
+[Open Ruth 4 on its own page](/bible/versions/kjv/text/ruth/4/)
 
 **[1](#ruth-4-1)** Then went Boaz up to the gate, and sat him down there: and, behold, the kinsman of whom Boaz spake came by; unto whom he said, Ho, such a one! turn aside, sit down here. And he turned aside, and sat down. {#ruth-4-1}
 
@@ -14921,7 +15411,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 1 Samuel
 
+[Open 1 Samuel on its own page](/bible/versions/kjv/text/1-samuel/)
+
 ### 1 Samuel 1
+
+[Open 1 Samuel 1 on its own page](/bible/versions/kjv/text/1-samuel/1/)
 
 **[1](#1-samuel-1-1)** Now there was a certain man of Ramathaimzophim, of mount Ephraim, and his name was Elkanah, the son of Jeroham, the son of Elihu, the son of Tohu, the son of Zuph, an Ephrathite: {#1-samuel-1-1}
 
@@ -14980,6 +15474,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#1-samuel-1-28)** Therefore also I have lent him to the LORD; as long as he liveth he shall be lent to the LORD. And he worshipped the LORD there. {#1-samuel-1-28}
 
 ### 1 Samuel 2
+
+[Open 1 Samuel 2 on its own page](/bible/versions/kjv/text/1-samuel/2/)
 
 **[1](#1-samuel-2-1)** And Hannah prayed, and said, My heart rejoiceth in the LORD, mine horn is exalted in the LORD: my mouth is enlarged over mine enemies; because I rejoice in thy salvation. {#1-samuel-2-1}
 
@@ -15055,6 +15551,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 3
 
+[Open 1 Samuel 3 on its own page](/bible/versions/kjv/text/1-samuel/3/)
+
 **[1](#1-samuel-3-1)** And the child Samuel ministered unto the LORD before Eli. And the word of the LORD was precious in those days; there was no open vision. {#1-samuel-3-1}
 
 **[2](#1-samuel-3-2)** And it came to pass at that time, when Eli was laid down in his place, and his eyes began to wax dim, that he could not see; {#1-samuel-3-2}
@@ -15098,6 +15596,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#1-samuel-3-21)** And the LORD appeared again in Shiloh: for the LORD revealed himself to Samuel in Shiloh by the word of the LORD. {#1-samuel-3-21}
 
 ### 1 Samuel 4
+
+[Open 1 Samuel 4 on its own page](/bible/versions/kjv/text/1-samuel/4/)
 
 **[1](#1-samuel-4-1)** And the word of Samuel came to all Israel. Now Israel went out against the Philistines to battle, and pitched beside Ebenezer: and the Philistines pitched in Aphek. {#1-samuel-4-1}
 
@@ -15145,6 +15645,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 5
 
+[Open 1 Samuel 5 on its own page](/bible/versions/kjv/text/1-samuel/5/)
+
 **[1](#1-samuel-5-1)** And the Philistines took the ark of God, and brought it from Ebenezer unto Ashdod. {#1-samuel-5-1}
 
 **[2](#1-samuel-5-2)** When the Philistines took the ark of God, they brought it into the house of Dagon, and set it by Dagon. {#1-samuel-5-2}
@@ -15170,6 +15672,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#1-samuel-5-12)** And the men that died not were smitten with the emerods: and the cry of the city went up to heaven. {#1-samuel-5-12}
 
 ### 1 Samuel 6
+
+[Open 1 Samuel 6 on its own page](/bible/versions/kjv/text/1-samuel/6/)
 
 **[1](#1-samuel-6-1)** And the ark of the LORD was in the country of the Philistines seven months. {#1-samuel-6-1}
 
@@ -15215,6 +15719,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 7
 
+[Open 1 Samuel 7 on its own page](/bible/versions/kjv/text/1-samuel/7/)
+
 **[1](#1-samuel-7-1)** And the men of Kirjathjearim came, and fetched up the ark of the LORD, and brought it into the house of Abinadab in the hill, and sanctified Eleazar his son to keep the ark of the LORD. {#1-samuel-7-1}
 
 **[2](#1-samuel-7-2)** And it came to pass, while the ark abode in Kirjathjearim, that the time was long; for it was twenty years: and all the house of Israel lamented after the LORD. {#1-samuel-7-2}
@@ -15250,6 +15756,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#1-samuel-7-17)** And his return was to Ramah; for there was his house; and there he judged Israel; and there he built an altar unto the LORD. {#1-samuel-7-17}
 
 ### 1 Samuel 8
+
+[Open 1 Samuel 8 on its own page](/bible/versions/kjv/text/1-samuel/8/)
 
 **[1](#1-samuel-8-1)** And it came to pass, when Samuel was old, that he made his sons judges over Israel. {#1-samuel-8-1}
 
@@ -15296,6 +15804,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#1-samuel-8-22)** And the LORD said to Samuel, Hearken unto their voice, and make them a king. And Samuel said unto the men of Israel, Go ye every man unto his city. {#1-samuel-8-22}
 
 ### 1 Samuel 9
+
+[Open 1 Samuel 9 on its own page](/bible/versions/kjv/text/1-samuel/9/)
 
 **[1](#1-samuel-9-1)** Now there was a man of Benjamin, whose name was Kish, the son of Abiel, the son of Zeror, the son of Bechorath, the son of Aphiah, a Benjamite, a mighty man of power. {#1-samuel-9-1}
 
@@ -15353,6 +15863,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 10
 
+[Open 1 Samuel 10 on its own page](/bible/versions/kjv/text/1-samuel/10/)
+
 **[1](#1-samuel-10-1)** Then Samuel took a vial of oil, and poured it upon his head, and kissed him, and said, Is it not because the LORD hath anointed thee to be captain over his inheritance? {#1-samuel-10-1}
 
 **[2](#1-samuel-10-2)** When thou art departed from me to day, then thou shalt find two men by Rachel's sepulchre in the border of Benjamin at Zelzah; and they will say unto thee, The asses which thou wentest to seek are found: and, lo, thy father hath left the care of the asses, and sorroweth for you, saying, What shall I do for my son? {#1-samuel-10-2}
@@ -15409,6 +15921,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 11
 
+[Open 1 Samuel 11 on its own page](/bible/versions/kjv/text/1-samuel/11/)
+
 **[1](#1-samuel-11-1)** Then Nahash the Ammonite came up, and encamped against Jabeshgilead: and all the men of Jabesh said unto Nahash, Make a covenant with us, and we will serve thee. {#1-samuel-11-1}
 
 **[2](#1-samuel-11-2)** And Nahash the Ammonite answered them, On this condition will I make a covenant with you, that I may thrust out all your right eyes, and lay it for a reproach upon all Israel. {#1-samuel-11-2}
@@ -15440,6 +15954,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#1-samuel-11-15)** And all the people went to Gilgal; and there they made Saul king before the LORD in Gilgal; and there they sacrificed sacrifices of peace offerings before the LORD; and there Saul and all the men of Israel rejoiced greatly. {#1-samuel-11-15}
 
 ### 1 Samuel 12
+
+[Open 1 Samuel 12 on its own page](/bible/versions/kjv/text/1-samuel/12/)
 
 **[1](#1-samuel-12-1)** And Samuel said unto all Israel, Behold, I have hearkened unto your voice in all that ye said unto me, and have made a king over you. {#1-samuel-12-1}
 
@@ -15493,6 +16009,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 13
 
+[Open 1 Samuel 13 on its own page](/bible/versions/kjv/text/1-samuel/13/)
+
 **[1](#1-samuel-13-1)** Saul reigned one year; and when he had reigned two years over Israel, {#1-samuel-13-1}
 
 **[2](#1-samuel-13-2)** Saul chose him three thousand men of Israel; whereof two thousand were with Saul in Michmash and in mount Bethel, and a thousand were with Jonathan in Gibeah of Benjamin: and the rest of the people he sent every man to his tent. {#1-samuel-13-2}
@@ -15540,6 +16058,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#1-samuel-13-23)** And the garrison of the Philistines went out to the passage of Michmash. {#1-samuel-13-23}
 
 ### 1 Samuel 14
+
+[Open 1 Samuel 14 on its own page](/bible/versions/kjv/text/1-samuel/14/)
 
 **[1](#1-samuel-14-1)** Now it came to pass upon a day, that Jonathan the son of Saul said unto the young man that bare his armour, Come, and let us go over to the Philistines' garrison, that is on the other side. But he told not his father. {#1-samuel-14-1}
 
@@ -15647,6 +16167,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 15
 
+[Open 1 Samuel 15 on its own page](/bible/versions/kjv/text/1-samuel/15/)
+
 **[1](#1-samuel-15-1)** Samuel also said unto Saul, The LORD sent me to anoint thee to be king over his people, over Israel: now therefore hearken thou unto the voice of the words of the LORD. {#1-samuel-15-1}
 
 **[2](#1-samuel-15-2)** Thus saith the LORD of hosts, I remember that which Amalek did to Israel, how he laid wait for him in the way, when he came up from Egypt. {#1-samuel-15-2}
@@ -15719,6 +16241,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 16
 
+[Open 1 Samuel 16 on its own page](/bible/versions/kjv/text/1-samuel/16/)
+
 **[1](#1-samuel-16-1)** And the LORD said unto Samuel, How long wilt thou mourn for Saul, seeing I have rejected him from reigning over Israel? fill thine horn with oil, and go, I will send thee to Jesse the Bethlehemite: for I have provided me a king among his sons. {#1-samuel-16-1}
 
 **[2](#1-samuel-16-2)** And Samuel said, How can I go? if Saul hear it, he will kill me. And the LORD said, Take an heifer with thee, and say, I am come to sacrifice to the LORD. {#1-samuel-16-2}
@@ -15766,6 +16290,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#1-samuel-16-23)** And it came to pass, when the evil spirit from God was upon Saul, that David took an harp, and played with his hand: so Saul was refreshed, and was well, and the evil spirit departed from him. {#1-samuel-16-23}
 
 ### 1 Samuel 17
+
+[Open 1 Samuel 17 on its own page](/bible/versions/kjv/text/1-samuel/17/)
 
 **[1](#1-samuel-17-1)** Now the Philistines gathered together their armies to battle, and were gathered together at Shochoh, which belongeth to Judah, and pitched between Shochoh and Azekah, in Ephesdammim. {#1-samuel-17-1}
 
@@ -15885,6 +16411,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 18
 
+[Open 1 Samuel 18 on its own page](/bible/versions/kjv/text/1-samuel/18/)
+
 **[1](#1-samuel-18-1)** And it came to pass, when he had made an end of speaking unto Saul, that the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul. {#1-samuel-18-1}
 
 **[2](#1-samuel-18-2)** And Saul took him that day, and would let him go no more home to his father's house. {#1-samuel-18-2}
@@ -15947,6 +16475,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 19
 
+[Open 1 Samuel 19 on its own page](/bible/versions/kjv/text/1-samuel/19/)
+
 **[1](#1-samuel-19-1)** And Saul spake to Jonathan his son, and to all his servants, that they should kill David. {#1-samuel-19-1}
 
 **[2](#1-samuel-19-2)** But Jonathan Saul's son delighted much in David: and Jonathan told David, saying, Saul my father seeketh to kill thee: now therefore, I pray thee, take heed to thyself until the morning, and abide in a secret place, and hide thyself: {#1-samuel-19-2}
@@ -15996,6 +16526,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#1-samuel-19-24)** And he stripped off his clothes also, and prophesied before Samuel in like manner, and lay down naked all that day and all that night. Wherefore they say, Is Saul also among the prophets? {#1-samuel-19-24}
 
 ### 1 Samuel 20
+
+[Open 1 Samuel 20 on its own page](/bible/versions/kjv/text/1-samuel/20/)
 
 **[1](#1-samuel-20-1)** And David fled from Naioth in Ramah, and came and said before Jonathan, What have I done? what is mine iniquity? and what is my sin before thy father, that he seeketh my life? {#1-samuel-20-1}
 
@@ -16083,6 +16615,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 21
 
+[Open 1 Samuel 21 on its own page](/bible/versions/kjv/text/1-samuel/21/)
+
 **[1](#1-samuel-21-1)** Then came David to Nob to Ahimelech the priest: and Ahimelech was afraid at the meeting of David, and said unto him, Why art thou alone, and no man with thee? {#1-samuel-21-1}
 
 **[2](#1-samuel-21-2)** And David said unto Ahimelech the priest, The king hath commanded me a business, and hath said unto me, Let no man know any thing of the business whereabout I send thee, and what I have commanded thee: and I have appointed my servants to such and such a place. {#1-samuel-21-2}
@@ -16114,6 +16648,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#1-samuel-21-15)** Have I need of mad men, that ye have brought this fellow to play the mad man in my presence? shall this fellow come into my house? {#1-samuel-21-15}
 
 ### 1 Samuel 22
+
+[Open 1 Samuel 22 on its own page](/bible/versions/kjv/text/1-samuel/22/)
 
 **[1](#1-samuel-22-1)** David therefore departed thence, and escaped to the cave Adullam: and when his brethren and all his father's house heard it, they went down thither to him. {#1-samuel-22-1}
 
@@ -16162,6 +16698,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#1-samuel-22-23)** Abide thou with me, fear not: for he that seeketh my life seeketh thy life: but with me thou shalt be in safeguard. {#1-samuel-22-23}
 
 ### 1 Samuel 23
+
+[Open 1 Samuel 23 on its own page](/bible/versions/kjv/text/1-samuel/23/)
 
 **[1](#1-samuel-23-1)** Then they told David, saying, Behold, the Philistines fight against Keilah, and they rob the threshingfloors. {#1-samuel-23-1}
 
@@ -16223,6 +16761,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 24
 
+[Open 1 Samuel 24 on its own page](/bible/versions/kjv/text/1-samuel/24/)
+
 **[1](#1-samuel-24-1)** And it came to pass, when Saul was returned from following the Philistines, that it was told him, saying, Behold, David is in the wilderness of Engedi. {#1-samuel-24-1}
 
 **[2](#1-samuel-24-2)** Then Saul took three thousand chosen men out of all Israel, and went to seek David and his men upon the rocks of the wild goats. {#1-samuel-24-2}
@@ -16268,6 +16808,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#1-samuel-24-22)** And David sware unto Saul. And Saul went home; but David and his men gat them up unto the hold. {#1-samuel-24-22}
 
 ### 1 Samuel 25
+
+[Open 1 Samuel 25 on its own page](/bible/versions/kjv/text/1-samuel/25/)
 
 **[1](#1-samuel-25-1)** And Samuel died; and all the Israelites were gathered together, and lamented him, and buried him in his house at Ramah. And David arose, and went down to the wilderness of Paran. {#1-samuel-25-1}
 
@@ -16359,6 +16901,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 26
 
+[Open 1 Samuel 26 on its own page](/bible/versions/kjv/text/1-samuel/26/)
+
 **[1](#1-samuel-26-1)** And the Ziphites came unto Saul to Gibeah, saying, Doth not David hide himself in the hill of Hachilah, which is before Jeshimon? {#1-samuel-26-1}
 
 **[2](#1-samuel-26-2)** Then Saul arose, and went down to the wilderness of Ziph, having three thousand chosen men of Israel with him, to seek David in the wilderness of Ziph. {#1-samuel-26-2}
@@ -16411,6 +16955,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 27
 
+[Open 1 Samuel 27 on its own page](/bible/versions/kjv/text/1-samuel/27/)
+
 **[1](#1-samuel-27-1)** And David said in his heart, I shall now perish one day by the hand of Saul: there is nothing better for me than that I should speedily escape into the land of the Philistines; and Saul shall despair of me, to seek me any more in any coast of Israel: so shall I escape out of his hand. {#1-samuel-27-1}
 
 **[2](#1-samuel-27-2)** And David arose, and he passed over with the six hundred men that were with him unto Achish, the son of Maoch, king of Gath. {#1-samuel-27-2}
@@ -16436,6 +16982,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#1-samuel-27-12)** And Achish believed David, saying, He hath made his people Israel utterly to abhor him; therefore he shall be my servant for ever. {#1-samuel-27-12}
 
 ### 1 Samuel 28
+
+[Open 1 Samuel 28 on its own page](/bible/versions/kjv/text/1-samuel/28/)
 
 **[1](#1-samuel-28-1)** And it came to pass in those days, that the Philistines gathered their armies together for warfare, to fight with Israel. And Achish said unto David, Know thou assuredly, that thou shalt go out with me to battle, thou and thy men. {#1-samuel-28-1}
 
@@ -16489,6 +17037,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 29
 
+[Open 1 Samuel 29 on its own page](/bible/versions/kjv/text/1-samuel/29/)
+
 **[1](#1-samuel-29-1)** Now the Philistines gathered together all their armies to Aphek: and the Israelites pitched by a fountain which is in Jezreel. {#1-samuel-29-1}
 
 **[2](#1-samuel-29-2)** And the lords of the Philistines passed on by hundreds, and by thousands: but David and his men passed on in the rereward with Achish. {#1-samuel-29-2}
@@ -16512,6 +17062,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#1-samuel-29-11)** So David and his men rose up early to depart in the morning, to return into the land of the Philistines. And the Philistines went up to Jezreel. {#1-samuel-29-11}
 
 ### 1 Samuel 30
+
+[Open 1 Samuel 30 on its own page](/bible/versions/kjv/text/1-samuel/30/)
 
 **[1](#1-samuel-30-1)** And it came to pass, when David and his men were come to Ziklag on the third day, that the Amalekites had invaded the south, and Ziklag, and smitten Ziklag, and burned it with fire; {#1-samuel-30-1}
 
@@ -16577,6 +17129,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Samuel 31
 
+[Open 1 Samuel 31 on its own page](/bible/versions/kjv/text/1-samuel/31/)
+
 **[1](#1-samuel-31-1)** Now the Philistines fought against Israel: and the men of Israel fled from before the Philistines, and fell down slain in mount Gilboa. {#1-samuel-31-1}
 
 **[2](#1-samuel-31-2)** And the Philistines followed hard upon Saul and upon his sons; and the Philistines slew Jonathan, and Abinadab, and Melchishua, Saul's sons. {#1-samuel-31-2}
@@ -16605,7 +17159,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 2 Samuel
 
+[Open 2 Samuel on its own page](/bible/versions/kjv/text/2-samuel/)
+
 ### 2 Samuel 1
+
+[Open 2 Samuel 1 on its own page](/bible/versions/kjv/text/2-samuel/1/)
 
 **[1](#2-samuel-1-1)** Now it came to pass after the death of Saul, when David was returned from the slaughter of the Amalekites, and David had abode two days in Ziklag; {#2-samuel-1-1}
 
@@ -16662,6 +17220,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#2-samuel-1-27)** How are the mighty fallen, and the weapons of war perished! {#2-samuel-1-27}
 
 ### 2 Samuel 2
+
+[Open 2 Samuel 2 on its own page](/bible/versions/kjv/text/2-samuel/2/)
 
 **[1](#2-samuel-2-1)** And it came to pass after this, that David enquired of the LORD, saying, Shall I go up into any of the cities of Judah? And the LORD said unto him, Go up. And David said, Whither shall I go up? And he said, Unto Hebron. {#2-samuel-2-1}
 
@@ -16728,6 +17288,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[32](#2-samuel-2-32)** And they took up Asahel, and buried him in the sepulchre of his father, which was in Bethlehem. And Joab and his men went all night, and they came to Hebron at break of day. {#2-samuel-2-32}
 
 ### 2 Samuel 3
+
+[Open 2 Samuel 3 on its own page](/bible/versions/kjv/text/2-samuel/3/)
 
 **[1](#2-samuel-3-1)** Now there was long war between the house of Saul and the house of David: but David waxed stronger and stronger, and the house of Saul waxed weaker and weaker. {#2-samuel-3-1}
 
@@ -16809,6 +17371,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 4
 
+[Open 2 Samuel 4 on its own page](/bible/versions/kjv/text/2-samuel/4/)
+
 **[1](#2-samuel-4-1)** And when Saul's son heard that Abner was dead in Hebron, his hands were feeble, and all the Israelites were troubled. {#2-samuel-4-1}
 
 **[2](#2-samuel-4-2)** And Saul's son had two men that were captains of bands: the name of the one was Baanah, and the name of the other Rechab, the sons of Rimmon a Beerothite, of the children of Benjamin: (for Beeroth also was reckoned to Benjamin. {#2-samuel-4-2}
@@ -16834,6 +17398,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#2-samuel-4-12)** And David commanded his young men, and they slew them, and cut off their hands and their feet, and hanged them up over the pool in Hebron. But they took the head of Ishbosheth, and buried it in the sepulchre of Abner in Hebron. {#2-samuel-4-12}
 
 ### 2 Samuel 5
+
+[Open 2 Samuel 5 on its own page](/bible/versions/kjv/text/2-samuel/5/)
 
 **[1](#2-samuel-5-1)** Then came all the tribes of Israel to David unto Hebron, and spake, saying, Behold, we are thy bone and thy flesh. {#2-samuel-5-1}
 
@@ -16887,6 +17453,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 6
 
+[Open 2 Samuel 6 on its own page](/bible/versions/kjv/text/2-samuel/6/)
+
 **[1](#2-samuel-6-1)** Again, David gathered together all the chosen men of Israel, thirty thousand. {#2-samuel-6-1}
 
 **[2](#2-samuel-6-2)** And David arose, and went with all the people that were with him from Baale of Judah, to bring up from thence the ark of God, whose name is called by the name of the LORD of hosts that dwelleth between the cherubims. {#2-samuel-6-2}
@@ -16934,6 +17502,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#2-samuel-6-23)** Therefore Michal the daughter of Saul had no child unto the day of her death. {#2-samuel-6-23}
 
 ### 2 Samuel 7
+
+[Open 2 Samuel 7 on its own page](/bible/versions/kjv/text/2-samuel/7/)
 
 **[1](#2-samuel-7-1)** And it came to pass, when the king sat in his house, and the LORD had given him rest round about from all his enemies; {#2-samuel-7-1}
 
@@ -16995,6 +17565,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 8
 
+[Open 2 Samuel 8 on its own page](/bible/versions/kjv/text/2-samuel/8/)
+
 **[1](#2-samuel-8-1)** And after this it came to pass that David smote the Philistines, and subdued them: and David took Methegammah out of the hand of the Philistines. {#2-samuel-8-1}
 
 **[2](#2-samuel-8-2)** And he smote Moab, and measured them with a line, casting them down to the ground; even with two lines measured he to put to death, and with one full line to keep alive. And so the Moabites became David's servants, and brought gifts. {#2-samuel-8-2}
@@ -17033,6 +17605,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 9
 
+[Open 2 Samuel 9 on its own page](/bible/versions/kjv/text/2-samuel/9/)
+
 **[1](#2-samuel-9-1)** And David said, Is there yet any that is left of the house of Saul, that I may shew him kindness for Jonathan's sake? {#2-samuel-9-1}
 
 **[2](#2-samuel-9-2)** And there was of the house of Saul a servant whose name was Ziba. And when they had called him unto David, the king said unto him, Art thou Ziba? And he said, Thy servant is he. {#2-samuel-9-2}
@@ -17060,6 +17634,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#2-samuel-9-13)** So Mephibosheth dwelt in Jerusalem: for he did eat continually at the king's table; and was lame on both his feet. {#2-samuel-9-13}
 
 ### 2 Samuel 10
+
+[Open 2 Samuel 10 on its own page](/bible/versions/kjv/text/2-samuel/10/)
 
 **[1](#2-samuel-10-1)** And it came to pass after this, that the king of the children of Ammon died, and Hanun his son reigned in his stead. {#2-samuel-10-1}
 
@@ -17100,6 +17676,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[19](#2-samuel-10-19)** And when all the kings that were servants to Hadarezer saw that they were smitten before Israel, they made peace with Israel, and served them. So the Syrians feared to help the children of Ammon any more. {#2-samuel-10-19}
 
 ### 2 Samuel 11
+
+[Open 2 Samuel 11 on its own page](/bible/versions/kjv/text/2-samuel/11/)
 
 **[1](#2-samuel-11-1)** And it came to pass, after the year was expired, at the time when kings go forth to battle, that David sent Joab, and his servants with him, and all Israel; and they destroyed the children of Ammon, and besieged Rabbah. But David tarried still at Jerusalem. {#2-samuel-11-1}
 
@@ -17156,6 +17734,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#2-samuel-11-27)** And when the mourning was past, David sent and fetched her to his house, and she became his wife, and bare him a son. But the thing that David had done displeased the LORD. {#2-samuel-11-27}
 
 ### 2 Samuel 12
+
+[Open 2 Samuel 12 on its own page](/bible/versions/kjv/text/2-samuel/12/)
 
 **[1](#2-samuel-12-1)** And the LORD sent Nathan unto David. And he came unto him, and said unto him, There were two men in one city; the one rich, and the other poor. {#2-samuel-12-1}
 
@@ -17220,6 +17800,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#2-samuel-12-31)** And he brought forth the people that were therein, and put them under saws, and under harrows of iron, and under axes of iron, and made them pass through the brick-kiln: and thus did he unto all the cities of the children of Ammon. So David and all the people returned unto Jerusalem. {#2-samuel-12-31}
 
 ### 2 Samuel 13
+
+[Open 2 Samuel 13 on its own page](/bible/versions/kjv/text/2-samuel/13/)
 
 **[1](#2-samuel-13-1)** And it came to pass after this, that Absalom the son of David had a fair sister, whose name was Tamar; and Amnon the son of David loved her. {#2-samuel-13-1}
 
@@ -17301,6 +17883,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 14
 
+[Open 2 Samuel 14 on its own page](/bible/versions/kjv/text/2-samuel/14/)
+
 **[1](#2-samuel-14-1)** Now Joab the son of Zeruiah perceived that the king's heart was toward Absalom. {#2-samuel-14-1}
 
 **[2](#2-samuel-14-2)** And Joab sent to Tekoah, and fetched thence a wise woman, and said unto her, I pray thee, feign thyself to be a mourner, and put on now mourning apparel, and anoint not thyself with oil, but be as a woman that had a long time mourned for the dead: {#2-samuel-14-2}
@@ -17368,6 +17952,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#2-samuel-14-33)** So Joab came to the king, and told him: and when he had called for Absalom, he came to the king, and bowed himself on his face to the ground before the king: and the king kissed Absalom. {#2-samuel-14-33}
 
 ### 2 Samuel 15
+
+[Open 2 Samuel 15 on its own page](/bible/versions/kjv/text/2-samuel/15/)
 
 **[1](#2-samuel-15-1)** And it came to pass after this, that Absalom prepared him chariots and horses, and fifty men to run before him. {#2-samuel-15-1}
 
@@ -17445,6 +18031,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 16
 
+[Open 2 Samuel 16 on its own page](/bible/versions/kjv/text/2-samuel/16/)
+
 **[1](#2-samuel-16-1)** And when David was a little past the top of the hill, behold, Ziba the servant of Mephibosheth met him, with a couple of asses saddled, and upon them two hundred loaves of bread, and an hundred bunches of raisins, and an hundred of summer fruits, and a bottle of wine. {#2-samuel-16-1}
 
 **[2](#2-samuel-16-2)** And the king said unto Ziba, What meanest thou by these? And Ziba said, The asses be for the king's household to ride on; and the bread and summer fruit for the young men to eat; and the wine, that such as be faint in the wilderness may drink. {#2-samuel-16-2}
@@ -17492,6 +18080,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#2-samuel-16-23)** And the counsel of Ahithophel, which he counselled in those days, was as if a man had enquired at the oracle of God: so was all the counsel of Ahithophel both with David and with Absalom. {#2-samuel-16-23}
 
 ### 2 Samuel 17
+
+[Open 2 Samuel 17 on its own page](/bible/versions/kjv/text/2-samuel/17/)
 
 **[1](#2-samuel-17-1)** Moreover Ahithophel said unto Absalom, Let me now choose out twelve thousand men, and I will arise and pursue after David this night: {#2-samuel-17-1}
 
@@ -17552,6 +18142,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#2-samuel-17-29)** And honey, and butter, and sheep, and cheese of kine, for David, and for the people that were with him, to eat: for they said, The people is hungry, and weary, and thirsty, in the wilderness. {#2-samuel-17-29}
 
 ### 2 Samuel 18
+
+[Open 2 Samuel 18 on its own page](/bible/versions/kjv/text/2-samuel/18/)
 
 **[1](#2-samuel-18-1)** And David numbered the people that were with him, and set captains of thousands and captains of hundreds over them. {#2-samuel-18-1}
 
@@ -17620,6 +18212,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#2-samuel-18-33)** And the king was much moved, and went up to the chamber over the gate, and wept: and as he went, thus he said, O my son Absalom, my son, my son Absalom! would God I had died for thee, O Absalom, my son, my son! {#2-samuel-18-33}
 
 ### 2 Samuel 19
+
+[Open 2 Samuel 19 on its own page](/bible/versions/kjv/text/2-samuel/19/)
 
 **[1](#2-samuel-19-1)** And it was told Joab, Behold, the king weepeth and mourneth for Absalom. {#2-samuel-19-1}
 
@@ -17709,6 +18303,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 20
 
+[Open 2 Samuel 20 on its own page](/bible/versions/kjv/text/2-samuel/20/)
+
 **[1](#2-samuel-20-1)** And there happened to be there a man of Belial, whose name was Sheba, the son of Bichri, a Benjamite: and he blew a trumpet, and said, We have no part in David, neither have we inheritance in the son of Jesse: every man to his tents, O Israel. {#2-samuel-20-1}
 
 **[2](#2-samuel-20-2)** So every man of Israel went up from after David, and followed Sheba the son of Bichri: but the men of Judah clave unto their king, from Jordan even to Jerusalem. {#2-samuel-20-2}
@@ -17763,6 +18359,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 21
 
+[Open 2 Samuel 21 on its own page](/bible/versions/kjv/text/2-samuel/21/)
+
 **[1](#2-samuel-21-1)** Then there was a famine in the days of David three years, year after year; and David enquired of the LORD. And the LORD answered, It is for Saul, and for his bloody house, because he slew the Gibeonites. {#2-samuel-21-1}
 
 **[2](#2-samuel-21-2)** And the king called the Gibeonites, and said unto them; (now the Gibeonites were not of the children of Israel, but of the remnant of the Amorites; and the children of Israel had sworn unto them: and Saul sought to slay them in his zeal to the children of Israel and Judah.) {#2-samuel-21-2}
@@ -17808,6 +18406,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#2-samuel-21-22)** These four were born to the giant in Gath, and fell by the hand of David, and by the hand of his servants. {#2-samuel-21-22}
 
 ### 2 Samuel 22
+
+[Open 2 Samuel 22 on its own page](/bible/versions/kjv/text/2-samuel/22/)
 
 **[1](#2-samuel-22-1)** And David spake unto the LORD the words of this song in the day that the LORD had delivered him out of the hand of all his enemies, and out of the hand of Saul: {#2-samuel-22-1}
 
@@ -17913,6 +18513,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 23
 
+[Open 2 Samuel 23 on its own page](/bible/versions/kjv/text/2-samuel/23/)
+
 **[1](#2-samuel-23-1)** Now these be the last words of David. David the son of Jesse said, and the man who was raised up on high, the anointed of the God of Jacob, and the sweet psalmist of Israel, said, {#2-samuel-23-1}
 
 **[2](#2-samuel-23-2)** The Spirit of the LORD spake by me, and his word was in my tongue. {#2-samuel-23-2}
@@ -17993,6 +18595,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Samuel 24
 
+[Open 2 Samuel 24 on its own page](/bible/versions/kjv/text/2-samuel/24/)
+
 **[1](#2-samuel-24-1)** And again the anger of the LORD was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah. {#2-samuel-24-1}
 
 **[2](#2-samuel-24-2)** For the king said to Joab the captain of the host, which was with him, Go now through all the tribes of Israel, from Dan even to Beersheba, and number ye the people, that I may know the number of the people. {#2-samuel-24-2}
@@ -18045,7 +18649,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 1 Kings
 
+[Open 1 Kings on its own page](/bible/versions/kjv/text/1-kings/)
+
 ### 1 Kings 1
+
+[Open 1 Kings 1 on its own page](/bible/versions/kjv/text/1-kings/1/)
 
 **[1](#1-kings-1-1)** Now king David was old and stricken in years; and they covered him with clothes, but he gat no heat. {#1-kings-1-1}
 
@@ -18155,6 +18763,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 2
 
+[Open 1 Kings 2 on its own page](/bible/versions/kjv/text/1-kings/2/)
+
 **[1](#1-kings-2-1)** Now the days of David drew nigh that he should die; and he charged Solomon his son, saying, {#1-kings-2-1}
 
 **[2](#1-kings-2-2)** I go the way of all the earth: be thou strong therefore, and shew thyself a man; {#1-kings-2-2}
@@ -18249,6 +18859,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 3
 
+[Open 1 Kings 3 on its own page](/bible/versions/kjv/text/1-kings/3/)
+
 **[1](#1-kings-3-1)** And Solomon made affinity with Pharaoh king of Egypt, and took Pharaoh's daughter, and brought her into the city of David, until he had made an end of building his own house, and the house of the LORD, and the wall of Jerusalem round about. {#1-kings-3-1}
 
 **[2](#1-kings-3-2)** Only the people sacrificed in high places, because there was no house built unto the name of the LORD, until those days. {#1-kings-3-2}
@@ -18306,6 +18918,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#1-kings-3-28)** And all Israel heard of the judgment which the king had judged; and they feared the king: for they saw that the wisdom of God was in him, to do judgment. {#1-kings-3-28}
 
 ### 1 Kings 4
+
+[Open 1 Kings 4 on its own page](/bible/versions/kjv/text/1-kings/4/)
 
 **[1](#1-kings-4-1)** So king Solomon was king over all Israel. {#1-kings-4-1}
 
@@ -18377,6 +18991,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 5
 
+[Open 1 Kings 5 on its own page](/bible/versions/kjv/text/1-kings/5/)
+
 **[1](#1-kings-5-1)** And Hiram king of Tyre sent his servants unto Solomon; for he had heard that they had anointed him king in the room of his father: for Hiram was ever a lover of David. {#1-kings-5-1}
 
 **[2](#1-kings-5-2)** And Solomon sent to Hiram, saying, {#1-kings-5-2}
@@ -18414,6 +19030,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#1-kings-5-18)** And Solomon's builders and Hiram's builders did hew them, and the stonesquarers: so they prepared timber and stones to build the house. {#1-kings-5-18}
 
 ### 1 Kings 6
+
+[Open 1 Kings 6 on its own page](/bible/versions/kjv/text/1-kings/6/)
 
 **[1](#1-kings-6-1)** And it came to pass in the four hundred and eightieth year after the children of Israel were come out of the land of Egypt, in the fourth year of Solomon's reign over Israel, in the month Zif, which is the second month, that he began to build the house of the LORD. {#1-kings-6-1}
 
@@ -18492,6 +19110,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[38](#1-kings-6-38)** And in the eleventh year, in the month Bul, which is the eighth month, was the house finished throughout all the parts thereof, and according to all the fashion of it. So was he seven years in building it. {#1-kings-6-38}
 
 ### 1 Kings 7
+
+[Open 1 Kings 7 on its own page](/bible/versions/kjv/text/1-kings/7/)
 
 **[1](#1-kings-7-1)** But Solomon was building his own house thirteen years, and he finished all his house. {#1-kings-7-1}
 
@@ -18596,6 +19216,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[51](#1-kings-7-51)** So was ended all the work that king Solomon made for the house of the LORD. And Solomon brought in the things which David his father had dedicated; even the silver, and the gold, and the vessels, did he put among the treasures of the house of the LORD. {#1-kings-7-51}
 
 ### 1 Kings 8
+
+[Open 1 Kings 8 on its own page](/bible/versions/kjv/text/1-kings/8/)
 
 **[1](#1-kings-8-1)** Then Solomon assembled the elders of Israel, and all the heads of the tribes, the chief of the fathers of the children of Israel, unto king Solomon in Jerusalem, that they might bring up the ark of the covenant of the LORD out of the city of David, which is Zion. {#1-kings-8-1}
 
@@ -18731,6 +19353,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 9
 
+[Open 1 Kings 9 on its own page](/bible/versions/kjv/text/1-kings/9/)
+
 **[1](#1-kings-9-1)** And it came to pass, when Solomon had finished the building of the house of the LORD, and the king's house, and all Solomon's desire which he was pleased to do, {#1-kings-9-1}
 
 **[2](#1-kings-9-2)** That the LORD appeared to Solomon the second time, as he had appeared unto him at Gibeon. {#1-kings-9-2}
@@ -18788,6 +19412,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#1-kings-9-28)** And they came to Ophir, and fetched from thence gold, four hundred and twenty talents, and brought it to king Solomon. {#1-kings-9-28}
 
 ### 1 Kings 10
+
+[Open 1 Kings 10 on its own page](/bible/versions/kjv/text/1-kings/10/)
 
 **[1](#1-kings-10-1)** And when the queen of Sheba heard of the fame of Solomon concerning the name of the LORD, she came to prove him with hard questions. {#1-kings-10-1}
 
@@ -18848,6 +19474,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#1-kings-10-29)** And a chariot came up and went out of Egypt for six hundred shekels of silver, and an horse for an hundred and fifty: and so for all the kings of the Hittites, and for the kings of Syria, did they bring them out by their means. {#1-kings-10-29}
 
 ### 1 Kings 11
+
+[Open 1 Kings 11 on its own page](/bible/versions/kjv/text/1-kings/11/)
 
 **[1](#1-kings-11-1)** But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites; {#1-kings-11-1}
 
@@ -18937,6 +19565,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 12
 
+[Open 1 Kings 12 on its own page](/bible/versions/kjv/text/1-kings/12/)
+
 **[1](#1-kings-12-1)** And Rehoboam went to Shechem: for all Israel were come to Shechem to make him king. {#1-kings-12-1}
 
 **[2](#1-kings-12-2)** And it came to pass, when Jeroboam the son of Nebat, who was yet in Egypt, heard of it, (for he was fled from the presence of king Solomon, and Jeroboam dwelt in Egypt;) {#1-kings-12-2}
@@ -19004,6 +19634,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#1-kings-12-33)** So he offered upon the altar which he had made in Bethel the fifteenth day of the eighth month, even in the month which he had devised of his own heart; and ordained a feast unto the children of Israel: and he offered upon the altar, and burnt incense. {#1-kings-12-33}
 
 ### 1 Kings 13
+
+[Open 1 Kings 13 on its own page](/bible/versions/kjv/text/1-kings/13/)
 
 **[1](#1-kings-13-1)** And, behold, there came a man of God out of Judah by the word of the LORD unto Bethel: and Jeroboam stood by the altar to burn incense. {#1-kings-13-1}
 
@@ -19075,6 +19707,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 14
 
+[Open 1 Kings 14 on its own page](/bible/versions/kjv/text/1-kings/14/)
+
 **[1](#1-kings-14-1)** At that time Abijah the son of Jeroboam fell sick. {#1-kings-14-1}
 
 **[2](#1-kings-14-2)** And Jeroboam said to his wife, Arise, I pray thee, and disguise thyself, that thou be not known to be the wife of Jeroboam; and get thee to Shiloh: behold, there is Ahijah the prophet, which told me that I should be king over this people. {#1-kings-14-2}
@@ -19138,6 +19772,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#1-kings-14-31)** And Rehoboam slept with his fathers, and was buried with his fathers in the city of David. And his mother's name was Naamah an Ammonitess. And Abijam his son reigned in his stead. {#1-kings-14-31}
 
 ### 1 Kings 15
+
+[Open 1 Kings 15 on its own page](/bible/versions/kjv/text/1-kings/15/)
 
 **[1](#1-kings-15-1)** Now in the eighteenth year of king Jeroboam the son of Nebat reigned Abijam over Judah. {#1-kings-15-1}
 
@@ -19209,6 +19845,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 16
 
+[Open 1 Kings 16 on its own page](/bible/versions/kjv/text/1-kings/16/)
+
 **[1](#1-kings-16-1)** Then the word of the LORD came to Jehu the son of Hanani against Baasha, saying, {#1-kings-16-1}
 
 **[2](#1-kings-16-2)** Forasmuch as I exalted thee out of the dust, and made thee prince over my people Israel; and thou hast walked in the way of Jeroboam, and hast made my people Israel to sin, to provoke me to anger with their sins; {#1-kings-16-2}
@@ -19279,6 +19917,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 17
 
+[Open 1 Kings 17 on its own page](/bible/versions/kjv/text/1-kings/17/)
+
 **[1](#1-kings-17-1)** And Elijah the Tishbite, who was of the inhabitants of Gilead, said unto Ahab, As the LORD God of Israel liveth, before whom I stand, there shall not be dew nor rain these years, but according to my word. {#1-kings-17-1}
 
 **[2](#1-kings-17-2)** And the word of the LORD came unto him, saying, {#1-kings-17-2}
@@ -19328,6 +19968,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#1-kings-17-24)** And the woman said to Elijah, Now by this I know that thou art a man of God, and that the word of the LORD in thy mouth is truth. {#1-kings-17-24}
 
 ### 1 Kings 18
+
+[Open 1 Kings 18 on its own page](/bible/versions/kjv/text/1-kings/18/)
 
 **[1](#1-kings-18-1)** And it came to pass after many days, that the word of the LORD came to Elijah in the third year, saying, Go, shew thyself unto Ahab; and I will send rain upon the earth. {#1-kings-18-1}
 
@@ -19423,6 +20065,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 19
 
+[Open 1 Kings 19 on its own page](/bible/versions/kjv/text/1-kings/19/)
+
 **[1](#1-kings-19-1)** And Ahab told Jezebel all that Elijah had done, and withal how he had slain all the prophets with the sword. {#1-kings-19-1}
 
 **[2](#1-kings-19-2)** Then Jezebel sent a messenger unto Elijah, saying, So let the gods do to me, and more also, if I make not thy life as the life of one of them by to morrow about this time. {#1-kings-19-2}
@@ -19466,6 +20110,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#1-kings-19-21)** And he returned back from him, and took a yoke of oxen, and slew them, and boiled their flesh with the instruments of the oxen, and gave unto the people, and they did eat. Then he arose, and went after Elijah, and ministered unto him. {#1-kings-19-21}
 
 ### 1 Kings 20
+
+[Open 1 Kings 20 on its own page](/bible/versions/kjv/text/1-kings/20/)
 
 **[1](#1-kings-20-1)** And Benhadad the king of Syria gathered all his host together: and there were thirty and two kings with him, and horses, and chariots; and he went up and besieged Samaria, and warred against it. {#1-kings-20-1}
 
@@ -19555,6 +20201,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Kings 21
 
+[Open 1 Kings 21 on its own page](/bible/versions/kjv/text/1-kings/21/)
+
 **[1](#1-kings-21-1)** And it came to pass after these things, that Naboth the Jezreelite had a vineyard, which was in Jezreel, hard by the palace of Ahab king of Samaria. {#1-kings-21-1}
 
 **[2](#1-kings-21-2)** And Ahab spake unto Naboth, saying, Give me thy vineyard, that I may have it for a garden of herbs, because it is near unto my house: and I will give thee for it a better vineyard than it; or, if it seem good to thee, I will give thee the worth of it in money. {#1-kings-21-2}
@@ -19614,6 +20262,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#1-kings-21-29)** Seest thou how Ahab humbleth himself before me? because he humbleth himself before me, I will not bring the evil in his days: but in his son's days will I bring the evil upon his house. {#1-kings-21-29}
 
 ### 1 Kings 22
+
+[Open 1 Kings 22 on its own page](/bible/versions/kjv/text/1-kings/22/)
 
 **[1](#1-kings-22-1)** And they continued three years without war between Syria and Israel. {#1-kings-22-1}
 
@@ -19723,7 +20373,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 2 Kings
 
+[Open 2 Kings on its own page](/bible/versions/kjv/text/2-kings/)
+
 ### 2 Kings 1
+
+[Open 2 Kings 1 on its own page](/bible/versions/kjv/text/2-kings/1/)
 
 **[1](#2-kings-1-1)** Then Moab rebelled against Israel after the death of Ahab. {#2-kings-1-1}
 
@@ -19762,6 +20416,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#2-kings-1-18)** Now the rest of the acts of Ahaziah which he did, are they not written in the book of the chronicles of the kings of Israel? {#2-kings-1-18}
 
 ### 2 Kings 2
+
+[Open 2 Kings 2 on its own page](/bible/versions/kjv/text/2-kings/2/)
 
 **[1](#2-kings-2-1)** And it came to pass, when the LORD would take up Elijah into heaven by a whirlwind, that Elijah went with Elisha from Gilgal. {#2-kings-2-1}
 
@@ -19814,6 +20470,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#2-kings-2-25)** And he went from thence to mount Carmel, and from thence he returned to Samaria. {#2-kings-2-25}
 
 ### 2 Kings 3
+
+[Open 2 Kings 3 on its own page](/bible/versions/kjv/text/2-kings/3/)
 
 **[1](#2-kings-3-1)** Now Jehoram the son of Ahab began to reign over Israel in Samaria the eighteenth year of Jehoshaphat king of Judah, and reigned twelve years. {#2-kings-3-1}
 
@@ -19870,6 +20528,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#2-kings-3-27)** Then he took his eldest son that should have reigned in his stead, and offered him for a burnt offering upon the wall. And there was great indignation against Israel: and they departed from him, and returned to their own land. {#2-kings-3-27}
 
 ### 2 Kings 4
+
+[Open 2 Kings 4 on its own page](/bible/versions/kjv/text/2-kings/4/)
 
 **[1](#2-kings-4-1)** Now there cried a certain woman of the wives of the sons of the prophets unto Elisha, saying, Thy servant my husband is dead; and thou knowest that thy servant did fear the LORD: and the creditor is come to take unto him my two sons to be bondmen. {#2-kings-4-1}
 
@@ -19961,6 +20621,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 5
 
+[Open 2 Kings 5 on its own page](/bible/versions/kjv/text/2-kings/5/)
+
 **[1](#2-kings-5-1)** Now Naaman, captain of the host of the king of Syria, was a great man with his master, and honourable, because by him the LORD had given deliverance unto Syria: he was also a mighty man in valour, but he was a leper. {#2-kings-5-1}
 
 **[2](#2-kings-5-2)** And the Syrians had gone out by companies, and had brought away captive out of the land of Israel a little maid; and she waited on Naaman's wife. {#2-kings-5-2}
@@ -20016,6 +20678,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#2-kings-5-27)** The leprosy therefore of Naaman shall cleave unto thee, and unto thy seed for ever. And he went out from his presence a leper as white as snow. {#2-kings-5-27}
 
 ### 2 Kings 6
+
+[Open 2 Kings 6 on its own page](/bible/versions/kjv/text/2-kings/6/)
 
 **[1](#2-kings-6-1)** And the sons of the prophets said unto Elisha, Behold now, the place where we dwell with thee is too strait for us. {#2-kings-6-1}
 
@@ -20085,6 +20749,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 7
 
+[Open 2 Kings 7 on its own page](/bible/versions/kjv/text/2-kings/7/)
+
 **[1](#2-kings-7-1)** Then Elisha said, Hear ye the word of the LORD; Thus saith the LORD, To morrow about this time shall a measure of fine flour be sold for a shekel, and two measures of barley for a shekel, in the gate of Samaria. {#2-kings-7-1}
 
 **[2](#2-kings-7-2)** Then a lord on whose hand the king leaned answered the man of God, and said, Behold, if the LORD would make windows in heaven, might this thing be? And he said, Behold, thou shalt see it with thine eyes, but shalt not eat thereof. {#2-kings-7-2}
@@ -20126,6 +20792,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#2-kings-7-20)** And so it fell out unto him: for the people trode upon him in the gate, and he died. {#2-kings-7-20}
 
 ### 2 Kings 8
+
+[Open 2 Kings 8 on its own page](/bible/versions/kjv/text/2-kings/8/)
 
 **[1](#2-kings-8-1)** Then spake Elisha unto the woman, whose son he had restored to life, saying, Arise, and go thou and thine household, and sojourn wheresoever thou canst sojourn: for the LORD hath called for a famine; and it shall also come upon the land seven years. {#2-kings-8-1}
 
@@ -20186,6 +20854,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#2-kings-8-29)** And king Joram went back to be healed in Jezreel of the wounds which the Syrians had given him at Ramah, when he fought against Hazael king of Syria. And Ahaziah the son of Jehoram king of Judah went down to see Joram the son of Ahab in Jezreel, because he was sick. {#2-kings-8-29}
 
 ### 2 Kings 9
+
+[Open 2 Kings 9 on its own page](/bible/versions/kjv/text/2-kings/9/)
 
 **[1](#2-kings-9-1)** And Elisha the prophet called one of the children of the prophets, and said unto him, Gird up thy loins, and take this box of oil in thine hand, and go to Ramothgilead: {#2-kings-9-1}
 
@@ -20263,6 +20933,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 10
 
+[Open 2 Kings 10 on its own page](/bible/versions/kjv/text/2-kings/10/)
+
 **[1](#2-kings-10-1)** And Ahab had seventy sons in Samaria. And Jehu wrote letters, and sent to Samaria, unto the rulers of Jezreel, to the elders, and to them that brought up Ahab's children, saying, {#2-kings-10-1}
 
 **[2](#2-kings-10-2)** Now as soon as this letter cometh to you, seeing your master's sons are with you, and there are with you chariots and horses, a fenced city also, and armour; {#2-kings-10-2}
@@ -20337,6 +21009,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 11
 
+[Open 2 Kings 11 on its own page](/bible/versions/kjv/text/2-kings/11/)
+
 **[1](#2-kings-11-1)** And when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the seed royal. {#2-kings-11-1}
 
 **[2](#2-kings-11-2)** But Jehosheba, the daughter of king Joram, sister of Ahaziah, took Joash the son of Ahaziah, and stole him from among the king's sons which were slain; and they hid him, even him and his nurse, in the bedchamber from Athaliah, so that he was not slain. {#2-kings-11-2}
@@ -20381,6 +21055,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 12
 
+[Open 2 Kings 12 on its own page](/bible/versions/kjv/text/2-kings/12/)
+
 **[1](#2-kings-12-1)** In the seventh year of Jehu Jehoash began to reign; and forty years reigned he in Jerusalem. And his mother's name was Zibiah of Beersheba. {#2-kings-12-1}
 
 **[2](#2-kings-12-2)** And Jehoash did that which was right in the sight of the LORD all his days wherein Jehoiada the priest instructed him. {#2-kings-12-2}
@@ -20424,6 +21100,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#2-kings-12-21)** For Jozachar the son of Shimeath, and Jehozabad the son of Shomer, his servants, smote him, and he died; and they buried him with his fathers in the city of David: and Amaziah his son reigned in his stead. {#2-kings-12-21}
 
 ### 2 Kings 13
+
+[Open 2 Kings 13 on its own page](/bible/versions/kjv/text/2-kings/13/)
 
 **[1](#2-kings-13-1)** In the three and twentieth year of Joash the son of Ahaziah king of Judah Jehoahaz the son of Jehu began to reign over Israel in Samaria, and reigned seventeen years. {#2-kings-13-1}
 
@@ -20476,6 +21154,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#2-kings-13-25)** And Jehoash the son of Jehoahaz took again out of the hand of Benhadad the son of Hazael the cities, which he had taken out of the hand of Jehoahaz his father by war. Three times did Joash beat him, and recovered the cities of Israel. {#2-kings-13-25}
 
 ### 2 Kings 14
+
+[Open 2 Kings 14 on its own page](/bible/versions/kjv/text/2-kings/14/)
 
 **[1](#2-kings-14-1)** In the second year of Joash son of Jehoahaz king of Israel reigned Amaziah the son of Joash king of Judah. {#2-kings-14-1}
 
@@ -20536,6 +21216,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#2-kings-14-29)** And Jeroboam slept with his fathers, even with the kings of Israel; and Zachariah his son reigned in his stead. {#2-kings-14-29}
 
 ### 2 Kings 15
+
+[Open 2 Kings 15 on its own page](/bible/versions/kjv/text/2-kings/15/)
 
 **[1](#2-kings-15-1)** In the twenty and seventh year of Jeroboam king of Israel began Azariah son of Amaziah king of Judah to reign. {#2-kings-15-1}
 
@@ -20615,6 +21297,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 16
 
+[Open 2 Kings 16 on its own page](/bible/versions/kjv/text/2-kings/16/)
+
 **[1](#2-kings-16-1)** In the seventeenth year of Pekah the son of Remaliah Ahaz the son of Jotham king of Judah began to reign. {#2-kings-16-1}
 
 **[2](#2-kings-16-2)** Twenty years old was Ahaz when he began to reign, and reigned sixteen years in Jerusalem, and did not that which was right in the sight of the LORD his God, like David his father. {#2-kings-16-2}
@@ -20656,6 +21340,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#2-kings-16-20)** And Ahaz slept with his fathers, and was buried with his fathers in the city of David: and Hezekiah his son reigned in his stead. {#2-kings-16-20}
 
 ### 2 Kings 17
+
+[Open 2 Kings 17 on its own page](/bible/versions/kjv/text/2-kings/17/)
 
 **[1](#2-kings-17-1)** In the twelfth year of Ahaz king of Judah began Hoshea the son of Elah to reign in Samaria over Israel nine years. {#2-kings-17-1}
 
@@ -20741,6 +21427,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 18
 
+[Open 2 Kings 18 on its own page](/bible/versions/kjv/text/2-kings/18/)
+
 **[1](#2-kings-18-1)** Now it came to pass in the third year of Hoshea son of Elah king of Israel, that Hezekiah the son of Ahaz king of Judah began to reign. {#2-kings-18-1}
 
 **[2](#2-kings-18-2)** Twenty and five years old was he when he began to reign; and he reigned twenty and nine years in Jerusalem. His mother's name also was Abi, the daughter of Zachariah. {#2-kings-18-2}
@@ -20816,6 +21504,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[37](#2-kings-18-37)** Then came Eliakim the son of Hilkiah, which was over the household, and Shebna the scribe, and Joah the son of Asaph the recorder, to Hezekiah with their clothes rent, and told him the words of Rabshakeh. {#2-kings-18-37}
 
 ### 2 Kings 19
+
+[Open 2 Kings 19 on its own page](/bible/versions/kjv/text/2-kings/19/)
 
 **[1](#2-kings-19-1)** And it came to pass, when king Hezekiah heard it, that he rent his clothes, and covered himself with sackcloth, and went into the house of the LORD. {#2-kings-19-1}
 
@@ -20893,6 +21583,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 20
 
+[Open 2 Kings 20 on its own page](/bible/versions/kjv/text/2-kings/20/)
+
 **[1](#2-kings-20-1)** In those days was Hezekiah sick unto death. And the prophet Isaiah the son of Amoz came to him, and said unto him, Thus saith the LORD, Set thine house in order; for thou shalt die, and not live. {#2-kings-20-1}
 
 **[2](#2-kings-20-2)** Then he turned his face to the wall, and prayed unto the LORD, saying, {#2-kings-20-2}
@@ -20936,6 +21628,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#2-kings-20-21)** And Hezekiah slept with his fathers: and Manasseh his son reigned in his stead. {#2-kings-20-21}
 
 ### 2 Kings 21
+
+[Open 2 Kings 21 on its own page](/bible/versions/kjv/text/2-kings/21/)
 
 **[1](#2-kings-21-1)** Manasseh was twelve years old when he began to reign, and reigned fifty and five years in Jerusalem. And his mother's name was Hephzibah. {#2-kings-21-1}
 
@@ -20991,6 +21685,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 22
 
+[Open 2 Kings 22 on its own page](/bible/versions/kjv/text/2-kings/22/)
+
 **[1](#2-kings-22-1)** Josiah was eight years old when he began to reign, and he reigned thirty and one years in Jerusalem. And his mother's name was Jedidah, the daughter of Adaiah of Boscath. {#2-kings-22-1}
 
 **[2](#2-kings-22-2)** And he did that which was right in the sight of the LORD, and walked in all the way of David his father, and turned not aside to the right hand or to the left. {#2-kings-22-2}
@@ -21032,6 +21728,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#2-kings-22-20)** Behold therefore, I will gather thee unto thy fathers, and thou shalt be gathered into thy grave in peace; and thine eyes shall not see all the evil which I will bring upon this place. And they brought the king word again. {#2-kings-22-20}
 
 ### 2 Kings 23
+
+[Open 2 Kings 23 on its own page](/bible/versions/kjv/text/2-kings/23/)
 
 **[1](#2-kings-23-1)** And the king sent, and they gathered unto him all the elders of Judah and of Jerusalem. {#2-kings-23-1}
 
@@ -21109,6 +21807,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Kings 24
 
+[Open 2 Kings 24 on its own page](/bible/versions/kjv/text/2-kings/24/)
+
 **[1](#2-kings-24-1)** In his days Nebuchadnezzar king of Babylon came up, and Jehoiakim became his servant three years: then he turned and rebelled against him. {#2-kings-24-1}
 
 **[2](#2-kings-24-2)** And the LORD sent against him bands of the Chaldees, and bands of the Syrians, and bands of the Moabites, and bands of the children of Ammon, and sent them against Judah to destroy it, according to the word of the LORD, which he spake by his servants the prophets. {#2-kings-24-2}
@@ -21150,6 +21850,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#2-kings-24-20)** For through the anger of the LORD it came to pass in Jerusalem and Judah, until he had cast them out from his presence, that Zedekiah rebelled against the king of Babylon. {#2-kings-24-20}
 
 ### 2 Kings 25
+
+[Open 2 Kings 25 on its own page](/bible/versions/kjv/text/2-kings/25/)
 
 **[1](#2-kings-25-1)** And it came to pass in the ninth year of his reign, in the tenth month, in the tenth day of the month, that Nebuchadnezzar king of Babylon came, he, and all his host, against Jerusalem, and pitched against it; and they built forts against it round about. {#2-kings-25-1}
 
@@ -21213,7 +21915,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 1 Chronicles
 
+[Open 1 Chronicles on its own page](/bible/versions/kjv/text/1-chronicles/)
+
 ### 1 Chronicles 1
+
+[Open 1 Chronicles 1 on its own page](/bible/versions/kjv/text/1-chronicles/1/)
 
 **[1](#1-chronicles-1-1)** Adam, Sheth, Enosh, {#1-chronicles-1-1}
 
@@ -21324,6 +22030,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[54](#1-chronicles-1-54)** Duke Magdiel, duke Iram. These are the dukes of Edom. {#1-chronicles-1-54}
 
 ### 1 Chronicles 2
+
+[Open 1 Chronicles 2 on its own page](/bible/versions/kjv/text/1-chronicles/2/)
 
 **[1](#1-chronicles-2-1)** These are the sons of Israel; Reuben, Simeon, Levi, and Judah, Issachar, and Zebulun, {#1-chronicles-2-1}
 
@@ -21437,6 +22145,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 3
 
+[Open 1 Chronicles 3 on its own page](/bible/versions/kjv/text/1-chronicles/3/)
+
 **[1](#1-chronicles-3-1)** Now these were the sons of David, which were born unto him in Hebron; the firstborn Amnon, of Ahinoam the Jezreelitess; the second Daniel, of Abigail the Carmelitess: {#1-chronicles-3-1}
 
 **[2](#1-chronicles-3-2)** The third, Absalom the son of Maachah the daughter of Talmai king of Geshur: the fourth, Adonijah the son of Haggith: {#1-chronicles-3-2}
@@ -21486,6 +22196,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#1-chronicles-3-24)** And the sons of Elioenai were, Hodaiah, and Eliashib, and Pelaiah, and Akkub, and Johanan, and Dalaiah, and Anani, seven. {#1-chronicles-3-24}
 
 ### 1 Chronicles 4
+
+[Open 1 Chronicles 4 on its own page](/bible/versions/kjv/text/1-chronicles/4/)
 
 **[1](#1-chronicles-4-1)** The sons of Judah; Pharez, Hezron, and Carmi, and Hur, and Shobal. {#1-chronicles-4-1}
 
@@ -21575,6 +22287,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 5
 
+[Open 1 Chronicles 5 on its own page](/bible/versions/kjv/text/1-chronicles/5/)
+
 **[1](#1-chronicles-5-1)** Now the sons of Reuben the firstborn of Israel, (for he was the firstborn; but, forasmuch as he defiled his father's bed, his birthright was given unto the sons of Joseph the son of Israel: and the genealogy is not to be reckoned after the birthright. {#1-chronicles-5-1}
 
 **[2](#1-chronicles-5-2)** For Judah prevailed above his brethren, and of him came the chief ruler; but the birthright was Joseph's:) {#1-chronicles-5-2}
@@ -21628,6 +22342,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[26](#1-chronicles-5-26)** And the God of Israel stirred up the spirit of Pul king of Assyria, and the spirit of Tilgathpilneser king of Assyria, and he carried them away, even the Reubenites, and the Gadites, and the half tribe of Manasseh, and brought them unto Halah, and Habor, and Hara, and to the river Gozan, unto this day. {#1-chronicles-5-26}
 
 ### 1 Chronicles 6
+
+[Open 1 Chronicles 6 on its own page](/bible/versions/kjv/text/1-chronicles/6/)
 
 **[1](#1-chronicles-6-1)** The sons of Levi; Gershon, Kohath, and Merari. {#1-chronicles-6-1}
 
@@ -21793,6 +22509,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 7
 
+[Open 1 Chronicles 7 on its own page](/bible/versions/kjv/text/1-chronicles/7/)
+
 **[1](#1-chronicles-7-1)** Now the sons of Issachar were, Tola, and Puah, Jashub, and Shimrom, four. {#1-chronicles-7-1}
 
 **[2](#1-chronicles-7-2)** And the sons of Tola; Uzzi, and Rephaiah, and Jeriel, and Jahmai, and Jibsam, and Shemuel, heads of their father's house, to wit, of Tola: they were valiant men of might in their generations; whose number was in the days of David two and twenty thousand and six hundred. {#1-chronicles-7-2}
@@ -21875,6 +22593,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 8
 
+[Open 1 Chronicles 8 on its own page](/bible/versions/kjv/text/1-chronicles/8/)
+
 **[1](#1-chronicles-8-1)** Now Benjamin begat Bela his firstborn, Ashbel the second, and Aharah the third, {#1-chronicles-8-1}
 
 **[2](#1-chronicles-8-2)** Nohah the fourth, and Rapha the fifth. {#1-chronicles-8-2}
@@ -21956,6 +22676,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[40](#1-chronicles-8-40)** And the sons of Ulam were mighty men of valour, archers, and had many sons, and sons' sons, an hundred and fifty. All these are of the sons of Benjamin. {#1-chronicles-8-40}
 
 ### 1 Chronicles 9
+
+[Open 1 Chronicles 9 on its own page](/bible/versions/kjv/text/1-chronicles/9/)
 
 **[1](#1-chronicles-9-1)** So all Israel were reckoned by genealogies; and, behold, they were written in the book of the kings of Israel and Judah, who were carried away to Babylon for their transgression. {#1-chronicles-9-1}
 
@@ -22047,6 +22769,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 10
 
+[Open 1 Chronicles 10 on its own page](/bible/versions/kjv/text/1-chronicles/10/)
+
 **[1](#1-chronicles-10-1)** Now the Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain in mount Gilboa. {#1-chronicles-10-1}
 
 **[2](#1-chronicles-10-2)** And the Philistines followed hard after Saul, and after his sons; and the Philistines slew Jonathan, and Abinadab, and Malchishua, the sons of Saul. {#1-chronicles-10-2}
@@ -22076,6 +22800,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#1-chronicles-10-14)** And enquired not of the LORD: therefore he slew him, and turned the kingdom unto David the son of Jesse. {#1-chronicles-10-14}
 
 ### 1 Chronicles 11
+
+[Open 1 Chronicles 11 on its own page](/bible/versions/kjv/text/1-chronicles/11/)
 
 **[1](#1-chronicles-11-1)** Then all Israel gathered themselves to David unto Hebron, saying, Behold, we are thy bone and thy flesh. {#1-chronicles-11-1}
 
@@ -22173,6 +22899,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 12
 
+[Open 1 Chronicles 12 on its own page](/bible/versions/kjv/text/1-chronicles/12/)
+
 **[1](#1-chronicles-12-1)** Now these are they that came to David to Ziklag, while he yet kept himself close because of Saul the son of Kish: and they were among the mighty men, helpers of the war. {#1-chronicles-12-1}
 
 **[2](#1-chronicles-12-2)** They were armed with bows, and could use both the right hand and the left in hurling stones and shooting arrows out of a bow, even of Saul's brethren of Benjamin. {#1-chronicles-12-2}
@@ -22255,6 +22983,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 13
 
+[Open 1 Chronicles 13 on its own page](/bible/versions/kjv/text/1-chronicles/13/)
+
 **[1](#1-chronicles-13-1)** And David consulted with the captains of thousands and hundreds, and with every leader. {#1-chronicles-13-1}
 
 **[2](#1-chronicles-13-2)** And David said unto all the congregation of Israel, If it seem good unto you, and that it be of the LORD our God, let us send abroad unto our brethren every where, that are left in all the land of Israel, and with them also to the priests and Levites which are in their cities and suburbs, that they may gather themselves unto us: {#1-chronicles-13-2}
@@ -22284,6 +23014,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#1-chronicles-13-14)** And the ark of God remained with the family of Obededom in his house three months. And the LORD blessed the house of Obededom, and all that he had. {#1-chronicles-13-14}
 
 ### 1 Chronicles 14
+
+[Open 1 Chronicles 14 on its own page](/bible/versions/kjv/text/1-chronicles/14/)
 
 **[1](#1-chronicles-14-1)** Now Hiram king of Tyre sent messengers to David, and timber of cedars, with masons and carpenters, to build him an house. {#1-chronicles-14-1}
 
@@ -22320,6 +23052,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#1-chronicles-14-17)** And the fame of David went out into all lands; and the LORD brought the fear of him upon all nations. {#1-chronicles-14-17}
 
 ### 1 Chronicles 15
+
+[Open 1 Chronicles 15 on its own page](/bible/versions/kjv/text/1-chronicles/15/)
 
 **[1](#1-chronicles-15-1)** And David made him houses in the city of David, and prepared a place for the ark of God, and pitched for it a tent. {#1-chronicles-15-1}
 
@@ -22380,6 +23114,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#1-chronicles-15-29)** And it came to pass, as the ark of the covenant of the LORD came to the city of David, that Michal, the daughter of Saul looking out at a window saw king David dancing and playing: and she despised him in her heart. {#1-chronicles-15-29}
 
 ### 1 Chronicles 16
+
+[Open 1 Chronicles 16 on its own page](/bible/versions/kjv/text/1-chronicles/16/)
 
 **[1](#1-chronicles-16-1)** So they brought the ark of God, and set it in the midst of the tent that David had pitched for it: and they offered burnt sacrifices and peace offerings before God. {#1-chronicles-16-1}
 
@@ -22469,6 +23205,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 17
 
+[Open 1 Chronicles 17 on its own page](/bible/versions/kjv/text/1-chronicles/17/)
+
 **[1](#1-chronicles-17-1)** Now it came to pass, as David sat in his house, that David said to Nathan the prophet, Lo, I dwell in an house of cedars, but the ark of the covenant of the LORD remaineth under curtains. {#1-chronicles-17-1}
 
 **[2](#1-chronicles-17-2)** Then Nathan said unto David, Do all that is in thine heart; for God is with thee. {#1-chronicles-17-2}
@@ -22525,6 +23263,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 18
 
+[Open 1 Chronicles 18 on its own page](/bible/versions/kjv/text/1-chronicles/18/)
+
 **[1](#1-chronicles-18-1)** Now after this it came to pass, that David smote the Philistines, and subdued them, and took Gath and her towns out of the hand of the Philistines. {#1-chronicles-18-1}
 
 **[2](#1-chronicles-18-2)** And he smote Moab; and the Moabites became David's servants, and brought gifts. {#1-chronicles-18-2}
@@ -22560,6 +23300,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#1-chronicles-18-17)** And Benaiah the son of Jehoiada was over the Cherethites and the Pelethites; and the sons of David were chief about the king. {#1-chronicles-18-17}
 
 ### 1 Chronicles 19
+
+[Open 1 Chronicles 19 on its own page](/bible/versions/kjv/text/1-chronicles/19/)
 
 **[1](#1-chronicles-19-1)** Now it came to pass after this, that Nahash the king of the children of Ammon died, and his son reigned in his stead. {#1-chronicles-19-1}
 
@@ -22601,6 +23343,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 20
 
+[Open 1 Chronicles 20 on its own page](/bible/versions/kjv/text/1-chronicles/20/)
+
 **[1](#1-chronicles-20-1)** And it came to pass, that after the year was expired, at the time that kings go out to battle, Joab led forth the power of the army, and wasted the country of the children of Ammon, and came and besieged Rabbah. But David tarried at Jerusalem. And Joab smote Rabbah, and destroyed it. {#1-chronicles-20-1}
 
 **[2](#1-chronicles-20-2)** And David took the crown of their king from off his head, and found it to weigh a talent of gold, and there were precious stones in it; and it was set upon David's head: and he brought also exceeding much spoil out of the city. {#1-chronicles-20-2}
@@ -22618,6 +23362,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#1-chronicles-20-8)** These were born unto the giant in Gath; and they fell by the hand of David, and by the hand of his servants. {#1-chronicles-20-8}
 
 ### 1 Chronicles 21
+
+[Open 1 Chronicles 21 on its own page](/bible/versions/kjv/text/1-chronicles/21/)
 
 **[1](#1-chronicles-21-1)** And Satan stood up against Israel, and provoked David to number Israel. {#1-chronicles-21-1}
 
@@ -22681,6 +23427,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 22
 
+[Open 1 Chronicles 22 on its own page](/bible/versions/kjv/text/1-chronicles/22/)
+
 **[1](#1-chronicles-22-1)** Then David said, This is the house of the LORD God, and this is the altar of the burnt offering for Israel. {#1-chronicles-22-1}
 
 **[2](#1-chronicles-22-2)** And David commanded to gather together the strangers that were in the land of Israel; and he set masons to hew wrought stones to build the house of God. {#1-chronicles-22-2}
@@ -22720,6 +23468,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[19](#1-chronicles-22-19)** Now set your heart and your soul to seek the LORD your God; arise therefore, and build ye the sanctuary of the LORD God, to bring the ark of the covenant of the LORD, and the holy vessels of God, into the house that is to be built to the name of the LORD. {#1-chronicles-22-19}
 
 ### 1 Chronicles 23
+
+[Open 1 Chronicles 23 on its own page](/bible/versions/kjv/text/1-chronicles/23/)
 
 **[1](#1-chronicles-23-1)** So when David was old and full of days, he made Solomon his son king over Israel. {#1-chronicles-23-1}
 
@@ -22787,6 +23537,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 24
 
+[Open 1 Chronicles 24 on its own page](/bible/versions/kjv/text/1-chronicles/24/)
+
 **[1](#1-chronicles-24-1)** Now these are the divisions of the sons of Aaron. The sons of Aaron; Nadab, and Abihu, Eleazar, and Ithamar. {#1-chronicles-24-1}
 
 **[2](#1-chronicles-24-2)** But Nadab and Abihu died before their father, and had no children: therefore Eleazar and Ithamar executed the priest's office. {#1-chronicles-24-2}
@@ -22851,6 +23603,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 25
 
+[Open 1 Chronicles 25 on its own page](/bible/versions/kjv/text/1-chronicles/25/)
+
 **[1](#1-chronicles-25-1)** Moreover David and the captains of the host separated to the service of the sons of Asaph, and of Heman, and of Jeduthun, who should prophesy with harps, with psalteries, and with cymbals: and the number of the workmen according to their service was: {#1-chronicles-25-1}
 
 **[2](#1-chronicles-25-2)** Of the sons of Asaph; Zaccur, and Joseph, and Nethaniah, and Asarelah, the sons of Asaph under the hands of Asaph, which prophesied according to the order of the king. {#1-chronicles-25-2}
@@ -22914,6 +23668,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#1-chronicles-25-31)** The four and twentieth to Romamtiezer, he, his sons, and his brethren, were twelve. {#1-chronicles-25-31}
 
 ### 1 Chronicles 26
+
+[Open 1 Chronicles 26 on its own page](/bible/versions/kjv/text/1-chronicles/26/)
 
 **[1](#1-chronicles-26-1)** Concerning the divisions of the porters: Of the Korhites was Meshelemiah the son of Kore, of the sons of Asaph. {#1-chronicles-26-1}
 
@@ -22980,6 +23736,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[32](#1-chronicles-26-32)** And his brethren, men of valour, were two thousand and seven hundred chief fathers, whom king David made rulers over the Reubenites, the Gadites, and the half tribe of Manasseh, for every matter pertaining to God, and affairs of the king. {#1-chronicles-26-32}
 
 ### 1 Chronicles 27
+
+[Open 1 Chronicles 27 on its own page](/bible/versions/kjv/text/1-chronicles/27/)
 
 **[1](#1-chronicles-27-1)** Now the children of Israel after their number, to wit, the chief fathers and captains of thousands and hundreds, and their officers that served the king in any matter of the courses, which came in and went out month by month throughout all the months of the year, of every course were twenty and four thousand. {#1-chronicles-27-1}
 
@@ -23051,6 +23809,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Chronicles 28
 
+[Open 1 Chronicles 28 on its own page](/bible/versions/kjv/text/1-chronicles/28/)
+
 **[1](#1-chronicles-28-1)** And David assembled all the princes of Israel, the princes of the tribes, and the captains of the companies that ministered to the king by course, and the captains over the thousands, and captains over the hundreds, and the stewards over all the substance and possession of the king, and of his sons, with the officers, and with the mighty men, and with all the valiant men, unto Jerusalem. {#1-chronicles-28-1}
 
 **[2](#1-chronicles-28-2)** Then David the king stood up upon his feet, and said, Hear me, my brethren, and my people: As for me, I had in mine heart to build an house of rest for the ark of the covenant of the LORD, and for the footstool of our God, and had made ready for the building: {#1-chronicles-28-2}
@@ -23094,6 +23854,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#1-chronicles-28-21)** And, behold, the courses of the priests and the Levites, even they shall be with thee for all the service of the house of God: and there shall be with thee for all manner of workmanship every willing skilful man, for any manner of service: also the princes and all the people will be wholly at thy commandment. {#1-chronicles-28-21}
 
 ### 1 Chronicles 29
+
+[Open 1 Chronicles 29 on its own page](/bible/versions/kjv/text/1-chronicles/29/)
 
 **[1](#1-chronicles-29-1)** Furthermore David the king said unto all the congregation, Solomon my son, whom alone God hath chosen, is yet young and tender, and the work is great: for the palace is not for man, but for the LORD God. {#1-chronicles-29-1}
 
@@ -23157,7 +23919,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 2 Chronicles
 
+[Open 2 Chronicles on its own page](/bible/versions/kjv/text/2-chronicles/)
+
 ### 2 Chronicles 1
+
+[Open 2 Chronicles 1 on its own page](/bible/versions/kjv/text/2-chronicles/1/)
 
 **[1](#2-chronicles-1-1)** And Solomon the son of David was strengthened in his kingdom, and the LORD his God was with him, and magnified him exceedingly. {#2-chronicles-1-1}
 
@@ -23194,6 +23960,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#2-chronicles-1-17)** And they fetched up, and brought forth out of Egypt a chariot for six hundred shekels of silver, and an horse for an hundred and fifty: and so brought they out horses for all the kings of the Hittites, and for the kings of Syria, by their means. {#2-chronicles-1-17}
 
 ### 2 Chronicles 2
+
+[Open 2 Chronicles 2 on its own page](/bible/versions/kjv/text/2-chronicles/2/)
 
 **[1](#2-chronicles-2-1)** And Solomon determined to build an house for the name of the LORD, and an house for his kingdom. {#2-chronicles-2-1}
 
@@ -23233,6 +24001,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 3
 
+[Open 2 Chronicles 3 on its own page](/bible/versions/kjv/text/2-chronicles/3/)
+
 **[1](#2-chronicles-3-1)** Then Solomon began to build the house of the LORD at Jerusalem in mount Moriah, where the Lord appeared unto David his father, in the place that David had prepared in the threshingfloor of Ornan the Jebusite. {#2-chronicles-3-1}
 
 **[2](#2-chronicles-3-2)** And he began to build in the second day of the second month, in the fourth year of his reign. {#2-chronicles-3-2}
@@ -23268,6 +24038,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#2-chronicles-3-17)** And he reared up the pillars before the temple, one on the right hand, and the other on the left; and called the name of that on the right hand Jachin, and the name of that on the left Boaz. {#2-chronicles-3-17}
 
 ### 2 Chronicles 4
+
+[Open 2 Chronicles 4 on its own page](/bible/versions/kjv/text/2-chronicles/4/)
 
 **[1](#2-chronicles-4-1)** Moreover he made an altar of brass, twenty cubits the length thereof, and twenty cubits the breadth thereof, and ten cubits the height thereof. {#2-chronicles-4-1}
 
@@ -23315,6 +24087,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 5
 
+[Open 2 Chronicles 5 on its own page](/bible/versions/kjv/text/2-chronicles/5/)
+
 **[1](#2-chronicles-5-1)** Thus all the work that Solomon made for the house of the LORD was finished: and Solomon brought in all the things that David his father had dedicated; and the silver, and the gold, and all the instruments, put he among the treasures of the house of God. {#2-chronicles-5-1}
 
 **[2](#2-chronicles-5-2)** Then Solomon assembled the elders of Israel, and all the heads of the tribes, the chief of the fathers of the children of Israel, unto Jerusalem, to bring up the ark of the covenant of the LORD out of the city of David, which is Zion. {#2-chronicles-5-2}
@@ -23344,6 +24118,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#2-chronicles-5-14)** So that the priests could not stand to minister by reason of the cloud: for the glory of the LORD had filled the house of God. {#2-chronicles-5-14}
 
 ### 2 Chronicles 6
+
+[Open 2 Chronicles 6 on its own page](/bible/versions/kjv/text/2-chronicles/6/)
 
 **[1](#2-chronicles-6-1)** Then said Solomon, The LORD hath said that he would dwell in the thick darkness. {#2-chronicles-6-1}
 
@@ -23431,6 +24207,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 7
 
+[Open 2 Chronicles 7 on its own page](/bible/versions/kjv/text/2-chronicles/7/)
+
 **[1](#2-chronicles-7-1)** Now when Solomon had made an end of praying, the fire came down from heaven, and consumed the burnt offering and the sacrifices; and the glory of the LORD filled the house. {#2-chronicles-7-1}
 
 **[2](#2-chronicles-7-2)** And the priests could not enter into the house of the LORD, because the glory of the LORD had filled the LORD's house. {#2-chronicles-7-2}
@@ -23477,6 +24255,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 8
 
+[Open 2 Chronicles 8 on its own page](/bible/versions/kjv/text/2-chronicles/8/)
+
 **[1](#2-chronicles-8-1)** And it came to pass at the end of twenty years, wherein Solomon had built the house of the LORD, and his own house, {#2-chronicles-8-1}
 
 **[2](#2-chronicles-8-2)** That the cities which Huram had restored to Solomon, Solomon built them, and caused the children of Israel to dwell there. {#2-chronicles-8-2}
@@ -23514,6 +24294,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#2-chronicles-8-18)** And Huram sent him by the hands of his servants ships, and servants that had knowledge of the sea; and they went with the servants of Solomon to Ophir, and took thence four hundred and fifty talents of gold, and brought them to king Solomon. {#2-chronicles-8-18}
 
 ### 2 Chronicles 9
+
+[Open 2 Chronicles 9 on its own page](/bible/versions/kjv/text/2-chronicles/9/)
 
 **[1](#2-chronicles-9-1)** And when the queen of Sheba heard of the fame of Solomon, she came to prove Solomon with hard questions at Jerusalem, with a very great company, and camels that bare spices, and gold in abundance, and precious stones: and when she was come to Solomon, she communed with him of all that was in her heart. {#2-chronicles-9-1}
 
@@ -23579,6 +24361,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 10
 
+[Open 2 Chronicles 10 on its own page](/bible/versions/kjv/text/2-chronicles/10/)
+
 **[1](#2-chronicles-10-1)** And Rehoboam went to Shechem: for to Shechem were all Israel come to make him king. {#2-chronicles-10-1}
 
 **[2](#2-chronicles-10-2)** And it came to pass, when Jeroboam the son of Nebat, who was in Egypt, whither he had fled from the presence of Solomon the king, heard it, that Jeroboam returned out of Egypt. {#2-chronicles-10-2}
@@ -23618,6 +24402,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[19](#2-chronicles-10-19)** And Israel rebelled against the house of David unto this day. {#2-chronicles-10-19}
 
 ### 2 Chronicles 11
+
+[Open 2 Chronicles 11 on its own page](/bible/versions/kjv/text/2-chronicles/11/)
 
 **[1](#2-chronicles-11-1)** And when Rehoboam was come to Jerusalem, he gathered of the house of Judah and Benjamin an hundred and fourscore thousand chosen men, which were warriors, to fight against Israel, that he might bring the kingdom again to Rehoboam. {#2-chronicles-11-1}
 
@@ -23667,6 +24453,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 12
 
+[Open 2 Chronicles 12 on its own page](/bible/versions/kjv/text/2-chronicles/12/)
+
 **[1](#2-chronicles-12-1)** And it came to pass, when Rehoboam had established the kingdom, and had strengthened himself, he forsook the law of the LORD, and all Israel with him. {#2-chronicles-12-1}
 
 **[2](#2-chronicles-12-2)** And it came to pass, that in the fifth year of king Rehoboam Shishak king of Egypt came up against Jerusalem, because they had transgressed against the LORD, {#2-chronicles-12-2}
@@ -23700,6 +24488,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#2-chronicles-12-16)** And Rehoboam slept with his fathers, and was buried in the city of David: and Abijah his son reigned in his stead. {#2-chronicles-12-16}
 
 ### 2 Chronicles 13
+
+[Open 2 Chronicles 13 on its own page](/bible/versions/kjv/text/2-chronicles/13/)
 
 **[1](#2-chronicles-13-1)** Now in the eighteenth year of king Jeroboam began Abijah to reign over Judah. {#2-chronicles-13-1}
 
@@ -23747,6 +24537,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 14
 
+[Open 2 Chronicles 14 on its own page](/bible/versions/kjv/text/2-chronicles/14/)
+
 **[1](#2-chronicles-14-1)** So Abijah slept with his fathers, and they buried him in the city of David: and Asa his son reigned in his stead. In his days the land was quiet ten years. {#2-chronicles-14-1}
 
 **[2](#2-chronicles-14-2)** And Asa did that which was good and right in the eyes of the LORD his God: {#2-chronicles-14-2}
@@ -23778,6 +24570,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#2-chronicles-14-15)** They smote also the tents of cattle, and carried away sheep and camels in abundance, and returned to Jerusalem. {#2-chronicles-14-15}
 
 ### 2 Chronicles 15
+
+[Open 2 Chronicles 15 on its own page](/bible/versions/kjv/text/2-chronicles/15/)
 
 **[1](#2-chronicles-15-1)** And the Spirit of God came upon Azariah the son of Oded: {#2-chronicles-15-1}
 
@@ -23819,6 +24613,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 16
 
+[Open 2 Chronicles 16 on its own page](/bible/versions/kjv/text/2-chronicles/16/)
+
 **[1](#2-chronicles-16-1)** In the six and thirtieth year of the reign of Asa Baasha king of Israel came up against Judah, and built Ramah, to the intent that he might let none go out or come in to Asa king of Judah. {#2-chronicles-16-1}
 
 **[2](#2-chronicles-16-2)** Then Asa brought out silver and gold out of the treasures of the house of the LORD and of the king's house, and sent to Benhadad king of Syria, that dwelt at Damascus, saying, {#2-chronicles-16-2}
@@ -23848,6 +24644,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#2-chronicles-16-14)** And they buried him in his own sepulchres, which he had made for himself in the city of David, and laid him in the bed which was filled with sweet odours and divers kinds of spices prepared by the apothecaries' art: and they made a very great burning for him. {#2-chronicles-16-14}
 
 ### 2 Chronicles 17
+
+[Open 2 Chronicles 17 on its own page](/bible/versions/kjv/text/2-chronicles/17/)
 
 **[1](#2-chronicles-17-1)** And Jehoshaphat his son reigned in his stead, and strengthened himself against Israel. {#2-chronicles-17-1}
 
@@ -23888,6 +24686,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[19](#2-chronicles-17-19)** These waited on the king, beside those whom the king put in the fenced cities throughout all Judah. {#2-chronicles-17-19}
 
 ### 2 Chronicles 18
+
+[Open 2 Chronicles 18 on its own page](/bible/versions/kjv/text/2-chronicles/18/)
 
 **[1](#2-chronicles-18-1)** Now Jehoshaphat had riches and honour in abundance, and joined affinity with Ahab. {#2-chronicles-18-1}
 
@@ -23959,6 +24759,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 19
 
+[Open 2 Chronicles 19 on its own page](/bible/versions/kjv/text/2-chronicles/19/)
+
 **[1](#2-chronicles-19-1)** And Jehoshaphat the king of Judah returned to his house in peace to Jerusalem. {#2-chronicles-19-1}
 
 **[2](#2-chronicles-19-2)** And Jehu the son of Hanani the seer went out to meet him, and said to king Jehoshaphat, Shouldest thou help the ungodly, and love them that hate the LORD? therefore is wrath upon thee from before the LORD. {#2-chronicles-19-2}
@@ -23982,6 +24784,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#2-chronicles-19-11)** And, behold, Amariah the chief priest is over you in all matters of the LORD; and Zebadiah the son of Ishmael, the ruler of the house of Judah, for all the king's matters: also the Levites shall be officers before you. Deal courageously, and the LORD shall be with the good. {#2-chronicles-19-11}
 
 ### 2 Chronicles 20
+
+[Open 2 Chronicles 20 on its own page](/bible/versions/kjv/text/2-chronicles/20/)
 
 **[1](#2-chronicles-20-1)** It came to pass after this also, that the children of Moab, and the children of Ammon, and with them other beside the Ammonites, came against Jehoshaphat to battle. {#2-chronicles-20-1}
 
@@ -24059,6 +24863,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 21
 
+[Open 2 Chronicles 21 on its own page](/bible/versions/kjv/text/2-chronicles/21/)
+
 **[1](#2-chronicles-21-1)** Now Jehoshaphat slept with his fathers, and was buried with his fathers in the city of David. And Jehoram his son reigned in his stead. {#2-chronicles-21-1}
 
 **[2](#2-chronicles-21-2)** And he had brethren the sons of Jehoshaphat, Azariah, and Jehiel, and Zechariah, and Azariah, and Michael, and Shephatiah: all these were the sons of Jehoshaphat king of Israel. {#2-chronicles-21-2}
@@ -24101,6 +24907,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 22
 
+[Open 2 Chronicles 22 on its own page](/bible/versions/kjv/text/2-chronicles/22/)
+
 **[1](#2-chronicles-22-1)** And the inhabitants of Jerusalem made Ahaziah his youngest son king in his stead: for the band of men that came with the Arabians to the camp had slain all the eldest. So Ahaziah the son of Jehoram king of Judah reigned. {#2-chronicles-22-1}
 
 **[2](#2-chronicles-22-2)** Forty and two years old was Ahaziah when he began to reign, and he reigned one year in Jerusalem. His mother's name also was Athaliah the daughter of Omri. {#2-chronicles-22-2}
@@ -24126,6 +24934,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#2-chronicles-22-12)** And he was with them hid in the house of God six years: and Athaliah reigned over the land. {#2-chronicles-22-12}
 
 ### 2 Chronicles 23
+
+[Open 2 Chronicles 23 on its own page](/bible/versions/kjv/text/2-chronicles/23/)
 
 **[1](#2-chronicles-23-1)** And in the seventh year Jehoiada strengthened himself, and took the captains of hundreds, Azariah the son of Jeroham, and Ishmael the son of Jehohanan, and Azariah the son of Obed, and Maaseiah the son of Adaiah, and Elishaphat the son of Zichri, into covenant with him. {#2-chronicles-23-1}
 
@@ -24170,6 +24980,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#2-chronicles-23-21)** And all the people of the land rejoiced: and the city was quiet, after that they had slain Athaliah with the sword. {#2-chronicles-23-21}
 
 ### 2 Chronicles 24
+
+[Open 2 Chronicles 24 on its own page](/bible/versions/kjv/text/2-chronicles/24/)
 
 **[1](#2-chronicles-24-1)** Joash was seven years old when he began to reign, and he reigned forty years in Jerusalem. His mother's name also was Zibiah of Beersheba. {#2-chronicles-24-1}
 
@@ -24226,6 +25038,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#2-chronicles-24-27)** Now concerning his sons, and the greatness of the burdens laid upon him, and the repairing of the house of God, behold, they are written in the story of the book of the kings. And Amaziah his son reigned in his stead. {#2-chronicles-24-27}
 
 ### 2 Chronicles 25
+
+[Open 2 Chronicles 25 on its own page](/bible/versions/kjv/text/2-chronicles/25/)
 
 **[1](#2-chronicles-25-1)** Amaziah was twenty and five years old when he began to reign, and he reigned twenty and nine years in Jerusalem. And his mother's name was Jehoaddan of Jerusalem. {#2-chronicles-25-1}
 
@@ -24285,6 +25099,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 26
 
+[Open 2 Chronicles 26 on its own page](/bible/versions/kjv/text/2-chronicles/26/)
+
 **[1](#2-chronicles-26-1)** Then all the people of Judah took Uzziah, who was sixteen years old, and made him king in the room of his father Amaziah. {#2-chronicles-26-1}
 
 **[2](#2-chronicles-26-2)** He built Eloth, and restored it to Judah, after that the king slept with his fathers. {#2-chronicles-26-2}
@@ -24333,6 +25149,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 27
 
+[Open 2 Chronicles 27 on its own page](/bible/versions/kjv/text/2-chronicles/27/)
+
 **[1](#2-chronicles-27-1)** Jotham was twenty and five years old when he began to reign, and he reigned sixteen years in Jerusalem. His mother's name also was Jerushah, the daughter of Zadok. {#2-chronicles-27-1}
 
 **[2](#2-chronicles-27-2)** And he did that which was right in the sight of the LORD, according to all that his father Uzziah did: howbeit he entered not into the temple of the LORD. And the people did yet corruptly. {#2-chronicles-27-2}
@@ -24352,6 +25170,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#2-chronicles-27-9)** And Jotham slept with his fathers, and they buried him in the city of David: and Ahaz his son reigned in his stead. {#2-chronicles-27-9}
 
 ### 2 Chronicles 28
+
+[Open 2 Chronicles 28 on its own page](/bible/versions/kjv/text/2-chronicles/28/)
 
 **[1](#2-chronicles-28-1)** Ahaz was twenty years old when he began to reign, and he reigned sixteen years in Jerusalem: but he did not that which was right in the sight of the LORD, like David his father: {#2-chronicles-28-1}
 
@@ -24408,6 +25228,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#2-chronicles-28-27)** And Ahaz slept with his fathers, and they buried him in the city, even in Jerusalem: but they brought him not into the sepulchres of the kings of Israel: and Hezekiah his son reigned in his stead. {#2-chronicles-28-27}
 
 ### 2 Chronicles 29
+
+[Open 2 Chronicles 29 on its own page](/bible/versions/kjv/text/2-chronicles/29/)
 
 **[1](#2-chronicles-29-1)** Hezekiah began to reign when he was five and twenty years old, and he reigned nine and twenty years in Jerusalem. And his mother's name was Abijah, the daughter of Zechariah. {#2-chronicles-29-1}
 
@@ -24483,6 +25305,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 30
 
+[Open 2 Chronicles 30 on its own page](/bible/versions/kjv/text/2-chronicles/30/)
+
 **[1](#2-chronicles-30-1)** And Hezekiah sent to all Israel and Judah, and wrote letters also to Ephraim and Manasseh, that they should come to the house of the LORD at Jerusalem, to keep the passover unto the LORD God of Israel. {#2-chronicles-30-1}
 
 **[2](#2-chronicles-30-2)** For the king had taken counsel, and his princes, and all the congregation in Jerusalem, to keep the passover in the second month. {#2-chronicles-30-2}
@@ -24539,6 +25363,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 31
 
+[Open 2 Chronicles 31 on its own page](/bible/versions/kjv/text/2-chronicles/31/)
+
 **[1](#2-chronicles-31-1)** Now when all this was finished, all Israel that were present went out to the cities of Judah, and brake the images in pieces, and cut down the groves, and threw down the high places and the altars out of all Judah and Benjamin, in Ephraim also and Manasseh, until they had utterly destroyed them all. Then all the children of Israel returned, every man to his possession, into their own cities. {#2-chronicles-31-1}
 
 **[2](#2-chronicles-31-2)** And Hezekiah appointed the courses of the priests and the Levites after their courses, every man according to his service, the priests and Levites for burnt offerings and for peace offerings, to minister, and to give thanks, and to praise in the gates of the tents of the LORD. {#2-chronicles-31-2}
@@ -24582,6 +25408,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#2-chronicles-31-21)** And in every work that he began in the service of the house of God, and in the law, and in the commandments, to seek his God, he did it with all his heart, and prospered. {#2-chronicles-31-21}
 
 ### 2 Chronicles 32
+
+[Open 2 Chronicles 32 on its own page](/bible/versions/kjv/text/2-chronicles/32/)
 
 **[1](#2-chronicles-32-1)** After these things, and the establishment thereof, Sennacherib king of Assyria came, and entered into Judah, and encamped against the fenced cities, and thought to win them for himself. {#2-chronicles-32-1}
 
@@ -24651,6 +25479,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 33
 
+[Open 2 Chronicles 33 on its own page](/bible/versions/kjv/text/2-chronicles/33/)
+
 **[1](#2-chronicles-33-1)** Manasseh was twelve years old when he began to reign, and he reigned fifty and five years in Jerusalem: {#2-chronicles-33-1}
 
 **[2](#2-chronicles-33-2)** But did that which was evil in the sight of the LORD, like unto the abominations of the heathen, whom the LORD had cast out before the children of Israel. {#2-chronicles-33-2}
@@ -24702,6 +25532,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#2-chronicles-33-25)** But the people of the land slew all them that had conspired against king Amon; and the people of the land made Josiah his son king in his stead. {#2-chronicles-33-25}
 
 ### 2 Chronicles 34
+
+[Open 2 Chronicles 34 on its own page](/bible/versions/kjv/text/2-chronicles/34/)
 
 **[1](#2-chronicles-34-1)** Josiah was eight years old when he began to reign, and he reigned in Jerusalem one and thirty years. {#2-chronicles-34-1}
 
@@ -24771,6 +25603,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 35
 
+[Open 2 Chronicles 35 on its own page](/bible/versions/kjv/text/2-chronicles/35/)
+
 **[1](#2-chronicles-35-1)** Moreover Josiah kept a passover unto the LORD in Jerusalem: and they killed the passover on the fourteenth day of the first month. {#2-chronicles-35-1}
 
 **[2](#2-chronicles-35-2)** And he set the priests in their charges, and encouraged them to the service of the house of the LORD, {#2-chronicles-35-2}
@@ -24827,6 +25661,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Chronicles 36
 
+[Open 2 Chronicles 36 on its own page](/bible/versions/kjv/text/2-chronicles/36/)
+
 **[1](#2-chronicles-36-1)** Then the people of the land took Jehoahaz the son of Josiah, and made him king in his father's stead in Jerusalem. {#2-chronicles-36-1}
 
 **[2](#2-chronicles-36-2)** Jehoahaz was twenty and three years old when he began to reign, and he reigned three months in Jerusalem. {#2-chronicles-36-2}
@@ -24875,7 +25711,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Ezra
 
+[Open Ezra on its own page](/bible/versions/kjv/text/ezra/)
+
 ### Ezra 1
+
+[Open Ezra 1 on its own page](/bible/versions/kjv/text/ezra/1/)
 
 **[1](#ezra-1-1)** Now in the first year of Cyrus king of Persia, that the word of the LORD by the mouth of Jeremiah might be fulfilled, the LORD stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying, {#ezra-1-1}
 
@@ -24900,6 +25740,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#ezra-1-11)** All the vessels of gold and of silver were five thousand and four hundred. All these did Sheshbazzar bring up with them of the captivity that were brought up from Babylon unto Jerusalem. {#ezra-1-11}
 
 ### Ezra 2
+
+[Open Ezra 2 on its own page](/bible/versions/kjv/text/ezra/2/)
 
 **[1](#ezra-2-1)** Now these are the children of the province that went up out of the captivity, of those which had been carried away, whom Nebuchadnezzar the king of Babylon had carried away unto Babylon, and came again unto Jerusalem and Judah, every one unto his city; {#ezra-2-1}
 
@@ -25043,6 +25885,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezra 3
 
+[Open Ezra 3 on its own page](/bible/versions/kjv/text/ezra/3/)
+
 **[1](#ezra-3-1)** And when the seventh month was come, and the children of Israel were in the cities, the people gathered themselves together as one man to Jerusalem. {#ezra-3-1}
 
 **[2](#ezra-3-2)** Then stood up Jeshua the son of Jozadak, and his brethren the priests, and Zerubbabel the son of Shealtiel, and his brethren, and builded the altar of the God of Israel, to offer burnt offerings thereon, as it is written in the law of Moses the man of God. {#ezra-3-2}
@@ -25070,6 +25914,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#ezra-3-13)** So that the people could not discern the noise of the shout of joy from the noise of the weeping of the people: for the people shouted with a loud shout, and the noise was heard afar off. {#ezra-3-13}
 
 ### Ezra 4
+
+[Open Ezra 4 on its own page](/bible/versions/kjv/text/ezra/4/)
 
 **[1](#ezra-4-1)** Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the LORD God of Israel; {#ezra-4-1}
 
@@ -25121,6 +25967,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezra 5
 
+[Open Ezra 5 on its own page](/bible/versions/kjv/text/ezra/5/)
+
 **[1](#ezra-5-1)** Then the prophets, Haggai the prophet, and Zechariah the son of Iddo, prophesied unto the Jews that were in Judah and Jerusalem in the name of the God of Israel, even unto them. {#ezra-5-1}
 
 **[2](#ezra-5-2)** Then rose up Zerubbabel the son of Shealtiel, and Jeshua the son of Jozadak, and began to build the house of God which is at Jerusalem: and with them were the prophets of God helping them. {#ezra-5-2}
@@ -25156,6 +26004,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#ezra-5-17)** Now therefore, if it seem good to the king, let there be search made in the king's treasure house, which is there at Babylon, whether it be so, that a decree was made of Cyrus the king to build this house of God at Jerusalem, and let the king send his pleasure to us concerning this matter. {#ezra-5-17}
 
 ### Ezra 6
+
+[Open Ezra 6 on its own page](/bible/versions/kjv/text/ezra/6/)
 
 **[1](#ezra-6-1)** Then Darius the king made a decree, and search was made in the house of the rolls, where the treasures were laid up in Babylon. {#ezra-6-1}
 
@@ -25202,6 +26052,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#ezra-6-22)** And kept the feast of unleavened bread seven days with joy: for the LORD had made them joyful, and turned the heart of the king of Assyria unto them, to strengthen their hands in the work of the house of God, the God of Israel. {#ezra-6-22}
 
 ### Ezra 7
+
+[Open Ezra 7 on its own page](/bible/versions/kjv/text/ezra/7/)
 
 **[1](#ezra-7-1)** Now after these things, in the reign of Artaxerxes king of Persia, Ezra the son of Seraiah, the son of Azariah, the son of Hilkiah, {#ezra-7-1}
 
@@ -25260,6 +26112,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#ezra-7-28)** And hath extended mercy unto me before the king, and his counsellors, and before all the king's mighty princes. And I was strengthened as the hand of the LORD my God was upon me, and I gathered together out of Israel chief men to go up with me. {#ezra-7-28}
 
 ### Ezra 8
+
+[Open Ezra 8 on its own page](/bible/versions/kjv/text/ezra/8/)
 
 **[1](#ezra-8-1)** These are now the chief of their fathers, and this is the genealogy of them that went up with me from Babylon, in the reign of Artaxerxes the king. {#ezra-8-1}
 
@@ -25335,6 +26189,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezra 9
 
+[Open Ezra 9 on its own page](/bible/versions/kjv/text/ezra/9/)
+
 **[1](#ezra-9-1)** Now when these things were done, the princes came to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands, doing according to their abominations, even of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites. {#ezra-9-1}
 
 **[2](#ezra-9-2)** For they have taken of their daughters for themselves, and for their sons: so that the holy seed have mingled themselves with the people of those lands: yea, the hand of the princes and rulers hath been chief in this trespass. {#ezra-9-2}
@@ -25366,6 +26222,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#ezra-9-15)** O LORD God of Israel, thou art righteous: for we remain yet escaped, as it is this day: behold, we are before thee in our trespasses: for we cannot stand before thee because of this. {#ezra-9-15}
 
 ### Ezra 10
+
+[Open Ezra 10 on its own page](/bible/versions/kjv/text/ezra/10/)
 
 **[1](#ezra-10-1)** Now when Ezra had prayed, and when he had confessed, weeping and casting himself down before the house of God, there assembled unto him out of Israel a very great congregation of men and women and children: for the people wept very sore. {#ezra-10-1}
 
@@ -25457,7 +26315,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Nehemiah
 
+[Open Nehemiah on its own page](/bible/versions/kjv/text/nehemiah/)
+
 ### Nehemiah 1
+
+[Open Nehemiah 1 on its own page](/bible/versions/kjv/text/nehemiah/1/)
 
 **[1](#nehemiah-1-1)** The words of Nehemiah the son of Hachaliah. And it came to pass in the month Chisleu, in the twentieth year, as I was in Shushan the palace, {#nehemiah-1-1}
 
@@ -25482,6 +26344,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#nehemiah-1-11)** O LORD, I beseech thee, let now thine ear be attentive to the prayer of thy servant, and to the prayer of thy servants, who desire to fear thy name: and prosper, I pray thee, thy servant this day, and grant him mercy in the sight of this man. For I was the king's cupbearer. {#nehemiah-1-11}
 
 ### Nehemiah 2
+
+[Open Nehemiah 2 on its own page](/bible/versions/kjv/text/nehemiah/2/)
 
 **[1](#nehemiah-2-1)** And it came to pass in the month Nisan, in the twentieth year of Artaxerxes the king, that wine was before him: and I took up the wine, and gave it unto the king. Now I had not been beforetime sad in his presence. {#nehemiah-2-1}
 
@@ -25524,6 +26388,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#nehemiah-2-20)** Then answered I them, and said unto them, The God of heaven, he will prosper us; therefore we his servants will arise and build: but ye have no portion, nor right, nor memorial, in Jerusalem. {#nehemiah-2-20}
 
 ### Nehemiah 3
+
+[Open Nehemiah 3 on its own page](/bible/versions/kjv/text/nehemiah/3/)
 
 **[1](#nehemiah-3-1)** Then Eliashib the high priest rose up with his brethren the priests, and they builded the sheep gate; they sanctified it, and set up the doors of it; even unto the tower of Meah they sanctified it, unto the tower of Hananeel. {#nehemiah-3-1}
 
@@ -25591,6 +26457,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Nehemiah 4
 
+[Open Nehemiah 4 on its own page](/bible/versions/kjv/text/nehemiah/4/)
+
 **[1](#nehemiah-4-1)** But it came to pass, that when Sanballat heard that we builded the wall, he was wroth, and took great indignation, and mocked the Jews. {#nehemiah-4-1}
 
 **[2](#nehemiah-4-2)** And he spake before his brethren and the army of Samaria, and said, What do these feeble Jews? will they fortify themselves? will they sacrifice? will they make an end in a day? will they revive the stones out of the heaps of the rubbish which are burned? {#nehemiah-4-2}
@@ -25639,6 +26507,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Nehemiah 5
 
+[Open Nehemiah 5 on its own page](/bible/versions/kjv/text/nehemiah/5/)
+
 **[1](#nehemiah-5-1)** And there was a great cry of the people and of their wives against their brethren the Jews. {#nehemiah-5-1}
 
 **[2](#nehemiah-5-2)** For there were that said, We, our sons, and our daughters, are many: therefore we take up corn for them, that we may eat, and live. {#nehemiah-5-2}
@@ -25679,6 +26549,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Nehemiah 6
 
+[Open Nehemiah 6 on its own page](/bible/versions/kjv/text/nehemiah/6/)
+
 **[1](#nehemiah-6-1)** Now it came to pass, when Sanballat, and Tobiah, and Geshem the Arabian, and the rest of our enemies, heard that I had builded the wall, and that there was no breach left therein; (though at that time I had not set up the doors upon the gates;) {#nehemiah-6-1}
 
 **[2](#nehemiah-6-2)** That Sanballat and Geshem sent unto me, saying, Come, let us meet together in some one of the villages in the plain of Ono. But they thought to do me mischief. {#nehemiah-6-2}
@@ -25718,6 +26590,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[19](#nehemiah-6-19)** Also they reported his good deeds before me, and uttered my words to him. And Tobiah sent letters to put me in fear. {#nehemiah-6-19}
 
 ### Nehemiah 7
+
+[Open Nehemiah 7 on its own page](/bible/versions/kjv/text/nehemiah/7/)
 
 **[1](#nehemiah-7-1)** Now it came to pass, when the wall was built, and I had set up the doors, and the porters and the singers and the Levites were appointed, {#nehemiah-7-1}
 
@@ -25867,6 +26741,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Nehemiah 8
 
+[Open Nehemiah 8 on its own page](/bible/versions/kjv/text/nehemiah/8/)
+
 **[1](#nehemiah-8-1)** And all the people gathered themselves together as one man into the street that was before the water gate; and they spake unto Ezra the scribe to bring the book of the law of Moses, which the LORD had commanded to Israel. {#nehemiah-8-1}
 
 **[2](#nehemiah-8-2)** And Ezra the priest brought the law before the congregation both of men and women, and all that could hear with understanding, upon the first day of the seventh month. {#nehemiah-8-2}
@@ -25904,6 +26780,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#nehemiah-8-18)** Also day by day, from the first day unto the last day, he read in the book of the law of God. And they kept the feast seven days; and on the eighth day was a solemn assembly, according unto the manner. {#nehemiah-8-18}
 
 ### Nehemiah 9
+
+[Open Nehemiah 9 on its own page](/bible/versions/kjv/text/nehemiah/9/)
 
 **[1](#nehemiah-9-1)** Now in the twenty and fourth day of this month the children of Israel were assembled with fasting, and with sackclothes, and earth upon them. {#nehemiah-9-1}
 
@@ -25982,6 +26860,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[38](#nehemiah-9-38)** And because of all this we make a sure covenant, and write it; and our princes, Levites, and priests, seal unto it. {#nehemiah-9-38}
 
 ### Nehemiah 10
+
+[Open Nehemiah 10 on its own page](/bible/versions/kjv/text/nehemiah/10/)
 
 **[1](#nehemiah-10-1)** Now those that sealed were, Nehemiah, the Tirshatha, the son of Hachaliah, and Zidkijah, {#nehemiah-10-1}
 
@@ -26063,6 +26943,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Nehemiah 11
 
+[Open Nehemiah 11 on its own page](/bible/versions/kjv/text/nehemiah/11/)
+
 **[1](#nehemiah-11-1)** And the rulers of the people dwelt at Jerusalem: the rest of the people also cast lots, to bring one of ten to dwell in Jerusalem the holy city, and nine parts to dwell in other cities. {#nehemiah-11-1}
 
 **[2](#nehemiah-11-2)** And the people blessed all the men, that willingly offered themselves to dwell at Jerusalem. {#nehemiah-11-2}
@@ -26136,6 +27018,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[36](#nehemiah-11-36)** And of the Levites were divisions in Judah, and in Benjamin. {#nehemiah-11-36}
 
 ### Nehemiah 12
+
+[Open Nehemiah 12 on its own page](/bible/versions/kjv/text/nehemiah/12/)
 
 **[1](#nehemiah-12-1)** Now these are the priests and the Levites that went up with Zerubbabel the son of Shealtiel, and Jeshua: Seraiah, Jeremiah, Ezra, {#nehemiah-12-1}
 
@@ -26233,6 +27117,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Nehemiah 13
 
+[Open Nehemiah 13 on its own page](/bible/versions/kjv/text/nehemiah/13/)
+
 **[1](#nehemiah-13-1)** On that day they read in the book of Moses in the audience of the people; and therein was found written, that the Ammonite and the Moabite should not come into the congregation of God for ever; {#nehemiah-13-1}
 
 **[2](#nehemiah-13-2)** Because they met not the children of Israel with bread and with water, but hired Balaam against them, that he should curse them: howbeit our God turned the curse into a blessing. {#nehemiah-13-2}
@@ -26297,7 +27183,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Esther
 
+[Open Esther on its own page](/bible/versions/kjv/text/esther/)
+
 ### Esther 1
+
+[Open Esther 1 on its own page](/bible/versions/kjv/text/esther/1/)
 
 **[1](#esther-1-1)** Now it came to pass in the days of Ahasuerus, (this is Ahasuerus which reigned, from India even unto Ethiopia, over an hundred and seven and twenty provinces:) {#esther-1-1}
 
@@ -26344,6 +27234,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#esther-1-22)** For he sent letters into all the king's provinces, into every province according to the writing thereof, and to every people after their language, that every man should bear rule in his own house, and that it should be published according to the language of every people. {#esther-1-22}
 
 ### Esther 2
+
+[Open Esther 2 on its own page](/bible/versions/kjv/text/esther/2/)
 
 **[1](#esther-2-1)** After these things, when the wrath of king Ahasuerus was appeased, he remembered Vashti, and what she had done, and what was decreed against her. {#esther-2-1}
 
@@ -26393,6 +27285,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Esther 3
 
+[Open Esther 3 on its own page](/bible/versions/kjv/text/esther/3/)
+
 **[1](#esther-3-1)** After these things did king Ahasuerus promote Haman the son of Hammedatha the Agagite, and advanced him, and set his seat above all the princes that were with him. {#esther-3-1}
 
 **[2](#esther-3-2)** And all the king's servants, that were in the king's gate, bowed, and reverenced Haman: for the king had so commanded concerning him. But Mordecai bowed not, nor did him reverence. {#esther-3-2}
@@ -26424,6 +27318,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#esther-3-15)** The posts went out, being hastened by the king's commandment, and the decree was given in Shushan the palace. And the king and Haman sat down to drink; but the city Shushan was perplexed. {#esther-3-15}
 
 ### Esther 4
+
+[Open Esther 4 on its own page](/bible/versions/kjv/text/esther/4/)
 
 **[1](#esther-4-1)** When Mordecai perceived all that was done, Mordecai rent his clothes, and put on sackcloth with ashes, and went out into the midst of the city, and cried with a loud and a bitter cry; {#esther-4-1}
 
@@ -26461,6 +27357,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Esther 5
 
+[Open Esther 5 on its own page](/bible/versions/kjv/text/esther/5/)
+
 **[1](#esther-5-1)** Now it came to pass on the third day, that Esther put on her royal apparel, and stood in the inner court of the king's house, over against the king's house: and the king sat upon his royal throne in the royal house, over against the gate of the house. {#esther-5-1}
 
 **[2](#esther-5-2)** And it was so, when the king saw Esther the queen standing in the court, that she obtained favour in his sight: and the king held out to Esther the golden sceptre that was in his hand. So Esther drew near, and touched the top of the sceptre. {#esther-5-2}
@@ -26490,6 +27388,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#esther-5-14)** Then said Zeresh his wife and all his friends unto him, Let a gallows be made of fifty cubits high, and to morrow speak thou unto the king that Mordecai may be hanged thereon: then go thou in merrily with the king unto the banquet. And the thing pleased Haman; and he caused the gallows to be made. {#esther-5-14}
 
 ### Esther 6
+
+[Open Esther 6 on its own page](/bible/versions/kjv/text/esther/6/)
 
 **[1](#esther-6-1)** On that night could not the king sleep, and he commanded to bring the book of records of the chronicles; and they were read before the king. {#esther-6-1}
 
@@ -26521,6 +27421,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Esther 7
 
+[Open Esther 7 on its own page](/bible/versions/kjv/text/esther/7/)
+
 **[1](#esther-7-1)** So the king and Haman came to banquet with Esther the queen. {#esther-7-1}
 
 **[2](#esther-7-2)** And the king said again unto Esther on the second day at the banquet of wine, What is thy petition, queen Esther? and it shall be granted thee: and what is thy request? and it shall be performed, even to the half of the kingdom. {#esther-7-2}
@@ -26542,6 +27444,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#esther-7-10)** So they hanged Haman on the gallows that he had prepared for Mordecai. Then was the king's wrath pacified. {#esther-7-10}
 
 ### Esther 8
+
+[Open Esther 8 on its own page](/bible/versions/kjv/text/esther/8/)
 
 **[1](#esther-8-1)** On that day did the king Ahasuerus give the house of Haman the Jews' enemy unto Esther the queen. And Mordecai came before the king; for Esther had told what he was unto her. {#esther-8-1}
 
@@ -26578,6 +27482,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#esther-8-17)** And in every province, and in every city, whithersoever the king's commandment and his decree came, the Jews had joy and gladness, a feast and a good day. And many of the people of the land became Jews; for the fear of the Jews fell upon them. {#esther-8-17}
 
 ### Esther 9
+
+[Open Esther 9 on its own page](/bible/versions/kjv/text/esther/9/)
 
 **[1](#esther-9-1)** Now in the twelfth month, that is, the month Adar, on the thirteenth day of the same, when the king's commandment and his decree drew near to be put in execution, in the day that the enemies of the Jews hoped to have power over them, (though it was turned to the contrary, that the Jews had rule over them that hated them;) {#esther-9-1}
 
@@ -26645,6 +27551,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Esther 10
 
+[Open Esther 10 on its own page](/bible/versions/kjv/text/esther/10/)
+
 **[1](#esther-10-1)** And the king Ahasuerus laid a tribute upon the land, and upon the isles of the sea. {#esther-10-1}
 
 **[2](#esther-10-2)** And all the acts of his power and of his might, and the declaration of the greatness of Mordecai, whereunto the king advanced him, are they not written in the book of the chronicles of the kings of Media and Persia? {#esther-10-2}
@@ -26653,7 +27561,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Job
 
+[Open Job on its own page](/bible/versions/kjv/text/job/)
+
 ### Job 1
+
+[Open Job 1 on its own page](/bible/versions/kjv/text/job/1/)
 
 **[1](#job-1-1)** There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and eschewed evil. {#job-1-1}
 
@@ -26701,6 +27613,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 2
 
+[Open Job 2 on its own page](/bible/versions/kjv/text/job/2/)
+
 **[1](#job-2-1)** Again there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them to present himself before the LORD. {#job-2-1}
 
 **[2](#job-2-2)** And the LORD said unto Satan, From whence comest thou? And Satan answered the LORD, and said, From going to and fro in the earth, and from walking up and down in it. {#job-2-2}
@@ -26728,6 +27642,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#job-2-13)** So they sat down with him upon the ground seven days and seven nights, and none spake a word unto him: for they saw that his grief was very great. {#job-2-13}
 
 ### Job 3
+
+[Open Job 3 on its own page](/bible/versions/kjv/text/job/3/)
 
 **[1](#job-3-1)** After this opened Job his mouth, and cursed his day. {#job-3-1}
 
@@ -26783,6 +27699,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 4
 
+[Open Job 4 on its own page](/bible/versions/kjv/text/job/4/)
+
 **[1](#job-4-1)** Then Eliphaz the Temanite answered and said, {#job-4-1}
 
 **[2](#job-4-2)** If we assay to commune with thee, wilt thou be grieved? but who can withhold himself from speaking? {#job-4-2}
@@ -26826,6 +27744,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#job-4-21)** Doth not their excellency which is in them go away? they die, even without wisdom. {#job-4-21}
 
 ### Job 5
+
+[Open Job 5 on its own page](/bible/versions/kjv/text/job/5/)
 
 **[1](#job-5-1)** Call now, if there be any that will answer thee; and to which of the saints wilt thou turn? {#job-5-1}
 
@@ -26882,6 +27802,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#job-5-27)** Lo this, we have searched it, so it is; hear it, and know thou it for thy good. {#job-5-27}
 
 ### Job 6
+
+[Open Job 6 on its own page](/bible/versions/kjv/text/job/6/)
 
 **[1](#job-6-1)** But Job answered and said, {#job-6-1}
 
@@ -26945,6 +27867,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 7
 
+[Open Job 7 on its own page](/bible/versions/kjv/text/job/7/)
+
 **[1](#job-7-1)** Is there not an appointed time to man upon earth? are not his days also like the days of an hireling? {#job-7-1}
 
 **[2](#job-7-2)** As a servant earnestly desireth the shadow, and as an hireling looketh for the reward of his work: {#job-7-2}
@@ -26988,6 +27912,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#job-7-21)** And why dost thou not pardon my transgression, and take away mine iniquity? for now shall I sleep in the dust; and thou shalt seek me in the morning, but I shall not be. {#job-7-21}
 
 ### Job 8
+
+[Open Job 8 on its own page](/bible/versions/kjv/text/job/8/)
 
 **[1](#job-8-1)** Then answered Bildad the Shuhite, and said, {#job-8-1}
 
@@ -27034,6 +27960,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#job-8-22)** They that hate thee shall be clothed with shame; and the dwelling place of the wicked shall come to nought. {#job-8-22}
 
 ### Job 9
+
+[Open Job 9 on its own page](/bible/versions/kjv/text/job/9/)
 
 **[1](#job-9-1)** Then Job answered and said, {#job-9-1}
 
@@ -27107,6 +28035,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 10
 
+[Open Job 10 on its own page](/bible/versions/kjv/text/job/10/)
+
 **[1](#job-10-1)** My soul is weary of my life; I will leave my complaint upon myself; I will speak in the bitterness of my soul. {#job-10-1}
 
 **[2](#job-10-2)** I will say unto God, Do not condemn me; shew me wherefore thou contendest with me. {#job-10-2}
@@ -27153,6 +28083,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 11
 
+[Open Job 11 on its own page](/bible/versions/kjv/text/job/11/)
+
 **[1](#job-11-1)** Then answered Zophar the Naamathite, and said, {#job-11-1}
 
 **[2](#job-11-2)** Should not the multitude of words be answered? and should a man full of talk be justified? {#job-11-2}
@@ -27194,6 +28126,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#job-11-20)** But the eyes of the wicked shall fail, and they shall not escape, and their hope shall be as the giving up of the ghost. {#job-11-20}
 
 ### Job 12
+
+[Open Job 12 on its own page](/bible/versions/kjv/text/job/12/)
 
 **[1](#job-12-1)** And Job answered and said, {#job-12-1}
 
@@ -27246,6 +28180,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#job-12-25)** They grope in the dark without light, and he maketh them to stagger like a drunken man. {#job-12-25}
 
 ### Job 13
+
+[Open Job 13 on its own page](/bible/versions/kjv/text/job/13/)
 
 **[1](#job-13-1)** Lo, mine eye hath seen all this, mine ear hath heard and understood it. {#job-13-1}
 
@@ -27305,6 +28241,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 14
 
+[Open Job 14 on its own page](/bible/versions/kjv/text/job/14/)
+
 **[1](#job-14-1)** Man that is born of a woman is of few days, and full of trouble. {#job-14-1}
 
 **[2](#job-14-2)** He cometh forth like a flower, and is cut down: he fleeth also as a shadow, and continueth not. {#job-14-2}
@@ -27350,6 +28288,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#job-14-22)** But his flesh upon him shall have pain, and his soul within him shall mourn. {#job-14-22}
 
 ### Job 15
+
+[Open Job 15 on its own page](/bible/versions/kjv/text/job/15/)
 
 **[1](#job-15-1)** Then answered Eliphaz the Temanite, and said, {#job-15-1}
 
@@ -27423,6 +28363,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 16
 
+[Open Job 16 on its own page](/bible/versions/kjv/text/job/16/)
+
 **[1](#job-16-1)** Then Job answered and said, {#job-16-1}
 
 **[2](#job-16-2)** I have heard many such things: miserable comforters are ye all. {#job-16-2}
@@ -27469,6 +28411,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 17
 
+[Open Job 17 on its own page](/bible/versions/kjv/text/job/17/)
+
 **[1](#job-17-1)** My breath is corrupt, my days are extinct, the graves are ready for me. {#job-17-1}
 
 **[2](#job-17-2)** Are there not mockers with me? and doth not mine eye continue in their provocation? {#job-17-2}
@@ -27502,6 +28446,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#job-17-16)** They shall go down to the bars of the pit, when our rest together is in the dust. {#job-17-16}
 
 ### Job 18
+
+[Open Job 18 on its own page](/bible/versions/kjv/text/job/18/)
 
 **[1](#job-18-1)** Then answered Bildad the Shuhite, and said, {#job-18-1}
 
@@ -27546,6 +28492,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#job-18-21)** Surely such are the dwellings of the wicked, and this is the place of him that knoweth not God. {#job-18-21}
 
 ### Job 19
+
+[Open Job 19 on its own page](/bible/versions/kjv/text/job/19/)
 
 **[1](#job-19-1)** Then Job answered and said, {#job-19-1}
 
@@ -27607,6 +28555,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 20
 
+[Open Job 20 on its own page](/bible/versions/kjv/text/job/20/)
+
 **[1](#job-20-1)** Then answered Zophar the Naamathite, and said, {#job-20-1}
 
 **[2](#job-20-2)** Therefore do my thoughts cause me to answer, and for this I make haste. {#job-20-2}
@@ -27666,6 +28616,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#job-20-29)** This is the portion of a wicked man from God, and the heritage appointed unto him by God. {#job-20-29}
 
 ### Job 21
+
+[Open Job 21 on its own page](/bible/versions/kjv/text/job/21/)
 
 **[1](#job-21-1)** But Job answered and said, {#job-21-1}
 
@@ -27737,6 +28689,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 22
 
+[Open Job 22 on its own page](/bible/versions/kjv/text/job/22/)
+
 **[1](#job-22-1)** Then Eliphaz the Temanite answered and said, {#job-22-1}
 
 **[2](#job-22-2)** Can a man be profitable unto God, as he that is wise may be profitable unto himself? {#job-22-2}
@@ -27799,6 +28753,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 23
 
+[Open Job 23 on its own page](/bible/versions/kjv/text/job/23/)
+
 **[1](#job-23-1)** Then Job answered and said, {#job-23-1}
 
 **[2](#job-23-2)** Even to day is my complaint bitter: my stroke is heavier than my groaning. {#job-23-2}
@@ -27834,6 +28790,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#job-23-17)** Because I was not cut off before the darkness, neither hath he covered the darkness from my face. {#job-23-17}
 
 ### Job 24
+
+[Open Job 24 on its own page](/bible/versions/kjv/text/job/24/)
 
 **[1](#job-24-1)** Why, seeing times are not hidden from the Almighty, do they that know him not see his days? {#job-24-1}
 
@@ -27887,6 +28845,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 25
 
+[Open Job 25 on its own page](/bible/versions/kjv/text/job/25/)
+
 **[1](#job-25-1)** Then answered Bildad the Shuhite, and said, {#job-25-1}
 
 **[2](#job-25-2)** Dominion and fear are with him, he maketh peace in his high places. {#job-25-2}
@@ -27900,6 +28860,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[6](#job-25-6)** How much less man, that is a worm? and the son of man, which is a worm? {#job-25-6}
 
 ### Job 26
+
+[Open Job 26 on its own page](/bible/versions/kjv/text/job/26/)
 
 **[1](#job-26-1)** But Job answered and said, {#job-26-1}
 
@@ -27930,6 +28892,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#job-26-14)** Lo, these are parts of his ways: but how little a portion is heard of him? but the thunder of his power who can understand? {#job-26-14}
 
 ### Job 27
+
+[Open Job 27 on its own page](/bible/versions/kjv/text/job/27/)
 
 **[1](#job-27-1)** Moreover Job continued his parable, and said, {#job-27-1}
 
@@ -27978,6 +28942,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#job-27-23)** Men shall clap their hands at him, and shall hiss him out of his place. {#job-27-23}
 
 ### Job 28
+
+[Open Job 28 on its own page](/bible/versions/kjv/text/job/28/)
 
 **[1](#job-28-1)** Surely there is a vein for the silver, and a place for gold where they fine it. {#job-28-1}
 
@@ -28037,6 +29003,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 29
 
+[Open Job 29 on its own page](/bible/versions/kjv/text/job/29/)
+
 **[1](#job-29-1)** Moreover Job continued his parable, and said, {#job-29-1}
 
 **[2](#job-29-2)** Oh that I were as in months past, as in the days when God preserved me; {#job-29-2}
@@ -28088,6 +29056,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#job-29-25)** I chose out their way, and sat chief, and dwelt as a king in the army, as one that comforteth the mourners. {#job-29-25}
 
 ### Job 30
+
+[Open Job 30 on its own page](/bible/versions/kjv/text/job/30/)
 
 **[1](#job-30-1)** But now they that are younger than I have me in derision, whose fathers I would have disdained to have set with the dogs of my flock. {#job-30-1}
 
@@ -28152,6 +29122,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#job-30-31)** My harp also is turned to mourning, and my organ into the voice of them that weep. {#job-30-31}
 
 ### Job 31
+
+[Open Job 31 on its own page](/bible/versions/kjv/text/job/31/)
 
 **[1](#job-31-1)** I made a covenant with mine eyes; why then should I think upon a maid? {#job-31-1}
 
@@ -28235,6 +29207,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 32
 
+[Open Job 32 on its own page](/bible/versions/kjv/text/job/32/)
+
 **[1](#job-32-1)** So these three men ceased to answer Job, because he was righteous in his own eyes. {#job-32-1}
 
 **[2](#job-32-2)** Then was kindled the wrath of Elihu the son of Barachel the Buzite, of the kindred of Ram: against Job was his wrath kindled, because he justified himself rather than God. {#job-32-2}
@@ -28280,6 +29254,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#job-32-22)** For I know not to give flattering titles; in so doing my maker would soon take me away. {#job-32-22}
 
 ### Job 33
+
+[Open Job 33 on its own page](/bible/versions/kjv/text/job/33/)
 
 **[1](#job-33-1)** Wherefore, Job, I pray thee, hear my speeches, and hearken to all my words. {#job-33-1}
 
@@ -28348,6 +29324,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#job-33-33)** If not, hearken unto me: hold thy peace, and I shall teach thee wisdom. {#job-33-33}
 
 ### Job 34
+
+[Open Job 34 on its own page](/bible/versions/kjv/text/job/34/)
 
 **[1](#job-34-1)** Furthermore Elihu answered and said, {#job-34-1}
 
@@ -28425,6 +29403,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 35
 
+[Open Job 35 on its own page](/bible/versions/kjv/text/job/35/)
+
 **[1](#job-35-1)** Elihu spake moreover, and said, {#job-35-1}
 
 **[2](#job-35-2)** Thinkest thou this to be right, that thou saidst, My righteousness is more than God's? {#job-35-2}
@@ -28458,6 +29438,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#job-35-16)** Therefore doth Job open his mouth in vain; he multiplieth words without knowledge. {#job-35-16}
 
 ### Job 36
+
+[Open Job 36 on its own page](/bible/versions/kjv/text/job/36/)
 
 **[1](#job-36-1)** Elihu also proceeded, and said, {#job-36-1}
 
@@ -28527,6 +29509,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 37
 
+[Open Job 37 on its own page](/bible/versions/kjv/text/job/37/)
+
 **[1](#job-37-1)** At this also my heart trembleth, and is moved out of his place. {#job-37-1}
 
 **[2](#job-37-2)** Hear attentively the noise of his voice, and the sound that goeth out of his mouth. {#job-37-2}
@@ -28576,6 +29560,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#job-37-24)** Men do therefore fear him: he respecteth not any that are wise of heart. {#job-37-24}
 
 ### Job 38
+
+[Open Job 38 on its own page](/bible/versions/kjv/text/job/38/)
 
 **[1](#job-38-1)** Then the LORD answered Job out of the whirlwind, and said, {#job-38-1}
 
@@ -28661,6 +29647,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 39
 
+[Open Job 39 on its own page](/bible/versions/kjv/text/job/39/)
+
 **[1](#job-39-1)** Knowest thou the time when the wild goats of the rock bring forth? or canst thou mark when the hinds do calve? {#job-39-1}
 
 **[2](#job-39-2)** Canst thou number the months that they fulfil? or knowest thou the time when they bring forth? {#job-39-2}
@@ -28723,6 +29711,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 40
 
+[Open Job 40 on its own page](/bible/versions/kjv/text/job/40/)
+
 **[1](#job-40-1)** Moreover the LORD answered Job, and said, {#job-40-1}
 
 **[2](#job-40-2)** Shall he that contendeth with the Almighty instruct him? he that reproveth God, let him answer it. {#job-40-2}
@@ -28772,6 +29762,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#job-40-24)** He taketh it with his eyes: his nose pierceth through snares. {#job-40-24}
 
 ### Job 41
+
+[Open Job 41 on its own page](/bible/versions/kjv/text/job/41/)
 
 **[1](#job-41-1)** Canst thou draw out leviathan with an hook? or his tongue with a cord which thou lettest down? {#job-41-1}
 
@@ -28843,6 +29835,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Job 42
 
+[Open Job 42 on its own page](/bible/versions/kjv/text/job/42/)
+
 **[1](#job-42-1)** Then Job answered the LORD, and said, {#job-42-1}
 
 **[2](#job-42-2)** I know that thou canst do every thing, and that no thought can be withholden from thee. {#job-42-2}
@@ -28879,7 +29873,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Psalm
 
+[Open Psalm on its own page](/bible/versions/kjv/text/psalm/)
+
 ### Psalm 1
+
+[Open Psalm 1 on its own page](/bible/versions/kjv/text/psalm/1/)
 
 **[1](#psalm-1-1)** Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful. {#psalm-1-1}
 
@@ -28894,6 +29892,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[6](#psalm-1-6)** For the LORD knoweth the way of the righteous: but the way of the ungodly shall perish. {#psalm-1-6}
 
 ### Psalm 2
+
+[Open Psalm 2 on its own page](/bible/versions/kjv/text/psalm/2/)
 
 **[1](#psalm-2-1)** Why do the heathen rage, and the people imagine a vain thing? {#psalm-2-1}
 
@@ -28921,6 +29921,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 3
 
+[Open Psalm 3 on its own page](/bible/versions/kjv/text/psalm/3/)
+
 **[1](#psalm-3-1)** Lord, how are they increased that trouble me! many are they that rise up against me. {#psalm-3-1}
 
 **[2](#psalm-3-2)** Many there be which say of my soul, There is no help for him in God. Selah. {#psalm-3-2}
@@ -28939,6 +29941,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 4
 
+[Open Psalm 4 on its own page](/bible/versions/kjv/text/psalm/4/)
+
 **[1](#psalm-4-1)** Hear me when I call, O God of my righteousness: thou hast enlarged me when I was in distress; have mercy upon me, and hear my prayer. {#psalm-4-1}
 
 **[2](#psalm-4-2)** O ye sons of men, how long will ye turn my glory into shame? how long will ye love vanity, and seek after leasing? Selah. {#psalm-4-2}
@@ -28956,6 +29960,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#psalm-4-8)** I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety. {#psalm-4-8}
 
 ### Psalm 5
+
+[Open Psalm 5 on its own page](/bible/versions/kjv/text/psalm/5/)
 
 **[1](#psalm-5-1)** Give ear to my words, O LORD, consider my meditation. {#psalm-5-1}
 
@@ -28983,6 +29989,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 6
 
+[Open Psalm 6 on its own page](/bible/versions/kjv/text/psalm/6/)
+
 **[1](#psalm-6-1)** O LORD, rebuke me not in thine anger, neither chasten me in thy hot displeasure. {#psalm-6-1}
 
 **[2](#psalm-6-2)** Have mercy upon me, O LORD; for I am weak: O LORD, heal me; for my bones are vexed. {#psalm-6-2}
@@ -29004,6 +30012,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#psalm-6-10)** Let all mine enemies be ashamed and sore vexed: let them return and be ashamed suddenly. {#psalm-6-10}
 
 ### Psalm 7
+
+[Open Psalm 7 on its own page](/bible/versions/kjv/text/psalm/7/)
 
 **[1](#psalm-7-1)** O LORD my God, in thee do I put my trust: save me from all them that persecute me, and deliver me: {#psalm-7-1}
 
@@ -29041,6 +30051,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 8
 
+[Open Psalm 8 on its own page](/bible/versions/kjv/text/psalm/8/)
+
 **[1](#psalm-8-1)** O LORD, our Lord, how excellent is thy name in all the earth! who hast set thy glory above the heavens. {#psalm-8-1}
 
 **[2](#psalm-8-2)** Out of the mouth of babes and sucklings hast thou ordained strength because of thine enemies, that thou mightest still the enemy and the avenger. {#psalm-8-2}
@@ -29060,6 +30072,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#psalm-8-9)** O LORD our Lord, how excellent is thy name in all the earth! {#psalm-8-9}
 
 ### Psalm 9
+
+[Open Psalm 9 on its own page](/bible/versions/kjv/text/psalm/9/)
 
 **[1](#psalm-9-1)** I will praise thee, O LORD, with my whole heart; I will shew forth all thy marvellous works. {#psalm-9-1}
 
@@ -29103,6 +30117,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 10
 
+[Open Psalm 10 on its own page](/bible/versions/kjv/text/psalm/10/)
+
 **[1](#psalm-10-1)** Why standest thou afar off, O LORD? why hidest thou thyself in times of trouble? {#psalm-10-1}
 
 **[2](#psalm-10-2)** The wicked in his pride doth persecute the poor: let them be taken in the devices that they have imagined. {#psalm-10-2}
@@ -29141,6 +30157,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 11
 
+[Open Psalm 11 on its own page](/bible/versions/kjv/text/psalm/11/)
+
 **[1](#psalm-11-1)** In the LORD put I my trust: how say ye to my soul, Flee as a bird to your mountain? {#psalm-11-1}
 
 **[2](#psalm-11-2)** For, lo, the wicked bend their bow, they make ready their arrow upon the string, that they may privily shoot at the upright in heart. {#psalm-11-2}
@@ -29156,6 +30174,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[7](#psalm-11-7)** For the righteous LORD loveth righteousness; his countenance doth behold the upright. {#psalm-11-7}
 
 ### Psalm 12
+
+[Open Psalm 12 on its own page](/bible/versions/kjv/text/psalm/12/)
 
 **[1](#psalm-12-1)** Help, LORD; for the godly man ceaseth; for the faithful fail from among the children of men. {#psalm-12-1}
 
@@ -29175,6 +30195,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 13
 
+[Open Psalm 13 on its own page](/bible/versions/kjv/text/psalm/13/)
+
 **[1](#psalm-13-1)** How long wilt thou forget me, O LORD? for ever? how long wilt thou hide thy face from me? {#psalm-13-1}
 
 **[2](#psalm-13-2)** How long shall I take counsel in my soul, having sorrow in my heart daily? how long shall mine enemy be exalted over me? {#psalm-13-2}
@@ -29188,6 +30210,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[6](#psalm-13-6)** I will sing unto the LORD, because he hath dealt bountifully with me. {#psalm-13-6}
 
 ### Psalm 14
+
+[Open Psalm 14 on its own page](/bible/versions/kjv/text/psalm/14/)
 
 **[1](#psalm-14-1)** The fool hath said in his heart, There is no God. They are corrupt, they have done abominable works, there is none that doeth good. {#psalm-14-1}
 
@@ -29205,6 +30229,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 15
 
+[Open Psalm 15 on its own page](/bible/versions/kjv/text/psalm/15/)
+
 **[1](#psalm-15-1)** Lord, who shall abide in thy tabernacle? who shall dwell in thy holy hill? {#psalm-15-1}
 
 **[2](#psalm-15-2)** He that walketh uprightly, and worketh righteousness, and speaketh the truth in his heart. {#psalm-15-2}
@@ -29216,6 +30242,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[5](#psalm-15-5)** He that putteth not out his money to usury, nor taketh reward against the innocent. He that doeth these things shall never be moved. {#psalm-15-5}
 
 ### Psalm 16
+
+[Open Psalm 16 on its own page](/bible/versions/kjv/text/psalm/16/)
 
 **[1](#psalm-16-1)** Preserve me, O God: for in thee do I put my trust. {#psalm-16-1}
 
@@ -29240,6 +30268,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#psalm-16-11)** Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore. {#psalm-16-11}
 
 ### Psalm 17
+
+[Open Psalm 17 on its own page](/bible/versions/kjv/text/psalm/17/)
 
 **[1](#psalm-17-1)** Hear the right, O LORD, attend unto my cry, give ear unto my prayer, that goeth not out of feigned lips. {#psalm-17-1}
 
@@ -29272,6 +30302,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#psalm-17-15)** As for me, I will behold thy face in righteousness: I shall be satisfied, when I awake, with thy likeness. {#psalm-17-15}
 
 ### Psalm 18
+
+[Open Psalm 18 on its own page](/bible/versions/kjv/text/psalm/18/)
 
 **[1](#psalm-18-1)** I will love thee, O LORD, my strength. {#psalm-18-1}
 
@@ -29375,6 +30407,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 19
 
+[Open Psalm 19 on its own page](/bible/versions/kjv/text/psalm/19/)
+
 **[1](#psalm-19-1)** The heavens declare the glory of God; and the firmament sheweth his handywork. {#psalm-19-1}
 
 **[2](#psalm-19-2)** Day unto day uttereth speech, and night unto night sheweth knowledge. {#psalm-19-2}
@@ -29405,6 +30439,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 20
 
+[Open Psalm 20 on its own page](/bible/versions/kjv/text/psalm/20/)
+
 **[1](#psalm-20-1)** The LORD hear thee in the day of trouble; the name of the God of Jacob defend thee; {#psalm-20-1}
 
 **[2](#psalm-20-2)** Send thee help from the sanctuary, and strengthen thee out of Zion; {#psalm-20-2}
@@ -29424,6 +30460,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#psalm-20-9)** Save, LORD: let the king hear us when we call. {#psalm-20-9}
 
 ### Psalm 21
+
+[Open Psalm 21 on its own page](/bible/versions/kjv/text/psalm/21/)
 
 **[1](#psalm-21-1)** The king shall joy in thy strength, O LORD; and in thy salvation how greatly shall he rejoice! {#psalm-21-1}
 
@@ -29452,6 +30490,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#psalm-21-13)** Be thou exalted, LORD, in thine own strength: so will we sing and praise thy power. {#psalm-21-13}
 
 ### Psalm 22
+
+[Open Psalm 22 on its own page](/bible/versions/kjv/text/psalm/22/)
 
 **[1](#psalm-22-1)** My God, my God, why hast thou forsaken me? why art thou so far from helping me, and from the words of my roaring? {#psalm-22-1}
 
@@ -29517,6 +30557,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 23
 
+[Open Psalm 23 on its own page](/bible/versions/kjv/text/psalm/23/)
+
 **[1](#psalm-23-1)** The LORD is my shepherd; I shall not want. {#psalm-23-1}
 
 **[2](#psalm-23-2)** He maketh me to lie down in green pastures: he leadeth me beside the still waters. {#psalm-23-2}
@@ -29530,6 +30572,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[6](#psalm-23-6)** Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever. {#psalm-23-6}
 
 ### Psalm 24
+
+[Open Psalm 24 on its own page](/bible/versions/kjv/text/psalm/24/)
 
 **[1](#psalm-24-1)** The earth is the LORD's, and the fulness thereof; the world, and they that dwell therein. {#psalm-24-1}
 
@@ -29552,6 +30596,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#psalm-24-10)** Who is this King of glory? The LORD of hosts, he is the King of glory. Selah. {#psalm-24-10}
 
 ### Psalm 25
+
+[Open Psalm 25 on its own page](/bible/versions/kjv/text/psalm/25/)
 
 **[1](#psalm-25-1)** Unto thee, O LORD, do I lift up my soul. {#psalm-25-1}
 
@@ -29599,6 +30645,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 26
 
+[Open Psalm 26 on its own page](/bible/versions/kjv/text/psalm/26/)
+
 **[1](#psalm-26-1)** Judge me, O LORD; for I have walked in mine integrity: I have trusted also in the LORD; therefore I shall not slide. {#psalm-26-1}
 
 **[2](#psalm-26-2)** Examine me, O LORD, and prove me; try my reins and my heart. {#psalm-26-2}
@@ -29624,6 +30672,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#psalm-26-12)** My foot standeth in an even place: in the congregations will I bless the LORD. {#psalm-26-12}
 
 ### Psalm 27
+
+[Open Psalm 27 on its own page](/bible/versions/kjv/text/psalm/27/)
 
 **[1](#psalm-27-1)** The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid? {#psalm-27-1}
 
@@ -29655,6 +30705,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 28
 
+[Open Psalm 28 on its own page](/bible/versions/kjv/text/psalm/28/)
+
 **[1](#psalm-28-1)** Unto thee will I cry, O LORD my rock; be not silent to me: lest, if thou be silent to me, I become like them that go down into the pit. {#psalm-28-1}
 
 **[2](#psalm-28-2)** Hear the voice of my supplications, when I cry unto thee, when I lift up my hands toward thy holy oracle. {#psalm-28-2}
@@ -29674,6 +30726,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#psalm-28-9)** Save thy people, and bless thine inheritance: feed them also, and lift them up for ever. {#psalm-28-9}
 
 ### Psalm 29
+
+[Open Psalm 29 on its own page](/bible/versions/kjv/text/psalm/29/)
 
 **[1](#psalm-29-1)** Give unto the LORD, O ye mighty, give unto the LORD glory and strength. {#psalm-29-1}
 
@@ -29698,6 +30752,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#psalm-29-11)** The LORD will give strength unto his people; the LORD will bless his people with peace. {#psalm-29-11}
 
 ### Psalm 30
+
+[Open Psalm 30 on its own page](/bible/versions/kjv/text/psalm/30/)
 
 **[1](#psalm-30-1)** I will extol thee, O LORD; for thou hast lifted me up, and hast not made my foes to rejoice over me. {#psalm-30-1}
 
@@ -29724,6 +30780,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#psalm-30-12)** To the end that my glory may sing praise to thee, and not be silent. O LORD my God, I will give thanks unto thee for ever. {#psalm-30-12}
 
 ### Psalm 31
+
+[Open Psalm 31 on its own page](/bible/versions/kjv/text/psalm/31/)
 
 **[1](#psalm-31-1)** In thee, O LORD, do I put my trust; let me never be ashamed: deliver me in thy righteousness. {#psalm-31-1}
 
@@ -29775,6 +30833,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 32
 
+[Open Psalm 32 on its own page](/bible/versions/kjv/text/psalm/32/)
+
 **[1](#psalm-32-1)** Blessed is he whose transgression is forgiven, whose sin is covered. {#psalm-32-1}
 
 **[2](#psalm-32-2)** Blessed is the man unto whom the LORD imputeth not iniquity, and in whose spirit there is no guile. {#psalm-32-2}
@@ -29798,6 +30858,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#psalm-32-11)** Be glad in the LORD, and rejoice, ye righteous: and shout for joy, all ye that are upright in heart. {#psalm-32-11}
 
 ### Psalm 33
+
+[Open Psalm 33 on its own page](/bible/versions/kjv/text/psalm/33/)
 
 **[1](#psalm-33-1)** Rejoice in the LORD, O ye righteous: for praise is comely for the upright. {#psalm-33-1}
 
@@ -29845,6 +30907,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 34
 
+[Open Psalm 34 on its own page](/bible/versions/kjv/text/psalm/34/)
+
 **[1](#psalm-34-1)** I will bless the LORD at all times: his praise shall continually be in my mouth. {#psalm-34-1}
 
 **[2](#psalm-34-2)** My soul shall make her boast in the LORD: the humble shall hear thereof, and be glad. {#psalm-34-2}
@@ -29890,6 +30954,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#psalm-34-22)** The LORD redeemeth the soul of his servants: and none of them that trust in him shall be desolate. {#psalm-34-22}
 
 ### Psalm 35
+
+[Open Psalm 35 on its own page](/bible/versions/kjv/text/psalm/35/)
 
 **[1](#psalm-35-1)** Plead my cause, O LORD, with them that strive with me: fight against them that fight against me. {#psalm-35-1}
 
@@ -29949,6 +31015,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 36
 
+[Open Psalm 36 on its own page](/bible/versions/kjv/text/psalm/36/)
+
 **[1](#psalm-36-1)** The transgression of the wicked saith within my heart, that there is no fear of God before his eyes. {#psalm-36-1}
 
 **[2](#psalm-36-2)** For he flattereth himself in his own eyes, until his iniquity be found to be hateful. {#psalm-36-2}
@@ -29974,6 +31042,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#psalm-36-12)** There are the workers of iniquity fallen: they are cast down, and shall not be able to rise. {#psalm-36-12}
 
 ### Psalm 37
+
+[Open Psalm 37 on its own page](/bible/versions/kjv/text/psalm/37/)
 
 **[1](#psalm-37-1)** Fret not thyself because of evildoers, neither be thou envious against the workers of iniquity. {#psalm-37-1}
 
@@ -30057,6 +31127,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 38
 
+[Open Psalm 38 on its own page](/bible/versions/kjv/text/psalm/38/)
+
 **[1](#psalm-38-1)** O LORD, rebuke me not in thy wrath: neither chasten me in thy hot displeasure. {#psalm-38-1}
 
 **[2](#psalm-38-2)** For thine arrows stick fast in me, and thy hand presseth me sore. {#psalm-38-2}
@@ -30103,6 +31175,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 39
 
+[Open Psalm 39 on its own page](/bible/versions/kjv/text/psalm/39/)
+
 **[1](#psalm-39-1)** I said, I will take heed to my ways, that I sin not with my tongue: I will keep my mouth with a bridle, while the wicked is before me. {#psalm-39-1}
 
 **[2](#psalm-39-2)** I was dumb with silence, I held my peace, even from good; and my sorrow was stirred. {#psalm-39-2}
@@ -30130,6 +31204,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#psalm-39-13)** O spare me, that I may recover strength, before I go hence, and be no more. {#psalm-39-13}
 
 ### Psalm 40
+
+[Open Psalm 40 on its own page](/bible/versions/kjv/text/psalm/40/)
 
 **[1](#psalm-40-1)** I waited patiently for the LORD; and he inclined unto me, and heard my cry. {#psalm-40-1}
 
@@ -30167,6 +31243,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 41
 
+[Open Psalm 41 on its own page](/bible/versions/kjv/text/psalm/41/)
+
 **[1](#psalm-41-1)** Blessed is he that considereth the poor: the LORD will deliver him in time of trouble. {#psalm-41-1}
 
 **[2](#psalm-41-2)** The LORD will preserve him, and keep him alive; and he shall be blessed upon the earth: and thou wilt not deliver him unto the will of his enemies. {#psalm-41-2}
@@ -30195,6 +31273,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 42
 
+[Open Psalm 42 on its own page](/bible/versions/kjv/text/psalm/42/)
+
 **[1](#psalm-42-1)** As the hart panteth after the water brooks, so panteth my soul after thee, O God. {#psalm-42-1}
 
 **[2](#psalm-42-2)** My soul thirsteth for God, for the living God: when shall I come and appear before God? {#psalm-42-2}
@@ -30219,6 +31299,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 43
 
+[Open Psalm 43 on its own page](/bible/versions/kjv/text/psalm/43/)
+
 **[1](#psalm-43-1)** Judge me, O God, and plead my cause against an ungodly nation: O deliver me from the deceitful and unjust man. {#psalm-43-1}
 
 **[2](#psalm-43-2)** For thou art the God of my strength: why dost thou cast me off? why go I mourning because of the oppression of the enemy? {#psalm-43-2}
@@ -30230,6 +31312,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[5](#psalm-43-5)** Why art thou cast down, O my soul? and why art thou disquieted within me? hope in God: for I shall yet praise him, who is the health of my countenance, and my God. {#psalm-43-5}
 
 ### Psalm 44
+
+[Open Psalm 44 on its own page](/bible/versions/kjv/text/psalm/44/)
 
 **[1](#psalm-44-1)** We have heard with our ears, O God, our fathers have told us, what work thou didst in their days, in the times of old. {#psalm-44-1}
 
@@ -30285,6 +31369,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 45
 
+[Open Psalm 45 on its own page](/bible/versions/kjv/text/psalm/45/)
+
 **[1](#psalm-45-1)** My heart is inditing a good matter: I speak of the things which I have made touching the king: my tongue is the pen of a ready writer. {#psalm-45-1}
 
 **[2](#psalm-45-2)** Thou art fairer than the children of men: grace is poured into thy lips: therefore God hath blessed thee for ever. {#psalm-45-2}
@@ -30321,6 +31407,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 46
 
+[Open Psalm 46 on its own page](/bible/versions/kjv/text/psalm/46/)
+
 **[1](#psalm-46-1)** God is our refuge and strength, a very present help in trouble. {#psalm-46-1}
 
 **[2](#psalm-46-2)** Therefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea; {#psalm-46-2}
@@ -30345,6 +31433,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 47
 
+[Open Psalm 47 on its own page](/bible/versions/kjv/text/psalm/47/)
+
 **[1](#psalm-47-1)** O clap your hands, all ye people; shout unto God with the voice of triumph. {#psalm-47-1}
 
 **[2](#psalm-47-2)** For the LORD most high is terrible; he is a great King over all the earth. {#psalm-47-2}
@@ -30364,6 +31454,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#psalm-47-9)** The princes of the people are gathered together, even the people of the God of Abraham: for the shields of the earth belong unto God: he is greatly exalted. {#psalm-47-9}
 
 ### Psalm 48
+
+[Open Psalm 48 on its own page](/bible/versions/kjv/text/psalm/48/)
 
 **[1](#psalm-48-1)** Great is the LORD, and greatly to be praised in the city of our God, in the mountain of his holiness. {#psalm-48-1}
 
@@ -30394,6 +31486,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#psalm-48-14)** For this God is our God for ever and ever: he will be our guide even unto death. {#psalm-48-14}
 
 ### Psalm 49
+
+[Open Psalm 49 on its own page](/bible/versions/kjv/text/psalm/49/)
 
 **[1](#psalm-49-1)** Hear this, all ye people; give ear, all ye inhabitants of the world: {#psalm-49-1}
 
@@ -30436,6 +31530,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#psalm-49-20)** Man that is in honour, and understandeth not, is like the beasts that perish. {#psalm-49-20}
 
 ### Psalm 50
+
+[Open Psalm 50 on its own page](/bible/versions/kjv/text/psalm/50/)
 
 **[1](#psalm-50-1)** The mighty God, even the LORD, hath spoken, and called the earth from the rising of the sun unto the going down thereof. {#psalm-50-1}
 
@@ -30485,6 +31581,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 51
 
+[Open Psalm 51 on its own page](/bible/versions/kjv/text/psalm/51/)
+
 **[1](#psalm-51-1)** Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions. {#psalm-51-1}
 
 **[2](#psalm-51-2)** Wash me throughly from mine iniquity, and cleanse me from my sin. {#psalm-51-2}
@@ -30525,6 +31623,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 52
 
+[Open Psalm 52 on its own page](/bible/versions/kjv/text/psalm/52/)
+
 **[1](#psalm-52-1)** Why boastest thou thyself in mischief, O mighty man? the goodness of God endureth continually. {#psalm-52-1}
 
 **[2](#psalm-52-2)** Thy tongue deviseth mischiefs; like a sharp razor, working deceitfully. {#psalm-52-2}
@@ -30545,6 +31645,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 53
 
+[Open Psalm 53 on its own page](/bible/versions/kjv/text/psalm/53/)
+
 **[1](#psalm-53-1)** The fool hath said in his heart, There is no God. Corrupt are they, and have done abominable iniquity: there is none that doeth good. {#psalm-53-1}
 
 **[2](#psalm-53-2)** God looked down from heaven upon the children of men, to see if there were any that did understand, that did seek God. {#psalm-53-2}
@@ -30558,6 +31660,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[6](#psalm-53-6)** Oh that the salvation of Israel were come out of Zion! When God bringeth back the captivity of his people, Jacob shall rejoice, and Israel shall be glad. {#psalm-53-6}
 
 ### Psalm 54
+
+[Open Psalm 54 on its own page](/bible/versions/kjv/text/psalm/54/)
 
 **[1](#psalm-54-1)** Save me, O God, by thy name, and judge me by thy strength. {#psalm-54-1}
 
@@ -30574,6 +31678,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[7](#psalm-54-7)** For he hath delivered me out of all trouble: and mine eye hath seen his desire upon mine enemies. {#psalm-54-7}
 
 ### Psalm 55
+
+[Open Psalm 55 on its own page](/bible/versions/kjv/text/psalm/55/)
 
 **[1](#psalm-55-1)** Give ear to my prayer, O God; and hide not thyself from my supplication. {#psalm-55-1}
 
@@ -30623,6 +31729,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 56
 
+[Open Psalm 56 on its own page](/bible/versions/kjv/text/psalm/56/)
+
 **[1](#psalm-56-1)** Be merciful unto me, O God: for man would swallow me up; he fighting daily oppresseth me. {#psalm-56-1}
 
 **[2](#psalm-56-2)** Mine enemies would daily swallow me up: for they be many that fight against me, O thou most High. {#psalm-56-2}
@@ -30651,6 +31759,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 57
 
+[Open Psalm 57 on its own page](/bible/versions/kjv/text/psalm/57/)
+
 **[1](#psalm-57-1)** Be merciful unto me, O God, be merciful unto me: for my soul trusteth in thee: yea, in the shadow of thy wings will I make my refuge, until these calamities be overpast. {#psalm-57-1}
 
 **[2](#psalm-57-2)** I will cry unto God most high; unto God that performeth all things for me. {#psalm-57-2}
@@ -30675,6 +31785,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 58
 
+[Open Psalm 58 on its own page](/bible/versions/kjv/text/psalm/58/)
+
 **[1](#psalm-58-1)** Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men? {#psalm-58-1}
 
 **[2](#psalm-58-2)** Yea, in heart ye work wickedness; ye weigh the violence of your hands in the earth. {#psalm-58-2}
@@ -30698,6 +31810,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#psalm-58-11)** So that a man shall say, Verily there is a reward for the righteous: verily he is a God that judgeth in the earth. {#psalm-58-11}
 
 ### Psalm 59
+
+[Open Psalm 59 on its own page](/bible/versions/kjv/text/psalm/59/)
 
 **[1](#psalm-59-1)** Deliver me from mine enemies, O my God: defend me from them that rise up against me. {#psalm-59-1}
 
@@ -30735,6 +31849,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 60
 
+[Open Psalm 60 on its own page](/bible/versions/kjv/text/psalm/60/)
+
 **[1](#psalm-60-1)** O God, thou hast cast us off, thou hast scattered us, thou hast been displeased; O turn thyself to us again. {#psalm-60-1}
 
 **[2](#psalm-60-2)** Thou hast made the earth to tremble; thou hast broken it: heal the breaches thereof; for it shaketh. {#psalm-60-2}
@@ -30761,6 +31877,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 61
 
+[Open Psalm 61 on its own page](/bible/versions/kjv/text/psalm/61/)
+
 **[1](#psalm-61-1)** Hear my cry, O God; attend unto my prayer. {#psalm-61-1}
 
 **[2](#psalm-61-2)** From the end of the earth will I cry unto thee, when my heart is overwhelmed: lead me to the rock that is higher than I. {#psalm-61-2}
@@ -30778,6 +31896,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#psalm-61-8)** So will I sing praise unto thy name for ever, that I may daily perform my vows. {#psalm-61-8}
 
 ### Psalm 62
+
+[Open Psalm 62 on its own page](/bible/versions/kjv/text/psalm/62/)
 
 **[1](#psalm-62-1)** Truly my soul waiteth upon God: from him cometh my salvation. {#psalm-62-1}
 
@@ -30805,6 +31925,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 63
 
+[Open Psalm 63 on its own page](/bible/versions/kjv/text/psalm/63/)
+
 **[1](#psalm-63-1)** O God, thou art my God; early will I seek thee: my soul thirsteth for thee, my flesh longeth for thee in a dry and thirsty land, where no water is; {#psalm-63-1}
 
 **[2](#psalm-63-2)** To see thy power and thy glory, so as I have seen thee in the sanctuary. {#psalm-63-2}
@@ -30829,6 +31951,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 64
 
+[Open Psalm 64 on its own page](/bible/versions/kjv/text/psalm/64/)
+
 **[1](#psalm-64-1)** Hear my voice, O God, in my prayer: preserve my life from fear of the enemy. {#psalm-64-1}
 
 **[2](#psalm-64-2)** Hide me from the secret counsel of the wicked; from the insurrection of the workers of iniquity: {#psalm-64-2}
@@ -30850,6 +31974,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#psalm-64-10)** The righteous shall be glad in the LORD, and shall trust in him; and all the upright in heart shall glory. {#psalm-64-10}
 
 ### Psalm 65
+
+[Open Psalm 65 on its own page](/bible/versions/kjv/text/psalm/65/)
 
 **[1](#psalm-65-1)** Praise waiteth for thee, O God, in Sion: and unto thee shall the vow be performed. {#psalm-65-1}
 
@@ -30878,6 +32004,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#psalm-65-13)** The pastures are clothed with flocks; the valleys also are covered over with corn; they shout for joy, they also sing. {#psalm-65-13}
 
 ### Psalm 66
+
+[Open Psalm 66 on its own page](/bible/versions/kjv/text/psalm/66/)
 
 **[1](#psalm-66-1)** Make a joyful noise unto God, all ye lands: {#psalm-66-1}
 
@@ -30921,6 +32049,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 67
 
+[Open Psalm 67 on its own page](/bible/versions/kjv/text/psalm/67/)
+
 **[1](#psalm-67-1)** God be merciful unto us, and bless us; and cause his face to shine upon us; Selah. {#psalm-67-1}
 
 **[2](#psalm-67-2)** That thy way may be known upon earth, thy saving health among all nations. {#psalm-67-2}
@@ -30936,6 +32066,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[7](#psalm-67-7)** God shall bless us; and all the ends of the earth shall fear him. {#psalm-67-7}
 
 ### Psalm 68
+
+[Open Psalm 68 on its own page](/bible/versions/kjv/text/psalm/68/)
 
 **[1](#psalm-68-1)** Let God arise, let his enemies be scattered: let them also that hate him flee before him. {#psalm-68-1}
 
@@ -31008,6 +32140,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[35](#psalm-68-35)** O God, thou art terrible out of thy holy places: the God of Israel is he that giveth strength and power unto his people. Blessed be God. {#psalm-68-35}
 
 ### Psalm 69
+
+[Open Psalm 69 on its own page](/bible/versions/kjv/text/psalm/69/)
 
 **[1](#psalm-69-1)** Save me, O God; for the waters are come in unto my soul. {#psalm-69-1}
 
@@ -31083,6 +32217,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 70
 
+[Open Psalm 70 on its own page](/bible/versions/kjv/text/psalm/70/)
+
 **[1](#psalm-70-1)** Make haste, O God, to deliver me; make haste to help me, O LORD. {#psalm-70-1}
 
 **[2](#psalm-70-2)** Let them be ashamed and confounded that seek after my soul: let them be turned backward, and put to confusion, that desire my hurt. {#psalm-70-2}
@@ -31094,6 +32230,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[5](#psalm-70-5)** But I am poor and needy: make haste unto me, O God: thou art my help and my deliverer; O LORD, make no tarrying. {#psalm-70-5}
 
 ### Psalm 71
+
+[Open Psalm 71 on its own page](/bible/versions/kjv/text/psalm/71/)
 
 **[1](#psalm-71-1)** In thee, O LORD, do I put my trust: let me never be put to confusion. {#psalm-71-1}
 
@@ -31145,6 +32283,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 72
 
+[Open Psalm 72 on its own page](/bible/versions/kjv/text/psalm/72/)
+
 **[1](#psalm-72-1)** Give the king thy judgments, O God, and thy righteousness unto the king's son. {#psalm-72-1}
 
 **[2](#psalm-72-2)** He shall judge thy people with righteousness, and thy poor with judgment. {#psalm-72-2}
@@ -31186,6 +32326,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#psalm-72-20)** The prayers of David the son of Jesse are ended. {#psalm-72-20}
 
 ### Psalm 73
+
+[Open Psalm 73 on its own page](/bible/versions/kjv/text/psalm/73/)
 
 **[1](#psalm-73-1)** Truly God is good to Israel, even to such as are of a clean heart. {#psalm-73-1}
 
@@ -31245,6 +32387,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 74
 
+[Open Psalm 74 on its own page](/bible/versions/kjv/text/psalm/74/)
+
 **[1](#psalm-74-1)** O God, why hast thou cast us off for ever? why doth thine anger smoke against the sheep of thy pasture? {#psalm-74-1}
 
 **[2](#psalm-74-2)** Remember thy congregation, which thou hast purchased of old; the rod of thine inheritance, which thou hast redeemed; this mount Zion, wherein thou hast dwelt. {#psalm-74-2}
@@ -31293,6 +32437,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 75
 
+[Open Psalm 75 on its own page](/bible/versions/kjv/text/psalm/75/)
+
 **[1](#psalm-75-1)** Unto thee, O God, do we give thanks, unto thee do we give thanks: for that thy name is near thy wondrous works declare. {#psalm-75-1}
 
 **[2](#psalm-75-2)** When I shall receive the congregation I will judge uprightly. {#psalm-75-2}
@@ -31314,6 +32460,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#psalm-75-10)** All the horns of the wicked also will I cut off; but the horns of the righteous shall be exalted. {#psalm-75-10}
 
 ### Psalm 76
+
+[Open Psalm 76 on its own page](/bible/versions/kjv/text/psalm/76/)
 
 **[1](#psalm-76-1)** In Judah is God known: his name is great in Israel. {#psalm-76-1}
 
@@ -31340,6 +32488,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#psalm-76-12)** He shall cut off the spirit of princes: he is terrible to the kings of the earth. {#psalm-76-12}
 
 ### Psalm 77
+
+[Open Psalm 77 on its own page](/bible/versions/kjv/text/psalm/77/)
 
 **[1](#psalm-77-1)** I cried unto God with my voice, even unto God with my voice; and he gave ear unto me. {#psalm-77-1}
 
@@ -31382,6 +32532,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#psalm-77-20)** Thou leddest thy people like a flock by the hand of Moses and Aaron. {#psalm-77-20}
 
 ### Psalm 78
+
+[Open Psalm 78 on its own page](/bible/versions/kjv/text/psalm/78/)
 
 **[1](#psalm-78-1)** Give ear, O my people, to my law: incline your ears to the words of my mouth. {#psalm-78-1}
 
@@ -31529,6 +32681,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 79
 
+[Open Psalm 79 on its own page](/bible/versions/kjv/text/psalm/79/)
+
 **[1](#psalm-79-1)** O God, the heathen are come into thine inheritance; thy holy temple have they defiled; they have laid Jerusalem on heaps. {#psalm-79-1}
 
 **[2](#psalm-79-2)** The dead bodies of thy servants have they given to be meat unto the fowls of the heaven, the flesh of thy saints unto the beasts of the earth. {#psalm-79-2}
@@ -31556,6 +32710,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#psalm-79-13)** So we thy people and sheep of thy pasture will give thee thanks for ever: we will shew forth thy praise to all generations. {#psalm-79-13}
 
 ### Psalm 80
+
+[Open Psalm 80 on its own page](/bible/versions/kjv/text/psalm/80/)
 
 **[1](#psalm-80-1)** Give ear, O Shepherd of Israel, thou that leadest Joseph like a flock; thou that dwellest between the cherubims, shine forth. {#psalm-80-1}
 
@@ -31597,6 +32753,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 81
 
+[Open Psalm 81 on its own page](/bible/versions/kjv/text/psalm/81/)
+
 **[1](#psalm-81-1)** Sing aloud unto God our strength: make a joyful noise unto the God of Jacob. {#psalm-81-1}
 
 **[2](#psalm-81-2)** Take a psalm, and bring hither the timbrel, the pleasant harp with the psaltery. {#psalm-81-2}
@@ -31631,6 +32789,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 82
 
+[Open Psalm 82 on its own page](/bible/versions/kjv/text/psalm/82/)
+
 **[1](#psalm-82-1)** God standeth in the congregation of the mighty; he judgeth among the gods. {#psalm-82-1}
 
 **[2](#psalm-82-2)** How long will ye judge unjustly, and accept the persons of the wicked? Selah. {#psalm-82-2}
@@ -31648,6 +32808,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#psalm-82-8)** Arise, O God, judge the earth: for thou shalt inherit all nations. {#psalm-82-8}
 
 ### Psalm 83
+
+[Open Psalm 83 on its own page](/bible/versions/kjv/text/psalm/83/)
 
 **[1](#psalm-83-1)** Keep not thou silence, O God: hold not thy peace, and be not still, O God. {#psalm-83-1}
 
@@ -31687,6 +32849,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 84
 
+[Open Psalm 84 on its own page](/bible/versions/kjv/text/psalm/84/)
+
 **[1](#psalm-84-1)** How amiable are thy tabernacles, O LORD of hosts! {#psalm-84-1}
 
 **[2](#psalm-84-2)** My soul longeth, yea, even fainteth for the courts of the LORD: my heart and my flesh crieth out for the living God. {#psalm-84-2}
@@ -31712,6 +32876,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#psalm-84-12)** O LORD of hosts, blessed is the man that trusteth in thee. {#psalm-84-12}
 
 ### Psalm 85
+
+[Open Psalm 85 on its own page](/bible/versions/kjv/text/psalm/85/)
 
 **[1](#psalm-85-1)** Lord, thou hast been favourable unto thy land: thou hast brought back the captivity of Jacob. {#psalm-85-1}
 
@@ -31740,6 +32906,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#psalm-85-13)** Righteousness shall go before him; and shall set us in the way of his steps. {#psalm-85-13}
 
 ### Psalm 86
+
+[Open Psalm 86 on its own page](/bible/versions/kjv/text/psalm/86/)
 
 **[1](#psalm-86-1)** Bow down thine ear, O LORD, hear me: for I am poor and needy. {#psalm-86-1}
 
@@ -31777,6 +32945,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 87
 
+[Open Psalm 87 on its own page](/bible/versions/kjv/text/psalm/87/)
+
 **[1](#psalm-87-1)** His foundation is in the holy mountains. {#psalm-87-1}
 
 **[2](#psalm-87-2)** The LORD loveth the gates of Zion more than all the dwellings of Jacob. {#psalm-87-2}
@@ -31792,6 +32962,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[7](#psalm-87-7)** As well the singers as the players on instruments shall be there: all my springs are in thee. {#psalm-87-7}
 
 ### Psalm 88
+
+[Open Psalm 88 on its own page](/bible/versions/kjv/text/psalm/88/)
 
 **[1](#psalm-88-1)** O LORD God of my salvation, I have cried day and night before thee: {#psalm-88-1}
 
@@ -31830,6 +33002,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#psalm-88-18)** Lover and friend hast thou put far from me, and mine acquaintance into darkness. {#psalm-88-18}
 
 ### Psalm 89
+
+[Open Psalm 89 on its own page](/bible/versions/kjv/text/psalm/89/)
 
 **[1](#psalm-89-1)** I will sing of the mercies of the LORD for ever: with my mouth will I make known thy faithfulness to all generations. {#psalm-89-1}
 
@@ -31937,6 +33111,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 90
 
+[Open Psalm 90 on its own page](/bible/versions/kjv/text/psalm/90/)
+
 **[1](#psalm-90-1)** Lord, thou hast been our dwelling place in all generations. {#psalm-90-1}
 
 **[2](#psalm-90-2)** Before the mountains were brought forth, or ever thou hadst formed the earth and the world, even from everlasting to everlasting, thou art God. {#psalm-90-2}
@@ -31973,6 +33149,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 91
 
+[Open Psalm 91 on its own page](/bible/versions/kjv/text/psalm/91/)
+
 **[1](#psalm-91-1)** He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty. {#psalm-91-1}
 
 **[2](#psalm-91-2)** I will say of the LORD, He is my refuge and my fortress: my God; in him will I trust. {#psalm-91-2}
@@ -32007,6 +33185,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 92
 
+[Open Psalm 92 on its own page](/bible/versions/kjv/text/psalm/92/)
+
 **[1](#psalm-92-1)** It is a good thing to give thanks unto the LORD, and to sing praises unto thy name, O most High: {#psalm-92-1}
 
 **[2](#psalm-92-2)** To shew forth thy lovingkindness in the morning, and thy faithfulness every night, {#psalm-92-2}
@@ -32039,6 +33219,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 93
 
+[Open Psalm 93 on its own page](/bible/versions/kjv/text/psalm/93/)
+
 **[1](#psalm-93-1)** The LORD reigneth, he is clothed with majesty; the LORD is clothed with strength, wherewith he hath girded himself: the world also is stablished, that it cannot be moved. {#psalm-93-1}
 
 **[2](#psalm-93-2)** Thy throne is established of old: thou art from everlasting. {#psalm-93-2}
@@ -32050,6 +33232,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[5](#psalm-93-5)** Thy testimonies are very sure: holiness becometh thine house, O LORD, for ever. {#psalm-93-5}
 
 ### Psalm 94
+
+[Open Psalm 94 on its own page](/bible/versions/kjv/text/psalm/94/)
 
 **[1](#psalm-94-1)** O Lord God, to whom vengeance belongeth; O God, to whom vengeance belongeth, shew thyself. {#psalm-94-1}
 
@@ -32099,6 +33283,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 95
 
+[Open Psalm 95 on its own page](/bible/versions/kjv/text/psalm/95/)
+
 **[1](#psalm-95-1)** O come, let us sing unto the LORD: let us make a joyful noise to the rock of our salvation. {#psalm-95-1}
 
 **[2](#psalm-95-2)** Let us come before his presence with thanksgiving, and make a joyful noise unto him with psalms. {#psalm-95-2}
@@ -32122,6 +33308,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#psalm-95-11)** Unto whom I sware in my wrath that they should not enter into my rest. {#psalm-95-11}
 
 ### Psalm 96
+
+[Open Psalm 96 on its own page](/bible/versions/kjv/text/psalm/96/)
 
 **[1](#psalm-96-1)** O sing unto the LORD a new song: sing unto the LORD, all the earth. {#psalm-96-1}
 
@@ -32151,6 +33339,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 97
 
+[Open Psalm 97 on its own page](/bible/versions/kjv/text/psalm/97/)
+
 **[1](#psalm-97-1)** The LORD reigneth; let the earth rejoice; let the multitude of isles be glad thereof. {#psalm-97-1}
 
 **[2](#psalm-97-2)** Clouds and darkness are round about him: righteousness and judgment are the habitation of his throne. {#psalm-97-2}
@@ -32177,6 +33367,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 98
 
+[Open Psalm 98 on its own page](/bible/versions/kjv/text/psalm/98/)
+
 **[1](#psalm-98-1)** O sing unto the LORD a new song; for he hath done marvellous things: his right hand, and his holy arm, hath gotten him the victory. {#psalm-98-1}
 
 **[2](#psalm-98-2)** The LORD hath made known his salvation: his righteousness hath he openly shewed in the sight of the heathen. {#psalm-98-2}
@@ -32196,6 +33388,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#psalm-98-9)** Before the LORD; for he cometh to judge the earth: with righteousness shall he judge the world, and the people with equity. {#psalm-98-9}
 
 ### Psalm 99
+
+[Open Psalm 99 on its own page](/bible/versions/kjv/text/psalm/99/)
 
 **[1](#psalm-99-1)** The LORD reigneth; let the people tremble: he sitteth between the cherubims; let the earth be moved. {#psalm-99-1}
 
@@ -32217,6 +33411,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 100
 
+[Open Psalm 100 on its own page](/bible/versions/kjv/text/psalm/100/)
+
 **[1](#psalm-100-1)** Make a joyful noise unto the LORD, all ye lands. {#psalm-100-1}
 
 **[2](#psalm-100-2)** Serve the LORD with gladness: come before his presence with singing. {#psalm-100-2}
@@ -32228,6 +33424,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[5](#psalm-100-5)** For the LORD is good; his mercy is everlasting; and his truth endureth to all generations. {#psalm-100-5}
 
 ### Psalm 101
+
+[Open Psalm 101 on its own page](/bible/versions/kjv/text/psalm/101/)
 
 **[1](#psalm-101-1)** I will sing of mercy and judgment: unto thee, O LORD, will I sing. {#psalm-101-1}
 
@@ -32246,6 +33444,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#psalm-101-8)** I will early destroy all the wicked of the land; that I may cut off all wicked doers from the city of the LORD. {#psalm-101-8}
 
 ### Psalm 102
+
+[Open Psalm 102 on its own page](/bible/versions/kjv/text/psalm/102/)
 
 **[1](#psalm-102-1)** Hear my prayer, O LORD, and let my cry come unto thee. {#psalm-102-1}
 
@@ -32305,6 +33505,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 103
 
+[Open Psalm 103 on its own page](/bible/versions/kjv/text/psalm/103/)
+
 **[1](#psalm-103-1)** Bless the LORD, O my soul: and all that is within me, bless his holy name. {#psalm-103-1}
 
 **[2](#psalm-103-2)** Bless the LORD, O my soul, and forget not all his benefits: {#psalm-103-2}
@@ -32350,6 +33552,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#psalm-103-22)** Bless the LORD, all his works in all places of his dominion: bless the LORD, O my soul. {#psalm-103-22}
 
 ### Psalm 104
+
+[Open Psalm 104 on its own page](/bible/versions/kjv/text/psalm/104/)
 
 **[1](#psalm-104-1)** Bless the LORD, O my soul. O LORD my God, thou art very great; thou art clothed with honour and majesty. {#psalm-104-1}
 
@@ -32422,6 +33626,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[35](#psalm-104-35)** Let the sinners be consumed out of the earth, and let the wicked be no more. Bless thou the LORD, O my soul. Praise ye the LORD. {#psalm-104-35}
 
 ### Psalm 105
+
+[Open Psalm 105 on its own page](/bible/versions/kjv/text/psalm/105/)
 
 **[1](#psalm-105-1)** O give thanks unto the LORD; call upon his name: make known his deeds among the people. {#psalm-105-1}
 
@@ -32514,6 +33720,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[45](#psalm-105-45)** That they might observe his statutes, and keep his laws. Praise ye the LORD. {#psalm-105-45}
 
 ### Psalm 106
+
+[Open Psalm 106 on its own page](/bible/versions/kjv/text/psalm/106/)
 
 **[1](#psalm-106-1)** Praise ye the LORD. O give thanks unto the LORD; for he is good: for his mercy endureth for ever. {#psalm-106-1}
 
@@ -32613,6 +33821,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 107
 
+[Open Psalm 107 on its own page](/bible/versions/kjv/text/psalm/107/)
+
 **[1](#psalm-107-1)** O give thanks unto the LORD, for he is good: for his mercy endureth for ever. {#psalm-107-1}
 
 **[2](#psalm-107-2)** Let the redeemed of the LORD say so, whom he hath redeemed from the hand of the enemy; {#psalm-107-2}
@@ -32701,6 +33911,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 108
 
+[Open Psalm 108 on its own page](/bible/versions/kjv/text/psalm/108/)
+
 **[1](#psalm-108-1)** O God, my heart is fixed; I will sing and give praise, even with my glory. {#psalm-108-1}
 
 **[2](#psalm-108-2)** Awake, psaltery and harp: I myself will awake early. {#psalm-108-2}
@@ -32728,6 +33940,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#psalm-108-13)** Through God we shall do valiantly: for he it is that shall tread down our enemies. {#psalm-108-13}
 
 ### Psalm 109
+
+[Open Psalm 109 on its own page](/bible/versions/kjv/text/psalm/109/)
 
 **[1](#psalm-109-1)** Hold not thy peace, O God of my praise; {#psalm-109-1}
 
@@ -32793,6 +34007,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 110
 
+[Open Psalm 110 on its own page](/bible/versions/kjv/text/psalm/110/)
+
 **[1](#psalm-110-1)** The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool. {#psalm-110-1}
 
 **[2](#psalm-110-2)** The LORD shall send the rod of thy strength out of Zion: rule thou in the midst of thine enemies. {#psalm-110-2}
@@ -32808,6 +34024,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[7](#psalm-110-7)** He shall drink of the brook in the way: therefore shall he lift up the head. {#psalm-110-7}
 
 ### Psalm 111
+
+[Open Psalm 111 on its own page](/bible/versions/kjv/text/psalm/111/)
 
 **[1](#psalm-111-1)** Praise ye the LORD. I will praise the LORD with my whole heart, in the assembly of the upright, and in the congregation. {#psalm-111-1}
 
@@ -32831,6 +34049,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 112
 
+[Open Psalm 112 on its own page](/bible/versions/kjv/text/psalm/112/)
+
 **[1](#psalm-112-1)** Praise ye the LORD. Blessed is the man that feareth the LORD, that delighteth greatly in his commandments. {#psalm-112-1}
 
 **[2](#psalm-112-2)** His seed shall be mighty upon earth: the generation of the upright shall be blessed. {#psalm-112-2}
@@ -32853,6 +34073,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 113
 
+[Open Psalm 113 on its own page](/bible/versions/kjv/text/psalm/113/)
+
 **[1](#psalm-113-1)** Praise ye the LORD. Praise, O ye servants of the LORD, praise the name of the LORD. {#psalm-113-1}
 
 **[2](#psalm-113-2)** Blessed be the name of the LORD from this time forth and for evermore. {#psalm-113-2}
@@ -32873,6 +34095,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 114
 
+[Open Psalm 114 on its own page](/bible/versions/kjv/text/psalm/114/)
+
 **[1](#psalm-114-1)** When Israel went out of Egypt, the house of Jacob from a people of strange language; {#psalm-114-1}
 
 **[2](#psalm-114-2)** Judah was his sanctuary, and Israel his dominion. {#psalm-114-2}
@@ -32890,6 +34114,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#psalm-114-8)** Which turned the rock into a standing water, the flint into a fountain of waters. {#psalm-114-8}
 
 ### Psalm 115
+
+[Open Psalm 115 on its own page](/bible/versions/kjv/text/psalm/115/)
 
 **[1](#psalm-115-1)** Not unto us, O LORD, not unto us, but unto thy name give glory, for thy mercy, and for thy truth's sake. {#psalm-115-1}
 
@@ -32928,6 +34154,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#psalm-115-18)** But we will bless the LORD from this time forth and for evermore. Praise the LORD. {#psalm-115-18}
 
 ### Psalm 116
+
+[Open Psalm 116 on its own page](/bible/versions/kjv/text/psalm/116/)
 
 **[1](#psalm-116-1)** I love the LORD, because he hath heard my voice and my supplications. {#psalm-116-1}
 
@@ -32969,11 +34197,15 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 117
 
+[Open Psalm 117 on its own page](/bible/versions/kjv/text/psalm/117/)
+
 **[1](#psalm-117-1)** O Praise the LORD, all ye nations: praise him, all ye people. {#psalm-117-1}
 
 **[2](#psalm-117-2)** For his merciful kindness is great toward us: and the truth of the LORD endureth for ever. Praise ye the LORD. {#psalm-117-2}
 
 ### Psalm 118
+
+[Open Psalm 118 on its own page](/bible/versions/kjv/text/psalm/118/)
 
 **[1](#psalm-118-1)** O give thanks unto the LORD; for he is good: because his mercy endureth for ever. {#psalm-118-1}
 
@@ -33034,6 +34266,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#psalm-118-29)** O give thanks unto the LORD; for he is good: for his mercy endureth for ever. {#psalm-118-29}
 
 ### Psalm 119
+
+[Open Psalm 119 on its own page](/bible/versions/kjv/text/psalm/119/)
 
 **[1](#psalm-119-1)** Blessed are the undefiled in the way, who walk in the law of the LORD. {#psalm-119-1}
 
@@ -33389,6 +34623,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 120
 
+[Open Psalm 120 on its own page](/bible/versions/kjv/text/psalm/120/)
+
 **[1](#psalm-120-1)** In my distress I cried unto the LORD, and he heard me. {#psalm-120-1}
 
 **[2](#psalm-120-2)** Deliver my soul, O LORD, from lying lips, and from a deceitful tongue. {#psalm-120-2}
@@ -33404,6 +34640,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[7](#psalm-120-7)** I am for peace: but when I speak, they are for war. {#psalm-120-7}
 
 ### Psalm 121
+
+[Open Psalm 121 on its own page](/bible/versions/kjv/text/psalm/121/)
 
 **[1](#psalm-121-1)** I will lift up mine eyes unto the hills, from whence cometh my help. {#psalm-121-1}
 
@@ -33422,6 +34660,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#psalm-121-8)** The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore. {#psalm-121-8}
 
 ### Psalm 122
+
+[Open Psalm 122 on its own page](/bible/versions/kjv/text/psalm/122/)
 
 **[1](#psalm-122-1)** I was glad when they said unto me, Let us go into the house of the LORD. {#psalm-122-1}
 
@@ -33443,6 +34683,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 123
 
+[Open Psalm 123 on its own page](/bible/versions/kjv/text/psalm/123/)
+
 **[1](#psalm-123-1)** Unto thee lift I up mine eyes, O thou that dwellest in the heavens. {#psalm-123-1}
 
 **[2](#psalm-123-2)** Behold, as the eyes of servants look unto the hand of their masters, and as the eyes of a maiden unto the hand of her mistress; so our eyes wait upon the LORD our God, until that he have mercy upon us. {#psalm-123-2}
@@ -33452,6 +34694,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[4](#psalm-123-4)** Our soul is exceedingly filled with the scorning of those that are at ease, and with the contempt of the proud. {#psalm-123-4}
 
 ### Psalm 124
+
+[Open Psalm 124 on its own page](/bible/versions/kjv/text/psalm/124/)
 
 **[1](#psalm-124-1)** If it had not been the LORD who was on our side, now may Israel say; {#psalm-124-1}
 
@@ -33471,6 +34715,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 125
 
+[Open Psalm 125 on its own page](/bible/versions/kjv/text/psalm/125/)
+
 **[1](#psalm-125-1)** They that trust in the LORD shall be as mount Zion, which cannot be removed, but abideth for ever. {#psalm-125-1}
 
 **[2](#psalm-125-2)** As the mountains are round about Jerusalem, so the LORD is round about his people from henceforth even for ever. {#psalm-125-2}
@@ -33482,6 +34728,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[5](#psalm-125-5)** As for such as turn aside unto their crooked ways, the LORD shall lead them forth with the workers of iniquity: but peace shall be upon Israel. {#psalm-125-5}
 
 ### Psalm 126
+
+[Open Psalm 126 on its own page](/bible/versions/kjv/text/psalm/126/)
 
 **[1](#psalm-126-1)** When the LORD turned again the captivity of Zion, we were like them that dream. {#psalm-126-1}
 
@@ -33497,6 +34745,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 127
 
+[Open Psalm 127 on its own page](/bible/versions/kjv/text/psalm/127/)
+
 **[1](#psalm-127-1)** Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain. {#psalm-127-1}
 
 **[2](#psalm-127-2)** It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so he giveth his beloved sleep. {#psalm-127-2}
@@ -33508,6 +34758,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[5](#psalm-127-5)** Happy is the man that hath his quiver full of them: they shall not be ashamed, but they shall speak with the enemies in the gate. {#psalm-127-5}
 
 ### Psalm 128
+
+[Open Psalm 128 on its own page](/bible/versions/kjv/text/psalm/128/)
 
 **[1](#psalm-128-1)** Blessed is every one that feareth the LORD; that walketh in his ways. {#psalm-128-1}
 
@@ -33522,6 +34774,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[6](#psalm-128-6)** Yea, thou shalt see thy children's children, and peace upon Israel. {#psalm-128-6}
 
 ### Psalm 129
+
+[Open Psalm 129 on its own page](/bible/versions/kjv/text/psalm/129/)
 
 **[1](#psalm-129-1)** Many a time have they afflicted me from my youth, may Israel now say: {#psalm-129-1}
 
@@ -33541,6 +34795,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 130
 
+[Open Psalm 130 on its own page](/bible/versions/kjv/text/psalm/130/)
+
 **[1](#psalm-130-1)** Out of the depths have I cried unto thee, O LORD. {#psalm-130-1}
 
 **[2](#psalm-130-2)** Lord, hear my voice: let thine ears be attentive to the voice of my supplications. {#psalm-130-2}
@@ -33559,6 +34815,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 131
 
+[Open Psalm 131 on its own page](/bible/versions/kjv/text/psalm/131/)
+
 **[1](#psalm-131-1)** Lord, my heart is not haughty, nor mine eyes lofty: neither do I exercise myself in great matters, or in things too high for me. {#psalm-131-1}
 
 **[2](#psalm-131-2)** Surely I have behaved and quieted myself, as a child that is weaned of his mother: my soul is even as a weaned child. {#psalm-131-2}
@@ -33566,6 +34824,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[3](#psalm-131-3)** Let Israel hope in the LORD from henceforth and for ever. {#psalm-131-3}
 
 ### Psalm 132
+
+[Open Psalm 132 on its own page](/bible/versions/kjv/text/psalm/132/)
 
 **[1](#psalm-132-1)** Lord, remember David, and all his afflictions: {#psalm-132-1}
 
@@ -33605,6 +34865,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 133
 
+[Open Psalm 133 on its own page](/bible/versions/kjv/text/psalm/133/)
+
 **[1](#psalm-133-1)** Behold, how good and how pleasant it is for brethren to dwell together in unity! {#psalm-133-1}
 
 **[2](#psalm-133-2)** It is like the precious ointment upon the head, that ran down upon the beard, even Aaron's beard: that went down to the skirts of his garments; {#psalm-133-2}
@@ -33613,6 +34875,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 134
 
+[Open Psalm 134 on its own page](/bible/versions/kjv/text/psalm/134/)
+
 **[1](#psalm-134-1)** Behold, bless ye the LORD, all ye servants of the LORD, which by night stand in the house of the LORD. {#psalm-134-1}
 
 **[2](#psalm-134-2)** Lift up your hands in the sanctuary, and bless the LORD. {#psalm-134-2}
@@ -33620,6 +34884,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[3](#psalm-134-3)** The LORD that made heaven and earth bless thee out of Zion. {#psalm-134-3}
 
 ### Psalm 135
+
+[Open Psalm 135 on its own page](/bible/versions/kjv/text/psalm/135/)
 
 **[1](#psalm-135-1)** Praise ye the LORD. Praise ye the name of the LORD; praise him, O ye servants of the LORD. {#psalm-135-1}
 
@@ -33664,6 +34930,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#psalm-135-21)** Blessed be the LORD out of Zion, which dwelleth at Jerusalem. Praise ye the LORD. {#psalm-135-21}
 
 ### Psalm 136
+
+[Open Psalm 136 on its own page](/bible/versions/kjv/text/psalm/136/)
 
 **[1](#psalm-136-1)** O give thanks unto the LORD; for he is good: for his mercy endureth for ever. {#psalm-136-1}
 
@@ -33719,6 +34987,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 137
 
+[Open Psalm 137 on its own page](/bible/versions/kjv/text/psalm/137/)
+
 **[1](#psalm-137-1)** By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion. {#psalm-137-1}
 
 **[2](#psalm-137-2)** We hanged our harps upon the willows in the midst thereof. {#psalm-137-2}
@@ -33739,6 +35009,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 138
 
+[Open Psalm 138 on its own page](/bible/versions/kjv/text/psalm/138/)
+
 **[1](#psalm-138-1)** I will praise thee with my whole heart: before the gods will I sing praise unto thee. {#psalm-138-1}
 
 **[2](#psalm-138-2)** I will worship toward thy holy temple, and praise thy name for thy lovingkindness and for thy truth: for thou hast magnified thy word above all thy name. {#psalm-138-2}
@@ -33756,6 +35028,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#psalm-138-8)** The LORD will perfect that which concerneth me: thy mercy, O LORD, endureth for ever: forsake not the works of thine own hands. {#psalm-138-8}
 
 ### Psalm 139
+
+[Open Psalm 139 on its own page](/bible/versions/kjv/text/psalm/139/)
 
 **[1](#psalm-139-1)** O LORD, thou hast searched me, and known me. {#psalm-139-1}
 
@@ -33807,6 +35081,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 140
 
+[Open Psalm 140 on its own page](/bible/versions/kjv/text/psalm/140/)
+
 **[1](#psalm-140-1)** Deliver me, O LORD, from the evil man: preserve me from the violent man; {#psalm-140-1}
 
 **[2](#psalm-140-2)** Which imagine mischiefs in their heart; continually are they gathered together for war. {#psalm-140-2}
@@ -33835,6 +35111,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 141
 
+[Open Psalm 141 on its own page](/bible/versions/kjv/text/psalm/141/)
+
 **[1](#psalm-141-1)** Lord, I cry unto thee: make haste unto me; give ear unto my voice, when I cry unto thee. {#psalm-141-1}
 
 **[2](#psalm-141-2)** Let my prayer be set forth before thee as incense; and the lifting up of my hands as the evening sacrifice. {#psalm-141-2}
@@ -33857,6 +35135,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 142
 
+[Open Psalm 142 on its own page](/bible/versions/kjv/text/psalm/142/)
+
 **[1](#psalm-142-1)** I cried unto the LORD with my voice; with my voice unto the LORD did I make my supplication. {#psalm-142-1}
 
 **[2](#psalm-142-2)** I poured out my complaint before him; I shewed before him my trouble. {#psalm-142-2}
@@ -33872,6 +35152,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[7](#psalm-142-7)** Bring my soul out of prison, that I may praise thy name: the righteous shall compass me about; for thou shalt deal bountifully with me. {#psalm-142-7}
 
 ### Psalm 143
+
+[Open Psalm 143 on its own page](/bible/versions/kjv/text/psalm/143/)
 
 **[1](#psalm-143-1)** Hear my prayer, O LORD, give ear to my supplications: in thy faithfulness answer me, and in thy righteousness. {#psalm-143-1}
 
@@ -33898,6 +35180,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#psalm-143-12)** And of thy mercy cut off mine enemies, and destroy all them that afflict my soul: for I am thy servant. {#psalm-143-12}
 
 ### Psalm 144
+
+[Open Psalm 144 on its own page](/bible/versions/kjv/text/psalm/144/)
 
 **[1](#psalm-144-1)** Blessed be the LORD my strength, which teacheth my hands to war, and my fingers to fight: {#psalm-144-1}
 
@@ -33930,6 +35214,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#psalm-144-15)** Happy is that people, that is in such a case: yea, happy is that people, whose God is the LORD. {#psalm-144-15}
 
 ### Psalm 145
+
+[Open Psalm 145 on its own page](/bible/versions/kjv/text/psalm/145/)
 
 **[1](#psalm-145-1)** I will extol thee, my God, O king; and I will bless thy name for ever and ever. {#psalm-145-1}
 
@@ -33975,6 +35261,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 146
 
+[Open Psalm 146 on its own page](/bible/versions/kjv/text/psalm/146/)
+
 **[1](#psalm-146-1)** Praise ye the LORD. Praise the LORD, O my soul. {#psalm-146-1}
 
 **[2](#psalm-146-2)** While I live will I praise the LORD: I will sing praises unto my God while I have any being. {#psalm-146-2}
@@ -33996,6 +35284,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#psalm-146-10)** The LORD shall reign for ever, even thy God, O Zion, unto all generations. Praise ye the LORD. {#psalm-146-10}
 
 ### Psalm 147
+
+[Open Psalm 147 on its own page](/bible/versions/kjv/text/psalm/147/)
 
 **[1](#psalm-147-1)** Praise ye the LORD: for it is good to sing praises unto our God; for it is pleasant; and praise is comely. {#psalm-147-1}
 
@@ -34039,6 +35329,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 148
 
+[Open Psalm 148 on its own page](/bible/versions/kjv/text/psalm/148/)
+
 **[1](#psalm-148-1)** Praise ye the LORD. Praise ye the LORD from the heavens: praise him in the heights. {#psalm-148-1}
 
 **[2](#psalm-148-2)** Praise ye him, all his angels: praise ye him, all his hosts. {#psalm-148-2}
@@ -34069,6 +35361,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 149
 
+[Open Psalm 149 on its own page](/bible/versions/kjv/text/psalm/149/)
+
 **[1](#psalm-149-1)** Praise ye the LORD. Sing unto the LORD a new song, and his praise in the congregation of saints. {#psalm-149-1}
 
 **[2](#psalm-149-2)** Let Israel rejoice in him that made him: let the children of Zion be joyful in their King. {#psalm-149-2}
@@ -34089,6 +35383,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Psalm 150
 
+[Open Psalm 150 on its own page](/bible/versions/kjv/text/psalm/150/)
+
 **[1](#psalm-150-1)** Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power. {#psalm-150-1}
 
 **[2](#psalm-150-2)** Praise him for his mighty acts: praise him according to his excellent greatness. {#psalm-150-2}
@@ -34103,7 +35399,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Proverbs
 
+[Open Proverbs on its own page](/bible/versions/kjv/text/proverbs/)
+
 ### Proverbs 1
+
+[Open Proverbs 1 on its own page](/bible/versions/kjv/text/proverbs/1/)
 
 **[1](#proverbs-1-1)** The proverbs of Solomon the son of David, king of Israel; {#proverbs-1-1}
 
@@ -34173,6 +35473,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 2
 
+[Open Proverbs 2 on its own page](/bible/versions/kjv/text/proverbs/2/)
+
 **[1](#proverbs-2-1)** My son, if thou wilt receive my words, and hide my commandments with thee; {#proverbs-2-1}
 
 **[2](#proverbs-2-2)** So that thou incline thine ear unto wisdom, and apply thine heart to understanding; {#proverbs-2-2}
@@ -34218,6 +35520,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#proverbs-2-22)** But the wicked shall be cut off from the earth, and the transgressors shall be rooted out of it. {#proverbs-2-22}
 
 ### Proverbs 3
+
+[Open Proverbs 3 on its own page](/bible/versions/kjv/text/proverbs/3/)
 
 **[1](#proverbs-3-1)** My son, forget not my law; but let thine heart keep my commandments: {#proverbs-3-1}
 
@@ -34291,6 +35595,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 4
 
+[Open Proverbs 4 on its own page](/bible/versions/kjv/text/proverbs/4/)
+
 **[1](#proverbs-4-1)** Hear, ye children, the instruction of a father, and attend to know understanding. {#proverbs-4-1}
 
 **[2](#proverbs-4-2)** For I give you good doctrine, forsake ye not my law. {#proverbs-4-2}
@@ -34347,6 +35653,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 5
 
+[Open Proverbs 5 on its own page](/bible/versions/kjv/text/proverbs/5/)
+
 **[1](#proverbs-5-1)** My son, attend unto my wisdom, and bow thine ear to my understanding: {#proverbs-5-1}
 
 **[2](#proverbs-5-2)** That thou mayest regard discretion, and that thy lips may keep knowledge. {#proverbs-5-2}
@@ -34394,6 +35702,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#proverbs-5-23)** He shall die without instruction; and in the greatness of his folly he shall go astray. {#proverbs-5-23}
 
 ### Proverbs 6
+
+[Open Proverbs 6 on its own page](/bible/versions/kjv/text/proverbs/6/)
 
 **[1](#proverbs-6-1)** My son, if thou be surety for thy friend, if thou hast stricken thy hand with a stranger, {#proverbs-6-1}
 
@@ -34467,6 +35777,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 7
 
+[Open Proverbs 7 on its own page](/bible/versions/kjv/text/proverbs/7/)
+
 **[1](#proverbs-7-1)** My son, keep my words, and lay up my commandments with thee. {#proverbs-7-1}
 
 **[2](#proverbs-7-2)** Keep my commandments, and live; and my law as the apple of thine eye. {#proverbs-7-2}
@@ -34522,6 +35834,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#proverbs-7-27)** Her house is the way to hell, going down to the chambers of death. {#proverbs-7-27}
 
 ### Proverbs 8
+
+[Open Proverbs 8 on its own page](/bible/versions/kjv/text/proverbs/8/)
 
 **[1](#proverbs-8-1)** Doth not wisdom cry? and understanding put forth her voice? {#proverbs-8-1}
 
@@ -34597,6 +35911,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 9
 
+[Open Proverbs 9 on its own page](/bible/versions/kjv/text/proverbs/9/)
+
 **[1](#proverbs-9-1)** Wisdom hath builded her house, she hath hewn out her seven pillars: {#proverbs-9-1}
 
 **[2](#proverbs-9-2)** She hath killed her beasts; she hath mingled her wine; she hath also furnished her table. {#proverbs-9-2}
@@ -34634,6 +35950,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#proverbs-9-18)** But he knoweth not that the dead are there; and that her guests are in the depths of hell. {#proverbs-9-18}
 
 ### Proverbs 10
+
+[Open Proverbs 10 on its own page](/bible/versions/kjv/text/proverbs/10/)
 
 **[1](#proverbs-10-1)** The proverbs of Solomon. A wise son maketh a glad father: but a foolish son is the heaviness of his mother. {#proverbs-10-1}
 
@@ -34701,6 +36019,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 11
 
+[Open Proverbs 11 on its own page](/bible/versions/kjv/text/proverbs/11/)
+
 **[1](#proverbs-11-1)** A false balance is abomination to the LORD: but a just weight is his delight. {#proverbs-11-1}
 
 **[2](#proverbs-11-2)** When pride cometh, then cometh shame: but with the lowly is wisdom. {#proverbs-11-2}
@@ -34765,6 +36085,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 12
 
+[Open Proverbs 12 on its own page](/bible/versions/kjv/text/proverbs/12/)
+
 **[1](#proverbs-12-1)** Whoso loveth instruction loveth knowledge: but he that hateth reproof is brutish. {#proverbs-12-1}
 
 **[2](#proverbs-12-2)** A good man obtaineth favour of the LORD: but a man of wicked devices will he condemn. {#proverbs-12-2}
@@ -34823,6 +36145,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 13
 
+[Open Proverbs 13 on its own page](/bible/versions/kjv/text/proverbs/13/)
+
 **[1](#proverbs-13-1)** A wise son heareth his father's instruction: but a scorner heareth not rebuke. {#proverbs-13-1}
 
 **[2](#proverbs-13-2)** A man shall eat good by the fruit of his mouth: but the soul of the transgressors shall eat violence. {#proverbs-13-2}
@@ -34874,6 +36198,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#proverbs-13-25)** The righteous eateth to the satisfying of his soul: but the belly of the wicked shall want. {#proverbs-13-25}
 
 ### Proverbs 14
+
+[Open Proverbs 14 on its own page](/bible/versions/kjv/text/proverbs/14/)
 
 **[1](#proverbs-14-1)** Every wise woman buildeth her house: but the foolish plucketh it down with her hands. {#proverbs-14-1}
 
@@ -34947,6 +36273,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 15
 
+[Open Proverbs 15 on its own page](/bible/versions/kjv/text/proverbs/15/)
+
 **[1](#proverbs-15-1)** A soft answer turneth away wrath: but grievous words stir up anger. {#proverbs-15-1}
 
 **[2](#proverbs-15-2)** The tongue of the wise useth knowledge aright: but the mouth of fools poureth out foolishness. {#proverbs-15-2}
@@ -35014,6 +36342,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#proverbs-15-33)** The fear of the LORD is the instruction of wisdom; and before honour is humility. {#proverbs-15-33}
 
 ### Proverbs 16
+
+[Open Proverbs 16 on its own page](/bible/versions/kjv/text/proverbs/16/)
 
 **[1](#proverbs-16-1)** The preparations of the heart in man, and the answer of the tongue, is from the LORD. {#proverbs-16-1}
 
@@ -35083,6 +36413,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 17
 
+[Open Proverbs 17 on its own page](/bible/versions/kjv/text/proverbs/17/)
+
 **[1](#proverbs-17-1)** Better is a dry morsel, and quietness therewith, than an house full of sacrifices with strife. {#proverbs-17-1}
 
 **[2](#proverbs-17-2)** A wise servant shall have rule over a son that causeth shame, and shall have part of the inheritance among the brethren. {#proverbs-17-2}
@@ -35141,6 +36473,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 18
 
+[Open Proverbs 18 on its own page](/bible/versions/kjv/text/proverbs/18/)
+
 **[1](#proverbs-18-1)** Through desire a man, having separated himself, seeketh and intermeddleth with all wisdom. {#proverbs-18-1}
 
 **[2](#proverbs-18-2)** A fool hath no delight in understanding, but that his heart may discover itself. {#proverbs-18-2}
@@ -35190,6 +36524,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#proverbs-18-24)** A man that hath friends must shew himself friendly: and there is a friend that sticketh closer than a brother. {#proverbs-18-24}
 
 ### Proverbs 19
+
+[Open Proverbs 19 on its own page](/bible/versions/kjv/text/proverbs/19/)
 
 **[1](#proverbs-19-1)** Better is the poor that walketh in his integrity, than he that is perverse in his lips, and is a fool. {#proverbs-19-1}
 
@@ -35250,6 +36586,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#proverbs-19-29)** Judgments are prepared for scorners, and stripes for the back of fools. {#proverbs-19-29}
 
 ### Proverbs 20
+
+[Open Proverbs 20 on its own page](/bible/versions/kjv/text/proverbs/20/)
 
 **[1](#proverbs-20-1)** Wine is a mocker, strong drink is raging: and whosoever is deceived thereby is not wise. {#proverbs-20-1}
 
@@ -35312,6 +36650,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#proverbs-20-30)** The blueness of a wound cleanseth away evil: so do stripes the inward parts of the belly. {#proverbs-20-30}
 
 ### Proverbs 21
+
+[Open Proverbs 21 on its own page](/bible/versions/kjv/text/proverbs/21/)
 
 **[1](#proverbs-21-1)** The king's heart is in the hand of the LORD, as the rivers of water: he turneth it whithersoever he will. {#proverbs-21-1}
 
@@ -35377,6 +36717,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 22
 
+[Open Proverbs 22 on its own page](/bible/versions/kjv/text/proverbs/22/)
+
 **[1](#proverbs-22-1)** A GOOD name is rather to be chosen than great riches, and loving favour rather than silver and gold. {#proverbs-22-1}
 
 **[2](#proverbs-22-2)** The rich and poor meet together: the LORD is the maker of them all. {#proverbs-22-2}
@@ -35436,6 +36778,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#proverbs-22-29)** Seest thou a man diligent in his business? he shall stand before kings; he shall not stand before mean men. {#proverbs-22-29}
 
 ### Proverbs 23
+
+[Open Proverbs 23 on its own page](/bible/versions/kjv/text/proverbs/23/)
 
 **[1](#proverbs-23-1)** When thou sittest to eat with a ruler, consider diligently what is before thee: {#proverbs-23-1}
 
@@ -35509,6 +36853,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 24
 
+[Open Proverbs 24 on its own page](/bible/versions/kjv/text/proverbs/24/)
+
 **[1](#proverbs-24-1)** Be not thou envious against evil men, neither desire to be with them. {#proverbs-24-1}
 
 **[2](#proverbs-24-2)** For their heart studieth destruction, and their lips talk of mischief. {#proverbs-24-2}
@@ -35579,6 +36925,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 25
 
+[Open Proverbs 25 on its own page](/bible/versions/kjv/text/proverbs/25/)
+
 **[1](#proverbs-25-1)** These are also proverbs of Solomon, which the men of Hezekiah king of Judah copied out. {#proverbs-25-1}
 
 **[2](#proverbs-25-2)** It is the glory of God to conceal a thing: but the honour of kings is to search out a matter. {#proverbs-25-2}
@@ -35636,6 +36984,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#proverbs-25-28)** He that hath no rule over his own spirit is like a city that is broken down, and without walls. {#proverbs-25-28}
 
 ### Proverbs 26
+
+[Open Proverbs 26 on its own page](/bible/versions/kjv/text/proverbs/26/)
 
 **[1](#proverbs-26-1)** As snow in summer, and as rain in harvest, so honour is not seemly for a fool. {#proverbs-26-1}
 
@@ -35695,6 +37045,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 27
 
+[Open Proverbs 27 on its own page](/bible/versions/kjv/text/proverbs/27/)
+
 **[1](#proverbs-27-1)** Boast not thyself of to morrow; for thou knowest not what a day may bring forth. {#proverbs-27-1}
 
 **[2](#proverbs-27-2)** Let another man praise thee, and not thine own mouth; a stranger, and not thine own lips. {#proverbs-27-2}
@@ -35750,6 +37102,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#proverbs-27-27)** And thou shalt have goats' milk enough for thy food, for the food of thy household, and for the maintenance for thy maidens. {#proverbs-27-27}
 
 ### Proverbs 28
+
+[Open Proverbs 28 on its own page](/bible/versions/kjv/text/proverbs/28/)
 
 **[1](#proverbs-28-1)** The wicked flee when no man pursueth: but the righteous are bold as a lion. {#proverbs-28-1}
 
@@ -35809,6 +37163,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 29
 
+[Open Proverbs 29 on its own page](/bible/versions/kjv/text/proverbs/29/)
+
 **[1](#proverbs-29-1)** He, that being often reproved hardeneth his neck, shall suddenly be destroyed, and that without remedy. {#proverbs-29-1}
 
 **[2](#proverbs-29-2)** When the righteous are in authority, the people rejoice: but when the wicked beareth rule, the people mourn. {#proverbs-29-2}
@@ -35864,6 +37220,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#proverbs-29-27)** An unjust man is an abomination to the just: and he that is upright in the way is abomination to the wicked. {#proverbs-29-27}
 
 ### Proverbs 30
+
+[Open Proverbs 30 on its own page](/bible/versions/kjv/text/proverbs/30/)
 
 **[1](#proverbs-30-1)** The words of Agur the son of Jakeh, even the prophecy: the man spake unto Ithiel, even unto Ithiel and Ucal, {#proverbs-30-1}
 
@@ -35933,6 +37291,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Proverbs 31
 
+[Open Proverbs 31 on its own page](/bible/versions/kjv/text/proverbs/31/)
+
 **[1](#proverbs-31-1)** The words of king Lemuel, the prophecy that his mother taught him. {#proverbs-31-1}
 
 **[2](#proverbs-31-2)** What, my son? and what, the son of my womb? and what, the son of my vows? {#proverbs-31-2}
@@ -35997,7 +37357,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Ecclesiastes
 
+[Open Ecclesiastes on its own page](/bible/versions/kjv/text/ecclesiastes/)
+
 ### Ecclesiastes 1
+
+[Open Ecclesiastes 1 on its own page](/bible/versions/kjv/text/ecclesiastes/1/)
 
 **[1](#ecclesiastes-1-1)** The words of the Preacher, the son of David, king in Jerusalem. {#ecclesiastes-1-1}
 
@@ -36036,6 +37400,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#ecclesiastes-1-18)** For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow. {#ecclesiastes-1-18}
 
 ### Ecclesiastes 2
+
+[Open Ecclesiastes 2 on its own page](/bible/versions/kjv/text/ecclesiastes/2/)
 
 **[1](#ecclesiastes-2-1)** I said in mine heart, Go to now, I will prove thee with mirth, therefore enjoy pleasure: and, behold, this also is vanity. {#ecclesiastes-2-1}
 
@@ -36091,6 +37457,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ecclesiastes 3
 
+[Open Ecclesiastes 3 on its own page](/bible/versions/kjv/text/ecclesiastes/3/)
+
 **[1](#ecclesiastes-3-1)** To every thing there is a season, and a time to every purpose under the heaven: {#ecclesiastes-3-1}
 
 **[2](#ecclesiastes-3-2)** A time to be born, and a time to die; a time to plant, and a time to pluck up that which is planted; {#ecclesiastes-3-2}
@@ -36137,6 +37505,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ecclesiastes 4
 
+[Open Ecclesiastes 4 on its own page](/bible/versions/kjv/text/ecclesiastes/4/)
+
 **[1](#ecclesiastes-4-1)** So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter. {#ecclesiastes-4-1}
 
 **[2](#ecclesiastes-4-2)** Wherefore I praised the dead which are already dead more than the living which are yet alive. {#ecclesiastes-4-2}
@@ -36170,6 +37540,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#ecclesiastes-4-16)** There is no end of all the people, even of all that have been before them: they also that come after shall not rejoice in him. Surely this also is vanity and vexation of spirit. {#ecclesiastes-4-16}
 
 ### Ecclesiastes 5
+
+[Open Ecclesiastes 5 on its own page](/bible/versions/kjv/text/ecclesiastes/5/)
 
 **[1](#ecclesiastes-5-1)** Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil. {#ecclesiastes-5-1}
 
@@ -36213,6 +37585,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ecclesiastes 6
 
+[Open Ecclesiastes 6 on its own page](/bible/versions/kjv/text/ecclesiastes/6/)
+
 **[1](#ecclesiastes-6-1)** There is an evil which I have seen under the sun, and it is common among men: {#ecclesiastes-6-1}
 
 **[2](#ecclesiastes-6-2)** A man to whom God hath given riches, wealth, and honour, so that he wanteth nothing for his soul of all that he desireth, yet God giveth him not power to eat thereof, but a stranger eateth it: this is vanity, and it is an evil disease. {#ecclesiastes-6-2}
@@ -36238,6 +37612,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#ecclesiastes-6-12)** For who knoweth what is good for man in this life, all the days of his vain life which he spendeth as a shadow? for who can tell a man what shall be after him under the sun? {#ecclesiastes-6-12}
 
 ### Ecclesiastes 7
+
+[Open Ecclesiastes 7 on its own page](/bible/versions/kjv/text/ecclesiastes/7/)
 
 **[1](#ecclesiastes-7-1)** A good name is better than precious ointment; and the day of death than the day of one's birth. {#ecclesiastes-7-1}
 
@@ -36299,6 +37675,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ecclesiastes 8
 
+[Open Ecclesiastes 8 on its own page](/bible/versions/kjv/text/ecclesiastes/8/)
+
 **[1](#ecclesiastes-8-1)** Who is as the wise man? and who knoweth the interpretation of a thing? a man's wisdom maketh his face to shine, and the boldness of his face shall be changed. {#ecclesiastes-8-1}
 
 **[2](#ecclesiastes-8-2)** I counsel thee to keep the king's commandment, and that in regard of the oath of God. {#ecclesiastes-8-2}
@@ -36334,6 +37712,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#ecclesiastes-8-17)** Then I beheld all the work of God, that a man cannot find out the work that is done under the sun: because though a man labour to seek it out, yet he shall not find it; yea farther; though a wise man think to know it, yet shall he not be able to find it. {#ecclesiastes-8-17}
 
 ### Ecclesiastes 9
+
+[Open Ecclesiastes 9 on its own page](/bible/versions/kjv/text/ecclesiastes/9/)
 
 **[1](#ecclesiastes-9-1)** For all this I considered in my heart even to declare all this, that the righteous, and the wise, and their works, are in the hand of God: no man knoweth either love or hatred by all that is before them. {#ecclesiastes-9-1}
 
@@ -36372,6 +37752,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#ecclesiastes-9-18)** Wisdom is better than weapons of war: but one sinner destroyeth much good. {#ecclesiastes-9-18}
 
 ### Ecclesiastes 10
+
+[Open Ecclesiastes 10 on its own page](/bible/versions/kjv/text/ecclesiastes/10/)
 
 **[1](#ecclesiastes-10-1)** Dead flies cause the ointment of the apothecary to send forth a stinking savour: so doth a little folly him that is in reputation for wisdom and honour. {#ecclesiastes-10-1}
 
@@ -36415,6 +37797,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ecclesiastes 11
 
+[Open Ecclesiastes 11 on its own page](/bible/versions/kjv/text/ecclesiastes/11/)
+
 **[1](#ecclesiastes-11-1)** Cast thy bread upon the waters: for thou shalt find it after many days. {#ecclesiastes-11-1}
 
 **[2](#ecclesiastes-11-2)** Give a portion to seven, and also to eight; for thou knowest not what evil shall be upon the earth. {#ecclesiastes-11-2}
@@ -36436,6 +37820,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#ecclesiastes-11-10)** Therefore remove sorrow from thy heart, and put away evil from thy flesh: for childhood and youth are vanity. {#ecclesiastes-11-10}
 
 ### Ecclesiastes 12
+
+[Open Ecclesiastes 12 on its own page](/bible/versions/kjv/text/ecclesiastes/12/)
 
 **[1](#ecclesiastes-12-1)** Remember now thy Creator in the days of thy youth, while the evil days come not, nor the years draw nigh, when thou shalt say, I have no pleasure in them; {#ecclesiastes-12-1}
 
@@ -36467,7 +37853,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Song of Solomon
 
+[Open Song of Solomon on its own page](/bible/versions/kjv/text/song-of-solomon/)
+
 ### Song of Solomon 1
+
+[Open Song of Solomon 1 on its own page](/bible/versions/kjv/text/song-of-solomon/1/)
 
 **[1](#song-of-solomon-1-1)** The song of songs, which is Solomon's. {#song-of-solomon-1-1}
 
@@ -36505,6 +37895,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Song of Solomon 2
 
+[Open Song of Solomon 2 on its own page](/bible/versions/kjv/text/song-of-solomon/2/)
+
 **[1](#song-of-solomon-2-1)** I am the rose of Sharon, and the lily of the valleys. {#song-of-solomon-2-1}
 
 **[2](#song-of-solomon-2-2)** As the lily among thorns, so is my love among the daughters. {#song-of-solomon-2-2}
@@ -36541,6 +37933,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Song of Solomon 3
 
+[Open Song of Solomon 3 on its own page](/bible/versions/kjv/text/song-of-solomon/3/)
+
 **[1](#song-of-solomon-3-1)** By night on my bed I sought him whom my soul loveth: I sought him, but I found him not. {#song-of-solomon-3-1}
 
 **[2](#song-of-solomon-3-2)** I will rise now, and go about the city in the streets, and in the broad ways I will seek him whom my soul loveth: I sought him, but I found him not. {#song-of-solomon-3-2}
@@ -36564,6 +37958,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#song-of-solomon-3-11)** Go forth, O ye daughters of Zion, and behold king Solomon with the crown wherewith his mother crowned him in the day of his espousals, and in the day of the gladness of his heart. {#song-of-solomon-3-11}
 
 ### Song of Solomon 4
+
+[Open Song of Solomon 4 on its own page](/bible/versions/kjv/text/song-of-solomon/4/)
 
 **[1](#song-of-solomon-4-1)** Behold, thou art fair, my love; behold, thou art fair; thou hast doves' eyes within thy locks: thy hair is as a flock of goats, that appear from mount Gilead. {#song-of-solomon-4-1}
 
@@ -36599,6 +37995,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Song of Solomon 5
 
+[Open Song of Solomon 5 on its own page](/bible/versions/kjv/text/song-of-solomon/5/)
+
 **[1](#song-of-solomon-5-1)** I am come into my garden, my sister, my spouse: I have gathered my myrrh with my spice; I have eaten my honeycomb with my honey; I have drunk my wine with my milk: eat, O friends; drink, yea, drink abundantly, O beloved. {#song-of-solomon-5-1}
 
 **[2](#song-of-solomon-5-2)** I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night. {#song-of-solomon-5-2}
@@ -36633,6 +38031,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Song of Solomon 6
 
+[Open Song of Solomon 6 on its own page](/bible/versions/kjv/text/song-of-solomon/6/)
+
 **[1](#song-of-solomon-6-1)** Whither is thy beloved gone, O thou fairest among women? whither is thy beloved turned aside? that we may seek him with thee. {#song-of-solomon-6-1}
 
 **[2](#song-of-solomon-6-2)** My beloved is gone down into his garden, to the beds of spices, to feed in the gardens, and to gather lilies. {#song-of-solomon-6-2}
@@ -36661,6 +38061,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Song of Solomon 7
 
+[Open Song of Solomon 7 on its own page](/bible/versions/kjv/text/song-of-solomon/7/)
+
 **[1](#song-of-solomon-7-1)** How beautiful are thy feet with shoes, O prince's daughter! the joints of thy thighs are like jewels, the work of the hands of a cunning workman. {#song-of-solomon-7-1}
 
 **[2](#song-of-solomon-7-2)** Thy navel is like a round goblet, which wanteth not liquor: thy belly is like an heap of wheat set about with lilies. {#song-of-solomon-7-2}
@@ -36688,6 +38090,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#song-of-solomon-7-13)** The mandrakes give a smell, and at our gates are all manner of pleasant fruits, new and old, which I have laid up for thee, O my beloved. {#song-of-solomon-7-13}
 
 ### Song of Solomon 8
+
+[Open Song of Solomon 8 on its own page](/bible/versions/kjv/text/song-of-solomon/8/)
 
 **[1](#song-of-solomon-8-1)** O that thou wert as my brother, that sucked the breasts of my mother! when I should find thee without, I would kiss thee; yea, I should not be despised. {#song-of-solomon-8-1}
 
@@ -36719,7 +38123,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Isaiah
 
+[Open Isaiah on its own page](/bible/versions/kjv/text/isaiah/)
+
 ### Isaiah 1
+
+[Open Isaiah 1 on its own page](/bible/versions/kjv/text/isaiah/1/)
 
 **[1](#isaiah-1-1)** The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah. {#isaiah-1-1}
 
@@ -36785,6 +38193,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 2
 
+[Open Isaiah 2 on its own page](/bible/versions/kjv/text/isaiah/2/)
+
 **[1](#isaiah-2-1)** The word that Isaiah the son of Amoz saw concerning Judah and Jerusalem. {#isaiah-2-1}
 
 **[2](#isaiah-2-2)** And it shall come to pass in the last days, that the mountain of the LORD's house shall be established in the top of the mountains, and shall be exalted above the hills; and all nations shall flow unto it. {#isaiah-2-2}
@@ -36830,6 +38240,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#isaiah-2-22)** Cease ye from man, whose breath is in his nostrils: for wherein is he to be accounted of ? {#isaiah-2-22}
 
 ### Isaiah 3
+
+[Open Isaiah 3 on its own page](/bible/versions/kjv/text/isaiah/3/)
 
 **[1](#isaiah-3-1)** For, behold, the Lord, the LORD of hosts, doth take away from Jerusalem and from Judah the stay and the staff, the whole stay of bread, and the whole stay of water. {#isaiah-3-1}
 
@@ -36885,6 +38297,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 4
 
+[Open Isaiah 4 on its own page](/bible/versions/kjv/text/isaiah/4/)
+
 **[1](#isaiah-4-1)** And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach. {#isaiah-4-1}
 
 **[2](#isaiah-4-2)** In that day shall the branch of the LORD be beautiful and glorious, and the fruit of the earth shall be excellent and comely for them that are escaped of Israel. {#isaiah-4-2}
@@ -36898,6 +38312,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[6](#isaiah-4-6)** And there shall be a tabernacle for a shadow in the day time from the heat, and for a place of refuge, and for a covert from storm and from rain. {#isaiah-4-6}
 
 ### Isaiah 5
+
+[Open Isaiah 5 on its own page](/bible/versions/kjv/text/isaiah/5/)
 
 **[1](#isaiah-5-1)** Now will I sing to my wellbeloved a song of my beloved touching his vineyard. My wellbeloved hath a vineyard in a very fruitful hill: {#isaiah-5-1}
 
@@ -36961,6 +38377,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 6
 
+[Open Isaiah 6 on its own page](/bible/versions/kjv/text/isaiah/6/)
+
 **[1](#isaiah-6-1)** In the year that king Uzziah died I saw also the LORD sitting upon a throne, high and lifted up, and his train filled the temple. {#isaiah-6-1}
 
 **[2](#isaiah-6-2)** Above it stood the seraphims: each one had six wings; with twain he covered his face, and with twain he covered his feet, and with twain he did fly. {#isaiah-6-2}
@@ -36988,6 +38406,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#isaiah-6-13)** But yet in it shall be a tenth, and it shall return, and shall be eaten: as a teil tree, and as an oak, whose substance is in them, when they cast their leaves: so the holy seed shall be the substance thereof. {#isaiah-6-13}
 
 ### Isaiah 7
+
+[Open Isaiah 7 on its own page](/bible/versions/kjv/text/isaiah/7/)
 
 **[1](#isaiah-7-1)** And it came to pass in the days of Ahaz the son of Jotham, the son of Uzziah, king of Judah, that Rezin the king of Syria, and Pekah the son of Remaliah, king of Israel, went up toward Jerusalem to war against it, but could not prevail against it. {#isaiah-7-1}
 
@@ -37041,6 +38461,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 8
 
+[Open Isaiah 8 on its own page](/bible/versions/kjv/text/isaiah/8/)
+
 **[1](#isaiah-8-1)** Moreover the LORD said unto me, Take thee a great roll, and write in it with a man's pen concerning Mahershalalhashbaz. {#isaiah-8-1}
 
 **[2](#isaiah-8-2)** And I took unto me faithful witnesses to record, Uriah the priest, and Zechariah the son of Jeberechiah. {#isaiah-8-2}
@@ -37087,6 +38509,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 9
 
+[Open Isaiah 9 on its own page](/bible/versions/kjv/text/isaiah/9/)
+
 **[1](#isaiah-9-1)** Nevertheless the dimness shall not be such as was in her vexation, when at the first he lightly afflicted the land of Zebulun and the land of Naphtali, and afterward did more grievously afflict her by the way of the sea, beyond Jordan, in Galilee of the nations. {#isaiah-9-1}
 
 **[2](#isaiah-9-2)** The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined. {#isaiah-9-2}
@@ -37130,6 +38554,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#isaiah-9-21)** Manasseh, Ephraim; and Ephraim, Manasseh: and they together shall be against Judah. For all this his anger is not turned away, but his hand is stretched out still. {#isaiah-9-21}
 
 ### Isaiah 10
+
+[Open Isaiah 10 on its own page](/bible/versions/kjv/text/isaiah/10/)
 
 **[1](#isaiah-10-1)** Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed; {#isaiah-10-1}
 
@@ -37201,6 +38627,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 11
 
+[Open Isaiah 11 on its own page](/bible/versions/kjv/text/isaiah/11/)
+
 **[1](#isaiah-11-1)** And there shall come forth a rod out of the stem of Jesse, and a Branch shall grow out of his roots: {#isaiah-11-1}
 
 **[2](#isaiah-11-2)** And the spirit of the LORD shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD; {#isaiah-11-2}
@@ -37235,6 +38663,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 12
 
+[Open Isaiah 12 on its own page](/bible/versions/kjv/text/isaiah/12/)
+
 **[1](#isaiah-12-1)** And in that day thou shalt say, O LORD, I will praise thee: though thou wast angry with me, thine anger is turned away, and thou comfortedst me. {#isaiah-12-1}
 
 **[2](#isaiah-12-2)** Behold, God is my salvation; I will trust, and not be afraid: for the LORD JEHOVAH is my strength and my song; he also is become my salvation. {#isaiah-12-2}
@@ -37248,6 +38678,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[6](#isaiah-12-6)** Cry out and shout, thou inhabitant of Zion: for great is the Holy One of Israel in the midst of thee. {#isaiah-12-6}
 
 ### Isaiah 13
+
+[Open Isaiah 13 on its own page](/bible/versions/kjv/text/isaiah/13/)
 
 **[1](#isaiah-13-1)** The burden of Babylon, which Isaiah the son of Amoz did see. {#isaiah-13-1}
 
@@ -37294,6 +38726,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#isaiah-13-22)** And the wild beasts of the islands shall cry in their desolate houses, and dragons in their pleasant palaces: and her time is near to come, and her days shall not be prolonged. {#isaiah-13-22}
 
 ### Isaiah 14
+
+[Open Isaiah 14 on its own page](/bible/versions/kjv/text/isaiah/14/)
 
 **[1](#isaiah-14-1)** For the LORD will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob. {#isaiah-14-1}
 
@@ -37361,6 +38795,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 15
 
+[Open Isaiah 15 on its own page](/bible/versions/kjv/text/isaiah/15/)
+
 **[1](#isaiah-15-1)** The burden of Moab. Because in the night Ar of Moab is laid waste, and brought to silence; because in the night Kir of Moab is laid waste, and brought to silence; {#isaiah-15-1}
 
 **[2](#isaiah-15-2)** He is gone up to Bajith, and to Dibon, the high places, to weep: Moab shall howl over Nebo, and over Medeba: on all their heads shall be baldness, and every beard cut off. {#isaiah-15-2}
@@ -37380,6 +38816,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#isaiah-15-9)** For the waters of Dimon shall be full of blood: for I will bring more upon Dimon, lions upon him that escapeth of Moab, and upon the remnant of the land. {#isaiah-15-9}
 
 ### Isaiah 16
+
+[Open Isaiah 16 on its own page](/bible/versions/kjv/text/isaiah/16/)
 
 **[1](#isaiah-16-1)** Send ye the lamb to the ruler of the land from Sela to the wilderness, unto the mount of the daughter of Zion. {#isaiah-16-1}
 
@@ -37411,6 +38849,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 17
 
+[Open Isaiah 17 on its own page](/bible/versions/kjv/text/isaiah/17/)
+
 **[1](#isaiah-17-1)** The burden of Damascus. Behold, Damascus is taken away from being a city, and it shall be a ruinous heap. {#isaiah-17-1}
 
 **[2](#isaiah-17-2)** The cities of Aroer are forsaken: they shall be for flocks, which shall lie down, and none shall make them afraid. {#isaiah-17-2}
@@ -37441,6 +38881,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 18
 
+[Open Isaiah 18 on its own page](/bible/versions/kjv/text/isaiah/18/)
+
 **[1](#isaiah-18-1)** Woe to the land shadowing with wings, which is beyond the rivers of Ethiopia: {#isaiah-18-1}
 
 **[2](#isaiah-18-2)** That sendeth ambassadors by the sea, even in vessels of bulrushes upon the waters, saying, Go, ye swift messengers, to a nation scattered and peeled, to a people terrible from their beginning hitherto; a nation meted out and trodden down, whose land the rivers have spoiled! {#isaiah-18-2}
@@ -37456,6 +38898,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[7](#isaiah-18-7)** In that time shall the present be brought unto the LORD of hosts of a people scattered and peeled, and from a people terrible from their beginning hitherto; a nation meted out and trodden under foot, whose land the rivers have spoiled, to the place of the name of the LORD of hosts, the mount Zion. {#isaiah-18-7}
 
 ### Isaiah 19
+
+[Open Isaiah 19 on its own page](/bible/versions/kjv/text/isaiah/19/)
 
 **[1](#isaiah-19-1)** The burden of Egypt. Behold, the LORD rideth upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence, and the heart of Egypt shall melt in the midst of it. {#isaiah-19-1}
 
@@ -37509,6 +38953,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 20
 
+[Open Isaiah 20 on its own page](/bible/versions/kjv/text/isaiah/20/)
+
 **[1](#isaiah-20-1)** In the year that Tartan came unto Ashdod, (when Sargon the king of Assyria sent him,) and fought against Ashdod, and took it; {#isaiah-20-1}
 
 **[2](#isaiah-20-2)** At the same time spake the LORD by Isaiah the son of Amoz, saying, Go and loose the sackcloth from off thy loins, and put off thy shoe from thy foot. And he did so, walking naked and barefoot. {#isaiah-20-2}
@@ -37522,6 +38968,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[6](#isaiah-20-6)** And the inhabitant of this isle shall say in that day, Behold, such is our expectation, whither we flee for help to be delivered from the king of Assyria: and how shall we escape? {#isaiah-20-6}
 
 ### Isaiah 21
+
+[Open Isaiah 21 on its own page](/bible/versions/kjv/text/isaiah/21/)
 
 **[1](#isaiah-21-1)** The burden of the desert of the sea. As whirlwinds in the south pass through; so it cometh from the desert, from a terrible land. {#isaiah-21-1}
 
@@ -37558,6 +39006,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#isaiah-21-17)** And the residue of the number of archers, the mighty men of the children of Kedar, shall be diminished: for the LORD God of Israel hath spoken it. {#isaiah-21-17}
 
 ### Isaiah 22
+
+[Open Isaiah 22 on its own page](/bible/versions/kjv/text/isaiah/22/)
 
 **[1](#isaiah-22-1)** The burden of the valley of vision. What aileth thee now, that thou art wholly gone up to the housetops? {#isaiah-22-1}
 
@@ -37611,6 +39061,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 23
 
+[Open Isaiah 23 on its own page](/bible/versions/kjv/text/isaiah/23/)
+
 **[1](#isaiah-23-1)** The burden of Tyre. Howl, ye ships of Tarshish; for it is laid waste, so that there is no house, no entering in: from the land of Chittim it is revealed to them. {#isaiah-23-1}
 
 **[2](#isaiah-23-2)** Be still, ye inhabitants of the isle; thou whom the merchants of Zidon, that pass over the sea, have replenished. {#isaiah-23-2}
@@ -37648,6 +39100,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#isaiah-23-18)** And her merchandise and her hire shall be holiness to the LORD: it shall not be treasured nor laid up; for her merchandise shall be for them that dwell before the LORD, to eat sufficiently, and for durable clothing. {#isaiah-23-18}
 
 ### Isaiah 24
+
+[Open Isaiah 24 on its own page](/bible/versions/kjv/text/isaiah/24/)
 
 **[1](#isaiah-24-1)** Behold, the LORD maketh the earth empty, and maketh it waste, and turneth it upside down, and scattereth abroad the inhabitants thereof. {#isaiah-24-1}
 
@@ -37697,6 +39151,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 25
 
+[Open Isaiah 25 on its own page](/bible/versions/kjv/text/isaiah/25/)
+
 **[1](#isaiah-25-1)** O Lord, thou art my God; I will exalt thee, I will praise thy name; for thou hast done wonderful things; thy counsels of old are faithfulness and truth. {#isaiah-25-1}
 
 **[2](#isaiah-25-2)** For thou hast made of a city an heap; of a defenced city a ruin: a palace of strangers to be no city; it shall never be built. {#isaiah-25-2}
@@ -37722,6 +39178,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#isaiah-25-12)** And the fortress of the high fort of thy walls shall he bring down, lay low, and bring to the ground, even to the dust. {#isaiah-25-12}
 
 ### Isaiah 26
+
+[Open Isaiah 26 on its own page](/bible/versions/kjv/text/isaiah/26/)
 
 **[1](#isaiah-26-1)** In that day shall this song be sung in the land of Judah; We have a strong city; salvation will God appoint for walls and bulwarks. {#isaiah-26-1}
 
@@ -37767,6 +39225,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 27
 
+[Open Isaiah 27 on its own page](/bible/versions/kjv/text/isaiah/27/)
+
 **[1](#isaiah-27-1)** In that day the LORD with his sore and great and strong sword shall punish leviathan the piercing serpent, even leviathan that crooked serpent; and he shall slay the dragon that is in the sea. {#isaiah-27-1}
 
 **[2](#isaiah-27-2)** In that day sing ye unto her, A vineyard of red wine. {#isaiah-27-2}
@@ -37794,6 +39254,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#isaiah-27-13)** And it shall come to pass in that day, that the great trumpet shall be blown, and they shall come which were ready to perish in the land of Assyria, and the outcasts in the land of Egypt, and shall worship the LORD in the holy mount at Jerusalem. {#isaiah-27-13}
 
 ### Isaiah 28
+
+[Open Isaiah 28 on its own page](/bible/versions/kjv/text/isaiah/28/)
 
 **[1](#isaiah-28-1)** Woe to the crown of pride, to the drunkards of Ephraim, whose glorious beauty is a fading flower, which are on the head of the fat valleys of them that are overcome with wine! {#isaiah-28-1}
 
@@ -37855,6 +39317,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 29
 
+[Open Isaiah 29 on its own page](/bible/versions/kjv/text/isaiah/29/)
+
 **[1](#isaiah-29-1)** Woe to Ariel, to Ariel, the city where David dwelt! add ye year to year; let them kill sacrifices. {#isaiah-29-1}
 
 **[2](#isaiah-29-2)** Yet I will distress Ariel, and there shall be heaviness and sorrow: and it shall be unto me as Ariel. {#isaiah-29-2}
@@ -37904,6 +39368,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#isaiah-29-24)** They also that erred in spirit shall come to understanding, and they that murmured shall learn doctrine. {#isaiah-29-24}
 
 ### Isaiah 30
+
+[Open Isaiah 30 on its own page](/bible/versions/kjv/text/isaiah/30/)
 
 **[1](#isaiah-30-1)** Woe to the rebellious children, saith the LORD, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin: {#isaiah-30-1}
 
@@ -37973,6 +39439,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 31
 
+[Open Isaiah 31 on its own page](/bible/versions/kjv/text/isaiah/31/)
+
 **[1](#isaiah-31-1)** Woe to them that go down to Egypt for help; and stay on horses, and trust in chariots, because they are many; and in horsemen, because they are very strong; but they look not unto the Holy One of Israel, neither seek the LORD! {#isaiah-31-1}
 
 **[2](#isaiah-31-2)** Yet he also is wise, and will bring evil, and will not call back his words: but will arise against the house of the evildoers, and against the help of them that work iniquity. {#isaiah-31-2}
@@ -37992,6 +39460,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#isaiah-31-9)** And he shall pass over to his strong hold for fear, and his princes shall be afraid of the ensign, saith the LORD, whose fire is in Zion, and his furnace in Jerusalem. {#isaiah-31-9}
 
 ### Isaiah 32
+
+[Open Isaiah 32 on its own page](/bible/versions/kjv/text/isaiah/32/)
 
 **[1](#isaiah-32-1)** Behold, a king shall reign in righteousness, and princes shall rule in judgment. {#isaiah-32-1}
 
@@ -38034,6 +39504,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#isaiah-32-20)** Blessed are ye that sow beside all waters, that send forth thither the feet of the ox and the ass. {#isaiah-32-20}
 
 ### Isaiah 33
+
+[Open Isaiah 33 on its own page](/bible/versions/kjv/text/isaiah/33/)
 
 **[1](#isaiah-33-1)** Woe to thee that spoilest, and thou wast not spoiled; and dealest treacherously, and they dealt not treacherously with thee! when thou shalt cease to spoil, thou shalt be spoiled; and when thou shalt make an end to deal treacherously, they shall deal treacherously with thee. {#isaiah-33-1}
 
@@ -38085,6 +39557,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 34
 
+[Open Isaiah 34 on its own page](/bible/versions/kjv/text/isaiah/34/)
+
 **[1](#isaiah-34-1)** Come near, ye nations, to hear; and hearken, ye people: let the earth hear, and all that is therein; the world, and all things that come forth of it. {#isaiah-34-1}
 
 **[2](#isaiah-34-2)** For the indignation of the LORD is upon all nations, and his fury upon all their armies: he hath utterly destroyed them, he hath delivered them to the slaughter. {#isaiah-34-2}
@@ -38121,6 +39595,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 35
 
+[Open Isaiah 35 on its own page](/bible/versions/kjv/text/isaiah/35/)
+
 **[1](#isaiah-35-1)** The wilderness and the solitary place shall be glad for them; and the desert shall rejoice, and blossom as the rose. {#isaiah-35-1}
 
 **[2](#isaiah-35-2)** It shall blossom abundantly, and rejoice even with joy and singing: the glory of Lebanon shall be given unto it, the excellency of Carmel and Sharon, they shall see the glory of the LORD, and the excellency of our God. {#isaiah-35-2}
@@ -38142,6 +39618,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#isaiah-35-10)** And the ransomed of the LORD shall return, and come to Zion with songs and everlasting joy upon their heads: they shall obtain joy and gladness, and sorrow and sighing shall flee away. {#isaiah-35-10}
 
 ### Isaiah 36
+
+[Open Isaiah 36 on its own page](/bible/versions/kjv/text/isaiah/36/)
 
 **[1](#isaiah-36-1)** Now it came to pass in the fourteenth year of king Hezekiah, that Sennacherib king of Assyria came up against all the defenced cities of Judah, and took them. {#isaiah-36-1}
 
@@ -38188,6 +39666,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#isaiah-36-22)** Then came Eliakim, the son of Hilkiah, that was over the household, and Shebna the scribe, and Joah, the son of Asaph, the recorder, to Hezekiah with their clothes rent, and told him the words of Rabshakeh. {#isaiah-36-22}
 
 ### Isaiah 37
+
+[Open Isaiah 37 on its own page](/bible/versions/kjv/text/isaiah/37/)
 
 **[1](#isaiah-37-1)** And it came to pass, when king Hezekiah heard it, that he rent his clothes, and covered himself with sackcloth, and went into the house of the LORD. {#isaiah-37-1}
 
@@ -38267,6 +39747,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 38
 
+[Open Isaiah 38 on its own page](/bible/versions/kjv/text/isaiah/38/)
+
 **[1](#isaiah-38-1)** In those days was Hezekiah sick unto death. And Isaiah the prophet the son of Amoz came unto him, and said unto him, Thus saith the LORD, Set thine house in order: for thou shalt die, and not live. {#isaiah-38-1}
 
 **[2](#isaiah-38-2)** Then Hezekiah turned his face toward the wall, and prayed unto the LORD, {#isaiah-38-2}
@@ -38313,6 +39795,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 39
 
+[Open Isaiah 39 on its own page](/bible/versions/kjv/text/isaiah/39/)
+
 **[1](#isaiah-39-1)** At that time Merodachbaladan, the son of Baladan, king of Babylon, sent letters and a present to Hezekiah: for he had heard that he had been sick, and was recovered. {#isaiah-39-1}
 
 **[2](#isaiah-39-2)** And Hezekiah was glad of them, and shewed them the house of his precious things, the silver, and the gold, and the spices, and the precious ointment, and all the house of his armour, and all that was found in his treasures: there was nothing in his house, nor in all his dominion, that Hezekiah shewed them not. {#isaiah-39-2}
@@ -38330,6 +39814,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#isaiah-39-8)** Then said Hezekiah to Isaiah, Good is the word of the LORD which thou hast spoken. He said moreover, For there shall be peace and truth in my days. {#isaiah-39-8}
 
 ### Isaiah 40
+
+[Open Isaiah 40 on its own page](/bible/versions/kjv/text/isaiah/40/)
 
 **[1](#isaiah-40-1)** Comfort ye, comfort ye my people, saith your God. {#isaiah-40-1}
 
@@ -38395,6 +39881,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 41
 
+[Open Isaiah 41 on its own page](/bible/versions/kjv/text/isaiah/41/)
+
 **[1](#isaiah-41-1)** Keep silence before me, O islands; and let the people renew their strength: let them come near; then let them speak: let us come near together to judgment. {#isaiah-41-1}
 
 **[2](#isaiah-41-2)** Who raised up the righteous man from the east, called him to his foot, gave the nations before him, and made him rule over kings? he gave them as the dust to his sword, and as driven stubble to his bow. {#isaiah-41-2}
@@ -38455,6 +39943,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 42
 
+[Open Isaiah 42 on its own page](/bible/versions/kjv/text/isaiah/42/)
+
 **[1](#isaiah-42-1)** Behold my servant, whom I uphold; mine elect, in whom my soul delighteth; I have put my spirit upon him: he shall bring forth judgment to the Gentiles. {#isaiah-42-1}
 
 **[2](#isaiah-42-2)** He shall not cry, nor lift up, nor cause his voice to be heard in the street. {#isaiah-42-2}
@@ -38506,6 +39996,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#isaiah-42-25)** Therefore he hath poured upon him the fury of his anger, and the strength of battle: and it hath set him on fire round about, yet he knew not; and it burned him, yet he laid it not to heart. {#isaiah-42-25}
 
 ### Isaiah 43
+
+[Open Isaiah 43 on its own page](/bible/versions/kjv/text/isaiah/43/)
 
 **[1](#isaiah-43-1)** But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine. {#isaiah-43-1}
 
@@ -38565,6 +40057,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 44
 
+[Open Isaiah 44 on its own page](/bible/versions/kjv/text/isaiah/44/)
+
 **[1](#isaiah-44-1)** Yet now hear, O Jacob my servant; and Israel, whom I have chosen: {#isaiah-44-1}
 
 **[2](#isaiah-44-2)** Thus saith the LORD that made thee, and formed thee from the womb, which will help thee; Fear not, O Jacob, my servant; and thou, Jesurun, whom I have chosen. {#isaiah-44-2}
@@ -38623,6 +40117,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 45
 
+[Open Isaiah 45 on its own page](/bible/versions/kjv/text/isaiah/45/)
+
 **[1](#isaiah-45-1)** Thus saith the LORD to his anointed, to Cyrus, whose right hand I have holden, to subdue nations before him; and I will loose the loins of kings, to open before him the two leaved gates; and the gates shall not be shut; {#isaiah-45-1}
 
 **[2](#isaiah-45-2)** I will go before thee, and make the crooked places straight: I will break in pieces the gates of brass, and cut in sunder the bars of iron: {#isaiah-45-2}
@@ -38675,6 +40171,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 46
 
+[Open Isaiah 46 on its own page](/bible/versions/kjv/text/isaiah/46/)
+
 **[1](#isaiah-46-1)** Bel boweth down, Nebo stoopeth, their idols were upon the beasts, and upon the cattle: your carriages were heavy loaden; they are a burden to the weary beast. {#isaiah-46-1}
 
 **[2](#isaiah-46-2)** They stoop, they bow down together; they could not deliver the burden, but themselves are gone into captivity. {#isaiah-46-2}
@@ -38702,6 +40200,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#isaiah-46-13)** I bring near my righteousness; it shall not be far off, and my salvation shall not tarry: and I will place salvation in Zion for Israel my glory. {#isaiah-46-13}
 
 ### Isaiah 47
+
+[Open Isaiah 47 on its own page](/bible/versions/kjv/text/isaiah/47/)
 
 **[1](#isaiah-47-1)** Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate. {#isaiah-47-1}
 
@@ -38734,6 +40234,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#isaiah-47-15)** Thus shall they be unto thee with whom thou hast laboured, even thy merchants, from thy youth: they shall wander every one to his quarter; none shall save thee. {#isaiah-47-15}
 
 ### Isaiah 48
+
+[Open Isaiah 48 on its own page](/bible/versions/kjv/text/isaiah/48/)
 
 **[1](#isaiah-48-1)** Hear ye this, O house of Jacob, which are called by the name of Israel, and are come forth out of the waters of Judah, which swear by the name of the LORD, and make mention of the God of Israel, but not in truth, nor in righteousness. {#isaiah-48-1}
 
@@ -38780,6 +40282,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#isaiah-48-22)** There is no peace, saith the LORD, unto the wicked. {#isaiah-48-22}
 
 ### Isaiah 49
+
+[Open Isaiah 49 on its own page](/bible/versions/kjv/text/isaiah/49/)
 
 **[1](#isaiah-49-1)** Listen, O isles, unto me; and hearken, ye people, from far; The LORD hath called me from the womb; from the bowels of my mother hath he made mention of my name. {#isaiah-49-1}
 
@@ -38835,6 +40339,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 50
 
+[Open Isaiah 50 on its own page](/bible/versions/kjv/text/isaiah/50/)
+
 **[1](#isaiah-50-1)** Thus saith the LORD, Where is the bill of your mother's divorcement, whom I have put away? or which of my creditors is it to whom I have sold you? Behold, for your iniquities have ye sold yourselves, and for your transgressions is your mother put away. {#isaiah-50-1}
 
 **[2](#isaiah-50-2)** Wherefore, when I came, was there no man? when I called, was there none to answer? Is my hand shortened at all, that it cannot redeem? or have I no power to deliver? behold, at my rebuke I dry up the sea, I make the rivers a wilderness: their fish stinketh, because there is no water, and dieth for thirst. {#isaiah-50-2}
@@ -38858,6 +40364,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#isaiah-50-11)** Behold, all ye that kindle a fire, that compass yourselves about with sparks: walk in the light of your fire, and in the sparks that ye have kindled. This shall ye have of mine hand; ye shall lie down in sorrow. {#isaiah-50-11}
 
 ### Isaiah 51
+
+[Open Isaiah 51 on its own page](/bible/versions/kjv/text/isaiah/51/)
 
 **[1](#isaiah-51-1)** Hearken to me, ye that follow after righteousness, ye that seek the LORD: look unto the rock whence ye are hewn, and to the hole of the pit whence ye are digged. {#isaiah-51-1}
 
@@ -38907,6 +40415,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 52
 
+[Open Isaiah 52 on its own page](/bible/versions/kjv/text/isaiah/52/)
+
 **[1](#isaiah-52-1)** Awake, awake; put on thy strength, O Zion; put on thy beautiful garments, O Jerusalem, the holy city: for henceforth there shall no more come into thee the uncircumcised and the unclean. {#isaiah-52-1}
 
 **[2](#isaiah-52-2)** Shake thyself from the dust; arise, and sit down, O Jerusalem: loose thyself from the bands of thy neck, O captive daughter of Zion. {#isaiah-52-2}
@@ -38939,6 +40449,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 53
 
+[Open Isaiah 53 on its own page](/bible/versions/kjv/text/isaiah/53/)
+
 **[1](#isaiah-53-1)** Who hath believed our report? and to whom is the arm of the LORD revealed? {#isaiah-53-1}
 
 **[2](#isaiah-53-2)** For he shall grow up before him as a tender plant, and as a root out of a dry ground: he hath no form nor comeliness; and when we shall see him, there is no beauty that we should desire him. {#isaiah-53-2}
@@ -38964,6 +40476,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#isaiah-53-12)** Therefore will I divide him a portion with the great, and he shall divide the spoil with the strong; because he hath poured out his soul unto death: and he was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors. {#isaiah-53-12}
 
 ### Isaiah 54
+
+[Open Isaiah 54 on its own page](/bible/versions/kjv/text/isaiah/54/)
 
 **[1](#isaiah-54-1)** Sing, O barren, thou that didst not bear; break forth into singing, and cry aloud, thou that didst not travail with child: for more are the children of the desolate than the children of the married wife, saith the LORD. {#isaiah-54-1}
 
@@ -39001,6 +40515,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 55
 
+[Open Isaiah 55 on its own page](/bible/versions/kjv/text/isaiah/55/)
+
 **[1](#isaiah-55-1)** Ho, every one that thirsteth, come ye to the waters, and he that hath no money; come ye, buy, and eat; yea, come, buy wine and milk without money and without price. {#isaiah-55-1}
 
 **[2](#isaiah-55-2)** Wherefore do ye spend money for that which is not bread? and your labour for that which satisfieth not? hearken diligently unto me, and eat ye that which is good, and let your soul delight itself in fatness. {#isaiah-55-2}
@@ -39029,6 +40545,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 56
 
+[Open Isaiah 56 on its own page](/bible/versions/kjv/text/isaiah/56/)
+
 **[1](#isaiah-56-1)** Thus saith the LORD, Keep ye judgment, and do justice: for my salvation is near to come, and my righteousness to be revealed. {#isaiah-56-1}
 
 **[2](#isaiah-56-2)** Blessed is the man that doeth this, and the son of man that layeth hold on it; that keepeth the sabbath from polluting it, and keepeth his hand from doing any evil. {#isaiah-56-2}
@@ -39054,6 +40572,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#isaiah-56-12)** Come ye, say they, I will fetch wine, and we will fill ourselves with strong drink; and to morrow shall be as this day, and much more abundant. {#isaiah-56-12}
 
 ### Isaiah 57
+
+[Open Isaiah 57 on its own page](/bible/versions/kjv/text/isaiah/57/)
 
 **[1](#isaiah-57-1)** The righteous perisheth, and no man layeth it to heart: and merciful men are taken away, none considering that the righteous is taken away from the evil to come. {#isaiah-57-1}
 
@@ -39099,6 +40619,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 58
 
+[Open Isaiah 58 on its own page](/bible/versions/kjv/text/isaiah/58/)
+
 **[1](#isaiah-58-1)** Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins. {#isaiah-58-1}
 
 **[2](#isaiah-58-2)** Yet they seek me daily, and delight to know my ways, as a nation that did righteousness, and forsook not the ordinance of their God: they ask of me the ordinances of justice; they take delight in approaching to God. {#isaiah-58-2}
@@ -39128,6 +40650,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#isaiah-58-14)** Then shalt thou delight thyself in the LORD; and I will cause thee to ride upon the high places of the earth, and feed thee with the heritage of Jacob thy father: for the mouth of the LORD hath spoken it. {#isaiah-58-14}
 
 ### Isaiah 59
+
+[Open Isaiah 59 on its own page](/bible/versions/kjv/text/isaiah/59/)
 
 **[1](#isaiah-59-1)** Behold, the LORD's hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear: {#isaiah-59-1}
 
@@ -39172,6 +40696,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#isaiah-59-21)** As for me, this is my covenant with them, saith the LORD; My spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed's seed, saith the LORD, from henceforth and for ever. {#isaiah-59-21}
 
 ### Isaiah 60
+
+[Open Isaiah 60 on its own page](/bible/versions/kjv/text/isaiah/60/)
 
 **[1](#isaiah-60-1)** Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee. {#isaiah-60-1}
 
@@ -39219,6 +40745,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 61
 
+[Open Isaiah 61 on its own page](/bible/versions/kjv/text/isaiah/61/)
+
 **[1](#isaiah-61-1)** The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound; {#isaiah-61-1}
 
 **[2](#isaiah-61-2)** To proclaim the acceptable year of the LORD, and the day of vengeance of our God; to comfort all that mourn; {#isaiah-61-2}
@@ -39242,6 +40770,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#isaiah-61-11)** For as the earth bringeth forth her bud, and as the garden causeth the things that are sown in it to spring forth; so the Lord GOD will cause righteousness and praise to spring forth before all the nations. {#isaiah-61-11}
 
 ### Isaiah 62
+
+[Open Isaiah 62 on its own page](/bible/versions/kjv/text/isaiah/62/)
 
 **[1](#isaiah-62-1)** For Zion's sake will I not hold my peace, and for Jerusalem's sake I will not rest, until the righteousness thereof go forth as brightness, and the salvation thereof as a lamp that burneth. {#isaiah-62-1}
 
@@ -39268,6 +40798,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#isaiah-62-12)** And they shall call them, The holy people, The redeemed of the LORD: and thou shalt be called, Sought out, A city not forsaken. {#isaiah-62-12}
 
 ### Isaiah 63
+
+[Open Isaiah 63 on its own page](/bible/versions/kjv/text/isaiah/63/)
 
 **[1](#isaiah-63-1)** Who is this that cometh from Edom, with dyed garments from Bozrah? this that is glorious in his apparel, travelling in the greatness of his strength? I that speak in righteousness, mighty to save. {#isaiah-63-1}
 
@@ -39309,6 +40841,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 64
 
+[Open Isaiah 64 on its own page](/bible/versions/kjv/text/isaiah/64/)
+
 **[1](#isaiah-64-1)** Oh that thou wouldest rend the heavens, that thou wouldest come down, that the mountains might flow down at thy presence, {#isaiah-64-1}
 
 **[2](#isaiah-64-2)** As when the melting fire burneth, the fire causeth the waters to boil, to make thy name known to thine adversaries, that the nations may tremble at thy presence! {#isaiah-64-2}
@@ -39334,6 +40868,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#isaiah-64-12)** Wilt thou refrain thyself for these things, O LORD? wilt thou hold thy peace, and afflict us very sore? {#isaiah-64-12}
 
 ### Isaiah 65
+
+[Open Isaiah 65 on its own page](/bible/versions/kjv/text/isaiah/65/)
 
 **[1](#isaiah-65-1)** I am sought of them that asked not for me; I am found of them that sought me not: I said, Behold me, behold me, unto a nation that was not called by my name. {#isaiah-65-1}
 
@@ -39387,6 +40923,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Isaiah 66
 
+[Open Isaiah 66 on its own page](/bible/versions/kjv/text/isaiah/66/)
+
 **[1](#isaiah-66-1)** Thus saith the LORD, The heaven is my throne, and the earth is my footstool: where is the house that ye build unto me? and where is the place of my rest? {#isaiah-66-1}
 
 **[2](#isaiah-66-2)** For all those things hath mine hand made, and all those things have been, saith the LORD: but to this man will I look, even to him that is poor and of a contrite spirit, and trembleth at my word. {#isaiah-66-2}
@@ -39437,7 +40975,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Jeremiah
 
+[Open Jeremiah on its own page](/bible/versions/kjv/text/jeremiah/)
+
 ### Jeremiah 1
+
+[Open Jeremiah 1 on its own page](/bible/versions/kjv/text/jeremiah/1/)
 
 **[1](#jeremiah-1-1)** The words of Jeremiah the son of Hilkiah, of the priests that were in Anathoth in the land of Benjamin: {#jeremiah-1-1}
 
@@ -39478,6 +41020,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[19](#jeremiah-1-19)** And they shall fight against thee; but they shall not prevail against thee; for I am with thee, saith the LORD, to deliver thee. {#jeremiah-1-19}
 
 ### Jeremiah 2
+
+[Open Jeremiah 2 on its own page](/bible/versions/kjv/text/jeremiah/2/)
 
 **[1](#jeremiah-2-1)** Moreover the word of the LORD came to me, saying, {#jeremiah-2-1}
 
@@ -39555,6 +41099,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 3
 
+[Open Jeremiah 3 on its own page](/bible/versions/kjv/text/jeremiah/3/)
+
 **[1](#jeremiah-3-1)** They say, If a man put away his wife, and she go from him, and become another man's, shall he return unto her again? shall not that land be greatly polluted? but thou hast played the harlot with many lovers; yet return again to me, saith the LORD. {#jeremiah-3-1}
 
 **[2](#jeremiah-3-2)** Lift up thine eyes unto the high places, and see where thou hast not been lien with. In the ways hast thou sat for them, as the Arabian in the wilderness; and thou hast polluted the land with thy whoredoms and with thy wickedness. {#jeremiah-3-2}
@@ -39606,6 +41152,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#jeremiah-3-25)** We lie down in our shame, and our confusion covereth us: for we have sinned against the LORD our God, we and our fathers, from our youth even unto this day, and have not obeyed the voice of the LORD our God. {#jeremiah-3-25}
 
 ### Jeremiah 4
+
+[Open Jeremiah 4 on its own page](/bible/versions/kjv/text/jeremiah/4/)
 
 **[1](#jeremiah-4-1)** If thou wilt return, O Israel, saith the LORD, return unto me: and if thou wilt put away thine abominations out of my sight, then shalt thou not remove. {#jeremiah-4-1}
 
@@ -39671,6 +41219,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 5
 
+[Open Jeremiah 5 on its own page](/bible/versions/kjv/text/jeremiah/5/)
+
 **[1](#jeremiah-5-1)** Run ye to and fro through the streets of Jerusalem, and see now, and know, and seek in the broad places thereof, if ye can find a man, if there be any that executeth judgment, that seeketh the truth; and I will pardon it. {#jeremiah-5-1}
 
 **[2](#jeremiah-5-2)** And though they say, The LORD liveth; surely they swear falsely. {#jeremiah-5-2}
@@ -39735,6 +41285,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 6
 
+[Open Jeremiah 6 on its own page](/bible/versions/kjv/text/jeremiah/6/)
+
 **[1](#jeremiah-6-1)** O ye children of Benjamin, gather yourselves to flee out of the midst of Jerusalem, and blow the trumpet in Tekoa, and set up a sign of fire in Bethhaccerem: for evil appeareth out of the north, and great destruction. {#jeremiah-6-1}
 
 **[2](#jeremiah-6-2)** I have likened the daughter of Zion to a comely and delicate woman. {#jeremiah-6-2}
@@ -39796,6 +41348,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#jeremiah-6-30)** Reprobate silver shall men call them, because the LORD hath rejected them. {#jeremiah-6-30}
 
 ### Jeremiah 7
+
+[Open Jeremiah 7 on its own page](/bible/versions/kjv/text/jeremiah/7/)
 
 **[1](#jeremiah-7-1)** The word that came to Jeremiah from the LORD, saying, {#jeremiah-7-1}
 
@@ -39867,6 +41421,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 8
 
+[Open Jeremiah 8 on its own page](/bible/versions/kjv/text/jeremiah/8/)
+
 **[1](#jeremiah-8-1)** At that time, saith the LORD, they shall bring out the bones of the kings of Judah, and the bones of his princes, and the bones of the priests, and the bones of the prophets, and the bones of the inhabitants of Jerusalem, out of their graves: {#jeremiah-8-1}
 
 **[2](#jeremiah-8-2)** And they shall spread them before the sun, and the moon, and all the host of heaven, whom they have loved, and whom they have served, and after whom they have walked, and whom they have sought, and whom they have worshipped: they shall not be gathered, nor be buried; they shall be for dung upon the face of the earth. {#jeremiah-8-2}
@@ -39912,6 +41468,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#jeremiah-8-22)** Is there no balm in Gilead; is there no physician there? why then is not the health of the daughter of my people recovered? {#jeremiah-8-22}
 
 ### Jeremiah 9
+
+[Open Jeremiah 9 on its own page](/bible/versions/kjv/text/jeremiah/9/)
 
 **[1](#jeremiah-9-1)** Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people! {#jeremiah-9-1}
 
@@ -39967,6 +41525,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 10
 
+[Open Jeremiah 10 on its own page](/bible/versions/kjv/text/jeremiah/10/)
+
 **[1](#jeremiah-10-1)** Hear ye the word which the LORD speaketh unto you, O house of Israel: {#jeremiah-10-1}
 
 **[2](#jeremiah-10-2)** Thus saith the LORD, Learn not the way of the heathen, and be not dismayed at the signs of heaven; for the heathen are dismayed at them. {#jeremiah-10-2}
@@ -40019,6 +41579,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 11
 
+[Open Jeremiah 11 on its own page](/bible/versions/kjv/text/jeremiah/11/)
+
 **[1](#jeremiah-11-1)** The word that came to Jeremiah from the LORD, saying, {#jeremiah-11-1}
 
 **[2](#jeremiah-11-2)** Hear ye the words of this covenant, and speak unto the men of Judah, and to the inhabitants of Jerusalem; {#jeremiah-11-2}
@@ -40067,6 +41629,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 12
 
+[Open Jeremiah 12 on its own page](/bible/versions/kjv/text/jeremiah/12/)
+
 **[1](#jeremiah-12-1)** Righteous art thou, O LORD, when I plead with thee: yet let me talk with thee of thy judgments: Wherefore doth the way of the wicked prosper? wherefore are all they happy that deal very treacherously? {#jeremiah-12-1}
 
 **[2](#jeremiah-12-2)** Thou hast planted them, yea, they have taken root: they grow, yea, they bring forth fruit: thou art near in their mouth, and far from their reins. {#jeremiah-12-2}
@@ -40102,6 +41666,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#jeremiah-12-17)** But if they will not obey, I will utterly pluck up and destroy that nation, saith the LORD. {#jeremiah-12-17}
 
 ### Jeremiah 13
+
+[Open Jeremiah 13 on its own page](/bible/versions/kjv/text/jeremiah/13/)
 
 **[1](#jeremiah-13-1)** Thus saith the LORD unto me, Go and get thee a linen girdle, and put it upon thy loins, and put it not in water. {#jeremiah-13-1}
 
@@ -40159,6 +41725,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 14
 
+[Open Jeremiah 14 on its own page](/bible/versions/kjv/text/jeremiah/14/)
+
 **[1](#jeremiah-14-1)** The word of the LORD that came to Jeremiah concerning the dearth. {#jeremiah-14-1}
 
 **[2](#jeremiah-14-2)** Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up. {#jeremiah-14-2}
@@ -40205,6 +41773,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 15
 
+[Open Jeremiah 15 on its own page](/bible/versions/kjv/text/jeremiah/15/)
+
 **[1](#jeremiah-15-1)** Then said the LORD unto me, Though Moses and Samuel stood before me, yet my mind could not be toward this people: cast them out of my sight, and let them go forth. {#jeremiah-15-1}
 
 **[2](#jeremiah-15-2)** And it shall come to pass, if they say unto thee, Whither shall we go forth? then thou shalt tell them, Thus saith the LORD; Such as are for death, to death; and such as are for the sword, to the sword; and such as are for the famine, to the famine; and such as are for the captivity, to the captivity. {#jeremiah-15-2}
@@ -40249,6 +41819,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 16
 
+[Open Jeremiah 16 on its own page](/bible/versions/kjv/text/jeremiah/16/)
+
 **[1](#jeremiah-16-1)** The word of the LORD came also unto me, saying, {#jeremiah-16-1}
 
 **[2](#jeremiah-16-2)** Thou shalt not take thee a wife, neither shalt thou have sons or daughters in this place. {#jeremiah-16-2}
@@ -40292,6 +41864,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#jeremiah-16-21)** Therefore, behold, I will this once cause them to know, I will cause them to know mine hand and my might; and they shall know that my name is The LORD. {#jeremiah-16-21}
 
 ### Jeremiah 17
+
+[Open Jeremiah 17 on its own page](/bible/versions/kjv/text/jeremiah/17/)
 
 **[1](#jeremiah-17-1)** The sin of Judah is written with a pen of iron, and with the point of a diamond: it is graven upon the table of their heart, and upon the horns of your altars; {#jeremiah-17-1}
 
@@ -40349,6 +41923,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 18
 
+[Open Jeremiah 18 on its own page](/bible/versions/kjv/text/jeremiah/18/)
+
 **[1](#jeremiah-18-1)** The word which came to Jeremiah from the LORD, saying, {#jeremiah-18-1}
 
 **[2](#jeremiah-18-2)** Arise, and go down to the potter's house, and there I will cause thee to hear my words. {#jeremiah-18-2}
@@ -40397,6 +41973,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 19
 
+[Open Jeremiah 19 on its own page](/bible/versions/kjv/text/jeremiah/19/)
+
 **[1](#jeremiah-19-1)** Thus saith the LORD, Go and get a potter's earthen bottle, and take of the ancients of the people, and of the ancients of the priests; {#jeremiah-19-1}
 
 **[2](#jeremiah-19-2)** And go forth unto the valley of the son of Hinnom, which is by the entry of the east gate, and proclaim there the words that I shall tell thee, {#jeremiah-19-2}
@@ -40428,6 +42006,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#jeremiah-19-15)** Thus saith the LORD of hosts, the God of Israel; Behold, I will bring upon this city and upon all her towns all the evil that I have pronounced against it, because they have hardened their necks, that they might not hear my words. {#jeremiah-19-15}
 
 ### Jeremiah 20
+
+[Open Jeremiah 20 on its own page](/bible/versions/kjv/text/jeremiah/20/)
 
 **[1](#jeremiah-20-1)** Now Pashur the son of Immer the priest, who was also chief governor in the house of the LORD, heard that Jeremiah prophesied these things. {#jeremiah-20-1}
 
@@ -40467,6 +42047,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 21
 
+[Open Jeremiah 21 on its own page](/bible/versions/kjv/text/jeremiah/21/)
+
 **[1](#jeremiah-21-1)** The word which came unto Jeremiah from the LORD, when king Zedekiah sent unto him Pashur the son of Melchiah, and Zephaniah the son of Maaseiah the priest, saying, {#jeremiah-21-1}
 
 **[2](#jeremiah-21-2)** Enquire, I pray thee, of the LORD for us; for Nebuchadrezzar king of Babylon maketh war against us; if so be that the LORD will deal with us according to all his wondrous works, that he may go up from us. {#jeremiah-21-2}
@@ -40496,6 +42078,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#jeremiah-21-14)** But I will punish you according to the fruit of your doings, saith the LORD: and I will kindle a fire in the forest thereof, and it shall devour all things round about it. {#jeremiah-21-14}
 
 ### Jeremiah 22
+
+[Open Jeremiah 22 on its own page](/bible/versions/kjv/text/jeremiah/22/)
 
 **[1](#jeremiah-22-1)** Thus saith the LORD; Go down to the house of the king of Judah, and speak there this word, {#jeremiah-22-1}
 
@@ -40558,6 +42142,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#jeremiah-22-30)** Thus saith the LORD, Write ye this man childless, a man that shall not prosper in his days: for no man of his seed shall prosper, sitting upon the throne of David, and ruling any more in Judah. {#jeremiah-22-30}
 
 ### Jeremiah 23
+
+[Open Jeremiah 23 on its own page](/bible/versions/kjv/text/jeremiah/23/)
 
 **[1](#jeremiah-23-1)** Woe be unto the pastors that destroy and scatter the sheep of my pasture! saith the LORD. {#jeremiah-23-1}
 
@@ -40641,6 +42227,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 24
 
+[Open Jeremiah 24 on its own page](/bible/versions/kjv/text/jeremiah/24/)
+
 **[1](#jeremiah-24-1)** The LORD shewed me, and, behold, two baskets of figs were set before the temple of the LORD, after that Nebuchadrezzar king of Babylon had carried away captive Jeconiah the son of Jehoiakim king of Judah, and the princes of Judah, with the carpenters and smiths, from Jerusalem, and had brought them to Babylon. {#jeremiah-24-1}
 
 **[2](#jeremiah-24-2)** One basket had very good figs, even like the figs that are first ripe: and the other basket had very naughty figs, which could not be eaten, they were so bad. {#jeremiah-24-2}
@@ -40662,6 +42250,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#jeremiah-24-10)** And I will send the sword, the famine, and the pestilence, among them, till they be consumed from off the land that I gave unto them and to their fathers. {#jeremiah-24-10}
 
 ### Jeremiah 25
+
+[Open Jeremiah 25 on its own page](/bible/versions/kjv/text/jeremiah/25/)
 
 **[1](#jeremiah-25-1)** The word that came to Jeremiah concerning all the people of Judah in the fourth year of Jehoiakim the son of Josiah king of Judah, that was the first year of Nebuchadrezzar king of Babylon; {#jeremiah-25-1}
 
@@ -40741,6 +42331,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 26
 
+[Open Jeremiah 26 on its own page](/bible/versions/kjv/text/jeremiah/26/)
+
 **[1](#jeremiah-26-1)** In the beginning of the reign of Jehoiakim the son of Josiah king of Judah came this word from the LORD, saying, {#jeremiah-26-1}
 
 **[2](#jeremiah-26-2)** Thus saith the LORD; Stand in the court of the LORD's house, and speak unto all the cities of Judah, which come to worship in the LORD's house, all the words that I command thee to speak unto them; diminish not a word: {#jeremiah-26-2}
@@ -40791,6 +42383,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 27
 
+[Open Jeremiah 27 on its own page](/bible/versions/kjv/text/jeremiah/27/)
+
 **[1](#jeremiah-27-1)** In the beginning of the reign of Jehoiakim the son of Josiah king of Judah came this word unto Jeremiah from the LORD, saying, {#jeremiah-27-1}
 
 **[2](#jeremiah-27-2)** Thus saith the LORD to me; Make thee bonds and yokes, and put them upon thy neck, {#jeremiah-27-2}
@@ -40837,6 +42431,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 28
 
+[Open Jeremiah 28 on its own page](/bible/versions/kjv/text/jeremiah/28/)
+
 **[1](#jeremiah-28-1)** And it came to pass the same year, in the beginning of the reign of Zedekiah king of Judah, in the fourth year, and in the fifth month, that Hananiah the son of Azur the prophet, which was of Gibeon, spake unto me in the house of the LORD, in the presence of the priests and of all the people, saying, {#jeremiah-28-1}
 
 **[2](#jeremiah-28-2)** Thus speaketh the LORD of hosts, the God of Israel, saying, I have broken the yoke of the king of Babylon. {#jeremiah-28-2}
@@ -40872,6 +42468,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#jeremiah-28-17)** So Hananiah the prophet died the same year in the seventh month. {#jeremiah-28-17}
 
 ### Jeremiah 29
+
+[Open Jeremiah 29 on its own page](/bible/versions/kjv/text/jeremiah/29/)
 
 **[1](#jeremiah-29-1)** Now these are the words of the letter that Jeremiah the prophet sent from Jerusalem unto the residue of the elders which were carried away captives, and to the priests, and to the prophets, and to all the people whom Nebuchadnezzar had carried away captive from Jerusalem to Babylon; {#jeremiah-29-1}
 
@@ -40939,6 +42537,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 30
 
+[Open Jeremiah 30 on its own page](/bible/versions/kjv/text/jeremiah/30/)
+
 **[1](#jeremiah-30-1)** The word that came to Jeremiah from the LORD, saying, {#jeremiah-30-1}
 
 **[2](#jeremiah-30-2)** Thus speaketh the LORD God of Israel, saying, Write thee all the words that I have spoken unto thee in a book. {#jeremiah-30-2}
@@ -40988,6 +42588,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#jeremiah-30-24)** The fierce anger of the LORD shall not return, until he have done it, and until he have performed the intents of his heart: in the latter days ye shall consider it. {#jeremiah-30-24}
 
 ### Jeremiah 31
+
+[Open Jeremiah 31 on its own page](/bible/versions/kjv/text/jeremiah/31/)
 
 **[1](#jeremiah-31-1)** At the same time, saith the LORD, will I be the God of all the families of Israel, and they shall be my people. {#jeremiah-31-1}
 
@@ -41070,6 +42672,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[40](#jeremiah-31-40)** And the whole valley of the dead bodies, and of the ashes, and all the fields unto the brook of Kidron, unto the corner of the horse gate toward the east, shall be holy unto the LORD; it shall not be plucked up, nor thrown down any more for ever. {#jeremiah-31-40}
 
 ### Jeremiah 32
+
+[Open Jeremiah 32 on its own page](/bible/versions/kjv/text/jeremiah/32/)
 
 **[1](#jeremiah-32-1)** The word that came to Jeremiah from the LORD in the tenth year of Zedekiah king of Judah, which was the eighteenth year of Nebuchadrezzar. {#jeremiah-32-1}
 
@@ -41161,6 +42765,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 33
 
+[Open Jeremiah 33 on its own page](/bible/versions/kjv/text/jeremiah/33/)
+
 **[1](#jeremiah-33-1)** Moreover the word of the LORD came unto Jeremiah the second time, while he was yet shut up in the court of the prison, saying, {#jeremiah-33-1}
 
 **[2](#jeremiah-33-2)** Thus saith the LORD the maker thereof, the LORD that formed it, to establish it; the LORD is his name; {#jeremiah-33-2}
@@ -41215,6 +42821,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 34
 
+[Open Jeremiah 34 on its own page](/bible/versions/kjv/text/jeremiah/34/)
+
 **[1](#jeremiah-34-1)** The word which came unto Jeremiah from the LORD, when Nebuchadnezzar king of Babylon, and all his army, and all the kingdoms of the earth of his dominion, and all the people, fought against Jerusalem, and against all the cities thereof, saying, {#jeremiah-34-1}
 
 **[2](#jeremiah-34-2)** Thus saith the LORD, the God of Israel; Go and speak to Zedekiah king of Judah, and tell him, Thus saith the LORD; Behold, I will give this city into the hand of the king of Babylon, and he shall burn it with fire: {#jeremiah-34-2}
@@ -41261,6 +42869,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 35
 
+[Open Jeremiah 35 on its own page](/bible/versions/kjv/text/jeremiah/35/)
+
 **[1](#jeremiah-35-1)** The word which came unto Jeremiah from the LORD in the days of Jehoiakim the son of Josiah king of Judah, saying, {#jeremiah-35-1}
 
 **[2](#jeremiah-35-2)** Go unto the house of the Rechabites, and speak unto them, and bring them into the house of the LORD, into one of the chambers, and give them wine to drink. {#jeremiah-35-2}
@@ -41300,6 +42910,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[19](#jeremiah-35-19)** Therefore thus saith the LORD of hosts, the God of Israel; Jonadab the son of Rechab shall not want a man to stand before me for ever. {#jeremiah-35-19}
 
 ### Jeremiah 36
+
+[Open Jeremiah 36 on its own page](/bible/versions/kjv/text/jeremiah/36/)
 
 **[1](#jeremiah-36-1)** And it came to pass in the fourth year of Jehoiakim the son of Josiah king of Judah, that this word came unto Jeremiah from the LORD, saying, {#jeremiah-36-1}
 
@@ -41367,6 +42979,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 37
 
+[Open Jeremiah 37 on its own page](/bible/versions/kjv/text/jeremiah/37/)
+
 **[1](#jeremiah-37-1)** And king Zedekiah the son of Josiah reigned instead of Coniah the son of Jehoiakim, whom Nebuchadrezzar king of Babylon made king in the land of Judah. {#jeremiah-37-1}
 
 **[2](#jeremiah-37-2)** But neither he, nor his servants, nor the people of the land, did hearken unto the words of the LORD, which he spake by the prophet Jeremiah. {#jeremiah-37-2}
@@ -41410,6 +43024,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#jeremiah-37-21)** Then Zedekiah the king commanded that they should commit Jeremiah into the court of the prison, and that they should give him daily a piece of bread out of the bakers' street, until all the bread in the city were spent. Thus Jeremiah remained in the court of the prison. {#jeremiah-37-21}
 
 ### Jeremiah 38
+
+[Open Jeremiah 38 on its own page](/bible/versions/kjv/text/jeremiah/38/)
 
 **[1](#jeremiah-38-1)** Then Shephatiah the son of Mattan, and Gedaliah the son of Pashur, and Jucal the son of Shelemiah, and Pashur the son of Malchiah, heard the words that Jeremiah had spoken unto all the people, saying, {#jeremiah-38-1}
 
@@ -41469,6 +43085,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 39
 
+[Open Jeremiah 39 on its own page](/bible/versions/kjv/text/jeremiah/39/)
+
 **[1](#jeremiah-39-1)** In the ninth year of Zedekiah king of Judah, in the tenth month, came Nebuchadrezzar king of Babylon and all his army against Jerusalem, and they besieged it. {#jeremiah-39-1}
 
 **[2](#jeremiah-39-2)** And in the eleventh year of Zedekiah, in the fourth month, the ninth day of the month, the city was broken up. {#jeremiah-39-2}
@@ -41507,6 +43125,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 40
 
+[Open Jeremiah 40 on its own page](/bible/versions/kjv/text/jeremiah/40/)
+
 **[1](#jeremiah-40-1)** The word that came to Jeremiah from the LORD, after that Nebuzaradan the captain of the guard had let him go from Ramah, when he had taken him being bound in chains among all that were carried away captive of Jerusalem and Judah, which were carried away captive unto Babylon. {#jeremiah-40-1}
 
 **[2](#jeremiah-40-2)** And the captain of the guard took Jeremiah, and said unto him, The LORD thy God hath pronounced this evil upon this place. {#jeremiah-40-2}
@@ -41540,6 +43160,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#jeremiah-40-16)** But Gedaliah the son of Ahikam said unto Johanan the son of Kareah, Thou shalt not do this thing: for thou speakest falsely of Ishmael. {#jeremiah-40-16}
 
 ### Jeremiah 41
+
+[Open Jeremiah 41 on its own page](/bible/versions/kjv/text/jeremiah/41/)
 
 **[1](#jeremiah-41-1)** Now it came to pass in the seventh month, that Ishmael the son of Nethaniah the son of Elishama, of the seed royal, and the princes of the king, even ten men with him, came unto Gedaliah the son of Ahikam to Mizpah; and there they did eat bread together in Mizpah. {#jeremiah-41-1}
 
@@ -41578,6 +43200,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#jeremiah-41-18)** Because of the Chaldeans: for they were afraid of them, because Ishmael the son of Nethaniah had slain Gedaliah the son of Ahikam, whom the king of Babylon made governor in the land. {#jeremiah-41-18}
 
 ### Jeremiah 42
+
+[Open Jeremiah 42 on its own page](/bible/versions/kjv/text/jeremiah/42/)
 
 **[1](#jeremiah-42-1)** Then all the captains of the forces, and Johanan the son of Kareah, and Jezaniah the son of Hoshaiah, and all the people from the least even unto the greatest, came near, {#jeremiah-42-1}
 
@@ -41625,6 +43249,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 43
 
+[Open Jeremiah 43 on its own page](/bible/versions/kjv/text/jeremiah/43/)
+
 **[1](#jeremiah-43-1)** And it came to pass, that when Jeremiah had made an end of speaking unto all the people all the words of the LORD their God, for which the LORD their God had sent him to them, even all these words, {#jeremiah-43-1}
 
 **[2](#jeremiah-43-2)** Then spake Azariah the son of Hoshaiah, and Johanan the son of Kareah, and all the proud men, saying unto Jeremiah, Thou speakest falsely: the LORD our God hath not sent thee to say, Go not into Egypt to sojourn there: {#jeremiah-43-2}
@@ -41652,6 +43278,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#jeremiah-43-13)** He shall break also the images of Bethshemesh, that is in the land of Egypt; and the houses of the gods of the Egyptians shall he burn with fire. {#jeremiah-43-13}
 
 ### Jeremiah 44
+
+[Open Jeremiah 44 on its own page](/bible/versions/kjv/text/jeremiah/44/)
 
 **[1](#jeremiah-44-1)** The word that came to Jeremiah concerning all the Jews which dwell in the land of Egypt, which dwell at Migdol, and at Tahpanhes, and at Noph, and in the country of Pathros, saying, {#jeremiah-44-1}
 
@@ -41715,6 +43343,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 45
 
+[Open Jeremiah 45 on its own page](/bible/versions/kjv/text/jeremiah/45/)
+
 **[1](#jeremiah-45-1)** The word that Jeremiah the prophet spake unto Baruch the son of Neriah, when he had written these words in a book at the mouth of Jeremiah, in the fourth year of Jehoiakim the son of Josiah king of Judah, saying, {#jeremiah-45-1}
 
 **[2](#jeremiah-45-2)** Thus saith the LORD, the God of Israel, unto thee, O Baruch: {#jeremiah-45-2}
@@ -41726,6 +43356,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[5](#jeremiah-45-5)** And seekest thou great things for thyself? seek them not: for, behold, I will bring evil upon all flesh, saith the LORD: but thy life will I give unto thee for a prey in all places whither thou goest. {#jeremiah-45-5}
 
 ### Jeremiah 46
+
+[Open Jeremiah 46 on its own page](/bible/versions/kjv/text/jeremiah/46/)
 
 **[1](#jeremiah-46-1)** The word of the LORD which came to Jeremiah the prophet against the Gentiles; {#jeremiah-46-1}
 
@@ -41785,6 +43417,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 47
 
+[Open Jeremiah 47 on its own page](/bible/versions/kjv/text/jeremiah/47/)
+
 **[1](#jeremiah-47-1)** The word of the LORD that came to Jeremiah the prophet against the Philistines, before that Pharaoh smote Gaza. {#jeremiah-47-1}
 
 **[2](#jeremiah-47-2)** Thus saith the LORD; Behold, waters rise up out of the north, and shall be an overflowing flood, and shall overflow the land, and all that is therein; the city, and them that dwell therein: then the men shall cry, and all the inhabitants of the land shall howl. {#jeremiah-47-2}
@@ -41800,6 +43434,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[7](#jeremiah-47-7)** How can it be quiet, seeing the LORD hath given it a charge against Ashkelon, and against the sea shore? there hath he appointed it. {#jeremiah-47-7}
 
 ### Jeremiah 48
+
+[Open Jeremiah 48 on its own page](/bible/versions/kjv/text/jeremiah/48/)
 
 **[1](#jeremiah-48-1)** Against Moab thus saith the LORD of hosts, the God of Israel; Woe unto Nebo! for it is spoiled: Kiriathaim is confounded and taken: Misgab is confounded and dismayed. {#jeremiah-48-1}
 
@@ -41897,6 +43533,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 49
 
+[Open Jeremiah 49 on its own page](/bible/versions/kjv/text/jeremiah/49/)
+
 **[1](#jeremiah-49-1)** Concerning the Ammonites, thus saith the LORD; Hath Israel no sons? hath he no heir? why then doth their king inherit Gad, and his people dwell in his cities? {#jeremiah-49-1}
 
 **[2](#jeremiah-49-2)** Therefore, behold, the days come, saith the LORD, that I will cause an alarm of war to be heard in Rabbah of the Ammonites; and it shall be a desolate heap, and her daughters shall be burned with fire: then shall Israel be heir unto them that were his heirs, saith the LORD. {#jeremiah-49-2}
@@ -41976,6 +43614,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[39](#jeremiah-49-39)** But it shall come to pass in the latter days, that I will bring again the captivity of Elam, saith the LORD. {#jeremiah-49-39}
 
 ### Jeremiah 50
+
+[Open Jeremiah 50 on its own page](/bible/versions/kjv/text/jeremiah/50/)
 
 **[1](#jeremiah-50-1)** The word that the LORD spake against Babylon and against the land of the Chaldeans by Jeremiah the prophet. {#jeremiah-50-1}
 
@@ -42070,6 +43710,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[46](#jeremiah-50-46)** At the noise of the taking of Babylon the earth is moved, and the cry is heard among the nations. {#jeremiah-50-46}
 
 ### Jeremiah 51
+
+[Open Jeremiah 51 on its own page](/bible/versions/kjv/text/jeremiah/51/)
 
 **[1](#jeremiah-51-1)** Thus saith the LORD; Behold, I will raise up against Babylon, and against them that dwell in the midst of them that rise up against me, a destroying wind; {#jeremiah-51-1}
 
@@ -42201,6 +43843,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jeremiah 52
 
+[Open Jeremiah 52 on its own page](/bible/versions/kjv/text/jeremiah/52/)
+
 **[1](#jeremiah-52-1)** Zedekiah was one and twenty years old when he began to reign, and he reigned eleven years in Jerusalem. And his mother's name was Hamutal the daughter of Jeremiah of Libnah. {#jeremiah-52-1}
 
 **[2](#jeremiah-52-2)** And he did that which was evil in the eyes of the LORD, according to all that Jehoiakim had done. {#jeremiah-52-2}
@@ -42271,7 +43915,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Lamentations
 
+[Open Lamentations on its own page](/bible/versions/kjv/text/lamentations/)
+
 ### Lamentations 1
+
+[Open Lamentations 1 on its own page](/bible/versions/kjv/text/lamentations/1/)
 
 **[1](#lamentations-1-1)** How doth the city sit solitary, that was full of people! how is she become as a widow! she that was great among the nations, and princess among the provinces, how is she become tributary! {#lamentations-1-1}
 
@@ -42319,6 +43967,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Lamentations 2
 
+[Open Lamentations 2 on its own page](/bible/versions/kjv/text/lamentations/2/)
+
 **[1](#lamentations-2-1)** How hath the LORD covered the daughter of Zion with a cloud in his anger, and cast down from heaven unto the earth the beauty of Israel, and remembered not his footstool in the day of his anger! {#lamentations-2-1}
 
 **[2](#lamentations-2-2)** The LORD hath swallowed up all the habitations of Jacob, and hath not pitied: he hath thrown down in his wrath the strong holds of the daughter of Judah; he hath brought them down to the ground: he hath polluted the kingdom and the princes thereof. {#lamentations-2-2}
@@ -42364,6 +44014,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#lamentations-2-22)** Thou hast called as in a solemn day my terrors round about, so that in the day of the LORD's anger none escaped nor remained: those that I have swaddled and brought up hath mine enemy consumed. {#lamentations-2-22}
 
 ### Lamentations 3
+
+[Open Lamentations 3 on its own page](/bible/versions/kjv/text/lamentations/3/)
 
 **[1](#lamentations-3-1)** I AM the man that hath seen affliction by the rod of his wrath. {#lamentations-3-1}
 
@@ -42499,6 +44151,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Lamentations 4
 
+[Open Lamentations 4 on its own page](/bible/versions/kjv/text/lamentations/4/)
+
 **[1](#lamentations-4-1)** How is the gold become dim! how is the most fine gold changed! the stones of the sanctuary are poured out in the top of every street. {#lamentations-4-1}
 
 **[2](#lamentations-4-2)** The precious sons of Zion, comparable to fine gold, how are they esteemed as earthen pitchers, the work of the hands of the potter! {#lamentations-4-2}
@@ -42544,6 +44198,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#lamentations-4-22)** The punishment of thine iniquity is accomplished, O daughter of Zion; he will no more carry thee away into captivity: he will visit thine iniquity, O daughter of Edom; he will discover thy sins. {#lamentations-4-22}
 
 ### Lamentations 5
+
+[Open Lamentations 5 on its own page](/bible/versions/kjv/text/lamentations/5/)
 
 **[1](#lamentations-5-1)** Remember, O LORD, what is come upon us: consider, and behold our reproach. {#lamentations-5-1}
 
@@ -42591,7 +44247,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Ezekiel
 
+[Open Ezekiel on its own page](/bible/versions/kjv/text/ezekiel/)
+
 ### Ezekiel 1
+
+[Open Ezekiel 1 on its own page](/bible/versions/kjv/text/ezekiel/1/)
 
 **[1](#ezekiel-1-1)** Now it came to pass in the thirtieth year, in the fourth month, in the fifth day of the month, as I was among the captives by the river of Chebar, that the heavens were opened, and I saw visions of God. {#ezekiel-1-1}
 
@@ -42651,6 +44311,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 2
 
+[Open Ezekiel 2 on its own page](/bible/versions/kjv/text/ezekiel/2/)
+
 **[1](#ezekiel-2-1)** And he said unto me, Son of man, stand upon thy feet, and I will speak unto thee. {#ezekiel-2-1}
 
 **[2](#ezekiel-2-2)** And the spirit entered into me when he spake unto me, and set me upon my feet, that I heard him that spake unto me. {#ezekiel-2-2}
@@ -42672,6 +44334,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#ezekiel-2-10)** And he spread it before me; and it was written within and without: and there was written therein lamentations, and mourning, and woe. {#ezekiel-2-10}
 
 ### Ezekiel 3
+
+[Open Ezekiel 3 on its own page](/bible/versions/kjv/text/ezekiel/3/)
 
 **[1](#ezekiel-3-1)** Moreover he said unto me, Son of man, eat that thou findest; eat this roll, and go speak unto the house of Israel. {#ezekiel-3-1}
 
@@ -42729,6 +44393,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 4
 
+[Open Ezekiel 4 on its own page](/bible/versions/kjv/text/ezekiel/4/)
+
 **[1](#ezekiel-4-1)** Thou also, son of man, take thee a tile, and lay it before thee, and pourtray upon it the city, even Jerusalem: {#ezekiel-4-1}
 
 **[2](#ezekiel-4-2)** And lay siege against it, and build a fort against it, and cast a mount against it; set the camp also against it, and set battering rams against it round about. {#ezekiel-4-2}
@@ -42764,6 +44430,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#ezekiel-4-17)** That they may want bread and water, and be astonied one with another, and consume away for their iniquity. {#ezekiel-4-17}
 
 ### Ezekiel 5
+
+[Open Ezekiel 5 on its own page](/bible/versions/kjv/text/ezekiel/5/)
 
 **[1](#ezekiel-5-1)** And thou, son of man, take thee a sharp knife, take thee a barber's razor, and cause it to pass upon thine head and upon thy beard: then take thee balances to weigh, and divide the hair. {#ezekiel-5-1}
 
@@ -42801,6 +44469,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 6
 
+[Open Ezekiel 6 on its own page](/bible/versions/kjv/text/ezekiel/6/)
+
 **[1](#ezekiel-6-1)** And the word of the LORD came unto me, saying, {#ezekiel-6-1}
 
 **[2](#ezekiel-6-2)** Son of man, set thy face toward the mountains of Israel, and prophesy against them, {#ezekiel-6-2}
@@ -42830,6 +44500,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#ezekiel-6-14)** So will I stretch out my hand upon them, and make the land desolate, yea, more desolate than the wilderness toward Diblath, in all their habitations: and they shall know that I am the LORD. {#ezekiel-6-14}
 
 ### Ezekiel 7
+
+[Open Ezekiel 7 on its own page](/bible/versions/kjv/text/ezekiel/7/)
 
 **[1](#ezekiel-7-1)** Moreover the word of the LORD came unto me, saying, {#ezekiel-7-1}
 
@@ -42887,6 +44559,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 8
 
+[Open Ezekiel 8 on its own page](/bible/versions/kjv/text/ezekiel/8/)
+
 **[1](#ezekiel-8-1)** And it came to pass in the sixth year, in the sixth month, in the fifth day of the month, as I sat in mine house, and the elders of Judah sat before me, that the hand of the Lord GOD fell there upon me. {#ezekiel-8-1}
 
 **[2](#ezekiel-8-2)** Then I beheld, and lo a likeness as the appearance of fire: from the appearance of his loins even downward, fire; and from his loins even upward, as the appearance of brightness, as the colour of amber. {#ezekiel-8-2}
@@ -42925,6 +44599,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 9
 
+[Open Ezekiel 9 on its own page](/bible/versions/kjv/text/ezekiel/9/)
+
 **[1](#ezekiel-9-1)** He cried also in mine ears with a loud voice, saying, Cause them that have charge over the city to draw near, even every man with his destroying weapon in his hand. {#ezekiel-9-1}
 
 **[2](#ezekiel-9-2)** And, behold, six men came from the way of the higher gate, which lieth toward the north, and every man a slaughter weapon in his hand; and one man among them was clothed with linen, with a writer's inkhorn by his side: and they went in, and stood beside the brasen altar. {#ezekiel-9-2}
@@ -42948,6 +44624,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#ezekiel-9-11)** And, behold, the man clothed with linen, which had the inkhorn by his side, reported the matter, saying, I have done as thou hast commanded me. {#ezekiel-9-11}
 
 ### Ezekiel 10
+
+[Open Ezekiel 10 on its own page](/bible/versions/kjv/text/ezekiel/10/)
 
 **[1](#ezekiel-10-1)** Then I looked, and, behold, in the firmament that was above the head of the cherubims there appeared over them as it were a sapphire stone, as the appearance of the likeness of a throne. {#ezekiel-10-1}
 
@@ -42994,6 +44672,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[22](#ezekiel-10-22)** And the likeness of their faces was the same faces which I saw by the river of Chebar, their appearances and themselves: they went every one straight forward. {#ezekiel-10-22}
 
 ### Ezekiel 11
+
+[Open Ezekiel 11 on its own page](/bible/versions/kjv/text/ezekiel/11/)
 
 **[1](#ezekiel-11-1)** Moreover the spirit lifted me up, and brought me unto the east gate of the LORD's house, which looketh eastward: and behold at the door of the gate five and twenty men; among whom I saw Jaazaniah the son of Azur, and Pelatiah the son of Benaiah, princes of the people. {#ezekiel-11-1}
 
@@ -43046,6 +44726,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#ezekiel-11-25)** Then I spake unto them of the captivity all the things that the LORD had shewed me. {#ezekiel-11-25}
 
 ### Ezekiel 12
+
+[Open Ezekiel 12 on its own page](/bible/versions/kjv/text/ezekiel/12/)
 
 **[1](#ezekiel-12-1)** The word of the LORD also came unto me, saying, {#ezekiel-12-1}
 
@@ -43105,6 +44787,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 13
 
+[Open Ezekiel 13 on its own page](/bible/versions/kjv/text/ezekiel/13/)
+
 **[1](#ezekiel-13-1)** And the word of the LORD came unto me, saying, {#ezekiel-13-1}
 
 **[2](#ezekiel-13-2)** Son of man, prophesy against the prophets of Israel that prophesy, and say thou unto them that prophesy out of their own hearts, Hear ye the word of the LORD; {#ezekiel-13-2}
@@ -43152,6 +44836,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#ezekiel-13-23)** Therefore ye shall see no more vanity, nor divine divinations: for I will deliver my people out of your hand: and ye shall know that I am the LORD. {#ezekiel-13-23}
 
 ### Ezekiel 14
+
+[Open Ezekiel 14 on its own page](/bible/versions/kjv/text/ezekiel/14/)
 
 **[1](#ezekiel-14-1)** Then came certain of the elders of Israel unto me, and sat before me. {#ezekiel-14-1}
 
@@ -43201,6 +44887,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 15
 
+[Open Ezekiel 15 on its own page](/bible/versions/kjv/text/ezekiel/15/)
+
 **[1](#ezekiel-15-1)** And the word of the LORD came unto me, saying, {#ezekiel-15-1}
 
 **[2](#ezekiel-15-2)** Son of man, What is the vine tree more than any tree, or than a branch which is among the trees of the forest? {#ezekiel-15-2}
@@ -43218,6 +44906,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#ezekiel-15-8)** And I will make the land desolate, because they have committed a trespass, saith the Lord GOD. {#ezekiel-15-8}
 
 ### Ezekiel 16
+
+[Open Ezekiel 16 on its own page](/bible/versions/kjv/text/ezekiel/16/)
 
 **[1](#ezekiel-16-1)** Again the word of the LORD came unto me, saying, {#ezekiel-16-1}
 
@@ -43347,6 +45037,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 17
 
+[Open Ezekiel 17 on its own page](/bible/versions/kjv/text/ezekiel/17/)
+
 **[1](#ezekiel-17-1)** And the word of the LORD came unto me, saying, {#ezekiel-17-1}
 
 **[2](#ezekiel-17-2)** Son of man, put forth a riddle, and speak a parable unto the house of Israel; {#ezekiel-17-2}
@@ -43396,6 +45088,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[24](#ezekiel-17-24)** And all the trees of the field shall know that I the LORD have brought down the high tree, have exalted the low tree, have dried up the green tree, and have made the dry tree to flourish: I the LORD have spoken and have done it. {#ezekiel-17-24}
 
 ### Ezekiel 18
+
+[Open Ezekiel 18 on its own page](/bible/versions/kjv/text/ezekiel/18/)
 
 **[1](#ezekiel-18-1)** The word of the LORD came unto me again, saying, {#ezekiel-18-1}
 
@@ -43463,6 +45157,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 19
 
+[Open Ezekiel 19 on its own page](/bible/versions/kjv/text/ezekiel/19/)
+
 **[1](#ezekiel-19-1)** Moreover take thou up a lamentation for the princes of Israel, {#ezekiel-19-1}
 
 **[2](#ezekiel-19-2)** And say, What is thy mother? A lioness: she lay down among lions, she nourished her whelps among young lions. {#ezekiel-19-2}
@@ -43492,6 +45188,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#ezekiel-19-14)** And fire is gone out of a rod of her branches, which hath devoured her fruit, so that she hath no strong rod to be a sceptre to rule. This is a lamentation, and shall be for a lamentation. {#ezekiel-19-14}
 
 ### Ezekiel 20
+
+[Open Ezekiel 20 on its own page](/bible/versions/kjv/text/ezekiel/20/)
 
 **[1](#ezekiel-20-1)** And it came to pass in the seventh year, in the fifth month, the tenth day of the month, that certain of the elders of Israel came to enquire of the LORD, and sat before me. {#ezekiel-20-1}
 
@@ -43593,6 +45291,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 21
 
+[Open Ezekiel 21 on its own page](/bible/versions/kjv/text/ezekiel/21/)
+
 **[1](#ezekiel-21-1)** And the word of the LORD came unto me, saying, {#ezekiel-21-1}
 
 **[2](#ezekiel-21-2)** Son of man, set thy face toward Jerusalem, and drop thy word toward the holy places, and prophesy against the land of Israel, {#ezekiel-21-2}
@@ -43659,6 +45359,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 22
 
+[Open Ezekiel 22 on its own page](/bible/versions/kjv/text/ezekiel/22/)
+
 **[1](#ezekiel-22-1)** Moreover the word of the LORD came unto me, saying, {#ezekiel-22-1}
 
 **[2](#ezekiel-22-2)** Now, thou son of man, wilt thou judge, wilt thou judge the bloody city? yea, thou shalt shew her all her abominations. {#ezekiel-22-2}
@@ -43722,6 +45424,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#ezekiel-22-31)** Therefore have I poured out mine indignation upon them; I have consumed them with the fire of my wrath: their own way have I recompensed upon their heads, saith the Lord GOD. {#ezekiel-22-31}
 
 ### Ezekiel 23
+
+[Open Ezekiel 23 on its own page](/bible/versions/kjv/text/ezekiel/23/)
 
 **[1](#ezekiel-23-1)** The word of the LORD came again unto me, saying, {#ezekiel-23-1}
 
@@ -43823,6 +45527,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 24
 
+[Open Ezekiel 24 on its own page](/bible/versions/kjv/text/ezekiel/24/)
+
 **[1](#ezekiel-24-1)** Again in the ninth year, in the tenth month, in the tenth day of the month, the word of the LORD came unto me, saying, {#ezekiel-24-1}
 
 **[2](#ezekiel-24-2)** Son of man, write thee the name of the day, even of this same day: the king of Babylon set himself against Jerusalem this same day. {#ezekiel-24-2}
@@ -43879,6 +45585,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 25
 
+[Open Ezekiel 25 on its own page](/bible/versions/kjv/text/ezekiel/25/)
+
 **[1](#ezekiel-25-1)** The word of the LORD came again unto me, saying, {#ezekiel-25-1}
 
 **[2](#ezekiel-25-2)** Son of man, set thy face against the Ammonites, and prophesy against them; {#ezekiel-25-2}
@@ -43914,6 +45622,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#ezekiel-25-17)** And I will execute great vengeance upon them with furious rebukes; and they shall know that I am the LORD, when I shall lay my vengeance upon them. {#ezekiel-25-17}
 
 ### Ezekiel 26
+
+[Open Ezekiel 26 on its own page](/bible/versions/kjv/text/ezekiel/26/)
 
 **[1](#ezekiel-26-1)** And it came to pass in the eleventh year, in the first day of the month, that the word of the LORD came unto me, saying, {#ezekiel-26-1}
 
@@ -43958,6 +45668,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#ezekiel-26-21)** I will make thee a terror, and thou shalt be no more: though thou be sought for, yet shalt thou never be found again, saith the Lord GOD. {#ezekiel-26-21}
 
 ### Ezekiel 27
+
+[Open Ezekiel 27 on its own page](/bible/versions/kjv/text/ezekiel/27/)
 
 **[1](#ezekiel-27-1)** The word of the LORD came again unto me, saying, {#ezekiel-27-1}
 
@@ -44033,6 +45745,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 28
 
+[Open Ezekiel 28 on its own page](/bible/versions/kjv/text/ezekiel/28/)
+
 **[1](#ezekiel-28-1)** The word of the LORD came again unto me, saying, {#ezekiel-28-1}
 
 **[2](#ezekiel-28-2)** Son of man, say unto the prince of Tyrus, Thus saith the Lord GOD; Because thine heart is lifted up, and thou hast said, I am a God, I sit in the seat of God, in the midst of the seas; yet thou art a man, and not God, though thou set thine heart as the heart of God: {#ezekiel-28-2}
@@ -44087,6 +45801,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 29
 
+[Open Ezekiel 29 on its own page](/bible/versions/kjv/text/ezekiel/29/)
+
 **[1](#ezekiel-29-1)** In the tenth year, in the tenth month, in the twelfth day of the month, the word of the LORD came unto me, saying, {#ezekiel-29-1}
 
 **[2](#ezekiel-29-2)** Son of man, set thy face against Pharaoh king of Egypt, and prophesy against him, and against all Egypt: {#ezekiel-29-2}
@@ -44130,6 +45846,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#ezekiel-29-21)** In that day will I cause the horn of the house of Israel to bud forth, and I will give thee the opening of the mouth in the midst of them; and they shall know that I am the LORD. {#ezekiel-29-21}
 
 ### Ezekiel 30
+
+[Open Ezekiel 30 on its own page](/bible/versions/kjv/text/ezekiel/30/)
 
 **[1](#ezekiel-30-1)** The word of the LORD came again unto me, saying, {#ezekiel-30-1}
 
@@ -44185,6 +45903,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 31
 
+[Open Ezekiel 31 on its own page](/bible/versions/kjv/text/ezekiel/31/)
+
 **[1](#ezekiel-31-1)** And it came to pass in the eleventh year, in the third month, in the first day of the month, that the word of the LORD came unto me, saying, {#ezekiel-31-1}
 
 **[2](#ezekiel-31-2)** Son of man, speak unto Pharaoh king of Egypt, and to his multitude; Whom art thou like in thy greatness? {#ezekiel-31-2}
@@ -44222,6 +45942,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#ezekiel-31-18)** To whom art thou thus like in glory and in greatness among the trees of Eden? yet shalt thou be brought down with the trees of Eden unto the nether parts of the earth: thou shalt lie in the midst of the uncircumcised with them that be slain by the sword. This is Pharaoh and all his multitude, saith the Lord GOD. {#ezekiel-31-18}
 
 ### Ezekiel 32
+
+[Open Ezekiel 32 on its own page](/bible/versions/kjv/text/ezekiel/32/)
 
 **[1](#ezekiel-32-1)** And it came to pass in the twelfth year, in the twelfth month, in the first day of the month, that the word of the LORD came unto me, saying, {#ezekiel-32-1}
 
@@ -44288,6 +46010,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[32](#ezekiel-32-32)** For I have caused my terror in the land of the living: and he shall be laid in the midst of the uncircumcised with them that are slain with the sword, even Pharaoh and all his multitude, saith the Lord GOD. {#ezekiel-32-32}
 
 ### Ezekiel 33
+
+[Open Ezekiel 33 on its own page](/bible/versions/kjv/text/ezekiel/33/)
 
 **[1](#ezekiel-33-1)** Again the word of the LORD came unto me, saying, {#ezekiel-33-1}
 
@@ -44357,6 +46081,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 34
 
+[Open Ezekiel 34 on its own page](/bible/versions/kjv/text/ezekiel/34/)
+
 **[1](#ezekiel-34-1)** And the word of the LORD came unto me, saying, {#ezekiel-34-1}
 
 **[2](#ezekiel-34-2)** Son of man, prophesy against the shepherds of Israel, prophesy, and say unto them, Thus saith the Lord GOD unto the shepherds; Woe be to the shepherds of Israel that do feed themselves! should not the shepherds feed the flocks? {#ezekiel-34-2}
@@ -44421,6 +46147,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 35
 
+[Open Ezekiel 35 on its own page](/bible/versions/kjv/text/ezekiel/35/)
+
 **[1](#ezekiel-35-1)** Moreover the word of the LORD came unto me, saying, {#ezekiel-35-1}
 
 **[2](#ezekiel-35-2)** Son of man, set thy face against mount Seir, and prophesy against it, {#ezekiel-35-2}
@@ -44452,6 +46180,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#ezekiel-35-15)** As thou didst rejoice at the inheritance of the house of Israel, because it was desolate, so will I do unto thee: thou shalt be desolate, O mount Seir, and all Idumea, even all of it: and they shall know that I am the LORD. {#ezekiel-35-15}
 
 ### Ezekiel 36
+
+[Open Ezekiel 36 on its own page](/bible/versions/kjv/text/ezekiel/36/)
 
 **[1](#ezekiel-36-1)** Also, thou son of man, prophesy unto the mountains of Israel, and say, Ye mountains of Israel, hear the word of the LORD: {#ezekiel-36-1}
 
@@ -44531,6 +46261,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 37
 
+[Open Ezekiel 37 on its own page](/bible/versions/kjv/text/ezekiel/37/)
+
 **[1](#ezekiel-37-1)** The hand of the LORD was upon me, and carried me out in the spirit of the LORD, and set me down in the midst of the valley which was full of bones, {#ezekiel-37-1}
 
 **[2](#ezekiel-37-2)** And caused me to pass by them round about: and, behold, there were very many in the open valley; and, lo, they were very dry. {#ezekiel-37-2}
@@ -44589,6 +46321,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 38
 
+[Open Ezekiel 38 on its own page](/bible/versions/kjv/text/ezekiel/38/)
+
 **[1](#ezekiel-38-1)** And the word of the LORD came unto me, saying, {#ezekiel-38-1}
 
 **[2](#ezekiel-38-2)** Son of man, set thy face against Gog, the land of Magog, the chief prince of Meshech and Tubal, and prophesy against him, {#ezekiel-38-2}
@@ -44636,6 +46370,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#ezekiel-38-23)** Thus will I magnify myself, and sanctify myself; and I will be known in the eyes of many nations, and they shall know that I am the LORD. {#ezekiel-38-23}
 
 ### Ezekiel 39
+
+[Open Ezekiel 39 on its own page](/bible/versions/kjv/text/ezekiel/39/)
 
 **[1](#ezekiel-39-1)** Therefore, thou son of man, prophesy against Gog, and say, Thus saith the Lord GOD; Behold, I am against thee, O Gog, the chief prince of Meshech and Tubal: {#ezekiel-39-1}
 
@@ -44696,6 +46432,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#ezekiel-39-29)** Neither will I hide my face any more from them: for I have poured out my spirit upon the house of Israel, saith the Lord GOD. {#ezekiel-39-29}
 
 ### Ezekiel 40
+
+[Open Ezekiel 40 on its own page](/bible/versions/kjv/text/ezekiel/40/)
 
 **[1](#ezekiel-40-1)** In the five and twentieth year of our captivity, in the beginning of the year, in the tenth day of the month, in the fourteenth year after that the city was smitten, in the selfsame day the hand of the LORD was upon me, and brought me thither. {#ezekiel-40-1}
 
@@ -44797,6 +46535,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 41
 
+[Open Ezekiel 41 on its own page](/bible/versions/kjv/text/ezekiel/41/)
+
 **[1](#ezekiel-41-1)** Afterward he brought me to the temple, and measured the posts, six cubits broad on the one side, and six cubits broad on the other side, which was the breadth of the tabernacle. {#ezekiel-41-1}
 
 **[2](#ezekiel-41-2)** And the breadth of the door was ten cubits; and the sides of the door were five cubits on the one side, and five cubits on the other side: and he measured the length thereof, forty cubits: and the breadth, twenty cubits. {#ezekiel-41-2}
@@ -44851,6 +46591,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 42
 
+[Open Ezekiel 42 on its own page](/bible/versions/kjv/text/ezekiel/42/)
+
 **[1](#ezekiel-42-1)** Then he brought me forth into the utter court, the way toward the north: and he brought me into the chamber that was over against the separate place, and which was before the building toward the north. {#ezekiel-42-1}
 
 **[2](#ezekiel-42-2)** Before the length of an hundred cubits was the north door, and the breadth was fifty cubits. {#ezekiel-42-2}
@@ -44892,6 +46634,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#ezekiel-42-20)** He measured it by the four sides: it had a wall round about, five hundred reeds long, and five hundred broad, to make a separation between the sanctuary and the profane place. {#ezekiel-42-20}
 
 ### Ezekiel 43
+
+[Open Ezekiel 43 on its own page](/bible/versions/kjv/text/ezekiel/43/)
 
 **[1](#ezekiel-43-1)** Afterward he brought me to the gate, even the gate that looketh toward the east: {#ezekiel-43-1}
 
@@ -44948,6 +46692,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#ezekiel-43-27)** And when these days are expired, it shall be, that upon the eighth day, and so forward, the priests shall make your burnt offerings upon the altar, and your peace offerings; and I will accept you, saith the Lord GOD. {#ezekiel-43-27}
 
 ### Ezekiel 44
+
+[Open Ezekiel 44 on its own page](/bible/versions/kjv/text/ezekiel/44/)
 
 **[1](#ezekiel-44-1)** Then he brought me back the way of the gate of the outward sanctuary which looketh toward the east; and it was shut. {#ezekiel-44-1}
 
@@ -45013,6 +46759,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 45
 
+[Open Ezekiel 45 on its own page](/bible/versions/kjv/text/ezekiel/45/)
+
 **[1](#ezekiel-45-1)** Moreover, when ye shall divide by lot the land for inheritance, ye shall offer an oblation unto the LORD, an holy portion of the land: the length shall be the length of five and twenty thousand reeds, and the breadth shall be ten thousand. This shall be holy in all the borders thereof round about. {#ezekiel-45-1}
 
 **[2](#ezekiel-45-2)** Of this there shall be for the sanctuary five hundred in length, with five hundred in breadth, square round about; and fifty cubits round about for the suburbs thereof. {#ezekiel-45-2}
@@ -45065,6 +46813,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 46
 
+[Open Ezekiel 46 on its own page](/bible/versions/kjv/text/ezekiel/46/)
+
 **[1](#ezekiel-46-1)** Thus saith the Lord GOD; The gate of the inner court that looketh toward the east shall be shut the six working days; but on the sabbath it shall be opened, and in the day of the new moon it shall be opened. {#ezekiel-46-1}
 
 **[2](#ezekiel-46-2)** And the prince shall enter by the way of the porch of that gate without, and shall stand by the post of the gate, and the priests shall prepare his burnt offering and his peace offerings, and he shall worship at the threshold of the gate: then he shall go forth; but the gate shall not be shut until the evening. {#ezekiel-46-2}
@@ -45115,6 +46865,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ezekiel 47
 
+[Open Ezekiel 47 on its own page](/bible/versions/kjv/text/ezekiel/47/)
+
 **[1](#ezekiel-47-1)** Afterward he brought me again unto the door of the house; and, behold, waters issued out from under the threshold of the house eastward: for the forefront of the house stood toward the east, and the waters came down from under from the right side of the house, at the south side of the altar. {#ezekiel-47-1}
 
 **[2](#ezekiel-47-2)** Then brought he me out of the way of the gate northward, and led me about the way without unto the utter gate by the way that looketh eastward; and, behold, there ran out waters on the right side. {#ezekiel-47-2}
@@ -45162,6 +46914,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#ezekiel-47-23)** And it shall come to pass, that in what tribe the stranger sojourneth, there shall ye give him his inheritance, saith the Lord GOD. {#ezekiel-47-23}
 
 ### Ezekiel 48
+
+[Open Ezekiel 48 on its own page](/bible/versions/kjv/text/ezekiel/48/)
 
 **[1](#ezekiel-48-1)** Now these are the names of the tribes. From the north end to the coast of the way of Hethlon, as one goeth to Hamath, Hazarenan, the border of Damascus northward, to the coast of Hamath; for these are his sides east and west; a portion for Dan. {#ezekiel-48-1}
 
@@ -45235,7 +46989,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Daniel
 
+[Open Daniel on its own page](/bible/versions/kjv/text/daniel/)
+
 ### Daniel 1
+
+[Open Daniel 1 on its own page](/bible/versions/kjv/text/daniel/1/)
 
 **[1](#daniel-1-1)** In the third year of the reign of Jehoiakim king of Judah came Nebuchadnezzar king of Babylon unto Jerusalem, and besieged it. {#daniel-1-1}
 
@@ -45280,6 +47038,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#daniel-1-21)** And Daniel continued even unto the first year of king Cyrus. {#daniel-1-21}
 
 ### Daniel 2
+
+[Open Daniel 2 on its own page](/bible/versions/kjv/text/daniel/2/)
 
 **[1](#daniel-2-1)** And in the second year of the reign of Nebuchadnezzar Nebuchadnezzar dreamed dreams, wherewith his spirit was troubled, and his sleep brake from him. {#daniel-2-1}
 
@@ -45381,6 +47141,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Daniel 3
 
+[Open Daniel 3 on its own page](/bible/versions/kjv/text/daniel/3/)
+
 **[1](#daniel-3-1)** Nebuchadnezzar the king made an image of gold, whose height was threescore cubits, and the breadth thereof six cubits: he set it up in the plain of Dura, in the province of Babylon. {#daniel-3-1}
 
 **[2](#daniel-3-2)** Then Nebuchadnezzar the king sent to gather together the princes, the governors, and the captains, the judges, the treasurers, the counsellors, the sheriffs, and all the rulers of the provinces, to come to the dedication of the image which Nebuchadnezzar the king had set up. {#daniel-3-2}
@@ -45442,6 +47204,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#daniel-3-30)** Then the king promoted Shadrach, Meshach, and Abednego, in the province of Babylon. {#daniel-3-30}
 
 ### Daniel 4
+
+[Open Daniel 4 on its own page](/bible/versions/kjv/text/daniel/4/)
 
 **[1](#daniel-4-1)** Nebuchadnezzar the king, unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you. {#daniel-4-1}
 
@@ -45519,6 +47283,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Daniel 5
 
+[Open Daniel 5 on its own page](/bible/versions/kjv/text/daniel/5/)
+
 **[1](#daniel-5-1)** Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand. {#daniel-5-1}
 
 **[2](#daniel-5-2)** Belshazzar, whiles he tasted the wine, commanded to bring the golden and silver vessels which his father Nebuchadnezzar had taken out of the temple which was in Jerusalem; that the king, and his princes, his wives, and his concubines, might drink therein. {#daniel-5-2}
@@ -45583,6 +47349,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Daniel 6
 
+[Open Daniel 6 on its own page](/bible/versions/kjv/text/daniel/6/)
+
 **[1](#daniel-6-1)** It pleased Darius to set over the kingdom an hundred and twenty princes, which should be over the whole kingdom; {#daniel-6-1}
 
 **[2](#daniel-6-2)** And over these three presidents; of whom Daniel was first: that the princes might give accounts unto them, and the king should have no damage. {#daniel-6-2}
@@ -45640,6 +47408,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#daniel-6-28)** So this Daniel prospered in the reign of Darius, and in the reign of Cyrus the Persian. {#daniel-6-28}
 
 ### Daniel 7
+
+[Open Daniel 7 on its own page](/bible/versions/kjv/text/daniel/7/)
 
 **[1](#daniel-7-1)** In the first year of Belshazzar king of Babylon Daniel had a dream and visions of his head upon his bed: then he wrote the dream, and told the sum of the matters. {#daniel-7-1}
 
@@ -45699,6 +47469,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Daniel 8
 
+[Open Daniel 8 on its own page](/bible/versions/kjv/text/daniel/8/)
+
 **[1](#daniel-8-1)** In the third year of the reign of king Belshazzar a vision appeared unto me, even unto me Daniel, after that which appeared unto me at the first. {#daniel-8-1}
 
 **[2](#daniel-8-2)** And I saw in a vision; and it came to pass, when I saw, that I was at Shushan in the palace, which is in the province of Elam; and I saw in a vision, and I was by the river of Ulai. {#daniel-8-2}
@@ -45754,6 +47526,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#daniel-8-27)** And I Daniel fainted, and was sick certain days; afterward I rose up, and did the king's business; and I was astonished at the vision, but none understood it. {#daniel-8-27}
 
 ### Daniel 9
+
+[Open Daniel 9 on its own page](/bible/versions/kjv/text/daniel/9/)
 
 **[1](#daniel-9-1)** In the first year of Darius the son of Ahasuerus, of the seed of the Medes, which was made king over the realm of the Chaldeans; {#daniel-9-1}
 
@@ -45811,6 +47585,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Daniel 10
 
+[Open Daniel 10 on its own page](/bible/versions/kjv/text/daniel/10/)
+
 **[1](#daniel-10-1)** In the third year of Cyrus king of Persia a thing was revealed unto Daniel, whose name was called Belteshazzar; and the thing was true, but the time appointed was long: and he understood the thing, and had understanding of the vision. {#daniel-10-1}
 
 **[2](#daniel-10-2)** In those days I Daniel was mourning three full weeks. {#daniel-10-2}
@@ -45854,6 +47630,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#daniel-10-21)** But I will shew thee that which is noted in the scripture of truth: and there is none that holdeth with me in these things, but Michael your prince. {#daniel-10-21}
 
 ### Daniel 11
+
+[Open Daniel 11 on its own page](/bible/versions/kjv/text/daniel/11/)
 
 **[1](#daniel-11-1)** Also I in the first year of Darius the Mede, even I, stood to confirm and to strengthen him. {#daniel-11-1}
 
@@ -45947,6 +47725,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Daniel 12
 
+[Open Daniel 12 on its own page](/bible/versions/kjv/text/daniel/12/)
+
 **[1](#daniel-12-1)** And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book. {#daniel-12-1}
 
 **[2](#daniel-12-2)** And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt. {#daniel-12-2}
@@ -45975,7 +47755,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Hosea
 
+[Open Hosea on its own page](/bible/versions/kjv/text/hosea/)
+
 ### Hosea 1
+
+[Open Hosea 1 on its own page](/bible/versions/kjv/text/hosea/1/)
 
 **[1](#hosea-1-1)** The word of the LORD that came unto Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel. {#hosea-1-1}
 
@@ -46000,6 +47784,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#hosea-1-11)** Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel. {#hosea-1-11}
 
 ### Hosea 2
+
+[Open Hosea 2 on its own page](/bible/versions/kjv/text/hosea/2/)
 
 **[1](#hosea-2-1)** Say ye unto your brethren, Ammi; and to your sisters, Ruhamah. {#hosea-2-1}
 
@@ -46049,6 +47835,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hosea 3
 
+[Open Hosea 3 on its own page](/bible/versions/kjv/text/hosea/3/)
+
 **[1](#hosea-3-1)** Then said the LORD unto me, Go yet, love a woman beloved of her friend, yet an adulteress, according to the love of the LORD toward the children of Israel, who look to other gods, and love flagons of wine. {#hosea-3-1}
 
 **[2](#hosea-3-2)** So I bought her to me for fifteen pieces of silver, and for an homer of barley, and an half homer of barley: {#hosea-3-2}
@@ -46060,6 +47848,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[5](#hosea-3-5)** Afterward shall the children of Israel return, and seek the LORD their God, and David their king; and shall fear the LORD and his goodness in the latter days. {#hosea-3-5}
 
 ### Hosea 4
+
+[Open Hosea 4 on its own page](/bible/versions/kjv/text/hosea/4/)
 
 **[1](#hosea-4-1)** Hear the word of the LORD, ye children of Israel: for the LORD hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land. {#hosea-4-1}
 
@@ -46101,6 +47891,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hosea 5
 
+[Open Hosea 5 on its own page](/bible/versions/kjv/text/hosea/5/)
+
 **[1](#hosea-5-1)** Hear ye this, O priests; and hearken, ye house of Israel; and give ye ear, O house of the king; for judgment is toward you, because ye have been a snare on Mizpah, and a net spread upon Tabor. {#hosea-5-1}
 
 **[2](#hosea-5-2)** And the revolters are profound to make slaughter, though I have been a rebuker of them all. {#hosea-5-2}
@@ -46133,6 +47925,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hosea 6
 
+[Open Hosea 6 on its own page](/bible/versions/kjv/text/hosea/6/)
+
 **[1](#hosea-6-1)** Come, and let us return unto the LORD: for he hath torn, and he will heal us; he hath smitten, and he will bind us up. {#hosea-6-1}
 
 **[2](#hosea-6-2)** After two days will he revive us: in the third day he will raise us up, and we shall live in his sight. {#hosea-6-2}
@@ -46156,6 +47950,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#hosea-6-11)** Also, O Judah, he hath set an harvest for thee, when I returned the captivity of my people. {#hosea-6-11}
 
 ### Hosea 7
+
+[Open Hosea 7 on its own page](/bible/versions/kjv/text/hosea/7/)
 
 **[1](#hosea-7-1)** When I would have healed Israel, then the iniquity of Ephraim was discovered, and the wickedness of Samaria: for they commit falsehood; and the thief cometh in, and the troop of robbers spoileth without. {#hosea-7-1}
 
@@ -46191,6 +47987,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hosea 8
 
+[Open Hosea 8 on its own page](/bible/versions/kjv/text/hosea/8/)
+
 **[1](#hosea-8-1)** Set the trumpet to thy mouth. He shall come as an eagle against the house of the LORD, because they have transgressed my covenant, and trespassed against my law. {#hosea-8-1}
 
 **[2](#hosea-8-2)** Israel shall cry unto me, My God, we know thee. {#hosea-8-2}
@@ -46220,6 +48018,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#hosea-8-14)** For Israel hath forgotten his Maker, and buildeth temples; and Judah hath multiplied fenced cities: but I will send a fire upon his cities, and it shall devour the palaces thereof. {#hosea-8-14}
 
 ### Hosea 9
+
+[Open Hosea 9 on its own page](/bible/versions/kjv/text/hosea/9/)
 
 **[1](#hosea-9-1)** Rejoice not, O Israel, for joy, as other people: for thou hast gone a whoring from thy God, thou hast loved a reward upon every cornfloor. {#hosea-9-1}
 
@@ -46257,6 +48057,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hosea 10
 
+[Open Hosea 10 on its own page](/bible/versions/kjv/text/hosea/10/)
+
 **[1](#hosea-10-1)** Israel is an empty vine, he bringeth forth fruit unto himself: according to the multitude of his fruit he hath increased the altars; according to the goodness of his land they have made goodly images. {#hosea-10-1}
 
 **[2](#hosea-10-2)** Their heart is divided; now shall they be found faulty: he shall break down their altars, he shall spoil their images. {#hosea-10-2}
@@ -46289,6 +48091,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hosea 11
 
+[Open Hosea 11 on its own page](/bible/versions/kjv/text/hosea/11/)
+
 **[1](#hosea-11-1)** When Israel was a child, then I loved him, and called my son out of Egypt. {#hosea-11-1}
 
 **[2](#hosea-11-2)** As they called them, so they went from them: they sacrificed unto Baalim, and burned incense to graven images. {#hosea-11-2}
@@ -46314,6 +48118,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#hosea-11-12)** Ephraim compasseth me about with lies, and the house of Israel with deceit: but Judah yet ruleth with God, and is faithful with the saints. {#hosea-11-12}
 
 ### Hosea 12
+
+[Open Hosea 12 on its own page](/bible/versions/kjv/text/hosea/12/)
 
 **[1](#hosea-12-1)** Ephraim feedeth on wind, and followeth after the east wind: he daily increaseth lies and desolation; and they do make a covenant with the Assyrians, and oil is carried into Egypt. {#hosea-12-1}
 
@@ -46344,6 +48150,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#hosea-12-14)** Ephraim provoked him to anger most bitterly: therefore shall he leave his blood upon him, and his reproach shall his LORD return unto him. {#hosea-12-14}
 
 ### Hosea 13
+
+[Open Hosea 13 on its own page](/bible/versions/kjv/text/hosea/13/)
 
 **[1](#hosea-13-1)** When Ephraim spake trembling, he exalted himself in Israel; but when he offended in Baal, he died. {#hosea-13-1}
 
@@ -46379,6 +48187,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hosea 14
 
+[Open Hosea 14 on its own page](/bible/versions/kjv/text/hosea/14/)
+
 **[1](#hosea-14-1)** O Israel, return unto the LORD thy God; for thou hast fallen by thine iniquity. {#hosea-14-1}
 
 **[2](#hosea-14-2)** Take with you words, and turn to the LORD: say unto him, Take away all iniquity, and receive us graciously: so will we render the calves of our lips. {#hosea-14-2}
@@ -46399,7 +48209,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Joel
 
+[Open Joel on its own page](/bible/versions/kjv/text/joel/)
+
 ### Joel 1
+
+[Open Joel 1 on its own page](/bible/versions/kjv/text/joel/1/)
 
 **[1](#joel-1-1)** The word of the LORD that came to Joel the son of Pethuel. {#joel-1-1}
 
@@ -46442,6 +48256,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#joel-1-20)** The beasts of the field cry also unto thee: for the rivers of waters are dried up, and the fire hath devoured the pastures of the wilderness. {#joel-1-20}
 
 ### Joel 2
+
+[Open Joel 2 on its own page](/bible/versions/kjv/text/joel/2/)
 
 **[1](#joel-2-1)** Blow ye the trumpet in Zion, and sound an alarm in my holy mountain: let all the inhabitants of the land tremble: for the day of the LORD cometh, for it is nigh at hand; {#joel-2-1}
 
@@ -46509,6 +48325,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Joel 3
 
+[Open Joel 3 on its own page](/bible/versions/kjv/text/joel/3/)
+
 **[1](#joel-3-1)** For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem, {#joel-3-1}
 
 **[2](#joel-3-2)** I will also gather all nations, and will bring them down into the valley of Jehoshaphat, and will plead with them there for my people and for my heritage Israel, whom they have scattered among the nations, and parted my land. {#joel-3-2}
@@ -46553,7 +48371,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Amos
 
+[Open Amos on its own page](/bible/versions/kjv/text/amos/)
+
 ### Amos 1
+
+[Open Amos 1 on its own page](/bible/versions/kjv/text/amos/1/)
 
 **[1](#amos-1-1)** The words of Amos, who was among the herdmen of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah, and in the days of Jeroboam the son of Joash king of Israel, two years before the earthquake. {#amos-1-1}
 
@@ -46586,6 +48408,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#amos-1-15)** And their king shall go into captivity, he and his princes together, saith the LORD. {#amos-1-15}
 
 ### Amos 2
+
+[Open Amos 2 on its own page](/bible/versions/kjv/text/amos/2/)
 
 **[1](#amos-2-1)** Thus saith the LORD; For three transgressions of Moab, and for four, I will not turn away the punishment thereof; because he burned the bones of the king of Edom into lime: {#amos-2-1}
 
@@ -46621,6 +48445,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Amos 3
 
+[Open Amos 3 on its own page](/bible/versions/kjv/text/amos/3/)
+
 **[1](#amos-3-1)** Hear this word that the LORD hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying, {#amos-3-1}
 
 **[2](#amos-3-2)** You only have I known of all the families of the earth: therefore I will punish you for all your iniquities. {#amos-3-2}
@@ -46653,6 +48479,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Amos 4
 
+[Open Amos 4 on its own page](/bible/versions/kjv/text/amos/4/)
+
 **[1](#amos-4-1)** Hear this word, ye kine of Bashan, that are in the mountain of Samaria, which oppress the poor, which crush the needy, which say to their masters, Bring, and let us drink. {#amos-4-1}
 
 **[2](#amos-4-2)** The Lord GOD hath sworn by his holiness, that, lo, the days shall come upon you, that he will take you away with hooks, and your posterity with fishhooks. {#amos-4-2}
@@ -46680,6 +48508,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#amos-4-13)** For, lo, he that formeth the mountains, and createth the wind, and declareth unto man what is his thought, that maketh the morning darkness, and treadeth upon the high places of the earth, The LORD, The God of hosts, is his name. {#amos-4-13}
 
 ### Amos 5
+
+[Open Amos 5 on its own page](/bible/versions/kjv/text/amos/5/)
 
 **[1](#amos-5-1)** Hear ye this word which I take up against you, even a lamentation, O house of Israel. {#amos-5-1}
 
@@ -46737,6 +48567,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Amos 6
 
+[Open Amos 6 on its own page](/bible/versions/kjv/text/amos/6/)
+
 **[1](#amos-6-1)** Woe to them that are at ease in Zion, and trust in the mountain of Samaria, which are named chief of the nations, to whom the house of Israel came! {#amos-6-1}
 
 **[2](#amos-6-2)** Pass ye unto Calneh, and see; and from thence go ye to Hamath the great: then go down to Gath of the Philistines: be they better than these kingdoms? or their border greater than your border? {#amos-6-2}
@@ -46766,6 +48598,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#amos-6-14)** But, behold, I will raise up against you a nation, O house of Israel, saith the LORD the God of hosts; and they shall afflict you from the entering in of Hemath unto the river of the wilderness. {#amos-6-14}
 
 ### Amos 7
+
+[Open Amos 7 on its own page](/bible/versions/kjv/text/amos/7/)
 
 **[1](#amos-7-1)** Thus hath the Lord GOD shewed unto me; and, behold, he formed grasshoppers in the beginning of the shooting up of the latter growth; and, lo, it was the latter growth after the king's mowings. {#amos-7-1}
 
@@ -46803,6 +48637,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Amos 8
 
+[Open Amos 8 on its own page](/bible/versions/kjv/text/amos/8/)
+
 **[1](#amos-8-1)** Thus hath the Lord GOD shewed unto me: and behold a basket of summer fruit. {#amos-8-1}
 
 **[2](#amos-8-2)** And he said, Amos, what seest thou? And I said, A basket of summer fruit. Then said the LORD unto me, The end is come upon my people of Israel; I will not again pass by them any more. {#amos-8-2}
@@ -46832,6 +48668,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#amos-8-14)** They that swear by the sin of Samaria, and say, Thy god, O Dan, liveth; and, The manner of Beersheba liveth; even they shall fall, and never rise up again. {#amos-8-14}
 
 ### Amos 9
+
+[Open Amos 9 on its own page](/bible/versions/kjv/text/amos/9/)
 
 **[1](#amos-9-1)** I saw the LORD standing upon the altar: and he said, Smite the lintel of the door, that the posts may shake: and cut them in the head, all of them; and I will slay the last of them with the sword: he that fleeth of them shall not flee away, and he that escapeth of them shall not be delivered. {#amos-9-1}
 
@@ -46865,7 +48703,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Obadiah
 
+[Open Obadiah on its own page](/bible/versions/kjv/text/obadiah/)
+
 ### Obadiah 1
+
+[Open Obadiah 1 on its own page](/bible/versions/kjv/text/obadiah/1/)
 
 **[1](#obadiah-1-1)** The vision of Obadiah. Thus saith the Lord GOD concerning Edom; We have heard a rumour from the LORD, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle. {#obadiah-1-1}
 
@@ -46911,7 +48753,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Jonah
 
+[Open Jonah on its own page](/bible/versions/kjv/text/jonah/)
+
 ### Jonah 1
+
+[Open Jonah 1 on its own page](/bible/versions/kjv/text/jonah/1/)
 
 **[1](#jonah-1-1)** Now the word of the LORD came unto Jonah the son of Amittai, saying, {#jonah-1-1}
 
@@ -46949,6 +48795,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jonah 2
 
+[Open Jonah 2 on its own page](/bible/versions/kjv/text/jonah/2/)
+
 **[1](#jonah-2-1)** Then Jonah prayed unto the LORD his God out of the fish's belly, {#jonah-2-1}
 
 **[2](#jonah-2-2)** And said, I cried by reason of mine affliction unto the LORD, and he heard me; out of the belly of hell cried I, and thou heardest my voice. {#jonah-2-2}
@@ -46971,6 +48819,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Jonah 3
 
+[Open Jonah 3 on its own page](/bible/versions/kjv/text/jonah/3/)
+
 **[1](#jonah-3-1)** And the word of the LORD came unto Jonah the second time, saying, {#jonah-3-1}
 
 **[2](#jonah-3-2)** Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee. {#jonah-3-2}
@@ -46992,6 +48842,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#jonah-3-10)** And God saw their works, that they turned from their evil way; and God repented of the evil, that he had said that he would do unto them; and he did it not. {#jonah-3-10}
 
 ### Jonah 4
+
+[Open Jonah 4 on its own page](/bible/versions/kjv/text/jonah/4/)
 
 **[1](#jonah-4-1)** But it displeased Jonah exceedingly, and he was very angry. {#jonah-4-1}
 
@@ -47017,7 +48869,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Micah
 
+[Open Micah on its own page](/bible/versions/kjv/text/micah/)
+
 ### Micah 1
+
+[Open Micah 1 on its own page](/bible/versions/kjv/text/micah/1/)
 
 **[1](#micah-1-1)** The word of the LORD that came to Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem. {#micah-1-1}
 
@@ -47053,6 +48909,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Micah 2
 
+[Open Micah 2 on its own page](/bible/versions/kjv/text/micah/2/)
+
 **[1](#micah-2-1)** Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand. {#micah-2-1}
 
 **[2](#micah-2-2)** And they covet fields, and take them by violence; and houses, and take them away: so they oppress a man and his house, even a man and his heritage. {#micah-2-2}
@@ -47081,6 +48939,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Micah 3
 
+[Open Micah 3 on its own page](/bible/versions/kjv/text/micah/3/)
+
 **[1](#micah-3-1)** And I said, Hear, I pray you, O heads of Jacob, and ye princes of the house of Israel; Is it not for you to know judgment? {#micah-3-1}
 
 **[2](#micah-3-2)** Who hate the good, and love the evil; who pluck off their skin from off them, and their flesh from off their bones; {#micah-3-2}
@@ -47106,6 +48966,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#micah-3-12)** Therefore shall Zion for your sake be plowed as a field, and Jerusalem shall become heaps, and the mountain of the house as the high places of the forest. {#micah-3-12}
 
 ### Micah 4
+
+[Open Micah 4 on its own page](/bible/versions/kjv/text/micah/4/)
 
 **[1](#micah-4-1)** But in the last days it shall come to pass, that the mountain of the house of the LORD shall be established in the top of the mountains, and it shall be exalted above the hills; and people shall flow unto it. {#micah-4-1}
 
@@ -47134,6 +48996,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#micah-4-13)** Arise and thresh, O daughter of Zion: for I will make thine horn iron, and I will make thy hoofs brass: and thou shalt beat in pieces many people: and I will consecrate their gain unto the LORD, and their substance unto the Lord of the whole earth. {#micah-4-13}
 
 ### Micah 5
+
+[Open Micah 5 on its own page](/bible/versions/kjv/text/micah/5/)
 
 **[1](#micah-5-1)** Now gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek. {#micah-5-1}
 
@@ -47166,6 +49030,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#micah-5-15)** And I will execute vengeance in anger and fury upon the heathen, such as they have not heard. {#micah-5-15}
 
 ### Micah 6
+
+[Open Micah 6 on its own page](/bible/versions/kjv/text/micah/6/)
 
 **[1](#micah-6-1)** Hear ye now what the LORD saith; Arise, contend thou before the mountains, and let the hills hear thy voice. {#micah-6-1}
 
@@ -47200,6 +49066,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#micah-6-16)** For the statutes of Omri are kept, and all the works of the house of Ahab, and ye walk in their counsels; that I should make thee a desolation, and the inhabitants thereof an hissing: therefore ye shall bear the reproach of my people. {#micah-6-16}
 
 ### Micah 7
+
+[Open Micah 7 on its own page](/bible/versions/kjv/text/micah/7/)
 
 **[1](#micah-7-1)** Woe is me! for I am as when they have gathered the summer fruits, as the grapegleanings of the vintage: there is no cluster to eat: my soul desired the firstripe fruit. {#micah-7-1}
 
@@ -47243,7 +49111,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Nahum
 
+[Open Nahum on its own page](/bible/versions/kjv/text/nahum/)
+
 ### Nahum 1
+
+[Open Nahum 1 on its own page](/bible/versions/kjv/text/nahum/1/)
 
 **[1](#nahum-1-1)** The burden of Nineveh. The book of the vision of Nahum the Elkoshite. {#nahum-1-1}
 
@@ -47277,6 +49149,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Nahum 2
 
+[Open Nahum 2 on its own page](/bible/versions/kjv/text/nahum/2/)
+
 **[1](#nahum-2-1)** He that dasheth in pieces is come up before thy face: keep the munition, watch the way, make thy loins strong, fortify thy power mightily. {#nahum-2-1}
 
 **[2](#nahum-2-2)** For the LORD hath turned away the excellency of Jacob, as the excellency of Israel: for the emptiers have emptied them out, and marred their vine branches. {#nahum-2-2}
@@ -47304,6 +49178,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#nahum-2-13)** Behold, I am against thee, saith the LORD of hosts, and I will burn her chariots in the smoke, and the sword shall devour thy young lions: and I will cut off thy prey from the earth, and the voice of thy messengers shall no more be heard. {#nahum-2-13}
 
 ### Nahum 3
+
+[Open Nahum 3 on its own page](/bible/versions/kjv/text/nahum/3/)
 
 **[1](#nahum-3-1)** Woe to the bloody city! it is all full of lies and robbery; the prey departeth not; {#nahum-3-1}
 
@@ -47345,7 +49221,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Habakkuk
 
+[Open Habakkuk on its own page](/bible/versions/kjv/text/habakkuk/)
+
 ### Habakkuk 1
+
+[Open Habakkuk 1 on its own page](/bible/versions/kjv/text/habakkuk/1/)
 
 **[1](#habakkuk-1-1)** The burden which Habakkuk the prophet did see. {#habakkuk-1-1}
 
@@ -47382,6 +49262,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#habakkuk-1-17)** Shall they therefore empty their net, and not spare continually to slay the nations? {#habakkuk-1-17}
 
 ### Habakkuk 2
+
+[Open Habakkuk 2 on its own page](/bible/versions/kjv/text/habakkuk/2/)
 
 **[1](#habakkuk-2-1)** I will stand upon my watch, and set me upon the tower, and will watch to see what he will say unto me, and what I shall answer when I am reproved. {#habakkuk-2-1}
 
@@ -47425,6 +49307,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Habakkuk 3
 
+[Open Habakkuk 3 on its own page](/bible/versions/kjv/text/habakkuk/3/)
+
 **[1](#habakkuk-3-1)** A prayer of Habakkuk the prophet upon Shigionoth. {#habakkuk-3-1}
 
 **[2](#habakkuk-3-2)** O LORD, I have heard thy speech, and was afraid: O LORD, revive thy work in the midst of the years, in the midst of the years make known; in wrath remember mercy. {#habakkuk-3-2}
@@ -47465,7 +49349,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Zephaniah
 
+[Open Zephaniah on its own page](/bible/versions/kjv/text/zephaniah/)
+
 ### Zephaniah 1
+
+[Open Zephaniah 1 on its own page](/bible/versions/kjv/text/zephaniah/1/)
 
 **[1](#zephaniah-1-1)** The word of the LORD which came unto Zephaniah the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hizkiah, in the days of Josiah the son of Amon, king of Judah. {#zephaniah-1-1}
 
@@ -47505,6 +49393,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Zephaniah 2
 
+[Open Zephaniah 2 on its own page](/bible/versions/kjv/text/zephaniah/2/)
+
 **[1](#zephaniah-2-1)** Gather yourselves together, yea, gather together, O nation not desired; {#zephaniah-2-1}
 
 **[2](#zephaniah-2-2)** Before the decree bring forth, before the day pass as the chaff, before the fierce anger of the LORD come upon you, before the day of the LORD's anger come upon you. {#zephaniah-2-2}
@@ -47536,6 +49426,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#zephaniah-2-15)** This is the rejoicing city that dwelt carelessly, that said in her heart, I am, and there is none beside me: how is she become a desolation, a place for beasts to lie down in! every one that passeth by her shall hiss, and wag his hand. {#zephaniah-2-15}
 
 ### Zephaniah 3
+
+[Open Zephaniah 3 on its own page](/bible/versions/kjv/text/zephaniah/3/)
 
 **[1](#zephaniah-3-1)** Woe to her that is filthy and polluted, to the oppressing city! {#zephaniah-3-1}
 
@@ -47579,7 +49471,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Haggai
 
+[Open Haggai on its own page](/bible/versions/kjv/text/haggai/)
+
 ### Haggai 1
+
+[Open Haggai 1 on its own page](/bible/versions/kjv/text/haggai/1/)
 
 **[1](#haggai-1-1)** In the second year of Darius the king, in the sixth month, in the first day of the month, came the word of the LORD by Haggai the prophet unto Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest, saying, {#haggai-1-1}
 
@@ -47612,6 +49508,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#haggai-1-15)** In the four and twentieth day of the sixth month, in the second year of Darius the king. {#haggai-1-15}
 
 ### Haggai 2
+
+[Open Haggai 2 on its own page](/bible/versions/kjv/text/haggai/2/)
 
 **[1](#haggai-2-1)** In the seventh month, in the one and twentieth day of the month, came the word of the LORD by the prophet Haggai, saying, {#haggai-2-1}
 
@@ -47661,7 +49559,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Zechariah
 
+[Open Zechariah on its own page](/bible/versions/kjv/text/zechariah/)
+
 ### Zechariah 1
+
+[Open Zechariah 1 on its own page](/bible/versions/kjv/text/zechariah/1/)
 
 **[1](#zechariah-1-1)** In the eighth month, in the second year of Darius, came the word of the LORD unto Zechariah, the son of Berechiah, the son of Iddo the prophet, saying, {#zechariah-1-1}
 
@@ -47707,6 +49609,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Zechariah 2
 
+[Open Zechariah 2 on its own page](/bible/versions/kjv/text/zechariah/2/)
+
 **[1](#zechariah-2-1)** I lifted up mine eyes again, and looked, and behold a man with a measuring line in his hand. {#zechariah-2-1}
 
 **[2](#zechariah-2-2)** Then said I, Whither goest thou? And he said unto me, To measure Jerusalem, to see what is the breadth thereof, and what is the length thereof. {#zechariah-2-2}
@@ -47735,6 +49639,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Zechariah 3
 
+[Open Zechariah 3 on its own page](/bible/versions/kjv/text/zechariah/3/)
+
 **[1](#zechariah-3-1)** And he shewed me Joshua the high priest standing before the angel of the LORD, and Satan standing at his right hand to resist him. {#zechariah-3-1}
 
 **[2](#zechariah-3-2)** And the LORD said unto Satan, The LORD rebuke thee, O Satan; even the LORD that hath chosen Jerusalem rebuke thee: is not this a brand plucked out of the fire? {#zechariah-3-2}
@@ -47756,6 +49662,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#zechariah-3-10)** In that day, saith the LORD of hosts, shall ye call every man his neighbour under the vine and under the fig tree. {#zechariah-3-10}
 
 ### Zechariah 4
+
+[Open Zechariah 4 on its own page](/bible/versions/kjv/text/zechariah/4/)
 
 **[1](#zechariah-4-1)** And the angel that talked with me came again, and waked me, as a man that is wakened out of his sleep, {#zechariah-4-1}
 
@@ -47787,6 +49695,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Zechariah 5
 
+[Open Zechariah 5 on its own page](/bible/versions/kjv/text/zechariah/5/)
+
 **[1](#zechariah-5-1)** Then I turned, and lifted up mine eyes, and looked, and behold a flying roll. {#zechariah-5-1}
 
 **[2](#zechariah-5-2)** And he said unto me, What seest thou? And I answered, I see a flying roll; the length thereof is twenty cubits, and the breadth thereof ten cubits. {#zechariah-5-2}
@@ -47810,6 +49720,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#zechariah-5-11)** And he said unto me, To build it an house in the land of Shinar: and it shall be established, and set there upon her own base. {#zechariah-5-11}
 
 ### Zechariah 6
+
+[Open Zechariah 6 on its own page](/bible/versions/kjv/text/zechariah/6/)
 
 **[1](#zechariah-6-1)** And I turned, and lifted up mine eyes, and looked, and, behold, there came four chariots out from between two mountains; and the mountains were mountains of brass. {#zechariah-6-1}
 
@@ -47843,6 +49755,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Zechariah 7
 
+[Open Zechariah 7 on its own page](/bible/versions/kjv/text/zechariah/7/)
+
 **[1](#zechariah-7-1)** And it came to pass in the fourth year of king Darius, that the word of the LORD came unto Zechariah in the fourth day of the ninth month, even in Chisleu; {#zechariah-7-1}
 
 **[2](#zechariah-7-2)** When they had sent unto the house of God Sherezer and Regemmelech, and their men, to pray before the LORD, {#zechariah-7-2}
@@ -47872,6 +49786,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#zechariah-7-14)** But I scattered them with a whirlwind among all the nations whom they knew not. Thus the land was desolate after them, that no man passed through nor returned: for they laid the pleasant land desolate. {#zechariah-7-14}
 
 ### Zechariah 8
+
+[Open Zechariah 8 on its own page](/bible/versions/kjv/text/zechariah/8/)
 
 **[1](#zechariah-8-1)** Again the word of the LORD of hosts came to me, saying, {#zechariah-8-1}
 
@@ -47921,6 +49837,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Zechariah 9
 
+[Open Zechariah 9 on its own page](/bible/versions/kjv/text/zechariah/9/)
+
 **[1](#zechariah-9-1)** The burden of the word of the LORD in the land of Hadrach, and Damascus shall be the rest thereof: when the eyes of man, as of all the tribes of Israel, shall be toward the LORD. {#zechariah-9-1}
 
 **[2](#zechariah-9-2)** And Hamath also shall border thereby; Tyrus, and Zidon, though it be very wise. {#zechariah-9-2}
@@ -47957,6 +49875,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Zechariah 10
 
+[Open Zechariah 10 on its own page](/bible/versions/kjv/text/zechariah/10/)
+
 **[1](#zechariah-10-1)** Ask ye of the LORD rain in the time of the latter rain; so the LORD shall make bright clouds, and give them showers of rain, to every one grass in the field. {#zechariah-10-1}
 
 **[2](#zechariah-10-2)** For the idols have spoken vanity, and the diviners have seen a lie, and have told false dreams; they comfort in vain: therefore they went their way as a flock, they were troubled, because there was no shepherd. {#zechariah-10-2}
@@ -47982,6 +49902,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#zechariah-10-12)** And I will strengthen them in the LORD; and they shall walk up and down in his name, saith the LORD. {#zechariah-10-12}
 
 ### Zechariah 11
+
+[Open Zechariah 11 on its own page](/bible/versions/kjv/text/zechariah/11/)
 
 **[1](#zechariah-11-1)** Open thy doors, O Lebanon, that the fire may devour thy cedars. {#zechariah-11-1}
 
@@ -48019,6 +49941,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Zechariah 12
 
+[Open Zechariah 12 on its own page](/bible/versions/kjv/text/zechariah/12/)
+
 **[1](#zechariah-12-1)** The burden of the word of the LORD for Israel, saith the LORD, which stretcheth forth the heavens, and layeth the foundation of the earth, and formeth the spirit of man within him. {#zechariah-12-1}
 
 **[2](#zechariah-12-2)** Behold, I will make Jerusalem a cup of trembling unto all the people round about, when they shall be in the siege both against Judah and against Jerusalem. {#zechariah-12-2}
@@ -48049,6 +49973,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Zechariah 13
 
+[Open Zechariah 13 on its own page](/bible/versions/kjv/text/zechariah/13/)
+
 **[1](#zechariah-13-1)** In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness. {#zechariah-13-1}
 
 **[2](#zechariah-13-2)** And it shall come to pass in that day, saith the LORD of hosts, that I will cut off the names of the idols out of the land, and they shall no more be remembered: and also I will cause the prophets and the unclean spirit to pass out of the land. {#zechariah-13-2}
@@ -48068,6 +49994,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[9](#zechariah-13-9)** And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people: and they shall say, The LORD is my God. {#zechariah-13-9}
 
 ### Zechariah 14
+
+[Open Zechariah 14 on its own page](/bible/versions/kjv/text/zechariah/14/)
 
 **[1](#zechariah-14-1)** Behold, the day of the LORD cometh, and thy spoil shall be divided in the midst of thee. {#zechariah-14-1}
 
@@ -48113,7 +50041,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Malachi
 
+[Open Malachi on its own page](/bible/versions/kjv/text/malachi/)
+
 ### Malachi 1
+
+[Open Malachi 1 on its own page](/bible/versions/kjv/text/malachi/1/)
 
 **[1](#malachi-1-1)** The burden of the word of the LORD to Israel by Malachi. {#malachi-1-1}
 
@@ -48144,6 +50076,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#malachi-1-14)** But cursed be the deceiver, which hath in his flock a male, and voweth, and sacrificeth unto the LORD a corrupt thing: for I am a great King, saith the LORD of hosts, and my name is dreadful among the heathen. {#malachi-1-14}
 
 ### Malachi 2
+
+[Open Malachi 2 on its own page](/bible/versions/kjv/text/malachi/2/)
 
 **[1](#malachi-2-1)** And now, O ye priests, this commandment is for you. {#malachi-2-1}
 
@@ -48180,6 +50114,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#malachi-2-17)** Ye have wearied the LORD with your words. Yet ye say, Wherein have we wearied him? When ye say, Every one that doeth evil is good in the sight of the LORD, and he delighteth in them; or, Where is the God of judgment? {#malachi-2-17}
 
 ### Malachi 3
+
+[Open Malachi 3 on its own page](/bible/versions/kjv/text/malachi/3/)
 
 **[1](#malachi-3-1)** Behold, I will send my messenger, and he shall prepare the way before me: and the LORD, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in: behold, he shall come, saith the LORD of hosts. {#malachi-3-1}
 
@@ -48219,6 +50155,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Malachi 4
 
+[Open Malachi 4 on its own page](/bible/versions/kjv/text/malachi/4/)
+
 **[1](#malachi-4-1)** For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the LORD of hosts, that it shall leave them neither root nor branch. {#malachi-4-1}
 
 **[2](#malachi-4-2)** But unto you that fear my name shall the Sun of righteousness arise with healing in his wings; and ye shall go forth, and grow up as calves of the stall. {#malachi-4-2}
@@ -48233,7 +50171,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Matthew
 
+[Open Matthew on its own page](/bible/versions/kjv/text/matthew/)
+
 ### Matthew 1
+
+[Open Matthew 1 on its own page](/bible/versions/kjv/text/matthew/1/)
 
 **[1](#matthew-1-1)** The book of the generation of Jesus Christ, the son of David, the son of Abraham. {#matthew-1-1}
 
@@ -48287,6 +50229,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 2
 
+[Open Matthew 2 on its own page](/bible/versions/kjv/text/matthew/2/)
+
 **[1](#matthew-2-1)** Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to Jerusalem, {#matthew-2-1}
 
 **[2](#matthew-2-2)** Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him. {#matthew-2-2}
@@ -48335,6 +50279,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 3
 
+[Open Matthew 3 on its own page](/bible/versions/kjv/text/matthew/3/)
+
 **[1](#matthew-3-1)** In those days came John the Baptist, preaching in the wilderness of Judaea, {#matthew-3-1}
 
 **[2](#matthew-3-2)** And saying, Repent ye: for the kingdom of heaven is at hand. {#matthew-3-2}
@@ -48370,6 +50316,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#matthew-3-17)** And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased. {#matthew-3-17}
 
 ### Matthew 4
+
+[Open Matthew 4 on its own page](/bible/versions/kjv/text/matthew/4/)
 
 **[1](#matthew-4-1)** Then was Jesus led up of the Spirit into the wilderness to be tempted of the devil. {#matthew-4-1}
 
@@ -48422,6 +50370,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#matthew-4-25)** And there followed him great multitudes of people from Galilee, and from Decapolis, and from Jerusalem, and from Judaea, and from beyond Jordan. {#matthew-4-25}
 
 ### Matthew 5
+
+[Open Matthew 5 on its own page](/bible/versions/kjv/text/matthew/5/)
 
 **[1](#matthew-5-1)** And seeing the multitudes, he went up into a mountain: and when he was set, his disciples came unto him: {#matthew-5-1}
 
@@ -48521,6 +50471,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 6
 
+[Open Matthew 6 on its own page](/bible/versions/kjv/text/matthew/6/)
+
 **[1](#matthew-6-1)** Take heed that ye do not your alms before men, to be seen of them: otherwise ye have no reward of your Father which is in heaven. {#matthew-6-1}
 
 **[2](#matthew-6-2)** Therefore when thou doest thine alms, do not sound a trumpet before thee, as the hypocrites do in the synagogues and in the streets, that they may have glory of men. Verily I say unto you, They have their reward. {#matthew-6-2}
@@ -48591,6 +50543,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 7
 
+[Open Matthew 7 on its own page](/bible/versions/kjv/text/matthew/7/)
+
 **[1](#matthew-7-1)** Judge not, that ye be not judged. {#matthew-7-1}
 
 **[2](#matthew-7-2)** For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again. {#matthew-7-2}
@@ -48650,6 +50604,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#matthew-7-29)** For he taught them as one having authority, and not as the scribes. {#matthew-7-29}
 
 ### Matthew 8
+
+[Open Matthew 8 on its own page](/bible/versions/kjv/text/matthew/8/)
 
 **[1](#matthew-8-1)** When he was come down from the mountain, great multitudes followed him. {#matthew-8-1}
 
@@ -48720,6 +50676,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[34](#matthew-8-34)** And, behold, the whole city came out to meet Jesus: and when they saw him, they besought him that he would depart out of their coasts. {#matthew-8-34}
 
 ### Matthew 9
+
+[Open Matthew 9 on its own page](/bible/versions/kjv/text/matthew/9/)
 
 **[1](#matthew-9-1)** And he entered into a ship, and passed over, and came into his own city. {#matthew-9-1}
 
@@ -48798,6 +50756,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[38](#matthew-9-38)** Pray ye therefore the Lord of the harvest, that he will send forth labourers into his harvest. {#matthew-9-38}
 
 ### Matthew 10
+
+[Open Matthew 10 on its own page](/bible/versions/kjv/text/matthew/10/)
 
 **[1](#matthew-10-1)** And when he had called unto him his twelve disciples, he gave them power against unclean spirits, to cast them out, and to heal all manner of sickness and all manner of disease. {#matthew-10-1}
 
@@ -48885,6 +50845,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 11
 
+[Open Matthew 11 on its own page](/bible/versions/kjv/text/matthew/11/)
+
 **[1](#matthew-11-1)** And it came to pass, when Jesus had made an end of commanding his twelve disciples, he departed thence to teach and to preach in their cities. {#matthew-11-1}
 
 **[2](#matthew-11-2)** Now when John had heard in the prison the works of Christ, he sent two of his disciples, {#matthew-11-2}
@@ -48946,6 +50908,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#matthew-11-30)** For my yoke is easy, and my burden is light. {#matthew-11-30}
 
 ### Matthew 12
+
+[Open Matthew 12 on its own page](/bible/versions/kjv/text/matthew/12/)
 
 **[1](#matthew-12-1)** At that time Jesus went on the sabbath day through the corn; and his disciples were an hungred, and began to pluck the ears of corn, and to eat. {#matthew-12-1}
 
@@ -49048,6 +51012,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[50](#matthew-12-50)** For whosoever shall do the will of my Father which is in heaven, the same is my brother, and sister, and mother. {#matthew-12-50}
 
 ### Matthew 13
+
+[Open Matthew 13 on its own page](/bible/versions/kjv/text/matthew/13/)
 
 **[1](#matthew-13-1)** The same day went Jesus out of the house, and sat by the sea side. {#matthew-13-1}
 
@@ -49167,6 +51133,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 14
 
+[Open Matthew 14 on its own page](/bible/versions/kjv/text/matthew/14/)
+
 **[1](#matthew-14-1)** At that time Herod the tetrarch heard of the fame of Jesus, {#matthew-14-1}
 
 **[2](#matthew-14-2)** And said unto his servants, This is John the Baptist; he is risen from the dead; and therefore mighty works do shew forth themselves in him. {#matthew-14-2}
@@ -49240,6 +51208,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[36](#matthew-14-36)** And besought him that they might only touch the hem of his garment: and as many as touched were made perfectly whole. {#matthew-14-36}
 
 ### Matthew 15
+
+[Open Matthew 15 on its own page](/bible/versions/kjv/text/matthew/15/)
 
 **[1](#matthew-15-1)** Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying, {#matthew-15-1}
 
@@ -49321,6 +51291,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 16
 
+[Open Matthew 16 on its own page](/bible/versions/kjv/text/matthew/16/)
+
 **[1](#matthew-16-1)** The Pharisees also with the Sadducees came, and tempting desired him that he would shew them a sign from heaven. {#matthew-16-1}
 
 **[2](#matthew-16-2)** He answered and said unto them, When it is evening, ye say, It will be fair weather: for the sky is red. {#matthew-16-2}
@@ -49379,6 +51351,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 17
 
+[Open Matthew 17 on its own page](/bible/versions/kjv/text/matthew/17/)
+
 **[1](#matthew-17-1)** And after six days Jesus taketh Peter, James, and John his brother, and bringeth them up into an high mountain apart, {#matthew-17-1}
 
 **[2](#matthew-17-2)** And was transfigured before them: and his face did shine as the sun, and his raiment was white as the light. {#matthew-17-2}
@@ -49434,6 +51408,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#matthew-17-27)** Notwithstanding, lest we should offend them, go thou to the sea, and cast an hook, and take up the fish that first cometh up; and when thou hast opened his mouth, thou shalt find a piece of money: that take, and give unto them for me and thee. {#matthew-17-27}
 
 ### Matthew 18
+
+[Open Matthew 18 on its own page](/bible/versions/kjv/text/matthew/18/)
 
 **[1](#matthew-18-1)** At the same time came the disciples unto Jesus, saying, Who is the greatest in the kingdom of heaven? {#matthew-18-1}
 
@@ -49507,6 +51483,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 19
 
+[Open Matthew 19 on its own page](/bible/versions/kjv/text/matthew/19/)
+
 **[1](#matthew-19-1)** And it came to pass, that when Jesus had finished these sayings, he departed from Galilee, and came into the coasts of Judaea beyond Jordan; {#matthew-19-1}
 
 **[2](#matthew-19-2)** And great multitudes followed him; and he healed them there. {#matthew-19-2}
@@ -49568,6 +51546,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#matthew-19-30)** But many that are first shall be last; and the last shall be first. {#matthew-19-30}
 
 ### Matthew 20
+
+[Open Matthew 20 on its own page](/bible/versions/kjv/text/matthew/20/)
 
 **[1](#matthew-20-1)** For the kingdom of heaven is like unto a man that is an householder, which went out early in the morning to hire labourers into his vineyard. {#matthew-20-1}
 
@@ -49638,6 +51618,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[34](#matthew-20-34)** So Jesus had compassion on them, and touched their eyes: and immediately their eyes received sight, and they followed him. {#matthew-20-34}
 
 ### Matthew 21
+
+[Open Matthew 21 on its own page](/bible/versions/kjv/text/matthew/21/)
 
 **[1](#matthew-21-1)** And when they drew nigh unto Jerusalem, and were come to Bethphage, unto the mount of Olives, then sent Jesus two disciples, {#matthew-21-1}
 
@@ -49733,6 +51715,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 22
 
+[Open Matthew 22 on its own page](/bible/versions/kjv/text/matthew/22/)
+
 **[1](#matthew-22-1)** And Jesus answered and spake unto them again by parables, and said, {#matthew-22-1}
 
 **[2](#matthew-22-2)** The kingdom of heaven is like unto a certain king, which made a marriage for his son, {#matthew-22-2}
@@ -49827,6 +51811,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 23
 
+[Open Matthew 23 on its own page](/bible/versions/kjv/text/matthew/23/)
+
 **[1](#matthew-23-1)** Then spake Jesus to the multitude, and to his disciples, {#matthew-23-1}
 
 **[2](#matthew-23-2)** Saying, The scribes and the Pharisees sit in Moses' seat: {#matthew-23-2}
@@ -49906,6 +51892,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[39](#matthew-23-39)** For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord. {#matthew-23-39}
 
 ### Matthew 24
+
+[Open Matthew 24 on its own page](/bible/versions/kjv/text/matthew/24/)
 
 **[1](#matthew-24-1)** And Jesus went out, and departed from the temple: and his disciples came to him for to shew him the buildings of the temple. {#matthew-24-1}
 
@@ -50011,6 +51999,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 25
 
+[Open Matthew 25 on its own page](/bible/versions/kjv/text/matthew/25/)
+
 **[1](#matthew-25-1)** Then shall the kingdom of heaven be likened unto ten virgins, which took their lamps, and went forth to meet the bridegroom. {#matthew-25-1}
 
 **[2](#matthew-25-2)** And five of them were wise, and five were foolish. {#matthew-25-2}
@@ -50104,6 +52094,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[46](#matthew-25-46)** And these shall go away into everlasting punishment: but the righteous into life eternal. {#matthew-25-46}
 
 ### Matthew 26
+
+[Open Matthew 26 on its own page](/bible/versions/kjv/text/matthew/26/)
 
 **[1](#matthew-26-1)** And it came to pass, when Jesus had finished all these sayings, he said unto his disciples, {#matthew-26-1}
 
@@ -50257,6 +52249,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 27
 
+[Open Matthew 27 on its own page](/bible/versions/kjv/text/matthew/27/)
+
 **[1](#matthew-27-1)** When the morning was come, all the chief priests and elders of the people took counsel against Jesus to put him to death: {#matthew-27-1}
 
 **[2](#matthew-27-2)** And when they had bound him, they led him away, and delivered him to Pontius Pilate the governor. {#matthew-27-2}
@@ -50391,6 +52385,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Matthew 28
 
+[Open Matthew 28 on its own page](/bible/versions/kjv/text/matthew/28/)
+
 **[1](#matthew-28-1)** In the end of the sabbath, as it began to dawn toward the first day of the week, came Mary Magdalene and the other Mary to see the sepulchre. {#matthew-28-1}
 
 **[2](#matthew-28-2)** And, behold, there was a great earthquake: for the angel of the Lord descended from heaven, and came and rolled back the stone from the door, and sat upon it. {#matthew-28-2}
@@ -50433,7 +52429,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Mark
 
+[Open Mark on its own page](/bible/versions/kjv/text/mark/)
+
 ### Mark 1
+
+[Open Mark 1 on its own page](/bible/versions/kjv/text/mark/1/)
 
 **[1](#mark-1-1)** The beginning of the gospel of Jesus Christ, the Son of God; {#mark-1-1}
 
@@ -50527,6 +52527,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Mark 2
 
+[Open Mark 2 on its own page](/bible/versions/kjv/text/mark/2/)
+
 **[1](#mark-2-1)** And again he entered into Capernaum after some days; and it was noised that he was in the house. {#mark-2-1}
 
 **[2](#mark-2-2)** And straightway many were gathered together, insomuch that there was no room to receive them, no, not so much as about the door: and he preached the word unto them. {#mark-2-2}
@@ -50584,6 +52586,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#mark-2-28)** Therefore the Son of man is Lord also of the sabbath. {#mark-2-28}
 
 ### Mark 3
+
+[Open Mark 3 on its own page](/bible/versions/kjv/text/mark/3/)
 
 **[1](#mark-3-1)** And he entered again into the synagogue; and there was a man there which had a withered hand. {#mark-3-1}
 
@@ -50656,6 +52660,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[35](#mark-3-35)** For whosoever shall do the will of God, the same is my brother, and my sister, and mother. {#mark-3-35}
 
 ### Mark 4
+
+[Open Mark 4 on its own page](/bible/versions/kjv/text/mark/4/)
 
 **[1](#mark-4-1)** And he began again to teach by the sea side: and there was gathered unto him a great multitude, so that he entered into a ship, and sat in the sea; and the whole multitude was by the sea on the land. {#mark-4-1}
 
@@ -50740,6 +52746,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[41](#mark-4-41)** And they feared exceedingly, and said one to another, What manner of man is this, that even the wind and the sea obey him? {#mark-4-41}
 
 ### Mark 5
+
+[Open Mark 5 on its own page](/bible/versions/kjv/text/mark/5/)
 
 **[1](#mark-5-1)** And they came over unto the other side of the sea, into the country of the Gadarenes. {#mark-5-1}
 
@@ -50828,6 +52836,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[43](#mark-5-43)** And he charged them straitly that no man should know it; and commanded that something should be given her to eat. {#mark-5-43}
 
 ### Mark 6
+
+[Open Mark 6 on its own page](/bible/versions/kjv/text/mark/6/)
 
 **[1](#mark-6-1)** And he went out from thence, and came into his own country; and his disciples follow him. {#mark-6-1}
 
@@ -50943,6 +52953,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Mark 7
 
+[Open Mark 7 on its own page](/bible/versions/kjv/text/mark/7/)
+
 **[1](#mark-7-1)** Then came together unto him the Pharisees, and certain of the scribes, which came from Jerusalem. {#mark-7-1}
 
 **[2](#mark-7-2)** And when they saw some of his disciples eat bread with defiled, that is to say, with unwashen, hands, they found fault. {#mark-7-2}
@@ -51018,6 +53030,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[37](#mark-7-37)** And were beyond measure astonished, saying, He hath done all things well: he maketh both the deaf to hear, and the dumb to speak. {#mark-7-37}
 
 ### Mark 8
+
+[Open Mark 8 on its own page](/bible/versions/kjv/text/mark/8/)
 
 **[1](#mark-8-1)** In those days the multitude being very great, and having nothing to eat, Jesus called his disciples unto him, and saith unto them, {#mark-8-1}
 
@@ -51096,6 +53110,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[38](#mark-8-38)** Whosoever therefore shall be ashamed of me and of my words in this adulterous and sinful generation; of him also shall the Son of man be ashamed, when he cometh in the glory of his Father with the holy angels. {#mark-8-38}
 
 ### Mark 9
+
+[Open Mark 9 on its own page](/bible/versions/kjv/text/mark/9/)
 
 **[1](#mark-9-1)** And he said unto them, Verily I say unto you, That there be some of them that stand here, which shall not taste of death, till they have seen the kingdom of God come with power. {#mark-9-1}
 
@@ -51198,6 +53214,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[50](#mark-9-50)** Salt is good: but if the salt have lost his saltness, wherewith will ye season it? Have salt in yourselves, and have peace one with another. {#mark-9-50}
 
 ### Mark 10
+
+[Open Mark 10 on its own page](/bible/versions/kjv/text/mark/10/)
 
 **[1](#mark-10-1)** And he arose from thence, and cometh into the coasts of Judaea by the farther side of Jordan: and the people resort unto him again; and, as he was wont, he taught them again. {#mark-10-1}
 
@@ -51305,6 +53323,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Mark 11
 
+[Open Mark 11 on its own page](/bible/versions/kjv/text/mark/11/)
+
 **[1](#mark-11-1)** And when they came nigh to Jerusalem, unto Bethphage and Bethany, at the mount of Olives, he sendeth forth two of his disciples, {#mark-11-1}
 
 **[2](#mark-11-2)** And saith unto them, Go your way into the village over against you: and as soon as ye be entered into it, ye shall find a colt tied, whereon never man sat; loose him, and bring him. {#mark-11-2}
@@ -51372,6 +53392,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#mark-11-33)** And they answered and said unto Jesus, We cannot tell. And Jesus answering saith unto them, Neither do I tell you by what authority I do these things. {#mark-11-33}
 
 ### Mark 12
+
+[Open Mark 12 on its own page](/bible/versions/kjv/text/mark/12/)
 
 **[1](#mark-12-1)** And he began to speak unto them by parables. A certain man planted a vineyard, and set an hedge about it, and digged a place for the winefat, and built a tower, and let it out to husbandmen, and went into a far country. {#mark-12-1}
 
@@ -51463,6 +53485,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Mark 13
 
+[Open Mark 13 on its own page](/bible/versions/kjv/text/mark/13/)
+
 **[1](#mark-13-1)** And as he went out of the temple, one of his disciples saith unto him, Master, see what manner of stones and what buildings are here! {#mark-13-1}
 
 **[2](#mark-13-2)** And Jesus answering said unto him, Seest thou these great buildings? there shall not be left one stone upon another, that shall not be thrown down. {#mark-13-2}
@@ -51538,6 +53562,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[37](#mark-13-37)** And what I say unto you I say unto all, Watch. {#mark-13-37}
 
 ### Mark 14
+
+[Open Mark 14 on its own page](/bible/versions/kjv/text/mark/14/)
 
 **[1](#mark-14-1)** After two days was the feast of the passover, and of unleavened bread: and the chief priests and the scribes sought how they might take him by craft, and put him to death. {#mark-14-1}
 
@@ -51685,6 +53711,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Mark 15
 
+[Open Mark 15 on its own page](/bible/versions/kjv/text/mark/15/)
+
 **[1](#mark-15-1)** And straightway in the morning the chief priests held a consultation with the elders and scribes and the whole council, and bound Jesus, and carried him away, and delivered him to Pilate. {#mark-15-1}
 
 **[2](#mark-15-2)** And Pilate asked him, Art thou the King of the Jews? And he answering said unto him, Thou sayest it. {#mark-15-2}
@@ -51781,6 +53809,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Mark 16
 
+[Open Mark 16 on its own page](/bible/versions/kjv/text/mark/16/)
+
 **[1](#mark-16-1)** And when the sabbath was past, Mary Magdalene, and Mary the mother of James, and Salome, had bought sweet spices, that they might come and anoint him. {#mark-16-1}
 
 **[2](#mark-16-2)** And very early in the morning the first day of the week, they came unto the sepulchre at the rising of the sun. {#mark-16-2}
@@ -51823,7 +53853,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Luke
 
+[Open Luke on its own page](/bible/versions/kjv/text/luke/)
+
 ### Luke 1
+
+[Open Luke 1 on its own page](/bible/versions/kjv/text/luke/1/)
 
 **[1](#luke-1-1)** Forasmuch as many have taken in hand to set forth in order a declaration of those things which are most surely believed among us, {#luke-1-1}
 
@@ -51987,6 +54021,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 2
 
+[Open Luke 2 on its own page](/bible/versions/kjv/text/luke/2/)
+
 **[1](#luke-2-1)** And it came to pass in those days, that there went out a decree from Caesar Augustus, that all the world should be taxed. {#luke-2-1}
 
 **[2](#luke-2-2)** (And this taxing was first made when Cyrenius was governor of Syria.) {#luke-2-2}
@@ -52093,6 +54129,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 3
 
+[Open Luke 3 on its own page](/bible/versions/kjv/text/luke/3/)
+
 **[1](#luke-3-1)** Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judaea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of Ituraea and of the region of Trachonitis, and Lysanias the tetrarch of Abilene, {#luke-3-1}
 
 **[2](#luke-3-2)** Annas and Caiaphas being the high priests, the word of God came unto John the son of Zacharias in the wilderness. {#luke-3-2}
@@ -52170,6 +54208,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[38](#luke-3-38)** Which was the son of Enos, which was the son of Seth, which was the son of Adam, which was the son of God. {#luke-3-38}
 
 ### Luke 4
+
+[Open Luke 4 on its own page](/bible/versions/kjv/text/luke/4/)
 
 **[1](#luke-4-1)** And Jesus being full of the Holy Ghost returned from Jordan, and was led by the Spirit into the wilderness, {#luke-4-1}
 
@@ -52261,6 +54301,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 5
 
+[Open Luke 5 on its own page](/bible/versions/kjv/text/luke/5/)
+
 **[1](#luke-5-1)** And it came to pass, that, as the people pressed upon him to hear the word of God, he stood by the lake of Gennesaret, {#luke-5-1}
 
 **[2](#luke-5-2)** And saw two ships standing by the lake: but the fishermen were gone out of them, and were washing their nets. {#luke-5-2}
@@ -52340,6 +54382,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[39](#luke-5-39)** No man also having drunk old wine straightway desireth new: for he saith, The old is better. {#luke-5-39}
 
 ### Luke 6
+
+[Open Luke 6 on its own page](/bible/versions/kjv/text/luke/6/)
 
 **[1](#luke-6-1)** And it came to pass on the second sabbath after the first, that he went through the corn fields; and his disciples plucked the ears of corn, and did eat, rubbing them in their hands. {#luke-6-1}
 
@@ -52440,6 +54484,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[49](#luke-6-49)** But he that heareth, and doeth not, is like a man that without a foundation built an house upon the earth; against which the stream did beat vehemently, and immediately it fell; and the ruin of that house was great. {#luke-6-49}
 
 ### Luke 7
+
+[Open Luke 7 on its own page](/bible/versions/kjv/text/luke/7/)
 
 **[1](#luke-7-1)** Now when he had ended all his sayings in the audience of the people, he entered into Capernaum. {#luke-7-1}
 
@@ -52542,6 +54588,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[50](#luke-7-50)** And he said to the woman, Thy faith hath saved thee; go in peace. {#luke-7-50}
 
 ### Luke 8
+
+[Open Luke 8 on its own page](/bible/versions/kjv/text/luke/8/)
 
 **[1](#luke-8-1)** And it came to pass afterward, that he went throughout every city and village, preaching and shewing the glad tidings of the kingdom of God: and the twelve were with him, {#luke-8-1}
 
@@ -52656,6 +54704,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[56](#luke-8-56)** And her parents were astonished: but he charged them that they should tell no man what was done. {#luke-8-56}
 
 ### Luke 9
+
+[Open Luke 9 on its own page](/bible/versions/kjv/text/luke/9/)
 
 **[1](#luke-9-1)** Then he called his twelve disciples together, and gave them power and authority over all devils, and to cure diseases. {#luke-9-1}
 
@@ -52783,6 +54833,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 10
 
+[Open Luke 10 on its own page](/bible/versions/kjv/text/luke/10/)
+
 **[1](#luke-10-1)** After these things the LORD appointed other seventy also, and sent them two and two before his face into every city and place, whither he himself would come. {#luke-10-1}
 
 **[2](#luke-10-2)** Therefore said he unto them, The harvest truly is great, but the labourers are few: pray ye therefore the Lord of the harvest, that he would send forth labourers into his harvest. {#luke-10-2}
@@ -52868,6 +54920,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[42](#luke-10-42)** But one thing is needful: and Mary hath chosen that good part, which shall not be taken away from her. {#luke-10-42}
 
 ### Luke 11
+
+[Open Luke 11 on its own page](/bible/versions/kjv/text/luke/11/)
 
 **[1](#luke-11-1)** And it came to pass, that, as he was praying in a certain place, when he ceased, one of his disciples said unto him, Lord, teach us to pray, as John also taught his disciples. {#luke-11-1}
 
@@ -52978,6 +55032,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[54](#luke-11-54)** Laying wait for him, and seeking to catch something out of his mouth, that they might accuse him. {#luke-11-54}
 
 ### Luke 12
+
+[Open Luke 12 on its own page](/bible/versions/kjv/text/luke/12/)
 
 **[1](#luke-12-1)** In the mean time, when there were gathered together an innumerable multitude of people, insomuch that they trode one upon another, he began to say unto his disciples first of all, Beware ye of the leaven of the Pharisees, which is hypocrisy. {#luke-12-1}
 
@@ -53099,6 +55155,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 13
 
+[Open Luke 13 on its own page](/bible/versions/kjv/text/luke/13/)
+
 **[1](#luke-13-1)** There were present at that season some that told him of the Galilaeans, whose blood Pilate had mingled with their sacrifices. {#luke-13-1}
 
 **[2](#luke-13-2)** And Jesus answering said unto them, Suppose ye that these Galilaeans were sinners above all the Galilaeans, because they suffered such things? {#luke-13-2}
@@ -53170,6 +55228,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[35](#luke-13-35)** Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord. {#luke-13-35}
 
 ### Luke 14
+
+[Open Luke 14 on its own page](/bible/versions/kjv/text/luke/14/)
 
 **[1](#luke-14-1)** And it came to pass, as he went into the house of one of the chief Pharisees to eat bread on the sabbath day, that they watched him. {#luke-14-1}
 
@@ -53243,6 +55303,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 15
 
+[Open Luke 15 on its own page](/bible/versions/kjv/text/luke/15/)
+
 **[1](#luke-15-1)** Then drew near unto him all the publicans and sinners for to hear him. {#luke-15-1}
 
 **[2](#luke-15-2)** And the Pharisees and scribes murmured, saying, This man receiveth sinners, and eateth with them. {#luke-15-2}
@@ -53309,6 +55371,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 16
 
+[Open Luke 16 on its own page](/bible/versions/kjv/text/luke/16/)
+
 **[1](#luke-16-1)** And he said also unto his disciples, There was a certain rich man, which had a steward; and the same was accused unto him that he had wasted his goods. {#luke-16-1}
 
 **[2](#luke-16-2)** And he called him, and said unto him, How is it that I hear this of thee? give an account of thy stewardship; for thou mayest be no longer steward. {#luke-16-2}
@@ -53372,6 +55436,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[31](#luke-16-31)** And he said unto him, If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead. {#luke-16-31}
 
 ### Luke 17
+
+[Open Luke 17 on its own page](/bible/versions/kjv/text/luke/17/)
 
 **[1](#luke-17-1)** Then said he unto the disciples, It is impossible but that offences will come: but woe unto him, through whom they come! {#luke-17-1}
 
@@ -53448,6 +55514,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[37](#luke-17-37)** And they answered and said unto him, Where, Lord? And he said unto them, Wheresoever the body is, thither will the eagles be gathered together. {#luke-17-37}
 
 ### Luke 18
+
+[Open Luke 18 on its own page](/bible/versions/kjv/text/luke/18/)
 
 **[1](#luke-18-1)** And he spake a parable unto them to this end, that men ought always to pray, and not to faint; {#luke-18-1}
 
@@ -53536,6 +55604,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[43](#luke-18-43)** And immediately he received his sight, and followed him, glorifying God: and all the people, when they saw it, gave praise unto God. {#luke-18-43}
 
 ### Luke 19
+
+[Open Luke 19 on its own page](/bible/versions/kjv/text/luke/19/)
 
 **[1](#luke-19-1)** And Jesus entered and passed through Jericho. {#luke-19-1}
 
@@ -53635,6 +55705,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 20
 
+[Open Luke 20 on its own page](/bible/versions/kjv/text/luke/20/)
+
 **[1](#luke-20-1)** And it came to pass, that on one of those days, as he taught the people in the temple, and preached the gospel, the chief priests and the scribes came upon him with the elders, {#luke-20-1}
 
 **[2](#luke-20-2)** And spake unto him, saying, Tell us, by what authority doest thou these things? or who is he that gave thee this authority? {#luke-20-2}
@@ -53731,6 +55803,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 21
 
+[Open Luke 21 on its own page](/bible/versions/kjv/text/luke/21/)
+
 **[1](#luke-21-1)** And he looked up, and saw the rich men casting their gifts into the treasury. {#luke-21-1}
 
 **[2](#luke-21-2)** And he saw also a certain poor widow casting in thither two mites. {#luke-21-2}
@@ -53808,6 +55882,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[38](#luke-21-38)** And all the people came early in the morning to him in the temple, for to hear him. {#luke-21-38}
 
 ### Luke 22
+
+[Open Luke 22 on its own page](/bible/versions/kjv/text/luke/22/)
 
 **[1](#luke-22-1)** Now the feast of unleavened bread drew nigh, which is called the Passover. {#luke-22-1}
 
@@ -53953,6 +56029,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 23
 
+[Open Luke 23 on its own page](/bible/versions/kjv/text/luke/23/)
+
 **[1](#luke-23-1)** And the whole multitude of them arose, and led him unto Pilate. {#luke-23-1}
 
 **[2](#luke-23-2)** And they began to accuse him, saying, We found this fellow perverting the nation, and forbidding to give tribute to Caesar, saying that he himself is Christ a King. {#luke-23-2}
@@ -54067,6 +56145,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Luke 24
 
+[Open Luke 24 on its own page](/bible/versions/kjv/text/luke/24/)
+
 **[1](#luke-24-1)** Now upon the first day of the week, very early in the morning, they came unto the sepulchre, bringing the spices which they had prepared, and certain others with them. {#luke-24-1}
 
 **[2](#luke-24-2)** And they found the stone rolled away from the sepulchre. {#luke-24-2}
@@ -54175,7 +56255,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## John
 
+[Open John on its own page](/bible/versions/kjv/text/john/)
+
 ### John 1
+
+[Open John 1 on its own page](/bible/versions/kjv/text/john/1/)
 
 **[1](#john-1-1)** In the beginning was the Word, and the Word was with God, and the Word was God. {#john-1-1}
 
@@ -54281,6 +56365,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 2
 
+[Open John 2 on its own page](/bible/versions/kjv/text/john/2/)
+
 **[1](#john-2-1)** And the third day there was a marriage in Cana of Galilee; and the mother of Jesus was there: {#john-2-1}
 
 **[2](#john-2-2)** And both Jesus was called, and his disciples, to the marriage. {#john-2-2}
@@ -54332,6 +56418,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#john-2-25)** And needed not that any should testify of man: for he knew what was in man. {#john-2-25}
 
 ### John 3
+
+[Open John 3 on its own page](/bible/versions/kjv/text/john/3/)
 
 **[1](#john-3-1)** There was a man of the Pharisees, named Nicodemus, a ruler of the Jews: {#john-3-1}
 
@@ -54406,6 +56494,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[36](#john-3-36)** He that believeth on the Son hath everlasting life: and he that believeth not the Son shall not see life; but the wrath of God abideth on him. {#john-3-36}
 
 ### John 4
+
+[Open John 4 on its own page](/bible/versions/kjv/text/john/4/)
 
 **[1](#john-4-1)** When therefore the LORD knew how the Pharisees had heard that Jesus made and baptized more disciples than John, {#john-4-1}
 
@@ -54517,6 +56607,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 5
 
+[Open John 5 on its own page](/bible/versions/kjv/text/john/5/)
+
 **[1](#john-5-1)** After this there was a feast of the Jews; and Jesus went up to Jerusalem. {#john-5-1}
 
 **[2](#john-5-2)** Now there is at Jerusalem by the sheep market a pool, which is called in the Hebrew tongue Bethesda, having five porches. {#john-5-2}
@@ -54612,6 +56704,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[47](#john-5-47)** But if ye believe not his writings, how shall ye believe my words? {#john-5-47}
 
 ### John 6
+
+[Open John 6 on its own page](/bible/versions/kjv/text/john/6/)
 
 **[1](#john-6-1)** After these things Jesus went over the sea of Galilee, which is the sea of Tiberias. {#john-6-1}
 
@@ -54757,6 +56851,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 7
 
+[Open John 7 on its own page](/bible/versions/kjv/text/john/7/)
+
 **[1](#john-7-1)** After these things Jesus walked in Galilee: for he would not walk in Jewry, because the Jews sought to kill him. {#john-7-1}
 
 **[2](#john-7-2)** Now the Jews' feast of tabernacles was at hand. {#john-7-2}
@@ -54864,6 +56960,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[53](#john-7-53)** And every man went unto his own house. {#john-7-53}
 
 ### John 8
+
+[Open John 8 on its own page](/bible/versions/kjv/text/john/8/)
 
 **[1](#john-8-1)** Jesus went unto the mount of Olives. {#john-8-1}
 
@@ -54985,6 +57083,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 9
 
+[Open John 9 on its own page](/bible/versions/kjv/text/john/9/)
+
 **[1](#john-9-1)** And as Jesus passed by, he saw a man which was blind from his birth. {#john-9-1}
 
 **[2](#john-9-2)** And his disciples asked him, saying, Master, who did sin, this man, or his parents, that he was born blind? {#john-9-2}
@@ -55068,6 +57168,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[41](#john-9-41)** Jesus said unto them, If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth. {#john-9-41}
 
 ### John 10
+
+[Open John 10 on its own page](/bible/versions/kjv/text/john/10/)
 
 **[1](#john-10-1)** Verily, verily, I say unto you, He that entereth not by the door into the sheepfold, but climbeth up some other way, the same is a thief and a robber. {#john-10-1}
 
@@ -55154,6 +57256,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[42](#john-10-42)** And many believed on him there. {#john-10-42}
 
 ### John 11
+
+[Open John 11 on its own page](/bible/versions/kjv/text/john/11/)
 
 **[1](#john-11-1)** Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha. {#john-11-1}
 
@@ -55271,6 +57375,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 12
 
+[Open John 12 on its own page](/bible/versions/kjv/text/john/12/)
+
 **[1](#john-12-1)** Then Jesus six days before the passover came to Bethany, where Lazarus was, which had been dead, whom he raised from the dead. {#john-12-1}
 
 **[2](#john-12-2)** There they made him a supper; and Martha served: but Lazarus was one of them that sat at the table with him. {#john-12-2}
@@ -55373,6 +57479,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 13
 
+[Open John 13 on its own page](/bible/versions/kjv/text/john/13/)
+
 **[1](#john-13-1)** Now before the feast of the passover, when Jesus knew that his hour was come that he should depart out of this world unto the Father, having loved his own which were in the world, he loved them unto the end. {#john-13-1}
 
 **[2](#john-13-2)** And supper being ended, the devil having now put into the heart of Judas Iscariot, Simon's son, to betray him; {#john-13-2}
@@ -55451,6 +57559,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 14
 
+[Open John 14 on its own page](/bible/versions/kjv/text/john/14/)
+
 **[1](#john-14-1)** Let not your heart be troubled: ye believe in God, believe also in me. {#john-14-1}
 
 **[2](#john-14-2)** In my Father's house are many mansions: if it were not so, I would have told you. I go to prepare a place for you. {#john-14-2}
@@ -55515,6 +57625,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 15
 
+[Open John 15 on its own page](/bible/versions/kjv/text/john/15/)
+
 **[1](#john-15-1)** I am the true vine, and my Father is the husbandman. {#john-15-1}
 
 **[2](#john-15-2)** Every branch in me that beareth not fruit he taketh away: and every branch that beareth fruit, he purgeth it, that it may bring forth more fruit. {#john-15-2}
@@ -55570,6 +57682,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#john-15-27)** And ye also shall bear witness, because ye have been with me from the beginning. {#john-15-27}
 
 ### John 16
+
+[Open John 16 on its own page](/bible/versions/kjv/text/john/16/)
 
 **[1](#john-16-1)** These things have I spoken unto you, that ye should not be offended. {#john-16-1}
 
@@ -55639,6 +57753,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 17
 
+[Open John 17 on its own page](/bible/versions/kjv/text/john/17/)
+
 **[1](#john-17-1)** These words spake Jesus, and lifted up his eyes to heaven, and said, Father, the hour is come; glorify thy Son, that thy Son also may glorify thee: {#john-17-1}
 
 **[2](#john-17-2)** As thou hast given him power over all flesh, that he should give eternal life to as many as thou hast given him. {#john-17-2}
@@ -55692,6 +57808,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[26](#john-17-26)** And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them. {#john-17-26}
 
 ### John 18
+
+[Open John 18 on its own page](/bible/versions/kjv/text/john/18/)
 
 **[1](#john-18-1)** When Jesus had spoken these words, he went forth with his disciples over the brook Cedron, where was a garden, into the which he entered, and his disciples. {#john-18-1}
 
@@ -55774,6 +57892,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[40](#john-18-40)** Then cried they all again, saying, Not this man, but Barabbas. Now Barabbas was a robber. {#john-18-40}
 
 ### John 19
+
+[Open John 19 on its own page](/bible/versions/kjv/text/john/19/)
 
 **[1](#john-19-1)** Then Pilate therefore took Jesus, and scourged him. {#john-19-1}
 
@@ -55861,6 +57981,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 20
 
+[Open John 20 on its own page](/bible/versions/kjv/text/john/20/)
+
 **[1](#john-20-1)** The first day of the week cometh Mary Magdalene early, when it was yet dark, unto the sepulchre, and seeth the stone taken away from the sepulchre. {#john-20-1}
 
 **[2](#john-20-2)** Then she runneth, and cometh to Simon Peter, and to the other disciple, whom Jesus loved, and saith unto them, They have taken away the LORD out of the sepulchre, and we know not where they have laid him. {#john-20-2}
@@ -55925,6 +58047,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### John 21
 
+[Open John 21 on its own page](/bible/versions/kjv/text/john/21/)
+
 **[1](#john-21-1)** After these things Jesus shewed himself again to the disciples at the sea of Tiberias; and on this wise shewed he himself. {#john-21-1}
 
 **[2](#john-21-2)** There were together Simon Peter, and Thomas called Didymus, and Nathanael of Cana in Galilee, and the sons of Zebedee, and two other of his disciples. {#john-21-2}
@@ -55977,7 +58101,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Acts
 
+[Open Acts on its own page](/bible/versions/kjv/text/acts/)
+
 ### Acts 1
+
+[Open Acts 1 on its own page](/bible/versions/kjv/text/acts/1/)
 
 **[1](#acts-1-1)** The former treatise have I made, O Theophilus, of all that Jesus began both to do and teach, {#acts-1-1}
 
@@ -56032,6 +58160,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[26](#acts-1-26)** And they gave forth their lots; and the lot fell upon Matthias; and he was numbered with the eleven apostles. {#acts-1-26}
 
 ### Acts 2
+
+[Open Acts 2 on its own page](/bible/versions/kjv/text/acts/2/)
 
 **[1](#acts-2-1)** And when the day of Pentecost was fully come, they were all with one accord in one place. {#acts-2-1}
 
@@ -56129,6 +58259,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 3
 
+[Open Acts 3 on its own page](/bible/versions/kjv/text/acts/3/)
+
 **[1](#acts-3-1)** Now Peter and John went up together into the temple at the hour of prayer, being the ninth hour. {#acts-3-1}
 
 **[2](#acts-3-2)** And a certain man lame from his mother's womb was carried, whom they laid daily at the gate of the temple which is called Beautiful, to ask alms of them that entered into the temple; {#acts-3-2}
@@ -56182,6 +58314,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[26](#acts-3-26)** Unto you first God, having raised up his Son Jesus, sent him to bless you, in turning away every one of you from his iniquities. {#acts-3-26}
 
 ### Acts 4
+
+[Open Acts 4 on its own page](/bible/versions/kjv/text/acts/4/)
 
 **[1](#acts-4-1)** And as they spake unto the people, the priests, and the captain of the temple, and the Sadducees, came upon them, {#acts-4-1}
 
@@ -56258,6 +58392,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[37](#acts-4-37)** Having land, sold it, and brought the money, and laid it at the apostles' feet. {#acts-4-37}
 
 ### Acts 5
+
+[Open Acts 5 on its own page](/bible/versions/kjv/text/acts/5/)
 
 **[1](#acts-5-1)** But a certain man named Ananias, with Sapphira his wife, sold a possession, {#acts-5-1}
 
@@ -56345,6 +58481,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 6
 
+[Open Acts 6 on its own page](/bible/versions/kjv/text/acts/6/)
+
 **[1](#acts-6-1)** And in those days, when the number of the disciples was multiplied, there arose a murmuring of the Grecians against the Hebrews, because their widows were neglected in the daily ministration. {#acts-6-1}
 
 **[2](#acts-6-2)** Then the twelve called the multitude of the disciples unto them, and said, It is not reason that we should leave the word of God, and serve tables. {#acts-6-2}
@@ -56376,6 +58514,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#acts-6-15)** And all that sat in the council, looking stedfastly on him, saw his face as it had been the face of an angel. {#acts-6-15}
 
 ### Acts 7
+
+[Open Acts 7 on its own page](/bible/versions/kjv/text/acts/7/)
 
 **[1](#acts-7-1)** Then said the high priest, Are these things so? {#acts-7-1}
 
@@ -56499,6 +58639,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 8
 
+[Open Acts 8 on its own page](/bible/versions/kjv/text/acts/8/)
+
 **[1](#acts-8-1)** And Saul was consenting unto his death. And at that time there was a great persecution against the church which was at Jerusalem; and they were all scattered abroad throughout the regions of Judaea and Samaria, except the apostles. {#acts-8-1}
 
 **[2](#acts-8-2)** And devout men carried Stephen to his burial, and made great lamentation over him. {#acts-8-2}
@@ -56580,6 +58722,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[40](#acts-8-40)** But Philip was found at Azotus: and passing through he preached in all the cities, till he came to Caesarea. {#acts-8-40}
 
 ### Acts 9
+
+[Open Acts 9 on its own page](/bible/versions/kjv/text/acts/9/)
 
 **[1](#acts-9-1)** And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest, {#acts-9-1}
 
@@ -56668,6 +58812,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[43](#acts-9-43)** And it came to pass, that he tarried many days in Joppa with one Simon a tanner. {#acts-9-43}
 
 ### Acts 10
+
+[Open Acts 10 on its own page](/bible/versions/kjv/text/acts/10/)
 
 **[1](#acts-10-1)** There was a certain man in Caesarea called Cornelius, a centurion of the band called the Italian band, {#acts-10-1}
 
@@ -56767,6 +58913,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 11
 
+[Open Acts 11 on its own page](/bible/versions/kjv/text/acts/11/)
+
 **[1](#acts-11-1)** And the apostles and brethren that were in Judaea heard that the Gentiles had also received the word of God. {#acts-11-1}
 
 **[2](#acts-11-2)** And when Peter was come up to Jerusalem, they that were of the circumcision contended with him, {#acts-11-2}
@@ -56829,6 +58977,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 12
 
+[Open Acts 12 on its own page](/bible/versions/kjv/text/acts/12/)
+
 **[1](#acts-12-1)** Now about that time Herod the king stretched forth his hands to vex certain of the church. {#acts-12-1}
 
 **[2](#acts-12-2)** And he killed James the brother of John with the sword. {#acts-12-2}
@@ -56880,6 +59030,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#acts-12-25)** And Barnabas and Saul returned from Jerusalem, when they had fulfilled their ministry, and took with them John, whose surname was Mark. {#acts-12-25}
 
 ### Acts 13
+
+[Open Acts 13 on its own page](/bible/versions/kjv/text/acts/13/)
 
 **[1](#acts-13-1)** Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul. {#acts-13-1}
 
@@ -56987,6 +59139,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 14
 
+[Open Acts 14 on its own page](/bible/versions/kjv/text/acts/14/)
+
 **[1](#acts-14-1)** And it came to pass in Iconium, that they went both together into the synagogue of the Jews, and so spake, that a great multitude both of the Jews and also of the Greeks believed. {#acts-14-1}
 
 **[2](#acts-14-2)** But the unbelieving Jews stirred up the Gentiles, and made their minds evil affected against the brethren. {#acts-14-2}
@@ -57044,6 +59198,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#acts-14-28)** And there they abode long time with the disciples. {#acts-14-28}
 
 ### Acts 15
+
+[Open Acts 15 on its own page](/bible/versions/kjv/text/acts/15/)
 
 **[1](#acts-15-1)** And certain men which came down from Judaea taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved. {#acts-15-1}
 
@@ -57129,6 +59285,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 16
 
+[Open Acts 16 on its own page](/bible/versions/kjv/text/acts/16/)
+
 **[1](#acts-16-1)** Then came he to Derbe and Lystra: and, behold, a certain disciple was there, named Timotheus, the son of a certain woman, which was a Jewess, and believed; but his father was a Greek: {#acts-16-1}
 
 **[2](#acts-16-2)** Which was well reported of by the brethren that were at Lystra and Iconium. {#acts-16-2}
@@ -57211,6 +59369,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 17
 
+[Open Acts 17 on its own page](/bible/versions/kjv/text/acts/17/)
+
 **[1](#acts-17-1)** Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where was a synagogue of the Jews: {#acts-17-1}
 
 **[2](#acts-17-2)** And Paul, as his manner was, went in unto them, and three sabbath days reasoned with them out of the scriptures, {#acts-17-2}
@@ -57281,6 +59441,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 18
 
+[Open Acts 18 on its own page](/bible/versions/kjv/text/acts/18/)
+
 **[1](#acts-18-1)** After these things Paul departed from Athens, and came to Corinth; {#acts-18-1}
 
 **[2](#acts-18-2)** And found a certain Jew named Aquila, born in Pontus, lately come from Italy, with his wife Priscilla; (because that Claudius had commanded all Jews to depart from Rome:) and came unto them. {#acts-18-2}
@@ -57338,6 +59500,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#acts-18-28)** For he mightily convinced the Jews, and that publickly, shewing by the scriptures that Jesus was Christ. {#acts-18-28}
 
 ### Acts 19
+
+[Open Acts 19 on its own page](/bible/versions/kjv/text/acts/19/)
 
 **[1](#acts-19-1)** And it came to pass, that, while Apollos was at Corinth, Paul having passed through the upper coasts came to Ephesus: and finding certain disciples, {#acts-19-1}
 
@@ -57423,6 +59587,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 20
 
+[Open Acts 20 on its own page](/bible/versions/kjv/text/acts/20/)
+
 **[1](#acts-20-1)** And after the uproar was ceased, Paul called unto him the disciples, and embraced them, and departed for to go into Macedonia. {#acts-20-1}
 
 **[2](#acts-20-2)** And when he had gone over those parts, and had given them much exhortation, he came into Greece, {#acts-20-2}
@@ -57500,6 +59666,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[38](#acts-20-38)** Sorrowing most of all for the words which he spake, that they should see his face no more. And they accompanied him unto the ship. {#acts-20-38}
 
 ### Acts 21
+
+[Open Acts 21 on its own page](/bible/versions/kjv/text/acts/21/)
 
 **[1](#acts-21-1)** And it came to pass, that after we were gotten from them, and had launched, we came with a straight course unto Coos, and the day following unto Rhodes, and from thence unto Patara: {#acts-21-1}
 
@@ -57583,6 +59751,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 22
 
+[Open Acts 22 on its own page](/bible/versions/kjv/text/acts/22/)
+
 **[1](#acts-22-1)** Men, brethren, and fathers, hear ye my defence which I make now unto you. {#acts-22-1}
 
 **[2](#acts-22-2)** (And when they heard that he spake in the Hebrew tongue to them, they kept the more silence: and he saith,) {#acts-22-2}
@@ -57644,6 +59814,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[30](#acts-22-30)** On the morrow, because he would have known the certainty wherefore he was accused of the Jews, he loosed him from his bands, and commanded the chief priests and all their council to appear, and brought Paul down, and set him before them. {#acts-22-30}
 
 ### Acts 23
+
+[Open Acts 23 on its own page](/bible/versions/kjv/text/acts/23/)
 
 **[1](#acts-23-1)** And Paul, earnestly beholding the council, said, Men and brethren, I have lived in all good conscience before God until this day. {#acts-23-1}
 
@@ -57717,6 +59889,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 24
 
+[Open Acts 24 on its own page](/bible/versions/kjv/text/acts/24/)
+
 **[1](#acts-24-1)** And after five days Ananias the high priest descended with the elders, and with a certain orator named Tertullus, who informed the governor against Paul. {#acts-24-1}
 
 **[2](#acts-24-2)** And when he was called forth, Tertullus began to accuse him, saying, Seeing that by thee we enjoy great quietness, and that very worthy deeds are done unto this nation by thy providence, {#acts-24-2}
@@ -57773,6 +59947,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 25
 
+[Open Acts 25 on its own page](/bible/versions/kjv/text/acts/25/)
+
 **[1](#acts-25-1)** Now when Festus was come into the province, after three days he ascended from Caesarea to Jerusalem. {#acts-25-1}
 
 **[2](#acts-25-2)** Then the high priest and the chief of the Jews informed him against Paul, and besought him, {#acts-25-2}
@@ -57828,6 +60004,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#acts-25-27)** For it seemeth to me unreasonable to send a prisoner, and not withal to signify the crimes laid against him. {#acts-25-27}
 
 ### Acts 26
+
+[Open Acts 26 on its own page](/bible/versions/kjv/text/acts/26/)
 
 **[1](#acts-26-1)** Then Agrippa said unto Paul, Thou art permitted to speak for thyself. Then Paul stretched forth the hand, and answered for himself: {#acts-26-1}
 
@@ -57894,6 +60072,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[32](#acts-26-32)** Then said Agrippa unto Festus, This man might have been set at liberty, if he had not appealed unto Caesar. {#acts-26-32}
 
 ### Acts 27
+
+[Open Acts 27 on its own page](/bible/versions/kjv/text/acts/27/)
 
 **[1](#acts-27-1)** And when it was determined that we should sail into Italy, they delivered Paul and certain other prisoners unto one named Julius, a centurion of Augustus' band. {#acts-27-1}
 
@@ -57985,6 +60165,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Acts 28
 
+[Open Acts 28 on its own page](/bible/versions/kjv/text/acts/28/)
+
 **[1](#acts-28-1)** And when they were escaped, then they knew that the island was called Melita. {#acts-28-1}
 
 **[2](#acts-28-2)** And the barbarous people shewed us no little kindness: for they kindled a fire, and received us every one, because of the present rain, and because of the cold. {#acts-28-2}
@@ -58049,7 +60231,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Romans
 
+[Open Romans on its own page](/bible/versions/kjv/text/romans/)
+
 ### Romans 1
+
+[Open Romans 1 on its own page](/bible/versions/kjv/text/romans/1/)
 
 **[1](#romans-1-1)** Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God, {#romans-1-1}
 
@@ -58117,6 +60303,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Romans 2
 
+[Open Romans 2 on its own page](/bible/versions/kjv/text/romans/2/)
+
 **[1](#romans-2-1)** Therefore thou art inexcusable, O man, whosoever thou art that judgest: for wherein thou judgest another, thou condemnest thyself; for thou that judgest doest the same things. {#romans-2-1}
 
 **[2](#romans-2-2)** But we are sure that the judgment of God is according to truth against them which commit such things. {#romans-2-2}
@@ -58176,6 +60364,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#romans-2-29)** But he is a Jew, which is one inwardly; and circumcision is that of the heart, in the spirit, and not in the letter; whose praise is not of men, but of God. {#romans-2-29}
 
 ### Romans 3
+
+[Open Romans 3 on its own page](/bible/versions/kjv/text/romans/3/)
 
 **[1](#romans-3-1)** What advantage then hath the Jew? or what profit is there of circumcision? {#romans-3-1}
 
@@ -58241,6 +60431,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Romans 4
 
+[Open Romans 4 on its own page](/bible/versions/kjv/text/romans/4/)
+
 **[1](#romans-4-1)** What shall we say then that Abraham our father, as pertaining to the flesh, hath found? {#romans-4-1}
 
 **[2](#romans-4-2)** For if Abraham were justified by works, he hath whereof to glory; but not before God. {#romans-4-2}
@@ -58293,6 +60485,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Romans 5
 
+[Open Romans 5 on its own page](/bible/versions/kjv/text/romans/5/)
+
 **[1](#romans-5-1)** Therefore being justified by faith, we have peace with God through our Lord Jesus Christ: {#romans-5-1}
 
 **[2](#romans-5-2)** By whom also we have access by faith into this grace wherein we stand, and rejoice in hope of the glory of God. {#romans-5-2}
@@ -58336,6 +60530,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#romans-5-21)** That as sin hath reigned unto death, even so might grace reign through righteousness unto eternal life by Jesus Christ our Lord. {#romans-5-21}
 
 ### Romans 6
+
+[Open Romans 6 on its own page](/bible/versions/kjv/text/romans/6/)
 
 **[1](#romans-6-1)** What shall we say then? Shall we continue in sin, that grace may abound? {#romans-6-1}
 
@@ -58384,6 +60580,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#romans-6-23)** For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord. {#romans-6-23}
 
 ### Romans 7
+
+[Open Romans 7 on its own page](/bible/versions/kjv/text/romans/7/)
 
 **[1](#romans-7-1)** Know ye not, brethren, (for I speak to them that know the law,) how that the law hath dominion over a man as long as he liveth? {#romans-7-1}
 
@@ -58436,6 +60634,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[25](#romans-7-25)** I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin. {#romans-7-25}
 
 ### Romans 8
+
+[Open Romans 8 on its own page](/bible/versions/kjv/text/romans/8/)
 
 **[1](#romans-8-1)** There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit. {#romans-8-1}
 
@@ -58517,6 +60717,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Romans 9
 
+[Open Romans 9 on its own page](/bible/versions/kjv/text/romans/9/)
+
 **[1](#romans-9-1)** I say the truth in Christ, I lie not, my conscience also bearing me witness in the Holy Ghost, {#romans-9-1}
 
 **[2](#romans-9-2)** That I have great heaviness and continual sorrow in my heart. {#romans-9-2}
@@ -58585,6 +60787,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Romans 10
 
+[Open Romans 10 on its own page](/bible/versions/kjv/text/romans/10/)
+
 **[1](#romans-10-1)** Brethren, my heart's desire and prayer to God for Israel is, that they might be saved. {#romans-10-1}
 
 **[2](#romans-10-2)** For I bear them record that they have a zeal of God, but not according to knowledge. {#romans-10-2}
@@ -58628,6 +60832,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#romans-10-21)** But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people. {#romans-10-21}
 
 ### Romans 11
+
+[Open Romans 11 on its own page](/bible/versions/kjv/text/romans/11/)
 
 **[1](#romans-11-1)** I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin. {#romans-11-1}
 
@@ -58703,6 +60909,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Romans 12
 
+[Open Romans 12 on its own page](/bible/versions/kjv/text/romans/12/)
+
 **[1](#romans-12-1)** I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service. {#romans-12-1}
 
 **[2](#romans-12-2)** And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God. {#romans-12-2}
@@ -58747,6 +60955,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Romans 13
 
+[Open Romans 13 on its own page](/bible/versions/kjv/text/romans/13/)
+
 **[1](#romans-13-1)** Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God. {#romans-13-1}
 
 **[2](#romans-13-2)** Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation. {#romans-13-2}
@@ -58776,6 +60986,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#romans-13-14)** But put ye on the Lord Jesus Christ, and make not provision for the flesh, to fulfil the lusts thereof. {#romans-13-14}
 
 ### Romans 14
+
+[Open Romans 14 on its own page](/bible/versions/kjv/text/romans/14/)
 
 **[1](#romans-14-1)** Him that is weak in the faith receive ye, but not to doubtful disputations. {#romans-14-1}
 
@@ -58824,6 +61036,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#romans-14-23)** And he that doubteth is damned if he eat, because he eateth not of faith: for whatsoever is not of faith is sin. {#romans-14-23}
 
 ### Romans 15
+
+[Open Romans 15 on its own page](/bible/versions/kjv/text/romans/15/)
 
 **[1](#romans-15-1)** We then that are strong ought to bear the infirmities of the weak, and not to please ourselves. {#romans-15-1}
 
@@ -58893,6 +61107,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Romans 16
 
+[Open Romans 16 on its own page](/bible/versions/kjv/text/romans/16/)
+
 **[1](#romans-16-1)** I commend unto you Phebe our sister, which is a servant of the church which is at Cenchrea: {#romans-16-1}
 
 **[2](#romans-16-2)** That ye receive her in the Lord, as becometh saints, and that ye assist her in whatsoever business she hath need of you: for she hath been a succourer of many, and of myself also. {#romans-16-2}
@@ -58949,7 +61165,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 1 Corinthians
 
+[Open 1 Corinthians on its own page](/bible/versions/kjv/text/1-corinthians/)
+
 ### 1 Corinthians 1
+
+[Open 1 Corinthians 1 on its own page](/bible/versions/kjv/text/1-corinthians/1/)
 
 **[1](#1-corinthians-1-1)** Paul, called to be an apostle of Jesus Christ through the will of God, and Sosthenes our brother, {#1-corinthians-1-1}
 
@@ -59015,6 +61235,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Corinthians 2
 
+[Open 1 Corinthians 2 on its own page](/bible/versions/kjv/text/1-corinthians/2/)
+
 **[1](#1-corinthians-2-1)** And I, brethren, when I came to you, came not with excellency of speech or of wisdom, declaring unto you the testimony of God. {#1-corinthians-2-1}
 
 **[2](#1-corinthians-2-2)** For I determined not to know any thing among you, save Jesus Christ, and him crucified. {#1-corinthians-2-2}
@@ -59048,6 +61270,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#1-corinthians-2-16)** For who hath known the mind of the Lord, that he may instruct him? But we have the mind of Christ. {#1-corinthians-2-16}
 
 ### 1 Corinthians 3
+
+[Open 1 Corinthians 3 on its own page](/bible/versions/kjv/text/1-corinthians/3/)
 
 **[1](#1-corinthians-3-1)** And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ. {#1-corinthians-3-1}
 
@@ -59097,6 +61321,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Corinthians 4
 
+[Open 1 Corinthians 4 on its own page](/bible/versions/kjv/text/1-corinthians/4/)
+
 **[1](#1-corinthians-4-1)** Let a man so account of us, as of the ministers of Christ, and stewards of the mysteries of God. {#1-corinthians-4-1}
 
 **[2](#1-corinthians-4-2)** Moreover it is required in stewards, that a man be found faithful. {#1-corinthians-4-2}
@@ -59141,6 +61367,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Corinthians 5
 
+[Open 1 Corinthians 5 on its own page](/bible/versions/kjv/text/1-corinthians/5/)
+
 **[1](#1-corinthians-5-1)** It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father's wife. {#1-corinthians-5-1}
 
 **[2](#1-corinthians-5-2)** And ye are puffed up, and have not rather mourned, that he that hath done this deed might be taken away from among you. {#1-corinthians-5-2}
@@ -59168,6 +61396,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#1-corinthians-5-13)** But them that are without God judgeth. Therefore put away from among yourselves that wicked person. {#1-corinthians-5-13}
 
 ### 1 Corinthians 6
+
+[Open 1 Corinthians 6 on its own page](/bible/versions/kjv/text/1-corinthians/6/)
 
 **[1](#1-corinthians-6-1)** Dare any of you, having a matter against another, go to law before the unjust, and not before the saints? {#1-corinthians-6-1}
 
@@ -59210,6 +61440,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#1-corinthians-6-20)** For ye are bought with a price: therefore glorify God in your body, and in your spirit, which are God's. {#1-corinthians-6-20}
 
 ### 1 Corinthians 7
+
+[Open 1 Corinthians 7 on its own page](/bible/versions/kjv/text/1-corinthians/7/)
 
 **[1](#1-corinthians-7-1)** Now concerning the things whereof ye wrote unto me: It is good for a man not to touch a woman. {#1-corinthians-7-1}
 
@@ -59293,6 +61525,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Corinthians 8
 
+[Open 1 Corinthians 8 on its own page](/bible/versions/kjv/text/1-corinthians/8/)
+
 **[1](#1-corinthians-8-1)** Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth. {#1-corinthians-8-1}
 
 **[2](#1-corinthians-8-2)** And if any man think that he knoweth any thing, he knoweth nothing yet as he ought to know. {#1-corinthians-8-2}
@@ -59320,6 +61554,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#1-corinthians-8-13)** Wherefore, if meat make my brother to offend, I will eat no flesh while the world standeth, lest I make my brother to offend. {#1-corinthians-8-13}
 
 ### 1 Corinthians 9
+
+[Open 1 Corinthians 9 on its own page](/bible/versions/kjv/text/1-corinthians/9/)
 
 **[1](#1-corinthians-9-1)** Am I not an apostle? am I not free? have I not seen Jesus Christ our Lord? are not ye my work in the Lord? {#1-corinthians-9-1}
 
@@ -59376,6 +61612,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#1-corinthians-9-27)** But I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway. {#1-corinthians-9-27}
 
 ### 1 Corinthians 10
+
+[Open 1 Corinthians 10 on its own page](/bible/versions/kjv/text/1-corinthians/10/)
 
 **[1](#1-corinthians-10-1)** Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea; {#1-corinthians-10-1}
 
@@ -59444,6 +61682,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[33](#1-corinthians-10-33)** Even as I please all men in all things, not seeking mine own profit, but the profit of many, that they may be saved. {#1-corinthians-10-33}
 
 ### 1 Corinthians 11
+
+[Open 1 Corinthians 11 on its own page](/bible/versions/kjv/text/1-corinthians/11/)
 
 **[1](#1-corinthians-11-1)** Be ye followers of me, even as I also am of Christ. {#1-corinthians-11-1}
 
@@ -59515,6 +61755,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Corinthians 12
 
+[Open 1 Corinthians 12 on its own page](/bible/versions/kjv/text/1-corinthians/12/)
+
 **[1](#1-corinthians-12-1)** Now concerning spiritual gifts, brethren, I would not have you ignorant. {#1-corinthians-12-1}
 
 **[2](#1-corinthians-12-2)** Ye know that ye were Gentiles, carried away unto these dumb idols, even as ye were led. {#1-corinthians-12-2}
@@ -59579,6 +61821,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Corinthians 13
 
+[Open 1 Corinthians 13 on its own page](/bible/versions/kjv/text/1-corinthians/13/)
+
 **[1](#1-corinthians-13-1)** Though I speak with the tongues of men and of angels, and have not charity, I am become as sounding brass, or a tinkling cymbal. {#1-corinthians-13-1}
 
 **[2](#1-corinthians-13-2)** And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing. {#1-corinthians-13-2}
@@ -59606,6 +61850,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#1-corinthians-13-13)** And now abideth faith, hope, charity, these three; but the greatest of these is charity. {#1-corinthians-13-13}
 
 ### 1 Corinthians 14
+
+[Open 1 Corinthians 14 on its own page](/bible/versions/kjv/text/1-corinthians/14/)
 
 **[1](#1-corinthians-14-1)** Follow after charity, and desire spiritual gifts, but rather that ye may prophesy. {#1-corinthians-14-1}
 
@@ -59688,6 +61934,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[40](#1-corinthians-14-40)** Let all things be done decently and in order. {#1-corinthians-14-40}
 
 ### 1 Corinthians 15
+
+[Open 1 Corinthians 15 on its own page](/bible/versions/kjv/text/1-corinthians/15/)
 
 **[1](#1-corinthians-15-1)** Moreover, brethren, I declare unto you the gospel which I preached unto you, which also ye have received, and wherein ye stand; {#1-corinthians-15-1}
 
@@ -59807,6 +62055,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Corinthians 16
 
+[Open 1 Corinthians 16 on its own page](/bible/versions/kjv/text/1-corinthians/16/)
+
 **[1](#1-corinthians-16-1)** Now concerning the collection for the saints, as I have given order to the churches of Galatia, even so do ye. {#1-corinthians-16-1}
 
 **[2](#1-corinthians-16-2)** Upon the first day of the week let every one of you lay by him in store, as God hath prospered him, that there be no gatherings when I come. {#1-corinthians-16-2}
@@ -59857,7 +62107,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 2 Corinthians
 
+[Open 2 Corinthians on its own page](/bible/versions/kjv/text/2-corinthians/)
+
 ### 2 Corinthians 1
+
+[Open 2 Corinthians 1 on its own page](/bible/versions/kjv/text/2-corinthians/1/)
 
 **[1](#2-corinthians-1-1)** Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother, unto the church of God which is at Corinth, with all the saints which are in all Achaia: {#2-corinthians-1-1}
 
@@ -59909,6 +62163,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Corinthians 2
 
+[Open 2 Corinthians 2 on its own page](/bible/versions/kjv/text/2-corinthians/2/)
+
 **[1](#2-corinthians-2-1)** But I determined this with myself, that I would not come again to you in heaviness. {#2-corinthians-2-1}
 
 **[2](#2-corinthians-2-2)** For if I make you sorry, who is he then that maketh me glad, but the same which is made sorry by me? {#2-corinthians-2-2}
@@ -59944,6 +62200,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#2-corinthians-2-17)** For we are not as many, which corrupt the word of God: but as of sincerity, but as of God, in the sight of God speak we in Christ. {#2-corinthians-2-17}
 
 ### 2 Corinthians 3
+
+[Open 2 Corinthians 3 on its own page](/bible/versions/kjv/text/2-corinthians/3/)
 
 **[1](#2-corinthians-3-1)** Do we begin again to commend ourselves? or need we, as some others, epistles of commendation to you, or letters of commendation from you? {#2-corinthians-3-1}
 
@@ -59983,6 +62241,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Corinthians 4
 
+[Open 2 Corinthians 4 on its own page](/bible/versions/kjv/text/2-corinthians/4/)
+
 **[1](#2-corinthians-4-1)** Therefore seeing we have this ministry, as we have received mercy, we faint not; {#2-corinthians-4-1}
 
 **[2](#2-corinthians-4-2)** But have renounced the hidden things of dishonesty, not walking in craftiness, nor handling the word of God deceitfully; but by manifestation of the truth commending ourselves to every man's conscience in the sight of God. {#2-corinthians-4-2}
@@ -60020,6 +62280,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#2-corinthians-4-18)** While we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal. {#2-corinthians-4-18}
 
 ### 2 Corinthians 5
+
+[Open 2 Corinthians 5 on its own page](/bible/versions/kjv/text/2-corinthians/5/)
 
 **[1](#2-corinthians-5-1)** For we know that if our earthly house of this tabernacle were dissolved, we have a building of God, an house not made with hands, eternal in the heavens. {#2-corinthians-5-1}
 
@@ -60065,6 +62327,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Corinthians 6
 
+[Open 2 Corinthians 6 on its own page](/bible/versions/kjv/text/2-corinthians/6/)
+
 **[1](#2-corinthians-6-1)** We then, as workers together with him, beseech you also that ye receive not the grace of God in vain. {#2-corinthians-6-1}
 
 **[2](#2-corinthians-6-2)** (For he saith, I have heard thee in a time accepted, and in the day of salvation have I succoured thee: behold, now is the accepted time; behold, now is the day of salvation.) {#2-corinthians-6-2}
@@ -60103,6 +62367,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Corinthians 7
 
+[Open 2 Corinthians 7 on its own page](/bible/versions/kjv/text/2-corinthians/7/)
+
 **[1](#2-corinthians-7-1)** Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God. {#2-corinthians-7-1}
 
 **[2](#2-corinthians-7-2)** Receive us; we have wronged no man, we have corrupted no man, we have defrauded no man. {#2-corinthians-7-2}
@@ -60136,6 +62402,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#2-corinthians-7-16)** I rejoice therefore that I have confidence in you in all things. {#2-corinthians-7-16}
 
 ### 2 Corinthians 8
+
+[Open 2 Corinthians 8 on its own page](/bible/versions/kjv/text/2-corinthians/8/)
 
 **[1](#2-corinthians-8-1)** Moreover, brethren, we do you to wit of the grace of God bestowed on the churches of Macedonia; {#2-corinthians-8-1}
 
@@ -60187,6 +62455,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Corinthians 9
 
+[Open 2 Corinthians 9 on its own page](/bible/versions/kjv/text/2-corinthians/9/)
+
 **[1](#2-corinthians-9-1)** For as touching the ministering to the saints, it is superfluous for me to write to you: {#2-corinthians-9-1}
 
 **[2](#2-corinthians-9-2)** For I know the forwardness of your mind, for which I boast of you to them of Macedonia, that Achaia was ready a year ago; and your zeal hath provoked very many. {#2-corinthians-9-2}
@@ -60218,6 +62488,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#2-corinthians-9-15)** Thanks be unto God for his unspeakable gift. {#2-corinthians-9-15}
 
 ### 2 Corinthians 10
+
+[Open 2 Corinthians 10 on its own page](/bible/versions/kjv/text/2-corinthians/10/)
 
 **[1](#2-corinthians-10-1)** Now I Paul myself beseech you by the meekness and gentleness of Christ, who in presence am base among you, but being absent am bold toward you: {#2-corinthians-10-1}
 
@@ -60256,6 +62528,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#2-corinthians-10-18)** For not he that commendeth himself is approved, but whom the Lord commendeth. {#2-corinthians-10-18}
 
 ### 2 Corinthians 11
+
+[Open 2 Corinthians 11 on its own page](/bible/versions/kjv/text/2-corinthians/11/)
 
 **[1](#2-corinthians-11-1)** Would to God ye could bear with me a little in my folly: and indeed bear with me. {#2-corinthians-11-1}
 
@@ -60325,6 +62599,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Corinthians 12
 
+[Open 2 Corinthians 12 on its own page](/bible/versions/kjv/text/2-corinthians/12/)
+
 **[1](#2-corinthians-12-1)** It is not expedient for me doubtless to glory. I will come to visions and revelations of the Lord. {#2-corinthians-12-1}
 
 **[2](#2-corinthians-12-2)** I knew a man in Christ above fourteen years ago, (whether in the body, I cannot tell; or whether out of the body, I cannot tell: God knoweth;) such an one caught up to the third heaven. {#2-corinthians-12-2}
@@ -60369,6 +62645,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Corinthians 13
 
+[Open 2 Corinthians 13 on its own page](/bible/versions/kjv/text/2-corinthians/13/)
+
 **[1](#2-corinthians-13-1)** This is the third time I am coming to you. In the mouth of two or three witnesses shall every word be established. {#2-corinthians-13-1}
 
 **[2](#2-corinthians-13-2)** I told you before, and foretell you, as if I were present, the second time; and being absent now I write to them which heretofore have sinned, and to all other, that, if I come again, I will not spare: {#2-corinthians-13-2}
@@ -60399,7 +62677,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Galatians
 
+[Open Galatians on its own page](/bible/versions/kjv/text/galatians/)
+
 ### Galatians 1
+
+[Open Galatians 1 on its own page](/bible/versions/kjv/text/galatians/1/)
 
 **[1](#galatians-1-1)** Paul, an apostle, (not of men, neither by man, but by Jesus Christ, and God the Father, who raised him from the dead;) {#galatians-1-1}
 
@@ -60451,6 +62733,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Galatians 2
 
+[Open Galatians 2 on its own page](/bible/versions/kjv/text/galatians/2/)
+
 **[1](#galatians-2-1)** Then fourteen years after I went up again to Jerusalem with Barnabas, and took Titus with me also. {#galatians-2-1}
 
 **[2](#galatians-2-2)** And I went up by revelation, and communicated unto them that gospel which I preach among the Gentiles, but privately to them which were of reputation, lest by any means I should run, or had run, in vain. {#galatians-2-2}
@@ -60494,6 +62778,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#galatians-2-21)** I do not frustrate the grace of God: for if righteousness come by the law, then Christ is dead in vain. {#galatians-2-21}
 
 ### Galatians 3
+
+[Open Galatians 3 on its own page](/bible/versions/kjv/text/galatians/3/)
 
 **[1](#galatians-3-1)** O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you? {#galatians-3-1}
 
@@ -60554,6 +62840,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[29](#galatians-3-29)** And if ye be Christ's, then are ye Abraham's seed, and heirs according to the promise. {#galatians-3-29}
 
 ### Galatians 4
+
+[Open Galatians 4 on its own page](/bible/versions/kjv/text/galatians/4/)
 
 **[1](#galatians-4-1)** Now I say, That the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all; {#galatians-4-1}
 
@@ -60619,6 +62907,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Galatians 5
 
+[Open Galatians 5 on its own page](/bible/versions/kjv/text/galatians/5/)
+
 **[1](#galatians-5-1)** Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage. {#galatians-5-1}
 
 **[2](#galatians-5-2)** Behold, I Paul say unto you, that if ye be circumcised, Christ shall profit you nothing. {#galatians-5-2}
@@ -60673,6 +62963,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Galatians 6
 
+[Open Galatians 6 on its own page](/bible/versions/kjv/text/galatians/6/)
+
 **[1](#galatians-6-1)** Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted. {#galatians-6-1}
 
 **[2](#galatians-6-2)** Bear ye one another's burdens, and so fulfil the law of Christ. {#galatians-6-2}
@@ -60711,7 +63003,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Ephesians
 
+[Open Ephesians on its own page](/bible/versions/kjv/text/ephesians/)
+
 ### Ephesians 1
+
+[Open Ephesians 1 on its own page](/bible/versions/kjv/text/ephesians/1/)
 
 **[1](#ephesians-1-1)** Paul, an apostle of Jesus Christ by the will of God, to the saints which are at Ephesus, and to the faithful in Christ Jesus: {#ephesians-1-1}
 
@@ -60761,6 +63057,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ephesians 2
 
+[Open Ephesians 2 on its own page](/bible/versions/kjv/text/ephesians/2/)
+
 **[1](#ephesians-2-1)** And you hath he quickened, who were dead in trespasses and sins; {#ephesians-2-1}
 
 **[2](#ephesians-2-2)** Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience: {#ephesians-2-2}
@@ -60807,6 +63105,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ephesians 3
 
+[Open Ephesians 3 on its own page](/bible/versions/kjv/text/ephesians/3/)
+
 **[1](#ephesians-3-1)** For this cause I Paul, the prisoner of Jesus Christ for you Gentiles, {#ephesians-3-1}
 
 **[2](#ephesians-3-2)** If ye have heard of the dispensation of the grace of God which is given me to you-ward: {#ephesians-3-2}
@@ -60850,6 +63150,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#ephesians-3-21)** Unto him be glory in the church by Christ Jesus throughout all ages, world without end. Amen. {#ephesians-3-21}
 
 ### Ephesians 4
+
+[Open Ephesians 4 on its own page](/bible/versions/kjv/text/ephesians/4/)
 
 **[1](#ephesians-4-1)** I therefore, the prisoner of the Lord, beseech you that ye walk worthy of the vocation wherewith ye are called, {#ephesians-4-1}
 
@@ -60916,6 +63218,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[32](#ephesians-4-32)** And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you. {#ephesians-4-32}
 
 ### Ephesians 5
+
+[Open Ephesians 5 on its own page](/bible/versions/kjv/text/ephesians/5/)
 
 **[1](#ephesians-5-1)** Be ye therefore followers of God, as dear children; {#ephesians-5-1}
 
@@ -60985,6 +63289,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Ephesians 6
 
+[Open Ephesians 6 on its own page](/bible/versions/kjv/text/ephesians/6/)
+
 **[1](#ephesians-6-1)** Children, obey your parents in the Lord: for this is right. {#ephesians-6-1}
 
 **[2](#ephesians-6-2)** Honour thy father and mother; which is the first commandment with promise; {#ephesians-6-2}
@@ -61035,7 +63341,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Philippians
 
+[Open Philippians on its own page](/bible/versions/kjv/text/philippians/)
+
 ### Philippians 1
+
+[Open Philippians 1 on its own page](/bible/versions/kjv/text/philippians/1/)
 
 **[1](#philippians-1-1)** Paul and Timotheus, the servants of Jesus Christ, to all the saints in Christ Jesus which are at Philippi, with the bishops and deacons: {#philippians-1-1}
 
@@ -61099,6 +63409,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Philippians 2
 
+[Open Philippians 2 on its own page](/bible/versions/kjv/text/philippians/2/)
+
 **[1](#philippians-2-1)** If there be therefore any consolation in Christ, if any comfort of love, if any fellowship of the Spirit, if any bowels and mercies, {#philippians-2-1}
 
 **[2](#philippians-2-2)** Fulfil ye my joy, that ye be likeminded, having the same love, being of one accord, of one mind. {#philippians-2-2}
@@ -61161,6 +63473,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Philippians 3
 
+[Open Philippians 3 on its own page](/bible/versions/kjv/text/philippians/3/)
+
 **[1](#philippians-3-1)** Finally, my brethren, rejoice in the Lord. To write the same things to you, to me indeed is not grievous, but for you it is safe. {#philippians-3-1}
 
 **[2](#philippians-3-2)** Beware of dogs, beware of evil workers, beware of the concision. {#philippians-3-2}
@@ -61204,6 +63518,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#philippians-3-21)** Who shall change our vile body, that it may be fashioned like unto his glorious body, according to the working whereby he is able even to subdue all things unto himself. {#philippians-3-21}
 
 ### Philippians 4
+
+[Open Philippians 4 on its own page](/bible/versions/kjv/text/philippians/4/)
 
 **[1](#philippians-4-1)** Therefore, my brethren dearly beloved and longed for, my joy and crown, so stand fast in the Lord, my dearly beloved. {#philippians-4-1}
 
@@ -61253,7 +63569,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Colossians
 
+[Open Colossians on its own page](/bible/versions/kjv/text/colossians/)
+
 ### Colossians 1
+
+[Open Colossians 1 on its own page](/bible/versions/kjv/text/colossians/1/)
 
 **[1](#colossians-1-1)** Paul, an apostle of Jesus Christ by the will of God, and Timotheus our brother, {#colossians-1-1}
 
@@ -61315,6 +63635,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Colossians 2
 
+[Open Colossians 2 on its own page](/bible/versions/kjv/text/colossians/2/)
+
 **[1](#colossians-2-1)** For I would that ye knew what great conflict I have for you, and for them at Laodicea, and for as many as have not seen my face in the flesh; {#colossians-2-1}
 
 **[2](#colossians-2-2)** That their hearts might be comforted, being knit together in love, and unto all riches of the full assurance of understanding, to the acknowledgement of the mystery of God, and of the Father, and of Christ; {#colossians-2-2}
@@ -61362,6 +63684,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[23](#colossians-2-23)** Which things have indeed a shew of wisdom in will worship, and humility, and neglecting of the body; not in any honour to the satisfying of the flesh. {#colossians-2-23}
 
 ### Colossians 3
+
+[Open Colossians 3 on its own page](/bible/versions/kjv/text/colossians/3/)
 
 **[1](#colossians-3-1)** If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God. {#colossians-3-1}
 
@@ -61415,6 +63739,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Colossians 4
 
+[Open Colossians 4 on its own page](/bible/versions/kjv/text/colossians/4/)
+
 **[1](#colossians-4-1)** Masters, give unto your servants that which is just and equal; knowing that ye also have a Master in heaven. {#colossians-4-1}
 
 **[2](#colossians-4-2)** Continue in prayer, and watch in the same with thanksgiving; {#colossians-4-2}
@@ -61453,7 +63779,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 1 Thessalonians
 
+[Open 1 Thessalonians on its own page](/bible/versions/kjv/text/1-thessalonians/)
+
 ### 1 Thessalonians 1
+
+[Open 1 Thessalonians 1 on its own page](/bible/versions/kjv/text/1-thessalonians/1/)
 
 **[1](#1-thessalonians-1-1)** Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians which is in God the Father and in the Lord Jesus Christ: Grace be unto you, and peace, from God our Father, and the Lord Jesus Christ. {#1-thessalonians-1-1}
 
@@ -61476,6 +63806,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#1-thessalonians-1-10)** And to wait for his Son from heaven, whom he raised from the dead, even Jesus, which delivered us from the wrath to come. {#1-thessalonians-1-10}
 
 ### 1 Thessalonians 2
+
+[Open 1 Thessalonians 2 on its own page](/bible/versions/kjv/text/1-thessalonians/2/)
 
 **[1](#1-thessalonians-2-1)** For yourselves, brethren, know our entrance in unto you, that it was not in vain: {#1-thessalonians-2-1}
 
@@ -61519,6 +63851,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Thessalonians 3
 
+[Open 1 Thessalonians 3 on its own page](/bible/versions/kjv/text/1-thessalonians/3/)
+
 **[1](#1-thessalonians-3-1)** Wherefore when we could no longer forbear, we thought it good to be left at Athens alone; {#1-thessalonians-3-1}
 
 **[2](#1-thessalonians-3-2)** And sent Timotheus, our brother, and minister of God, and our fellowlabourer in the gospel of Christ, to establish you, and to comfort you concerning your faith: {#1-thessalonians-3-2}
@@ -61546,6 +63880,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#1-thessalonians-3-13)** To the end he may stablish your hearts unblameable in holiness before God, even our Father, at the coming of our Lord Jesus Christ with all his saints. {#1-thessalonians-3-13}
 
 ### 1 Thessalonians 4
+
+[Open 1 Thessalonians 4 on its own page](/bible/versions/kjv/text/1-thessalonians/4/)
 
 **[1](#1-thessalonians-4-1)** Furthermore then we beseech you, brethren, and exhort you by the Lord Jesus, that as ye have received of us how ye ought to walk and to please God, so ye would abound more and more. {#1-thessalonians-4-1}
 
@@ -61584,6 +63920,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#1-thessalonians-4-18)** Wherefore comfort one another with these words. {#1-thessalonians-4-18}
 
 ### 1 Thessalonians 5
+
+[Open 1 Thessalonians 5 on its own page](/bible/versions/kjv/text/1-thessalonians/5/)
 
 **[1](#1-thessalonians-5-1)** But of the times and the seasons, brethren, ye have no need that I write unto you. {#1-thessalonians-5-1}
 
@@ -61643,7 +63981,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 2 Thessalonians
 
+[Open 2 Thessalonians on its own page](/bible/versions/kjv/text/2-thessalonians/)
+
 ### 2 Thessalonians 1
+
+[Open 2 Thessalonians 1 on its own page](/bible/versions/kjv/text/2-thessalonians/1/)
 
 **[1](#2-thessalonians-1-1)** Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians in God our Father and the Lord Jesus Christ: {#2-thessalonians-1-1}
 
@@ -61670,6 +64012,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[12](#2-thessalonians-1-12)** That the name of our Lord Jesus Christ may be glorified in you, and ye in him, according to the grace of our God and the Lord Jesus Christ. {#2-thessalonians-1-12}
 
 ### 2 Thessalonians 2
+
+[Open 2 Thessalonians 2 on its own page](/bible/versions/kjv/text/2-thessalonians/2/)
 
 **[1](#2-thessalonians-2-1)** Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him, {#2-thessalonians-2-1}
 
@@ -61706,6 +64050,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#2-thessalonians-2-17)** Comfort your hearts, and stablish you in every good word and work. {#2-thessalonians-2-17}
 
 ### 2 Thessalonians 3
+
+[Open 2 Thessalonians 3 on its own page](/bible/versions/kjv/text/2-thessalonians/3/)
 
 **[1](#2-thessalonians-3-1)** Finally, brethren, pray for us, that the word of the Lord may have free course, and be glorified, even as it is with you: {#2-thessalonians-3-1}
 
@@ -61745,7 +64091,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 1 Timothy
 
+[Open 1 Timothy on its own page](/bible/versions/kjv/text/1-timothy/)
+
 ### 1 Timothy 1
+
+[Open 1 Timothy 1 on its own page](/bible/versions/kjv/text/1-timothy/1/)
 
 **[1](#1-timothy-1-1)** Paul, an apostle of Jesus Christ by the commandment of God our Saviour, and Lord Jesus Christ, which is our hope; {#1-timothy-1-1}
 
@@ -61789,6 +64139,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Timothy 2
 
+[Open 1 Timothy 2 on its own page](/bible/versions/kjv/text/1-timothy/2/)
+
 **[1](#1-timothy-2-1)** I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men; {#1-timothy-2-1}
 
 **[2](#1-timothy-2-2)** For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty. {#1-timothy-2-2}
@@ -61820,6 +64172,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#1-timothy-2-15)** Notwithstanding she shall be saved in childbearing, if they continue in faith and charity and holiness with sobriety. {#1-timothy-2-15}
 
 ### 1 Timothy 3
+
+[Open 1 Timothy 3 on its own page](/bible/versions/kjv/text/1-timothy/3/)
 
 **[1](#1-timothy-3-1)** This is a true saying, If a man desire the office of a bishop, he desireth a good work. {#1-timothy-3-1}
 
@@ -61855,6 +64209,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Timothy 4
 
+[Open 1 Timothy 4 on its own page](/bible/versions/kjv/text/1-timothy/4/)
+
 **[1](#1-timothy-4-1)** Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils; {#1-timothy-4-1}
 
 **[2](#1-timothy-4-2)** Speaking lies in hypocrisy; having their conscience seared with a hot iron; {#1-timothy-4-2}
@@ -61888,6 +64244,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[16](#1-timothy-4-16)** Take heed unto thyself, and unto the doctrine; continue in them: for in doing this thou shalt both save thyself, and them that hear thee. {#1-timothy-4-16}
 
 ### 1 Timothy 5
+
+[Open 1 Timothy 5 on its own page](/bible/versions/kjv/text/1-timothy/5/)
 
 **[1](#1-timothy-5-1)** Rebuke not an elder, but intreat him as a father; and the younger men as brethren; {#1-timothy-5-1}
 
@@ -61941,6 +64299,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Timothy 6
 
+[Open 1 Timothy 6 on its own page](/bible/versions/kjv/text/1-timothy/6/)
+
 **[1](#1-timothy-6-1)** Let as many servants as are under the yoke count their own masters worthy of all honour, that the name of God and his doctrine be not blasphemed. {#1-timothy-6-1}
 
 **[2](#1-timothy-6-2)** And they that have believing masters, let them not despise them, because they are brethren; but rather do them service, because they are faithful and beloved, partakers of the benefit. These things teach and exhort. {#1-timothy-6-2}
@@ -61985,7 +64345,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 2 Timothy
 
+[Open 2 Timothy on its own page](/bible/versions/kjv/text/2-timothy/)
+
 ### 2 Timothy 1
+
+[Open 2 Timothy 1 on its own page](/bible/versions/kjv/text/2-timothy/1/)
 
 **[1](#2-timothy-1-1)** Paul, an apostle of Jesus Christ by the will of God, according to the promise of life which is in Christ Jesus, {#2-timothy-1-1}
 
@@ -62024,6 +64388,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#2-timothy-1-18)** The Lord grant unto him that he may find mercy of the Lord in that day: and in how many things he ministered unto me at Ephesus, thou knowest very well. {#2-timothy-1-18}
 
 ### 2 Timothy 2
+
+[Open 2 Timothy 2 on its own page](/bible/versions/kjv/text/2-timothy/2/)
 
 **[1](#2-timothy-2-1)** Thou therefore, my son, be strong in the grace that is in Christ Jesus. {#2-timothy-2-1}
 
@@ -62079,6 +64445,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Timothy 3
 
+[Open 2 Timothy 3 on its own page](/bible/versions/kjv/text/2-timothy/3/)
+
 **[1](#2-timothy-3-1)** This know also, that in the last days perilous times shall come. {#2-timothy-3-1}
 
 **[2](#2-timothy-3-2)** For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy, {#2-timothy-3-2}
@@ -62114,6 +64482,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#2-timothy-3-17)** That the man of God may be perfect, throughly furnished unto all good works. {#2-timothy-3-17}
 
 ### 2 Timothy 4
+
+[Open 2 Timothy 4 on its own page](/bible/versions/kjv/text/2-timothy/4/)
 
 **[1](#2-timothy-4-1)** I charge thee therefore before God, and the Lord Jesus Christ, who shall judge the quick and the dead at his appearing and his kingdom; {#2-timothy-4-1}
 
@@ -62161,7 +64531,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Titus
 
+[Open Titus on its own page](/bible/versions/kjv/text/titus/)
+
 ### Titus 1
+
+[Open Titus 1 on its own page](/bible/versions/kjv/text/titus/1/)
 
 **[1](#titus-1-1)** Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God's elect, and the acknowledging of the truth which is after godliness; {#titus-1-1}
 
@@ -62197,6 +64571,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Titus 2
 
+[Open Titus 2 on its own page](/bible/versions/kjv/text/titus/2/)
+
 **[1](#titus-2-1)** But speak thou the things which become sound doctrine: {#titus-2-1}
 
 **[2](#titus-2-2)** That the aged men be sober, grave, temperate, sound in faith, in charity, in patience. {#titus-2-2}
@@ -62228,6 +64604,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#titus-2-15)** These things speak, and exhort, and rebuke with all authority. Let no man despise thee. {#titus-2-15}
 
 ### Titus 3
+
+[Open Titus 3 on its own page](/bible/versions/kjv/text/titus/3/)
 
 **[1](#titus-3-1)** Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work, {#titus-3-1}
 
@@ -62261,7 +64639,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Philemon
 
+[Open Philemon on its own page](/bible/versions/kjv/text/philemon/)
+
 ### Philemon 1
+
+[Open Philemon 1 on its own page](/bible/versions/kjv/text/philemon/1/)
 
 **[1](#philemon-1-1)** Paul, a prisoner of Jesus Christ, and Timothy our brother, unto Philemon our dearly beloved, and fellowlabourer, {#philemon-1-1}
 
@@ -62315,7 +64697,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Hebrews
 
+[Open Hebrews on its own page](/bible/versions/kjv/text/hebrews/)
+
 ### Hebrews 1
+
+[Open Hebrews 1 on its own page](/bible/versions/kjv/text/hebrews/1/)
 
 **[1](#hebrews-1-1)** God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets, {#hebrews-1-1}
 
@@ -62346,6 +64732,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#hebrews-1-14)** Are they not all ministering spirits, sent forth to minister for them who shall be heirs of salvation? {#hebrews-1-14}
 
 ### Hebrews 2
+
+[Open Hebrews 2 on its own page](/bible/versions/kjv/text/hebrews/2/)
 
 **[1](#hebrews-2-1)** Therefore we ought to give the more earnest heed to the things which we have heard, lest at any time we should let them slip. {#hebrews-2-1}
 
@@ -62384,6 +64772,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#hebrews-2-18)** For in that he himself hath suffered being tempted, he is able to succour them that are tempted. {#hebrews-2-18}
 
 ### Hebrews 3
+
+[Open Hebrews 3 on its own page](/bible/versions/kjv/text/hebrews/3/)
 
 **[1](#hebrews-3-1)** Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus; {#hebrews-3-1}
 
@@ -62425,6 +64815,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hebrews 4
 
+[Open Hebrews 4 on its own page](/bible/versions/kjv/text/hebrews/4/)
+
 **[1](#hebrews-4-1)** Let us therefore fear, lest, a promise being left us of entering into his rest, any of you should seem to come short of it. {#hebrews-4-1}
 
 **[2](#hebrews-4-2)** For unto us was the gospel preached, as well as unto them: but the word preached did not profit them, not being mixed with faith in them that heard it. {#hebrews-4-2}
@@ -62459,6 +64851,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hebrews 5
 
+[Open Hebrews 5 on its own page](/bible/versions/kjv/text/hebrews/5/)
+
 **[1](#hebrews-5-1)** For every high priest taken from among men is ordained for men in things pertaining to God, that he may offer both gifts and sacrifices for sins: {#hebrews-5-1}
 
 **[2](#hebrews-5-2)** Who can have compassion on the ignorant, and on them that are out of the way; for that he himself also is compassed with infirmity. {#hebrews-5-2}
@@ -62488,6 +64882,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#hebrews-5-14)** But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil. {#hebrews-5-14}
 
 ### Hebrews 6
+
+[Open Hebrews 6 on its own page](/bible/versions/kjv/text/hebrews/6/)
 
 **[1](#hebrews-6-1)** Therefore leaving the principles of the doctrine of Christ, let us go on unto perfection; not laying again the foundation of repentance from dead works, and of faith toward God, {#hebrews-6-1}
 
@@ -62530,6 +64926,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#hebrews-6-20)** Whither the forerunner is for us entered, even Jesus, made an high priest for ever after the order of Melchisedec. {#hebrews-6-20}
 
 ### Hebrews 7
+
+[Open Hebrews 7 on its own page](/bible/versions/kjv/text/hebrews/7/)
 
 **[1](#hebrews-7-1)** For this Melchisedec, king of Salem, priest of the most high God, who met Abraham returning from the slaughter of the kings, and blessed him; {#hebrews-7-1}
 
@@ -62589,6 +64987,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hebrews 8
 
+[Open Hebrews 8 on its own page](/bible/versions/kjv/text/hebrews/8/)
+
 **[1](#hebrews-8-1)** Now of the things which we have spoken this is the sum: We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens; {#hebrews-8-1}
 
 **[2](#hebrews-8-2)** A minister of the sanctuary, and of the true tabernacle, which the Lord pitched, and not man. {#hebrews-8-2}
@@ -62616,6 +65016,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#hebrews-8-13)** In that he saith, A new covenant, he hath made the first old. Now that which decayeth and waxeth old is ready to vanish away. {#hebrews-8-13}
 
 ### Hebrews 9
+
+[Open Hebrews 9 on its own page](/bible/versions/kjv/text/hebrews/9/)
 
 **[1](#hebrews-9-1)** Then verily the first covenant had also ordinances of divine service, and a worldly sanctuary. {#hebrews-9-1}
 
@@ -62674,6 +65076,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[28](#hebrews-9-28)** So Christ was once offered to bear the sins of many; and unto them that look for him shall he appear the second time without sin unto salvation. {#hebrews-9-28}
 
 ### Hebrews 10
+
+[Open Hebrews 10 on its own page](/bible/versions/kjv/text/hebrews/10/)
 
 **[1](#hebrews-10-1)** For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect. {#hebrews-10-1}
 
@@ -62754,6 +65158,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[39](#hebrews-10-39)** But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul. {#hebrews-10-39}
 
 ### Hebrews 11
+
+[Open Hebrews 11 on its own page](/bible/versions/kjv/text/hebrews/11/)
 
 **[1](#hebrews-11-1)** Now faith is the substance of things hoped for, the evidence of things not seen. {#hebrews-11-1}
 
@@ -62837,6 +65243,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hebrews 12
 
+[Open Hebrews 12 on its own page](/bible/versions/kjv/text/hebrews/12/)
+
 **[1](#hebrews-12-1)** Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us, {#hebrews-12-1}
 
 **[2](#hebrews-12-2)** Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God. {#hebrews-12-2}
@@ -62897,6 +65305,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Hebrews 13
 
+[Open Hebrews 13 on its own page](/bible/versions/kjv/text/hebrews/13/)
+
 **[1](#hebrews-13-1)** Let brotherly love continue. {#hebrews-13-1}
 
 **[2](#hebrews-13-2)** Be not forgetful to entertain strangers: for thereby some have entertained angels unawares. {#hebrews-13-2}
@@ -62949,7 +65359,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## James
 
+[Open James on its own page](/bible/versions/kjv/text/james/)
+
 ### James 1
+
+[Open James 1 on its own page](/bible/versions/kjv/text/james/1/)
 
 **[1](#james-1-1)** James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting. {#james-1-1}
 
@@ -63007,6 +65421,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### James 2
 
+[Open James 2 on its own page](/bible/versions/kjv/text/james/2/)
+
 **[1](#james-2-1)** My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons. {#james-2-1}
 
 **[2](#james-2-2)** For if there come unto your assembly a man with a gold ring, in goodly apparel, and there come in also a poor man in vile raiment; {#james-2-2}
@@ -63061,6 +65477,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### James 3
 
+[Open James 3 on its own page](/bible/versions/kjv/text/james/3/)
+
 **[1](#james-3-1)** My brethren, be not many masters, knowing that we shall receive the greater condemnation. {#james-3-1}
 
 **[2](#james-3-2)** For in many things we offend all. If any man offend not in word, the same is a perfect man, and able also to bridle the whole body. {#james-3-2}
@@ -63099,6 +65517,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### James 4
 
+[Open James 4 on its own page](/bible/versions/kjv/text/james/4/)
+
 **[1](#james-4-1)** From whence come wars and fightings among you? come they not hence, even of your lusts that war in your members? {#james-4-1}
 
 **[2](#james-4-2)** Ye lust, and have not: ye kill, and desire to have, and cannot obtain: ye fight and war, yet ye have not, because ye ask not. {#james-4-2}
@@ -63134,6 +65554,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#james-4-17)** Therefore to him that knoweth to do good, and doeth it not, to him it is sin. {#james-4-17}
 
 ### James 5
+
+[Open James 5 on its own page](/bible/versions/kjv/text/james/5/)
 
 **[1](#james-5-1)** Go to now, ye rich men, weep and howl for your miseries that shall come upon you. {#james-5-1}
 
@@ -63177,7 +65599,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 1 Peter
 
+[Open 1 Peter on its own page](/bible/versions/kjv/text/1-peter/)
+
 ### 1 Peter 1
+
+[Open 1 Peter 1 on its own page](/bible/versions/kjv/text/1-peter/1/)
 
 **[1](#1-peter-1-1)** Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, {#1-peter-1-1}
 
@@ -63231,6 +65657,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Peter 2
 
+[Open 1 Peter 2 on its own page](/bible/versions/kjv/text/1-peter/2/)
+
 **[1](#1-peter-2-1)** Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings, {#1-peter-2-1}
 
 **[2](#1-peter-2-2)** As newborn babes, desire the sincere milk of the word, that ye may grow thereby: {#1-peter-2-2}
@@ -63283,6 +65711,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Peter 3
 
+[Open 1 Peter 3 on its own page](/bible/versions/kjv/text/1-peter/3/)
+
 **[1](#1-peter-3-1)** Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives; {#1-peter-3-1}
 
 **[2](#1-peter-3-2)** While they behold your chaste conversation coupled with fear. {#1-peter-3-2}
@@ -63329,6 +65759,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Peter 4
 
+[Open 1 Peter 4 on its own page](/bible/versions/kjv/text/1-peter/4/)
+
 **[1](#1-peter-4-1)** Forasmuch then as Christ hath suffered for us in the flesh, arm yourselves likewise with the same mind: for he that hath suffered in the flesh hath ceased from sin; {#1-peter-4-1}
 
 **[2](#1-peter-4-2)** That he no longer should live the rest of his time in the flesh to the lusts of men, but to the will of God. {#1-peter-4-2}
@@ -63369,6 +65801,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 Peter 5
 
+[Open 1 Peter 5 on its own page](/bible/versions/kjv/text/1-peter/5/)
+
 **[1](#1-peter-5-1)** The elders which are among you I exhort, who am also an elder, and a witness of the sufferings of Christ, and also a partaker of the glory that shall be revealed: {#1-peter-5-1}
 
 **[2](#1-peter-5-2)** Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind; {#1-peter-5-2}
@@ -63399,7 +65833,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 2 Peter
 
+[Open 2 Peter on its own page](/bible/versions/kjv/text/2-peter/)
+
 ### 2 Peter 1
+
+[Open 2 Peter 1 on its own page](/bible/versions/kjv/text/2-peter/1/)
 
 **[1](#2-peter-1-1)** Simon Peter, a servant and an apostle of Jesus Christ, to them that have obtained like precious faith with us through the righteousness of God and our Saviour Jesus Christ: {#2-peter-1-1}
 
@@ -63444,6 +65882,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#2-peter-1-21)** For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost. {#2-peter-1-21}
 
 ### 2 Peter 2
+
+[Open 2 Peter 2 on its own page](/bible/versions/kjv/text/2-peter/2/)
 
 **[1](#2-peter-2-1)** But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction. {#2-peter-2-1}
 
@@ -63491,6 +65931,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 2 Peter 3
 
+[Open 2 Peter 3 on its own page](/bible/versions/kjv/text/2-peter/3/)
+
 **[1](#2-peter-3-1)** This second epistle, beloved, I now write unto you; in both which I stir up your pure minds by way of remembrance: {#2-peter-3-1}
 
 **[2](#2-peter-3-2)** That ye may be mindful of the words which were spoken before by the holy prophets, and of the commandment of us the apostles of the Lord and Saviour: {#2-peter-3-2}
@@ -63529,7 +65971,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 1 John
 
+[Open 1 John on its own page](/bible/versions/kjv/text/1-john/)
+
 ### 1 John 1
+
+[Open 1 John 1 on its own page](/bible/versions/kjv/text/1-john/1/)
 
 **[1](#1-john-1-1)** That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon, and our hands have handled, of the Word of life; {#1-john-1-1}
 
@@ -63552,6 +65998,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[10](#1-john-1-10)** If we say that we have not sinned, we make him a liar, and his word is not in us. {#1-john-1-10}
 
 ### 1 John 2
+
+[Open 1 John 2 on its own page](/bible/versions/kjv/text/1-john/2/)
 
 **[1](#1-john-2-1)** My little children, these things write I unto you, that ye sin not. And if any man sin, we have an advocate with the Father, Jesus Christ the righteous: {#1-john-2-1}
 
@@ -63613,6 +66061,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 John 3
 
+[Open 1 John 3 on its own page](/bible/versions/kjv/text/1-john/3/)
+
 **[1](#1-john-3-1)** Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not. {#1-john-3-1}
 
 **[2](#1-john-3-2)** Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is. {#1-john-3-2}
@@ -63663,6 +66113,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### 1 John 4
 
+[Open 1 John 4 on its own page](/bible/versions/kjv/text/1-john/4/)
+
 **[1](#1-john-4-1)** Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world. {#1-john-4-1}
 
 **[2](#1-john-4-2)** Hereby know ye the Spirit of God: Every spirit that confesseth that Jesus Christ is come in the flesh is of God: {#1-john-4-2}
@@ -63706,6 +66158,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[21](#1-john-4-21)** And this commandment have we from him, That he who loveth God love his brother also. {#1-john-4-21}
 
 ### 1 John 5
+
+[Open 1 John 5 on its own page](/bible/versions/kjv/text/1-john/5/)
 
 **[1](#1-john-5-1)** Whosoever believeth that Jesus is the Christ is born of God: and every one that loveth him that begat loveth him also that is begotten of him. {#1-john-5-1}
 
@@ -63751,7 +66205,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 2 John
 
+[Open 2 John on its own page](/bible/versions/kjv/text/2-john/)
+
 ### 2 John 1
+
+[Open 2 John 1 on its own page](/bible/versions/kjv/text/2-john/1/)
 
 **[1](#2-john-1-1)** The elder unto the elect lady and her children, whom I love in the truth; and not I only, but also all they that have known the truth; {#2-john-1-1}
 
@@ -63781,7 +66239,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## 3 John
 
+[Open 3 John on its own page](/bible/versions/kjv/text/3-john/)
+
 ### 3 John 1
+
+[Open 3 John 1 on its own page](/bible/versions/kjv/text/3-john/1/)
 
 **[1](#3-john-1-1)** The elder unto the wellbeloved Gaius, whom I love in the truth. {#3-john-1-1}
 
@@ -63813,7 +66275,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Jude
 
+[Open Jude on its own page](/bible/versions/kjv/text/jude/)
+
 ### Jude 1
+
+[Open Jude 1 on its own page](/bible/versions/kjv/text/jude/1/)
 
 **[1](#jude-1-1)** Jude, the servant of Jesus Christ, and brother of James, to them that are sanctified by God the Father, and preserved in Jesus Christ, and called: {#jude-1-1}
 
@@ -63867,7 +66333,11 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ## Revelation
 
+[Open Revelation on its own page](/bible/versions/kjv/text/revelation/)
+
 ### Revelation 1
+
+[Open Revelation 1 on its own page](/bible/versions/kjv/text/revelation/1/)
 
 **[1](#revelation-1-1)** The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John: {#revelation-1-1}
 
@@ -63910,6 +66380,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[20](#revelation-1-20)** The mystery of the seven stars which thou sawest in my right hand, and the seven golden candlesticks. The seven stars are the angels of the seven churches: and the seven candlesticks which thou sawest are the seven churches. {#revelation-1-20}
 
 ### Revelation 2
+
+[Open Revelation 2 on its own page](/bible/versions/kjv/text/revelation/2/)
 
 **[1](#revelation-2-1)** Unto the angel of the church of Ephesus write; These things saith he that holdeth the seven stars in his right hand, who walketh in the midst of the seven golden candlesticks; {#revelation-2-1}
 
@@ -63971,6 +66443,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 3
 
+[Open Revelation 3 on its own page](/bible/versions/kjv/text/revelation/3/)
+
 **[1](#revelation-3-1)** And unto the angel of the church in Sardis write; These things saith he that hath the seven Spirits of God, and the seven stars; I know thy works, that thou hast a name that thou livest, and art dead. {#revelation-3-1}
 
 **[2](#revelation-3-2)** Be watchful, and strengthen the things which remain, that are ready to die: for I have not found thy works perfect before God. {#revelation-3-2}
@@ -64017,6 +66491,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 4
 
+[Open Revelation 4 on its own page](/bible/versions/kjv/text/revelation/4/)
+
 **[1](#revelation-4-1)** After this I looked, and, behold, a door was opened in heaven: and the first voice which I heard was as it were of a trumpet talking with me; which said, Come up hither, and I will shew thee things which must be hereafter. {#revelation-4-1}
 
 **[2](#revelation-4-2)** And immediately I was in the spirit: and, behold, a throne was set in heaven, and one sat on the throne. {#revelation-4-2}
@@ -64040,6 +66516,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#revelation-4-11)** Thou art worthy, O Lord, to receive glory and honour and power: for thou hast created all things, and for thy pleasure they are and were created. {#revelation-4-11}
 
 ### Revelation 5
+
+[Open Revelation 5 on its own page](/bible/versions/kjv/text/revelation/5/)
 
 **[1](#revelation-5-1)** And I saw in the right hand of him that sat on the throne a book written within and on the backside, sealed with seven seals. {#revelation-5-1}
 
@@ -64070,6 +66548,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[14](#revelation-5-14)** And the four beasts said, Amen. And the four and twenty elders fell down and worshipped him that liveth for ever and ever. {#revelation-5-14}
 
 ### Revelation 6
+
+[Open Revelation 6 on its own page](/bible/versions/kjv/text/revelation/6/)
 
 **[1](#revelation-6-1)** And I saw when the Lamb opened one of the seals, and I heard, as it were the noise of thunder, one of the four beasts saying, Come and see. {#revelation-6-1}
 
@@ -64107,6 +66587,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 7
 
+[Open Revelation 7 on its own page](/bible/versions/kjv/text/revelation/7/)
+
 **[1](#revelation-7-1)** And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree. {#revelation-7-1}
 
 **[2](#revelation-7-2)** And I saw another angel ascending from the east, having the seal of the living God: and he cried with a loud voice to the four angels, to whom it was given to hurt the earth and the sea, {#revelation-7-2}
@@ -64143,6 +66625,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 8
 
+[Open Revelation 8 on its own page](/bible/versions/kjv/text/revelation/8/)
+
 **[1](#revelation-8-1)** And when he had opened the seventh seal, there was silence in heaven about the space of half an hour. {#revelation-8-1}
 
 **[2](#revelation-8-2)** And I saw the seven angels which stood before God; and to them were given seven trumpets. {#revelation-8-2}
@@ -64170,6 +66654,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[13](#revelation-8-13)** And I beheld, and heard an angel flying through the midst of heaven, saying with a loud voice, Woe, woe, woe, to the inhabiters of the earth by reason of the other voices of the trumpet of the three angels, which are yet to sound! {#revelation-8-13}
 
 ### Revelation 9
+
+[Open Revelation 9 on its own page](/bible/versions/kjv/text/revelation/9/)
 
 **[1](#revelation-9-1)** And the fifth angel sounded, and I saw a star fall from heaven unto the earth: and to him was given the key of the bottomless pit. {#revelation-9-1}
 
@@ -64215,6 +66701,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 10
 
+[Open Revelation 10 on its own page](/bible/versions/kjv/text/revelation/10/)
+
 **[1](#revelation-10-1)** And I saw another mighty angel come down from heaven, clothed with a cloud: and a rainbow was upon his head, and his face was as it were the sun, and his feet as pillars of fire: {#revelation-10-1}
 
 **[2](#revelation-10-2)** And he had in his hand a little book open: and he set his right foot upon the sea, and his left foot on the earth, {#revelation-10-2}
@@ -64238,6 +66726,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[11](#revelation-10-11)** And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings. {#revelation-10-11}
 
 ### Revelation 11
+
+[Open Revelation 11 on its own page](/bible/versions/kjv/text/revelation/11/)
 
 **[1](#revelation-11-1)** And there was given me a reed like unto a rod: and the angel stood, saying, Rise, and measure the temple of God, and the altar, and them that worship therein. {#revelation-11-1}
 
@@ -64279,6 +66769,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 12
 
+[Open Revelation 12 on its own page](/bible/versions/kjv/text/revelation/12/)
+
 **[1](#revelation-12-1)** And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars: {#revelation-12-1}
 
 **[2](#revelation-12-2)** And she being with child cried, travailing in birth, and pained to be delivered. {#revelation-12-2}
@@ -64314,6 +66806,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[17](#revelation-12-17)** And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ. {#revelation-12-17}
 
 ### Revelation 13
+
+[Open Revelation 13 on its own page](/bible/versions/kjv/text/revelation/13/)
 
 **[1](#revelation-13-1)** And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy. {#revelation-13-1}
 
@@ -64352,6 +66846,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#revelation-13-18)** Here is wisdom. Let him that hath understanding count the number of the beast: for it is the number of a man; and his number is Six hundred threescore and six. {#revelation-13-18}
 
 ### Revelation 14
+
+[Open Revelation 14 on its own page](/bible/versions/kjv/text/revelation/14/)
 
 **[1](#revelation-14-1)** And I looked, and, lo, a Lamb stood on the mount Sion, and with him an hundred forty and four thousand, having his Father's name written in their foreheads. {#revelation-14-1}
 
@@ -64395,6 +66891,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 15
 
+[Open Revelation 15 on its own page](/bible/versions/kjv/text/revelation/15/)
+
 **[1](#revelation-15-1)** And I saw another sign in heaven, great and marvellous, seven angels having the seven last plagues; for in them is filled up the wrath of God. {#revelation-15-1}
 
 **[2](#revelation-15-2)** And I saw as it were a sea of glass mingled with fire: and them that had gotten the victory over the beast, and over his image, and over his mark, and over the number of his name, stand on the sea of glass, having the harps of God. {#revelation-15-2}
@@ -64412,6 +66910,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[8](#revelation-15-8)** And the temple was filled with smoke from the glory of God, and from his power; and no man was able to enter into the temple, till the seven plagues of the seven angels were fulfilled. {#revelation-15-8}
 
 ### Revelation 16
+
+[Open Revelation 16 on its own page](/bible/versions/kjv/text/revelation/16/)
 
 **[1](#revelation-16-1)** And I heard a great voice out of the temple saying to the seven angels, Go your ways, and pour out the vials of the wrath of God upon the earth. {#revelation-16-1}
 
@@ -64457,6 +66957,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 17
 
+[Open Revelation 17 on its own page](/bible/versions/kjv/text/revelation/17/)
+
 **[1](#revelation-17-1)** And there came one of the seven angels which had the seven vials, and talked with me, saying unto me, Come hither; I will shew unto thee the judgment of the great whore that sitteth upon many waters: {#revelation-17-1}
 
 **[2](#revelation-17-2)** With whom the kings of the earth have committed fornication, and the inhabitants of the earth have been made drunk with the wine of her fornication. {#revelation-17-2}
@@ -64494,6 +66996,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[18](#revelation-17-18)** And the woman which thou sawest is that great city, which reigneth over the kings of the earth. {#revelation-17-18}
 
 ### Revelation 18
+
+[Open Revelation 18 on its own page](/bible/versions/kjv/text/revelation/18/)
 
 **[1](#revelation-18-1)** And after these things I saw another angel come down from heaven, having great power; and the earth was lightened with his glory. {#revelation-18-1}
 
@@ -64545,6 +67049,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 19
 
+[Open Revelation 19 on its own page](/bible/versions/kjv/text/revelation/19/)
+
 **[1](#revelation-19-1)** And after these things I heard a great voice of much people in heaven, saying, Alleluia; Salvation, and glory, and honour, and power, unto the Lord our God: {#revelation-19-1}
 
 **[2](#revelation-19-2)** For true and righteous are his judgments: for he hath judged the great whore, which did corrupt the earth with her fornication, and hath avenged the blood of his servants at her hand. {#revelation-19-2}
@@ -64589,6 +67095,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 
 ### Revelation 20
 
+[Open Revelation 20 on its own page](/bible/versions/kjv/text/revelation/20/)
+
 **[1](#revelation-20-1)** And I saw an angel come down from heaven, having the key of the bottomless pit and a great chain in his hand. {#revelation-20-1}
 
 **[2](#revelation-20-2)** And he laid hold on the dragon, that old serpent, which is the Devil, and Satan, and bound him a thousand years, {#revelation-20-2}
@@ -64620,6 +67128,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[15](#revelation-20-15)** And whosoever was not found written in the book of life was cast into the lake of fire. {#revelation-20-15}
 
 ### Revelation 21
+
+[Open Revelation 21 on its own page](/bible/versions/kjv/text/revelation/21/)
 
 **[1](#revelation-21-1)** And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea. {#revelation-21-1}
 
@@ -64676,6 +67186,8 @@ Holy Bible, Authorized (King James) Version, Textfile 930105.
 **[27](#revelation-21-27)** And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb's book of life. {#revelation-21-27}
 
 ### Revelation 22
+
+[Open Revelation 22 on its own page](/bible/versions/kjv/text/revelation/22/)
 
 **[1](#revelation-22-1)** And he shewed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb. {#revelation-22-1}
 

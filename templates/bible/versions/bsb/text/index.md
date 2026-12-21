@@ -7,9 +7,15 @@ The Holy Bible, Berean Standard Bible, BSB is produced in cooperation with Bible
 
 This text of God's Word has been dedicated to the public domain. Free resources and databases are available at BereanBible.com.
 
+Read by book: [Genesis](/bible/versions/bsb/text/genesis/) · [Exodus](/bible/versions/bsb/text/exodus/) · [Leviticus](/bible/versions/bsb/text/leviticus/) · [Numbers](/bible/versions/bsb/text/numbers/) · [Deuteronomy](/bible/versions/bsb/text/deuteronomy/) · [Joshua](/bible/versions/bsb/text/joshua/) · [Judges](/bible/versions/bsb/text/judges/) · [Ruth](/bible/versions/bsb/text/ruth/) · [1 Samuel](/bible/versions/bsb/text/1-samuel/) · [2 Samuel](/bible/versions/bsb/text/2-samuel/) · [1 Kings](/bible/versions/bsb/text/1-kings/) · [2 Kings](/bible/versions/bsb/text/2-kings/) · [1 Chronicles](/bible/versions/bsb/text/1-chronicles/) · [2 Chronicles](/bible/versions/bsb/text/2-chronicles/) · [Ezra](/bible/versions/bsb/text/ezra/) · [Nehemiah](/bible/versions/bsb/text/nehemiah/) · [Esther](/bible/versions/bsb/text/esther/) · [Job](/bible/versions/bsb/text/job/) · [Psalm](/bible/versions/bsb/text/psalm/) · [Proverbs](/bible/versions/bsb/text/proverbs/) · [Ecclesiastes](/bible/versions/bsb/text/ecclesiastes/) · [Song of Solomon](/bible/versions/bsb/text/song-of-solomon/) · [Isaiah](/bible/versions/bsb/text/isaiah/) · [Jeremiah](/bible/versions/bsb/text/jeremiah/) · [Lamentations](/bible/versions/bsb/text/lamentations/) · [Ezekiel](/bible/versions/bsb/text/ezekiel/) · [Daniel](/bible/versions/bsb/text/daniel/) · [Hosea](/bible/versions/bsb/text/hosea/) · [Joel](/bible/versions/bsb/text/joel/) · [Amos](/bible/versions/bsb/text/amos/) · [Obadiah](/bible/versions/bsb/text/obadiah/) · [Jonah](/bible/versions/bsb/text/jonah/) · [Micah](/bible/versions/bsb/text/micah/) · [Nahum](/bible/versions/bsb/text/nahum/) · [Habakkuk](/bible/versions/bsb/text/habakkuk/) · [Zephaniah](/bible/versions/bsb/text/zephaniah/) · [Haggai](/bible/versions/bsb/text/haggai/) · [Zechariah](/bible/versions/bsb/text/zechariah/) · [Malachi](/bible/versions/bsb/text/malachi/) · [Matthew](/bible/versions/bsb/text/matthew/) · [Mark](/bible/versions/bsb/text/mark/) · [Luke](/bible/versions/bsb/text/luke/) · [John](/bible/versions/bsb/text/john/) · [Acts](/bible/versions/bsb/text/acts/) · [Romans](/bible/versions/bsb/text/romans/) · [1 Corinthians](/bible/versions/bsb/text/1-corinthians/) · [2 Corinthians](/bible/versions/bsb/text/2-corinthians/) · [Galatians](/bible/versions/bsb/text/galatians/) · [Ephesians](/bible/versions/bsb/text/ephesians/) · [Philippians](/bible/versions/bsb/text/philippians/) · [Colossians](/bible/versions/bsb/text/colossians/) · [1 Thessalonians](/bible/versions/bsb/text/1-thessalonians/) · [2 Thessalonians](/bible/versions/bsb/text/2-thessalonians/) · [1 Timothy](/bible/versions/bsb/text/1-timothy/) · [2 Timothy](/bible/versions/bsb/text/2-timothy/) · [Titus](/bible/versions/bsb/text/titus/) · [Philemon](/bible/versions/bsb/text/philemon/) · [Hebrews](/bible/versions/bsb/text/hebrews/) · [James](/bible/versions/bsb/text/james/) · [1 Peter](/bible/versions/bsb/text/1-peter/) · [2 Peter](/bible/versions/bsb/text/2-peter/) · [1 John](/bible/versions/bsb/text/1-john/) · [2 John](/bible/versions/bsb/text/2-john/) · [3 John](/bible/versions/bsb/text/3-john/) · [Jude](/bible/versions/bsb/text/jude/) · [Revelation](/bible/versions/bsb/text/revelation/)
+
 ## Genesis
 
+[Open Genesis on its own page](/bible/versions/bsb/text/genesis/)
+
 ### Genesis 1
+
+[Open Genesis 1 on its own page](/bible/versions/bsb/text/genesis/1/)
 
 **[1](#genesis-1-1)** In the beginning God created the heavens and the earth. {#genesis-1-1}
 
@@ -75,6 +81,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 2
 
+[Open Genesis 2 on its own page](/bible/versions/bsb/text/genesis/2/)
+
 **[1](#genesis-2-1)** Thus the heavens and the earth were completed in all their vast array. {#genesis-2-1}
 
 **[2](#genesis-2-2)** And by the seventh day God had finished the work He had been doing; so on that day He rested from all His work. {#genesis-2-2}
@@ -127,6 +135,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 3
 
+[Open Genesis 3 on its own page](/bible/versions/bsb/text/genesis/3/)
+
 **[1](#genesis-3-1)** Now the serpent was more crafty than any beast of the field that the LORD God had made. And he said to the woman, "Did God really say, 'You must not eat from any tree in the garden?'" {#genesis-3-1}
 
 **[2](#genesis-3-2)** The woman answered the serpent, "We may eat the fruit of the trees of the garden, {#genesis-3-2}
@@ -176,6 +186,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#genesis-3-24)** So He drove out the man and stationed cherubim on the east side of the Garden of Eden, along with a whirling sword of flame to guard the way to the tree of life. {#genesis-3-24}
 
 ### Genesis 4
+
+[Open Genesis 4 on its own page](/bible/versions/bsb/text/genesis/4/)
 
 **[1](#genesis-4-1)** And Adam had relations with his wife Eve, and she conceived and gave birth to Cain. "With the help of the LORD I have brought forth a man," she said. {#genesis-4-1}
 
@@ -230,6 +242,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[26](#genesis-4-26)** And to Seth also a son was born, and he called him Enosh. At that time men began to call upon the name of the LORD. {#genesis-4-26}
 
 ### Genesis 5
+
+[Open Genesis 5 on its own page](/bible/versions/bsb/text/genesis/5/)
 
 **[1](#genesis-5-1)** This is the book of the generations of Adam. In the day that God created man, He made him in His own likeness. {#genesis-5-1}
 
@@ -297,6 +311,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 6
 
+[Open Genesis 6 on its own page](/bible/versions/bsb/text/genesis/6/)
+
 **[1](#genesis-6-1)** Now when men began to multiply on the face of the earth and daughters were born to them, {#genesis-6-1}
 
 **[2](#genesis-6-2)** the sons of God saw that the daughters of men were beautiful, and they took as wives whomever they chose. {#genesis-6-2}
@@ -342,6 +358,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#genesis-6-22)** So Noah did everything precisely as God had commanded him. {#genesis-6-22}
 
 ### Genesis 7
+
+[Open Genesis 7 on its own page](/bible/versions/bsb/text/genesis/7/)
 
 **[1](#genesis-7-1)** Then the LORD said to Noah, "Go into the ark, you and all your family, because I have found you righteous in this generation. {#genesis-7-1}
 
@@ -393,6 +411,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 8
 
+[Open Genesis 8 on its own page](/bible/versions/bsb/text/genesis/8/)
+
 **[1](#genesis-8-1)** But God remembered Noah and all the animals and livestock that were with him in the ark. And God sent a wind over the earth, and the waters began to subside. {#genesis-8-1}
 
 **[2](#genesis-8-2)** The springs of the deep and the floodgates of the heavens were closed, and the rain from the sky was restrained. {#genesis-8-2}
@@ -438,6 +458,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#genesis-8-22)** As long as the earth endures, seedtime and harvest, cold and heat, summer and winter, day and night shall never cease." {#genesis-8-22}
 
 ### Genesis 9
+
+[Open Genesis 9 on its own page](/bible/versions/bsb/text/genesis/9/)
 
 **[1](#genesis-9-1)** And God blessed Noah and his sons and said to them, "Be fruitful and multiply and fill the earth. {#genesis-9-1}
 
@@ -498,6 +520,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#genesis-9-29)** So Noah lived a total of 950 years, and then he died. {#genesis-9-29}
 
 ### Genesis 10
+
+[Open Genesis 10 on its own page](/bible/versions/bsb/text/genesis/10/)
 
 **[1](#genesis-10-1)** This is the account of Noah's sons Shem, Ham, and Japheth, who also had sons after the flood. {#genesis-10-1}
 
@@ -565,6 +589,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 11
 
+[Open Genesis 11 on its own page](/bible/versions/bsb/text/genesis/11/)
+
 **[1](#genesis-11-1)** Now the whole world had one language and a common form of speech. {#genesis-11-1}
 
 **[2](#genesis-11-2)** And as people journeyed eastward, they found a plain in the land of Shinar and settled there. {#genesis-11-2}
@@ -631,6 +657,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 12
 
+[Open Genesis 12 on its own page](/bible/versions/bsb/text/genesis/12/)
+
 **[1](#genesis-12-1)** Then the LORD said to Abram, "Leave your country, your kindred, and your father's household, and go to the land I will show you. {#genesis-12-1}
 
 **[2](#genesis-12-2)** I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. {#genesis-12-2}
@@ -673,6 +701,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 13
 
+[Open Genesis 13 on its own page](/bible/versions/bsb/text/genesis/13/)
+
 **[1](#genesis-13-1)** So Abram went up out of Egypt into the Negev-he and his wife and all his possessions-and Lot was with him. {#genesis-13-1}
 
 **[2](#genesis-13-2)** And Abram had become extremely wealthy in livestock and silver and gold. {#genesis-13-2}
@@ -710,6 +740,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#genesis-13-18)** So Abram moved his tent and went to live near the Oaks of Mamre at Hebron, where he built an altar to the LORD. {#genesis-13-18}
 
 ### Genesis 14
+
+[Open Genesis 14 on its own page](/bible/versions/bsb/text/genesis/14/)
 
 **[1](#genesis-14-1)** In those days Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of Goiim {#genesis-14-1}
 
@@ -761,6 +793,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 15
 
+[Open Genesis 15 on its own page](/bible/versions/bsb/text/genesis/15/)
+
 **[1](#genesis-15-1)** After these events, the word of the LORD came to Abram in a vision: "Do not be afraid, Abram. I am your shield, your very great reward." {#genesis-15-1}
 
 **[2](#genesis-15-2)** But Abram replied, "O Lord GOD, what can You give me, since I remain childless, and the heir of my house is Eliezer of Damascus?" {#genesis-15-2}
@@ -805,6 +839,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 16
 
+[Open Genesis 16 on its own page](/bible/versions/bsb/text/genesis/16/)
+
 **[1](#genesis-16-1)** Now Abram's wife Sarai had borne him no children, but she had an Egyptian maidservant named Hagar. {#genesis-16-1}
 
 **[2](#genesis-16-2)** So Sarai said to Abram, "Look now, the LORD has prevented me from bearing children. Please go to my maidservant; perhaps I can build a family by her." And Abram listened to the voice of Sarai. {#genesis-16-2}
@@ -838,6 +874,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#genesis-16-16)** Abram was eighty-six years old when Hagar bore Ishmael to him. {#genesis-16-16}
 
 ### Genesis 17
+
+[Open Genesis 17 on its own page](/bible/versions/bsb/text/genesis/17/)
 
 **[1](#genesis-17-1)** When Abram was ninety-nine years old, the LORD appeared to him and said, "I am God Almighty. Walk before Me and be blameless. {#genesis-17-1}
 
@@ -894,6 +932,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#genesis-17-27)** And all the men of Abraham's household-both servants born in his household and those purchased from foreigners-were circumcised with him. {#genesis-17-27}
 
 ### Genesis 18
+
+[Open Genesis 18 on its own page](/bible/versions/bsb/text/genesis/18/)
 
 **[1](#genesis-18-1)** Then the LORD appeared to Abraham by the Oaks of Mamre in the heat of the day, while he was sitting at the entrance of his tent. {#genesis-18-1}
 
@@ -962,6 +1002,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#genesis-18-33)** When the LORD had finished speaking with Abraham, He departed, and Abraham returned home. {#genesis-18-33}
 
 ### Genesis 19
+
+[Open Genesis 19 on its own page](/bible/versions/bsb/text/genesis/19/)
 
 **[1](#genesis-19-1)** Now the two angels arrived at Sodom in the evening, and Lot was sitting in the gateway of the city. When Lot saw them, he got up to meet them, bowed facedown, {#genesis-19-1}
 
@@ -1041,6 +1083,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 20
 
+[Open Genesis 20 on its own page](/bible/versions/bsb/text/genesis/20/)
+
 **[1](#genesis-20-1)** Now Abraham journeyed from there to the region of the Negev and settled between Kadesh and Shur. While he was staying in Gerar, {#genesis-20-1}
 
 **[2](#genesis-20-2)** Abraham said of his wife Sarah, "She is my sister." So Abimelech king of Gerar had Sarah brought to him. {#genesis-20-2}
@@ -1078,6 +1122,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#genesis-20-18)** for on account of Abraham's wife Sarah, the LORD had completely closed all the wombs in Abimelech's household. {#genesis-20-18}
 
 ### Genesis 21
+
+[Open Genesis 21 on its own page](/bible/versions/bsb/text/genesis/21/)
 
 **[1](#genesis-21-1)** Now the LORD attended to Sarah as He had said, and the LORD did for Sarah what He had promised. {#genesis-21-1}
 
@@ -1149,6 +1195,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 22
 
+[Open Genesis 22 on its own page](/bible/versions/bsb/text/genesis/22/)
+
 **[1](#genesis-22-1)** Some time later God tested Abraham and said to him, "Abraham!" "Here I am," he answered. {#genesis-22-1}
 
 **[2](#genesis-22-2)** "Take your son," God said, "your only son Isaac, whom you love, and go to the land of Moriah. Offer him there as a burnt offering on one of the mountains, which I will show you." {#genesis-22-2}
@@ -1199,6 +1247,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 23
 
+[Open Genesis 23 on its own page](/bible/versions/bsb/text/genesis/23/)
+
 **[1](#genesis-23-1)** Now Sarah lived to be 127 years old. {#genesis-23-1}
 
 **[2](#genesis-23-2)** She died in Kiriath-arba (that is, Hebron) in the land of Canaan, and Abraham went out to mourn and to weep for her. {#genesis-23-2}
@@ -1240,6 +1290,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#genesis-23-20)** So the field and its cave were deeded by the Hittites to Abraham as a burial site. {#genesis-23-20}
 
 ### Genesis 24
+
+[Open Genesis 24 on its own page](/bible/versions/bsb/text/genesis/24/)
 
 **[1](#genesis-24-1)** By now Abraham was old and well along in years, and the LORD had blessed him in every way. {#genesis-24-1}
 
@@ -1377,6 +1429,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 25
 
+[Open Genesis 25 on its own page](/bible/versions/bsb/text/genesis/25/)
+
 **[1](#genesis-25-1)** Now Abraham had taken another wife, named Keturah, {#genesis-25-1}
 
 **[2](#genesis-25-2)** and she bore him Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. {#genesis-25-2}
@@ -1446,6 +1500,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[34](#genesis-25-34)** Then Jacob gave some bread and lentil stew to Esau, who ate and drank and then got up and went away. Thus Esau despised his birthright. {#genesis-25-34}
 
 ### Genesis 26
+
+[Open Genesis 26 on its own page](/bible/versions/bsb/text/genesis/26/)
 
 **[1](#genesis-26-1)** Now there was another famine in the land, subsequent to the one that had occurred in Abraham's time. And Isaac went to Abimelech king of the Philistines at Gerar. {#genesis-26-1}
 
@@ -1518,6 +1574,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[35](#genesis-26-35)** And they brought grief to Isaac and Rebekah. {#genesis-26-35}
 
 ### Genesis 27
+
+[Open Genesis 27 on its own page](/bible/versions/bsb/text/genesis/27/)
 
 **[1](#genesis-27-1)** When Isaac was old and his eyes were so weak that he could no longer see, he called his older son Esau and said to him, "My son." "Here I am," Esau replied. {#genesis-27-1}
 
@@ -1613,6 +1671,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 28
 
+[Open Genesis 28 on its own page](/bible/versions/bsb/text/genesis/28/)
+
 **[1](#genesis-28-1)** So Isaac called for Jacob and blessed him. "Do not take a wife from the Canaanite women," he commanded. {#genesis-28-1}
 
 **[2](#genesis-28-2)** "Go at once to Paddan-aram, to the house of your mother's father Bethuel, and take a wife from among the daughters of Laban, your mother's brother. {#genesis-28-2}
@@ -1658,6 +1718,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#genesis-28-22)** And this stone I have set up as a pillar will be God's house, and of all that You give me I will surely give You a tenth." {#genesis-28-22}
 
 ### Genesis 29
+
+[Open Genesis 29 on its own page](/bible/versions/bsb/text/genesis/29/)
 
 **[1](#genesis-29-1)** Jacob resumed his journey and came to the land of the people of the east. {#genesis-29-1}
 
@@ -1730,6 +1792,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[35](#genesis-29-35)** And once more she conceived and gave birth to a son and said, "This time I will praise the LORD." So she named him Judah. Then Leah stopped having children. {#genesis-29-35}
 
 ### Genesis 30
+
+[Open Genesis 30 on its own page](/bible/versions/bsb/text/genesis/30/)
 
 **[1](#genesis-30-1)** When Rachel saw that she was not bearing any children for Jacob, she envied her sister. "Give me children, or I will die!" she said to Jacob. {#genesis-30-1}
 
@@ -1818,6 +1882,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[43](#genesis-30-43)** Thus Jacob became exceedingly prosperous. He owned large flocks, maidservants and menservants, and camels and donkeys. {#genesis-30-43}
 
 ### Genesis 31
+
+[Open Genesis 31 on its own page](/bible/versions/bsb/text/genesis/31/)
 
 **[1](#genesis-31-1)** Now Jacob heard that Laban's sons were saying, "Jacob has taken away all that belonged to our father and built all this wealth at our father's expense." {#genesis-31-1}
 
@@ -1931,6 +1997,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 32
 
+[Open Genesis 32 on its own page](/bible/versions/bsb/text/genesis/32/)
+
 **[1](#genesis-32-1)** Jacob also went on his way, and the angels of God met him. {#genesis-32-1}
 
 **[2](#genesis-32-2)** When Jacob saw them, he said, "This is the camp of God." So he named that place Mahanaim. {#genesis-32-2}
@@ -1997,6 +2065,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 33
 
+[Open Genesis 33 on its own page](/bible/versions/bsb/text/genesis/33/)
+
 **[1](#genesis-33-1)** Now Jacob looked up and saw Esau coming toward him with four hundred men. So he divided the children among Leah, Rachel, and the two maidservants. {#genesis-33-1}
 
 **[2](#genesis-33-2)** He put the maidservants and their children in front, Leah and her children next, and Rachel and Joseph at the rear. {#genesis-33-2}
@@ -2038,6 +2108,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#genesis-33-20)** There he set up an altar and called it El-Elohe-Israel. {#genesis-33-20}
 
 ### Genesis 34
+
+[Open Genesis 34 on its own page](/bible/versions/bsb/text/genesis/34/)
 
 **[1](#genesis-34-1)** Now Dinah, the daughter Leah had borne to Jacob, went out to visit the daughters of the land. {#genesis-34-1}
 
@@ -2103,6 +2175,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 35
 
+[Open Genesis 35 on its own page](/bible/versions/bsb/text/genesis/35/)
+
 **[1](#genesis-35-1)** Then God said to Jacob, "Arise, go up to Bethel, and settle there. Build an altar there to the God who appeared to you when you fled from your brother Esau." {#genesis-35-1}
 
 **[2](#genesis-35-2)** So Jacob told his household and all who were with him, "Get rid of the foreign gods that are among you. Purify yourselves and change your garments. {#genesis-35-2}
@@ -2162,6 +2236,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#genesis-35-29)** Then he breathed his last and died and was gathered to his people, old and full of years. And his sons Esau and Jacob buried him. {#genesis-35-29}
 
 ### Genesis 36
+
+[Open Genesis 36 on its own page](/bible/versions/bsb/text/genesis/36/)
 
 **[1](#genesis-36-1)** This is the account of Esau (that is, Edom). {#genesis-36-1}
 
@@ -2251,6 +2327,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 37
 
+[Open Genesis 37 on its own page](/bible/versions/bsb/text/genesis/37/)
+
 **[1](#genesis-37-1)** Now Jacob lived in the land where his father had resided, the land of Canaan. {#genesis-37-1}
 
 **[2](#genesis-37-2)** This is the account of Jacob. When Joseph was seventeen years old, he was tending the flock with his brothers, the sons of his father's wives Bilhah and Zilpah, and he brought their father a bad report about them. {#genesis-37-2}
@@ -2325,6 +2403,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 38
 
+[Open Genesis 38 on its own page](/bible/versions/bsb/text/genesis/38/)
+
 **[1](#genesis-38-1)** About that time, Judah left his brothers and settled near a man named Hirah, an Adullamite. {#genesis-38-1}
 
 **[2](#genesis-38-2)** There Judah saw the daughter of a Canaanite man named Shua, and he took her as a wife and slept with her. {#genesis-38-2}
@@ -2387,6 +2467,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 39
 
+[Open Genesis 39 on its own page](/bible/versions/bsb/text/genesis/39/)
+
 **[1](#genesis-39-1)** Meanwhile, Joseph had been taken down to Egypt, where an Egyptian named Potiphar, an officer of Pharaoh and captain of the guard, bought him from the Ishmaelites who had taken him there. {#genesis-39-1}
 
 **[2](#genesis-39-2)** And the LORD was with Joseph, and he became a successful man, serving in the household of his Egyptian master. {#genesis-39-2}
@@ -2435,6 +2517,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 40
 
+[Open Genesis 40 on its own page](/bible/versions/bsb/text/genesis/40/)
+
 **[1](#genesis-40-1)** Some time later, the king's cupbearer and baker offended their master, the king of Egypt. {#genesis-40-1}
 
 **[2](#genesis-40-2)** Pharaoh was angry with his two officers, the chief cupbearer and the chief baker, {#genesis-40-2}
@@ -2482,6 +2566,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#genesis-40-23)** The chief cupbearer, however, did not remember Joseph; he forgot all about him. {#genesis-40-23}
 
 ### Genesis 41
+
+[Open Genesis 41 on its own page](/bible/versions/bsb/text/genesis/41/)
 
 **[1](#genesis-41-1)** After two full years had passed, Pharaoh had a dream: He was standing beside the Nile, {#genesis-41-1}
 
@@ -2599,6 +2685,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 42
 
+[Open Genesis 42 on its own page](/bible/versions/bsb/text/genesis/42/)
+
 **[1](#genesis-42-1)** When Jacob learned that there was grain in Egypt, he said to his sons, "Why are you staring at one another?" {#genesis-42-1}
 
 **[2](#genesis-42-2)** "Look," he added, "I have heard that there is grain in Egypt. Go down there and buy some for us, so that we may live and not die." {#genesis-42-2}
@@ -2677,6 +2765,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 43
 
+[Open Genesis 43 on its own page](/bible/versions/bsb/text/genesis/43/)
+
 **[1](#genesis-43-1)** Now the famine was still severe in the land. {#genesis-43-1}
 
 **[2](#genesis-43-2)** So when Jacob's sons had eaten all the grain they had brought from Egypt, their father said to them, "Go back and buy us a little more food." {#genesis-43-2}
@@ -2746,6 +2836,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[34](#genesis-43-34)** When the portions were served to them from Joseph's table, Benjamin's portion was five times larger than any of the others. So they feasted and drank freely with Joseph. {#genesis-43-34}
 
 ### Genesis 44
+
+[Open Genesis 44 on its own page](/bible/versions/bsb/text/genesis/44/)
 
 **[1](#genesis-44-1)** Then Joseph instructed his steward: "Fill the men's sacks with as much food as they can carry, and put each one's silver in the mouth of his sack. {#genesis-44-1}
 
@@ -2817,6 +2909,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 45
 
+[Open Genesis 45 on its own page](/bible/versions/bsb/text/genesis/45/)
+
 **[1](#genesis-45-1)** Then Joseph could no longer control himself before all his attendants, and he cried out, "Send everyone away from me!" So none of them were with Joseph when he made himself known to his brothers. {#genesis-45-1}
 
 **[2](#genesis-45-2)** But he wept so loudly that the Egyptians heard him, and Pharaoh's household soon heard of it. {#genesis-45-2}
@@ -2874,6 +2968,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#genesis-45-28)** "Enough!" declared Israel. "My son Joseph is still alive! I will go to see him before I die." {#genesis-45-28}
 
 ### Genesis 46
+
+[Open Genesis 46 on its own page](/bible/versions/bsb/text/genesis/46/)
 
 **[1](#genesis-46-1)** So Israel set out with all that he had, and when he came to Beersheba, he offered sacrifices to the God of his father Isaac. {#genesis-46-1}
 
@@ -2945,6 +3041,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 47
 
+[Open Genesis 47 on its own page](/bible/versions/bsb/text/genesis/47/)
+
 **[1](#genesis-47-1)** So Joseph went and told Pharaoh: "My father and my brothers, with their flocks and herds and all they own, have come from the land of Canaan and are now in Goshen." {#genesis-47-1}
 
 **[2](#genesis-47-2)** And he chose five of his brothers and presented them before Pharaoh. {#genesis-47-2}
@@ -3009,6 +3107,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 48
 
+[Open Genesis 48 on its own page](/bible/versions/bsb/text/genesis/48/)
+
 **[1](#genesis-48-1)** Some time later Joseph was told, "Your father is ill." So he set out with his two sons, Manasseh and Ephraim. {#genesis-48-1}
 
 **[2](#genesis-48-2)** When Jacob was told, "Your son Joseph has come to you," Israel rallied his strength and sat up in bed. {#genesis-48-2}
@@ -3054,6 +3154,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#genesis-48-22)** And to you, as one who is above your brothers, I give the ridge of land that I took from the Amorites with my sword and bow." {#genesis-48-22}
 
 ### Genesis 49
+
+[Open Genesis 49 on its own page](/bible/versions/bsb/text/genesis/49/)
 
 **[1](#genesis-49-1)** Then Jacob called for his sons and said, "Gather around so that I can tell you what will happen to you in the days to come: {#genesis-49-1}
 
@@ -3123,6 +3225,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Genesis 50
 
+[Open Genesis 50 on its own page](/bible/versions/bsb/text/genesis/50/)
+
 **[1](#genesis-50-1)** Then Joseph fell upon his father's face, wept over him, and kissed him. {#genesis-50-1}
 
 **[2](#genesis-50-2)** And Joseph directed the physicians in his service to embalm his father Israel. So they embalmed him, {#genesis-50-2}
@@ -3177,7 +3281,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Exodus
 
+[Open Exodus on its own page](/bible/versions/bsb/text/exodus/)
+
 ### Exodus 1
+
+[Open Exodus 1 on its own page](/bible/versions/bsb/text/exodus/1/)
 
 **[1](#exodus-1-1)** These are the names of the sons of Israel who went to Egypt with Jacob, each with his family: {#exodus-1-1}
 
@@ -3224,6 +3332,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#exodus-1-22)** Then Pharaoh commanded all his people: "Every son born to the Hebrews you must throw into the Nile, but every daughter you may allow to live." {#exodus-1-22}
 
 ### Exodus 2
+
+[Open Exodus 2 on its own page](/bible/versions/bsb/text/exodus/2/)
 
 **[1](#exodus-2-1)** Now a man of the house of Levi married a daughter of Levi, {#exodus-2-1}
 
@@ -3277,6 +3387,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 3
 
+[Open Exodus 3 on its own page](/bible/versions/bsb/text/exodus/3/)
+
 **[1](#exodus-3-1)** Meanwhile, Moses was shepherding the flock of his father-in-law Jethro, the priest of Midian. He led the flock to the far side of the wilderness and came to Horeb, the mountain of God. {#exodus-3-1}
 
 **[2](#exodus-3-2)** There the angel of the LORD appeared to him in a blazing fire from within a bush. Moses saw the bush ablaze with fire, but it was not consumed. {#exodus-3-2}
@@ -3322,6 +3434,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#exodus-3-22)** Every woman shall ask her neighbor and any woman staying in her house for silver and gold jewelry and clothing, and you will put them on your sons and daughters. So you will plunder the Egyptians." {#exodus-3-22}
 
 ### Exodus 4
+
+[Open Exodus 4 on its own page](/bible/versions/bsb/text/exodus/4/)
 
 **[1](#exodus-4-1)** Then Moses answered, "What if they do not believe me or listen to my voice? For they may say, 'The LORD has not appeared to you.'" {#exodus-4-1}
 
@@ -3387,6 +3501,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 5
 
+[Open Exodus 5 on its own page](/bible/versions/bsb/text/exodus/5/)
+
 **[1](#exodus-5-1)** After that, Moses and Aaron went to Pharaoh and said, "This is what the LORD, the God of Israel, says: 'Let My people go, so that they may hold a feast to Me in the wilderness.'" {#exodus-5-1}
 
 **[2](#exodus-5-2)** But Pharaoh replied, "Who is the LORD that I should obey His voice and let Israel go? I do not know the LORD, and I will not let Israel go." {#exodus-5-2}
@@ -3434,6 +3550,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#exodus-5-23)** Ever since I went to Pharaoh to speak in Your name, he has brought trouble on this people, and You have not delivered Your people in any way." {#exodus-5-23}
 
 ### Exodus 6
+
+[Open Exodus 6 on its own page](/bible/versions/bsb/text/exodus/6/)
 
 **[1](#exodus-6-1)** But the LORD said to Moses, "Now you will see what I will do to Pharaoh, for because of My mighty hand he will let the people go; because of My strong hand he will drive them out of his land." {#exodus-6-1}
 
@@ -3497,6 +3615,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 7
 
+[Open Exodus 7 on its own page](/bible/versions/bsb/text/exodus/7/)
+
 **[1](#exodus-7-1)** The LORD answered Moses, "See, I have made you like God to Pharaoh, and your brother Aaron will be your prophet. {#exodus-7-1}
 
 **[2](#exodus-7-2)** You are to speak all that I command you, and your brother Aaron is to tell Pharaoh to let the Israelites go out of his land. {#exodus-7-2}
@@ -3548,6 +3668,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#exodus-7-25)** And seven full days passed after the LORD had struck the Nile. {#exodus-7-25}
 
 ### Exodus 8
+
+[Open Exodus 8 on its own page](/bible/versions/bsb/text/exodus/8/)
 
 **[1](#exodus-8-1)** Then the LORD said to Moses, "Go to Pharaoh and tell him that this is what the LORD says: 'Let My people go, so that they may worship Me. {#exodus-8-1}
 
@@ -3614,6 +3736,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[32](#exodus-8-32)** But Pharaoh hardened his heart this time as well, and he would not let the people go. {#exodus-8-32}
 
 ### Exodus 9
+
+[Open Exodus 9 on its own page](/bible/versions/bsb/text/exodus/9/)
 
 **[1](#exodus-9-1)** Then the LORD said to Moses, "Go to Pharaoh and tell him that this is what the LORD, the God of the Hebrews, says: 'Let My people go, so that they may worship Me. {#exodus-9-1}
 
@@ -3687,6 +3811,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 10
 
+[Open Exodus 10 on its own page](/bible/versions/bsb/text/exodus/10/)
+
 **[1](#exodus-10-1)** Then the LORD said to Moses, "Go to Pharaoh, for I have hardened his heart and the hearts of his officials, that I may perform these miraculous signs of Mine among them, {#exodus-10-1}
 
 **[2](#exodus-10-2)** and that you may tell your children and grandchildren how severely I dealt with the Egyptians when I performed miraculous signs among them, so that all of you may know that I am the LORD." {#exodus-10-2}
@@ -3747,6 +3873,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 11
 
+[Open Exodus 11 on its own page](/bible/versions/bsb/text/exodus/11/)
+
 **[1](#exodus-11-1)** Then the LORD said to Moses, "I will bring upon Pharaoh and Egypt one more plague. After that, he will allow you to leave this place. And when he lets you go, he will drive you out completely. {#exodus-11-1}
 
 **[2](#exodus-11-2)** Now announce to the people that men and women alike should ask their neighbors for articles of silver and gold." {#exodus-11-2}
@@ -3768,6 +3896,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#exodus-11-10)** Moses and Aaron did all these wonders before Pharaoh, but the LORD hardened Pharaoh's heart so that he would not let the Israelites go out of his land. {#exodus-11-10}
 
 ### Exodus 12
+
+[Open Exodus 12 on its own page](/bible/versions/bsb/text/exodus/12/)
 
 **[1](#exodus-12-1)** Now the LORD said to Moses and Aaron in the land of Egypt, {#exodus-12-1}
 
@@ -3873,6 +4003,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 13
 
+[Open Exodus 13 on its own page](/bible/versions/bsb/text/exodus/13/)
+
 **[1](#exodus-13-1)** Then the LORD said to Moses, {#exodus-13-1}
 
 **[2](#exodus-13-2)** "Consecrate to Me every firstborn male. The firstborn from every womb among the Israelites belongs to Me, both of man and beast." {#exodus-13-2}
@@ -3918,6 +4050,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#exodus-13-22)** Neither the pillar of cloud by day nor the pillar of fire by night left its place before the people. {#exodus-13-22}
 
 ### Exodus 14
+
+[Open Exodus 14 on its own page](/bible/versions/bsb/text/exodus/14/)
 
 **[1](#exodus-14-1)** Then the LORD said to Moses, {#exodus-14-1}
 
@@ -3983,6 +4117,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 15
 
+[Open Exodus 15 on its own page](/bible/versions/bsb/text/exodus/15/)
+
 **[1](#exodus-15-1)** Then Moses and the Israelites sang this song to the LORD: "I will sing to the LORD, for He is highly exalted. The horse and rider He has thrown into the sea. {#exodus-15-1}
 
 **[2](#exodus-15-2)** The LORD is my strength and my song, and He has become my salvation. He is my God, and I will praise Him, my father's God, and I will exalt Him. {#exodus-15-2}
@@ -4038,6 +4174,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#exodus-15-27)** Then they came to Elim, where there were twelve springs of water and seventy palm trees, and they camped there by the waters. {#exodus-15-27}
 
 ### Exodus 16
+
+[Open Exodus 16 on its own page](/bible/versions/bsb/text/exodus/16/)
 
 **[1](#exodus-16-1)** On the fifteenth day of the second month after they had left the land of Egypt, the whole congregation of Israel set out from Elim and came to the Desert of Sin, which is between Elim and Sinai. {#exodus-16-1}
 
@@ -4113,6 +4251,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 17
 
+[Open Exodus 17 on its own page](/bible/versions/bsb/text/exodus/17/)
+
 **[1](#exodus-17-1)** Then the whole congregation of Israel left the Desert of Sin, moving from place to place as the LORD commanded. They camped at Rephidim, but there was no water for the people to drink. {#exodus-17-1}
 
 **[2](#exodus-17-2)** So the people contended with Moses, "Give us water to drink." "Why do you contend with me?" Moses replied. "Why do you test the LORD?" {#exodus-17-2}
@@ -4146,6 +4286,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#exodus-17-16)** "Indeed," he said, "a hand was lifted up toward the throne of the LORD. The LORD will war against Amalek from generation to generation." {#exodus-17-16}
 
 ### Exodus 18
+
+[Open Exodus 18 on its own page](/bible/versions/bsb/text/exodus/18/)
 
 **[1](#exodus-18-1)** Now Moses' father-in-law Jethro, the priest of Midian, heard about all that God had done for Moses and His people Israel, and how the LORD had brought Israel out of Egypt. {#exodus-18-1}
 
@@ -4203,6 +4345,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 19
 
+[Open Exodus 19 on its own page](/bible/versions/bsb/text/exodus/19/)
+
 **[1](#exodus-19-1)** In the third month, on the same day of the month that the Israelites had left the land of Egypt, they came to the Wilderness of Sinai. {#exodus-19-1}
 
 **[2](#exodus-19-2)** After they had set out from Rephidim, they entered the Wilderness of Sinai, and Israel camped there in front of the mountain. {#exodus-19-2}
@@ -4254,6 +4398,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#exodus-19-25)** So Moses went down to the people and spoke to them. {#exodus-19-25}
 
 ### Exodus 20
+
+[Open Exodus 20 on its own page](/bible/versions/bsb/text/exodus/20/)
 
 **[1](#exodus-20-1)** And God spoke all these words: {#exodus-20-1}
 
@@ -4308,6 +4454,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[26](#exodus-20-26)** And you must not go up to My altar on steps, lest your nakedness be exposed on it.' {#exodus-20-26}
 
 ### Exodus 21
+
+[Open Exodus 21 on its own page](/bible/versions/bsb/text/exodus/21/)
 
 **[1](#exodus-21-1)** "These are the ordinances that you are to set before them: {#exodus-21-1}
 
@@ -4383,6 +4531,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 22
 
+[Open Exodus 22 on its own page](/bible/versions/bsb/text/exodus/22/)
+
 **[1](#exodus-22-1)** "If a man steals an ox or a sheep and slaughters or sells it, he must repay five oxen for an ox and four sheep for a sheep. {#exodus-22-1}
 
 **[2](#exodus-22-2)** If a thief is caught breaking in and is beaten to death, no one shall be guilty of bloodshed. {#exodus-22-2}
@@ -4446,6 +4596,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#exodus-22-31)** You are to be My holy people. You must not eat the meat of a mauled animal found in the field; you are to throw it to the dogs. {#exodus-22-31}
 
 ### Exodus 23
+
+[Open Exodus 23 on its own page](/bible/versions/bsb/text/exodus/23/)
 
 **[1](#exodus-23-1)** "You shall not spread a false report. Do not join the wicked by being a malicious witness. {#exodus-23-1}
 
@@ -4515,6 +4667,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 24
 
+[Open Exodus 24 on its own page](/bible/versions/bsb/text/exodus/24/)
+
 **[1](#exodus-24-1)** Then the LORD said to Moses, "Come up to the LORD-you and Aaron, Nadab and Abihu, and seventy of Israel's elders-and you are to worship at a distance. {#exodus-24-1}
 
 **[2](#exodus-24-2)** Moses alone shall approach the LORD, but the others must not come near. And the people may not go up with him." {#exodus-24-2}
@@ -4552,6 +4706,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#exodus-24-18)** Moses entered the cloud as he went up on the mountain, and he remained on the mountain forty days and forty nights. {#exodus-24-18}
 
 ### Exodus 25
+
+[Open Exodus 25 on its own page](/bible/versions/bsb/text/exodus/25/)
 
 **[1](#exodus-25-1)** Then the LORD said to Moses, {#exodus-25-1}
 
@@ -4635,6 +4791,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 26
 
+[Open Exodus 26 on its own page](/bible/versions/bsb/text/exodus/26/)
+
 **[1](#exodus-26-1)** "You are to construct the tabernacle itself with ten curtains of finely spun linen, each with blue, purple, and scarlet yarn, and cherubim skillfully worked into them. {#exodus-26-1}
 
 **[2](#exodus-26-2)** Each curtain shall be twenty-eight cubits long and four cubits wide-all curtains the same size. {#exodus-26-2}
@@ -4711,6 +4869,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 27
 
+[Open Exodus 27 on its own page](/bible/versions/bsb/text/exodus/27/)
+
 **[1](#exodus-27-1)** "You are to build an altar of acacia wood. The altar must be square, five cubits long, five cubits wide, and three cubits high. {#exodus-27-1}
 
 **[2](#exodus-27-2)** Make a horn on each of its four corners, so that the horns are of one piece, and overlay it with bronze. {#exodus-27-2}
@@ -4754,6 +4914,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#exodus-27-21)** In the Tent of Meeting, outside the veil that is in front of the Testimony, Aaron and his sons are to tend the lamps before the LORD from evening until morning. This is to be a permanent statute for the Israelites for the generations to come. {#exodus-27-21}
 
 ### Exodus 28
+
+[Open Exodus 28 on its own page](/bible/versions/bsb/text/exodus/28/)
 
 **[1](#exodus-28-1)** "Next, have your brother Aaron brought to you from among the Israelites, along with his sons Nadab, Abihu, Eleazar, and Ithamar, to serve Me as priests. {#exodus-28-1}
 
@@ -4842,6 +5004,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[43](#exodus-28-43)** Aaron and his sons must wear them whenever they enter the Tent of Meeting or approach the altar to minister in the Holy Place, so that they will not incur guilt and die. This is to be a permanent statute for Aaron and his descendants. {#exodus-28-43}
 
 ### Exodus 29
+
+[Open Exodus 29 on its own page](/bible/versions/bsb/text/exodus/29/)
 
 **[1](#exodus-29-1)** "Now this is what you are to do to consecrate Aaron and his sons to serve Me as priests: Take a young bull and two rams without blemish, {#exodus-29-1}
 
@@ -4937,6 +5101,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 30
 
+[Open Exodus 30 on its own page](/bible/versions/bsb/text/exodus/30/)
+
 **[1](#exodus-30-1)** "You are also to make an altar of acacia wood for the burning of incense. {#exodus-30-1}
 
 **[2](#exodus-30-2)** It is to be square, a cubit long, a cubit wide, and two cubits high. Its horns must be of one piece. {#exodus-30-2}
@@ -5015,6 +5181,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 31
 
+[Open Exodus 31 on its own page](/bible/versions/bsb/text/exodus/31/)
+
 **[1](#exodus-31-1)** Then the LORD said to Moses, {#exodus-31-1}
 
 **[2](#exodus-31-2)** "See, I have called by name Bezalel son of Uri, the son of Hur, of the tribe of Judah. {#exodus-31-2}
@@ -5052,6 +5220,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#exodus-31-18)** When the LORD had finished speaking with Moses on Mount Sinai, He gave him the two tablets of the Testimony, tablets of stone inscribed by the finger of God. {#exodus-31-18}
 
 ### Exodus 32
+
+[Open Exodus 32 on its own page](/bible/versions/bsb/text/exodus/32/)
 
 **[1](#exodus-32-1)** Now when the people saw that Moses was delayed in coming down from the mountain, they gathered around Aaron and said, "Come, make us gods who will go before us. As for this Moses who brought us up out of the land of Egypt, we do not know what has happened to him!" {#exodus-32-1}
 
@@ -5125,6 +5295,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 33
 
+[Open Exodus 33 on its own page](/bible/versions/bsb/text/exodus/33/)
+
 **[1](#exodus-33-1)** Then the LORD said to Moses, "Leave this place, you and the people you brought up out of the land of Egypt, and go to the land that I promised to Abraham, Isaac, and Jacob when I said, 'I will give it to your descendants.' {#exodus-33-1}
 
 **[2](#exodus-33-2)** And I will send an angel before you, and I will drive out the Canaanites, Amorites, Hittites, Perizzites, Hivites, and Jebusites. {#exodus-33-2}
@@ -5172,6 +5344,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#exodus-33-23)** Then I will take My hand away, and you will see My back; but My face must not be seen." {#exodus-33-23}
 
 ### Exodus 34
+
+[Open Exodus 34 on its own page](/bible/versions/bsb/text/exodus/34/)
 
 **[1](#exodus-34-1)** Then the LORD said to Moses, "Chisel out two stone tablets like the originals, and I will write on them the words that were on the first tablets, which you broke. {#exodus-34-1}
 
@@ -5245,6 +5419,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 35
 
+[Open Exodus 35 on its own page](/bible/versions/bsb/text/exodus/35/)
+
 **[1](#exodus-35-1)** Then Moses assembled the whole congregation of Israel and said to them, "These are the things that the LORD has commanded you to do: {#exodus-35-1}
 
 **[2](#exodus-35-2)** For six days work may be done, but the seventh day shall be your holy day, a Sabbath of complete rest to the LORD. Whoever does any work on that day must be put to death. {#exodus-35-2}
@@ -5316,6 +5492,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[35](#exodus-35-35)** He has filled them with skill to do all kinds of work as engravers, designers, embroiderers in blue, purple, and scarlet yarn and fine linen, and as weavers-as artistic designers of every kind of craft. {#exodus-35-35}
 
 ### Exodus 36
+
+[Open Exodus 36 on its own page](/bible/versions/bsb/text/exodus/36/)
 
 **[1](#exodus-36-1)** "So Bezalel, Oholiab, and every skilled person are to carry out everything commanded by the LORD, who has given them skill and ability to know how to perform all the work of constructing the sanctuary." {#exodus-36-1}
 
@@ -5395,6 +5573,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 37
 
+[Open Exodus 37 on its own page](/bible/versions/bsb/text/exodus/37/)
+
 **[1](#exodus-37-1)** Bezalel went on to construct the ark of acacia wood, two and a half cubits long, a cubit and a half wide, and a cubit and a half high. {#exodus-37-1}
 
 **[2](#exodus-37-2)** He overlaid it with pure gold, both inside and out, and made a gold molding around it. {#exodus-37-2}
@@ -5454,6 +5634,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#exodus-37-29)** He also made the sacred anointing oil and the pure, fragrant incense, the work of a perfumer. {#exodus-37-29}
 
 ### Exodus 38
+
+[Open Exodus 38 on its own page](/bible/versions/bsb/text/exodus/38/)
 
 **[1](#exodus-38-1)** Bezalel constructed the altar of burnt offering from acacia wood. It was square, five cubits long, five cubits wide, and three cubits high. {#exodus-38-1}
 
@@ -5518,6 +5700,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#exodus-38-31)** the bases for the surrounding courtyard and its gate, and all the tent pegs for the tabernacle and its surrounding courtyard. {#exodus-38-31}
 
 ### Exodus 39
+
+[Open Exodus 39 on its own page](/bible/versions/bsb/text/exodus/39/)
 
 **[1](#exodus-39-1)** From the blue, purple, and scarlet yarn they made specially woven garments for ministry in the sanctuary, as well as the holy garments for Aaron, just as the LORD had commanded Moses. {#exodus-39-1}
 
@@ -5607,6 +5791,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Exodus 40
 
+[Open Exodus 40 on its own page](/bible/versions/bsb/text/exodus/40/)
+
 **[1](#exodus-40-1)** Then the LORD said to Moses, {#exodus-40-1}
 
 **[2](#exodus-40-2)** "On the first day of the first month you are to set up the tabernacle, the Tent of Meeting. {#exodus-40-2}
@@ -5685,7 +5871,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Leviticus
 
+[Open Leviticus on its own page](/bible/versions/bsb/text/leviticus/)
+
 ### Leviticus 1
+
+[Open Leviticus 1 on its own page](/bible/versions/bsb/text/leviticus/1/)
 
 **[1](#leviticus-1-1)** Then the LORD called to Moses and spoke to him from the Tent of Meeting, saying, {#leviticus-1-1}
 
@@ -5723,6 +5913,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 2
 
+[Open Leviticus 2 on its own page](/bible/versions/bsb/text/leviticus/2/)
+
 **[1](#leviticus-2-1)** "When anyone brings a grain offering to the LORD, his offering must consist of fine flour. He is to pour olive oil on it, put frankincense on it, {#leviticus-2-1}
 
 **[2](#leviticus-2-2)** and bring it to Aaron's sons the priests. The priest shall take a handful of the flour and oil, together with all the frankincense, and burn this as a memorial portion on the altar, an offering made by fire, a pleasing aroma to the LORD. {#leviticus-2-2}
@@ -5756,6 +5948,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#leviticus-2-16)** The priest shall then burn the memorial portion of the crushed grain and the oil, together with all its frankincense, as an offering made by fire to the LORD. {#leviticus-2-16}
 
 ### Leviticus 3
+
+[Open Leviticus 3 on its own page](/bible/versions/bsb/text/leviticus/3/)
 
 **[1](#leviticus-3-1)** "If one's offering is a peace offering and he offers an animal from the herd, whether male or female, he must present it without blemish before the LORD. {#leviticus-3-1}
 
@@ -5792,6 +5986,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#leviticus-3-17)** This is a permanent statute for the generations to come, wherever you live: You must not eat any fat or any blood." {#leviticus-3-17}
 
 ### Leviticus 4
+
+[Open Leviticus 4 on its own page](/bible/versions/bsb/text/leviticus/4/)
 
 **[1](#leviticus-4-1)** Then the LORD said to Moses, {#leviticus-4-1}
 
@@ -5865,6 +6061,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 5
 
+[Open Leviticus 5 on its own page](/bible/versions/bsb/text/leviticus/5/)
+
 **[1](#leviticus-5-1)** "If someone sins by failing to testify when he hears a public charge about something he has witnessed, whether he has seen it or learned of it, he shall bear the iniquity. {#leviticus-5-1}
 
 **[2](#leviticus-5-2)** Or if a person touches anything unclean-whether the carcass of any unclean wild animal or livestock or crawling creature-even if he is unaware of it, he is unclean and guilty. {#leviticus-5-2}
@@ -5904,6 +6102,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[19](#leviticus-5-19)** It is a guilt offering; he was certainly guilty before the LORD." {#leviticus-5-19}
 
 ### Leviticus 6
+
+[Open Leviticus 6 on its own page](/bible/versions/bsb/text/leviticus/6/)
 
 **[1](#leviticus-6-1)** And the LORD said to Moses, {#leviticus-6-1}
 
@@ -5966,6 +6166,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#leviticus-6-30)** But no sin offering may be eaten if its blood has been brought into the Tent of Meeting to make atonement in the Holy Place; it must be burned. {#leviticus-6-30}
 
 ### Leviticus 7
+
+[Open Leviticus 7 on its own page](/bible/versions/bsb/text/leviticus/7/)
 
 **[1](#leviticus-7-1)** "Now this is the law of the guilt offering, which is most holy: {#leviticus-7-1}
 
@@ -6045,6 +6247,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 8
 
+[Open Leviticus 8 on its own page](/bible/versions/bsb/text/leviticus/8/)
+
 **[1](#leviticus-8-1)** Then the LORD said to Moses, {#leviticus-8-1}
 
 **[2](#leviticus-8-2)** "Take Aaron and his sons, their garments, the anointing oil, the bull of the sin offering, the two rams, and the basket of unleavened bread, {#leviticus-8-2}
@@ -6119,6 +6323,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 9
 
+[Open Leviticus 9 on its own page](/bible/versions/bsb/text/leviticus/9/)
+
 **[1](#leviticus-9-1)** On the eighth day Moses summoned Aaron and his sons and the elders of Israel. {#leviticus-9-1}
 
 **[2](#leviticus-9-2)** He said to Aaron, "Take for yourself a young bull for a sin offering and a ram for a burnt offering, both without blemish, and present them before the LORD. {#leviticus-9-2}
@@ -6169,6 +6375,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 10
 
+[Open Leviticus 10 on its own page](/bible/versions/bsb/text/leviticus/10/)
+
 **[1](#leviticus-10-1)** Now Aaron's sons Nadab and Abihu took their censers, put fire in them and added incense, and offered unauthorized fire before the LORD, contrary to His command. {#leviticus-10-1}
 
 **[2](#leviticus-10-2)** So fire came out from the presence of the LORD and consumed them, and they died in the presence of the LORD. {#leviticus-10-2}
@@ -6210,6 +6418,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#leviticus-10-20)** And when Moses heard this explanation, he was satisfied. {#leviticus-10-20}
 
 ### Leviticus 11
+
+[Open Leviticus 11 on its own page](/bible/versions/bsb/text/leviticus/11/)
 
 **[1](#leviticus-11-1)** The LORD spoke again to Moses and Aaron, telling them, {#leviticus-11-1}
 
@@ -6307,6 +6517,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 12
 
+[Open Leviticus 12 on its own page](/bible/versions/bsb/text/leviticus/12/)
+
 **[1](#leviticus-12-1)** Then the LORD said to Moses, {#leviticus-12-1}
 
 **[2](#leviticus-12-2)** "Say to the Israelites, 'A woman who becomes pregnant and gives birth to a son will be unclean for seven days, as she is during the days of her menstruation. {#leviticus-12-2}
@@ -6324,6 +6536,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#leviticus-12-8)** But if she cannot afford a lamb, she shall bring two turtledoves or two young pigeons, one for a burnt offering and the other for a sin offering. Then the priest will make atonement for her, and she will be clean.'" {#leviticus-12-8}
 
 ### Leviticus 13
+
+[Open Leviticus 13 on its own page](/bible/versions/bsb/text/leviticus/13/)
 
 **[1](#leviticus-13-1)** Then the LORD said to Moses and Aaron, {#leviticus-13-1}
 
@@ -6445,6 +6659,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 14
 
+[Open Leviticus 14 on its own page](/bible/versions/bsb/text/leviticus/14/)
+
 **[1](#leviticus-14-1)** Then the LORD said to Moses, {#leviticus-14-1}
 
 **[2](#leviticus-14-2)** "This is the law for the one afflicted with a skin disease on the day of his cleansing, when he is brought to the priest. {#leviticus-14-2}
@@ -6561,6 +6777,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 15
 
+[Open Leviticus 15 on its own page](/bible/versions/bsb/text/leviticus/15/)
+
 **[1](#leviticus-15-1)** And the LORD said to Moses and Aaron, {#leviticus-15-1}
 
 **[2](#leviticus-15-2)** "Say to the Israelites, 'When any man has a bodily discharge, the discharge is unclean. {#leviticus-15-2}
@@ -6628,6 +6846,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#leviticus-15-33)** of a woman in her menstrual period, of any male or female who has a discharge, and of a man who lies with an unclean woman.'" {#leviticus-15-33}
 
 ### Leviticus 16
+
+[Open Leviticus 16 on its own page](/bible/versions/bsb/text/leviticus/16/)
 
 **[1](#leviticus-16-1)** Now the LORD spoke to Moses after the death of two of Aaron's sons when they approached the presence of the LORD. {#leviticus-16-1}
 
@@ -6699,6 +6919,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 17
 
+[Open Leviticus 17 on its own page](/bible/versions/bsb/text/leviticus/17/)
+
 **[1](#leviticus-17-1)** Then the LORD said to Moses, {#leviticus-17-1}
 
 **[2](#leviticus-17-2)** "Speak to Aaron, his sons, and all the Israelites and tell them this is what the LORD has commanded: {#leviticus-17-2}
@@ -6732,6 +6954,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#leviticus-17-16)** But if he does not wash his clothes and bathe himself, then he shall bear his iniquity." {#leviticus-17-16}
 
 ### Leviticus 18
+
+[Open Leviticus 18 on its own page](/bible/versions/bsb/text/leviticus/18/)
 
 **[1](#leviticus-18-1)** Then the LORD said to Moses, {#leviticus-18-1}
 
@@ -6794,6 +7018,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#leviticus-18-30)** You must keep My charge not to practice any of the abominable customs that were practiced before you, so that you do not defile yourselves by them. I am the LORD your God." {#leviticus-18-30}
 
 ### Leviticus 19
+
+[Open Leviticus 19 on its own page](/bible/versions/bsb/text/leviticus/19/)
 
 **[1](#leviticus-19-1)** Then the LORD said to Moses, {#leviticus-19-1}
 
@@ -6871,6 +7097,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 20
 
+[Open Leviticus 20 on its own page](/bible/versions/bsb/text/leviticus/20/)
+
 **[1](#leviticus-20-1)** Then the LORD said to Moses, {#leviticus-20-1}
 
 **[2](#leviticus-20-2)** "Tell the Israelites, 'Any Israelite or foreigner living in Israel who gives any of his children to Molech must be put to death. The people of the land are to stone him. {#leviticus-20-2}
@@ -6927,6 +7155,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 21
 
+[Open Leviticus 21 on its own page](/bible/versions/bsb/text/leviticus/21/)
+
 **[1](#leviticus-21-1)** Then the LORD said to Moses, "Speak to Aaron's sons, the priests, and tell them that a priest is not to defile himself for a dead person among his people, {#leviticus-21-1}
 
 **[2](#leviticus-21-2)** except for his immediate family-his mother, father, son, daughter, or brother, {#leviticus-21-2}
@@ -6976,6 +7206,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#leviticus-21-24)** Moses told this to Aaron and his sons and to all the Israelites. {#leviticus-21-24}
 
 ### Leviticus 22
+
+[Open Leviticus 22 on its own page](/bible/versions/bsb/text/leviticus/22/)
 
 **[1](#leviticus-22-1)** Then the LORD said to Moses, {#leviticus-22-1}
 
@@ -7044,6 +7276,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#leviticus-22-33)** who brought you out of the land of Egypt to be your God. I am the LORD." {#leviticus-22-33}
 
 ### Leviticus 23
+
+[Open Leviticus 23 on its own page](/bible/versions/bsb/text/leviticus/23/)
 
 **[1](#leviticus-23-1)** Then the LORD said to Moses, {#leviticus-23-1}
 
@@ -7135,6 +7369,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 24
 
+[Open Leviticus 24 on its own page](/bible/versions/bsb/text/leviticus/24/)
+
 **[1](#leviticus-24-1)** Then the LORD said to Moses, {#leviticus-24-1}
 
 **[2](#leviticus-24-2)** "Command the Israelites to bring you pure oil of pressed olives for the light, to keep the lamps burning continually. {#leviticus-24-2}
@@ -7182,6 +7418,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#leviticus-24-23)** Then Moses spoke to the Israelites, and they took the blasphemer outside the camp and stoned him. So the Israelites did as the LORD had commanded Moses. {#leviticus-24-23}
 
 ### Leviticus 25
+
+[Open Leviticus 25 on its own page](/bible/versions/bsb/text/leviticus/25/)
 
 **[1](#leviticus-25-1)** Then the LORD said to Moses on Mount Sinai, {#leviticus-25-1}
 
@@ -7295,6 +7533,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 26
 
+[Open Leviticus 26 on its own page](/bible/versions/bsb/text/leviticus/26/)
+
 **[1](#leviticus-26-1)** "You must not make idols for yourselves or set up a carved image or sacred pillar; you must not place a sculpted stone in your land to bow down to it. For I am the LORD your God. {#leviticus-26-1}
 
 **[2](#leviticus-26-2)** You must keep My Sabbaths and have reverence for My sanctuary. I am the LORD. {#leviticus-26-2}
@@ -7389,6 +7629,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Leviticus 27
 
+[Open Leviticus 27 on its own page](/bible/versions/bsb/text/leviticus/27/)
+
 **[1](#leviticus-27-1)** Then the LORD said to Moses, {#leviticus-27-1}
 
 **[2](#leviticus-27-2)** "Speak to the Israelites and say to them, 'When someone makes a special vow to the LORD involving the value of persons, {#leviticus-27-2}
@@ -7459,7 +7701,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Numbers
 
+[Open Numbers on its own page](/bible/versions/bsb/text/numbers/)
+
 ### Numbers 1
+
+[Open Numbers 1 on its own page](/bible/versions/bsb/text/numbers/1/)
 
 **[1](#numbers-1-1)** On the first day of the second month of the second year after the Israelites had come out of the land of Egypt, the LORD spoke to Moses in the Tent of Meeting in the Wilderness of Sinai. He said: {#numbers-1-1}
 
@@ -7571,6 +7817,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 2
 
+[Open Numbers 2 on its own page](/bible/versions/bsb/text/numbers/2/)
+
 **[1](#numbers-2-1)** Then the LORD said to Moses and Aaron: {#numbers-2-1}
 
 **[2](#numbers-2-2)** "The Israelites are to camp around the Tent of Meeting at a distance from it, each man under his standard, with the banners of his family. {#numbers-2-2}
@@ -7640,6 +7888,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[34](#numbers-2-34)** So the Israelites did everything the LORD commanded Moses; they camped under their standards in this way and set out in the same way, each man with his clan and his family. {#numbers-2-34}
 
 ### Numbers 3
+
+[Open Numbers 3 on its own page](/bible/versions/bsb/text/numbers/3/)
 
 **[1](#numbers-3-1)** This is the account of Aaron and Moses at the time the LORD spoke with Moses on Mount Sinai. {#numbers-3-1}
 
@@ -7745,6 +7995,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 4
 
+[Open Numbers 4 on its own page](/bible/versions/bsb/text/numbers/4/)
+
 **[1](#numbers-4-1)** Then the LORD said to Moses and Aaron, {#numbers-4-1}
 
 **[2](#numbers-4-2)** "Take a census of the Kohathites among the Levites by their clans and families, {#numbers-4-2}
@@ -7845,6 +8097,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 5
 
+[Open Numbers 5 on its own page](/bible/versions/bsb/text/numbers/5/)
+
 **[1](#numbers-5-1)** Then the LORD said to Moses, {#numbers-5-1}
 
 **[2](#numbers-5-2)** "Command the Israelites to send away from the camp anyone with a skin disease, anyone who has a bodily discharge, and anyone who is defiled by a dead body. {#numbers-5-2}
@@ -7909,6 +8163,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 6
 
+[Open Numbers 6 on its own page](/bible/versions/bsb/text/numbers/6/)
+
 **[1](#numbers-6-1)** And the LORD said to Moses, {#numbers-6-1}
 
 **[2](#numbers-6-2)** "Speak to the Israelites and tell them that if a man or woman makes a special vow, the vow of a Nazirite, to separate himself to the LORD, {#numbers-6-2}
@@ -7964,6 +8220,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#numbers-6-27)** So they shall put My name on the Israelites, and I will bless them." {#numbers-6-27}
 
 ### Numbers 7
+
+[Open Numbers 7 on its own page](/bible/versions/bsb/text/numbers/7/)
 
 **[1](#numbers-7-1)** On the day Moses finished setting up the tabernacle, he anointed and consecrated it and all its furnishings, along with the altar and all its utensils. {#numbers-7-1}
 
@@ -8145,6 +8403,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 8
 
+[Open Numbers 8 on its own page](/bible/versions/bsb/text/numbers/8/)
+
 **[1](#numbers-8-1)** Then the LORD said to Moses, {#numbers-8-1}
 
 **[2](#numbers-8-2)** "Speak to Aaron and tell him: 'When you set up the seven lamps, they are to light the area in front of the lampstand.'" {#numbers-8-2}
@@ -8199,6 +8459,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 9
 
+[Open Numbers 9 on its own page](/bible/versions/bsb/text/numbers/9/)
+
 **[1](#numbers-9-1)** In the first month of the second year after Israel had come out of the land of Egypt, the LORD spoke to Moses in the Wilderness of Sinai: {#numbers-9-1}
 
 **[2](#numbers-9-2)** "The Israelites are to observe the Passover at its appointed time. {#numbers-9-2}
@@ -8246,6 +8508,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#numbers-9-23)** They camped at the LORD's command, and they set out at the LORD's command; they carried out the LORD's charge according to His command through Moses. {#numbers-9-23}
 
 ### Numbers 10
+
+[Open Numbers 10 on its own page](/bible/versions/bsb/text/numbers/10/)
 
 **[1](#numbers-10-1)** Then the LORD said to Moses, {#numbers-10-1}
 
@@ -8321,6 +8585,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 11
 
+[Open Numbers 11 on its own page](/bible/versions/bsb/text/numbers/11/)
+
 **[1](#numbers-11-1)** Soon the people began to complain about their hardship in the hearing of the LORD, and when He heard them, His anger was kindled, and fire from the LORD blazed among them and consumed the outskirts of the camp. {#numbers-11-1}
 
 **[2](#numbers-11-2)** And the people cried out to Moses, and he prayed to the LORD, and the fire died down. {#numbers-11-2}
@@ -8393,6 +8659,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 12
 
+[Open Numbers 12 on its own page](/bible/versions/bsb/text/numbers/12/)
+
 **[1](#numbers-12-1)** Then Miriam and Aaron criticized Moses because of the Cushite woman he had married, for he had taken a Cushite wife. {#numbers-12-1}
 
 **[2](#numbers-12-2)** "Does the LORD speak only through Moses?" they said. "Does He not also speak through us?" And the LORD heard this. {#numbers-12-2}
@@ -8426,6 +8694,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#numbers-12-16)** After that, the people set out from Hazeroth and camped in the Wilderness of Paran. {#numbers-12-16}
 
 ### Numbers 13
+
+[Open Numbers 13 on its own page](/bible/versions/bsb/text/numbers/13/)
 
 **[1](#numbers-13-1)** And the LORD said to Moses, {#numbers-13-1}
 
@@ -8494,6 +8764,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#numbers-13-33)** We even saw the Nephilim there-the descendants of Anak that come from the Nephilim! We seemed like grasshoppers in our own sight, and we must have seemed the same to them!" {#numbers-13-33}
 
 ### Numbers 14
+
+[Open Numbers 14 on its own page](/bible/versions/bsb/text/numbers/14/)
 
 **[1](#numbers-14-1)** Then the whole congregation lifted up their voices and cried out, and that night the people wept. {#numbers-14-1}
 
@@ -8587,6 +8859,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 15
 
+[Open Numbers 15 on its own page](/bible/versions/bsb/text/numbers/15/)
+
 **[1](#numbers-15-1)** Then the LORD said to Moses, {#numbers-15-1}
 
 **[2](#numbers-15-2)** "Speak to the Israelites and tell them: After you enter the land that I am giving you as a home {#numbers-15-2}
@@ -8670,6 +8944,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[41](#numbers-15-41)** I am the LORD your God who brought you out of the land of Egypt to be your God. I am the LORD your God." {#numbers-15-41}
 
 ### Numbers 16
+
+[Open Numbers 16 on its own page](/bible/versions/bsb/text/numbers/16/)
 
 **[1](#numbers-16-1)** Now Korah son of Izhar, the son of Kohath son of Levi, along with some Reubenites-Dathan and Abiram, sons of Eliab, and On son of Peleth-conducted {#numbers-16-1}
 
@@ -8773,6 +9049,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 17
 
+[Open Numbers 17 on its own page](/bible/versions/bsb/text/numbers/17/)
+
 **[1](#numbers-17-1)** And the LORD said to Moses, {#numbers-17-1}
 
 **[2](#numbers-17-2)** "Speak to the Israelites and take from them twelve staffs, one from the leader of each tribe. Write each man's name on his staff, {#numbers-17-2}
@@ -8800,6 +9078,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#numbers-17-13)** Anyone who comes near the tabernacle of the LORD will die. Are we all going to perish?" {#numbers-17-13}
 
 ### Numbers 18
+
+[Open Numbers 18 on its own page](/bible/versions/bsb/text/numbers/18/)
 
 **[1](#numbers-18-1)** So the LORD said to Aaron, "You and your sons and your father's house must bear the iniquity involving the sanctuary. And you and your sons alone must bear the iniquity involving your priesthood. {#numbers-18-1}
 
@@ -8867,6 +9147,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 19
 
+[Open Numbers 19 on its own page](/bible/versions/bsb/text/numbers/19/)
+
 **[1](#numbers-19-1)** Then the LORD said to Moses and Aaron, {#numbers-19-1}
 
 **[2](#numbers-19-2)** "This is the statute of the law that the LORD has commanded: Instruct the Israelites to bring you an unblemished red heifer that has no defect and has never been placed under a yoke. {#numbers-19-2}
@@ -8912,6 +9194,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#numbers-19-22)** Anything the unclean person touches will become unclean, and anyone who touches it will be unclean until evening." {#numbers-19-22}
 
 ### Numbers 20
+
+[Open Numbers 20 on its own page](/bible/versions/bsb/text/numbers/20/)
 
 **[1](#numbers-20-1)** In the first month, the whole congregation of Israel entered the Wilderness of Zin and stayed in Kadesh. There Miriam died and was buried. {#numbers-20-1}
 
@@ -8972,6 +9256,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#numbers-20-29)** When the whole congregation saw that Aaron had died, the entire house of Israel mourned for him thirty days. {#numbers-20-29}
 
 ### Numbers 21
+
+[Open Numbers 21 on its own page](/bible/versions/bsb/text/numbers/21/)
 
 **[1](#numbers-21-1)** When the Canaanite king of Arad, who lived in the Negev, heard that Israel was coming along the road to Atharim, he attacked Israel and captured some prisoners. {#numbers-21-1}
 
@@ -9044,6 +9330,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[35](#numbers-21-35)** So they struck down Og, along with his sons and his whole army, until no remnant was left. And they took possession of his land. {#numbers-21-35}
 
 ### Numbers 22
+
+[Open Numbers 22 on its own page](/bible/versions/bsb/text/numbers/22/)
 
 **[1](#numbers-22-1)** Then the Israelites traveled on and camped in the plains of Moab near the Jordan, across from Jericho. {#numbers-22-1}
 
@@ -9129,6 +9417,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 23
 
+[Open Numbers 23 on its own page](/bible/versions/bsb/text/numbers/23/)
+
 **[1](#numbers-23-1)** Then Balaam said to Balak, "Build for me seven altars here, and prepare for me seven bulls and seven rams." {#numbers-23-1}
 
 **[2](#numbers-23-2)** So Balak did as Balaam had instructed, and Balak and Balaam offered a bull and a ram on each altar. {#numbers-23-2}
@@ -9191,6 +9481,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 24
 
+[Open Numbers 24 on its own page](/bible/versions/bsb/text/numbers/24/)
+
 **[1](#numbers-24-1)** And when Balaam saw that it pleased the LORD to bless Israel, he did not resort to sorcery as on previous occasions, but he turned his face toward the wilderness. {#numbers-24-1}
 
 **[2](#numbers-24-2)** When Balaam looked up and saw Israel encamped tribe by tribe, the Spirit of God came upon him, {#numbers-24-2}
@@ -9243,6 +9535,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 25
 
+[Open Numbers 25 on its own page](/bible/versions/bsb/text/numbers/25/)
+
 **[1](#numbers-25-1)** While Israel was staying in Shittim, the men began to indulge in sexual immorality with the daughters of Moab, {#numbers-25-1}
 
 **[2](#numbers-25-2)** who also invited them to the sacrifices for their gods. And the people ate and bowed down to these gods. {#numbers-25-2}
@@ -9280,6 +9574,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#numbers-25-18)** For they assailed you deceitfully when they seduced you in the matter of Peor and their sister Cozbi, the daughter of the Midianite leader, the woman who was killed on the day the plague came because of Peor." {#numbers-25-18}
 
 ### Numbers 26
+
+[Open Numbers 26 on its own page](/bible/versions/bsb/text/numbers/26/)
 
 **[1](#numbers-26-1)** After the plague had ended, the LORD said to Moses and Eleazar son of Aaron the priest, {#numbers-26-1}
 
@@ -9413,6 +9709,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 27
 
+[Open Numbers 27 on its own page](/bible/versions/bsb/text/numbers/27/)
+
 **[1](#numbers-27-1)** Now the daughters of Zelophehad son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, belonged to the clans of Manasseh son of Joseph. These were the names of his daughters: Mahlah, Noah, Hoglah, Milcah, and Tirzah. They approached {#numbers-27-1}
 
 **[2](#numbers-27-2)** the entrance to the Tent of Meeting, stood before Moses, Eleazar the priest, the leaders, and the whole congregation, and said, {#numbers-27-2}
@@ -9460,6 +9758,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#numbers-27-23)** and laid his hands on him and commissioned him, as the LORD had instructed through Moses. {#numbers-27-23}
 
 ### Numbers 28
+
+[Open Numbers 28 on its own page](/bible/versions/bsb/text/numbers/28/)
 
 **[1](#numbers-28-1)** Then the LORD said to Moses, {#numbers-28-1}
 
@@ -9524,6 +9824,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#numbers-28-31)** Offer them with their drink offerings in addition to the regular burnt offering and its grain offering. The animals must be unblemished. {#numbers-28-31}
 
 ### Numbers 29
+
+[Open Numbers 29 on its own page](/bible/versions/bsb/text/numbers/29/)
 
 **[1](#numbers-29-1)** "On the first day of the seventh month, you are to hold a sacred assembly, and you must not do any regular work. This will be a day for you to sound the trumpets. {#numbers-29-1}
 
@@ -9607,6 +9909,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 30
 
+[Open Numbers 30 on its own page](/bible/versions/bsb/text/numbers/30/)
+
 **[1](#numbers-30-1)** Then Moses said to the heads of the tribes of Israel, "This is what the LORD has commanded: {#numbers-30-1}
 
 **[2](#numbers-30-2)** If a man makes a vow to the LORD or swears an oath to obligate himself by a pledge, he must not break his word; he must do everything he has promised. {#numbers-30-2}
@@ -9640,6 +9944,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#numbers-30-16)** These are the statutes that the LORD commanded Moses concerning the relationship between a man and his wife, and between a father and a young daughter still in his home. {#numbers-30-16}
 
 ### Numbers 31
+
+[Open Numbers 31 on its own page](/bible/versions/bsb/text/numbers/31/)
 
 **[1](#numbers-31-1)** And the LORD said to Moses, {#numbers-31-1}
 
@@ -9751,6 +10057,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 32
 
+[Open Numbers 32 on its own page](/bible/versions/bsb/text/numbers/32/)
+
 **[1](#numbers-32-1)** Now the Reubenites and Gadites, who had very large herds and flocks, surveyed the lands of Jazer and Gilead, and they saw that the region was suitable for livestock. {#numbers-32-1}
 
 **[2](#numbers-32-2)** So the Gadites and Reubenites came to Moses, Eleazar the priest, and the leaders of the congregation, and said, {#numbers-32-2}
@@ -9836,6 +10144,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[42](#numbers-32-42)** And Nobah went and captured Kenath and its villages and called it Nobah, after his own name. {#numbers-32-42}
 
 ### Numbers 33
+
+[Open Numbers 33 on its own page](/bible/versions/bsb/text/numbers/33/)
 
 **[1](#numbers-33-1)** These are the journeys of the Israelites when they came out of the land of Egypt by their divisions under the leadership of Moses and Aaron. {#numbers-33-1}
 
@@ -9951,6 +10261,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 34
 
+[Open Numbers 34 on its own page](/bible/versions/bsb/text/numbers/34/)
+
 **[1](#numbers-34-1)** Then the LORD said to Moses, {#numbers-34-1}
 
 **[2](#numbers-34-2)** "Command the Israelites and say to them: When you enter the land of Canaan, it will be allotted to you as an inheritance with these boundaries: {#numbers-34-2}
@@ -10010,6 +10322,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#numbers-34-29)** These are the ones whom the LORD commanded to apportion the inheritance to the Israelites in the land of Canaan. {#numbers-34-29}
 
 ### Numbers 35
+
+[Open Numbers 35 on its own page](/bible/versions/bsb/text/numbers/35/)
 
 **[1](#numbers-35-1)** Again the LORD spoke to Moses on the plains of Moab by the Jordan across from Jericho: {#numbers-35-1}
 
@@ -10081,6 +10395,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Numbers 36
 
+[Open Numbers 36 on its own page](/bible/versions/bsb/text/numbers/36/)
+
 **[1](#numbers-36-1)** Now the family heads of the clan of Gilead son of Machir son of Manasseh, one of the clans of Joseph, approached Moses and the leaders who were the heads of the Israelite families and addressed them, {#numbers-36-1}
 
 **[2](#numbers-36-2)** saying, "When the LORD commanded my lord to give the land as an inheritance to the Israelites by lot, He also commanded him to give the inheritance of our brother Zelophehad to his daughters. {#numbers-36-2}
@@ -10109,7 +10425,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Deuteronomy
 
+[Open Deuteronomy on its own page](/bible/versions/bsb/text/deuteronomy/)
+
 ### Deuteronomy 1
+
+[Open Deuteronomy 1 on its own page](/bible/versions/bsb/text/deuteronomy/1/)
 
 **[1](#deuteronomy-1-1)** These are the words that Moses spoke to all Israel in the wilderness east of the Jordan-in the Arabah opposite Suph-between Paran and Tophel, Laban, Hazeroth, and Dizahab. {#deuteronomy-1-1}
 
@@ -10205,6 +10525,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 2
 
+[Open Deuteronomy 2 on its own page](/bible/versions/bsb/text/deuteronomy/2/)
+
 **[1](#deuteronomy-2-1)** Then we turned back and headed for the wilderness by way of the Red Sea, as the LORD had instructed me, and for many days we wandered around Mount Seir. {#deuteronomy-2-1}
 
 **[2](#deuteronomy-2-2)** At this time the LORD said to me, {#deuteronomy-2-2}
@@ -10281,6 +10603,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 3
 
+[Open Deuteronomy 3 on its own page](/bible/versions/bsb/text/deuteronomy/3/)
+
 **[1](#deuteronomy-3-1)** Then we turned and went up the road to Bashan, and Og king of Bashan and his whole army came out to meet us in battle at Edrei. {#deuteronomy-3-1}
 
 **[2](#deuteronomy-3-2)** But the LORD said to me, "Do not fear him, for I have delivered him into your hand, along with all his people and his land. Do to him as you did to Sihon king of the Amorites, who lived in Heshbon." {#deuteronomy-3-2}
@@ -10340,6 +10664,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#deuteronomy-3-29)** So we stayed in the valley opposite Beth-peor. {#deuteronomy-3-29}
 
 ### Deuteronomy 4
+
+[Open Deuteronomy 4 on its own page](/bible/versions/bsb/text/deuteronomy/4/)
 
 **[1](#deuteronomy-4-1)** Hear now, O Israel, the statutes and ordinances I am teaching you to follow, so that you may live and may enter and take possession of the land that the LORD, the God of your fathers, is giving you. {#deuteronomy-4-1}
 
@@ -10441,6 +10767,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 5
 
+[Open Deuteronomy 5 on its own page](/bible/versions/bsb/text/deuteronomy/5/)
+
 **[1](#deuteronomy-5-1)** Then Moses summoned all Israel and said to them: Hear, O Israel, the statutes and ordinances that I declare in your hearing this day. Learn them and observe them carefully. {#deuteronomy-5-1}
 
 **[2](#deuteronomy-5-2)** The LORD our God made a covenant with us at Horeb. {#deuteronomy-5-2}
@@ -10509,6 +10837,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 6
 
+[Open Deuteronomy 6 on its own page](/bible/versions/bsb/text/deuteronomy/6/)
+
 **[1](#deuteronomy-6-1)** These are the commandments and statutes and ordinances that the LORD your God has instructed me to teach you to follow in the land that you are about to enter and possess, {#deuteronomy-6-1}
 
 **[2](#deuteronomy-6-2)** so that you and your children and grandchildren may fear the LORD your God all the days of your lives by keeping all His statutes and commandments that I give you, and so that your days may be prolonged. {#deuteronomy-6-2}
@@ -10560,6 +10890,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#deuteronomy-6-25)** And if we are careful to observe every one of these commandments before the LORD our God, as He has commanded us, then that will be our righteousness." {#deuteronomy-6-25}
 
 ### Deuteronomy 7
+
+[Open Deuteronomy 7 on its own page](/bible/versions/bsb/text/deuteronomy/7/)
 
 **[1](#deuteronomy-7-1)** When the LORD your God brings you into the land that you are entering to possess, and He drives out before you many nations-the Hittites, Girgashites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites, seven nations larger and stronger than you- {#deuteronomy-7-1}
 
@@ -10615,6 +10947,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 8
 
+[Open Deuteronomy 8 on its own page](/bible/versions/bsb/text/deuteronomy/8/)
+
 **[1](#deuteronomy-8-1)** You must carefully follow every commandment I am giving you today, so that you may live and multiply, and enter and possess the land that the LORD swore to give your fathers. {#deuteronomy-8-1}
 
 **[2](#deuteronomy-8-2)** Remember that these forty years the LORD your God led you all the way in the wilderness, so that He might humble you and test you in order to know what was in your heart, whether or not you would keep His commandments. {#deuteronomy-8-2}
@@ -10656,6 +10990,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#deuteronomy-8-20)** Like the nations that the LORD has destroyed before you, so you will perish if you do not obey the LORD your God. {#deuteronomy-8-20}
 
 ### Deuteronomy 9
+
+[Open Deuteronomy 9 on its own page](/bible/versions/bsb/text/deuteronomy/9/)
 
 **[1](#deuteronomy-9-1)** Hear, O Israel: Today you are about to cross the Jordan to go in and dispossess nations greater and stronger than you, with large cities fortified to the heavens. {#deuteronomy-9-1}
 
@@ -10717,6 +11053,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 10
 
+[Open Deuteronomy 10 on its own page](/bible/versions/bsb/text/deuteronomy/10/)
+
 **[1](#deuteronomy-10-1)** At that time the LORD said to me, "Chisel out two stone tablets like the originals, come up to Me on the mountain, and make an ark of wood. {#deuteronomy-10-1}
 
 **[2](#deuteronomy-10-2)** And I will write on the tablets the words that were on the first tablets, which you broke; and you are to place them in the ark." {#deuteronomy-10-2}
@@ -10762,6 +11100,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#deuteronomy-10-22)** Your fathers went down to Egypt, seventy in all, and now the LORD your God has made you as numerous as the stars in the sky. {#deuteronomy-10-22}
 
 ### Deuteronomy 11
+
+[Open Deuteronomy 11 on its own page](/bible/versions/bsb/text/deuteronomy/11/)
 
 **[1](#deuteronomy-11-1)** You shall therefore love the LORD your God and always keep His charge, His statutes, His ordinances, and His commandments. {#deuteronomy-11-1}
 
@@ -10829,6 +11169,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 12
 
+[Open Deuteronomy 12 on its own page](/bible/versions/bsb/text/deuteronomy/12/)
+
 **[1](#deuteronomy-12-1)** These are the statutes and ordinances you must be careful to follow all the days you live in the land that the LORD, the God of your fathers, has given you to possess. {#deuteronomy-12-1}
 
 **[2](#deuteronomy-12-2)** Destroy completely all the places where the nations you are dispossessing have served their gods-atop the high mountains, on the hills, and under every green tree. {#deuteronomy-12-2}
@@ -10895,6 +11237,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 13
 
+[Open Deuteronomy 13 on its own page](/bible/versions/bsb/text/deuteronomy/13/)
+
 **[1](#deuteronomy-13-1)** If a prophet or dreamer of dreams arises among you and proclaims a sign or wonder to you, {#deuteronomy-13-1}
 
 **[2](#deuteronomy-13-2)** and if the sign or wonder he has spoken to you comes about, but he says, "Let us follow other gods (which you have not known) and let us worship them," {#deuteronomy-13-2}
@@ -10932,6 +11276,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#deuteronomy-13-18)** because you obey the LORD your God, keeping all His commandments I am giving you today and doing what is right in the eyes of the LORD your God. {#deuteronomy-13-18}
 
 ### Deuteronomy 14
+
+[Open Deuteronomy 14 on its own page](/bible/versions/bsb/text/deuteronomy/14/)
 
 **[1](#deuteronomy-14-1)** You are sons of the LORD your God; do not cut yourselves or shave your foreheads on behalf of the dead, {#deuteronomy-14-1}
 
@@ -10993,6 +11339,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 15
 
+[Open Deuteronomy 15 on its own page](/bible/versions/bsb/text/deuteronomy/15/)
+
 **[1](#deuteronomy-15-1)** At the end of every seven years you must cancel debts. {#deuteronomy-15-1}
 
 **[2](#deuteronomy-15-2)** This is the manner of remission: Every creditor shall cancel what he has loaned to his neighbor. He is not to collect anything from his neighbor or brother, because the LORD's time of release has been proclaimed. {#deuteronomy-15-2}
@@ -11041,6 +11389,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 16
 
+[Open Deuteronomy 16 on its own page](/bible/versions/bsb/text/deuteronomy/16/)
+
 **[1](#deuteronomy-16-1)** Observe the month of Abib and celebrate the Passover to the LORD your God, because in the month of Abib the LORD your God brought you out of Egypt by night. {#deuteronomy-16-1}
 
 **[2](#deuteronomy-16-2)** You are to offer to the LORD your God the Passover sacrifice from the herd or flock in the place the LORD will choose as a dwelling for His Name. {#deuteronomy-16-2}
@@ -11087,6 +11437,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 17
 
+[Open Deuteronomy 17 on its own page](/bible/versions/bsb/text/deuteronomy/17/)
+
 **[1](#deuteronomy-17-1)** You shall not sacrifice to the LORD your God an ox or a sheep with any defect or serious flaw, for that is detestable to the LORD your God. {#deuteronomy-17-1}
 
 **[2](#deuteronomy-17-2)** If a man or woman among you in one of the towns that the LORD your God gives you is found doing evil in the sight of the LORD your God by transgressing His covenant {#deuteronomy-17-2}
@@ -11128,6 +11480,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#deuteronomy-17-20)** Then his heart will not be exalted above his countrymen, and he will not turn aside from the commandment, to the right or to the left, in order that he and his sons may reign many years over his kingdom in Israel. {#deuteronomy-17-20}
 
 ### Deuteronomy 18
+
+[Open Deuteronomy 18 on its own page](/bible/versions/bsb/text/deuteronomy/18/)
 
 **[1](#deuteronomy-18-1)** The Levitical priests-indeed the whole tribe of Levi-shall have no portion or inheritance with Israel. They are to eat the offerings made by fire to the LORD; that is their inheritance. {#deuteronomy-18-1}
 
@@ -11175,6 +11529,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 19
 
+[Open Deuteronomy 19 on its own page](/bible/versions/bsb/text/deuteronomy/19/)
+
 **[1](#deuteronomy-19-1)** When the LORD your God has cut off the nations whose land He is giving you, and when you have driven them out and settled in their cities and houses, {#deuteronomy-19-1}
 
 **[2](#deuteronomy-19-2)** then you are to set apart for yourselves three cities within the land that the LORD your God is giving you to possess. {#deuteronomy-19-2}
@@ -11219,6 +11575,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 20
 
+[Open Deuteronomy 20 on its own page](/bible/versions/bsb/text/deuteronomy/20/)
+
 **[1](#deuteronomy-20-1)** When you go out to war against your enemies and see horses, chariots, and an army larger than yours, do not be afraid of them; for the LORD your God, who brought you out of the land of Egypt, is with you. {#deuteronomy-20-1}
 
 **[2](#deuteronomy-20-2)** When you are about to go into battle, the priest is to come forward and address the army, {#deuteronomy-20-2}
@@ -11260,6 +11618,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#deuteronomy-20-20)** But you may destroy the trees that you know do not produce fruit. Use them to build siege works against the city that is waging war against you, until it falls. {#deuteronomy-20-20}
 
 ### Deuteronomy 21
+
+[Open Deuteronomy 21 on its own page](/bible/versions/bsb/text/deuteronomy/21/)
 
 **[1](#deuteronomy-21-1)** If one is found slain, lying in a field in the land that the LORD your God is giving you to possess, and it is not known who killed him, {#deuteronomy-21-1}
 
@@ -11308,6 +11668,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#deuteronomy-21-23)** you must not leave the body on the tree overnight, but you must be sure to bury him that day, because anyone who is hung on a tree is under God's curse. You must not defile the land that the LORD your God is giving you as an inheritance. {#deuteronomy-21-23}
 
 ### Deuteronomy 22
+
+[Open Deuteronomy 22 on its own page](/bible/versions/bsb/text/deuteronomy/22/)
 
 **[1](#deuteronomy-22-1)** If you see your brother's ox or sheep straying, you must not ignore it; be sure to return it to your brother. {#deuteronomy-22-1}
 
@@ -11371,6 +11733,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 23
 
+[Open Deuteronomy 23 on its own page](/bible/versions/bsb/text/deuteronomy/23/)
+
 **[1](#deuteronomy-23-1)** No man with crushed or severed genitals may enter the assembly of the LORD. {#deuteronomy-23-1}
 
 **[2](#deuteronomy-23-2)** No one of illegitimate birth may enter the assembly of the LORD, nor may any of his descendants, even to the tenth generation. {#deuteronomy-23-2}
@@ -11423,6 +11787,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 24
 
+[Open Deuteronomy 24 on its own page](/bible/versions/bsb/text/deuteronomy/24/)
+
 **[1](#deuteronomy-24-1)** If a man marries a woman, but she becomes displeasing to him because he finds some indecency in her, he may write her a certificate of divorce, hand it to her, and send her away from his house. {#deuteronomy-24-1}
 
 **[2](#deuteronomy-24-2)** If, after leaving his house, she goes and becomes another man's wife, {#deuteronomy-24-2}
@@ -11469,6 +11835,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 25
 
+[Open Deuteronomy 25 on its own page](/bible/versions/bsb/text/deuteronomy/25/)
+
 **[1](#deuteronomy-25-1)** If there is a dispute between men, they are to go to court to be judged, so that the innocent may be acquitted and the guilty condemned. {#deuteronomy-25-1}
 
 **[2](#deuteronomy-25-2)** If the guilty man deserves to be beaten, the judge shall have him lie down and be flogged in his presence with the number of lashes his crime warrants. {#deuteronomy-25-2}
@@ -11509,6 +11877,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 26
 
+[Open Deuteronomy 26 on its own page](/bible/versions/bsb/text/deuteronomy/26/)
+
 **[1](#deuteronomy-26-1)** When you enter the land that the LORD your God is giving you as an inheritance, and you take possession of it and settle in it, {#deuteronomy-26-1}
 
 **[2](#deuteronomy-26-2)** you are to take some of the firstfruits of all your produce from the soil of the land that the LORD your God is giving you and put them in a basket. Then go to the place the LORD your God will choose as a dwelling for His Name, {#deuteronomy-26-2}
@@ -11548,6 +11918,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[19](#deuteronomy-26-19)** that He will set you high in praise and name and honor above all the nations He has made, and that you will be a holy people to the LORD your God, as He has promised. {#deuteronomy-26-19}
 
 ### Deuteronomy 27
+
+[Open Deuteronomy 27 on its own page](/bible/versions/bsb/text/deuteronomy/27/)
 
 **[1](#deuteronomy-27-1)** Then Moses and the elders of Israel commanded the people: "Keep all the commandments I am giving you today. {#deuteronomy-27-1}
 
@@ -11602,6 +11974,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[26](#deuteronomy-27-26)** 'Cursed is he who does not put the words of this law into practice.' And let all the people say, 'Amen!' {#deuteronomy-27-26}
 
 ### Deuteronomy 28
+
+[Open Deuteronomy 28 on its own page](/bible/versions/bsb/text/deuteronomy/28/)
 
 **[1](#deuteronomy-28-1)** "Now if you faithfully obey the voice of the LORD your God and are careful to follow all His commandments I am giving you today, the LORD your God will set you high above all the nations of the earth. {#deuteronomy-28-1}
 
@@ -11741,6 +12115,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 29
 
+[Open Deuteronomy 29 on its own page](/bible/versions/bsb/text/deuteronomy/29/)
+
 **[1](#deuteronomy-29-1)** These are the words of the covenant that the LORD commanded Moses to make with the Israelites in the land of Moab, in addition to the covenant He had made with them at Horeb. {#deuteronomy-29-1}
 
 **[2](#deuteronomy-29-2)** Moses summoned all Israel and proclaimed to them, "You have seen with your own eyes everything the LORD did in Egypt to Pharaoh, to all his officials, and to all his land. {#deuteronomy-29-2}
@@ -11801,6 +12177,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 30
 
+[Open Deuteronomy 30 on its own page](/bible/versions/bsb/text/deuteronomy/30/)
+
 **[1](#deuteronomy-30-1)** "When all these things come upon you-the blessings and curses I have set before you-and you call them to mind in all the nations to which the LORD your God has banished you, {#deuteronomy-30-1}
 
 **[2](#deuteronomy-30-2)** and when you and your children return to the LORD your God and obey His voice with all your heart and all your soul according to everything I am giving you today, {#deuteronomy-30-2}
@@ -11842,6 +12220,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#deuteronomy-30-20)** and that you may love the LORD your God, obey Him, and hold fast to Him. For He is your life, and He will prolong your life in the land that the LORD swore to give to your fathers, to Abraham, Isaac, and Jacob." {#deuteronomy-30-20}
 
 ### Deuteronomy 31
+
+[Open Deuteronomy 31 on its own page](/bible/versions/bsb/text/deuteronomy/31/)
 
 **[1](#deuteronomy-31-1)** When Moses had finished speaking these words to all Israel, {#deuteronomy-31-1}
 
@@ -11904,6 +12284,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#deuteronomy-31-30)** Then Moses recited aloud to the whole assembly of Israel the words of this song from beginning to end: {#deuteronomy-31-30}
 
 ### Deuteronomy 32
+
+[Open Deuteronomy 32 on its own page](/bible/versions/bsb/text/deuteronomy/32/)
 
 **[1](#deuteronomy-32-1)** Give ear, O heavens, and I will speak; hear, O earth, the words of my mouth. {#deuteronomy-32-1}
 
@@ -12011,6 +12393,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 33
 
+[Open Deuteronomy 33 on its own page](/bible/versions/bsb/text/deuteronomy/33/)
+
 **[1](#deuteronomy-33-1)** This is the blessing that Moses the man of God pronounced upon the Israelites before his death. {#deuteronomy-33-1}
 
 **[2](#deuteronomy-33-2)** He said: "The LORD came from Sinai and dawned upon us from Seir; He shone forth from Mount Paran and came with myriads of holy ones, with flaming fire at His right hand. {#deuteronomy-33-2}
@@ -12071,6 +12455,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Deuteronomy 34
 
+[Open Deuteronomy 34 on its own page](/bible/versions/bsb/text/deuteronomy/34/)
+
 **[1](#deuteronomy-34-1)** Then Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, which faces Jericho. And the LORD showed him the whole land-from Gilead as far as Dan, {#deuteronomy-34-1}
 
 **[2](#deuteronomy-34-2)** all of Naphtali, the land of Ephraim and Manasseh, all the land of Judah as far as the Western Sea, {#deuteronomy-34-2}
@@ -12097,7 +12483,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Joshua
 
+[Open Joshua on its own page](/bible/versions/bsb/text/joshua/)
+
 ### Joshua 1
+
+[Open Joshua 1 on its own page](/bible/versions/bsb/text/joshua/1/)
 
 **[1](#joshua-1-1)** Now after the death of His servant Moses, the LORD spoke to Joshua son of Nun, Moses' assistant, saying, {#joshua-1-1}
 
@@ -12136,6 +12526,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#joshua-1-18)** Anyone who rebels against your order and does not obey your words, all that you command him, will be put to death. Above all, be strong and courageous!" {#joshua-1-18}
 
 ### Joshua 2
+
+[Open Joshua 2 on its own page](/bible/versions/bsb/text/joshua/2/)
 
 **[1](#joshua-2-1)** Then Joshua son of Nun secretly sent two spies from Shittim, saying, "Go, inspect the land, especially Jericho." So they went and entered the house of a prostitute named Rahab and stayed there. {#joshua-2-1}
 
@@ -12187,6 +12579,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 3
 
+[Open Joshua 3 on its own page](/bible/versions/bsb/text/joshua/3/)
+
 **[1](#joshua-3-1)** Early the next morning Joshua got up and left Shittim with all the Israelites. They went as far as the Jordan, where they camped before crossing over. {#joshua-3-1}
 
 **[2](#joshua-3-2)** After three days the officers went through the camp {#joshua-3-2}
@@ -12222,6 +12616,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#joshua-3-17)** The priests carrying the ark of the covenant of the LORD stood firm on dry ground in the middle of the Jordan, while all Israel crossed over the dry ground, until the entire nation had crossed the Jordan. {#joshua-3-17}
 
 ### Joshua 4
+
+[Open Joshua 4 on its own page](/bible/versions/bsb/text/joshua/4/)
 
 **[1](#joshua-4-1)** When the whole nation had finished crossing the Jordan, the LORD said to Joshua, {#joshua-4-1}
 
@@ -12273,6 +12669,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 5
 
+[Open Joshua 5 on its own page](/bible/versions/bsb/text/joshua/5/)
+
 **[1](#joshua-5-1)** Now when all the Amorite kings west of the Jordan and all the Canaanite kings along the coast heard how the LORD had dried up the waters of the Jordan before the Israelites until they had crossed over, their hearts melted and their spirits failed for fear of the Israelites. {#joshua-5-1}
 
 **[2](#joshua-5-2)** At that time the LORD said to Joshua, "Make flint knives and circumcise the sons of Israel once again." {#joshua-5-2}
@@ -12304,6 +12702,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#joshua-5-15)** The Commander of the LORD's army replied, "Take off your sandals, for the place where you are standing is holy." And Joshua did so. {#joshua-5-15}
 
 ### Joshua 6
+
+[Open Joshua 6 on its own page](/bible/versions/bsb/text/joshua/6/)
 
 **[1](#joshua-6-1)** Now Jericho was tightly shut up because of the Israelites. No one went out and no one came in. {#joshua-6-1}
 
@@ -12361,6 +12761,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 7
 
+[Open Joshua 7 on its own page](/bible/versions/bsb/text/joshua/7/)
+
 **[1](#joshua-7-1)** The Israelites, however, acted unfaithfully regarding the things devoted to destruction. Achan son of Carmi, the son of Zabdi, the son of Zerah, of the tribe of Judah, took some of what was set apart. So the anger of the LORD burned against the Israelites. {#joshua-7-1}
 
 **[2](#joshua-7-2)** Meanwhile, Joshua sent men from Jericho to Ai, which is near Beth-aven to the east of Bethel, and told them, "Go up and spy out the land." So the men went up and spied out Ai. {#joshua-7-2}
@@ -12414,6 +12816,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[26](#joshua-7-26)** And they heaped over Achan a large pile of rocks that remains to this day. So the LORD turned from His burning anger. Therefore that place is called the Valley of Achor to this day. {#joshua-7-26}
 
 ### Joshua 8
+
+[Open Joshua 8 on its own page](/bible/versions/bsb/text/joshua/8/)
 
 **[1](#joshua-8-1)** Then the LORD said to Joshua, "Do not be afraid or discouraged. Take the whole army with you, and go up and attack Ai. See, I have delivered into your hand the king of Ai, his people, his city, and his land. {#joshua-8-1}
 
@@ -12487,6 +12891,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 9
 
+[Open Joshua 9 on its own page](/bible/versions/bsb/text/joshua/9/)
+
 **[1](#joshua-9-1)** Now when news of this reached all the kings west of the Jordan-those in the hill country, the foothills, and all along the coast of the Great Sea toward Lebanon (the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites)- {#joshua-9-1}
 
 **[2](#joshua-9-2)** they came together to wage war against Joshua and Israel. {#joshua-9-2}
@@ -12542,6 +12948,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#joshua-9-27)** On that day he made them woodcutters and water carriers, as they are to this day for the congregation of the LORD and for the altar at the place He would choose. {#joshua-9-27}
 
 ### Joshua 10
+
+[Open Joshua 10 on its own page](/bible/versions/bsb/text/joshua/10/)
 
 **[1](#joshua-10-1)** Now Adoni-zedek king of Jerusalem heard that Joshua had captured Ai and devoted it to destruction-doing to Ai and its king as he had done to Jericho and its king-and that the people of Gibeon had made peace with Israel and were living near them. {#joshua-10-1}
 
@@ -12631,6 +13039,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 11
 
+[Open Joshua 11 on its own page](/bible/versions/bsb/text/joshua/11/)
+
 **[1](#joshua-11-1)** Now when Jabin king of Hazor heard about these things, he sent word to Jobab king of Madon; to the kings of Shimron and Achshaph; {#joshua-11-1}
 
 **[2](#joshua-11-2)** to the kings of the north in the mountains, in the Arabah south of Chinnereth, in the foothills, and in Naphoth-dor to the west; {#joshua-11-2}
@@ -12678,6 +13088,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#joshua-11-23)** So Joshua took the entire land, in keeping with all that the LORD had spoken to Moses. And Joshua gave it as an inheritance to Israel according to the allotments to their tribes. Then the land had rest from war. {#joshua-11-23}
 
 ### Joshua 12
+
+[Open Joshua 12 on its own page](/bible/versions/bsb/text/joshua/12/)
 
 **[1](#joshua-12-1)** Now these are the kings of the land whom the Israelites struck down and whose lands they took beyond the Jordan to the east, from the Arnon Valley to Mount Hermon, including all the Arabah eastward: {#joshua-12-1}
 
@@ -12728,6 +13140,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#joshua-12-24)** and the king of Tirzah, one. So there were thirty-one kings in all. {#joshua-12-24}
 
 ### Joshua 13
+
+[Open Joshua 13 on its own page](/bible/versions/bsb/text/joshua/13/)
 
 **[1](#joshua-13-1)** Now Joshua was old and well along in years, and the LORD said to him, "You are old and well along in years, but very much of the land remains to be possessed. {#joshua-13-1}
 
@@ -12797,6 +13211,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 14
 
+[Open Joshua 14 on its own page](/bible/versions/bsb/text/joshua/14/)
+
 **[1](#joshua-14-1)** Now these are the portions that the Israelites inherited in the land of Canaan, as distributed by Eleazar the priest, Joshua son of Nun, and the heads of the families of the tribes of Israel. {#joshua-14-1}
 
 **[2](#joshua-14-2)** Their inheritance was assigned by lot for the nine and a half tribes, as the LORD had commanded through Moses. {#joshua-14-2}
@@ -12828,6 +13244,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#joshua-14-15)** (Hebron used to be called Kiriath-arba, after Arba, the greatest man among the Anakim.) Then the land had rest from war. {#joshua-14-15}
 
 ### Joshua 15
+
+[Open Joshua 15 on its own page](/bible/versions/bsb/text/joshua/15/)
 
 **[1](#joshua-15-1)** Now the allotment for the clans of the tribe of Judah extended to the border of Edom, to the Wilderness of Zin at the extreme southern boundary: {#joshua-15-1}
 
@@ -12957,6 +13375,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 16
 
+[Open Joshua 16 on its own page](/bible/versions/bsb/text/joshua/16/)
+
 **[1](#joshua-16-1)** The allotment for the descendants of Joseph extended from the Jordan at Jericho to the waters of Jericho on the east, through the wilderness that goes up from Jericho into the hill country of Bethel. {#joshua-16-1}
 
 **[2](#joshua-16-2)** It went on from Bethel (that is, Luz) and proceeded to the border of the Archites in Ataroth. {#joshua-16-2}
@@ -12978,6 +13398,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#joshua-16-10)** But they did not drive out the Canaanites who lived in Gezer. So the Canaanites dwell among the Ephraimites to this day, but they are forced laborers. {#joshua-16-10}
 
 ### Joshua 17
+
+[Open Joshua 17 on its own page](/bible/versions/bsb/text/joshua/17/)
 
 **[1](#joshua-17-1)** Now this was the allotment for the tribe of Manasseh as Joseph's firstborn son, namely for Machir the firstborn of Manasseh and father of the Gileadites, who had received Gilead and Bashan because Machir was a man of war. {#joshua-17-1}
 
@@ -13016,6 +13438,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#joshua-17-18)** because the hill country will be yours as well. It is a forest; clear it, and its farthest limits will be yours. Although the Canaanites have iron chariots and although they are strong, you can drive them out." {#joshua-17-18}
 
 ### Joshua 18
+
+[Open Joshua 18 on its own page](/bible/versions/bsb/text/joshua/18/)
 
 **[1](#joshua-18-1)** Then the whole congregation of Israel assembled at Shiloh and set up the Tent of Meeting there. And though the land was subdued before them, {#joshua-18-1}
 
@@ -13074,6 +13498,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#joshua-18-28)** Zelah, Haeleph, Jebus (that is, Jerusalem), Gibeah, and Kiriath-jearim-fourteen cities, along with their villages. This was the inheritance of the clans of the tribe of Benjamin. {#joshua-18-28}
 
 ### Joshua 19
+
+[Open Joshua 19 on its own page](/bible/versions/bsb/text/joshua/19/)
 
 **[1](#joshua-19-1)** The second lot came out for the clans of the tribe of Simeon: Their inheritance lay within the territory of Judah {#joshua-19-1}
 
@@ -13179,6 +13605,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 20
 
+[Open Joshua 20 on its own page](/bible/versions/bsb/text/joshua/20/)
+
 **[1](#joshua-20-1)** Then the LORD said to Joshua, {#joshua-20-1}
 
 **[2](#joshua-20-2)** "Tell the Israelites to designate the cities of refuge, as I instructed you through Moses, {#joshua-20-2}
@@ -13198,6 +13626,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#joshua-20-9)** These are the cities appointed for all the Israelites and foreigners among them, so that anyone who kills a person unintentionally may flee there and not die by the hand of the avenger of blood prior to standing trial before the assembly. {#joshua-20-9}
 
 ### Joshua 21
+
+[Open Joshua 21 on its own page](/bible/versions/bsb/text/joshua/21/)
 
 **[1](#joshua-21-1)** Now the family heads of the Levites approached Eleazar the priest, Joshua son of Nun, and the heads of the other tribes of Israel {#joshua-21-1}
 
@@ -13291,6 +13721,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 22
 
+[Open Joshua 22 on its own page](/bible/versions/bsb/text/joshua/22/)
+
 **[1](#joshua-22-1)** Then Joshua summoned the Reubenites, the Gadites, and the half-tribe of Manasseh {#joshua-22-1}
 
 **[2](#joshua-22-2)** and told them, "You have done all that Moses the servant of the LORD commanded you, and you have obeyed my voice in all that I commanded you. {#joshua-22-2}
@@ -13361,6 +13793,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joshua 23
 
+[Open Joshua 23 on its own page](/bible/versions/bsb/text/joshua/23/)
+
 **[1](#joshua-23-1)** A long time after the LORD had given Israel rest from all the enemies around them, when Joshua was old and well along in years, {#joshua-23-1}
 
 **[2](#joshua-23-2)** he summoned all Israel, including its elders, leaders, judges, and officers. "I am old and well along in years," he said, {#joshua-23-2}
@@ -13394,6 +13828,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#joshua-23-16)** If you transgress the covenant of the LORD your God, which He commanded you, and go and serve other gods and bow down to them, then the anger of the LORD will burn against you, and you will quickly perish from this good land He has given you." {#joshua-23-16}
 
 ### Joshua 24
+
+[Open Joshua 24 on its own page](/bible/versions/bsb/text/joshua/24/)
 
 **[1](#joshua-24-1)** Then Joshua assembled all the tribes of Israel at Shechem. He summoned the elders, leaders, judges, and officers of Israel, and they presented themselves before God. {#joshua-24-1}
 
@@ -13463,7 +13899,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Judges
 
+[Open Judges on its own page](/bible/versions/bsb/text/judges/)
+
 ### Judges 1
+
+[Open Judges 1 on its own page](/bible/versions/bsb/text/judges/1/)
 
 **[1](#judges-1-1)** After the death of Joshua, the Israelites inquired of the LORD, "Who will be the first to go up and fight for us against the Canaanites?" {#judges-1-1}
 
@@ -13539,6 +13979,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 2
 
+[Open Judges 2 on its own page](/bible/versions/bsb/text/judges/2/)
+
 **[1](#judges-2-1)** Now the angel of the LORD went up from Gilgal to Bochim and said, "I brought you up out of Egypt and led you into the land that I had promised to your fathers, and I said, 'I will never break My covenant with you, {#judges-2-1}
 
 **[2](#judges-2-2)** and you are not to make a covenant with the people of this land, but you shall tear down their altars.' Yet you have not obeyed My voice. What is this you have done? {#judges-2-2}
@@ -13586,6 +14028,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#judges-2-23)** That is why the LORD had left those nations in place and had not driven them out immediately by delivering them into the hand of Joshua. {#judges-2-23}
 
 ### Judges 3
+
+[Open Judges 3 on its own page](/bible/versions/bsb/text/judges/3/)
 
 **[1](#judges-3-1)** These are the nations that the LORD left to test all the Israelites who had not known any of the wars in Canaan, {#judges-3-1}
 
@@ -13651,6 +14095,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 4
 
+[Open Judges 4 on its own page](/bible/versions/bsb/text/judges/4/)
+
 **[1](#judges-4-1)** After Ehud died, the Israelites again did evil in the sight of the LORD. {#judges-4-1}
 
 **[2](#judges-4-2)** So the LORD sold them into the hand of Jabin king of Canaan, who reigned in Hazor. The commander of his forces was Sisera, who lived in Harosheth-hagoyim. {#judges-4-2}
@@ -13700,6 +14146,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#judges-4-24)** And the hand of the Israelites grew stronger and stronger against Jabin king of Canaan until they destroyed him. {#judges-4-24}
 
 ### Judges 5
+
+[Open Judges 5 on its own page](/bible/versions/bsb/text/judges/5/)
 
 **[1](#judges-5-1)** On that day Deborah and Barak son of Abinoam sang this song: {#judges-5-1}
 
@@ -13764,6 +14212,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#judges-5-31)** So may all Your enemies perish, O LORD! But may those who love You shine like the sun at its brightest." And the land had rest for forty years. {#judges-5-31}
 
 ### Judges 6
+
+[Open Judges 6 on its own page](/bible/versions/bsb/text/judges/6/)
 
 **[1](#judges-6-1)** Again the Israelites did evil in the sight of the LORD; so He delivered them into the hand of Midian for seven years, {#judges-6-1}
 
@@ -13847,6 +14297,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 7
 
+[Open Judges 7 on its own page](/bible/versions/bsb/text/judges/7/)
+
 **[1](#judges-7-1)** Early in the morning Jerubbaal (that is, Gideon) and all the men with him camped beside the spring of Harod. And the camp of Midian was north of them in the valley near the hill of Moreh. {#judges-7-1}
 
 **[2](#judges-7-2)** Then the LORD said to Gideon, "You have too many people for Me to deliver Midian into their hands, lest Israel glorify themselves over Me, saying, 'My own hand has saved me.' {#judges-7-2}
@@ -13898,6 +14350,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#judges-7-25)** They also captured Oreb and Zeeb, the two princes of Midian; and they killed Oreb at the rock of Oreb and Zeeb at the winepress of Zeeb. So they pursued the Midianites and brought the heads of Oreb and Zeeb to Gideon on the other side of the Jordan. {#judges-7-25}
 
 ### Judges 8
+
+[Open Judges 8 on its own page](/bible/versions/bsb/text/judges/8/)
 
 **[1](#judges-8-1)** Then the men of Ephraim said to Gideon, "Why have you done this to us? Why did you fail to call us when you went to fight against Midian?" And they contended with him violently. {#judges-8-1}
 
@@ -13970,6 +14424,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[35](#judges-8-35)** They did not show kindness to the house of Jerubbaal (that is, Gideon) for all the good things he had done for Israel. {#judges-8-35}
 
 ### Judges 9
+
+[Open Judges 9 on its own page](/bible/versions/bsb/text/judges/9/)
 
 **[1](#judges-9-1)** Now Abimelech son of Jerubbaal went to his mother's brothers at Shechem and said to them and to all the clan of his mother, {#judges-9-1}
 
@@ -14087,6 +14543,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 10
 
+[Open Judges 10 on its own page](/bible/versions/bsb/text/judges/10/)
+
 **[1](#judges-10-1)** After the time of Abimelech, a man of Issachar, Tola son of Puah, the son of Dodo, rose up to save Israel. He lived in Shamir, in the hill country of Ephraim. {#judges-10-1}
 
 **[2](#judges-10-2)** Tola judged Israel twenty-three years, and when he died, he was buried in Shamir. {#judges-10-2}
@@ -14124,6 +14582,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#judges-10-18)** And the rulers of Gilead said to one another, "Whoever will launch the attack against the Ammonites will be the head of all who live in Gilead." {#judges-10-18}
 
 ### Judges 11
+
+[Open Judges 11 on its own page](/bible/versions/bsb/text/judges/11/)
 
 **[1](#judges-11-1)** Now Jephthah the Gileadite was a mighty man of valor; he was the son of a prostitute, and Gilead was his father. {#judges-11-1}
 
@@ -14207,6 +14667,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 12
 
+[Open Judges 12 on its own page](/bible/versions/bsb/text/judges/12/)
+
 **[1](#judges-12-1)** Then the men of Ephraim assembled and crossed the Jordan to Zaphon. They said to Jephthah, "Why have you crossed over to fight the Ammonites without calling us to go with you? We will burn your house down with you inside!" {#judges-12-1}
 
 **[2](#judges-12-2)** But Jephthah replied, "My people and I had a serious conflict with the Ammonites, and when I called, you did not save me out of their hands. {#judges-12-2}
@@ -14238,6 +14700,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#judges-12-15)** Then Abdon son of Hillel, from Pirathon, died, and he was buried at Pirathon in Ephraim, in the hill country of the Amalekites. {#judges-12-15}
 
 ### Judges 13
+
+[Open Judges 13 on its own page](/bible/versions/bsb/text/judges/13/)
 
 **[1](#judges-13-1)** Again the Israelites did evil in the sight of the LORD, so He delivered them into the hand of the Philistines for forty years. {#judges-13-1}
 
@@ -14291,6 +14755,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 14
 
+[Open Judges 14 on its own page](/bible/versions/bsb/text/judges/14/)
+
 **[1](#judges-14-1)** One day Samson went down to Timnah, where he saw a young Philistine woman. {#judges-14-1}
 
 **[2](#judges-14-2)** So he returned and told his father and mother, "I have seen a daughter of the Philistines in Timnah. Now get her for me as a wife." {#judges-14-2}
@@ -14333,6 +14799,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 15
 
+[Open Judges 15 on its own page](/bible/versions/bsb/text/judges/15/)
+
 **[1](#judges-15-1)** Later on, at the time of the wheat harvest, Samson took a young goat and went to visit his wife. "I want to go to my wife in her room," he said. But her father would not let him enter. {#judges-15-1}
 
 **[2](#judges-15-2)** "I was sure that you thoroughly hated her," said her father, "so I gave her to one of the men who accompanied you. Is not her younger sister more beautiful than she? Please take her instead." {#judges-15-2}
@@ -14374,6 +14842,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#judges-15-20)** And Samson judged Israel for twenty years in the days of the Philistines. {#judges-15-20}
 
 ### Judges 16
+
+[Open Judges 16 on its own page](/bible/versions/bsb/text/judges/16/)
 
 **[1](#judges-16-1)** One day Samson went to Gaza, where he saw a prostitute and went in to spend the night with her. {#judges-16-1}
 
@@ -14439,6 +14909,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 17
 
+[Open Judges 17 on its own page](/bible/versions/bsb/text/judges/17/)
+
 **[1](#judges-17-1)** Now a man named Micah from the hill country of Ephraim {#judges-17-1}
 
 **[2](#judges-17-2)** said to his mother, "The eleven hundred shekels of silver that were taken from you and about which I heard you utter a curse-I have the silver here with me; I took it." Then his mother said, "Blessed be my son by the LORD!" {#judges-17-2}
@@ -14466,6 +14938,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#judges-17-13)** Then Micah said, "Now I know that the LORD will be good to me, because a Levite has become my priest." {#judges-17-13}
 
 ### Judges 18
+
+[Open Judges 18 on its own page](/bible/versions/bsb/text/judges/18/)
 
 **[1](#judges-18-1)** In those days there was no king in Israel, and the tribe of the Danites was looking for territory to occupy. For up to that time they had not come into an inheritance among the tribes of Israel. {#judges-18-1}
 
@@ -14531,6 +15005,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 19
 
+[Open Judges 19 on its own page](/bible/versions/bsb/text/judges/19/)
+
 **[1](#judges-19-1)** Now in those days, when there was no king in Israel, a Levite who lived in the remote hill country of Ephraim took for himself a concubine from Bethlehem in Judah. {#judges-19-1}
 
 **[2](#judges-19-2)** But she was unfaithful to him and left him to return to her father's house in Bethlehem in Judah. After she had been there four months, {#judges-19-2}
@@ -14592,6 +15068,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#judges-19-30)** And everyone who saw it said, "Nothing like this has been seen or done from the day the Israelites came out of the land of Egypt until this day. Think it over, take counsel, and speak up!" {#judges-19-30}
 
 ### Judges 20
+
+[Open Judges 20 on its own page](/bible/versions/bsb/text/judges/20/)
 
 **[1](#judges-20-1)** Then all the Israelites from Dan to Beersheba and from the land of Gilead came out, and the congregation assembled as one man before the LORD at Mizpah. {#judges-20-1}
 
@@ -14691,6 +15169,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Judges 21
 
+[Open Judges 21 on its own page](/bible/versions/bsb/text/judges/21/)
+
 **[1](#judges-21-1)** Now the men of Israel had sworn an oath at Mizpah, saying, "Not one of us will give his daughter in marriage to a Benjamite." {#judges-21-1}
 
 **[2](#judges-21-2)** So the people came to Bethel and sat there before God until evening, lifting up their voices and weeping bitterly. {#judges-21-2}
@@ -14743,7 +15223,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Ruth
 
+[Open Ruth on its own page](/bible/versions/bsb/text/ruth/)
+
 ### Ruth 1
+
+[Open Ruth 1 on its own page](/bible/versions/bsb/text/ruth/1/)
 
 **[1](#ruth-1-1)** In the days when the judges ruled, there was a famine in the land. And a certain man from Bethlehem in Judah, with his wife and two sons, went to reside in the land of Moab. {#ruth-1-1}
 
@@ -14790,6 +15274,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#ruth-1-22)** So Naomi returned from the land of Moab with her daughter-in-law Ruth the Moabitess. And they arrived in Bethlehem at the beginning of the barley harvest. {#ruth-1-22}
 
 ### Ruth 2
+
+[Open Ruth 2 on its own page](/bible/versions/bsb/text/ruth/2/)
 
 **[1](#ruth-2-1)** Now Naomi had a relative on her husband's side, a prominent man of noble character from the clan of Elimelech, whose name was Boaz. {#ruth-2-1}
 
@@ -14839,6 +15325,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ruth 3
 
+[Open Ruth 3 on its own page](/bible/versions/bsb/text/ruth/3/)
+
 **[1](#ruth-3-1)** One day Ruth's mother-in-law Naomi said to her, "My daughter, should I not seek a resting place for you, that it may be well with you? {#ruth-3-1}
 
 **[2](#ruth-3-2)** Now is not Boaz, with whose servant girls you have been working, a relative of ours? In fact, tonight he is winnowing barley on the threshing floor. {#ruth-3-2}
@@ -14876,6 +15364,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#ruth-3-18)** "Wait, my daughter," said Naomi, "until you find out how things go, for he will not rest unless he has resolved the matter today." {#ruth-3-18}
 
 ### Ruth 4
+
+[Open Ruth 4 on its own page](/bible/versions/bsb/text/ruth/4/)
 
 **[1](#ruth-4-1)** Meanwhile, Boaz went to the gate and sat down there. Soon the kinsman-redeemer of whom he had spoken came along, and Boaz said, "Come over here, my friend, and sit down." So he went over and sat down. {#ruth-4-1}
 
@@ -14923,7 +15413,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 1 Samuel
 
+[Open 1 Samuel on its own page](/bible/versions/bsb/text/1-samuel/)
+
 ### 1 Samuel 1
+
+[Open 1 Samuel 1 on its own page](/bible/versions/bsb/text/1-samuel/1/)
 
 **[1](#1-samuel-1-1)** Now there was a man named Elkanah who was from Ramathaim-zophim in the hill country of Ephraim. He was the son of Jeroham, the son of Elihu, the son of Tohu, the son of Zuph, an Ephraimite. {#1-samuel-1-1}
 
@@ -14982,6 +15476,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#1-samuel-1-28)** I now dedicate the boy to the LORD. For as long as he lives, he is dedicated to the LORD." So they worshiped the LORD there. {#1-samuel-1-28}
 
 ### 1 Samuel 2
+
+[Open 1 Samuel 2 on its own page](/bible/versions/bsb/text/1-samuel/2/)
 
 **[1](#1-samuel-2-1)** At that time Hannah prayed: "My heart rejoices in the LORD in whom my horn is exalted. My mouth speaks boldly against my enemies, for I rejoice in Your salvation. {#1-samuel-2-1}
 
@@ -15057,6 +15553,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 3
 
+[Open 1 Samuel 3 on its own page](/bible/versions/bsb/text/1-samuel/3/)
+
 **[1](#1-samuel-3-1)** And the boy Samuel ministered to the LORD before Eli. Now in those days the word of the LORD was rare and visions were scarce. {#1-samuel-3-1}
 
 **[2](#1-samuel-3-2)** And at that time Eli, whose eyesight had grown so dim that he could not see, was lying in his room. {#1-samuel-3-2}
@@ -15100,6 +15598,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#1-samuel-3-21)** And the LORD continued to appear at Shiloh, because there He revealed Himself to Samuel by His word. {#1-samuel-3-21}
 
 ### 1 Samuel 4
+
+[Open 1 Samuel 4 on its own page](/bible/versions/bsb/text/1-samuel/4/)
 
 **[1](#1-samuel-4-1)** Thus the word of Samuel came to all Israel. Now the Israelites went out to meet the Philistines in battle and camped at Ebenezer, while the Philistines camped at Aphek. {#1-samuel-4-1}
 
@@ -15147,6 +15647,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 5
 
+[Open 1 Samuel 5 on its own page](/bible/versions/bsb/text/1-samuel/5/)
+
 **[1](#1-samuel-5-1)** After the Philistines had captured the ark of God, they took it from Ebenezer to Ashdod, {#1-samuel-5-1}
 
 **[2](#1-samuel-5-2)** carried it into the temple of Dagon, and set it beside his statue. {#1-samuel-5-2}
@@ -15172,6 +15674,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#1-samuel-5-12)** Those who did not die were afflicted with tumors, and the outcry of the city went up to heaven. {#1-samuel-5-12}
 
 ### 1 Samuel 6
+
+[Open 1 Samuel 6 on its own page](/bible/versions/bsb/text/1-samuel/6/)
 
 **[1](#1-samuel-6-1)** When the ark of the LORD had been in the land of the Philistines seven months, {#1-samuel-6-1}
 
@@ -15217,6 +15721,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 7
 
+[Open 1 Samuel 7 on its own page](/bible/versions/bsb/text/1-samuel/7/)
+
 **[1](#1-samuel-7-1)** Then the men of Kiriath-jearim came for the ark of the LORD and took it into Abinadab's house on the hill. And they consecrated his son Eleazar to guard the ark of the LORD. {#1-samuel-7-1}
 
 **[2](#1-samuel-7-2)** And from that day a long time passed, twenty years in all, as the ark remained at Kiriath-jearim. And all the house of Israel mourned and sought after the LORD. {#1-samuel-7-2}
@@ -15252,6 +15758,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#1-samuel-7-17)** Then he would return to Ramah because his home was there, and there he judged Israel and built an altar to the LORD. {#1-samuel-7-17}
 
 ### 1 Samuel 8
+
+[Open 1 Samuel 8 on its own page](/bible/versions/bsb/text/1-samuel/8/)
 
 **[1](#1-samuel-8-1)** When Samuel grew old, he appointed his sons as judges over Israel. {#1-samuel-8-1}
 
@@ -15298,6 +15806,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#1-samuel-8-22)** "Listen to their voice," the LORD said to Samuel. "Appoint a king for them." Then Samuel told the men of Israel, "Everyone must go back to his city." {#1-samuel-8-22}
 
 ### 1 Samuel 9
+
+[Open 1 Samuel 9 on its own page](/bible/versions/bsb/text/1-samuel/9/)
 
 **[1](#1-samuel-9-1)** Now there was a Benjamite, a powerful man, whose name was Kish son of Abiel, the son of Zeror, the son of Becorath, the son of Aphiah of Benjamin. {#1-samuel-9-1}
 
@@ -15355,6 +15865,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 10
 
+[Open 1 Samuel 10 on its own page](/bible/versions/bsb/text/1-samuel/10/)
+
 **[1](#1-samuel-10-1)** Then Samuel took a flask of oil, poured it on Saul's head, kissed him, and said, "Has not the LORD anointed you ruler over His inheritance? {#1-samuel-10-1}
 
 **[2](#1-samuel-10-2)** When you leave me today, you will find two men at Rachel's tomb in Zelzah on the border of Benjamin. They will say to you, 'The donkeys you seek have been found, and now your father has stopped worrying about the donkeys and started worrying about you, asking, "What should I do about my son?"' {#1-samuel-10-2}
@@ -15411,6 +15923,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 11
 
+[Open 1 Samuel 11 on its own page](/bible/versions/bsb/text/1-samuel/11/)
+
 **[1](#1-samuel-11-1)** Soon Nahash the Ammonite came up and laid siege to Jabesh-gilead. All the men of Jabesh said to him, "Make a treaty with us, and we will serve you." {#1-samuel-11-1}
 
 **[2](#1-samuel-11-2)** But Nahash the Ammonite replied, "I will make a treaty with you on one condition, that I may put out everyone's right eye and bring reproach upon all Israel." {#1-samuel-11-2}
@@ -15442,6 +15956,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#1-samuel-11-15)** So all the people went to Gilgal and confirmed Saul as king in the presence of the LORD. There they sacrificed peace offerings before the LORD, and Saul and all the Israelites rejoiced greatly. {#1-samuel-11-15}
 
 ### 1 Samuel 12
+
+[Open 1 Samuel 12 on its own page](/bible/versions/bsb/text/1-samuel/12/)
 
 **[1](#1-samuel-12-1)** Then Samuel said to all Israel, "I have listened to your voice in all that you have said to me, and I have set over you a king. {#1-samuel-12-1}
 
@@ -15495,6 +16011,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 13
 
+[Open 1 Samuel 13 on its own page](/bible/versions/bsb/text/1-samuel/13/)
+
 **[1](#1-samuel-13-1)** Saul was thirty years old when he became king, and he reigned over Israel forty-two years. {#1-samuel-13-1}
 
 **[2](#1-samuel-13-2)** He chose for himself three thousand men of Israel: Two thousand were with Saul at Michmash and in the hill country of Bethel, and a thousand were with Jonathan in Gibeah of Benjamin. And the rest of the troops he sent away, each to his own home. {#1-samuel-13-2}
@@ -15542,6 +16060,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#1-samuel-13-23)** And a garrison of the Philistines had gone out to the pass at Michmash. {#1-samuel-13-23}
 
 ### 1 Samuel 14
+
+[Open 1 Samuel 14 on its own page](/bible/versions/bsb/text/1-samuel/14/)
 
 **[1](#1-samuel-14-1)** One day Jonathan son of Saul said to the young man bearing his armor, "Come, let us cross over to the Philistine outpost on the other side." But Jonathan did not tell his father. {#1-samuel-14-1}
 
@@ -15649,6 +16169,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 15
 
+[Open 1 Samuel 15 on its own page](/bible/versions/bsb/text/1-samuel/15/)
+
 **[1](#1-samuel-15-1)** Then Samuel said to Saul, "The LORD sent me to anoint you king over His people Israel. Now therefore, listen to the words of the LORD. {#1-samuel-15-1}
 
 **[2](#1-samuel-15-2)** This is what the LORD of Hosts says: 'I witnessed what the Amalekites did to the Israelites when they ambushed them on their way up from Egypt. {#1-samuel-15-2}
@@ -15721,6 +16243,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 16
 
+[Open 1 Samuel 16 on its own page](/bible/versions/bsb/text/1-samuel/16/)
+
 **[1](#1-samuel-16-1)** Now the LORD said to Samuel, "How long are you going to mourn for Saul, since I have rejected him as king over Israel? Fill your horn with oil and go. I am sending you to Jesse of Bethlehem, for I have selected from his sons a king for Myself." {#1-samuel-16-1}
 
 **[2](#1-samuel-16-2)** "How can I go?" Samuel asked. "Saul will hear of it and kill me!" The LORD answered, "Take a heifer with you and say, 'I have come to sacrifice to the LORD.' {#1-samuel-16-2}
@@ -15768,6 +16292,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#1-samuel-16-23)** And whenever the spirit from God came upon Saul, David would pick up his harp and play, and Saul would become well, and the spirit of distress would depart from him. {#1-samuel-16-23}
 
 ### 1 Samuel 17
+
+[Open 1 Samuel 17 on its own page](/bible/versions/bsb/text/1-samuel/17/)
 
 **[1](#1-samuel-17-1)** Now the Philistines gathered their forces for war at Socoh in Judah, and they camped between Socoh and Azekah in Ephes-dammim. {#1-samuel-17-1}
 
@@ -15887,6 +16413,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 18
 
+[Open 1 Samuel 18 on its own page](/bible/versions/bsb/text/1-samuel/18/)
+
 **[1](#1-samuel-18-1)** After David had finished speaking with Saul, the souls of Jonathan and David were knit together, and Jonathan loved him as himself. {#1-samuel-18-1}
 
 **[2](#1-samuel-18-2)** And from that day Saul kept David with him and did not let him return to his father's house. {#1-samuel-18-2}
@@ -15949,6 +16477,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 19
 
+[Open 1 Samuel 19 on its own page](/bible/versions/bsb/text/1-samuel/19/)
+
 **[1](#1-samuel-19-1)** Then Saul ordered his son Jonathan and all his servants to kill David. But Jonathan delighted greatly in David, {#1-samuel-19-1}
 
 **[2](#1-samuel-19-2)** so he warned David, saying, "My father Saul intends to kill you. Be on your guard in the morning; find a secret place and hide there. {#1-samuel-19-2}
@@ -15998,6 +16528,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#1-samuel-19-24)** Then Saul stripped off his robes and also prophesied before Samuel. And he collapsed and lay naked all that day and night. That is why it is said, "Is Saul also among the prophets?" {#1-samuel-19-24}
 
 ### 1 Samuel 20
+
+[Open 1 Samuel 20 on its own page](/bible/versions/bsb/text/1-samuel/20/)
 
 **[1](#1-samuel-20-1)** Then David fled from Naioth in Ramah. He came to Jonathan and asked, "What have I done? What is my iniquity? How have I sinned against your father, that he wants to take my life?" {#1-samuel-20-1}
 
@@ -16085,6 +16617,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 21
 
+[Open 1 Samuel 21 on its own page](/bible/versions/bsb/text/1-samuel/21/)
+
 **[1](#1-samuel-21-1)** Then David came to Nob, to Ahimelech the priest. And when Ahimelech met David, he trembled and asked him, "Why are you alone? Why is no one with you?" {#1-samuel-21-1}
 
 **[2](#1-samuel-21-2)** "The king has given me a mission," David replied. "He told me no one is to know about the mission or charge. And I have directed my young men to meet me at a certain place. {#1-samuel-21-2}
@@ -16116,6 +16650,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#1-samuel-21-15)** Am I in need of madmen, that you have brought this man to rave in my presence? Must this man come into my house?" {#1-samuel-21-15}
 
 ### 1 Samuel 22
+
+[Open 1 Samuel 22 on its own page](/bible/versions/bsb/text/1-samuel/22/)
 
 **[1](#1-samuel-22-1)** So David left Gath and took refuge in the cave of Adullam. When his brothers and the rest of his father's household heard about it, they went down to him there. {#1-samuel-22-1}
 
@@ -16164,6 +16700,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#1-samuel-22-23)** Stay with me; do not be afraid, for he who seeks your life is seeking mine as well. You will be safe with me." {#1-samuel-22-23}
 
 ### 1 Samuel 23
+
+[Open 1 Samuel 23 on its own page](/bible/versions/bsb/text/1-samuel/23/)
 
 **[1](#1-samuel-23-1)** Now it was reported to David, "Look, the Philistines are fighting against Keilah and looting the threshing floors." {#1-samuel-23-1}
 
@@ -16225,6 +16763,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 24
 
+[Open 1 Samuel 24 on its own page](/bible/versions/bsb/text/1-samuel/24/)
+
 **[1](#1-samuel-24-1)** After Saul had returned from pursuing the Philistines, he was told, "David is in the wilderness of En-gedi." {#1-samuel-24-1}
 
 **[2](#1-samuel-24-2)** So Saul took three thousand chosen men from all Israel and went to look for David and his men in the region of the Rocks of the Wild Goats. {#1-samuel-24-2}
@@ -16270,6 +16810,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#1-samuel-24-22)** So David gave his oath to Saul. Then Saul returned home, but David and his men went up to the stronghold. {#1-samuel-24-22}
 
 ### 1 Samuel 25
+
+[Open 1 Samuel 25 on its own page](/bible/versions/bsb/text/1-samuel/25/)
 
 **[1](#1-samuel-25-1)** When Samuel died, all Israel gathered to mourn for him; and they buried him at his home in Ramah. Then David set out and went down to the Wilderness of Paran. {#1-samuel-25-1}
 
@@ -16361,6 +16903,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 26
 
+[Open 1 Samuel 26 on its own page](/bible/versions/bsb/text/1-samuel/26/)
+
 **[1](#1-samuel-26-1)** Then the Ziphites came to Saul at Gibeah and said, "Is not David hiding on the hill of Hachilah, opposite Jeshimon?" {#1-samuel-26-1}
 
 **[2](#1-samuel-26-2)** So Saul, accompanied by three thousand chosen men of Israel, went down to the Wilderness of Ziph to search for David there. {#1-samuel-26-2}
@@ -16413,6 +16957,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 27
 
+[Open 1 Samuel 27 on its own page](/bible/versions/bsb/text/1-samuel/27/)
+
 **[1](#1-samuel-27-1)** David, however, said to himself, "One of these days now I will be swept away by the hand of Saul. There is nothing better for me than to escape to the land of the Philistines. Then Saul will stop searching for me all over Israel, and I will slip out of his hand." {#1-samuel-27-1}
 
 **[2](#1-samuel-27-2)** So David set out with his six hundred men and went to Achish son of Maoch, the king of Gath. {#1-samuel-27-2}
@@ -16438,6 +16984,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#1-samuel-27-12)** So Achish trusted David, thinking, "Since he has made himself an utter stench to his people Israel, he will be my servant forever." {#1-samuel-27-12}
 
 ### 1 Samuel 28
+
+[Open 1 Samuel 28 on its own page](/bible/versions/bsb/text/1-samuel/28/)
 
 **[1](#1-samuel-28-1)** Now in those days the Philistines gathered their forces for warfare against Israel. So Achish said to David, "You must understand that you and your men are to go out to battle with me." {#1-samuel-28-1}
 
@@ -16491,6 +17039,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 29
 
+[Open 1 Samuel 29 on its own page](/bible/versions/bsb/text/1-samuel/29/)
+
 **[1](#1-samuel-29-1)** Now the Philistines brought all their forces together at Aphek, while Israel camped by the spring in Jezreel. {#1-samuel-29-1}
 
 **[2](#1-samuel-29-2)** As the Philistine leaders marched out their units of hundreds and thousands, David and his men marched behind them with Achish. {#1-samuel-29-2}
@@ -16514,6 +17064,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#1-samuel-29-11)** So David and his men got up early in the morning to return to the land of the Philistines. And the Philistines went up to Jezreel. {#1-samuel-29-11}
 
 ### 1 Samuel 30
+
+[Open 1 Samuel 30 on its own page](/bible/versions/bsb/text/1-samuel/30/)
 
 **[1](#1-samuel-30-1)** On the third day David and his men arrived in Ziklag, and the Amalekites had raided the Negev, attacked Ziklag, and burned it down. {#1-samuel-30-1}
 
@@ -16579,6 +17131,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Samuel 31
 
+[Open 1 Samuel 31 on its own page](/bible/versions/bsb/text/1-samuel/31/)
+
 **[1](#1-samuel-31-1)** Now the Philistines fought against Israel, and the men of Israel fled before them, and many fell slain on Mount Gilboa. {#1-samuel-31-1}
 
 **[2](#1-samuel-31-2)** The Philistines followed hard after Saul and his sons, and they killed Saul's sons Jonathan, Abinadab, and Malchishua. {#1-samuel-31-2}
@@ -16607,7 +17161,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 2 Samuel
 
+[Open 2 Samuel on its own page](/bible/versions/bsb/text/2-samuel/)
+
 ### 2 Samuel 1
+
+[Open 2 Samuel 1 on its own page](/bible/versions/bsb/text/2-samuel/1/)
 
 **[1](#2-samuel-1-1)** After the death of Saul, David returned from the slaughter of the Amalekites and stayed in Ziklag two days. {#2-samuel-1-1}
 
@@ -16664,6 +17222,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#2-samuel-1-27)** How the mighty have fallen and the weapons of war have perished!" {#2-samuel-1-27}
 
 ### 2 Samuel 2
+
+[Open 2 Samuel 2 on its own page](/bible/versions/bsb/text/2-samuel/2/)
 
 **[1](#2-samuel-2-1)** Some time later, David inquired of the LORD, "Should I go up to one of the towns of Judah?" "Go up," the LORD answered. Then David asked, "Where should I go?" "To Hebron," replied the LORD. {#2-samuel-2-1}
 
@@ -16730,6 +17290,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[32](#2-samuel-2-32)** Later, they took Asahel and buried him in his father's tomb in Bethlehem. Then Joab and his men marched all night and reached Hebron at daybreak. {#2-samuel-2-32}
 
 ### 2 Samuel 3
+
+[Open 2 Samuel 3 on its own page](/bible/versions/bsb/text/2-samuel/3/)
 
 **[1](#2-samuel-3-1)** Now the war between the house of Saul and the house of David was protracted. And David grew stronger and stronger, while the house of Saul grew weaker and weaker. {#2-samuel-3-1}
 
@@ -16811,6 +17373,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 4
 
+[Open 2 Samuel 4 on its own page](/bible/versions/bsb/text/2-samuel/4/)
+
 **[1](#2-samuel-4-1)** Now when Ish-bosheth son of Saul heard that Abner had died in Hebron, he lost courage, and all Israel was dismayed. {#2-samuel-4-1}
 
 **[2](#2-samuel-4-2)** Saul's son had two men who were leaders of raiding parties. One was named Baanah and the other Rechab; they were sons of Rimmon the Beerothite of the tribe of Benjamin-Beeroth is considered part of Benjamin, {#2-samuel-4-2}
@@ -16836,6 +17400,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#2-samuel-4-12)** So David commanded his young men, and they killed Rechab and Baanah. They cut off their hands and feet and hung their bodies by the pool in Hebron, but they took the head of Ish-bosheth and buried it in Abner's tomb in Hebron. {#2-samuel-4-12}
 
 ### 2 Samuel 5
+
+[Open 2 Samuel 5 on its own page](/bible/versions/bsb/text/2-samuel/5/)
 
 **[1](#2-samuel-5-1)** Then all the tribes of Israel came to David at Hebron and said, "Here we are, your own flesh and blood. {#2-samuel-5-1}
 
@@ -16889,6 +17455,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 6
 
+[Open 2 Samuel 6 on its own page](/bible/versions/bsb/text/2-samuel/6/)
+
 **[1](#2-samuel-6-1)** David again assembled the chosen men of Israel, thirty thousand in all. {#2-samuel-6-1}
 
 **[2](#2-samuel-6-2)** And he and all his troops set out for Baale of Judah to bring up from there the ark of God, which is called by the Name-the name of the LORD of Hosts, who is enthroned between the cherubim that are on it. {#2-samuel-6-2}
@@ -16936,6 +17504,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#2-samuel-6-23)** And Michal the daughter of Saul had no children to the day of her death. {#2-samuel-6-23}
 
 ### 2 Samuel 7
+
+[Open 2 Samuel 7 on its own page](/bible/versions/bsb/text/2-samuel/7/)
 
 **[1](#2-samuel-7-1)** After the king had settled into his palace and the LORD had given him rest from all his enemies around him, {#2-samuel-7-1}
 
@@ -16997,6 +17567,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 8
 
+[Open 2 Samuel 8 on its own page](/bible/versions/bsb/text/2-samuel/8/)
+
 **[1](#2-samuel-8-1)** Some time later, David defeated the Philistines, subdued them, and took Metheg-ammah from the hand of the Philistines. {#2-samuel-8-1}
 
 **[2](#2-samuel-8-2)** David also defeated the Moabites, made them lie down on the ground, and measured them off with a cord. He measured off with two lengths those to be put to death, and with one length those to be spared. So the Moabites became subject to David and brought him tribute. {#2-samuel-8-2}
@@ -17035,6 +17607,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 9
 
+[Open 2 Samuel 9 on its own page](/bible/versions/bsb/text/2-samuel/9/)
+
 **[1](#2-samuel-9-1)** Then David asked, "Is there anyone left from the house of Saul to whom I can show kindness for the sake of Jonathan?" {#2-samuel-9-1}
 
 **[2](#2-samuel-9-2)** And there was a servant of Saul's family named Ziba. They summoned him to David, and the king inquired, "Are you Ziba?" "I am your servant," he replied. {#2-samuel-9-2}
@@ -17062,6 +17636,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#2-samuel-9-13)** So Mephibosheth lived in Jerusalem, because he always ate at the king's table, and he was lame in both feet. {#2-samuel-9-13}
 
 ### 2 Samuel 10
+
+[Open 2 Samuel 10 on its own page](/bible/versions/bsb/text/2-samuel/10/)
 
 **[1](#2-samuel-10-1)** Some time later, the king of the Ammonites died and was succeeded by his son Hanun. {#2-samuel-10-1}
 
@@ -17102,6 +17678,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[19](#2-samuel-10-19)** When all the kings who were subject to Hadadezer saw that they had been defeated by Israel, they made peace with Israel and became subject to them. So the Arameans were afraid to help the Ammonites anymore. {#2-samuel-10-19}
 
 ### 2 Samuel 11
+
+[Open 2 Samuel 11 on its own page](/bible/versions/bsb/text/2-samuel/11/)
 
 **[1](#2-samuel-11-1)** In the spring, at the time when kings march out to war, David sent out Joab and his servants with the whole army of Israel. They destroyed the Ammonites and besieged Rabbah, but David remained in Jerusalem. {#2-samuel-11-1}
 
@@ -17158,6 +17736,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#2-samuel-11-27)** And when the time of mourning was over, David had her brought to his house, and she became his wife and bore him a son. But the thing that David had done was evil in the sight of the LORD. {#2-samuel-11-27}
 
 ### 2 Samuel 12
+
+[Open 2 Samuel 12 on its own page](/bible/versions/bsb/text/2-samuel/12/)
 
 **[1](#2-samuel-12-1)** Then the LORD sent Nathan to David, and when he arrived, he said, "There were two men in a certain city, one rich and the other poor. {#2-samuel-12-1}
 
@@ -17222,6 +17802,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#2-samuel-12-31)** David brought out the people who were there and put them to work with saws, iron picks, and axes, and he made them work at the brick kilns. He did the same to all the Ammonite cities. Then David and all his troops returned to Jerusalem. {#2-samuel-12-31}
 
 ### 2 Samuel 13
+
+[Open 2 Samuel 13 on its own page](/bible/versions/bsb/text/2-samuel/13/)
 
 **[1](#2-samuel-13-1)** After some time, David's son Amnon fell in love with Tamar, the beautiful sister of David's son Absalom. {#2-samuel-13-1}
 
@@ -17303,6 +17885,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 14
 
+[Open 2 Samuel 14 on its own page](/bible/versions/bsb/text/2-samuel/14/)
+
 **[1](#2-samuel-14-1)** Now Joab son of Zeruiah perceived that the king's heart longed for Absalom. {#2-samuel-14-1}
 
 **[2](#2-samuel-14-2)** So Joab sent to Tekoa to bring a wise woman from there. He told her, "Please pretend to be a mourner; put on clothes for mourning and do not anoint yourself with oil. Act like a woman who has mourned for the dead a long time. {#2-samuel-14-2}
@@ -17370,6 +17954,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#2-samuel-14-33)** So Joab went and told the king, and David summoned Absalom, who came to him and bowed facedown before him. Then the king kissed Absalom. {#2-samuel-14-33}
 
 ### 2 Samuel 15
+
+[Open 2 Samuel 15 on its own page](/bible/versions/bsb/text/2-samuel/15/)
 
 **[1](#2-samuel-15-1)** Some time later, Absalom provided for himself a chariot with horses and fifty men to run ahead of him. {#2-samuel-15-1}
 
@@ -17447,6 +18033,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 16
 
+[Open 2 Samuel 16 on its own page](/bible/versions/bsb/text/2-samuel/16/)
+
 **[1](#2-samuel-16-1)** When David had gone a little beyond the summit, Ziba the servant of Mephibosheth was there to meet him. He had a pair of saddled donkeys loaded with two hundred loaves of bread, a hundred clusters of raisins, a hundred summer fruits, and a skin of wine. {#2-samuel-16-1}
 
 **[2](#2-samuel-16-2)** "Why do you have these?" asked the king. Ziba replied, "The donkeys are for the king's household to ride, the bread and summer fruit are for the young men to eat, and the wine is to refresh those who become exhausted in the wilderness." {#2-samuel-16-2}
@@ -17494,6 +18082,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#2-samuel-16-23)** Now in those days the advice of Ahithophel was like the consultation of the word of God. Such was the regard that both David and Absalom had for Ahithophel's advice. {#2-samuel-16-23}
 
 ### 2 Samuel 17
+
+[Open 2 Samuel 17 on its own page](/bible/versions/bsb/text/2-samuel/17/)
 
 **[1](#2-samuel-17-1)** Furthermore, Ahithophel said to Absalom, "Let me choose twelve thousand men and set out tonight in pursuit of David. {#2-samuel-17-1}
 
@@ -17554,6 +18144,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#2-samuel-17-29)** honey, curds, sheep, and cheese from the herd for David and his people to eat. For they said, "The people have become hungry, exhausted, and thirsty in the wilderness." {#2-samuel-17-29}
 
 ### 2 Samuel 18
+
+[Open 2 Samuel 18 on its own page](/bible/versions/bsb/text/2-samuel/18/)
 
 **[1](#2-samuel-18-1)** Then David reviewed his troops and appointed over them commanders of hundreds and of thousands. {#2-samuel-18-1}
 
@@ -17622,6 +18214,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#2-samuel-18-33)** The king was shaken and went up to the gate chamber and wept. And as he walked, he cried out, "O my son Absalom! My son, my son Absalom! If only I had died instead of you, O Absalom, my son, my son!" {#2-samuel-18-33}
 
 ### 2 Samuel 19
+
+[Open 2 Samuel 19 on its own page](/bible/versions/bsb/text/2-samuel/19/)
 
 **[1](#2-samuel-19-1)** Then it was reported to Joab, "The king is weeping and mourning over Absalom." {#2-samuel-19-1}
 
@@ -17711,6 +18305,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 20
 
+[Open 2 Samuel 20 on its own page](/bible/versions/bsb/text/2-samuel/20/)
+
 **[1](#2-samuel-20-1)** Now a worthless man named Sheba son of Bichri, a Benjamite, happened to be there, and he blew the ram's horn and shouted: "We have no share in David, no inheritance in Jesse's son. Every man to his tent, O Israel!" {#2-samuel-20-1}
 
 **[2](#2-samuel-20-2)** So all the men of Israel deserted David to follow Sheba son of Bichri. But the men of Judah stayed by their king all the way from the Jordan to Jerusalem. {#2-samuel-20-2}
@@ -17765,6 +18361,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 21
 
+[Open 2 Samuel 21 on its own page](/bible/versions/bsb/text/2-samuel/21/)
+
 **[1](#2-samuel-21-1)** During the reign of David there was a famine for three successive years, and David sought the face of the LORD. And the LORD said, "It is because of the blood shed by Saul and his family, because he killed the Gibeonites." {#2-samuel-21-1}
 
 **[2](#2-samuel-21-2)** At this, David summoned the Gibeonites and spoke to them. (Now the Gibeonites were not Israelites, but a remnant of the Amorites. The Israelites had taken an oath concerning them, but in his zeal for Israel and Judah, Saul had sought to kill them.) {#2-samuel-21-2}
@@ -17810,6 +18408,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#2-samuel-21-22)** So these four descendants of Rapha in Gath fell at the hands of David and his servants. {#2-samuel-21-22}
 
 ### 2 Samuel 22
+
+[Open 2 Samuel 22 on its own page](/bible/versions/bsb/text/2-samuel/22/)
 
 **[1](#2-samuel-22-1)** And David sang this song to the LORD on the day the LORD had delivered him from the hand of all his enemies and from the hand of Saul. {#2-samuel-22-1}
 
@@ -17915,6 +18515,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 23
 
+[Open 2 Samuel 23 on its own page](/bible/versions/bsb/text/2-samuel/23/)
+
 **[1](#2-samuel-23-1)** These are the last words of David: "The oracle of David son of Jesse, the oracle of the man raised on high, the one anointed by the God of Jacob, and the sweet psalmist of Israel: {#2-samuel-23-1}
 
 **[2](#2-samuel-23-2)** The Spirit of the LORD spoke through me; His word was on my tongue. {#2-samuel-23-2}
@@ -17995,6 +18597,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Samuel 24
 
+[Open 2 Samuel 24 on its own page](/bible/versions/bsb/text/2-samuel/24/)
+
 **[1](#2-samuel-24-1)** Again the anger of the LORD burned against Israel, and He stirred up David against them, saying, "Go and take a census of Israel and Judah." {#2-samuel-24-1}
 
 **[2](#2-samuel-24-2)** So the king said to Joab the commander of his army, who was with him, "Go now throughout the tribes of Israel from Dan to Beersheba and register the troops, so that I may know their number." {#2-samuel-24-2}
@@ -18047,7 +18651,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 1 Kings
 
+[Open 1 Kings on its own page](/bible/versions/bsb/text/1-kings/)
+
 ### 1 Kings 1
+
+[Open 1 Kings 1 on its own page](/bible/versions/bsb/text/1-kings/1/)
 
 **[1](#1-kings-1-1)** Now King David was old and well along in years, and though they covered him with blankets, he could not keep warm. {#1-kings-1-1}
 
@@ -18157,6 +18765,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 2
 
+[Open 1 Kings 2 on its own page](/bible/versions/bsb/text/1-kings/2/)
+
 **[1](#1-kings-2-1)** As the time drew near for David to die, he charged his son Solomon, {#1-kings-2-1}
 
 **[2](#1-kings-2-2)** "I am about to go the way of all the earth. So be strong and prove yourself a man. {#1-kings-2-2}
@@ -18251,6 +18861,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 3
 
+[Open 1 Kings 3 on its own page](/bible/versions/bsb/text/1-kings/3/)
+
 **[1](#1-kings-3-1)** Later, Solomon formed an alliance with Pharaoh king of Egypt by marrying his daughter. Solomon brought her to the City of David until he had finished building his palace and the house of the LORD, as well as the wall around Jerusalem. {#1-kings-3-1}
 
 **[2](#1-kings-3-2)** The people, however, were still sacrificing on the high places because a house for the Name of the LORD had not yet been built. {#1-kings-3-2}
@@ -18308,6 +18920,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#1-kings-3-28)** When all Israel heard of the judgment the king had given, they stood in awe of him, for they saw that the wisdom of God was in him to administer justice. {#1-kings-3-28}
 
 ### 1 Kings 4
+
+[Open 1 Kings 4 on its own page](/bible/versions/bsb/text/1-kings/4/)
 
 **[1](#1-kings-4-1)** So King Solomon ruled over Israel, {#1-kings-4-1}
 
@@ -18379,6 +18993,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 5
 
+[Open 1 Kings 5 on its own page](/bible/versions/bsb/text/1-kings/5/)
+
 **[1](#1-kings-5-1)** Now when Hiram king of Tyre heard that Solomon had been anointed king in his father's place, he sent envoys to Solomon; for Hiram had always been a friend of David. {#1-kings-5-1}
 
 **[2](#1-kings-5-2)** And Solomon relayed this message to Hiram: {#1-kings-5-2}
@@ -18416,6 +19032,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#1-kings-5-18)** So Solomon's and Hiram's builders, along with the Gebalites, quarried the stone and prepared the timber and stone for the construction of the temple. {#1-kings-5-18}
 
 ### 1 Kings 6
+
+[Open 1 Kings 6 on its own page](/bible/versions/bsb/text/1-kings/6/)
 
 **[1](#1-kings-6-1)** In the four hundred and eightieth year after the Israelites had come out of the land of Egypt, in the month of Ziv, the second month of the fourth year of Solomon's reign over Israel, he began to build the house of the LORD. {#1-kings-6-1}
 
@@ -18494,6 +19112,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[38](#1-kings-6-38)** In his eleventh year and eighth month, the month of Bul, the temple was finished in every detail and according to every specification. So he built the temple in seven years. {#1-kings-6-38}
 
 ### 1 Kings 7
+
+[Open 1 Kings 7 on its own page](/bible/versions/bsb/text/1-kings/7/)
 
 **[1](#1-kings-7-1)** Solomon, however, took thirteen years to complete the construction of his entire palace. {#1-kings-7-1}
 
@@ -18598,6 +19218,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[51](#1-kings-7-51)** So all the work that King Solomon had performed for the house of the LORD was completed. Then Solomon brought in the items his father David had dedicated-the silver, the gold, and the furnishings-and he placed them in the treasuries of the house of the LORD. {#1-kings-7-51}
 
 ### 1 Kings 8
+
+[Open 1 Kings 8 on its own page](/bible/versions/bsb/text/1-kings/8/)
 
 **[1](#1-kings-8-1)** At that time Solomon assembled before him in Jerusalem the elders of Israel-all the tribal heads and family leaders of the Israelites-to bring up the ark of the covenant of the LORD from Zion, the City of David. {#1-kings-8-1}
 
@@ -18733,6 +19355,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 9
 
+[Open 1 Kings 9 on its own page](/bible/versions/bsb/text/1-kings/9/)
+
 **[1](#1-kings-9-1)** Now when Solomon had finished building the house of the LORD and the royal palace, and had achieved all that he had desired to do, {#1-kings-9-1}
 
 **[2](#1-kings-9-2)** the LORD appeared to him a second time, as He had appeared to him at Gibeon. {#1-kings-9-2}
@@ -18790,6 +19414,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#1-kings-9-28)** They sailed to Ophir and imported gold from there-420 talents-and delivered it to Solomon. {#1-kings-9-28}
 
 ### 1 Kings 10
+
+[Open 1 Kings 10 on its own page](/bible/versions/bsb/text/1-kings/10/)
 
 **[1](#1-kings-10-1)** Now when the queen of Sheba heard about the fame of Solomon concerning the name of the LORD, she came to test him with difficult questions. {#1-kings-10-1}
 
@@ -18850,6 +19476,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#1-kings-10-29)** A chariot could be imported from Egypt for six hundred shekels of silver, and a horse for a hundred and fifty. Likewise, they exported them to all the kings of the Hittites and to the kings of Aram. {#1-kings-10-29}
 
 ### 1 Kings 11
+
+[Open 1 Kings 11 on its own page](/bible/versions/bsb/text/1-kings/11/)
 
 **[1](#1-kings-11-1)** King Solomon, however, loved many foreign women along with the daughter of Pharaoh-women of Moab, Ammon, Edom, and Sidon, as well as Hittite women. {#1-kings-11-1}
 
@@ -18939,6 +19567,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 12
 
+[Open 1 Kings 12 on its own page](/bible/versions/bsb/text/1-kings/12/)
+
 **[1](#1-kings-12-1)** Then Rehoboam went to Shechem, for all Israel had gone there to make him king. {#1-kings-12-1}
 
 **[2](#1-kings-12-2)** When Jeroboam son of Nebat heard about this, he was still in Egypt where he had fled from King Solomon and had been living ever since. {#1-kings-12-2}
@@ -19006,6 +19636,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#1-kings-12-33)** On the fifteenth day of the eighth month, a month of his own choosing, Jeroboam offered sacrifices on the altar he had set up in Bethel. So he ordained a feast for the Israelites, offered sacrifices on the altar, and burned incense. {#1-kings-12-33}
 
 ### 1 Kings 13
+
+[Open 1 Kings 13 on its own page](/bible/versions/bsb/text/1-kings/13/)
 
 **[1](#1-kings-13-1)** Suddenly, as Jeroboam was standing beside the altar to burn incense, there came a man of God from Judah to Bethel by the word of the LORD. {#1-kings-13-1}
 
@@ -19077,6 +19709,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 14
 
+[Open 1 Kings 14 on its own page](/bible/versions/bsb/text/1-kings/14/)
+
 **[1](#1-kings-14-1)** At that time Abijah son of Jeroboam became ill, {#1-kings-14-1}
 
 **[2](#1-kings-14-2)** and Jeroboam said to his wife, "Now get up, disguise yourself so they will not recognize you as my wife, and go to Shiloh. For Ahijah the prophet is there; it was he who spoke about my kingship over this people. {#1-kings-14-2}
@@ -19140,6 +19774,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#1-kings-14-31)** And Rehoboam rested with his fathers and was buried with them in the City of David; his mother's name was Naamah the Ammonite. And his son Abijam reigned in his place. {#1-kings-14-31}
 
 ### 1 Kings 15
+
+[Open 1 Kings 15 on its own page](/bible/versions/bsb/text/1-kings/15/)
 
 **[1](#1-kings-15-1)** In the eighteenth year of the reign of Jeroboam son of Nebat, Abijam became king of Judah, {#1-kings-15-1}
 
@@ -19211,6 +19847,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 16
 
+[Open 1 Kings 16 on its own page](/bible/versions/bsb/text/1-kings/16/)
+
 **[1](#1-kings-16-1)** Then the word of the LORD came to Jehu son of Hanani against Baasha, saying: {#1-kings-16-1}
 
 **[2](#1-kings-16-2)** "Even though I lifted you out of the dust and made you ruler over My people Israel, you have walked in the way of Jeroboam and have caused My people Israel to sin and to provoke Me to anger by their sins. {#1-kings-16-2}
@@ -19281,6 +19919,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 17
 
+[Open 1 Kings 17 on its own page](/bible/versions/bsb/text/1-kings/17/)
+
 **[1](#1-kings-17-1)** Now Elijah the Tishbite, who was among the settlers of Gilead, said to Ahab, "As surely as the LORD lives-the God of Israel before whom I stand-there will be neither dew nor rain in these years except at my word!" {#1-kings-17-1}
 
 **[2](#1-kings-17-2)** Then a revelation from the LORD came to Elijah: {#1-kings-17-2}
@@ -19330,6 +19970,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#1-kings-17-24)** Then the woman said to Elijah, "Now I know that you are a man of God and that the word of the LORD from your mouth is truth." {#1-kings-17-24}
 
 ### 1 Kings 18
+
+[Open 1 Kings 18 on its own page](/bible/versions/bsb/text/1-kings/18/)
 
 **[1](#1-kings-18-1)** After a long time, in the third year of the drought, the word of the LORD came to Elijah: "Go and present yourself to Ahab, and I will send rain upon the face of the earth." {#1-kings-18-1}
 
@@ -19425,6 +20067,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 19
 
+[Open 1 Kings 19 on its own page](/bible/versions/bsb/text/1-kings/19/)
+
 **[1](#1-kings-19-1)** Now Ahab told Jezebel everything that Elijah had done and how he had killed all the prophets with the sword. {#1-kings-19-1}
 
 **[2](#1-kings-19-2)** So Jezebel sent a messenger to Elijah, saying, "May the gods deal with me, and ever so severely, if by this time tomorrow I do not make your life like the lives of those you killed!" {#1-kings-19-2}
@@ -19468,6 +20112,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#1-kings-19-21)** So Elisha turned back from him, took his pair of oxen, and slaughtered them. With the oxen's equipment, he cooked the meat and gave it to the people, and they ate. Then he set out to follow and serve Elijah. {#1-kings-19-21}
 
 ### 1 Kings 20
+
+[Open 1 Kings 20 on its own page](/bible/versions/bsb/text/1-kings/20/)
 
 **[1](#1-kings-20-1)** Now Ben-hadad king of Aram assembled his entire army. Accompanied by thirty-two kings with their horses and chariots, he marched up, besieged Samaria, and waged war against it. {#1-kings-20-1}
 
@@ -19557,6 +20203,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Kings 21
 
+[Open 1 Kings 21 on its own page](/bible/versions/bsb/text/1-kings/21/)
+
 **[1](#1-kings-21-1)** Some time later, Naboth the Jezreelite happened to own a vineyard in Jezreel next to the palace of Ahab king of Samaria. {#1-kings-21-1}
 
 **[2](#1-kings-21-2)** So Ahab said to Naboth, "Give me your vineyard to use as a vegetable garden, since it is next to my palace. I will give you a better vineyard in its place-or if you prefer, I will give you its value in silver." {#1-kings-21-2}
@@ -19616,6 +20264,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#1-kings-21-29)** "Have you seen how Ahab has humbled himself before Me? Because he has humbled himself before Me, I will not bring the calamity during his days, but I will bring it upon his house in the days of his son." {#1-kings-21-29}
 
 ### 1 Kings 22
+
+[Open 1 Kings 22 on its own page](/bible/versions/bsb/text/1-kings/22/)
 
 **[1](#1-kings-22-1)** Then three years passed without war between Aram and Israel. {#1-kings-22-1}
 
@@ -19725,7 +20375,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 2 Kings
 
+[Open 2 Kings on its own page](/bible/versions/bsb/text/2-kings/)
+
 ### 2 Kings 1
+
+[Open 2 Kings 1 on its own page](/bible/versions/bsb/text/2-kings/1/)
 
 **[1](#2-kings-1-1)** After the death of Ahab, Moab rebelled against Israel. {#2-kings-1-1}
 
@@ -19764,6 +20418,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#2-kings-1-18)** As for the rest of the acts of Ahaziah, along with his accomplishments, are they not written in the Book of the Chronicles of the Kings of Israel? {#2-kings-1-18}
 
 ### 2 Kings 2
+
+[Open 2 Kings 2 on its own page](/bible/versions/bsb/text/2-kings/2/)
 
 **[1](#2-kings-2-1)** Shortly before the LORD took Elijah up to heaven in a whirlwind, Elijah and Elisha were on their way from Gilgal, {#2-kings-2-1}
 
@@ -19816,6 +20472,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#2-kings-2-25)** And Elisha went on to Mount Carmel, and from there he returned to Samaria. {#2-kings-2-25}
 
 ### 2 Kings 3
+
+[Open 2 Kings 3 on its own page](/bible/versions/bsb/text/2-kings/3/)
 
 **[1](#2-kings-3-1)** In the eighteenth year of Jehoshaphat's reign over Judah, Jehoram son of Ahab became king of Israel, and he reigned in Samaria twelve years. {#2-kings-3-1}
 
@@ -19872,6 +20530,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#2-kings-3-27)** So he took his firstborn son, who was to succeed him, and offered him as a burnt offering on the city wall. And there was great fury against the Israelites, so they withdrew and returned to their own land. {#2-kings-3-27}
 
 ### 2 Kings 4
+
+[Open 2 Kings 4 on its own page](/bible/versions/bsb/text/2-kings/4/)
 
 **[1](#2-kings-4-1)** Now the wife of one of the sons of the prophets cried out to Elisha, "Your servant, my husband, is dead, and you know that your servant feared the LORD. And now his creditor is coming to take my two children as his slaves!" {#2-kings-4-1}
 
@@ -19963,6 +20623,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 5
 
+[Open 2 Kings 5 on its own page](/bible/versions/bsb/text/2-kings/5/)
+
 **[1](#2-kings-5-1)** Now Naaman, the commander of the army of the king of Aram, was a great man in his master's sight and highly regarded, for through him the LORD had given victory to Aram. And he was a mighty man of valor, but he was a leper. {#2-kings-5-1}
 
 **[2](#2-kings-5-2)** At this time the Arameans had gone out in bands and had taken a young girl from the land of Israel, and she was serving Naaman's wife. {#2-kings-5-2}
@@ -20018,6 +20680,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#2-kings-5-27)** Therefore, the leprosy of Naaman will cling to you and your descendants forever!" And as Gehazi left his presence, he was leprous-as white as snow. {#2-kings-5-27}
 
 ### 2 Kings 6
+
+[Open 2 Kings 6 on its own page](/bible/versions/bsb/text/2-kings/6/)
 
 **[1](#2-kings-6-1)** Now the sons of the prophets said to Elisha, "Please take note that the place where we meet with you is too small for us. {#2-kings-6-1}
 
@@ -20087,6 +20751,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 7
 
+[Open 2 Kings 7 on its own page](/bible/versions/bsb/text/2-kings/7/)
+
 **[1](#2-kings-7-1)** Then Elisha said, "Hear the word of the LORD! This is what the LORD says: 'About this time tomorrow at the gate of Samaria, a seah of fine flour will sell for a shekel, and two seahs of barley will sell for a shekel.'" {#2-kings-7-1}
 
 **[2](#2-kings-7-2)** But the officer on whose arm the king leaned answered the man of God, "Look, even if the LORD were to make windows in heaven, could this really happen?" "You will see it with your own eyes," replied Elisha, "but you will not eat any of it." {#2-kings-7-2}
@@ -20128,6 +20794,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#2-kings-7-20)** And that is just what happened to him. The people trampled him in the gateway, and he died. {#2-kings-7-20}
 
 ### 2 Kings 8
+
+[Open 2 Kings 8 on its own page](/bible/versions/bsb/text/2-kings/8/)
 
 **[1](#2-kings-8-1)** Now Elisha had said to the woman whose son he had restored to life, "Arise, you and your household; go and live as a foreigner wherever you can. For the LORD has decreed a seven-year famine, and it has already come to the land." {#2-kings-8-1}
 
@@ -20188,6 +20856,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#2-kings-8-29)** So King Joram returned to Jezreel to recover from the wounds that the Arameans had inflicted on him at Ramah when he fought against Hazael king of Aram. Then Ahaziah son of Jehoram king of Judah went down to Jezreel to visit Joram son of Ahab, because Joram had been wounded. {#2-kings-8-29}
 
 ### 2 Kings 9
+
+[Open 2 Kings 9 on its own page](/bible/versions/bsb/text/2-kings/9/)
 
 **[1](#2-kings-9-1)** Now Elisha the prophet summoned one of the sons of the prophets and said to him, "Tuck your cloak under your belt, take this flask of oil, and go to Ramoth-gilead. {#2-kings-9-1}
 
@@ -20265,6 +20935,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 10
 
+[Open 2 Kings 10 on its own page](/bible/versions/bsb/text/2-kings/10/)
+
 **[1](#2-kings-10-1)** Now Ahab had seventy sons in Samaria. So Jehu wrote letters and sent them to Samaria to the officials of Jezreel, to the elders, and to the guardians of the sons of Ahab, saying: {#2-kings-10-1}
 
 **[2](#2-kings-10-2)** "When this letter arrives, since your master's sons are with you and you have chariots and horses, a fortified city and weaponry, {#2-kings-10-2}
@@ -20339,6 +21011,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 11
 
+[Open 2 Kings 11 on its own page](/bible/versions/bsb/text/2-kings/11/)
+
 **[1](#2-kings-11-1)** When Athaliah the mother of Ahaziah saw that her son was dead, she proceeded to annihilate all the royal heirs. {#2-kings-11-1}
 
 **[2](#2-kings-11-2)** But Jehosheba daughter of King Joram, the sister of Ahaziah, took Joash son of Ahaziah and stole him away from among the sons of the king who were being murdered. She put him and his nurse in a bedroom to hide him from Athaliah, and he was not killed. {#2-kings-11-2}
@@ -20383,6 +21057,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 12
 
+[Open 2 Kings 12 on its own page](/bible/versions/bsb/text/2-kings/12/)
+
 **[1](#2-kings-12-1)** In the seventh year of Jehu, Joash became king, and he reigned in Jerusalem forty years. His mother's name was Zibiah; she was from Beersheba. {#2-kings-12-1}
 
 **[2](#2-kings-12-2)** And Joash did what was right in the eyes of the LORD all the days he was instructed by Jehoiada the priest. {#2-kings-12-2}
@@ -20426,6 +21102,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#2-kings-12-21)** His servants Jozabad son of Shimeath and Jehozabad son of Shomer struck him down, and he died. And they buried him with his fathers in the City of David, and his son Amaziah reigned in his place. {#2-kings-12-21}
 
 ### 2 Kings 13
+
+[Open 2 Kings 13 on its own page](/bible/versions/bsb/text/2-kings/13/)
 
 **[1](#2-kings-13-1)** In the twenty-third year of the reign of Joash son of Ahaziah over Judah, Jehoahaz son of Jehu became king of Israel, and he reigned in Samaria seventeen years. {#2-kings-13-1}
 
@@ -20478,6 +21156,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#2-kings-13-25)** Then Jehoash son of Jehoahaz took back from Ben-hadad son of Hazael the cities that Hazael had taken in battle from his father Jehoahaz. Jehoash defeated Ben-hadad three times, and so recovered the cities of Israel. {#2-kings-13-25}
 
 ### 2 Kings 14
+
+[Open 2 Kings 14 on its own page](/bible/versions/bsb/text/2-kings/14/)
 
 **[1](#2-kings-14-1)** In the second year of the reign of Jehoash son of Jehoahaz over Israel, Amaziah son of Joash became king of Judah. {#2-kings-14-1}
 
@@ -20538,6 +21218,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#2-kings-14-29)** And Jeroboam rested with his fathers, the kings of Israel. And his son Zechariah reigned in his place. {#2-kings-14-29}
 
 ### 2 Kings 15
+
+[Open 2 Kings 15 on its own page](/bible/versions/bsb/text/2-kings/15/)
 
 **[1](#2-kings-15-1)** In the twenty-seventh year of Jeroboam's reign over Israel, Azariah son of Amaziah became king of Judah. {#2-kings-15-1}
 
@@ -20617,6 +21299,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 16
 
+[Open 2 Kings 16 on its own page](/bible/versions/bsb/text/2-kings/16/)
+
 **[1](#2-kings-16-1)** In the seventeenth year of Pekah son of Remaliah, Ahaz son of Jotham became king of Judah. {#2-kings-16-1}
 
 **[2](#2-kings-16-2)** Ahaz was twenty years old when he became king, and he reigned in Jerusalem sixteen years. And unlike David his father, he did not do what was right in the eyes of the LORD his God. {#2-kings-16-2}
@@ -20658,6 +21342,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#2-kings-16-20)** And Ahaz rested with his fathers and was buried with them in the City of David, and his son Hezekiah reigned in his place. {#2-kings-16-20}
 
 ### 2 Kings 17
+
+[Open 2 Kings 17 on its own page](/bible/versions/bsb/text/2-kings/17/)
 
 **[1](#2-kings-17-1)** In the twelfth year of the reign of Ahaz over Judah, Hoshea son of Elah became king of Israel, and he reigned in Samaria nine years. {#2-kings-17-1}
 
@@ -20743,6 +21429,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 18
 
+[Open 2 Kings 18 on its own page](/bible/versions/bsb/text/2-kings/18/)
+
 **[1](#2-kings-18-1)** In the third year of the reign of Hoshea son of Elah over Israel, Hezekiah son of Ahaz became king of Judah. {#2-kings-18-1}
 
 **[2](#2-kings-18-2)** He was twenty-five years old when he became king, and he reigned in Jerusalem twenty-nine years. His mother's name was Abi, the daughter of Zechariah. {#2-kings-18-2}
@@ -20818,6 +21506,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[37](#2-kings-18-37)** Then Hilkiah's son Eliakim the palace administrator, Shebna the scribe, and Asaph's son Joah the recorder came to Hezekiah with their clothes torn, and they relayed to him the words of the Rabshakeh. {#2-kings-18-37}
 
 ### 2 Kings 19
+
+[Open 2 Kings 19 on its own page](/bible/versions/bsb/text/2-kings/19/)
 
 **[1](#2-kings-19-1)** On hearing this report, King Hezekiah tore his clothes, put on sackcloth, and entered the house of the LORD. {#2-kings-19-1}
 
@@ -20895,6 +21585,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 20
 
+[Open 2 Kings 20 on its own page](/bible/versions/bsb/text/2-kings/20/)
+
 **[1](#2-kings-20-1)** In those days Hezekiah became mortally ill. The prophet Isaiah son of Amoz came to him and said, "This is what the LORD says: 'Put your house in order, for you are about to die; you will not recover.'" {#2-kings-20-1}
 
 **[2](#2-kings-20-2)** Then Hezekiah turned his face to the wall and prayed to the LORD, saying, {#2-kings-20-2}
@@ -20938,6 +21630,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#2-kings-20-21)** And Hezekiah rested with his fathers, and his son Manasseh reigned in his place. {#2-kings-20-21}
 
 ### 2 Kings 21
+
+[Open 2 Kings 21 on its own page](/bible/versions/bsb/text/2-kings/21/)
 
 **[1](#2-kings-21-1)** Manasseh was twelve years old when he became king, and he reigned in Jerusalem fifty-five years. His mother's name was Hephzibah. {#2-kings-21-1}
 
@@ -20993,6 +21687,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 22
 
+[Open 2 Kings 22 on its own page](/bible/versions/bsb/text/2-kings/22/)
+
 **[1](#2-kings-22-1)** Josiah was eight years old when he became king, and he reigned in Jerusalem thirty-one years. His mother's name was Jedidah daughter of Adaiah; she was from Bozkath. {#2-kings-22-1}
 
 **[2](#2-kings-22-2)** And he did what was right in the eyes of the LORD and walked in all the ways of his father David; he did not turn aside to the right or to the left. {#2-kings-22-2}
@@ -21034,6 +21730,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#2-kings-22-20)** 'Therefore I will indeed gather you to your fathers, and you will be gathered to your grave in peace. Your eyes will not see all the calamity that I will bring on this place.'" So they brought her answer back to the king. {#2-kings-22-20}
 
 ### 2 Kings 23
+
+[Open 2 Kings 23 on its own page](/bible/versions/bsb/text/2-kings/23/)
 
 **[1](#2-kings-23-1)** Then the king summoned all the elders of Judah and Jerusalem. {#2-kings-23-1}
 
@@ -21111,6 +21809,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Kings 24
 
+[Open 2 Kings 24 on its own page](/bible/versions/bsb/text/2-kings/24/)
+
 **[1](#2-kings-24-1)** During Jehoiakim's reign, Nebuchadnezzar king of Babylon invaded. So Jehoiakim became his vassal for three years, until he turned and rebelled against Nebuchadnezzar. {#2-kings-24-1}
 
 **[2](#2-kings-24-2)** And the LORD sent Chaldean, Aramean, Moabite, and Ammonite raiders against Jehoiakim in order to destroy Judah, according to the word that the LORD had spoken through His servants the prophets. {#2-kings-24-2}
@@ -21152,6 +21852,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#2-kings-24-20)** For because of the anger of the LORD, all this happened in Jerusalem and Judah, until He finally banished them from His presence. And Zedekiah also rebelled against the king of Babylon. {#2-kings-24-20}
 
 ### 2 Kings 25
+
+[Open 2 Kings 25 on its own page](/bible/versions/bsb/text/2-kings/25/)
 
 **[1](#2-kings-25-1)** So in the ninth year of Zedekiah's reign, on the tenth day of the tenth month, Nebuchadnezzar king of Babylon marched against Jerusalem with his entire army. They encamped outside the city and built a siege wall all around it. {#2-kings-25-1}
 
@@ -21215,7 +21917,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 1 Chronicles
 
+[Open 1 Chronicles on its own page](/bible/versions/bsb/text/1-chronicles/)
+
 ### 1 Chronicles 1
+
+[Open 1 Chronicles 1 on its own page](/bible/versions/bsb/text/1-chronicles/1/)
 
 **[1](#1-chronicles-1-1)** Adam, Seth, Enosh, {#1-chronicles-1-1}
 
@@ -21326,6 +22032,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[54](#1-chronicles-1-54)** Magdiel, and Iram. These were the chiefs of Edom. {#1-chronicles-1-54}
 
 ### 1 Chronicles 2
+
+[Open 1 Chronicles 2 on its own page](/bible/versions/bsb/text/1-chronicles/2/)
 
 **[1](#1-chronicles-2-1)** These were the sons of Israel: Reuben, Simeon, Levi, Judah, Issachar, Zebulun, {#1-chronicles-2-1}
 
@@ -21439,6 +22147,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 3
 
+[Open 1 Chronicles 3 on its own page](/bible/versions/bsb/text/1-chronicles/3/)
+
 **[1](#1-chronicles-3-1)** These were the sons of David who were born to him in Hebron: The firstborn was Amnon by Ahinoam of Jezreel; the second was Daniel by Abigail of Carmel; {#1-chronicles-3-1}
 
 **[2](#1-chronicles-3-2)** the third was Absalom the son of Maacah daughter of King Talmai of Geshur; the fourth was Adonijah the son of Haggith; {#1-chronicles-3-2}
@@ -21488,6 +22198,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#1-chronicles-3-24)** The sons of Elioenai: Hodaviah, Eliashib, Pelaiah, Akkub, Johanan, Delaiah, and Anani-seven in all. {#1-chronicles-3-24}
 
 ### 1 Chronicles 4
+
+[Open 1 Chronicles 4 on its own page](/bible/versions/bsb/text/1-chronicles/4/)
 
 **[1](#1-chronicles-4-1)** The descendants of Judah: Perez, Hezron, Carmi, Hur, and Shobal. {#1-chronicles-4-1}
 
@@ -21577,6 +22289,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 5
 
+[Open 1 Chronicles 5 on its own page](/bible/versions/bsb/text/1-chronicles/5/)
+
 **[1](#1-chronicles-5-1)** These were the sons of Reuben the firstborn of Israel. Though he was the firstborn, his birthright was given to the sons of Joseph son of Israel, because Reuben defiled his father's bed. So he is not reckoned according to birthright. {#1-chronicles-5-1}
 
 **[2](#1-chronicles-5-2)** And though Judah prevailed over his brothers and a ruler came from him, the birthright belonged to Joseph. {#1-chronicles-5-2}
@@ -21630,6 +22344,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[26](#1-chronicles-5-26)** So the God of Israel stirred up the spirit of Pul king of Assyria (that is, Tiglath-pileser king of Assyria) to take the Reubenites, the Gadites, and the half-tribe of Manasseh into exile. And he brought them to Halah, Habor, Hara, and the river of Gozan, where they remain to this day. {#1-chronicles-5-26}
 
 ### 1 Chronicles 6
+
+[Open 1 Chronicles 6 on its own page](/bible/versions/bsb/text/1-chronicles/6/)
 
 **[1](#1-chronicles-6-1)** The sons of Levi: Gershon, Kohath, and Merari. {#1-chronicles-6-1}
 
@@ -21795,6 +22511,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 7
 
+[Open 1 Chronicles 7 on its own page](/bible/versions/bsb/text/1-chronicles/7/)
+
 **[1](#1-chronicles-7-1)** The sons of Issachar: Tola, Puah, Jashub, and Shimron-four in all. {#1-chronicles-7-1}
 
 **[2](#1-chronicles-7-2)** The sons of Tola: Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam, and Shemuel, the heads of their families. In the days of David, 22,600 descendants of Tola were numbered in their genealogies as mighty men of valor. {#1-chronicles-7-2}
@@ -21877,6 +22595,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 8
 
+[Open 1 Chronicles 8 on its own page](/bible/versions/bsb/text/1-chronicles/8/)
+
 **[1](#1-chronicles-8-1)** Benjamin was the father of Bela, his firstborn; Ashbel was the second born, Aharah the third, {#1-chronicles-8-1}
 
 **[2](#1-chronicles-8-2)** Nohah the fourth, and Rapha the fifth. {#1-chronicles-8-2}
@@ -21958,6 +22678,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[40](#1-chronicles-8-40)** The sons of Ulam were mighty men of valor, archers, and they had many sons and grandsons-150 in all. All these were the descendants of Benjamin. {#1-chronicles-8-40}
 
 ### 1 Chronicles 9
+
+[Open 1 Chronicles 9 on its own page](/bible/versions/bsb/text/1-chronicles/9/)
 
 **[1](#1-chronicles-9-1)** So all Israel was recorded in the genealogies written in the Book of the Kings of Israel. But Judah was exiled to Babylon because of their unfaithfulness. {#1-chronicles-9-1}
 
@@ -22049,6 +22771,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 10
 
+[Open 1 Chronicles 10 on its own page](/bible/versions/bsb/text/1-chronicles/10/)
+
 **[1](#1-chronicles-10-1)** Now the Philistines fought against Israel, and the men of Israel fled before them, and many fell slain on Mount Gilboa. {#1-chronicles-10-1}
 
 **[2](#1-chronicles-10-2)** The Philistines followed hard after Saul and his sons, and they killed Saul's sons Jonathan, Abinadab, and Malchishua. {#1-chronicles-10-2}
@@ -22078,6 +22802,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#1-chronicles-10-14)** and he failed to inquire of the LORD. So the LORD put him to death and turned the kingdom over to David son of Jesse. {#1-chronicles-10-14}
 
 ### 1 Chronicles 11
+
+[Open 1 Chronicles 11 on its own page](/bible/versions/bsb/text/1-chronicles/11/)
 
 **[1](#1-chronicles-11-1)** Then all Israel came together to David at Hebron and said, "Here we are, your own flesh and blood. {#1-chronicles-11-1}
 
@@ -22175,6 +22901,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 12
 
+[Open 1 Chronicles 12 on its own page](/bible/versions/bsb/text/1-chronicles/12/)
+
 **[1](#1-chronicles-12-1)** Now these were the men who came to David at Ziklag, while he was still banished from the presence of Saul son of Kish (they were among the mighty men who helped him in battle; {#1-chronicles-12-1}
 
 **[2](#1-chronicles-12-2)** they were archers using both the right and left hands to sling stones and shoot arrows; and they were Saul's kinsmen from Benjamin): {#1-chronicles-12-2}
@@ -22257,6 +22985,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 13
 
+[Open 1 Chronicles 13 on its own page](/bible/versions/bsb/text/1-chronicles/13/)
+
 **[1](#1-chronicles-13-1)** Then David conferred with all his leaders, the commanders of hundreds and of thousands. {#1-chronicles-13-1}
 
 **[2](#1-chronicles-13-2)** And he said to the whole assembly of Israel, "If it seems good to you, and if this is of the LORD our God, let us send word far and wide to the rest of our brothers in all the land of Israel, and also to the priests and Levites in their cities and pasturelands, so that they may join us. {#1-chronicles-13-2}
@@ -22286,6 +23016,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#1-chronicles-13-14)** Thus the ark of God remained with the family of Obed-edom in his house for three months, and the LORD blessed his household and everything he owned. {#1-chronicles-13-14}
 
 ### 1 Chronicles 14
+
+[Open 1 Chronicles 14 on its own page](/bible/versions/bsb/text/1-chronicles/14/)
 
 **[1](#1-chronicles-14-1)** Now Hiram king of Tyre sent envoys to David, along with cedar logs, stonemasons, and carpenters, to build a palace for him. {#1-chronicles-14-1}
 
@@ -22322,6 +23054,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#1-chronicles-14-17)** And David's fame went out into every land, and the LORD caused all nations to fear him. {#1-chronicles-14-17}
 
 ### 1 Chronicles 15
+
+[Open 1 Chronicles 15 on its own page](/bible/versions/bsb/text/1-chronicles/15/)
 
 **[1](#1-chronicles-15-1)** David constructed buildings for himself in the City of David, and he prepared a place for the ark of God and pitched a tent for it. {#1-chronicles-15-1}
 
@@ -22382,6 +23116,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#1-chronicles-15-29)** As the ark of the covenant of the LORD was entering the City of David, Saul's daughter Michal looked down from a window and saw King David dancing and celebrating, and she despised him in her heart. {#1-chronicles-15-29}
 
 ### 1 Chronicles 16
+
+[Open 1 Chronicles 16 on its own page](/bible/versions/bsb/text/1-chronicles/16/)
 
 **[1](#1-chronicles-16-1)** So they brought the ark of God and placed it inside the tent that David had pitched for it. And they presented burnt offerings and peace offerings before God. {#1-chronicles-16-1}
 
@@ -22471,6 +23207,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 17
 
+[Open 1 Chronicles 17 on its own page](/bible/versions/bsb/text/1-chronicles/17/)
+
 **[1](#1-chronicles-17-1)** After David had settled into his palace, he said to Nathan the prophet, "Here I am, living in a house of cedar, while the ark of the covenant of the LORD is under a tent." {#1-chronicles-17-1}
 
 **[2](#1-chronicles-17-2)** And Nathan replied to David, "Do all that is in your heart, for God is with you." {#1-chronicles-17-2}
@@ -22527,6 +23265,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 18
 
+[Open 1 Chronicles 18 on its own page](/bible/versions/bsb/text/1-chronicles/18/)
+
 **[1](#1-chronicles-18-1)** Some time later, David defeated the Philistines, subdued them, and took Gath and its villages from the hand of the Philistines. {#1-chronicles-18-1}
 
 **[2](#1-chronicles-18-2)** David also defeated the Moabites, and they became subject to David and brought him tribute. {#1-chronicles-18-2}
@@ -22562,6 +23302,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#1-chronicles-18-17)** Benaiah son of Jehoiada was over the Cherethites and Pelethites; and David's sons were chief officials at the king's side. {#1-chronicles-18-17}
 
 ### 1 Chronicles 19
+
+[Open 1 Chronicles 19 on its own page](/bible/versions/bsb/text/1-chronicles/19/)
 
 **[1](#1-chronicles-19-1)** Some time later, Nahash king of the Ammonites died and was succeeded by his son. {#1-chronicles-19-1}
 
@@ -22603,6 +23345,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 20
 
+[Open 1 Chronicles 20 on its own page](/bible/versions/bsb/text/1-chronicles/20/)
+
 **[1](#1-chronicles-20-1)** In the spring, at the time when kings march out to war, Joab led out the army and ravaged the land of the Ammonites. He came to Rabbah and besieged it, but David remained in Jerusalem. And Joab attacked Rabbah and demolished it. {#1-chronicles-20-1}
 
 **[2](#1-chronicles-20-2)** Then David took the crown from the head of their king. It was found to weigh a talent of gold and was set with precious stones, and it was placed on David's head. And David took a great amount of plunder from the city. {#1-chronicles-20-2}
@@ -22620,6 +23364,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#1-chronicles-20-8)** So these descendants of Rapha in Gath fell at the hands of David and his servants. {#1-chronicles-20-8}
 
 ### 1 Chronicles 21
+
+[Open 1 Chronicles 21 on its own page](/bible/versions/bsb/text/1-chronicles/21/)
 
 **[1](#1-chronicles-21-1)** Then Satan rose up against Israel and incited David to take a census of Israel. {#1-chronicles-21-1}
 
@@ -22683,6 +23429,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 22
 
+[Open 1 Chronicles 22 on its own page](/bible/versions/bsb/text/1-chronicles/22/)
+
 **[1](#1-chronicles-22-1)** Then David said, "Here shall be the house of the LORD God, as well as the altar of burnt offering for Israel." {#1-chronicles-22-1}
 
 **[2](#1-chronicles-22-2)** So David gave orders to gather the foreigners in the land of Israel, from whom he appointed stonecutters to prepare finished stones for building the house of God. {#1-chronicles-22-2}
@@ -22722,6 +23470,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[19](#1-chronicles-22-19)** Now set your heart and soul to seek the LORD your God. Get started building the sanctuary of the LORD God, so that you may bring the ark of the covenant of the LORD and the holy articles of God into the temple that will be built for the Name of the LORD." {#1-chronicles-22-19}
 
 ### 1 Chronicles 23
+
+[Open 1 Chronicles 23 on its own page](/bible/versions/bsb/text/1-chronicles/23/)
 
 **[1](#1-chronicles-23-1)** When David was old and full of years, he installed his son Solomon as king over Israel. {#1-chronicles-23-1}
 
@@ -22789,6 +23539,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 24
 
+[Open 1 Chronicles 24 on its own page](/bible/versions/bsb/text/1-chronicles/24/)
+
 **[1](#1-chronicles-24-1)** These were the divisions of the descendants of Aaron. The sons of Aaron were Nadab, Abihu, Eleazar, and Ithamar. {#1-chronicles-24-1}
 
 **[2](#1-chronicles-24-2)** But Nadab and Abihu died before their father did, and they had no sons; so Eleazar and Ithamar served as priests. {#1-chronicles-24-2}
@@ -22853,6 +23605,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 25
 
+[Open 1 Chronicles 25 on its own page](/bible/versions/bsb/text/1-chronicles/25/)
+
 **[1](#1-chronicles-25-1)** Additionally, David and the commanders of the army set apart some of the sons of Asaph, Heman, and Jeduthun to prophesy with the accompaniment of lyres, harps, and cymbals. The following is the list of the men who performed this service: {#1-chronicles-25-1}
 
 **[2](#1-chronicles-25-2)** From the sons of Asaph: Zaccur, Joseph, Nethaniah, and Asarelah. These sons of Asaph were under the direction of Asaph, who prophesied under the direction of the king. {#1-chronicles-25-2}
@@ -22916,6 +23670,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#1-chronicles-25-31)** and the twenty-fourth to Romamti-ezer, his sons, and his brothers-12 in all. {#1-chronicles-25-31}
 
 ### 1 Chronicles 26
+
+[Open 1 Chronicles 26 on its own page](/bible/versions/bsb/text/1-chronicles/26/)
 
 **[1](#1-chronicles-26-1)** These were the divisions of the gatekeepers: From the Korahites: Meshelemiah son of Kore, one of the sons of Asaph. {#1-chronicles-26-1}
 
@@ -22982,6 +23738,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[32](#1-chronicles-26-32)** Among Jerijah's relatives there were 2,700 capable men who were heads of families. King David appointed them over the Reubenites, the Gadites, and the half-tribe of Manasseh for every matter pertaining to God and to the affairs of the king. {#1-chronicles-26-32}
 
 ### 1 Chronicles 27
+
+[Open 1 Chronicles 27 on its own page](/bible/versions/bsb/text/1-chronicles/27/)
 
 **[1](#1-chronicles-27-1)** This is the list of the Israelites-the heads of families, the commanders of thousands and of hundreds, and their officers who served the king in every matter concerning the divisions on rotating military duty each month throughout the year. There were 24,000 men in each division: {#1-chronicles-27-1}
 
@@ -23053,6 +23811,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Chronicles 28
 
+[Open 1 Chronicles 28 on its own page](/bible/versions/bsb/text/1-chronicles/28/)
+
 **[1](#1-chronicles-28-1)** Now David summoned all the leaders of Israel to Jerusalem: the leaders of the tribes, the leaders of the divisions in the king's service, the commanders of thousands and of hundreds, and the officials in charge of all the property and cattle of the king and his sons, along with the court officials and mighty men-every mighty man of valor. {#1-chronicles-28-1}
 
 **[2](#1-chronicles-28-2)** Then King David rose to his feet and said, "Listen to me, my brothers and my people. It was in my heart to build a house as a resting place for the ark of the covenant of the LORD and as a footstool for our God. I had made preparations to build it, {#1-chronicles-28-2}
@@ -23096,6 +23856,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#1-chronicles-28-21)** The divisions of the priests and Levites are ready for all the service of the house of God, and every willing man of every skill will be at your disposal for the work. The officials and all the people are fully at your command." {#1-chronicles-28-21}
 
 ### 1 Chronicles 29
+
+[Open 1 Chronicles 29 on its own page](/bible/versions/bsb/text/1-chronicles/29/)
 
 **[1](#1-chronicles-29-1)** Then King David said to the whole assembly, "My son Solomon, the one whom God has chosen, is young and inexperienced. The task is great because this palace is not for man, but for the LORD God. {#1-chronicles-29-1}
 
@@ -23159,7 +23921,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 2 Chronicles
 
+[Open 2 Chronicles on its own page](/bible/versions/bsb/text/2-chronicles/)
+
 ### 2 Chronicles 1
+
+[Open 2 Chronicles 1 on its own page](/bible/versions/bsb/text/2-chronicles/1/)
 
 **[1](#2-chronicles-1-1)** Now Solomon son of David established himself securely over his kingdom, and the LORD his God was with him and highly exalted him. {#2-chronicles-1-1}
 
@@ -23196,6 +23962,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#2-chronicles-1-17)** A chariot could be imported from Egypt for six hundred shekels of silver, and a horse for a hundred and fifty. Likewise, they exported them to all the kings of the Hittites and to the kings of Aram. {#2-chronicles-1-17}
 
 ### 2 Chronicles 2
+
+[Open 2 Chronicles 2 on its own page](/bible/versions/bsb/text/2-chronicles/2/)
 
 **[1](#2-chronicles-2-1)** Now Solomon purposed to build a house for the Name of the LORD and a royal palace for himself. {#2-chronicles-2-1}
 
@@ -23235,6 +24003,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 3
 
+[Open 2 Chronicles 3 on its own page](/bible/versions/bsb/text/2-chronicles/3/)
+
 **[1](#2-chronicles-3-1)** Then Solomon began to build the house of the LORD in Jerusalem on Mount Moriah, where the LORD had appeared to his father David. This was the place that David had prepared on the threshing floor of Ornan the Jebusite. {#2-chronicles-3-1}
 
 **[2](#2-chronicles-3-2)** Solomon began construction on the second day of the second month in the fourth year of his reign. {#2-chronicles-3-2}
@@ -23270,6 +24040,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#2-chronicles-3-17)** Then he set up the pillars in front of the temple, one on the south and one on the north. The pillar on the south he named Jachin, and the pillar on the north he named Boaz. {#2-chronicles-3-17}
 
 ### 2 Chronicles 4
+
+[Open 2 Chronicles 4 on its own page](/bible/versions/bsb/text/2-chronicles/4/)
 
 **[1](#2-chronicles-4-1)** He made a bronze altar twenty cubits long, twenty cubits wide, and ten cubits high. {#2-chronicles-4-1}
 
@@ -23317,6 +24089,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 5
 
+[Open 2 Chronicles 5 on its own page](/bible/versions/bsb/text/2-chronicles/5/)
+
 **[1](#2-chronicles-5-1)** So all the work that Solomon had performed for the house of the LORD was completed. Then Solomon brought in the items his father David had dedicated-the silver, the gold, and all the furnishings-and he placed them in the treasuries of the house of God. {#2-chronicles-5-1}
 
 **[2](#2-chronicles-5-2)** At that time Solomon assembled in Jerusalem the elders of Israel-all the tribal heads and family leaders of the Israelites-to bring up the ark of the covenant of the LORD from Zion, the City of David. {#2-chronicles-5-2}
@@ -23346,6 +24120,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#2-chronicles-5-14)** so that the priests could not stand there to minister because of the cloud; for the glory of the LORD filled the house of God. {#2-chronicles-5-14}
 
 ### 2 Chronicles 6
+
+[Open 2 Chronicles 6 on its own page](/bible/versions/bsb/text/2-chronicles/6/)
 
 **[1](#2-chronicles-6-1)** Then Solomon declared: "The LORD has said that He would dwell in the thick cloud; {#2-chronicles-6-1}
 
@@ -23433,6 +24209,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 7
 
+[Open 2 Chronicles 7 on its own page](/bible/versions/bsb/text/2-chronicles/7/)
+
 **[1](#2-chronicles-7-1)** When Solomon had finished praying, fire came down from heaven and consumed the burnt offering and the sacrifices, and the glory of the LORD filled the temple. {#2-chronicles-7-1}
 
 **[2](#2-chronicles-7-2)** The priests were unable to enter the house of the LORD, because the glory of the LORD had filled it. {#2-chronicles-7-2}
@@ -23479,6 +24257,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 8
 
+[Open 2 Chronicles 8 on its own page](/bible/versions/bsb/text/2-chronicles/8/)
+
 **[1](#2-chronicles-8-1)** Now at the end of the twenty years during which Solomon had built the house of the LORD and his own palace, {#2-chronicles-8-1}
 
 **[2](#2-chronicles-8-2)** Solomon rebuilt the cities Hiram had given him and settled Israelites there. {#2-chronicles-8-2}
@@ -23516,6 +24296,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#2-chronicles-8-18)** So Hiram sent him ships captained by his servants, along with crews of experienced sailors. They went with Solomon's servants to Ophir and acquired from there 450 talents of gold, which they delivered to King Solomon. {#2-chronicles-8-18}
 
 ### 2 Chronicles 9
+
+[Open 2 Chronicles 9 on its own page](/bible/versions/bsb/text/2-chronicles/9/)
 
 **[1](#2-chronicles-9-1)** Now when the queen of Sheba heard about the fame of Solomon, she came to test him with difficult questions. She arrived in Jerusalem with a very large caravan-with camels bearing spices, gold in abundance, and precious stones. So she came to Solomon and spoke with him about all that was on her mind. {#2-chronicles-9-1}
 
@@ -23581,6 +24363,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 10
 
+[Open 2 Chronicles 10 on its own page](/bible/versions/bsb/text/2-chronicles/10/)
+
 **[1](#2-chronicles-10-1)** Then Rehoboam went to Shechem, for all Israel had gone there to make him king. {#2-chronicles-10-1}
 
 **[2](#2-chronicles-10-2)** When Jeroboam son of Nebat heard about this, he returned from Egypt, where he had fled from King Solomon. {#2-chronicles-10-2}
@@ -23620,6 +24404,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[19](#2-chronicles-10-19)** So to this day Israel has been in rebellion against the house of David. {#2-chronicles-10-19}
 
 ### 2 Chronicles 11
+
+[Open 2 Chronicles 11 on its own page](/bible/versions/bsb/text/2-chronicles/11/)
 
 **[1](#2-chronicles-11-1)** When Rehoboam arrived in Jerusalem, he mobilized the house of Judah and Benjamin-180,000 chosen warriors-to fight against Israel and restore the kingdom to Rehoboam. {#2-chronicles-11-1}
 
@@ -23669,6 +24455,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 12
 
+[Open 2 Chronicles 12 on its own page](/bible/versions/bsb/text/2-chronicles/12/)
+
 **[1](#2-chronicles-12-1)** After Rehoboam had established his sovereignty and royal power, he and all Israel with him forsook the Law of the LORD. {#2-chronicles-12-1}
 
 **[2](#2-chronicles-12-2)** In the fifth year of Rehoboam's reign, because they had been unfaithful to the LORD, Shishak king of Egypt came up and attacked Jerusalem {#2-chronicles-12-2}
@@ -23702,6 +24490,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#2-chronicles-12-16)** And Rehoboam rested with his fathers and was buried in the City of David. And his son Abijah reigned in his place. {#2-chronicles-12-16}
 
 ### 2 Chronicles 13
+
+[Open 2 Chronicles 13 on its own page](/bible/versions/bsb/text/2-chronicles/13/)
 
 **[1](#2-chronicles-13-1)** In the eighteenth year of Jeroboam's reign, Abijah became king of Judah, {#2-chronicles-13-1}
 
@@ -23749,6 +24539,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 14
 
+[Open 2 Chronicles 14 on its own page](/bible/versions/bsb/text/2-chronicles/14/)
+
 **[1](#2-chronicles-14-1)** Then Abijah rested with his fathers and was buried in the City of David. And his son Asa reigned in his place, and in his days the land was at peace for ten years. {#2-chronicles-14-1}
 
 **[2](#2-chronicles-14-2)** And Asa did what was good and right in the eyes of the LORD his God. {#2-chronicles-14-2}
@@ -23780,6 +24572,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#2-chronicles-14-15)** They also attacked the tents of the herdsmen and carried off many sheep and camels. Then they returned to Jerusalem. {#2-chronicles-14-15}
 
 ### 2 Chronicles 15
+
+[Open 2 Chronicles 15 on its own page](/bible/versions/bsb/text/2-chronicles/15/)
 
 **[1](#2-chronicles-15-1)** Now the Spirit of God came upon Azariah son of Oded. {#2-chronicles-15-1}
 
@@ -23821,6 +24615,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 16
 
+[Open 2 Chronicles 16 on its own page](/bible/versions/bsb/text/2-chronicles/16/)
+
 **[1](#2-chronicles-16-1)** In the thirty-sixth year of Asa's reign, Baasha king of Israel went up against Judah and fortified Ramah to prevent anyone from leaving or entering the territory of Asa king of Judah. {#2-chronicles-16-1}
 
 **[2](#2-chronicles-16-2)** So Asa withdrew the silver and gold from the treasuries of the house of the LORD and the royal palace, and he sent it with this message to Ben-hadad king of Aram, who was ruling in Damascus: {#2-chronicles-16-2}
@@ -23850,6 +24646,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#2-chronicles-16-14)** And he was buried in the tomb that he had cut out for himself in the City of David. They laid him on a bier that was full of spices and various blended perfumes; then they made a great fire in his honor. {#2-chronicles-16-14}
 
 ### 2 Chronicles 17
+
+[Open 2 Chronicles 17 on its own page](/bible/versions/bsb/text/2-chronicles/17/)
 
 **[1](#2-chronicles-17-1)** Asa's son Jehoshaphat reigned in his place, and he strengthened himself against Israel. {#2-chronicles-17-1}
 
@@ -23890,6 +24688,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[19](#2-chronicles-17-19)** These were the men who served the king, besides those he stationed in the fortified cities throughout Judah. {#2-chronicles-17-19}
 
 ### 2 Chronicles 18
+
+[Open 2 Chronicles 18 on its own page](/bible/versions/bsb/text/2-chronicles/18/)
 
 **[1](#2-chronicles-18-1)** Now Jehoshaphat had riches and honor in abundance, and he allied himself with Ahab by marriage. {#2-chronicles-18-1}
 
@@ -23961,6 +24761,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 19
 
+[Open 2 Chronicles 19 on its own page](/bible/versions/bsb/text/2-chronicles/19/)
+
 **[1](#2-chronicles-19-1)** When Jehoshaphat king of Judah had returned safely to his home in Jerusalem, {#2-chronicles-19-1}
 
 **[2](#2-chronicles-19-2)** Jehu son of Hanani the seer went out to confront him and said to King Jehoshaphat, "Should you help the wicked and love those who hate the LORD? Because of this, the wrath of the LORD is upon you. {#2-chronicles-19-2}
@@ -23984,6 +24786,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#2-chronicles-19-11)** Note that Amariah, the chief priest, will be over you in all that pertains to the LORD, and Zebadiah son of Ishmael, the ruler of the house of Judah, in all that pertains to the king. And the Levites will serve as officers before you. Act resolutely; may the LORD be with the upright!" {#2-chronicles-19-11}
 
 ### 2 Chronicles 20
+
+[Open 2 Chronicles 20 on its own page](/bible/versions/bsb/text/2-chronicles/20/)
 
 **[1](#2-chronicles-20-1)** After this, the Moabites and Ammonites, together with some of the Meunites, came to make war against Jehoshaphat. {#2-chronicles-20-1}
 
@@ -24061,6 +24865,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 21
 
+[Open 2 Chronicles 21 on its own page](/bible/versions/bsb/text/2-chronicles/21/)
+
 **[1](#2-chronicles-21-1)** And Jehoshaphat rested with his fathers and was buried with them in the City of David. And his son Jehoram reigned in his place. {#2-chronicles-21-1}
 
 **[2](#2-chronicles-21-2)** Jehoram's brothers, the sons of Jehoshaphat, were Azariah, Jehiel, Zechariah, Azariah, Michael, and Shephatiah; these were all sons of Jehoshaphat king of Israel. {#2-chronicles-21-2}
@@ -24103,6 +24909,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 22
 
+[Open 2 Chronicles 22 on its own page](/bible/versions/bsb/text/2-chronicles/22/)
+
 **[1](#2-chronicles-22-1)** Then the people of Jerusalem made Ahaziah, the youngest son of Jehoram, king in his place, since the raiders who had come into the camp with the Arabs had killed all the older sons. So Ahaziah son of Jehoram became king of Judah. {#2-chronicles-22-1}
 
 **[2](#2-chronicles-22-2)** Ahaziah was twenty-two years old when he became king, and he reigned in Jerusalem one year. His mother's name was Athaliah, the granddaughter of Omri. {#2-chronicles-22-2}
@@ -24128,6 +24936,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#2-chronicles-22-12)** And Joash remained hidden with them in the house of God for six years while Athaliah ruled the land. {#2-chronicles-22-12}
 
 ### 2 Chronicles 23
+
+[Open 2 Chronicles 23 on its own page](/bible/versions/bsb/text/2-chronicles/23/)
 
 **[1](#2-chronicles-23-1)** Then in the seventh year, Jehoiada strengthened himself and made a covenant with the commanders of hundreds-with Azariah son of Jeroham, Ishmael son of Jehohanan, Azariah son of Obed, Maaseiah son of Adaiah, and Elishaphat son of Zichri. {#2-chronicles-23-1}
 
@@ -24172,6 +24982,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#2-chronicles-23-21)** and all the people of the land rejoiced. And the city was quiet, because Athaliah had been put to the sword. {#2-chronicles-23-21}
 
 ### 2 Chronicles 24
+
+[Open 2 Chronicles 24 on its own page](/bible/versions/bsb/text/2-chronicles/24/)
 
 **[1](#2-chronicles-24-1)** Joash was seven years old when he became king, and he reigned in Jerusalem forty years. His mother's name was Zibiah; she was from Beersheba. {#2-chronicles-24-1}
 
@@ -24228,6 +25040,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#2-chronicles-24-27)** The accounts of the sons of Joash, as well as the many pronouncements about him and about the restoration of the house of God, are indeed written in the Treatise of the Book of the Kings. And his son Amaziah reigned in his place. {#2-chronicles-24-27}
 
 ### 2 Chronicles 25
+
+[Open 2 Chronicles 25 on its own page](/bible/versions/bsb/text/2-chronicles/25/)
 
 **[1](#2-chronicles-25-1)** Amaziah was twenty-five years old when he became king, and he reigned in Jerusalem twenty-nine years. His mother's name was Jehoaddan; she was from Jerusalem. {#2-chronicles-25-1}
 
@@ -24287,6 +25101,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 26
 
+[Open 2 Chronicles 26 on its own page](/bible/versions/bsb/text/2-chronicles/26/)
+
 **[1](#2-chronicles-26-1)** All the people of Judah took Uzziah, who was sixteen years old, and made him king in place of his father Amaziah. {#2-chronicles-26-1}
 
 **[2](#2-chronicles-26-2)** Uzziah was the one who rebuilt Eloth and restored it to Judah after King Amaziah rested with his fathers. {#2-chronicles-26-2}
@@ -24335,6 +25151,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 27
 
+[Open 2 Chronicles 27 on its own page](/bible/versions/bsb/text/2-chronicles/27/)
+
 **[1](#2-chronicles-27-1)** Jotham was twenty-five years old when he became king, and he reigned in Jerusalem sixteen years. His mother's name was Jerushah daughter of Zadok. {#2-chronicles-27-1}
 
 **[2](#2-chronicles-27-2)** And he did what was right in the eyes of the LORD, just as his father Uzziah had done. In addition, he did not enter the temple of the LORD. But the people still behaved corruptly. {#2-chronicles-27-2}
@@ -24354,6 +25172,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#2-chronicles-27-9)** And Jotham rested with his fathers and was buried in the City of David. And his son Ahaz reigned in his place. {#2-chronicles-27-9}
 
 ### 2 Chronicles 28
+
+[Open 2 Chronicles 28 on its own page](/bible/versions/bsb/text/2-chronicles/28/)
 
 **[1](#2-chronicles-28-1)** Ahaz was twenty years old when he became king, and he reigned in Jerusalem sixteen years. And unlike David his father, he did not do what was right in the eyes of the LORD. {#2-chronicles-28-1}
 
@@ -24410,6 +25230,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#2-chronicles-28-27)** And Ahaz rested with his fathers and was buried in the city of Jerusalem, but he was not placed in the tombs of the kings of Israel. And his son Hezekiah reigned in his place. {#2-chronicles-28-27}
 
 ### 2 Chronicles 29
+
+[Open 2 Chronicles 29 on its own page](/bible/versions/bsb/text/2-chronicles/29/)
 
 **[1](#2-chronicles-29-1)** Hezekiah was twenty-five years old when he became king, and he reigned in Jerusalem twenty-nine years. His mother's name was Abijah, the daughter of Zechariah. {#2-chronicles-29-1}
 
@@ -24485,6 +25307,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 30
 
+[Open 2 Chronicles 30 on its own page](/bible/versions/bsb/text/2-chronicles/30/)
+
 **[1](#2-chronicles-30-1)** Then Hezekiah sent word throughout all Israel and Judah, and he also wrote letters to Ephraim and Manasseh inviting them to come to the house of the LORD in Jerusalem to keep the Passover of the LORD, the God of Israel. {#2-chronicles-30-1}
 
 **[2](#2-chronicles-30-2)** For the king and his officials and the whole assembly in Jerusalem had decided to keep the Passover in the second month, {#2-chronicles-30-2}
@@ -24541,6 +25365,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 31
 
+[Open 2 Chronicles 31 on its own page](/bible/versions/bsb/text/2-chronicles/31/)
+
 **[1](#2-chronicles-31-1)** When all this had ended, the Israelites in attendance went out to the cities of Judah and broke up the sacred pillars, chopped down the Asherah poles, and tore down the high places and altars throughout Judah and Benjamin, as well as in Ephraim and Manasseh, until they had utterly destroyed them all. Then all the Israelites returned to their cities, each to his own property. {#2-chronicles-31-1}
 
 **[2](#2-chronicles-31-2)** Hezekiah reestablished the divisions of the priests and Levites-each of them according to their duties as priests or Levites-for the burnt offerings and peace offerings, for ministry, for giving thanks, and for singing praises at the gates of the LORD's dwelling. {#2-chronicles-31-2}
@@ -24584,6 +25410,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#2-chronicles-31-21)** He was diligent in every work that he began in the service of the house of God, and in the law and the commandments, in order to seek his God. And so he prospered. {#2-chronicles-31-21}
 
 ### 2 Chronicles 32
+
+[Open 2 Chronicles 32 on its own page](/bible/versions/bsb/text/2-chronicles/32/)
 
 **[1](#2-chronicles-32-1)** After all these acts of faithfulness, Sennacherib king of Assyria came and invaded Judah. He laid siege to the fortified cities, intending to conquer them for himself. {#2-chronicles-32-1}
 
@@ -24653,6 +25481,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 33
 
+[Open 2 Chronicles 33 on its own page](/bible/versions/bsb/text/2-chronicles/33/)
+
 **[1](#2-chronicles-33-1)** Manasseh was twelve years old when he became king, and he reigned in Jerusalem fifty-five years. {#2-chronicles-33-1}
 
 **[2](#2-chronicles-33-2)** And he did evil in the sight of the LORD by following the abominations of the nations that the LORD had driven out before the Israelites. {#2-chronicles-33-2}
@@ -24704,6 +25534,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#2-chronicles-33-25)** But the people of the land killed all those who had conspired against King Amon, and they made his son Josiah king in his place. {#2-chronicles-33-25}
 
 ### 2 Chronicles 34
+
+[Open 2 Chronicles 34 on its own page](/bible/versions/bsb/text/2-chronicles/34/)
 
 **[1](#2-chronicles-34-1)** Josiah was eight years old when he became king, and he reigned in Jerusalem thirty-one years. {#2-chronicles-34-1}
 
@@ -24773,6 +25605,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 35
 
+[Open 2 Chronicles 35 on its own page](/bible/versions/bsb/text/2-chronicles/35/)
+
 **[1](#2-chronicles-35-1)** Then Josiah celebrated the Passover to the LORD in Jerusalem, and the Passover lamb was slaughtered on the fourteenth day of the first month. {#2-chronicles-35-1}
 
 **[2](#2-chronicles-35-2)** He appointed the priests to their duties and encouraged them in the service of the house of the LORD. {#2-chronicles-35-2}
@@ -24829,6 +25663,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Chronicles 36
 
+[Open 2 Chronicles 36 on its own page](/bible/versions/bsb/text/2-chronicles/36/)
+
 **[1](#2-chronicles-36-1)** Then the people of the land took Jehoahaz son of Josiah and made him king in Jerusalem in place of his father. {#2-chronicles-36-1}
 
 **[2](#2-chronicles-36-2)** Jehoahaz was twenty-three years old when he became king, and he reigned in Jerusalem three months. {#2-chronicles-36-2}
@@ -24877,7 +25713,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Ezra
 
+[Open Ezra on its own page](/bible/versions/bsb/text/ezra/)
+
 ### Ezra 1
+
+[Open Ezra 1 on its own page](/bible/versions/bsb/text/ezra/1/)
 
 **[1](#ezra-1-1)** In the first year of Cyrus king of Persia, to fulfill the word of the LORD spoken through Jeremiah, the LORD stirred the spirit of Cyrus king of Persia to send a proclamation throughout his kingdom and to put it in writing as follows: {#ezra-1-1}
 
@@ -24902,6 +25742,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#ezra-1-11)** In all, there were 5,400 gold and silver articles. Sheshbazzar brought all these along when the exiles went up from Babylon to Jerusalem. {#ezra-1-11}
 
 ### Ezra 2
+
+[Open Ezra 2 on its own page](/bible/versions/bsb/text/ezra/2/)
 
 **[1](#ezra-2-1)** Now these are the people of the province who came up from the captivity of the exiles carried away to Babylon by Nebuchadnezzar its king. They returned to Jerusalem and Judah, each to his own town, {#ezra-2-1}
 
@@ -25045,6 +25887,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezra 3
 
+[Open Ezra 3 on its own page](/bible/versions/bsb/text/ezra/3/)
+
 **[1](#ezra-3-1)** By the seventh month, the Israelites had settled in their towns, and the people assembled as one man in Jerusalem. {#ezra-3-1}
 
 **[2](#ezra-3-2)** Then Jeshua son of Jozadak and his fellow priests, along with Zerubbabel son of Shealtiel and his associates, began to build the altar of the God of Israel to sacrifice burnt offerings on it, as it is written in the Law of Moses the man of God. {#ezra-3-2}
@@ -25072,6 +25916,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#ezra-3-13)** The people could not distinguish the shouts of joy from the sound of weeping, because the people were making so much noise. And the sound was heard from afar. {#ezra-3-13}
 
 ### Ezra 4
+
+[Open Ezra 4 on its own page](/bible/versions/bsb/text/ezra/4/)
 
 **[1](#ezra-4-1)** When the enemies of Judah and Benjamin heard that the exiles were building a temple for the LORD, the God of Israel, {#ezra-4-1}
 
@@ -25123,6 +25969,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezra 5
 
+[Open Ezra 5 on its own page](/bible/versions/bsb/text/ezra/5/)
+
 **[1](#ezra-5-1)** Later, the prophets Haggai and Zechariah son of Iddo prophesied to the Jews in Judah and Jerusalem in the name of the God of Israel, who was over them. {#ezra-5-1}
 
 **[2](#ezra-5-2)** Then Zerubbabel son of Shealtiel and Jeshua son of Jozadak rose up and began to rebuild the house of God in Jerusalem. And the prophets of God were with them, helping them. {#ezra-5-2}
@@ -25158,6 +26006,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#ezra-5-17)** Now, therefore, if it pleases the king, let a search be made of the royal archives in Babylon to see if King Cyrus did indeed issue a decree to rebuild the house of God in Jerusalem. Then let the king send us his decision in this matter. {#ezra-5-17}
 
 ### Ezra 6
+
+[Open Ezra 6 on its own page](/bible/versions/bsb/text/ezra/6/)
 
 **[1](#ezra-6-1)** Thus King Darius ordered a search of the archives stored in the treasury of Babylon. {#ezra-6-1}
 
@@ -25204,6 +26054,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#ezra-6-22)** For seven days they kept the Feast of Unleavened Bread with joy, because the LORD had made them joyful and turned the heart of the king of Assyria toward them to strengthen their hands in the work on the house of the God of Israel. {#ezra-6-22}
 
 ### Ezra 7
+
+[Open Ezra 7 on its own page](/bible/versions/bsb/text/ezra/7/)
 
 **[1](#ezra-7-1)** Many years later, during the reign of Artaxerxes king of Persia, Ezra son of Seraiah, the son of Azariah, the son of Hilkiah, {#ezra-7-1}
 
@@ -25262,6 +26114,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#ezra-7-28)** and who has shown me favor before the king, his counselors, and all his powerful officials. And because the hand of the LORD my God was upon me, I took courage and gathered the leaders of Israel to return with me. {#ezra-7-28}
 
 ### Ezra 8
+
+[Open Ezra 8 on its own page](/bible/versions/bsb/text/ezra/8/)
 
 **[1](#ezra-8-1)** These are the family heads and genealogical records of those who returned with me from Babylon during the reign of King Artaxerxes: {#ezra-8-1}
 
@@ -25337,6 +26191,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezra 9
 
+[Open Ezra 9 on its own page](/bible/versions/bsb/text/ezra/9/)
+
 **[1](#ezra-9-1)** After these things had been accomplished, the leaders approached me and said, "The people of Israel, including the priests and Levites, have not kept themselves separate from the surrounding peoples whose abominations are like those of the Canaanites, Hittites, Perizzites, Jebusites, Ammonites, Moabites, Egyptians, and Amorites. {#ezra-9-1}
 
 **[2](#ezra-9-2)** Indeed, the Israelites have taken some of their daughters as wives for themselves and their sons, so that the holy seed has been mixed with the people of the land. And the leaders and officials have taken the lead in this unfaithfulness!" {#ezra-9-2}
@@ -25368,6 +26224,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#ezra-9-15)** O LORD, God of Israel, You are righteous! For we remain this day as a remnant. Here we are before You in our guilt, though because of it no one can stand before You." {#ezra-9-15}
 
 ### Ezra 10
+
+[Open Ezra 10 on its own page](/bible/versions/bsb/text/ezra/10/)
 
 **[1](#ezra-10-1)** While Ezra prayed and made this confession, weeping and falling facedown before the house of God, a very large assembly of Israelites-men, women, and children-gathered around him, and the people wept bitterly as well. {#ezra-10-1}
 
@@ -25459,7 +26317,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Nehemiah
 
+[Open Nehemiah on its own page](/bible/versions/bsb/text/nehemiah/)
+
 ### Nehemiah 1
+
+[Open Nehemiah 1 on its own page](/bible/versions/bsb/text/nehemiah/1/)
 
 **[1](#nehemiah-1-1)** These are the words of Nehemiah son of Hacaliah: In the month of Chislev, in the twentieth year, while I was in the citadel of Susa, {#nehemiah-1-1}
 
@@ -25484,6 +26346,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#nehemiah-1-11)** O Lord, may Your ear be attentive to my prayer and to the prayers of Your servants who delight to revere Your name. Give Your servant success this day, I pray, and grant him mercy in the sight of this man." (At that time I was the cupbearer to the king.) {#nehemiah-1-11}
 
 ### Nehemiah 2
+
+[Open Nehemiah 2 on its own page](/bible/versions/bsb/text/nehemiah/2/)
 
 **[1](#nehemiah-2-1)** Now in the month of Nisan, in the twentieth year of King Artaxerxes, when wine was set before him, I took the wine and gave it to the king. I had never been sad in his presence, {#nehemiah-2-1}
 
@@ -25526,6 +26390,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#nehemiah-2-20)** So I answered them and said, "The God of heaven is the One who will grant us success. We, His servants, will start rebuilding, but you have no portion, right, or claim in Jerusalem." {#nehemiah-2-20}
 
 ### Nehemiah 3
+
+[Open Nehemiah 3 on its own page](/bible/versions/bsb/text/nehemiah/3/)
 
 **[1](#nehemiah-3-1)** At the Sheep Gate, Eliashib the high priest and his fellow priests began rebuilding. They dedicated it and installed its doors. After building as far as the Tower of the Hundred and the Tower of Hananel, they dedicated the wall. {#nehemiah-3-1}
 
@@ -25593,6 +26459,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Nehemiah 4
 
+[Open Nehemiah 4 on its own page](/bible/versions/bsb/text/nehemiah/4/)
+
 **[1](#nehemiah-4-1)** Now when Sanballat heard that we were rebuilding the wall, he was furious and filled with indignation. He ridiculed the Jews {#nehemiah-4-1}
 
 **[2](#nehemiah-4-2)** before his associates and the army of Samaria, saying, "What are these feeble Jews doing? Can they restore the wall by themselves? Will they offer sacrifices? Will they complete it in a day? Can they bring these burnt stones back to life from the mounds of rubble?" {#nehemiah-4-2}
@@ -25641,6 +26509,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Nehemiah 5
 
+[Open Nehemiah 5 on its own page](/bible/versions/bsb/text/nehemiah/5/)
+
 **[1](#nehemiah-5-1)** About that time there was a great outcry from the people and their wives against their fellow Jews. {#nehemiah-5-1}
 
 **[2](#nehemiah-5-2)** Some were saying, "We and our sons and daughters are numerous. We must get grain in order to eat and stay alive." {#nehemiah-5-2}
@@ -25681,6 +26551,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Nehemiah 6
 
+[Open Nehemiah 6 on its own page](/bible/versions/bsb/text/nehemiah/6/)
+
 **[1](#nehemiah-6-1)** When Sanballat, Tobiah, Geshem the Arab, and the rest of our enemies heard that I had rebuilt the wall and not a gap was left-though to that time I had not yet installed the doors in the gates- {#nehemiah-6-1}
 
 **[2](#nehemiah-6-2)** Sanballat and Geshem sent me this message: "Come, let us meet together in one of the villages on the plain of Ono." But they were planning to harm me. {#nehemiah-6-2}
@@ -25720,6 +26592,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[19](#nehemiah-6-19)** Moreover, these nobles kept reporting to me Tobiah's good deeds, and they relayed my words to him. And Tobiah sent letters to intimidate me. {#nehemiah-6-19}
 
 ### Nehemiah 7
+
+[Open Nehemiah 7 on its own page](/bible/versions/bsb/text/nehemiah/7/)
 
 **[1](#nehemiah-7-1)** When the wall had been rebuilt and I had set the doors in place, the gatekeepers, singers, and Levites were appointed. {#nehemiah-7-1}
 
@@ -25869,6 +26743,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Nehemiah 8
 
+[Open Nehemiah 8 on its own page](/bible/versions/bsb/text/nehemiah/8/)
+
 **[1](#nehemiah-8-1)** At that time all the people gathered together in the square before the Water Gate, and they asked Ezra the scribe to bring out the Book of the Law of Moses, which the LORD had commanded for Israel. {#nehemiah-8-1}
 
 **[2](#nehemiah-8-2)** On the first day of the seventh month, Ezra the priest brought the Law before the assembly of men and women and all who could listen and understand. {#nehemiah-8-2}
@@ -25906,6 +26782,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#nehemiah-8-18)** Day after day, from the first day to the last, Ezra read from the Book of the Law of God. The Israelites kept the feast for seven days, and on the eighth day they held an assembly, according to the ordinance. {#nehemiah-8-18}
 
 ### Nehemiah 9
+
+[Open Nehemiah 9 on its own page](/bible/versions/bsb/text/nehemiah/9/)
 
 **[1](#nehemiah-9-1)** On the twenty-fourth day of the same month, the Israelites gathered together, fasting and wearing sackcloth, with dust on their heads. {#nehemiah-9-1}
 
@@ -25984,6 +26862,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[38](#nehemiah-9-38)** In view of all this, we make a binding agreement, putting it in writing and sealing it with the names of our leaders, Levites, and priests." {#nehemiah-9-38}
 
 ### Nehemiah 10
+
+[Open Nehemiah 10 on its own page](/bible/versions/bsb/text/nehemiah/10/)
 
 **[1](#nehemiah-10-1)** Now these were the ones who sealed the document: Nehemiah the governor, son of Hacaliah, and also Zedekiah, {#nehemiah-10-1}
 
@@ -26065,6 +26945,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Nehemiah 11
 
+[Open Nehemiah 11 on its own page](/bible/versions/bsb/text/nehemiah/11/)
+
 **[1](#nehemiah-11-1)** Now the leaders of the people settled in Jerusalem, and the rest of the people cast lots to bring one out of ten to live in the holy city of Jerusalem, while the remaining nine were to dwell in their own towns. {#nehemiah-11-1}
 
 **[2](#nehemiah-11-2)** And the people blessed all the men who volunteered to live in Jerusalem. {#nehemiah-11-2}
@@ -26138,6 +27020,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[36](#nehemiah-11-36)** And some divisions of the Levites of Judah settled in Benjamin. {#nehemiah-11-36}
 
 ### Nehemiah 12
+
+[Open Nehemiah 12 on its own page](/bible/versions/bsb/text/nehemiah/12/)
 
 **[1](#nehemiah-12-1)** Now these are the priests and Levites who went up with Zerubbabel son of Shealtiel and with Jeshua: Seraiah, Jeremiah, Ezra, {#nehemiah-12-1}
 
@@ -26235,6 +27119,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Nehemiah 13
 
+[Open Nehemiah 13 on its own page](/bible/versions/bsb/text/nehemiah/13/)
+
 **[1](#nehemiah-13-1)** At that time the Book of Moses was read aloud in the hearing of the people, and in it they found the passage stating that no Ammonite or Moabite should ever enter the assembly of God, {#nehemiah-13-1}
 
 **[2](#nehemiah-13-2)** because they had not met the Israelites with food and water, but had hired Balaam to call down a curse against them (although our God had turned the curse into a blessing). {#nehemiah-13-2}
@@ -26299,7 +27185,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Esther
 
+[Open Esther on its own page](/bible/versions/bsb/text/esther/)
+
 ### Esther 1
+
+[Open Esther 1 on its own page](/bible/versions/bsb/text/esther/1/)
 
 **[1](#esther-1-1)** This is what happened in the days of Xerxes, who reigned over 127 provinces from India to Cush. {#esther-1-1}
 
@@ -26346,6 +27236,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#esther-1-22)** He sent letters to all the provinces of the kingdom, to each province in its own script and to each people in their own language, proclaiming that every man should be master of his own household. {#esther-1-22}
 
 ### Esther 2
+
+[Open Esther 2 on its own page](/bible/versions/bsb/text/esther/2/)
 
 **[1](#esther-2-1)** Some time later, when the anger of King Xerxes had subsided, he remembered Vashti and what she had done, and what had been decreed against her. {#esther-2-1}
 
@@ -26395,6 +27287,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Esther 3
 
+[Open Esther 3 on its own page](/bible/versions/bsb/text/esther/3/)
+
 **[1](#esther-3-1)** After these events, King Xerxes honored Haman son of Hammedatha, the Agagite, elevating him to a position above all the princes who were with him. {#esther-3-1}
 
 **[2](#esther-3-2)** All the royal servants at the king's gate bowed down and paid homage to Haman, because the king had commanded that this be done for him. But Mordecai would not bow down or pay homage. {#esther-3-2}
@@ -26426,6 +27320,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#esther-3-15)** The couriers left, spurred on by the king's command, and the edict was issued in the citadel of Susa. Then the king and Haman sat down to drink, but the city of Susa was in confusion. {#esther-3-15}
 
 ### Esther 4
+
+[Open Esther 4 on its own page](/bible/versions/bsb/text/esther/4/)
 
 **[1](#esther-4-1)** When Mordecai learned of all that had happened, he tore his clothes, put on sackcloth and ashes, and went out into the middle of the city, wailing loudly and bitterly. {#esther-4-1}
 
@@ -26463,6 +27359,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Esther 5
 
+[Open Esther 5 on its own page](/bible/versions/bsb/text/esther/5/)
+
 **[1](#esther-5-1)** On the third day, Esther put on her royal attire and stood in the inner court of the palace across from the king's quarters. The king was sitting on his royal throne in the royal courtroom, facing the entrance. {#esther-5-1}
 
 **[2](#esther-5-2)** As soon as the king saw Queen Esther standing in the court, she found favor in his sight. The king extended the gold scepter in his hand toward Esther, and she approached and touched the tip of the scepter. {#esther-5-2}
@@ -26492,6 +27390,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#esther-5-14)** His wife Zeresh and all his friends told him, "Have them build a gallows fifty cubits high, and ask the king in the morning to have Mordecai hanged on it. Then go to the banquet with the king and enjoy yourself." The advice pleased Haman, and he had the gallows constructed. {#esther-5-14}
 
 ### Esther 6
+
+[Open Esther 6 on its own page](/bible/versions/bsb/text/esther/6/)
 
 **[1](#esther-6-1)** That night sleep escaped the king; so he ordered the Book of Records, the Chronicles, to be brought in and read to him. {#esther-6-1}
 
@@ -26523,6 +27423,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Esther 7
 
+[Open Esther 7 on its own page](/bible/versions/bsb/text/esther/7/)
+
 **[1](#esther-7-1)** So the king and Haman went to dine with Esther the queen, {#esther-7-1}
 
 **[2](#esther-7-2)** and as they drank their wine on that second day, the king asked once more, "Queen Esther, what is your petition? It will be given to you. What is your request? Even up to half the kingdom, it will be fulfilled." {#esther-7-2}
@@ -26544,6 +27446,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#esther-7-10)** So they hanged Haman on the gallows he had prepared for Mordecai. Then the fury of the king subsided. {#esther-7-10}
 
 ### Esther 8
+
+[Open Esther 8 on its own page](/bible/versions/bsb/text/esther/8/)
 
 **[1](#esther-8-1)** That same day King Xerxes awarded Queen Esther the estate of Haman, the enemy of the Jews. And Mordecai entered the king's presence because Esther had revealed his relation to her. {#esther-8-1}
 
@@ -26580,6 +27484,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#esther-8-17)** In every province and every city, wherever the king's edict and decree reached, there was joy and gladness among the Jews, with feasting and celebrating. And many of the people of the land themselves became Jews, because the fear of the Jews had fallen upon them. {#esther-8-17}
 
 ### Esther 9
+
+[Open Esther 9 on its own page](/bible/versions/bsb/text/esther/9/)
 
 **[1](#esther-9-1)** On the thirteenth day of the twelfth month, the month of Adar, the king's command and edict were to be executed. On this day the enemies of the Jews had hoped to overpower them, but their plan was overturned and the Jews overpowered those who hated them. {#esther-9-1}
 
@@ -26647,6 +27553,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Esther 10
 
+[Open Esther 10 on its own page](/bible/versions/bsb/text/esther/10/)
+
 **[1](#esther-10-1)** Now King Xerxes imposed tribute throughout the land, even to its farthest shores. {#esther-10-1}
 
 **[2](#esther-10-2)** And all of Mordecai's powerful and magnificent accomplishments, together with the full account of the greatness to which the king had raised him, are they not written in the Book of the Chronicles of the Kings of Media and Persia? {#esther-10-2}
@@ -26655,7 +27563,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Job
 
+[Open Job on its own page](/bible/versions/bsb/text/job/)
+
 ### Job 1
+
+[Open Job 1 on its own page](/bible/versions/bsb/text/job/1/)
 
 **[1](#job-1-1)** There was a man in the land of Uz whose name was Job. And this man was blameless and upright, fearing God and shunning evil. {#job-1-1}
 
@@ -26703,6 +27615,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 2
 
+[Open Job 2 on its own page](/bible/versions/bsb/text/job/2/)
+
 **[1](#job-2-1)** On another day the sons of God came to present themselves before the LORD, and Satan also came with them to present himself before Him. {#job-2-1}
 
 **[2](#job-2-2)** "Where have you come from?" said the LORD to Satan. "From roaming through the earth," he replied, "and walking back and forth in it." {#job-2-2}
@@ -26730,6 +27644,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#job-2-13)** Then they sat on the ground with him for seven days and seven nights, but no one spoke a word to him because they saw how intense his suffering was. {#job-2-13}
 
 ### Job 3
+
+[Open Job 3 on its own page](/bible/versions/bsb/text/job/3/)
 
 **[1](#job-3-1)** After this, Job opened his mouth and cursed the day of his birth. {#job-3-1}
 
@@ -26785,6 +27701,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 4
 
+[Open Job 4 on its own page](/bible/versions/bsb/text/job/4/)
+
 **[1](#job-4-1)** Then Eliphaz the Temanite replied: {#job-4-1}
 
 **[2](#job-4-2)** "If one ventures a word with you, will you be wearied? Yet who can keep from speaking? {#job-4-2}
@@ -26828,6 +27746,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#job-4-21)** Are not their tent cords pulled up, so that they die without wisdom?' {#job-4-21}
 
 ### Job 5
+
+[Open Job 5 on its own page](/bible/versions/bsb/text/job/5/)
 
 **[1](#job-5-1)** "Call out if you please, but who will answer? To which of the holy ones will you turn? {#job-5-1}
 
@@ -26884,6 +27804,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#job-5-27)** Indeed, we have investigated, and it is true! So hear it and know for yourself." {#job-5-27}
 
 ### Job 6
+
+[Open Job 6 on its own page](/bible/versions/bsb/text/job/6/)
 
 **[1](#job-6-1)** Then Job replied: {#job-6-1}
 
@@ -26947,6 +27869,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 7
 
+[Open Job 7 on its own page](/bible/versions/bsb/text/job/7/)
+
 **[1](#job-7-1)** "Is not man consigned to labor on earth? Are not his days like those of a hired hand? {#job-7-1}
 
 **[2](#job-7-2)** Like a slave he longs for shade; like a hireling he waits for his wages. {#job-7-2}
@@ -26990,6 +27914,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#job-7-21)** Why do You not pardon my transgression and take away my iniquity? For soon I will lie down in the dust; You will seek me, but I will be no more." {#job-7-21}
 
 ### Job 8
+
+[Open Job 8 on its own page](/bible/versions/bsb/text/job/8/)
 
 **[1](#job-8-1)** Then Bildad the Shuhite replied: {#job-8-1}
 
@@ -27036,6 +27962,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#job-8-22)** Your enemies will be clothed in shame, and the tent of the wicked will be no more." {#job-8-22}
 
 ### Job 9
+
+[Open Job 9 on its own page](/bible/versions/bsb/text/job/9/)
 
 **[1](#job-9-1)** Then Job answered: {#job-9-1}
 
@@ -27109,6 +28037,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 10
 
+[Open Job 10 on its own page](/bible/versions/bsb/text/job/10/)
+
 **[1](#job-10-1)** "I loathe my own life; I will express my complaint and speak in the bitterness of my soul. {#job-10-1}
 
 **[2](#job-10-2)** I will say to God: Do not condemn me! Let me know why You prosecute me. {#job-10-2}
@@ -27155,6 +28085,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 11
 
+[Open Job 11 on its own page](/bible/versions/bsb/text/job/11/)
+
 **[1](#job-11-1)** Then Zophar the Naamathite replied: {#job-11-1}
 
 **[2](#job-11-2)** "Should this stream of words go unanswered and such a speaker be vindicated? {#job-11-2}
@@ -27196,6 +28128,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#job-11-20)** But the eyes of the wicked will fail, and escape will elude them; they will hope for their last breath." {#job-11-20}
 
 ### Job 12
+
+[Open Job 12 on its own page](/bible/versions/bsb/text/job/12/)
 
 **[1](#job-12-1)** Then Job answered: {#job-12-1}
 
@@ -27248,6 +28182,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#job-12-25)** They grope in the darkness without light; He makes them stagger like drunkards. {#job-12-25}
 
 ### Job 13
+
+[Open Job 13 on its own page](/bible/versions/bsb/text/job/13/)
 
 **[1](#job-13-1)** "Indeed, my eyes have seen all this; my ears have heard and understood. {#job-13-1}
 
@@ -27307,6 +28243,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 14
 
+[Open Job 14 on its own page](/bible/versions/bsb/text/job/14/)
+
 **[1](#job-14-1)** "Man, who is born of woman, is short of days and full of trouble. {#job-14-1}
 
 **[2](#job-14-2)** Like a flower, he comes forth, then withers away; like a fleeting shadow, he does not endure. {#job-14-2}
@@ -27352,6 +28290,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#job-14-22)** He feels only the pain of his own body and mourns only for himself." {#job-14-22}
 
 ### Job 15
+
+[Open Job 15 on its own page](/bible/versions/bsb/text/job/15/)
 
 **[1](#job-15-1)** Then Eliphaz the Temanite replied: {#job-15-1}
 
@@ -27425,6 +28365,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 16
 
+[Open Job 16 on its own page](/bible/versions/bsb/text/job/16/)
+
 **[1](#job-16-1)** Then Job answered: {#job-16-1}
 
 **[2](#job-16-2)** "I have heard many things like these; miserable comforters are you all. {#job-16-2}
@@ -27471,6 +28413,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 17
 
+[Open Job 17 on its own page](/bible/versions/bsb/text/job/17/)
+
 **[1](#job-17-1)** "My spirit is broken; my days are extinguished; the grave awaits me. {#job-17-1}
 
 **[2](#job-17-2)** Surely mockers surround me, and my eyes must gaze at their rebellion. {#job-17-2}
@@ -27504,6 +28448,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#job-17-16)** Will it go down to the gates of Sheol? Will we go down together into the dust?" {#job-17-16}
 
 ### Job 18
+
+[Open Job 18 on its own page](/bible/versions/bsb/text/job/18/)
 
 **[1](#job-18-1)** Then Bildad the Shuhite replied: {#job-18-1}
 
@@ -27548,6 +28494,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#job-18-21)** Surely such is the dwelling of the wicked and the place of one who does not know God." {#job-18-21}
 
 ### Job 19
+
+[Open Job 19 on its own page](/bible/versions/bsb/text/job/19/)
 
 **[1](#job-19-1)** Then Job answered: {#job-19-1}
 
@@ -27609,6 +28557,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 20
 
+[Open Job 20 on its own page](/bible/versions/bsb/text/job/20/)
+
 **[1](#job-20-1)** Then Zophar the Naamathite replied: {#job-20-1}
 
 **[2](#job-20-2)** "So my anxious thoughts compel me to answer, because of the turmoil within me. {#job-20-2}
@@ -27668,6 +28618,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#job-20-29)** This is the wicked man's portion from God, the inheritance God has appointed him." {#job-20-29}
 
 ### Job 21
+
+[Open Job 21 on its own page](/bible/versions/bsb/text/job/21/)
 
 **[1](#job-21-1)** Then Job answered: {#job-21-1}
 
@@ -27739,6 +28691,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 22
 
+[Open Job 22 on its own page](/bible/versions/bsb/text/job/22/)
+
 **[1](#job-22-1)** Then Eliphaz the Temanite replied: {#job-22-1}
 
 **[2](#job-22-2)** "Can a man be of use to God? Can even a wise man benefit Him? {#job-22-2}
@@ -27801,6 +28755,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 23
 
+[Open Job 23 on its own page](/bible/versions/bsb/text/job/23/)
+
 **[1](#job-23-1)** Then Job answered: {#job-23-1}
 
 **[2](#job-23-2)** "Even today my complaint is bitter. His hand is heavy despite my groaning. {#job-23-2}
@@ -27836,6 +28792,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#job-23-17)** Yet I am not silenced by the darkness, by the thick darkness that covers my face. {#job-23-17}
 
 ### Job 24
+
+[Open Job 24 on its own page](/bible/versions/bsb/text/job/24/)
 
 **[1](#job-24-1)** "Why does the Almighty not reserve times for judgment? Why may those who know Him never see His days? {#job-24-1}
 
@@ -27889,6 +28847,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 25
 
+[Open Job 25 on its own page](/bible/versions/bsb/text/job/25/)
+
 **[1](#job-25-1)** Then Bildad the Shuhite replied: {#job-25-1}
 
 **[2](#job-25-2)** "Dominion and awe belong to God; He establishes harmony in the heights of heaven. {#job-25-2}
@@ -27902,6 +28862,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[6](#job-25-6)** how much less man, who is but a maggot, and the son of man, who is but a worm!" {#job-25-6}
 
 ### Job 26
+
+[Open Job 26 on its own page](/bible/versions/bsb/text/job/26/)
 
 **[1](#job-26-1)** Then Job answered: {#job-26-1}
 
@@ -27932,6 +28894,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#job-26-14)** Indeed, these are but the fringes of His ways; how faint is the whisper we hear of Him! Who then can understand the thunder of His power?" {#job-26-14}
 
 ### Job 27
+
+[Open Job 27 on its own page](/bible/versions/bsb/text/job/27/)
 
 **[1](#job-27-1)** Job continued his discourse: {#job-27-1}
 
@@ -27980,6 +28944,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#job-27-23)** It claps its hands at him and hisses him out of his place. {#job-27-23}
 
 ### Job 28
+
+[Open Job 28 on its own page](/bible/versions/bsb/text/job/28/)
 
 **[1](#job-28-1)** "Surely there is a mine for silver and a place where gold is refined. {#job-28-1}
 
@@ -28039,6 +29005,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 29
 
+[Open Job 29 on its own page](/bible/versions/bsb/text/job/29/)
+
 **[1](#job-29-1)** And Job continued his discourse: {#job-29-1}
 
 **[2](#job-29-2)** "How I long for the months gone by, for the days when God watched over me, {#job-29-2}
@@ -28090,6 +29058,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#job-29-25)** I chose their course and presided as chief. So I dwelt as a king among his troops, as a comforter of the mourners. {#job-29-25}
 
 ### Job 30
+
+[Open Job 30 on its own page](/bible/versions/bsb/text/job/30/)
 
 **[1](#job-30-1)** "But now they mock me, men younger than I am, whose fathers I would have refused to entrust with my sheep dogs. {#job-30-1}
 
@@ -28154,6 +29124,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#job-30-31)** My harp is tuned to mourning and my flute to the sound of weeping. {#job-30-31}
 
 ### Job 31
+
+[Open Job 31 on its own page](/bible/versions/bsb/text/job/31/)
 
 **[1](#job-31-1)** "I have made a covenant with my eyes. How then could I gaze with desire at a virgin? {#job-31-1}
 
@@ -28237,6 +29209,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 32
 
+[Open Job 32 on its own page](/bible/versions/bsb/text/job/32/)
+
 **[1](#job-32-1)** So these three men stopped answering Job, because he was righteous in his own eyes. {#job-32-1}
 
 **[2](#job-32-2)** This kindled the anger of Elihu son of Barachel the Buzite, of the family of Ram. He burned with anger against Job for justifying himself rather than God, {#job-32-2}
@@ -28282,6 +29256,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#job-32-22)** For I do not know how to flatter, or my Maker would remove me in an instant. {#job-32-22}
 
 ### Job 33
+
+[Open Job 33 on its own page](/bible/versions/bsb/text/job/33/)
 
 **[1](#job-33-1)** "But now, O Job, hear my speech, and listen to all my words. {#job-33-1}
 
@@ -28350,6 +29326,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#job-33-33)** But if not, then listen to me; be quiet, and I will teach you wisdom." {#job-33-33}
 
 ### Job 34
+
+[Open Job 34 on its own page](/bible/versions/bsb/text/job/34/)
 
 **[1](#job-34-1)** Then Elihu continued: {#job-34-1}
 
@@ -28427,6 +29405,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 35
 
+[Open Job 35 on its own page](/bible/versions/bsb/text/job/35/)
+
 **[1](#job-35-1)** And Elihu went on to say: {#job-35-1}
 
 **[2](#job-35-2)** "Do you think this is just? You say, 'I am more righteous than God.' {#job-35-2}
@@ -28460,6 +29440,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#job-35-16)** So Job opens his mouth in vain and multiplies words without knowledge." {#job-35-16}
 
 ### Job 36
+
+[Open Job 36 on its own page](/bible/versions/bsb/text/job/36/)
 
 **[1](#job-36-1)** And Elihu continued: {#job-36-1}
 
@@ -28529,6 +29511,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 37
 
+[Open Job 37 on its own page](/bible/versions/bsb/text/job/37/)
+
 **[1](#job-37-1)** "At this my heart also pounds and leaps from its place. {#job-37-1}
 
 **[2](#job-37-2)** Listen closely to the thunder of His voice and the rumbling that comes from His mouth. {#job-37-2}
@@ -28578,6 +29562,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#job-37-24)** Therefore, men fear Him, for He is not partial to the wise in heart." {#job-37-24}
 
 ### Job 38
+
+[Open Job 38 on its own page](/bible/versions/bsb/text/job/38/)
 
 **[1](#job-38-1)** Then the LORD answered Job out of the whirlwind and said: {#job-38-1}
 
@@ -28663,6 +29649,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 39
 
+[Open Job 39 on its own page](/bible/versions/bsb/text/job/39/)
+
 **[1](#job-39-1)** "Do you know when mountain goats give birth? Have you watched the doe bear her fawn? {#job-39-1}
 
 **[2](#job-39-2)** Can you count the months they are pregnant? Do you know the time they give birth? {#job-39-2}
@@ -28725,6 +29713,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 40
 
+[Open Job 40 on its own page](/bible/versions/bsb/text/job/40/)
+
 **[1](#job-40-1)** And the LORD said to Job: {#job-40-1}
 
 **[2](#job-40-2)** "Will the faultfinder contend with the Almighty? Let him who argues with God give an answer." {#job-40-2}
@@ -28774,6 +29764,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#job-40-24)** Can anyone capture him as he looks on, or pierce his nose with a snare? {#job-40-24}
 
 ### Job 41
+
+[Open Job 41 on its own page](/bible/versions/bsb/text/job/41/)
 
 **[1](#job-41-1)** "Can you pull in Leviathan with a hook or tie down his tongue with a rope? {#job-41-1}
 
@@ -28845,6 +29837,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Job 42
 
+[Open Job 42 on its own page](/bible/versions/bsb/text/job/42/)
+
 **[1](#job-42-1)** Then Job replied to the LORD: {#job-42-1}
 
 **[2](#job-42-2)** "I know that You can do all things and that no plan of Yours can be thwarted. {#job-42-2}
@@ -28881,7 +29875,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Psalm
 
+[Open Psalm on its own page](/bible/versions/bsb/text/psalm/)
+
 ### Psalm 1
+
+[Open Psalm 1 on its own page](/bible/versions/bsb/text/psalm/1/)
 
 **[1](#psalm-1-1)** Blessed is the man who does not walk in the counsel of the wicked, or set foot on the path of sinners, or sit in the seat of mockers. {#psalm-1-1}
 
@@ -28896,6 +29894,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[6](#psalm-1-6)** For the LORD guards the path of the righteous, but the way of the wicked will perish. {#psalm-1-6}
 
 ### Psalm 2
+
+[Open Psalm 2 on its own page](/bible/versions/bsb/text/psalm/2/)
 
 **[1](#psalm-2-1)** Why do the nations rage and the peoples plot in vain? {#psalm-2-1}
 
@@ -28923,6 +29923,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 3
 
+[Open Psalm 3 on its own page](/bible/versions/bsb/text/psalm/3/)
+
 **[1](#psalm-3-1)** A Psalm of David, when he fled from his son Absalom. O LORD, how my foes have increased! How many rise up against me! {#psalm-3-1}
 
 **[2](#psalm-3-2)** Many say of me, "God will not deliver him." Selah {#psalm-3-2}
@@ -28941,6 +29943,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 4
 
+[Open Psalm 4 on its own page](/bible/versions/bsb/text/psalm/4/)
+
 **[1](#psalm-4-1)** For the choirmaster. With stringed instruments. A Psalm of David. Answer me when I call, O God of my righteousness! You have relieved my distress; show me grace and hear my prayer. {#psalm-4-1}
 
 **[2](#psalm-4-2)** How long, O men, will my honor be maligned? How long will you love vanity and seek after lies? Selah {#psalm-4-2}
@@ -28958,6 +29962,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#psalm-4-8)** I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety. {#psalm-4-8}
 
 ### Psalm 5
+
+[Open Psalm 5 on its own page](/bible/versions/bsb/text/psalm/5/)
 
 **[1](#psalm-5-1)** For the choirmaster, to be accompanied by flutes. A Psalm of David. Give ear to my words, O LORD; consider my groaning. {#psalm-5-1}
 
@@ -28985,6 +29991,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 6
 
+[Open Psalm 6 on its own page](/bible/versions/bsb/text/psalm/6/)
+
 **[1](#psalm-6-1)** For the choirmaster. With stringed instruments, according to Sheminith. A Psalm of David. O LORD, do not rebuke me in Your anger or discipline me in Your wrath. {#psalm-6-1}
 
 **[2](#psalm-6-2)** Be merciful to me, O LORD, for I am frail; heal me, O LORD, for my bones are in agony. {#psalm-6-2}
@@ -29006,6 +30014,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#psalm-6-10)** All my enemies will be ashamed and dismayed; they will turn back in sudden disgrace. {#psalm-6-10}
 
 ### Psalm 7
+
+[Open Psalm 7 on its own page](/bible/versions/bsb/text/psalm/7/)
 
 **[1](#psalm-7-1)** A Shiggaion of David, which he sang to the LORD concerning the words of Cush, a Benjamite. O LORD my God, I take refuge in You; save me and deliver me from all my pursuers, {#psalm-7-1}
 
@@ -29043,6 +30053,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 8
 
+[Open Psalm 8 on its own page](/bible/versions/bsb/text/psalm/8/)
+
 **[1](#psalm-8-1)** For the choirmaster. According to Gittith. A Psalm of David. O LORD, our Lord, how majestic is Your name in all the earth! You have set Your glory above the heavens. {#psalm-8-1}
 
 **[2](#psalm-8-2)** From the mouths of children and infants You have ordained praise on account of Your adversaries, to silence the enemy and avenger. {#psalm-8-2}
@@ -29062,6 +30074,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#psalm-8-9)** O LORD, our Lord, how majestic is Your name in all the earth! {#psalm-8-9}
 
 ### Psalm 9
+
+[Open Psalm 9 on its own page](/bible/versions/bsb/text/psalm/9/)
 
 **[1](#psalm-9-1)** For the choirmaster. To the tune of "The Death of the Son." A Psalm of David. I will give thanks to the LORD with all my heart; I will recount all Your wonders. {#psalm-9-1}
 
@@ -29105,6 +30119,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 10
 
+[Open Psalm 10 on its own page](/bible/versions/bsb/text/psalm/10/)
+
 **[1](#psalm-10-1)** Why, O LORD, do You stand far off? Why do You hide in times of trouble? {#psalm-10-1}
 
 **[2](#psalm-10-2)** In pride the wicked pursue the needy; let them be caught in the schemes they devise. {#psalm-10-2}
@@ -29143,6 +30159,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 11
 
+[Open Psalm 11 on its own page](/bible/versions/bsb/text/psalm/11/)
+
 **[1](#psalm-11-1)** For the choirmaster. Of David. In the LORD I take refuge. How then can you say to me: "Flee like a bird to your mountain! {#psalm-11-1}
 
 **[2](#psalm-11-2)** For behold, the wicked bend their bows. They set their arrow on the string to shoot from the shadows at the upright in heart. {#psalm-11-2}
@@ -29158,6 +30176,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[7](#psalm-11-7)** For the LORD is righteous; He loves justice. The upright will see His face. {#psalm-11-7}
 
 ### Psalm 12
+
+[Open Psalm 12 on its own page](/bible/versions/bsb/text/psalm/12/)
 
 **[1](#psalm-12-1)** For the choirmaster. According to Sheminith. A Psalm of David. Help, O LORD, for the godly are no more; the faithful have vanished from among men. {#psalm-12-1}
 
@@ -29177,6 +30197,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 13
 
+[Open Psalm 13 on its own page](/bible/versions/bsb/text/psalm/13/)
+
 **[1](#psalm-13-1)** For the choirmaster. A Psalm of David. How long, O LORD? Will You forget me forever? How long will You hide Your face from me? {#psalm-13-1}
 
 **[2](#psalm-13-2)** How long must I wrestle in my soul, with sorrow in my heart each day? How long will my enemy dominate me? {#psalm-13-2}
@@ -29190,6 +30212,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[6](#psalm-13-6)** I will sing to the LORD, for He has been good to me. {#psalm-13-6}
 
 ### Psalm 14
+
+[Open Psalm 14 on its own page](/bible/versions/bsb/text/psalm/14/)
 
 **[1](#psalm-14-1)** For the choirmaster. Of David. The fool says in his heart, "There is no God." They are corrupt; their acts are vile. There is no one who does good. {#psalm-14-1}
 
@@ -29207,6 +30231,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 15
 
+[Open Psalm 15 on its own page](/bible/versions/bsb/text/psalm/15/)
+
 **[1](#psalm-15-1)** A Psalm of David. O LORD, who may abide in Your tent? Who may dwell on Your holy mountain? {#psalm-15-1}
 
 **[2](#psalm-15-2)** He who walks with integrity and practices righteousness, who speaks the truth from his heart, {#psalm-15-2}
@@ -29218,6 +30244,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[5](#psalm-15-5)** who lends his money without interest and refuses a bribe against the innocent. He who does these things will never be shaken. {#psalm-15-5}
 
 ### Psalm 16
+
+[Open Psalm 16 on its own page](/bible/versions/bsb/text/psalm/16/)
 
 **[1](#psalm-16-1)** A Miktam of David. Preserve me, O God, for in You I take refuge. {#psalm-16-1}
 
@@ -29242,6 +30270,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#psalm-16-11)** You have made known to me the path of life; You will fill me with joy in Your presence, with eternal pleasures at Your right hand. {#psalm-16-11}
 
 ### Psalm 17
+
+[Open Psalm 17 on its own page](/bible/versions/bsb/text/psalm/17/)
 
 **[1](#psalm-17-1)** A prayer of David. Hear, O LORD, my righteous plea; listen to my cry. Give ear to my prayer-it comes from lips free of deceit. {#psalm-17-1}
 
@@ -29274,6 +30304,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#psalm-17-15)** As for me, I will behold Your face in righteousness; when I awake, I will be satisfied in Your presence. {#psalm-17-15}
 
 ### Psalm 18
+
+[Open Psalm 18 on its own page](/bible/versions/bsb/text/psalm/18/)
 
 **[1](#psalm-18-1)** For the choirmaster. Of David the servant of the LORD, who sang this song to the LORD on the day the LORD had delivered him from the hand of all his enemies and from the hand of Saul. He said: I love You, O LORD, my strength. {#psalm-18-1}
 
@@ -29377,6 +30409,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 19
 
+[Open Psalm 19 on its own page](/bible/versions/bsb/text/psalm/19/)
+
 **[1](#psalm-19-1)** For the choirmaster. A Psalm of David. The heavens declare the glory of God; the skies proclaim the work of His hands. {#psalm-19-1}
 
 **[2](#psalm-19-2)** Day after day they pour forth speech; night after night they reveal knowledge. {#psalm-19-2}
@@ -29407,6 +30441,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 20
 
+[Open Psalm 20 on its own page](/bible/versions/bsb/text/psalm/20/)
+
 **[1](#psalm-20-1)** For the choirmaster. A Psalm of David. May the LORD answer you in the day of trouble; may the name of the God of Jacob protect you. {#psalm-20-1}
 
 **[2](#psalm-20-2)** May He send you help from the sanctuary and sustain you from Zion. {#psalm-20-2}
@@ -29426,6 +30462,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#psalm-20-9)** O LORD, save the king. Answer us on the day we call. {#psalm-20-9}
 
 ### Psalm 21
+
+[Open Psalm 21 on its own page](/bible/versions/bsb/text/psalm/21/)
 
 **[1](#psalm-21-1)** For the choirmaster. A Psalm of David. O LORD, the king rejoices in Your strength. How greatly he exults in Your salvation! {#psalm-21-1}
 
@@ -29454,6 +30492,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#psalm-21-13)** Be exalted, O LORD, in Your strength; we will sing and praise Your power. {#psalm-21-13}
 
 ### Psalm 22
+
+[Open Psalm 22 on its own page](/bible/versions/bsb/text/psalm/22/)
 
 **[1](#psalm-22-1)** For the choirmaster. To the tune of "The Doe of the Dawn." A Psalm of David. My God, my God, why have You forsaken me? Why are You so far from saving me, so far from my words of groaning? {#psalm-22-1}
 
@@ -29519,6 +30559,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 23
 
+[Open Psalm 23 on its own page](/bible/versions/bsb/text/psalm/23/)
+
 **[1](#psalm-23-1)** A Psalm of David. The LORD is my shepherd; I shall not want. {#psalm-23-1}
 
 **[2](#psalm-23-2)** He makes me lie down in green pastures; He leads me beside quiet waters. {#psalm-23-2}
@@ -29532,6 +30574,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[6](#psalm-23-6)** Surely goodness and mercy will follow me all the days of my life, and I will dwell in the house of the LORD forever. {#psalm-23-6}
 
 ### Psalm 24
+
+[Open Psalm 24 on its own page](/bible/versions/bsb/text/psalm/24/)
 
 **[1](#psalm-24-1)** A Psalm of David. The earth is the LORD's, and the fullness thereof, the world and all who dwell therein. {#psalm-24-1}
 
@@ -29554,6 +30598,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#psalm-24-10)** Who is He, this King of Glory? The LORD of Hosts-He is the King of Glory. Selah {#psalm-24-10}
 
 ### Psalm 25
+
+[Open Psalm 25 on its own page](/bible/versions/bsb/text/psalm/25/)
 
 **[1](#psalm-25-1)** Of David. To You, O LORD, I lift up my soul; {#psalm-25-1}
 
@@ -29601,6 +30647,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 26
 
+[Open Psalm 26 on its own page](/bible/versions/bsb/text/psalm/26/)
+
 **[1](#psalm-26-1)** Of David. Vindicate me, O LORD! For I have walked with integrity; I have trusted in the LORD without wavering. {#psalm-26-1}
 
 **[2](#psalm-26-2)** Test me, O LORD, and try me; examine my heart and mind. {#psalm-26-2}
@@ -29626,6 +30674,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#psalm-26-12)** My feet stand on level ground; in the congregations I will bless the LORD. {#psalm-26-12}
 
 ### Psalm 27
+
+[Open Psalm 27 on its own page](/bible/versions/bsb/text/psalm/27/)
 
 **[1](#psalm-27-1)** Of David. The LORD is my light and my salvation-whom shall I fear? The LORD is the stronghold of my life-whom shall I dread? {#psalm-27-1}
 
@@ -29657,6 +30707,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 28
 
+[Open Psalm 28 on its own page](/bible/versions/bsb/text/psalm/28/)
+
 **[1](#psalm-28-1)** Of David. To You, O LORD, I call; be not deaf to me, O my Rock. For if You remain silent, I will be like those descending to the Pit. {#psalm-28-1}
 
 **[2](#psalm-28-2)** Hear my cry for mercy when I call to You for help, when I lift up my hands toward Your holy sanctuary. {#psalm-28-2}
@@ -29676,6 +30728,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#psalm-28-9)** Save Your people and bless Your inheritance; shepherd them and carry them forever. {#psalm-28-9}
 
 ### Psalm 29
+
+[Open Psalm 29 on its own page](/bible/versions/bsb/text/psalm/29/)
 
 **[1](#psalm-29-1)** A Psalm of David. Ascribe to the LORD, O heavenly beings, ascribe to the LORD glory and strength. {#psalm-29-1}
 
@@ -29700,6 +30754,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#psalm-29-11)** The LORD gives His people strength; the LORD blesses His people with peace. {#psalm-29-11}
 
 ### Psalm 30
+
+[Open Psalm 30 on its own page](/bible/versions/bsb/text/psalm/30/)
 
 **[1](#psalm-30-1)** A Psalm. A song for the dedication of the temple. Of David. I will exalt You, O LORD, for You have lifted me up and have not allowed my foes to rejoice over me. {#psalm-30-1}
 
@@ -29726,6 +30782,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#psalm-30-12)** that my heart may sing Your praises and not be silent. O LORD my God, I will give thanks forever. {#psalm-30-12}
 
 ### Psalm 31
+
+[Open Psalm 31 on its own page](/bible/versions/bsb/text/psalm/31/)
 
 **[1](#psalm-31-1)** For the choirmaster. A Psalm of David. In You, O LORD, I have taken refuge; let me never be put to shame; save me by Your righteousness. {#psalm-31-1}
 
@@ -29777,6 +30835,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 32
 
+[Open Psalm 32 on its own page](/bible/versions/bsb/text/psalm/32/)
+
 **[1](#psalm-32-1)** Of David. A Maskil. Blessed is he whose transgressions are forgiven, whose sins are covered. {#psalm-32-1}
 
 **[2](#psalm-32-2)** Blessed is the man whose iniquity the LORD does not count against him, in whose spirit there is no deceit. {#psalm-32-2}
@@ -29800,6 +30860,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#psalm-32-11)** Be glad in the LORD and rejoice, O righteous ones; shout for joy, all you upright in heart. {#psalm-32-11}
 
 ### Psalm 33
+
+[Open Psalm 33 on its own page](/bible/versions/bsb/text/psalm/33/)
 
 **[1](#psalm-33-1)** Rejoice in the LORD, O righteous ones; it is fitting for the upright to praise Him. {#psalm-33-1}
 
@@ -29847,6 +30909,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 34
 
+[Open Psalm 34 on its own page](/bible/versions/bsb/text/psalm/34/)
+
 **[1](#psalm-34-1)** Of David, when he pretended to be insane before Abimelech, so that the king drove him away. I will bless the LORD at all times; His praise will always be on my lips. {#psalm-34-1}
 
 **[2](#psalm-34-2)** My soul boasts in the LORD; let the oppressed hear and rejoice. {#psalm-34-2}
@@ -29892,6 +30956,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#psalm-34-22)** The LORD redeems His servants, and none who take refuge in Him will be condemned. {#psalm-34-22}
 
 ### Psalm 35
+
+[Open Psalm 35 on its own page](/bible/versions/bsb/text/psalm/35/)
 
 **[1](#psalm-35-1)** Of David. Contend with my opponents, O LORD; fight against those who fight against me. {#psalm-35-1}
 
@@ -29951,6 +31017,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 36
 
+[Open Psalm 36 on its own page](/bible/versions/bsb/text/psalm/36/)
+
 **[1](#psalm-36-1)** For the choirmaster. A Psalm of David, the servant of the LORD. An oracle is in my heart regarding the transgression of the wicked man: There is no fear of God before his eyes. {#psalm-36-1}
 
 **[2](#psalm-36-2)** For his eyes are too full of conceit to detect or hate his own sin. {#psalm-36-2}
@@ -29976,6 +31044,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#psalm-36-12)** There the evildoers lie fallen, thrown down and unable to rise. {#psalm-36-12}
 
 ### Psalm 37
+
+[Open Psalm 37 on its own page](/bible/versions/bsb/text/psalm/37/)
 
 **[1](#psalm-37-1)** Of David. Do not fret over those who do evil; do not envy those who do wrong. {#psalm-37-1}
 
@@ -30059,6 +31129,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 38
 
+[Open Psalm 38 on its own page](/bible/versions/bsb/text/psalm/38/)
+
 **[1](#psalm-38-1)** A Psalm of David, for remembrance. O LORD, do not rebuke me in Your anger or discipline me in Your wrath. {#psalm-38-1}
 
 **[2](#psalm-38-2)** For Your arrows have pierced me deeply, and Your hand has pressed down on me. {#psalm-38-2}
@@ -30105,6 +31177,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 39
 
+[Open Psalm 39 on its own page](/bible/versions/bsb/text/psalm/39/)
+
 **[1](#psalm-39-1)** For the choirmaster. For Jeduthun. A Psalm of David. I said, "I will watch my ways so that I will not sin with my tongue; I will guard my mouth with a muzzle as long as the wicked are present." {#psalm-39-1}
 
 **[2](#psalm-39-2)** I was speechless and still; I remained silent, even from speaking good, and my sorrow was stirred. {#psalm-39-2}
@@ -30132,6 +31206,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#psalm-39-13)** Turn Your gaze away from me, that I may again be cheered before I depart and am no more." {#psalm-39-13}
 
 ### Psalm 40
+
+[Open Psalm 40 on its own page](/bible/versions/bsb/text/psalm/40/)
 
 **[1](#psalm-40-1)** For the choirmaster. A Psalm of David. I waited patiently for the LORD; He inclined to me and heard my cry. {#psalm-40-1}
 
@@ -30169,6 +31245,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 41
 
+[Open Psalm 41 on its own page](/bible/versions/bsb/text/psalm/41/)
+
 **[1](#psalm-41-1)** For the choirmaster. A Psalm of David. Blessed is the one who cares for the poor; the LORD will deliver him in the day of trouble. {#psalm-41-1}
 
 **[2](#psalm-41-2)** The LORD will protect and preserve him; He will bless him in the land and refuse to surrender him to the will of his foes. {#psalm-41-2}
@@ -30197,6 +31275,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 42
 
+[Open Psalm 42 on its own page](/bible/versions/bsb/text/psalm/42/)
+
 **[1](#psalm-42-1)** For the choirmaster. A Maskil of the sons of Korah. As the deer pants for streams of water, so my soul longs after You, O God. {#psalm-42-1}
 
 **[2](#psalm-42-2)** My soul thirsts for God, the living God. When shall I come and appear in God's presence? {#psalm-42-2}
@@ -30221,6 +31301,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 43
 
+[Open Psalm 43 on its own page](/bible/versions/bsb/text/psalm/43/)
+
 **[1](#psalm-43-1)** Vindicate me, O God, and plead my case against an ungodly nation; deliver me from deceitful and unjust men. {#psalm-43-1}
 
 **[2](#psalm-43-2)** For You are the God of my refuge. Why have You rejected me? Why must I walk in sorrow because of the enemy's oppression? {#psalm-43-2}
@@ -30232,6 +31314,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[5](#psalm-43-5)** Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him, my Savior and my God. {#psalm-43-5}
 
 ### Psalm 44
+
+[Open Psalm 44 on its own page](/bible/versions/bsb/text/psalm/44/)
 
 **[1](#psalm-44-1)** For the choirmaster. A Maskil of the sons of Korah. We have heard with our ears, O God; our fathers have told us the work You did in their days, in the days of old. {#psalm-44-1}
 
@@ -30287,6 +31371,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 45
 
+[Open Psalm 45 on its own page](/bible/versions/bsb/text/psalm/45/)
+
 **[1](#psalm-45-1)** For the choirmaster. To the tune of "The Lilies." A Maskil of the sons of Korah. A love song. My heart is stirred by a noble theme as I recite my verses to the king; my tongue is the pen of a skillful writer. {#psalm-45-1}
 
 **[2](#psalm-45-2)** You are the most handsome of men; grace has anointed your lips, since God has blessed you forever. {#psalm-45-2}
@@ -30323,6 +31409,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 46
 
+[Open Psalm 46 on its own page](/bible/versions/bsb/text/psalm/46/)
+
 **[1](#psalm-46-1)** For the choirmaster. Of the sons of Korah. According to Alamoth. A song. God is our refuge and strength, an ever-present help in times of trouble. {#psalm-46-1}
 
 **[2](#psalm-46-2)** Therefore we will not fear, though the earth is transformed and the mountains are toppled into the depths of the seas, {#psalm-46-2}
@@ -30347,6 +31435,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 47
 
+[Open Psalm 47 on its own page](/bible/versions/bsb/text/psalm/47/)
+
 **[1](#psalm-47-1)** For the choirmaster. A Psalm of the sons of Korah. Clap your hands, all you peoples; shout unto God with a voice of triumph. {#psalm-47-1}
 
 **[2](#psalm-47-2)** How awesome is the LORD Most High, the great King over all the earth! {#psalm-47-2}
@@ -30366,6 +31456,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#psalm-47-9)** The nobles of the nations have assembled as the people of the God of Abraham; for the shields of the earth belong to God; He is highly exalted. {#psalm-47-9}
 
 ### Psalm 48
+
+[Open Psalm 48 on its own page](/bible/versions/bsb/text/psalm/48/)
 
 **[1](#psalm-48-1)** A song. A Psalm of the sons of Korah. Great is the LORD, and greatly to be praised in the city of our God, His holy mountain. {#psalm-48-1}
 
@@ -30396,6 +31488,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#psalm-48-14)** For this God is our God forever and ever; He will be our guide even till death. {#psalm-48-14}
 
 ### Psalm 49
+
+[Open Psalm 49 on its own page](/bible/versions/bsb/text/psalm/49/)
 
 **[1](#psalm-49-1)** For the choirmaster. A Psalm of the sons of Korah. Hear this, all you peoples; listen, all inhabitants of the world, {#psalm-49-1}
 
@@ -30438,6 +31532,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#psalm-49-20)** A man who has riches without understanding is like the beasts that perish. {#psalm-49-20}
 
 ### Psalm 50
+
+[Open Psalm 50 on its own page](/bible/versions/bsb/text/psalm/50/)
 
 **[1](#psalm-50-1)** A Psalm of Asaph. The Mighty One, God the LORD, speaks and summons the earth from where the sun rises to where it sets. {#psalm-50-1}
 
@@ -30487,6 +31583,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 51
 
+[Open Psalm 51 on its own page](/bible/versions/bsb/text/psalm/51/)
+
 **[1](#psalm-51-1)** For the choirmaster. A Psalm of David. When Nathan the prophet came to him after his adultery with Bathsheba. Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions. {#psalm-51-1}
 
 **[2](#psalm-51-2)** Wash me clean of my iniquity and cleanse me from my sin. {#psalm-51-2}
@@ -30527,6 +31625,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 52
 
+[Open Psalm 52 on its own page](/bible/versions/bsb/text/psalm/52/)
+
 **[1](#psalm-52-1)** For the choirmaster. A Maskil of David. After Doeg the Edomite went to Saul and told him, "David has gone to the house of Ahimelech." Why do you boast of evil, O mighty man? The loving devotion of God endures all day long. {#psalm-52-1}
 
 **[2](#psalm-52-2)** Your tongue devises destruction like a sharpened razor, O worker of deceit. {#psalm-52-2}
@@ -30547,6 +31647,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 53
 
+[Open Psalm 53 on its own page](/bible/versions/bsb/text/psalm/53/)
+
 **[1](#psalm-53-1)** For the choirmaster. According to Mahalath. A Maskil of David. The fool says in his heart, "There is no God." They are corrupt; their ways are vile. There is no one who does good. {#psalm-53-1}
 
 **[2](#psalm-53-2)** God looks down from heaven upon the sons of men to see if any understand, if any seek God. {#psalm-53-2}
@@ -30560,6 +31662,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[6](#psalm-53-6)** Oh, that the salvation of Israel would come from Zion! When God restores His captive people, let Jacob rejoice, let Israel be glad! {#psalm-53-6}
 
 ### Psalm 54
+
+[Open Psalm 54 on its own page](/bible/versions/bsb/text/psalm/54/)
 
 **[1](#psalm-54-1)** For the choirmaster. With stringed instruments. A Maskil of David. When the Ziphites went to Saul and said, "Is David not hiding among us?" Save me, O God, by Your name, and vindicate me by Your might! {#psalm-54-1}
 
@@ -30576,6 +31680,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[7](#psalm-54-7)** For He has delivered me from every trouble, and my eyes have stared down my foes. {#psalm-54-7}
 
 ### Psalm 55
+
+[Open Psalm 55 on its own page](/bible/versions/bsb/text/psalm/55/)
 
 **[1](#psalm-55-1)** For the choirmaster. With stringed instruments. A Maskil of David. Listen to my prayer, O God, and do not ignore my plea. {#psalm-55-1}
 
@@ -30625,6 +31731,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 56
 
+[Open Psalm 56 on its own page](/bible/versions/bsb/text/psalm/56/)
+
 **[1](#psalm-56-1)** For the choirmaster. To the tune of "A Dove on Distant Oaks." A Miktam of David, when the Philistines seized him in Gath. Be merciful to me, O God, for men are hounding me; all day they press their attack. {#psalm-56-1}
 
 **[2](#psalm-56-2)** My enemies pursue me all day long, for many proudly assail me. {#psalm-56-2}
@@ -30653,6 +31761,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 57
 
+[Open Psalm 57 on its own page](/bible/versions/bsb/text/psalm/57/)
+
 **[1](#psalm-57-1)** For the choirmaster. To the tune of "Do Not Destroy." A Miktam of David, when he fled from Saul into the cave. Have mercy on me, O God, have mercy, for in You my soul takes refuge. In the shadow of Your wings I will take shelter until the danger has passed. {#psalm-57-1}
 
 **[2](#psalm-57-2)** I cry out to God Most High, to God who fulfills His purpose for me. {#psalm-57-2}
@@ -30677,6 +31787,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 58
 
+[Open Psalm 58 on its own page](/bible/versions/bsb/text/psalm/58/)
+
 **[1](#psalm-58-1)** For the choirmaster. To the tune of "Do Not Destroy." A Miktam of David. Do you indeed speak justly, O rulers? Do you judge uprightly, O sons of men? {#psalm-58-1}
 
 **[2](#psalm-58-2)** No, in your hearts you devise injustice; with your hands you mete out violence on the earth. {#psalm-58-2}
@@ -30700,6 +31812,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#psalm-58-11)** Then men will say, "There is surely a reward for the righteous! There is surely a God who judges the earth!" {#psalm-58-11}
 
 ### Psalm 59
+
+[Open Psalm 59 on its own page](/bible/versions/bsb/text/psalm/59/)
 
 **[1](#psalm-59-1)** For the choirmaster. To the tune of "Do Not Destroy." A Miktam of David, when Saul sent men to watch David's house in order to kill him. Deliver me from my enemies, O my God; protect me from those who rise against me. {#psalm-59-1}
 
@@ -30737,6 +31851,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 60
 
+[Open Psalm 60 on its own page](/bible/versions/bsb/text/psalm/60/)
+
 **[1](#psalm-60-1)** For the choirmaster. To the tune of "The Lily of the Covenant." A Miktam of David for instruction. When he fought Aram-naharaim and Aram-zobah, and Joab returned and struck down 12,000 Edomites in the Valley of Salt. You have rejected us, O God; You have broken us; You have been angry; restore us! {#psalm-60-1}
 
 **[2](#psalm-60-2)** You have shaken the land and torn it open. Heal its fractures, for it is quaking. {#psalm-60-2}
@@ -30763,6 +31879,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 61
 
+[Open Psalm 61 on its own page](/bible/versions/bsb/text/psalm/61/)
+
 **[1](#psalm-61-1)** For the choirmaster. With stringed instruments. Of David. Hear my cry, O God; attend to my prayer. {#psalm-61-1}
 
 **[2](#psalm-61-2)** From the ends of the earth I call out to You whenever my heart is faint. Lead me to the rock that is higher than I. {#psalm-61-2}
@@ -30780,6 +31898,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#psalm-61-8)** Then I will ever sing praise to Your name and fulfill my vows day by day. {#psalm-61-8}
 
 ### Psalm 62
+
+[Open Psalm 62 on its own page](/bible/versions/bsb/text/psalm/62/)
 
 **[1](#psalm-62-1)** For the choirmaster. According to Jeduthun. A Psalm of David. In God alone my soul finds rest; my salvation comes from Him. {#psalm-62-1}
 
@@ -30807,6 +31927,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 63
 
+[Open Psalm 63 on its own page](/bible/versions/bsb/text/psalm/63/)
+
 **[1](#psalm-63-1)** A Psalm of David, when he was in the Wilderness of Judah. O God, You are my God. Earnestly I seek You; my soul thirsts for You. My body yearns for You in a dry and weary land without water. {#psalm-63-1}
 
 **[2](#psalm-63-2)** So I have seen You in the sanctuary and beheld Your power and glory. {#psalm-63-2}
@@ -30831,6 +31953,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 64
 
+[Open Psalm 64 on its own page](/bible/versions/bsb/text/psalm/64/)
+
 **[1](#psalm-64-1)** For the choirmaster. A Psalm of David. Hear, O God, my voice of complaint; preserve my life from dread of the enemy. {#psalm-64-1}
 
 **[2](#psalm-64-2)** Hide me from the scheming of the wicked, from the mob of workers of iniquity, {#psalm-64-2}
@@ -30852,6 +31976,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#psalm-64-10)** Let the righteous rejoice in the LORD and take refuge in Him; let all the upright in heart exult. {#psalm-64-10}
 
 ### Psalm 65
+
+[Open Psalm 65 on its own page](/bible/versions/bsb/text/psalm/65/)
 
 **[1](#psalm-65-1)** For the choirmaster. A Psalm of David. A song. Praise awaits You, O God, in Zion; to You our vows will be fulfilled. {#psalm-65-1}
 
@@ -30880,6 +32006,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#psalm-65-13)** The pastures are clothed with flocks, and the valleys are decked with grain. They shout in triumph; indeed, they sing. {#psalm-65-13}
 
 ### Psalm 66
+
+[Open Psalm 66 on its own page](/bible/versions/bsb/text/psalm/66/)
 
 **[1](#psalm-66-1)** For the choirmaster. A song. A Psalm. Make a joyful noise to God, all the earth! {#psalm-66-1}
 
@@ -30923,6 +32051,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 67
 
+[Open Psalm 67 on its own page](/bible/versions/bsb/text/psalm/67/)
+
 **[1](#psalm-67-1)** For the choirmaster. With stringed instruments. A Psalm. A song. May God be gracious to us and bless us, and cause His face to shine upon us, Selah {#psalm-67-1}
 
 **[2](#psalm-67-2)** that Your ways may be known on earth, Your salvation among all nations. {#psalm-67-2}
@@ -30938,6 +32068,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[7](#psalm-67-7)** God blesses us, that all the ends of the earth shall fear Him. {#psalm-67-7}
 
 ### Psalm 68
+
+[Open Psalm 68 on its own page](/bible/versions/bsb/text/psalm/68/)
 
 **[1](#psalm-68-1)** For the choirmaster. A Psalm of David. A song. God arises. His enemies are scattered, and those who hate Him flee His presence. {#psalm-68-1}
 
@@ -31010,6 +32142,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[35](#psalm-68-35)** O God, You are awesome in Your sanctuary; the God of Israel Himself gives strength and power to His people. Blessed be God! {#psalm-68-35}
 
 ### Psalm 69
+
+[Open Psalm 69 on its own page](/bible/versions/bsb/text/psalm/69/)
 
 **[1](#psalm-69-1)** For the choirmaster. To the tune of "Lilies." Of David. Save me, O God, for the waters are up to my neck. {#psalm-69-1}
 
@@ -31085,6 +32219,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 70
 
+[Open Psalm 70 on its own page](/bible/versions/bsb/text/psalm/70/)
+
 **[1](#psalm-70-1)** For the choirmaster. Of David. To bring remembrance. Make haste, O God, to deliver me! Hurry, O LORD, to help me! {#psalm-70-1}
 
 **[2](#psalm-70-2)** May those who seek my life be ashamed and confounded; may those who wish me harm be repelled and humiliated. {#psalm-70-2}
@@ -31096,6 +32232,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[5](#psalm-70-5)** But I am poor and needy; hurry to me, O God. You are my help and my deliverer; O LORD, do not delay. {#psalm-70-5}
 
 ### Psalm 71
+
+[Open Psalm 71 on its own page](/bible/versions/bsb/text/psalm/71/)
 
 **[1](#psalm-71-1)** In You, O LORD, I have taken refuge; let me never be put to shame. {#psalm-71-1}
 
@@ -31147,6 +32285,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 72
 
+[Open Psalm 72 on its own page](/bible/versions/bsb/text/psalm/72/)
+
 **[1](#psalm-72-1)** Of Solomon. Endow the king with Your justice, O God, and the son of the king with Your righteousness. {#psalm-72-1}
 
 **[2](#psalm-72-2)** May he judge Your people with righteousness and Your afflicted with justice. {#psalm-72-2}
@@ -31188,6 +32328,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#psalm-72-20)** Thus conclude the prayers of David son of Jesse. {#psalm-72-20}
 
 ### Psalm 73
+
+[Open Psalm 73 on its own page](/bible/versions/bsb/text/psalm/73/)
 
 **[1](#psalm-73-1)** A Psalm of Asaph. Surely God is good to Israel, to those who are pure in heart. {#psalm-73-1}
 
@@ -31247,6 +32389,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 74
 
+[Open Psalm 74 on its own page](/bible/versions/bsb/text/psalm/74/)
+
 **[1](#psalm-74-1)** A Maskil of Asaph. Why have You rejected us forever, O God? Why does Your anger smolder against the sheep of Your pasture? {#psalm-74-1}
 
 **[2](#psalm-74-2)** Remember Your congregation, which You purchased long ago and redeemed as the tribe of Your inheritance-Mount Zion where You dwell. {#psalm-74-2}
@@ -31295,6 +32439,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 75
 
+[Open Psalm 75 on its own page](/bible/versions/bsb/text/psalm/75/)
+
 **[1](#psalm-75-1)** For the choirmaster: To the tune of "Do Not Destroy." A Psalm of Asaph. A song. We give thanks to You, O God; we give thanks, for Your Name is near. The people declare Your wondrous works. {#psalm-75-1}
 
 **[2](#psalm-75-2)** "When I choose a time, I will judge fairly. {#psalm-75-2}
@@ -31316,6 +32462,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#psalm-75-10)** "All the horns of the wicked I will cut off, but the horns of the righteous will be exalted." {#psalm-75-10}
 
 ### Psalm 76
+
+[Open Psalm 76 on its own page](/bible/versions/bsb/text/psalm/76/)
 
 **[1](#psalm-76-1)** For the choirmaster. With stringed instruments. A Psalm of Asaph. A song. God is known in Judah; His name is great in Israel. {#psalm-76-1}
 
@@ -31342,6 +32490,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#psalm-76-12)** He breaks the spirits of princes; He is feared by the kings of the earth. {#psalm-76-12}
 
 ### Psalm 77
+
+[Open Psalm 77 on its own page](/bible/versions/bsb/text/psalm/77/)
 
 **[1](#psalm-77-1)** For the choirmaster. According to Jeduthun. A Psalm of Asaph. I cried out to God; I cried aloud to God to hear me. {#psalm-77-1}
 
@@ -31384,6 +32534,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#psalm-77-20)** You led Your people like a flock by the hand of Moses and Aaron. {#psalm-77-20}
 
 ### Psalm 78
+
+[Open Psalm 78 on its own page](/bible/versions/bsb/text/psalm/78/)
 
 **[1](#psalm-78-1)** A Maskil of Asaph. Give ear, O my people, to my instruction; listen to the words of my mouth. {#psalm-78-1}
 
@@ -31531,6 +32683,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 79
 
+[Open Psalm 79 on its own page](/bible/versions/bsb/text/psalm/79/)
+
 **[1](#psalm-79-1)** A Psalm of Asaph. The nations, O God, have invaded Your inheritance; they have defiled Your holy temple and reduced Jerusalem to rubble. {#psalm-79-1}
 
 **[2](#psalm-79-2)** They have given the corpses of Your servants as food to the birds of the air, the flesh of Your saints to the beasts of the earth. {#psalm-79-2}
@@ -31558,6 +32712,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#psalm-79-13)** Then we Your people, the sheep of Your pasture, will thank You forever; from generation to generation we will declare Your praise. {#psalm-79-13}
 
 ### Psalm 80
+
+[Open Psalm 80 on its own page](/bible/versions/bsb/text/psalm/80/)
 
 **[1](#psalm-80-1)** For the choirmaster. To the tune of "The Lilies of the Covenant." A Psalm of Asaph. Hear us, O Shepherd of Israel, who leads Joseph like a flock; You who sit enthroned between the cherubim, shine forth {#psalm-80-1}
 
@@ -31599,6 +32755,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 81
 
+[Open Psalm 81 on its own page](/bible/versions/bsb/text/psalm/81/)
+
 **[1](#psalm-81-1)** For the choirmaster. According to Gittith. Of Asaph. Sing for joy to God our strength; make a joyful noise to the God of Jacob. {#psalm-81-1}
 
 **[2](#psalm-81-2)** Lift up a song, strike the tambourine, play the sweet-sounding harp and lyre. {#psalm-81-2}
@@ -31633,6 +32791,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 82
 
+[Open Psalm 82 on its own page](/bible/versions/bsb/text/psalm/82/)
+
 **[1](#psalm-82-1)** A Psalm of Asaph. God presides in the divine assembly; He renders judgment among the gods: {#psalm-82-1}
 
 **[2](#psalm-82-2)** "How long will you judge unjustly and show partiality to the wicked? Selah {#psalm-82-2}
@@ -31650,6 +32810,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#psalm-82-8)** Arise, O God, judge the earth, for all the nations are Your inheritance. {#psalm-82-8}
 
 ### Psalm 83
+
+[Open Psalm 83 on its own page](/bible/versions/bsb/text/psalm/83/)
 
 **[1](#psalm-83-1)** A song. A Psalm of Asaph. O God, be not silent; be not speechless; be not still, O God. {#psalm-83-1}
 
@@ -31689,6 +32851,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 84
 
+[Open Psalm 84 on its own page](/bible/versions/bsb/text/psalm/84/)
+
 **[1](#psalm-84-1)** For the choirmaster. According to Gittith. A Psalm of the sons of Korah. How lovely is Your dwelling place, O LORD of Hosts! {#psalm-84-1}
 
 **[2](#psalm-84-2)** My soul longs, even faints, for the courts of the LORD; my heart and my flesh cry out for the living God. {#psalm-84-2}
@@ -31714,6 +32878,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#psalm-84-12)** O LORD of Hosts, how blessed is the man who trusts in You! {#psalm-84-12}
 
 ### Psalm 85
+
+[Open Psalm 85 on its own page](/bible/versions/bsb/text/psalm/85/)
 
 **[1](#psalm-85-1)** For the choirmaster. A Psalm of the sons of Korah. You showed favor to Your land, O LORD; You restored Jacob from captivity. {#psalm-85-1}
 
@@ -31742,6 +32908,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#psalm-85-13)** Righteousness will go before Him to prepare the way for His steps. {#psalm-85-13}
 
 ### Psalm 86
+
+[Open Psalm 86 on its own page](/bible/versions/bsb/text/psalm/86/)
 
 **[1](#psalm-86-1)** A prayer of David. Incline Your ear, O LORD, and answer me, for I am poor and needy. {#psalm-86-1}
 
@@ -31779,6 +32947,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 87
 
+[Open Psalm 87 on its own page](/bible/versions/bsb/text/psalm/87/)
+
 **[1](#psalm-87-1)** A Psalm of the sons of Korah. A song. He has founded His city on the holy mountains. {#psalm-87-1}
 
 **[2](#psalm-87-2)** The LORD loves the gates of Zion more than all the dwellings of Jacob. {#psalm-87-2}
@@ -31794,6 +32964,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[7](#psalm-87-7)** Singers and pipers will proclaim, "All my springs of joy are in You." {#psalm-87-7}
 
 ### Psalm 88
+
+[Open Psalm 88 on its own page](/bible/versions/bsb/text/psalm/88/)
 
 **[1](#psalm-88-1)** A song. A Psalm of the sons of Korah. For the choirmaster. According to Mahalath Leannoth. A Maskil of Heman the Ezrahite. O LORD, the God of my salvation, day and night I cry out before You. {#psalm-88-1}
 
@@ -31832,6 +33004,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#psalm-88-18)** You have removed my beloved and my friend; darkness is my closest companion. {#psalm-88-18}
 
 ### Psalm 89
+
+[Open Psalm 89 on its own page](/bible/versions/bsb/text/psalm/89/)
 
 **[1](#psalm-89-1)** A Maskil of Ethan the Ezrahite. I will sing of the loving devotion of the LORD forever; with my mouth I will proclaim Your faithfulness to all generations. {#psalm-89-1}
 
@@ -31939,6 +33113,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 90
 
+[Open Psalm 90 on its own page](/bible/versions/bsb/text/psalm/90/)
+
 **[1](#psalm-90-1)** A prayer of Moses the man of God. Lord, You have been our dwelling place through all generations. {#psalm-90-1}
 
 **[2](#psalm-90-2)** Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God. {#psalm-90-2}
@@ -31975,6 +33151,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 91
 
+[Open Psalm 91 on its own page](/bible/versions/bsb/text/psalm/91/)
+
 **[1](#psalm-91-1)** He who dwells in the shelter of the Most High will abide in the shadow of the Almighty. {#psalm-91-1}
 
 **[2](#psalm-91-2)** I will say to the LORD, "You are my refuge and my fortress, my God, in whom I trust." {#psalm-91-2}
@@ -32009,6 +33187,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 92
 
+[Open Psalm 92 on its own page](/bible/versions/bsb/text/psalm/92/)
+
 **[1](#psalm-92-1)** A Psalm. A song for the Sabbath day. It is good to praise the LORD, and to sing praises to Your name, O Most High, {#psalm-92-1}
 
 **[2](#psalm-92-2)** to proclaim Your loving devotion in the morning and Your faithfulness at night {#psalm-92-2}
@@ -32041,6 +33221,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 93
 
+[Open Psalm 93 on its own page](/bible/versions/bsb/text/psalm/93/)
+
 **[1](#psalm-93-1)** The LORD reigns! He is robed in majesty; the LORD has clothed and armed Himself with strength. The world indeed is firmly established; it cannot be moved. {#psalm-93-1}
 
 **[2](#psalm-93-2)** Your throne was established long ago; You are from all eternity. {#psalm-93-2}
@@ -32052,6 +33234,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[5](#psalm-93-5)** Your testimonies are fully confirmed; holiness adorns Your house, O LORD, for all the days to come. {#psalm-93-5}
 
 ### Psalm 94
+
+[Open Psalm 94 on its own page](/bible/versions/bsb/text/psalm/94/)
 
 **[1](#psalm-94-1)** O LORD, God of vengeance, O God of vengeance, shine forth. {#psalm-94-1}
 
@@ -32101,6 +33285,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 95
 
+[Open Psalm 95 on its own page](/bible/versions/bsb/text/psalm/95/)
+
 **[1](#psalm-95-1)** Come, let us sing for joy to the LORD; let us shout to the Rock of our salvation! {#psalm-95-1}
 
 **[2](#psalm-95-2)** Let us enter His presence with thanksgiving; let us make a joyful noise to Him in song. {#psalm-95-2}
@@ -32124,6 +33310,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#psalm-95-11)** So I swore on oath in My anger, "They shall never enter My rest." {#psalm-95-11}
 
 ### Psalm 96
+
+[Open Psalm 96 on its own page](/bible/versions/bsb/text/psalm/96/)
 
 **[1](#psalm-96-1)** Sing to the LORD a new song; sing to the LORD, all the earth. {#psalm-96-1}
 
@@ -32153,6 +33341,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 97
 
+[Open Psalm 97 on its own page](/bible/versions/bsb/text/psalm/97/)
+
 **[1](#psalm-97-1)** The LORD reigns, let the earth rejoice; let the distant shores be glad. {#psalm-97-1}
 
 **[2](#psalm-97-2)** Clouds and darkness surround Him; righteousness and justice are His throne's foundation. {#psalm-97-2}
@@ -32179,6 +33369,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 98
 
+[Open Psalm 98 on its own page](/bible/versions/bsb/text/psalm/98/)
+
 **[1](#psalm-98-1)** A Psalm. Sing to the LORD a new song, for He has done wonders; His right hand and holy arm have gained Him the victory. {#psalm-98-1}
 
 **[2](#psalm-98-2)** The LORD has proclaimed His salvation and revealed His righteousness to the nations. {#psalm-98-2}
@@ -32198,6 +33390,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#psalm-98-9)** before the LORD, for He comes to judge the earth. He will judge the world with righteousness and the peoples with equity. {#psalm-98-9}
 
 ### Psalm 99
+
+[Open Psalm 99 on its own page](/bible/versions/bsb/text/psalm/99/)
 
 **[1](#psalm-99-1)** The LORD reigns; let the nations tremble! He is enthroned above the cherubim; let the earth quake! {#psalm-99-1}
 
@@ -32219,6 +33413,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 100
 
+[Open Psalm 100 on its own page](/bible/versions/bsb/text/psalm/100/)
+
 **[1](#psalm-100-1)** A Psalm of thanksgiving. Make a joyful noise to the LORD, all the earth. {#psalm-100-1}
 
 **[2](#psalm-100-2)** Serve the LORD with gladness; come into His presence with joyful songs. {#psalm-100-2}
@@ -32230,6 +33426,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[5](#psalm-100-5)** For the LORD is good, and His loving devotion endures forever; His faithfulness continues to all generations. {#psalm-100-5}
 
 ### Psalm 101
+
+[Open Psalm 101 on its own page](/bible/versions/bsb/text/psalm/101/)
 
 **[1](#psalm-101-1)** A Psalm of David. I will sing of Your loving devotion and justice; to You, O LORD, I will sing praises. {#psalm-101-1}
 
@@ -32248,6 +33446,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#psalm-101-8)** Every morning I will remove all the wicked of the land, that I may cut off every evildoer from the city of the LORD. {#psalm-101-8}
 
 ### Psalm 102
+
+[Open Psalm 102 on its own page](/bible/versions/bsb/text/psalm/102/)
 
 **[1](#psalm-102-1)** A prayer of one who is afflicted, when he grows faint and pours out his lament before the LORD. Hear my prayer, O LORD; let my cry for help come before You. {#psalm-102-1}
 
@@ -32307,6 +33507,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 103
 
+[Open Psalm 103 on its own page](/bible/versions/bsb/text/psalm/103/)
+
 **[1](#psalm-103-1)** Of David. Bless the LORD, O my soul; all that is within me, bless His holy name. {#psalm-103-1}
 
 **[2](#psalm-103-2)** Bless the LORD, O my soul, and do not forget all His kind deeds- {#psalm-103-2}
@@ -32352,6 +33554,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#psalm-103-22)** Bless the LORD, all His works in all places of His dominion. Bless the LORD, O my soul! {#psalm-103-22}
 
 ### Psalm 104
+
+[Open Psalm 104 on its own page](/bible/versions/bsb/text/psalm/104/)
 
 **[1](#psalm-104-1)** Bless the LORD, O my soul! O LORD my God, You are very great; You are clothed with splendor and majesty. {#psalm-104-1}
 
@@ -32424,6 +33628,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[35](#psalm-104-35)** May sinners vanish from the earth and the wicked be no more. Bless the LORD, O my soul. Hallelujah! {#psalm-104-35}
 
 ### Psalm 105
+
+[Open Psalm 105 on its own page](/bible/versions/bsb/text/psalm/105/)
 
 **[1](#psalm-105-1)** Give thanks to the LORD, call upon His name; make known His deeds among the nations. {#psalm-105-1}
 
@@ -32516,6 +33722,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[45](#psalm-105-45)** that they might keep His statutes and obey His laws. Hallelujah! {#psalm-105-45}
 
 ### Psalm 106
+
+[Open Psalm 106 on its own page](/bible/versions/bsb/text/psalm/106/)
 
 **[1](#psalm-106-1)** Hallelujah! Give thanks to the LORD, for He is good; His loving devotion endures forever. {#psalm-106-1}
 
@@ -32615,6 +33823,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 107
 
+[Open Psalm 107 on its own page](/bible/versions/bsb/text/psalm/107/)
+
 **[1](#psalm-107-1)** Give thanks to the LORD, for He is good; His loving devotion endures forever. {#psalm-107-1}
 
 **[2](#psalm-107-2)** Let the redeemed of the LORD say so, whom He has redeemed from the hand of the enemy {#psalm-107-2}
@@ -32703,6 +33913,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 108
 
+[Open Psalm 108 on its own page](/bible/versions/bsb/text/psalm/108/)
+
 **[1](#psalm-108-1)** A song. A Psalm of David. My heart is steadfast, O God; I will sing and make music with all my being. {#psalm-108-1}
 
 **[2](#psalm-108-2)** Awake, O harp and lyre! I will awaken the dawn. {#psalm-108-2}
@@ -32730,6 +33942,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#psalm-108-13)** With God we will perform with valor, and He will trample our enemies. {#psalm-108-13}
 
 ### Psalm 109
+
+[Open Psalm 109 on its own page](/bible/versions/bsb/text/psalm/109/)
 
 **[1](#psalm-109-1)** For the choirmaster. A Psalm of David. O God of my praise, be not silent. {#psalm-109-1}
 
@@ -32795,6 +34009,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 110
 
+[Open Psalm 110 on its own page](/bible/versions/bsb/text/psalm/110/)
+
 **[1](#psalm-110-1)** A Psalm of David. The LORD said to my Lord: "Sit at My right hand until I make Your enemies a footstool for Your feet." {#psalm-110-1}
 
 **[2](#psalm-110-2)** The LORD extends Your mighty scepter from Zion: "Rule in the midst of Your enemies." {#psalm-110-2}
@@ -32810,6 +34026,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[7](#psalm-110-7)** He will drink from the brook by the road; therefore He will lift up His head. {#psalm-110-7}
 
 ### Psalm 111
+
+[Open Psalm 111 on its own page](/bible/versions/bsb/text/psalm/111/)
 
 **[1](#psalm-111-1)** Hallelujah! I will give thanks to the LORD with all my heart in the council of the upright and in the assembly. {#psalm-111-1}
 
@@ -32833,6 +34051,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 112
 
+[Open Psalm 112 on its own page](/bible/versions/bsb/text/psalm/112/)
+
 **[1](#psalm-112-1)** Hallelujah! Blessed is the man who fears the LORD, who greatly delights in His commandments. {#psalm-112-1}
 
 **[2](#psalm-112-2)** His descendants will be mighty in the land; the generation of the upright will be blessed. {#psalm-112-2}
@@ -32855,6 +34075,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 113
 
+[Open Psalm 113 on its own page](/bible/versions/bsb/text/psalm/113/)
+
 **[1](#psalm-113-1)** Hallelujah! Give praise, O servants of the LORD; praise the name of the LORD. {#psalm-113-1}
 
 **[2](#psalm-113-2)** Blessed be the name of the LORD both now and forevermore. {#psalm-113-2}
@@ -32875,6 +34097,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 114
 
+[Open Psalm 114 on its own page](/bible/versions/bsb/text/psalm/114/)
+
 **[1](#psalm-114-1)** When Israel departed from Egypt, the house of Jacob from a people of foreign tongue, {#psalm-114-1}
 
 **[2](#psalm-114-2)** Judah became God's sanctuary, and Israel His dominion. {#psalm-114-2}
@@ -32892,6 +34116,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#psalm-114-8)** who turned the rock into a pool, the flint into a fountain of water! {#psalm-114-8}
 
 ### Psalm 115
+
+[Open Psalm 115 on its own page](/bible/versions/bsb/text/psalm/115/)
 
 **[1](#psalm-115-1)** Not to us, O LORD, not to us, but to Your name be the glory, because of Your loving devotion, because of Your faithfulness. {#psalm-115-1}
 
@@ -32930,6 +34156,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#psalm-115-18)** But it is we who will bless the LORD, both now and forevermore. Hallelujah! {#psalm-115-18}
 
 ### Psalm 116
+
+[Open Psalm 116 on its own page](/bible/versions/bsb/text/psalm/116/)
 
 **[1](#psalm-116-1)** I love the LORD, for He has heard my voice-my appeal for mercy. {#psalm-116-1}
 
@@ -32971,11 +34199,15 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 117
 
+[Open Psalm 117 on its own page](/bible/versions/bsb/text/psalm/117/)
+
 **[1](#psalm-117-1)** Praise the LORD, all you nations! Extol Him, all you peoples! {#psalm-117-1}
 
 **[2](#psalm-117-2)** For great is His loving devotion toward us, and the faithfulness of the LORD endures forever. Hallelujah! {#psalm-117-2}
 
 ### Psalm 118
+
+[Open Psalm 118 on its own page](/bible/versions/bsb/text/psalm/118/)
 
 **[1](#psalm-118-1)** Give thanks to the LORD, for He is good; His loving devotion endures forever. {#psalm-118-1}
 
@@ -33036,6 +34268,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#psalm-118-29)** Give thanks to the LORD, for He is good; His loving devotion endures forever. {#psalm-118-29}
 
 ### Psalm 119
+
+[Open Psalm 119 on its own page](/bible/versions/bsb/text/psalm/119/)
 
 **[1](#psalm-119-1)** Blessed are those whose way is blameless, who walk in the Law of the LORD. {#psalm-119-1}
 
@@ -33391,6 +34625,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 120
 
+[Open Psalm 120 on its own page](/bible/versions/bsb/text/psalm/120/)
+
 **[1](#psalm-120-1)** A song of ascents. In my distress I cried to the LORD, and He answered me. {#psalm-120-1}
 
 **[2](#psalm-120-2)** Deliver my soul, O LORD, from lying lips and a deceitful tongue. {#psalm-120-2}
@@ -33406,6 +34642,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[7](#psalm-120-7)** I am in favor of peace; but when I speak, they want war. {#psalm-120-7}
 
 ### Psalm 121
+
+[Open Psalm 121 on its own page](/bible/versions/bsb/text/psalm/121/)
 
 **[1](#psalm-121-1)** A song of ascents. I lift up my eyes to the hills. From where does my help come? {#psalm-121-1}
 
@@ -33424,6 +34662,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#psalm-121-8)** The LORD will watch over your coming and going, both now and forevermore. {#psalm-121-8}
 
 ### Psalm 122
+
+[Open Psalm 122 on its own page](/bible/versions/bsb/text/psalm/122/)
 
 **[1](#psalm-122-1)** A song of ascents. Of David. I was glad when they said to me, "Let us go to the house of the LORD." {#psalm-122-1}
 
@@ -33445,6 +34685,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 123
 
+[Open Psalm 123 on its own page](/bible/versions/bsb/text/psalm/123/)
+
 **[1](#psalm-123-1)** A song of ascents. I lift up my eyes to You, the One enthroned in heaven. {#psalm-123-1}
 
 **[2](#psalm-123-2)** As the eyes of servants look to the hand of their master, as the eyes of a maidservant look to the hand of her mistress, so our eyes are on the LORD our God until He shows us mercy. {#psalm-123-2}
@@ -33454,6 +34696,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[4](#psalm-123-4)** We have endured much scorn from the arrogant, much contempt from the proud. {#psalm-123-4}
 
 ### Psalm 124
+
+[Open Psalm 124 on its own page](/bible/versions/bsb/text/psalm/124/)
 
 **[1](#psalm-124-1)** A song of ascents. Of David. If the LORD had not been on our side-let Israel now declare- {#psalm-124-1}
 
@@ -33473,6 +34717,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 125
 
+[Open Psalm 125 on its own page](/bible/versions/bsb/text/psalm/125/)
+
 **[1](#psalm-125-1)** A song of ascents. Those who trust in the LORD are like Mount Zion. It cannot be moved; it abides forever. {#psalm-125-1}
 
 **[2](#psalm-125-2)** As the mountains surround Jerusalem, so the LORD surrounds His people, both now and forevermore. {#psalm-125-2}
@@ -33484,6 +34730,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[5](#psalm-125-5)** But those who turn to crooked ways the LORD will banish with the evildoers. Peace be upon Israel. {#psalm-125-5}
 
 ### Psalm 126
+
+[Open Psalm 126 on its own page](/bible/versions/bsb/text/psalm/126/)
 
 **[1](#psalm-126-1)** A song of ascents. When the LORD restored the captives of Zion, we were like dreamers. {#psalm-126-1}
 
@@ -33499,6 +34747,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 127
 
+[Open Psalm 127 on its own page](/bible/versions/bsb/text/psalm/127/)
+
 **[1](#psalm-127-1)** A song of ascents. Of Solomon. Unless the LORD builds the house, its builders labor in vain; unless the LORD protects the city, its watchmen stand guard in vain. {#psalm-127-1}
 
 **[2](#psalm-127-2)** In vain you rise early and stay up late, toiling for bread to eat-for He gives sleep to His beloved. {#psalm-127-2}
@@ -33510,6 +34760,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[5](#psalm-127-5)** Blessed is the man whose quiver is full of them. He will not be put to shame when he confronts the enemies at the gate. {#psalm-127-5}
 
 ### Psalm 128
+
+[Open Psalm 128 on its own page](/bible/versions/bsb/text/psalm/128/)
 
 **[1](#psalm-128-1)** A song of ascents. Blessed are all who fear the LORD, who walk in His ways! {#psalm-128-1}
 
@@ -33524,6 +34776,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[6](#psalm-128-6)** that you may see your children's children. Peace be upon Israel! {#psalm-128-6}
 
 ### Psalm 129
+
+[Open Psalm 129 on its own page](/bible/versions/bsb/text/psalm/129/)
 
 **[1](#psalm-129-1)** A song of ascents. Many a time they have persecuted me from my youth-let Israel now declare- {#psalm-129-1}
 
@@ -33543,6 +34797,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 130
 
+[Open Psalm 130 on its own page](/bible/versions/bsb/text/psalm/130/)
+
 **[1](#psalm-130-1)** A song of ascents. Out of the depths I cry to You, O LORD! {#psalm-130-1}
 
 **[2](#psalm-130-2)** O Lord, hear my voice; let Your ears be attentive to my plea for mercy. {#psalm-130-2}
@@ -33561,6 +34817,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 131
 
+[Open Psalm 131 on its own page](/bible/versions/bsb/text/psalm/131/)
+
 **[1](#psalm-131-1)** A song of ascents. Of David. My heart is not proud, O LORD, my eyes are not haughty. I do not aspire to great things or matters too lofty for me. {#psalm-131-1}
 
 **[2](#psalm-131-2)** Surely I have stilled and quieted my soul; like a weaned child with his mother, like a weaned child is my soul within me. {#psalm-131-2}
@@ -33568,6 +34826,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[3](#psalm-131-3)** O Israel, put your hope in the LORD, both now and forevermore. {#psalm-131-3}
 
 ### Psalm 132
+
+[Open Psalm 132 on its own page](/bible/versions/bsb/text/psalm/132/)
 
 **[1](#psalm-132-1)** A song of ascents. O LORD, remember on behalf of David all the hardships he endured, {#psalm-132-1}
 
@@ -33607,6 +34867,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 133
 
+[Open Psalm 133 on its own page](/bible/versions/bsb/text/psalm/133/)
+
 **[1](#psalm-133-1)** A song of ascents. Of David. Behold, how good and pleasant it is when brothers live together in harmony! {#psalm-133-1}
 
 **[2](#psalm-133-2)** It is like fine oil on the head, running down on the beard, running down Aaron's beard over the collar of his robes. {#psalm-133-2}
@@ -33615,6 +34877,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 134
 
+[Open Psalm 134 on its own page](/bible/versions/bsb/text/psalm/134/)
+
 **[1](#psalm-134-1)** A song of ascents. Come, bless the LORD, all you servants of the LORD who serve by night in the house of the LORD! {#psalm-134-1}
 
 **[2](#psalm-134-2)** Lift up your hands to the sanctuary and bless the LORD! {#psalm-134-2}
@@ -33622,6 +34886,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[3](#psalm-134-3)** May the LORD, the Maker of heaven and earth, bless you from Zion. {#psalm-134-3}
 
 ### Psalm 135
+
+[Open Psalm 135 on its own page](/bible/versions/bsb/text/psalm/135/)
 
 **[1](#psalm-135-1)** Hallelujah! Praise the name of the LORD. Give praise, O servants of the LORD, {#psalm-135-1}
 
@@ -33666,6 +34932,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#psalm-135-21)** Blessed be the LORD from Zion-He who dwells in Jerusalem. Hallelujah! {#psalm-135-21}
 
 ### Psalm 136
+
+[Open Psalm 136 on its own page](/bible/versions/bsb/text/psalm/136/)
 
 **[1](#psalm-136-1)** Give thanks to the LORD, for He is good. His loving devotion endures forever. {#psalm-136-1}
 
@@ -33721,6 +34989,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 137
 
+[Open Psalm 137 on its own page](/bible/versions/bsb/text/psalm/137/)
+
 **[1](#psalm-137-1)** By the rivers of Babylon we sat and wept when we remembered Zion. {#psalm-137-1}
 
 **[2](#psalm-137-2)** There on the willows we hung our harps, {#psalm-137-2}
@@ -33741,6 +35011,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 138
 
+[Open Psalm 138 on its own page](/bible/versions/bsb/text/psalm/138/)
+
 **[1](#psalm-138-1)** Of David. I give You thanks with all my heart; before the gods I sing Your praises. {#psalm-138-1}
 
 **[2](#psalm-138-2)** I bow down toward Your holy temple and give thanks to Your name for Your loving devotion and Your faithfulness; You have exalted Your name and Your word above all else. {#psalm-138-2}
@@ -33758,6 +35030,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#psalm-138-8)** The LORD will fulfill His purpose for me. O LORD, Your loving devotion endures forever-do not abandon the works of Your hands. {#psalm-138-8}
 
 ### Psalm 139
+
+[Open Psalm 139 on its own page](/bible/versions/bsb/text/psalm/139/)
 
 **[1](#psalm-139-1)** For the choirmaster. A Psalm of David. O LORD, You have searched me and known me. {#psalm-139-1}
 
@@ -33809,6 +35083,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 140
 
+[Open Psalm 140 on its own page](/bible/versions/bsb/text/psalm/140/)
+
 **[1](#psalm-140-1)** For the choirmaster. A Psalm of David. Rescue me, O LORD, from evil men. Protect me from men of violence, {#psalm-140-1}
 
 **[2](#psalm-140-2)** who devise evil in their hearts and stir up war all day long. {#psalm-140-2}
@@ -33837,6 +35113,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 141
 
+[Open Psalm 141 on its own page](/bible/versions/bsb/text/psalm/141/)
+
 **[1](#psalm-141-1)** A Psalm of David. I call upon You, O LORD; come quickly to me. Hear my voice when I call to You. {#psalm-141-1}
 
 **[2](#psalm-141-2)** May my prayer be set before You like incense, my uplifted hands like the evening offering. {#psalm-141-2}
@@ -33859,6 +35137,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 142
 
+[Open Psalm 142 on its own page](/bible/versions/bsb/text/psalm/142/)
+
 **[1](#psalm-142-1)** A Maskil of David, when he was in the cave. A prayer. I cry aloud to the LORD; I lift my voice to the LORD for mercy. {#psalm-142-1}
 
 **[2](#psalm-142-2)** I pour out my complaint before Him; I reveal my trouble to Him. {#psalm-142-2}
@@ -33874,6 +35154,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[7](#psalm-142-7)** Free my soul from prison, that I may praise Your name. The righteous will gather around me because of Your goodness to me. {#psalm-142-7}
 
 ### Psalm 143
+
+[Open Psalm 143 on its own page](/bible/versions/bsb/text/psalm/143/)
 
 **[1](#psalm-143-1)** A Psalm of David. O LORD, hear my prayer. In Your faithfulness, give ear to my plea; in Your righteousness, answer me. {#psalm-143-1}
 
@@ -33900,6 +35182,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#psalm-143-12)** And in Your loving devotion, cut off my enemies. Destroy all who afflict me, for I am Your servant. {#psalm-143-12}
 
 ### Psalm 144
+
+[Open Psalm 144 on its own page](/bible/versions/bsb/text/psalm/144/)
 
 **[1](#psalm-144-1)** Of David. Blessed be the LORD, my Rock, who trains my hands for war, my fingers for battle. {#psalm-144-1}
 
@@ -33932,6 +35216,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#psalm-144-15)** Blessed are the people of whom this is so; blessed are the people whose God is the LORD. {#psalm-144-15}
 
 ### Psalm 145
+
+[Open Psalm 145 on its own page](/bible/versions/bsb/text/psalm/145/)
 
 **[1](#psalm-145-1)** A Psalm of praise. Of David. I will exalt You, my God and King; I will bless Your name forever and ever. {#psalm-145-1}
 
@@ -33977,6 +35263,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 146
 
+[Open Psalm 146 on its own page](/bible/versions/bsb/text/psalm/146/)
+
 **[1](#psalm-146-1)** Hallelujah! Praise the LORD, O my soul. {#psalm-146-1}
 
 **[2](#psalm-146-2)** I will praise the LORD all my life; I will sing praises to my God while I have my being. {#psalm-146-2}
@@ -33998,6 +35286,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#psalm-146-10)** The LORD reigns forever, your God, O Zion, for all generations. Hallelujah! {#psalm-146-10}
 
 ### Psalm 147
+
+[Open Psalm 147 on its own page](/bible/versions/bsb/text/psalm/147/)
 
 **[1](#psalm-147-1)** Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him! {#psalm-147-1}
 
@@ -34041,6 +35331,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 148
 
+[Open Psalm 148 on its own page](/bible/versions/bsb/text/psalm/148/)
+
 **[1](#psalm-148-1)** Hallelujah! Praise the LORD from the heavens; praise Him in the highest places. {#psalm-148-1}
 
 **[2](#psalm-148-2)** Praise Him, all His angels; praise Him, all His heavenly hosts. {#psalm-148-2}
@@ -34071,6 +35363,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 149
 
+[Open Psalm 149 on its own page](/bible/versions/bsb/text/psalm/149/)
+
 **[1](#psalm-149-1)** Hallelujah! Sing to the LORD a new song-His praise in the assembly of the godly. {#psalm-149-1}
 
 **[2](#psalm-149-2)** Let Israel rejoice in their Maker; let the children of Zion rejoice in their King. {#psalm-149-2}
@@ -34091,6 +35385,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Psalm 150
 
+[Open Psalm 150 on its own page](/bible/versions/bsb/text/psalm/150/)
+
 **[1](#psalm-150-1)** Hallelujah! Praise God in His sanctuary. Praise Him in His mighty heavens. {#psalm-150-1}
 
 **[2](#psalm-150-2)** Praise Him for His mighty acts; praise Him for His excellent greatness. {#psalm-150-2}
@@ -34105,7 +35401,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Proverbs
 
+[Open Proverbs on its own page](/bible/versions/bsb/text/proverbs/)
+
 ### Proverbs 1
+
+[Open Proverbs 1 on its own page](/bible/versions/bsb/text/proverbs/1/)
 
 **[1](#proverbs-1-1)** These are the proverbs of Solomon son of David, king of Israel, {#proverbs-1-1}
 
@@ -34175,6 +35475,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 2
 
+[Open Proverbs 2 on its own page](/bible/versions/bsb/text/proverbs/2/)
+
 **[1](#proverbs-2-1)** My son, if you accept my words and hide my commandments within you, {#proverbs-2-1}
 
 **[2](#proverbs-2-2)** if you incline your ear to wisdom and direct your heart to understanding, {#proverbs-2-2}
@@ -34220,6 +35522,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#proverbs-2-22)** but the wicked will be cut off from the land, and the unfaithful will be uprooted. {#proverbs-2-22}
 
 ### Proverbs 3
+
+[Open Proverbs 3 on its own page](/bible/versions/bsb/text/proverbs/3/)
 
 **[1](#proverbs-3-1)** My son, do not forget my teaching, but let your heart keep my commandments; {#proverbs-3-1}
 
@@ -34293,6 +35597,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 4
 
+[Open Proverbs 4 on its own page](/bible/versions/bsb/text/proverbs/4/)
+
 **[1](#proverbs-4-1)** Listen, my sons, to a father's instruction; pay attention and gain understanding. {#proverbs-4-1}
 
 **[2](#proverbs-4-2)** For I give you sound teaching; do not abandon my directive. {#proverbs-4-2}
@@ -34349,6 +35655,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 5
 
+[Open Proverbs 5 on its own page](/bible/versions/bsb/text/proverbs/5/)
+
 **[1](#proverbs-5-1)** My son, pay attention to my wisdom; incline your ear to my insight, {#proverbs-5-1}
 
 **[2](#proverbs-5-2)** that you may maintain discretion and your lips may preserve knowledge. {#proverbs-5-2}
@@ -34396,6 +35704,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#proverbs-5-23)** He dies for lack of discipline, led astray by his own great folly. {#proverbs-5-23}
 
 ### Proverbs 6
+
+[Open Proverbs 6 on its own page](/bible/versions/bsb/text/proverbs/6/)
 
 **[1](#proverbs-6-1)** My son, if you have put up security for your neighbor, if you have struck hands in pledge with a stranger, {#proverbs-6-1}
 
@@ -34469,6 +35779,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 7
 
+[Open Proverbs 7 on its own page](/bible/versions/bsb/text/proverbs/7/)
+
 **[1](#proverbs-7-1)** My son, keep my words and treasure my commandments within you. {#proverbs-7-1}
 
 **[2](#proverbs-7-2)** Keep my commandments and live; guard my teachings as the apple of your eye. {#proverbs-7-2}
@@ -34524,6 +35836,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#proverbs-7-27)** Her house is the road to Sheol, descending to the chambers of death. {#proverbs-7-27}
 
 ### Proverbs 8
+
+[Open Proverbs 8 on its own page](/bible/versions/bsb/text/proverbs/8/)
 
 **[1](#proverbs-8-1)** Does not wisdom call out, and understanding raise her voice? {#proverbs-8-1}
 
@@ -34599,6 +35913,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 9
 
+[Open Proverbs 9 on its own page](/bible/versions/bsb/text/proverbs/9/)
+
 **[1](#proverbs-9-1)** Wisdom has built her house; she has carved out her seven pillars. {#proverbs-9-1}
 
 **[2](#proverbs-9-2)** She has prepared her meat and mixed her wine; she has also set her table. {#proverbs-9-2}
@@ -34636,6 +35952,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#proverbs-9-18)** But they do not know that the dead are there, that her guests are in the depths of Sheol. {#proverbs-9-18}
 
 ### Proverbs 10
+
+[Open Proverbs 10 on its own page](/bible/versions/bsb/text/proverbs/10/)
 
 **[1](#proverbs-10-1)** The proverbs of Solomon: A wise son brings joy to his father, but a foolish son grief to his mother. {#proverbs-10-1}
 
@@ -34703,6 +36021,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 11
 
+[Open Proverbs 11 on its own page](/bible/versions/bsb/text/proverbs/11/)
+
 **[1](#proverbs-11-1)** Dishonest scales are an abomination to the LORD, but an accurate weight is His delight. {#proverbs-11-1}
 
 **[2](#proverbs-11-2)** When pride comes, disgrace follows, but with humility comes wisdom. {#proverbs-11-2}
@@ -34767,6 +36087,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 12
 
+[Open Proverbs 12 on its own page](/bible/versions/bsb/text/proverbs/12/)
+
 **[1](#proverbs-12-1)** Whoever loves discipline loves knowledge, but he who hates correction is stupid. {#proverbs-12-1}
 
 **[2](#proverbs-12-2)** The good man obtains favor from the LORD, but the LORD condemns a man who devises evil. {#proverbs-12-2}
@@ -34825,6 +36147,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 13
 
+[Open Proverbs 13 on its own page](/bible/versions/bsb/text/proverbs/13/)
+
 **[1](#proverbs-13-1)** A wise son heeds his father's discipline, but a mocker does not listen to rebuke. {#proverbs-13-1}
 
 **[2](#proverbs-13-2)** From the fruit of his lips a man enjoys good things, but the desire of the faithless is violence. {#proverbs-13-2}
@@ -34876,6 +36200,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#proverbs-13-25)** A righteous man eats to his heart's content, but the stomach of the wicked is empty. {#proverbs-13-25}
 
 ### Proverbs 14
+
+[Open Proverbs 14 on its own page](/bible/versions/bsb/text/proverbs/14/)
 
 **[1](#proverbs-14-1)** Every wise woman builds her house, but a foolish one tears it down with her own hands. {#proverbs-14-1}
 
@@ -34949,6 +36275,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 15
 
+[Open Proverbs 15 on its own page](/bible/versions/bsb/text/proverbs/15/)
+
 **[1](#proverbs-15-1)** A gentle answer turns away wrath, but a harsh word stirs up anger. {#proverbs-15-1}
 
 **[2](#proverbs-15-2)** The tongue of the wise commends knowledge, but the mouth of the fool spouts folly. {#proverbs-15-2}
@@ -35016,6 +36344,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#proverbs-15-33)** The fear of the LORD is the instruction of wisdom, and humility comes before honor. {#proverbs-15-33}
 
 ### Proverbs 16
+
+[Open Proverbs 16 on its own page](/bible/versions/bsb/text/proverbs/16/)
 
 **[1](#proverbs-16-1)** The plans of the heart belong to man, but the reply of the tongue is from the LORD. {#proverbs-16-1}
 
@@ -35085,6 +36415,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 17
 
+[Open Proverbs 17 on its own page](/bible/versions/bsb/text/proverbs/17/)
+
 **[1](#proverbs-17-1)** Better a dry morsel in quietness than a house full of feasting with strife. {#proverbs-17-1}
 
 **[2](#proverbs-17-2)** A wise servant will rule over a disgraceful son and share his inheritance as one of the brothers. {#proverbs-17-2}
@@ -35143,6 +36475,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 18
 
+[Open Proverbs 18 on its own page](/bible/versions/bsb/text/proverbs/18/)
+
 **[1](#proverbs-18-1)** He who isolates himself pursues selfish desires; he rebels against all sound judgment. {#proverbs-18-1}
 
 **[2](#proverbs-18-2)** A fool does not delight in understanding, but only in airing his opinions. {#proverbs-18-2}
@@ -35192,6 +36526,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#proverbs-18-24)** A man of many companions may come to ruin, but there is a friend who stays closer than a brother. {#proverbs-18-24}
 
 ### Proverbs 19
+
+[Open Proverbs 19 on its own page](/bible/versions/bsb/text/proverbs/19/)
 
 **[1](#proverbs-19-1)** Better a poor man who walks with integrity than a fool whose lips are perverse. {#proverbs-19-1}
 
@@ -35252,6 +36588,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#proverbs-19-29)** Judgments are prepared for mockers, and beatings for the backs of fools. {#proverbs-19-29}
 
 ### Proverbs 20
+
+[Open Proverbs 20 on its own page](/bible/versions/bsb/text/proverbs/20/)
 
 **[1](#proverbs-20-1)** Wine is a mocker, strong drink is a brawler, and whoever is led astray by them is not wise. {#proverbs-20-1}
 
@@ -35314,6 +36652,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#proverbs-20-30)** Lashes and wounds scour evil, and beatings cleanse the inmost parts. {#proverbs-20-30}
 
 ### Proverbs 21
+
+[Open Proverbs 21 on its own page](/bible/versions/bsb/text/proverbs/21/)
 
 **[1](#proverbs-21-1)** The king's heart is a waterway in the hand of the LORD; He directs it where He pleases. {#proverbs-21-1}
 
@@ -35379,6 +36719,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 22
 
+[Open Proverbs 22 on its own page](/bible/versions/bsb/text/proverbs/22/)
+
 **[1](#proverbs-22-1)** A good name is more desirable than great riches; favor is better than silver and gold. {#proverbs-22-1}
 
 **[2](#proverbs-22-2)** The rich and the poor have this in common: The LORD is Maker of them all. {#proverbs-22-2}
@@ -35438,6 +36780,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#proverbs-22-29)** Do you see a man skilled in his work? He will be stationed in the presence of kings; he will not stand before obscure men. {#proverbs-22-29}
 
 ### Proverbs 23
+
+[Open Proverbs 23 on its own page](/bible/versions/bsb/text/proverbs/23/)
 
 **[1](#proverbs-23-1)** When you sit down to dine with a ruler, consider carefully what is set before you, {#proverbs-23-1}
 
@@ -35511,6 +36855,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 24
 
+[Open Proverbs 24 on its own page](/bible/versions/bsb/text/proverbs/24/)
+
 **[1](#proverbs-24-1)** Do not envy wicked men or desire their company; {#proverbs-24-1}
 
 **[2](#proverbs-24-2)** for their hearts devise violence, and their lips declare trouble. {#proverbs-24-2}
@@ -35581,6 +36927,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 25
 
+[Open Proverbs 25 on its own page](/bible/versions/bsb/text/proverbs/25/)
+
 **[1](#proverbs-25-1)** These are additional proverbs of Solomon, which were copied by the men of Hezekiah king of Judah: {#proverbs-25-1}
 
 **[2](#proverbs-25-2)** It is the glory of God to conceal a matter and the glory of kings to search it out. {#proverbs-25-2}
@@ -35638,6 +36986,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#proverbs-25-28)** Like a city whose walls are broken down is a man who does not control his temper. {#proverbs-25-28}
 
 ### Proverbs 26
+
+[Open Proverbs 26 on its own page](/bible/versions/bsb/text/proverbs/26/)
 
 **[1](#proverbs-26-1)** Like snow in summer and rain at harvest, honor does not befit a fool. {#proverbs-26-1}
 
@@ -35697,6 +37047,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 27
 
+[Open Proverbs 27 on its own page](/bible/versions/bsb/text/proverbs/27/)
+
 **[1](#proverbs-27-1)** Do not boast about tomorrow, for you do not know what a day may bring. {#proverbs-27-1}
 
 **[2](#proverbs-27-2)** Let another praise you, and not your own mouth-a stranger, and not your own lips. {#proverbs-27-2}
@@ -35752,6 +37104,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#proverbs-27-27)** You will have plenty of goats' milk to feed you-food for your household and nourishment for your maidservants. {#proverbs-27-27}
 
 ### Proverbs 28
+
+[Open Proverbs 28 on its own page](/bible/versions/bsb/text/proverbs/28/)
 
 **[1](#proverbs-28-1)** The wicked flee when no one pursues, but the righteous are as bold as a lion. {#proverbs-28-1}
 
@@ -35811,6 +37165,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 29
 
+[Open Proverbs 29 on its own page](/bible/versions/bsb/text/proverbs/29/)
+
 **[1](#proverbs-29-1)** A man who remains stiff-necked after much reproof will suddenly be shattered beyond recovery. {#proverbs-29-1}
 
 **[2](#proverbs-29-2)** When the righteous flourish, the people rejoice, but when the wicked rule, the people groan. {#proverbs-29-2}
@@ -35866,6 +37222,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#proverbs-29-27)** An unjust man is detestable to the righteous, and one whose way is upright is detestable to the wicked. {#proverbs-29-27}
 
 ### Proverbs 30
+
+[Open Proverbs 30 on its own page](/bible/versions/bsb/text/proverbs/30/)
 
 **[1](#proverbs-30-1)** These are the words of Agur son of Jakeh-the burden that this man declared to Ithiel: "I am weary, O God, and worn out. {#proverbs-30-1}
 
@@ -35935,6 +37293,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Proverbs 31
 
+[Open Proverbs 31 on its own page](/bible/versions/bsb/text/proverbs/31/)
+
 **[1](#proverbs-31-1)** These are the words of King Lemuel-the burden that his mother taught him: {#proverbs-31-1}
 
 **[2](#proverbs-31-2)** What shall I say, O my son? What, O son of my womb? What, O son of my vows? {#proverbs-31-2}
@@ -35999,7 +37359,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Ecclesiastes
 
+[Open Ecclesiastes on its own page](/bible/versions/bsb/text/ecclesiastes/)
+
 ### Ecclesiastes 1
+
+[Open Ecclesiastes 1 on its own page](/bible/versions/bsb/text/ecclesiastes/1/)
 
 **[1](#ecclesiastes-1-1)** These are the words of the Teacher, the son of David, king in Jerusalem: {#ecclesiastes-1-1}
 
@@ -36038,6 +37402,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#ecclesiastes-1-18)** For with much wisdom comes much sorrow, and as knowledge grows, grief increases. {#ecclesiastes-1-18}
 
 ### Ecclesiastes 2
+
+[Open Ecclesiastes 2 on its own page](/bible/versions/bsb/text/ecclesiastes/2/)
 
 **[1](#ecclesiastes-2-1)** I said to myself, "Come now, I will test you with pleasure; enjoy what is good!" But it proved to be futile. {#ecclesiastes-2-1}
 
@@ -36093,6 +37459,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ecclesiastes 3
 
+[Open Ecclesiastes 3 on its own page](/bible/versions/bsb/text/ecclesiastes/3/)
+
 **[1](#ecclesiastes-3-1)** To everything there is a season, and a time for every purpose under heaven: {#ecclesiastes-3-1}
 
 **[2](#ecclesiastes-3-2)** a time to be born and a time to die, a time to plant and a time to uproot, {#ecclesiastes-3-2}
@@ -36139,6 +37507,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ecclesiastes 4
 
+[Open Ecclesiastes 4 on its own page](/bible/versions/bsb/text/ecclesiastes/4/)
+
 **[1](#ecclesiastes-4-1)** Again I looked, and I considered all the oppression taking place under the sun. I saw the tears of the oppressed, and they had no comforter; the power lay in the hands of their oppressors, and there was no comforter. {#ecclesiastes-4-1}
 
 **[2](#ecclesiastes-4-2)** So I admired the dead, who had already died, above the living, who are still alive. {#ecclesiastes-4-2}
@@ -36172,6 +37542,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#ecclesiastes-4-16)** There is no limit to all the people who were before them. Yet the successor will not be celebrated by those who come even later. This too is futile and a pursuit of the wind. {#ecclesiastes-4-16}
 
 ### Ecclesiastes 5
+
+[Open Ecclesiastes 5 on its own page](/bible/versions/bsb/text/ecclesiastes/5/)
 
 **[1](#ecclesiastes-5-1)** Guard your steps when you go to the house of God. Draw near to listen rather than to offer the sacrifice of fools, who do not know that they do wrong. {#ecclesiastes-5-1}
 
@@ -36215,6 +37587,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ecclesiastes 6
 
+[Open Ecclesiastes 6 on its own page](/bible/versions/bsb/text/ecclesiastes/6/)
+
 **[1](#ecclesiastes-6-1)** There is another evil I have seen under the sun, and it weighs heavily upon mankind: {#ecclesiastes-6-1}
 
 **[2](#ecclesiastes-6-2)** God gives a man riches, wealth, and honor, so that he lacks nothing his heart desires; but God does not allow him to enjoy them. Instead, a stranger will enjoy them. This is futile and a grievous affliction. {#ecclesiastes-6-2}
@@ -36240,6 +37614,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#ecclesiastes-6-12)** For who knows what is good for a man during the few days in which he passes through his fleeting life like a shadow? Who can tell a man what will come after him under the sun? {#ecclesiastes-6-12}
 
 ### Ecclesiastes 7
+
+[Open Ecclesiastes 7 on its own page](/bible/versions/bsb/text/ecclesiastes/7/)
 
 **[1](#ecclesiastes-7-1)** A good name is better than fine perfume, and one's day of death is better than his day of birth. {#ecclesiastes-7-1}
 
@@ -36301,6 +37677,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ecclesiastes 8
 
+[Open Ecclesiastes 8 on its own page](/bible/versions/bsb/text/ecclesiastes/8/)
+
 **[1](#ecclesiastes-8-1)** Who is like the wise man? Who knows the interpretation of a matter? A man's wisdom brightens his face, and the sternness of his face is changed. {#ecclesiastes-8-1}
 
 **[2](#ecclesiastes-8-2)** Keep the king's command, I say, because of your oath before God. {#ecclesiastes-8-2}
@@ -36336,6 +37714,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#ecclesiastes-8-17)** I saw every work of God, and that a man is unable to comprehend the work that is done under the sun. Despite his efforts to search it out, he cannot find its meaning; even if the wise man claims to know, he is unable to comprehend. {#ecclesiastes-8-17}
 
 ### Ecclesiastes 9
+
+[Open Ecclesiastes 9 on its own page](/bible/versions/bsb/text/ecclesiastes/9/)
 
 **[1](#ecclesiastes-9-1)** So I took all this to heart and concluded that the righteous and the wise, as well as their deeds, are in God's hands. Man does not know what lies ahead, whether love or hate. {#ecclesiastes-9-1}
 
@@ -36374,6 +37754,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#ecclesiastes-9-18)** Wisdom is better than weapons of war, but one sinner destroys much good. {#ecclesiastes-9-18}
 
 ### Ecclesiastes 10
+
+[Open Ecclesiastes 10 on its own page](/bible/versions/bsb/text/ecclesiastes/10/)
 
 **[1](#ecclesiastes-10-1)** As dead flies bring a stench to the perfumer's oil, so a little folly outweighs wisdom and honor. {#ecclesiastes-10-1}
 
@@ -36417,6 +37799,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ecclesiastes 11
 
+[Open Ecclesiastes 11 on its own page](/bible/versions/bsb/text/ecclesiastes/11/)
+
 **[1](#ecclesiastes-11-1)** Cast your bread upon the waters, for after many days you will find it again. {#ecclesiastes-11-1}
 
 **[2](#ecclesiastes-11-2)** Divide your portion among seven, or even eight, for you do not know what disaster may befall the land. {#ecclesiastes-11-2}
@@ -36438,6 +37822,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#ecclesiastes-11-10)** So banish sorrow from your heart, and cast off pain from your body, for youth and vigor are fleeting. {#ecclesiastes-11-10}
 
 ### Ecclesiastes 12
+
+[Open Ecclesiastes 12 on its own page](/bible/versions/bsb/text/ecclesiastes/12/)
 
 **[1](#ecclesiastes-12-1)** Remember your Creator in the days of your youth, before the days of adversity come and the years approach of which you will say, "I find no pleasure in them," {#ecclesiastes-12-1}
 
@@ -36469,7 +37855,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Song of Solomon
 
+[Open Song of Solomon on its own page](/bible/versions/bsb/text/song-of-solomon/)
+
 ### Song of Solomon 1
+
+[Open Song of Solomon 1 on its own page](/bible/versions/bsb/text/song-of-solomon/1/)
 
 **[1](#song-of-solomon-1-1)** This is Solomon's Song of Songs. {#song-of-solomon-1-1}
 
@@ -36507,6 +37897,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Song of Solomon 2
 
+[Open Song of Solomon 2 on its own page](/bible/versions/bsb/text/song-of-solomon/2/)
+
 **[1](#song-of-solomon-2-1)** I am a rose of Sharon, a lily of the valley. {#song-of-solomon-2-1}
 
 **[2](#song-of-solomon-2-2)** Like a lily among the thorns is my darling among the maidens. {#song-of-solomon-2-2}
@@ -36543,6 +37935,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Song of Solomon 3
 
+[Open Song of Solomon 3 on its own page](/bible/versions/bsb/text/song-of-solomon/3/)
+
 **[1](#song-of-solomon-3-1)** On my bed at night I sought the one I love; I sought him, but did not find him. {#song-of-solomon-3-1}
 
 **[2](#song-of-solomon-3-2)** I will arise now and go about the city, through the streets and squares. I will seek the one I love. So I sought him but did not find him. {#song-of-solomon-3-2}
@@ -36566,6 +37960,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#song-of-solomon-3-11)** Come out, O daughters of Zion, and gaze at King Solomon, wearing the crown his mother bestowed on the day of his wedding-the day of his heart's rejoicing. {#song-of-solomon-3-11}
 
 ### Song of Solomon 4
+
+[Open Song of Solomon 4 on its own page](/bible/versions/bsb/text/song-of-solomon/4/)
 
 **[1](#song-of-solomon-4-1)** How beautiful you are, my darling-how very beautiful! Your eyes are like doves behind your veil. Your hair is like a flock of goats streaming down Mount Gilead. {#song-of-solomon-4-1}
 
@@ -36601,6 +37997,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Song of Solomon 5
 
+[Open Song of Solomon 5 on its own page](/bible/versions/bsb/text/song-of-solomon/5/)
+
 **[1](#song-of-solomon-5-1)** I have come to my garden, my sister, my bride; I have gathered my myrrh with my spice. I have eaten my honeycomb with my honey; I have drunk my wine with my milk. Eat, O friends, and drink; drink freely, O beloved. {#song-of-solomon-5-1}
 
 **[2](#song-of-solomon-5-2)** I sleep, but my heart is awake. A sound! My beloved is knocking: "Open to me, my sister, my darling, my dove, my flawless one. My head is drenched with dew, my hair with the dampness of the night." {#song-of-solomon-5-2}
@@ -36635,6 +38033,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Song of Solomon 6
 
+[Open Song of Solomon 6 on its own page](/bible/versions/bsb/text/song-of-solomon/6/)
+
 **[1](#song-of-solomon-6-1)** Where has your beloved gone, O most beautiful among women? Which way has he turned? We will seek him with you. {#song-of-solomon-6-1}
 
 **[2](#song-of-solomon-6-2)** My beloved has gone down to his garden, to the beds of spices, to pasture his flock in the gardens and to gather lilies. {#song-of-solomon-6-2}
@@ -36663,6 +38063,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Song of Solomon 7
 
+[Open Song of Solomon 7 on its own page](/bible/versions/bsb/text/song-of-solomon/7/)
+
 **[1](#song-of-solomon-7-1)** How beautiful are your sandaled feet, O daughter of the prince! The curves of your thighs are like jewels, the handiwork of a master. {#song-of-solomon-7-1}
 
 **[2](#song-of-solomon-7-2)** Your navel is a rounded goblet; it never lacks blended wine. Your waist is a mound of wheat encircled by the lilies. {#song-of-solomon-7-2}
@@ -36690,6 +38092,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#song-of-solomon-7-13)** The mandrakes send forth a fragrance, and at our door is every delicacy, new as well as old, that I have treasured up for you, my beloved. {#song-of-solomon-7-13}
 
 ### Song of Solomon 8
+
+[Open Song of Solomon 8 on its own page](/bible/versions/bsb/text/song-of-solomon/8/)
 
 **[1](#song-of-solomon-8-1)** O that you were to me like a brother who nursed at my mother's breasts! If I found you outdoors, I would kiss you, and no one would despise me. {#song-of-solomon-8-1}
 
@@ -36721,7 +38125,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Isaiah
 
+[Open Isaiah on its own page](/bible/versions/bsb/text/isaiah/)
+
 ### Isaiah 1
+
+[Open Isaiah 1 on its own page](/bible/versions/bsb/text/isaiah/1/)
 
 **[1](#isaiah-1-1)** This is the vision concerning Judah and Jerusalem that Isaiah son of Amoz saw during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah. {#isaiah-1-1}
 
@@ -36787,6 +38195,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 2
 
+[Open Isaiah 2 on its own page](/bible/versions/bsb/text/isaiah/2/)
+
 **[1](#isaiah-2-1)** This is the message that was revealed to Isaiah son of Amoz concerning Judah and Jerusalem: {#isaiah-2-1}
 
 **[2](#isaiah-2-2)** In the last days the mountain of the house of the LORD will be established as the chief of the mountains; it will be raised above the hills, and all nations will stream to it. {#isaiah-2-2}
@@ -36832,6 +38242,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#isaiah-2-22)** Put no more trust in man, who has only the breath in his nostrils. Of what account is he? {#isaiah-2-22}
 
 ### Isaiah 3
+
+[Open Isaiah 3 on its own page](/bible/versions/bsb/text/isaiah/3/)
 
 **[1](#isaiah-3-1)** For behold, the Lord GOD of Hosts is about to remove from Jerusalem and Judah both supply and support: the whole supply of food and water, {#isaiah-3-1}
 
@@ -36887,6 +38299,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 4
 
+[Open Isaiah 4 on its own page](/bible/versions/bsb/text/isaiah/4/)
+
 **[1](#isaiah-4-1)** In that day seven women will take hold of one man and say, "We will eat our own bread and provide our own clothes. Just let us be called by your name. Take away our disgrace!" {#isaiah-4-1}
 
 **[2](#isaiah-4-2)** On that day the Branch of the LORD will be beautiful and glorious, and the fruit of the land will be the pride and glory of Israel's survivors. {#isaiah-4-2}
@@ -36900,6 +38314,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[6](#isaiah-4-6)** a shelter to give shade from the heat by day, and a refuge and hiding place from the storm and the rain. {#isaiah-4-6}
 
 ### Isaiah 5
+
+[Open Isaiah 5 on its own page](/bible/versions/bsb/text/isaiah/5/)
 
 **[1](#isaiah-5-1)** I will sing for my beloved a song of his vineyard: My beloved had a vineyard on a very fertile hill. {#isaiah-5-1}
 
@@ -36963,6 +38379,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 6
 
+[Open Isaiah 6 on its own page](/bible/versions/bsb/text/isaiah/6/)
+
 **[1](#isaiah-6-1)** In the year that King Uzziah died, I saw the Lord seated on a throne, high and exalted; and the train of His robe filled the temple. {#isaiah-6-1}
 
 **[2](#isaiah-6-2)** Above Him stood seraphim, each having six wings: With two wings they covered their faces, with two they covered their feet, and with two they were flying. {#isaiah-6-2}
@@ -36990,6 +38408,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#isaiah-6-13)** And though a tenth remains in the land, it will be burned again. As the terebinth and oak leave stumps when felled, so the holy seed will be a stump in the land." {#isaiah-6-13}
 
 ### Isaiah 7
+
+[Open Isaiah 7 on its own page](/bible/versions/bsb/text/isaiah/7/)
 
 **[1](#isaiah-7-1)** Now in the days that Ahaz son of Jotham, the son of Uzziah, was king of Judah, Rezin king of Aram marched up to wage war against Jerusalem. He was accompanied by Pekah son of Remaliah the king of Israel, but he could not overpower the city. {#isaiah-7-1}
 
@@ -37043,6 +38463,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 8
 
+[Open Isaiah 8 on its own page](/bible/versions/bsb/text/isaiah/8/)
+
 **[1](#isaiah-8-1)** Then the LORD said to me, "Take a large scroll and write on it with an ordinary stylus: Maher-shalal-hash-baz. {#isaiah-8-1}
 
 **[2](#isaiah-8-2)** And I will appoint for Myself trustworthy witnesses-Uriah the priest and Zechariah son of Jeberekiah." {#isaiah-8-2}
@@ -37089,6 +38511,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 9
 
+[Open Isaiah 9 on its own page](/bible/versions/bsb/text/isaiah/9/)
+
 **[1](#isaiah-9-1)** Nevertheless, there will be no more gloom for those in distress. In the past He humbled the land of Zebulun and the land of Naphtali, but in the future He will honor the Way of the Sea, beyond the Jordan, Galilee of the nations: {#isaiah-9-1}
 
 **[2](#isaiah-9-2)** The people walking in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned. {#isaiah-9-2}
@@ -37132,6 +38556,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#isaiah-9-21)** Manasseh devours Ephraim, and Ephraim Manasseh; together they turn against Judah. Despite all this, His anger is not turned away; His hand is still upraised. {#isaiah-9-21}
 
 ### Isaiah 10
+
+[Open Isaiah 10 on its own page](/bible/versions/bsb/text/isaiah/10/)
 
 **[1](#isaiah-10-1)** Woe to those who enact unjust statutes and issue oppressive decrees, {#isaiah-10-1}
 
@@ -37203,6 +38629,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 11
 
+[Open Isaiah 11 on its own page](/bible/versions/bsb/text/isaiah/11/)
+
 **[1](#isaiah-11-1)** Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit. {#isaiah-11-1}
 
 **[2](#isaiah-11-2)** The Spirit of the LORD will rest on Him-the Spirit of wisdom and understanding, the Spirit of counsel and strength, the Spirit of knowledge and fear of the LORD. {#isaiah-11-2}
@@ -37237,6 +38665,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 12
 
+[Open Isaiah 12 on its own page](/bible/versions/bsb/text/isaiah/12/)
+
 **[1](#isaiah-12-1)** In that day you will say: "O LORD, I will praise You. Although You were angry with me, Your anger has turned away, and You have comforted me. {#isaiah-12-1}
 
 **[2](#isaiah-12-2)** Surely God is my salvation; I will trust and not be afraid. For the LORD GOD is my strength and my song, and He also has become my salvation." {#isaiah-12-2}
@@ -37250,6 +38680,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[6](#isaiah-12-6)** Cry out and sing, O citizen of Zion, for great among you is the Holy One of Israel." {#isaiah-12-6}
 
 ### Isaiah 13
+
+[Open Isaiah 13 on its own page](/bible/versions/bsb/text/isaiah/13/)
 
 **[1](#isaiah-13-1)** This is the burden against Babylon that Isaiah son of Amoz received: {#isaiah-13-1}
 
@@ -37296,6 +38728,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#isaiah-13-22)** Hyenas will howl in her fortresses and jackals in her luxurious palaces. Babylon's time is at hand, and her days will not be prolonged. {#isaiah-13-22}
 
 ### Isaiah 14
+
+[Open Isaiah 14 on its own page](/bible/versions/bsb/text/isaiah/14/)
 
 **[1](#isaiah-14-1)** For the LORD will have compassion on Jacob; once again He will choose Israel and settle them in their own land. The foreigner will join them and unite with the house of Jacob. {#isaiah-14-1}
 
@@ -37363,6 +38797,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 15
 
+[Open Isaiah 15 on its own page](/bible/versions/bsb/text/isaiah/15/)
+
 **[1](#isaiah-15-1)** This is the burden against Moab: Ar in Moab is ruined, destroyed in a night! Kir in Moab is devastated, destroyed in a night! {#isaiah-15-1}
 
 **[2](#isaiah-15-2)** Dibon goes up to its temple to weep at its high places. Moab wails over Nebo, as well as over Medeba. Every head is shaved, every beard is cut off. {#isaiah-15-2}
@@ -37382,6 +38818,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#isaiah-15-9)** The waters of Dimon are full of blood, but I will bring more upon Dimon-a lion upon the fugitives of Moab and upon the remnant of the land. {#isaiah-15-9}
 
 ### Isaiah 16
+
+[Open Isaiah 16 on its own page](/bible/versions/bsb/text/isaiah/16/)
 
 **[1](#isaiah-16-1)** Send the tribute lambs to the ruler of the land, from Sela in the desert to the mount of Daughter Zion. {#isaiah-16-1}
 
@@ -37413,6 +38851,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 17
 
+[Open Isaiah 17 on its own page](/bible/versions/bsb/text/isaiah/17/)
+
 **[1](#isaiah-17-1)** This is the burden against Damascus: "Behold, Damascus is no longer a city; it has become a heap of ruins. {#isaiah-17-1}
 
 **[2](#isaiah-17-2)** The cities of Aroer are forsaken; they will be left to the flocks, which will lie down with no one to fear. {#isaiah-17-2}
@@ -37443,6 +38883,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 18
 
+[Open Isaiah 18 on its own page](/bible/versions/bsb/text/isaiah/18/)
+
 **[1](#isaiah-18-1)** Woe to the land of whirring wings, along the rivers of Cush, {#isaiah-18-1}
 
 **[2](#isaiah-18-2)** which sends couriers by sea, in papyrus vessels on the waters. Go, swift messengers, to a people tall and smooth-skinned, to a people widely feared, to a powerful nation of strange speech, whose land is divided by rivers. {#isaiah-18-2}
@@ -37458,6 +38900,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[7](#isaiah-18-7)** At that time gifts will be brought to the LORD of Hosts-from a people tall and smooth-skinned, from a people widely feared, from a powerful nation of strange speech, whose land is divided by rivers-to Mount Zion, the place of the Name of the LORD of Hosts. {#isaiah-18-7}
 
 ### Isaiah 19
+
+[Open Isaiah 19 on its own page](/bible/versions/bsb/text/isaiah/19/)
 
 **[1](#isaiah-19-1)** This is the burden against Egypt: Behold, the LORD rides on a swift cloud; He is coming to Egypt. The idols of Egypt will tremble before Him, and the hearts of the Egyptians will melt within them. {#isaiah-19-1}
 
@@ -37511,6 +38955,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 20
 
+[Open Isaiah 20 on its own page](/bible/versions/bsb/text/isaiah/20/)
+
 **[1](#isaiah-20-1)** Before the year that the chief commander, sent by Sargon king of Assyria, came to Ashdod and attacked and captured it, {#isaiah-20-1}
 
 **[2](#isaiah-20-2)** the LORD had already spoken through Isaiah son of Amoz, saying, "Go, remove the sackcloth from your waist and the sandals from your feet." And Isaiah did so, walking around naked and barefoot. {#isaiah-20-2}
@@ -37524,6 +38970,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[6](#isaiah-20-6)** And on that day the dwellers of this coastland will say, 'See what has happened to our source of hope, those to whom we fled for help and deliverance from the king of Assyria! How then can we escape?'" {#isaiah-20-6}
 
 ### Isaiah 21
+
+[Open Isaiah 21 on its own page](/bible/versions/bsb/text/isaiah/21/)
 
 **[1](#isaiah-21-1)** This is the burden against the Desert by the Sea: Like whirlwinds sweeping through the Negev, an invader comes from the desert, from a land of terror. {#isaiah-21-1}
 
@@ -37560,6 +39008,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#isaiah-21-17)** The remaining archers, the warriors of Kedar, will be few." For the LORD, the God of Israel, has spoken. {#isaiah-21-17}
 
 ### Isaiah 22
+
+[Open Isaiah 22 on its own page](/bible/versions/bsb/text/isaiah/22/)
 
 **[1](#isaiah-22-1)** This is the burden against the Valley of Vision: What ails you now, that you have all gone up to the rooftops, {#isaiah-22-1}
 
@@ -37613,6 +39063,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 23
 
+[Open Isaiah 23 on its own page](/bible/versions/bsb/text/isaiah/23/)
+
 **[1](#isaiah-23-1)** This is the burden against Tyre: Wail, O ships of Tarshish, for Tyre is laid waste, without house or harbor. Word has reached them from the land of Cyprus. {#isaiah-23-1}
 
 **[2](#isaiah-23-2)** Be silent, O dwellers of the coastland, you merchants of Sidon, whose traders have crossed the sea. {#isaiah-23-2}
@@ -37650,6 +39102,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#isaiah-23-18)** Yet her profits and wages will be set apart to the LORD; they will not be stored or saved, for her profit will go to those who live before the LORD, for abundant food and fine clothing. {#isaiah-23-18}
 
 ### Isaiah 24
+
+[Open Isaiah 24 on its own page](/bible/versions/bsb/text/isaiah/24/)
 
 **[1](#isaiah-24-1)** Behold, the LORD lays waste the earth and leaves it in ruins. He will twist its surface and scatter its inhabitants- {#isaiah-24-1}
 
@@ -37699,6 +39153,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 25
 
+[Open Isaiah 25 on its own page](/bible/versions/bsb/text/isaiah/25/)
+
 **[1](#isaiah-25-1)** O LORD, You are my God! I will exalt You; I will praise Your name. For You have worked wonders-plans formed long ago-in perfect faithfulness. {#isaiah-25-1}
 
 **[2](#isaiah-25-2)** Indeed, You have made the city a heap of rubble, the fortified town a ruin. The fortress of strangers is a city no more; it will never be rebuilt. {#isaiah-25-2}
@@ -37724,6 +39180,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#isaiah-25-12)** The high-walled fortress will be brought down, cast to the ground, into the dust. {#isaiah-25-12}
 
 ### Isaiah 26
+
+[Open Isaiah 26 on its own page](/bible/versions/bsb/text/isaiah/26/)
 
 **[1](#isaiah-26-1)** In that day this song will be sung in the land of Judah: We have a strong city; salvation is established as its walls and ramparts. {#isaiah-26-1}
 
@@ -37769,6 +39227,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 27
 
+[Open Isaiah 27 on its own page](/bible/versions/bsb/text/isaiah/27/)
+
 **[1](#isaiah-27-1)** In that day the LORD will take His sharp, great, and mighty sword, and bring judgment on Leviathan the fleeing serpent-Leviathan the coiling serpent-and He will slay the dragon of the sea. {#isaiah-27-1}
 
 **[2](#isaiah-27-2)** In that day: "Sing about a fruitful vineyard. {#isaiah-27-2}
@@ -37796,6 +39256,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#isaiah-27-13)** And in that day a great ram's horn will sound, and those who were perishing in Assyria will come forth with those who were exiles in Egypt. And they will worship the LORD on the holy mountain in Jerusalem. {#isaiah-27-13}
 
 ### Isaiah 28
+
+[Open Isaiah 28 on its own page](/bible/versions/bsb/text/isaiah/28/)
 
 **[1](#isaiah-28-1)** Woe to the majestic crown of Ephraim's drunkards, to the fading flower of his glorious splendor, set on the summit above the fertile valley, the pride of those overcome by wine. {#isaiah-28-1}
 
@@ -37857,6 +39319,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 29
 
+[Open Isaiah 29 on its own page](/bible/versions/bsb/text/isaiah/29/)
+
 **[1](#isaiah-29-1)** Woe to you, O Ariel, the city of Ariel where David camped! Year upon year let your festivals recur. {#isaiah-29-1}
 
 **[2](#isaiah-29-2)** And I will constrain Ariel, and there will be mourning and lamentation; she will be like an altar hearth before Me. {#isaiah-29-2}
@@ -37906,6 +39370,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#isaiah-29-24)** Then the wayward in spirit will come to understanding, and those who grumble will accept instruction." {#isaiah-29-24}
 
 ### Isaiah 30
+
+[Open Isaiah 30 on its own page](/bible/versions/bsb/text/isaiah/30/)
 
 **[1](#isaiah-30-1)** "Woe to the rebellious children," declares the LORD, "to those who carry out a plan that is not Mine, who form an alliance, but against My will, heaping up sin upon sin. {#isaiah-30-1}
 
@@ -37975,6 +39441,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 31
 
+[Open Isaiah 31 on its own page](/bible/versions/bsb/text/isaiah/31/)
+
 **[1](#isaiah-31-1)** Woe to those who go down to Egypt for help, who rely on horses, who trust in their abundance of chariots and in their multitude of horsemen. They do not look to the Holy One of Israel; they do not seek the LORD. {#isaiah-31-1}
 
 **[2](#isaiah-31-2)** Yet He too is wise and brings disaster; He does not call back His words. He will rise up against the house of the wicked and against the allies of evildoers. {#isaiah-31-2}
@@ -37994,6 +39462,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#isaiah-31-9)** Their rock will pass away for fear, and their princes will panic at the sight of the battle standard," declares the LORD, whose fire is in Zion, whose furnace is in Jerusalem. {#isaiah-31-9}
 
 ### Isaiah 32
+
+[Open Isaiah 32 on its own page](/bible/versions/bsb/text/isaiah/32/)
 
 **[1](#isaiah-32-1)** Behold, a king will reign in righteousness, and princes will rule with justice. {#isaiah-32-1}
 
@@ -38036,6 +39506,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#isaiah-32-20)** Blessed are those who sow beside abundant waters, who let the ox and donkey range freely. {#isaiah-32-20}
 
 ### Isaiah 33
+
+[Open Isaiah 33 on its own page](/bible/versions/bsb/text/isaiah/33/)
 
 **[1](#isaiah-33-1)** Woe to you, O destroyer never destroyed, O traitor never betrayed! When you have finished destroying, you will be destroyed. When you have finished betraying, you will be betrayed. {#isaiah-33-1}
 
@@ -38087,6 +39559,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 34
 
+[Open Isaiah 34 on its own page](/bible/versions/bsb/text/isaiah/34/)
+
 **[1](#isaiah-34-1)** Come near, O nations, to listen; pay attention, O peoples. Let the earth hear, and all that fills it, the world and all that springs from it. {#isaiah-34-1}
 
 **[2](#isaiah-34-2)** The LORD is angry with all the nations and furious with all their armies. He will devote them to destruction; He will give them over to slaughter. {#isaiah-34-2}
@@ -38123,6 +39597,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 35
 
+[Open Isaiah 35 on its own page](/bible/versions/bsb/text/isaiah/35/)
+
 **[1](#isaiah-35-1)** The wilderness and the land will be glad; the desert will rejoice and blossom like a rose. {#isaiah-35-1}
 
 **[2](#isaiah-35-2)** It will bloom profusely and rejoice with joy and singing. The glory of Lebanon will be given to it, the splendor of Carmel and Sharon. They will see the glory of the LORD, the splendor of our God. {#isaiah-35-2}
@@ -38144,6 +39620,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#isaiah-35-10)** So the redeemed of the LORD will return and enter Zion with singing, crowned with everlasting joy. Gladness and joy will overtake them, and sorrow and sighing will flee. {#isaiah-35-10}
 
 ### Isaiah 36
+
+[Open Isaiah 36 on its own page](/bible/versions/bsb/text/isaiah/36/)
 
 **[1](#isaiah-36-1)** In the fourteenth year of Hezekiah's reign, Sennacherib king of Assyria attacked and captured all the fortified cities of Judah. {#isaiah-36-1}
 
@@ -38190,6 +39668,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#isaiah-36-22)** Then Hilkiah's son Eliakim the palace administrator, Shebna the scribe, and Asaph's son Joah the recorder came to Hezekiah with their clothes torn, and they relayed to him the words of the Rabshakeh. {#isaiah-36-22}
 
 ### Isaiah 37
+
+[Open Isaiah 37 on its own page](/bible/versions/bsb/text/isaiah/37/)
 
 **[1](#isaiah-37-1)** On hearing this report, King Hezekiah tore his clothes, put on sackcloth, and entered the house of the LORD. {#isaiah-37-1}
 
@@ -38269,6 +39749,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 38
 
+[Open Isaiah 38 on its own page](/bible/versions/bsb/text/isaiah/38/)
+
 **[1](#isaiah-38-1)** In those days Hezekiah became mortally ill. The prophet Isaiah son of Amoz came to him and said, "This is what the LORD says: 'Put your house in order, for you are about to die; you will not recover.'" {#isaiah-38-1}
 
 **[2](#isaiah-38-2)** Then Hezekiah turned his face to the wall and prayed to the LORD, {#isaiah-38-2}
@@ -38315,6 +39797,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 39
 
+[Open Isaiah 39 on its own page](/bible/versions/bsb/text/isaiah/39/)
+
 **[1](#isaiah-39-1)** At that time Merodach-baladan son of Baladan king of Babylon sent letters and a gift to Hezekiah, for he had heard about Hezekiah's illness and recovery. {#isaiah-39-1}
 
 **[2](#isaiah-39-2)** And Hezekiah welcomed the envoys gladly and showed them what was in his treasure house-the silver, the gold, the spices, and the precious oil, as well as his entire armory-all that was found in his storehouses. There was nothing in his palace or in all his dominion that Hezekiah did not show them. {#isaiah-39-2}
@@ -38332,6 +39816,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#isaiah-39-8)** But Hezekiah said to Isaiah, "The word of the LORD that you have spoken is good." For he thought, "At least there will be peace and security in my lifetime." {#isaiah-39-8}
 
 ### Isaiah 40
+
+[Open Isaiah 40 on its own page](/bible/versions/bsb/text/isaiah/40/)
 
 **[1](#isaiah-40-1)** "Comfort, comfort My people," says your God. {#isaiah-40-1}
 
@@ -38397,6 +39883,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 41
 
+[Open Isaiah 41 on its own page](/bible/versions/bsb/text/isaiah/41/)
+
 **[1](#isaiah-41-1)** "Be silent before Me, O islands, and let the peoples renew their strength. Let them come forward and testify; let us together draw near for judgment. {#isaiah-41-1}
 
 **[2](#isaiah-41-2)** Who has aroused one from the east and called him to his feet in righteousness? He hands nations over to him and subdues kings before him. He turns them to dust with his sword, to windblown chaff with his bow. {#isaiah-41-2}
@@ -38457,6 +39945,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 42
 
+[Open Isaiah 42 on its own page](/bible/versions/bsb/text/isaiah/42/)
+
 **[1](#isaiah-42-1)** "Here is My Servant, whom I uphold, My Chosen One, in whom My soul delights. I will put My Spirit on Him, and He will bring justice to the nations. {#isaiah-42-1}
 
 **[2](#isaiah-42-2)** He will not cry out or raise His voice, nor make His voice heard in the streets. {#isaiah-42-2}
@@ -38508,6 +39998,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#isaiah-42-25)** So He poured out on them His furious anger and the fierceness of battle. It enveloped them in flames, but they did not understand; it consumed them, but they did not take it to heart. {#isaiah-42-25}
 
 ### Isaiah 43
+
+[Open Isaiah 43 on its own page](/bible/versions/bsb/text/isaiah/43/)
 
 **[1](#isaiah-43-1)** Now this is what the LORD says-He who created you, O Jacob, and He who formed you, O Israel: "Do not fear, for I have redeemed you; I have called you by your name; you are Mine! {#isaiah-43-1}
 
@@ -38567,6 +40059,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 44
 
+[Open Isaiah 44 on its own page](/bible/versions/bsb/text/isaiah/44/)
+
 **[1](#isaiah-44-1)** But now listen, O Jacob My servant, Israel, whom I have chosen. {#isaiah-44-1}
 
 **[2](#isaiah-44-2)** This is the word of the LORD, your Maker, who formed you from the womb and who will help you: "Do not be afraid, O Jacob My servant, Jeshurun, whom I have chosen. {#isaiah-44-2}
@@ -38625,6 +40119,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 45
 
+[Open Isaiah 45 on its own page](/bible/versions/bsb/text/isaiah/45/)
+
 **[1](#isaiah-45-1)** This is what the LORD says to Cyrus His anointed, whose right hand I have grasped to subdue nations before him, to disarm kings, to open the doors before him, so that the gates will not be shut: {#isaiah-45-1}
 
 **[2](#isaiah-45-2)** "I will go before you and level the mountains; I will break down the gates of bronze and cut through the bars of iron. {#isaiah-45-2}
@@ -38677,6 +40173,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 46
 
+[Open Isaiah 46 on its own page](/bible/versions/bsb/text/isaiah/46/)
+
 **[1](#isaiah-46-1)** Bel crouches; Nebo cowers. Their idols weigh down beasts and cattle. The images you carry are burdensome, a load to the weary animal. {#isaiah-46-1}
 
 **[2](#isaiah-46-2)** The gods cower; they crouch together, unable to relieve the burden; but they themselves go into captivity. {#isaiah-46-2}
@@ -38704,6 +40202,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#isaiah-46-13)** I am bringing My righteousness near; it is not far away, and My salvation will not be delayed. I will grant salvation to Zion and adorn Israel with My splendor. {#isaiah-46-13}
 
 ### Isaiah 47
+
+[Open Isaiah 47 on its own page](/bible/versions/bsb/text/isaiah/47/)
 
 **[1](#isaiah-47-1)** "Go down and sit in the dust, O Virgin Daughter of Babylon. Sit on the ground without a throne, O Daughter of Chaldea! For you will no longer be called tender or delicate. {#isaiah-47-1}
 
@@ -38736,6 +40236,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#isaiah-47-15)** This is what they are to you-those with whom you have labored and traded from youth-each one strays in his own direction; not one of them can save you. {#isaiah-47-15}
 
 ### Isaiah 48
+
+[Open Isaiah 48 on its own page](/bible/versions/bsb/text/isaiah/48/)
 
 **[1](#isaiah-48-1)** "Listen to this, O house of Jacob, you who are called by the name of Israel, who have descended from the line of Judah, who swear by the name of the LORD, who invoke the God of Israel-but not in truth or righteousness- {#isaiah-48-1}
 
@@ -38782,6 +40284,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#isaiah-48-22)** "There is no peace," says the LORD, "for the wicked." {#isaiah-48-22}
 
 ### Isaiah 49
+
+[Open Isaiah 49 on its own page](/bible/versions/bsb/text/isaiah/49/)
 
 **[1](#isaiah-49-1)** Listen to Me, O islands; pay attention, O distant peoples: The LORD called Me from the womb; from the body of My mother He named Me. {#isaiah-49-1}
 
@@ -38837,6 +40341,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 50
 
+[Open Isaiah 50 on its own page](/bible/versions/bsb/text/isaiah/50/)
+
 **[1](#isaiah-50-1)** This is what the LORD says: "Where is your mother's certificate of divorce with which I sent her away? Or to which of My creditors did I sell you? Look, you were sold for your iniquities, and for your transgressions your mother was sent away. {#isaiah-50-1}
 
 **[2](#isaiah-50-2)** Why was no one there when I arrived? Why did no one answer when I called? Is My hand too short to redeem you? Or do I lack the strength to deliver you? Behold, My rebuke dries up the sea; I turn the rivers into a desert; the fish rot for lack of water and die of thirst. {#isaiah-50-2}
@@ -38860,6 +40366,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#isaiah-50-11)** Behold, all you who kindle a fire, who array yourselves with firebrands, walk in the light of your fire and of the firebrands you have lit! This is what you will receive from My hand: You will lie down in a place of torment. {#isaiah-50-11}
 
 ### Isaiah 51
+
+[Open Isaiah 51 on its own page](/bible/versions/bsb/text/isaiah/51/)
 
 **[1](#isaiah-51-1)** "Listen to Me, you who pursue righteousness, you who seek the LORD: Look to the rock from which you were cut, and to the quarry from which you were hewn. {#isaiah-51-1}
 
@@ -38909,6 +40417,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 52
 
+[Open Isaiah 52 on its own page](/bible/versions/bsb/text/isaiah/52/)
+
 **[1](#isaiah-52-1)** Awake, awake, clothe yourself with strength, O Zion! Put on your garments of splendor, O Jerusalem, holy city! For the uncircumcised and unclean will no longer enter you. {#isaiah-52-1}
 
 **[2](#isaiah-52-2)** Shake off your dust! Rise up and sit on your throne, O Jerusalem. Remove the chains from your neck, O captive Daughter of Zion. {#isaiah-52-2}
@@ -38941,6 +40451,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 53
 
+[Open Isaiah 53 on its own page](/bible/versions/bsb/text/isaiah/53/)
+
 **[1](#isaiah-53-1)** Who has believed our message? And to whom has the arm of the LORD been revealed? {#isaiah-53-1}
 
 **[2](#isaiah-53-2)** He grew up before Him like a tender shoot, and like a root out of dry ground. He had no stately form or majesty to attract us, no beauty that we should desire Him. {#isaiah-53-2}
@@ -38966,6 +40478,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#isaiah-53-12)** Therefore I will allot Him a portion with the great, and He will divide the spoils with the strong, because He has poured out His life unto death, and He was numbered with the transgressors. Yet He bore the sin of many and made intercession for the transgressors. {#isaiah-53-12}
 
 ### Isaiah 54
+
+[Open Isaiah 54 on its own page](/bible/versions/bsb/text/isaiah/54/)
 
 **[1](#isaiah-54-1)** "Shout for joy, O barren woman, who bears no children; break forth in song and cry aloud, you who have never travailed; because more are the children of the desolate woman than of her who has a husband," says the LORD. {#isaiah-54-1}
 
@@ -39003,6 +40517,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 55
 
+[Open Isaiah 55 on its own page](/bible/versions/bsb/text/isaiah/55/)
+
 **[1](#isaiah-55-1)** "Come, all you who are thirsty, come to the waters; and you without money, come, buy, and eat! Come, buy wine and milk without money and without cost! {#isaiah-55-1}
 
 **[2](#isaiah-55-2)** Why spend money on that which is not bread, and your labor on that which does not satisfy? Listen carefully to Me, and eat what is good, and your soul will delight in the richest of foods. {#isaiah-55-2}
@@ -39031,6 +40547,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 56
 
+[Open Isaiah 56 on its own page](/bible/versions/bsb/text/isaiah/56/)
+
 **[1](#isaiah-56-1)** This is what the LORD says: "Maintain justice and do what is right, for My salvation is coming soon, and My righteousness will be revealed. {#isaiah-56-1}
 
 **[2](#isaiah-56-2)** Blessed is the man who does this, and the son of man who holds it fast, who keeps the Sabbath without profaning it and keeps his hand from doing any evil." {#isaiah-56-2}
@@ -39056,6 +40574,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#isaiah-56-12)** "Come, let me get the wine, let us imbibe the strong drink, and tomorrow will be like today, only far better!" {#isaiah-56-12}
 
 ### Isaiah 57
+
+[Open Isaiah 57 on its own page](/bible/versions/bsb/text/isaiah/57/)
 
 **[1](#isaiah-57-1)** The righteous perish, and no one takes it to heart; devout men are swept away, while no one considers that the righteous are guided from the presence of evil. {#isaiah-57-1}
 
@@ -39101,6 +40621,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 58
 
+[Open Isaiah 58 on its own page](/bible/versions/bsb/text/isaiah/58/)
+
 **[1](#isaiah-58-1)** "Cry aloud, do not hold back! Raise your voice like a ram's horn. Declare to My people their transgression and to the house of Jacob their sins. {#isaiah-58-1}
 
 **[2](#isaiah-58-2)** For day after day they seek Me and delight to know My ways, like a nation that does what is right and does not forsake the justice of their God. They ask Me for righteous judgments; they delight in the nearness of God." {#isaiah-58-2}
@@ -39130,6 +40652,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#isaiah-58-14)** then you will delight yourself in the LORD, and I will make you ride on the heights of the land and feed you with the heritage of your father Jacob." For the mouth of the LORD has spoken. {#isaiah-58-14}
 
 ### Isaiah 59
+
+[Open Isaiah 59 on its own page](/bible/versions/bsb/text/isaiah/59/)
 
 **[1](#isaiah-59-1)** Surely the arm of the LORD is not too short to save, nor His ear too dull to hear. {#isaiah-59-1}
 
@@ -39174,6 +40698,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#isaiah-59-21)** "As for Me, this is My covenant with them," says the LORD. "My Spirit will not depart from you, and My words that I have put in your mouth will not depart from your mouth or from the mouths of your children and grandchildren, from now on and forevermore," says the LORD. {#isaiah-59-21}
 
 ### Isaiah 60
+
+[Open Isaiah 60 on its own page](/bible/versions/bsb/text/isaiah/60/)
 
 **[1](#isaiah-60-1)** Arise, shine, for your light has come, and the glory of the LORD rises upon you. {#isaiah-60-1}
 
@@ -39221,6 +40747,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 61
 
+[Open Isaiah 61 on its own page](/bible/versions/bsb/text/isaiah/61/)
+
 **[1](#isaiah-61-1)** The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners, {#isaiah-61-1}
 
 **[2](#isaiah-61-2)** to proclaim the year of the LORD's favor and the day of our God's vengeance, to comfort all who mourn, {#isaiah-61-2}
@@ -39244,6 +40772,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#isaiah-61-11)** For as the earth brings forth its growth, and as a garden enables seed to spring up, so the Lord GOD will cause righteousness and praise to spring up before all the nations. {#isaiah-61-11}
 
 ### Isaiah 62
+
+[Open Isaiah 62 on its own page](/bible/versions/bsb/text/isaiah/62/)
 
 **[1](#isaiah-62-1)** For Zion's sake I will not keep silent, and for Jerusalem's sake I will not keep still, until her righteousness shines like a bright light, her salvation like a blazing torch. {#isaiah-62-1}
 
@@ -39270,6 +40800,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#isaiah-62-12)** And they will be called the Holy People, the Redeemed of The LORD; and you will be called Sought Out, A City Not Forsaken. {#isaiah-62-12}
 
 ### Isaiah 63
+
+[Open Isaiah 63 on its own page](/bible/versions/bsb/text/isaiah/63/)
 
 **[1](#isaiah-63-1)** Who is this coming from Edom, from Bozrah with crimson-stained garments? Who is this robed in splendor, marching in the greatness of His strength? "It is I, proclaiming vindication, mighty to save." {#isaiah-63-1}
 
@@ -39311,6 +40843,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 64
 
+[Open Isaiah 64 on its own page](/bible/versions/bsb/text/isaiah/64/)
+
 **[1](#isaiah-64-1)** If only You would rend the heavens and come down, so that mountains would quake at Your presence, {#isaiah-64-1}
 
 **[2](#isaiah-64-2)** as fire kindles the brushwood and causes the water to boil, to make Your name known to Your enemies, so that the nations will tremble at Your presence! {#isaiah-64-2}
@@ -39336,6 +40870,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#isaiah-64-12)** After all this, O LORD, will You restrain Yourself? Will You keep silent and afflict us beyond measure? {#isaiah-64-12}
 
 ### Isaiah 65
+
+[Open Isaiah 65 on its own page](/bible/versions/bsb/text/isaiah/65/)
 
 **[1](#isaiah-65-1)** "I revealed Myself to those who did not ask for Me; I was found by those who did not seek Me. To a nation that did not call My name, I said, 'Here I am! Here I am!' {#isaiah-65-1}
 
@@ -39389,6 +40925,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Isaiah 66
 
+[Open Isaiah 66 on its own page](/bible/versions/bsb/text/isaiah/66/)
+
 **[1](#isaiah-66-1)** This is what the LORD says: "Heaven is My throne, and earth is My footstool. What kind of house will you build for Me? Or where will My place of repose be? {#isaiah-66-1}
 
 **[2](#isaiah-66-2)** Has not My hand made all these things? And so they came into being," declares the LORD. "This is the one I will esteem: he who is humble and contrite in spirit, who trembles at My word. {#isaiah-66-2}
@@ -39439,7 +40977,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Jeremiah
 
+[Open Jeremiah on its own page](/bible/versions/bsb/text/jeremiah/)
+
 ### Jeremiah 1
+
+[Open Jeremiah 1 on its own page](/bible/versions/bsb/text/jeremiah/1/)
 
 **[1](#jeremiah-1-1)** These are the words of Jeremiah son of Hilkiah, one of the priests in Anathoth in the territory of Benjamin. {#jeremiah-1-1}
 
@@ -39480,6 +41022,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[19](#jeremiah-1-19)** They will fight against you but will never overcome you, since I am with you to deliver you," declares the LORD. {#jeremiah-1-19}
 
 ### Jeremiah 2
+
+[Open Jeremiah 2 on its own page](/bible/versions/bsb/text/jeremiah/2/)
 
 **[1](#jeremiah-2-1)** Now the word of the LORD came to me, saying, {#jeremiah-2-1}
 
@@ -39557,6 +41101,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 3
 
+[Open Jeremiah 3 on its own page](/bible/versions/bsb/text/jeremiah/3/)
+
 **[1](#jeremiah-3-1)** "If a man divorces his wife and she leaves him to marry another, can he ever return to her? Would not such a land be completely defiled? But you have played the harlot with many lovers-and you would return to Me?" declares the LORD. {#jeremiah-3-1}
 
 **[2](#jeremiah-3-2)** "Lift up your eyes to the barren heights and see. Is there any place where you have not been violated? You sat beside the highways waiting for your lovers, like a nomad in the desert. You have defiled the land with your prostitution and wickedness. {#jeremiah-3-2}
@@ -39608,6 +41154,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#jeremiah-3-25)** Let us lie down in our shame; let our disgrace cover us. We have sinned against the LORD our God, both we and our fathers; from our youth even to this day we have not obeyed the voice of the LORD our God." {#jeremiah-3-25}
 
 ### Jeremiah 4
+
+[Open Jeremiah 4 on its own page](/bible/versions/bsb/text/jeremiah/4/)
 
 **[1](#jeremiah-4-1)** "If you will return, O Israel, return to Me," declares the LORD. "If you will remove your detestable idols from My sight and no longer waver, {#jeremiah-4-1}
 
@@ -39673,6 +41221,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 5
 
+[Open Jeremiah 5 on its own page](/bible/versions/bsb/text/jeremiah/5/)
+
 **[1](#jeremiah-5-1)** "Go up and down the streets of Jerusalem. Look now and take note; search her squares. If you can find a single person, anyone who acts justly, anyone who seeks the truth, then I will forgive the city. {#jeremiah-5-1}
 
 **[2](#jeremiah-5-2)** Although they say, 'As surely as the LORD lives,' they are swearing falsely." {#jeremiah-5-2}
@@ -39737,6 +41287,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 6
 
+[Open Jeremiah 6 on its own page](/bible/versions/bsb/text/jeremiah/6/)
+
 **[1](#jeremiah-6-1)** "Run for cover, O sons of Benjamin; flee from Jerusalem! Sound the ram's horn in Tekoa; send up a signal over Beth-haccherem, for disaster looms from the north, even great destruction. {#jeremiah-6-1}
 
 **[2](#jeremiah-6-2)** Though she is beautiful and delicate, I will destroy the Daughter of Zion. {#jeremiah-6-2}
@@ -39798,6 +41350,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#jeremiah-6-30)** They are called rejected silver, because the LORD has rejected them." {#jeremiah-6-30}
 
 ### Jeremiah 7
+
+[Open Jeremiah 7 on its own page](/bible/versions/bsb/text/jeremiah/7/)
 
 **[1](#jeremiah-7-1)** This is the word that came to Jeremiah from the LORD, saying, {#jeremiah-7-1}
 
@@ -39869,6 +41423,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 8
 
+[Open Jeremiah 8 on its own page](/bible/versions/bsb/text/jeremiah/8/)
+
 **[1](#jeremiah-8-1)** "At that time," declares the LORD, "the bones of the kings of Judah, the bones of the officials, the bones of the priests, the bones of the prophets, and the bones of the people of Jerusalem will be removed from their graves. {#jeremiah-8-1}
 
 **[2](#jeremiah-8-2)** They will be exposed to the sun and moon, and to all the host of heaven which they have loved, served, followed, consulted, and worshiped. Their bones will not be gathered up or buried, but will become like dung lying on the ground. {#jeremiah-8-2}
@@ -39914,6 +41470,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#jeremiah-8-22)** Is there no balm in Gilead? Is no physician there? Why then has the health of the daughter of my people not been restored? {#jeremiah-8-22}
 
 ### Jeremiah 9
+
+[Open Jeremiah 9 on its own page](/bible/versions/bsb/text/jeremiah/9/)
 
 **[1](#jeremiah-9-1)** Oh, that my head were a spring of water, and my eyes a fountain of tears! I would weep day and night over the slain daughter of my people. {#jeremiah-9-1}
 
@@ -39969,6 +41527,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 10
 
+[Open Jeremiah 10 on its own page](/bible/versions/bsb/text/jeremiah/10/)
+
 **[1](#jeremiah-10-1)** Hear the word that the LORD speaks to you, O house of Israel. {#jeremiah-10-1}
 
 **[2](#jeremiah-10-2)** This is what the LORD says: "Do not learn the ways of the nations or be terrified by the signs in the heavens, though the nations themselves are terrified by them. {#jeremiah-10-2}
@@ -40021,6 +41581,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 11
 
+[Open Jeremiah 11 on its own page](/bible/versions/bsb/text/jeremiah/11/)
+
 **[1](#jeremiah-11-1)** This is the word that came to Jeremiah from the LORD: {#jeremiah-11-1}
 
 **[2](#jeremiah-11-2)** "Listen to the words of this covenant and tell them to the men of Judah and the residents of Jerusalem. {#jeremiah-11-2}
@@ -40069,6 +41631,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 12
 
+[Open Jeremiah 12 on its own page](/bible/versions/bsb/text/jeremiah/12/)
+
 **[1](#jeremiah-12-1)** Righteous are You, O LORD, when I plead before You. Yet about Your judgments I wish to contend with You: Why does the way of the wicked prosper? Why do all the faithless live at ease? {#jeremiah-12-1}
 
 **[2](#jeremiah-12-2)** You planted them, and they have taken root. They have grown and produced fruit. You are ever on their lips, but far from their hearts. {#jeremiah-12-2}
@@ -40104,6 +41668,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#jeremiah-12-17)** But if they will not obey, then I will uproot that nation; I will uproot it and destroy it, declares the LORD." {#jeremiah-12-17}
 
 ### Jeremiah 13
+
+[Open Jeremiah 13 on its own page](/bible/versions/bsb/text/jeremiah/13/)
 
 **[1](#jeremiah-13-1)** This is what the LORD said to me: "Go and buy yourself a linen loincloth and put it around your waist, but do not let it touch water." {#jeremiah-13-1}
 
@@ -40161,6 +41727,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 14
 
+[Open Jeremiah 14 on its own page](/bible/versions/bsb/text/jeremiah/14/)
+
 **[1](#jeremiah-14-1)** This is the word of the LORD that came to Jeremiah concerning the drought: {#jeremiah-14-1}
 
 **[2](#jeremiah-14-2)** "Judah mourns and her gates languish. Her people wail for the land, and a cry goes up from Jerusalem. {#jeremiah-14-2}
@@ -40207,6 +41775,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 15
 
+[Open Jeremiah 15 on its own page](/bible/versions/bsb/text/jeremiah/15/)
+
 **[1](#jeremiah-15-1)** Then the LORD said to me: "Even if Moses and Samuel should stand before Me, My heart would not go out to this people. Send them from My presence, and let them go. {#jeremiah-15-1}
 
 **[2](#jeremiah-15-2)** If they ask you, 'Where shall we go?' you are to tell them that this is what the LORD says: 'Those destined for death, to death; those destined for the sword, to the sword; those destined for famine, to famine; and those destined for captivity, to captivity.' {#jeremiah-15-2}
@@ -40251,6 +41821,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 16
 
+[Open Jeremiah 16 on its own page](/bible/versions/bsb/text/jeremiah/16/)
+
 **[1](#jeremiah-16-1)** Then the word of the LORD came to me, saying, {#jeremiah-16-1}
 
 **[2](#jeremiah-16-2)** "You must not marry or have sons or daughters in this place." {#jeremiah-16-2}
@@ -40294,6 +41866,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#jeremiah-16-21)** "Therefore behold, I will inform them, and this time I will make them know My power and My might; then they will know that My name is the LORD. {#jeremiah-16-21}
 
 ### Jeremiah 17
+
+[Open Jeremiah 17 on its own page](/bible/versions/bsb/text/jeremiah/17/)
 
 **[1](#jeremiah-17-1)** "The sin of Judah is written with an iron stylus, engraved with a diamond point on the tablets of their hearts and on the horns of their altars. {#jeremiah-17-1}
 
@@ -40351,6 +41925,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 18
 
+[Open Jeremiah 18 on its own page](/bible/versions/bsb/text/jeremiah/18/)
+
 **[1](#jeremiah-18-1)** This is the word that came to Jeremiah from the LORD: {#jeremiah-18-1}
 
 **[2](#jeremiah-18-2)** "Go down at once to the potter's house, and there I will reveal My message to you." {#jeremiah-18-2}
@@ -40399,6 +41975,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 19
 
+[Open Jeremiah 19 on its own page](/bible/versions/bsb/text/jeremiah/19/)
+
 **[1](#jeremiah-19-1)** This is what the LORD says: "Go and buy a clay jar from a potter. Take some of the elders of the people and leaders of the priests, {#jeremiah-19-1}
 
 **[2](#jeremiah-19-2)** and go out to the Valley of Ben-hinnom near the entrance of the Potsherd Gate. Proclaim there the words I speak to you, {#jeremiah-19-2}
@@ -40430,6 +42008,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#jeremiah-19-15)** "This is what the LORD of Hosts, the God of Israel, says: 'Behold, I am about to bring on this city and on all the villages around it every disaster I have pronounced against them, because they have stiffened their necks so as not to heed My words.'" {#jeremiah-19-15}
 
 ### Jeremiah 20
+
+[Open Jeremiah 20 on its own page](/bible/versions/bsb/text/jeremiah/20/)
 
 **[1](#jeremiah-20-1)** When Pashhur the priest, the son of Immer and the chief official in the house of the LORD, heard Jeremiah prophesying these things, {#jeremiah-20-1}
 
@@ -40469,6 +42049,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 21
 
+[Open Jeremiah 21 on its own page](/bible/versions/bsb/text/jeremiah/21/)
+
 **[1](#jeremiah-21-1)** This is the word that came to Jeremiah from the LORD when King Zedekiah sent to him Pashhur son of Malchijah and the priest Zephaniah son of Maaseiah. They said, {#jeremiah-21-1}
 
 **[2](#jeremiah-21-2)** "Please inquire of the LORD on our behalf, since Nebuchadnezzar king of Babylon is waging war against us. Perhaps the LORD will perform for us something like all His past wonders, so that Nebuchadnezzar will withdraw from us." {#jeremiah-21-2}
@@ -40498,6 +42080,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#jeremiah-21-14)** I will punish you as your deeds deserve, declares the LORD. I will kindle a fire in your forest that will consume everything around you.'" {#jeremiah-21-14}
 
 ### Jeremiah 22
+
+[Open Jeremiah 22 on its own page](/bible/versions/bsb/text/jeremiah/22/)
 
 **[1](#jeremiah-22-1)** This is what the LORD says: "Go down to the palace of the king of Judah and proclaim this message there, {#jeremiah-22-1}
 
@@ -40560,6 +42144,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#jeremiah-22-30)** This is what the LORD says: "Enroll this man as childless, a man who will not prosper in his lifetime. None of his descendants will prosper to sit on the throne of David or to rule again in Judah." {#jeremiah-22-30}
 
 ### Jeremiah 23
+
+[Open Jeremiah 23 on its own page](/bible/versions/bsb/text/jeremiah/23/)
 
 **[1](#jeremiah-23-1)** "Woe to the shepherds who destroy and scatter the sheep of My pasture!" declares the LORD. {#jeremiah-23-1}
 
@@ -40643,6 +42229,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 24
 
+[Open Jeremiah 24 on its own page](/bible/versions/bsb/text/jeremiah/24/)
+
 **[1](#jeremiah-24-1)** After Nebuchadnezzar king of Babylon had carried away Jeconiah son of Jehoiakim king of Judah, as well as the officials of Judah and the craftsmen and metalsmiths from Jerusalem, and had brought them to Babylon, the LORD showed me two baskets of figs placed in front of the temple of the LORD. {#jeremiah-24-1}
 
 **[2](#jeremiah-24-2)** One basket had very good figs, like those that ripen early, but the other basket contained very poor figs, so bad they could not be eaten. {#jeremiah-24-2}
@@ -40664,6 +42252,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#jeremiah-24-10)** And I will send against them sword and famine and plague, until they have perished from the land that I gave to them and their fathers.'" {#jeremiah-24-10}
 
 ### Jeremiah 25
+
+[Open Jeremiah 25 on its own page](/bible/versions/bsb/text/jeremiah/25/)
 
 **[1](#jeremiah-25-1)** This is the word that came to Jeremiah concerning all the people of Judah in the fourth year of Jehoiakim son of Josiah king of Judah, which was the first year of Nebuchadnezzar king of Babylon. {#jeremiah-25-1}
 
@@ -40743,6 +42333,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 26
 
+[Open Jeremiah 26 on its own page](/bible/versions/bsb/text/jeremiah/26/)
+
 **[1](#jeremiah-26-1)** At the beginning of the reign of Jehoiakim son of Josiah king of Judah, this word came from the LORD: {#jeremiah-26-1}
 
 **[2](#jeremiah-26-2)** "This is what the LORD says: Stand in the courtyard of the house of the LORD and speak all the words I have commanded you to speak to all the cities of Judah who come to worship there. Do not omit a word. {#jeremiah-26-2}
@@ -40793,6 +42385,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 27
 
+[Open Jeremiah 27 on its own page](/bible/versions/bsb/text/jeremiah/27/)
+
 **[1](#jeremiah-27-1)** At the beginning of the reign of Zedekiah son of Josiah king of Judah, this word came to Jeremiah from the LORD. {#jeremiah-27-1}
 
 **[2](#jeremiah-27-2)** This is what the LORD said to me: "Make for yourself a yoke out of leather straps and put it on your neck. {#jeremiah-27-2}
@@ -40839,6 +42433,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 28
 
+[Open Jeremiah 28 on its own page](/bible/versions/bsb/text/jeremiah/28/)
+
 **[1](#jeremiah-28-1)** In the fifth month of that same year, the fourth year, near the beginning of the reign of King Zedekiah of Judah, the prophet Hananiah son of Azzur, who was from Gibeon, said to me in the house of the LORD in the presence of the priests and all the people: {#jeremiah-28-1}
 
 **[2](#jeremiah-28-2)** "This is what the LORD of Hosts, the God of Israel, says: 'I have broken the yoke of the king of Babylon. {#jeremiah-28-2}
@@ -40874,6 +42470,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#jeremiah-28-17)** And in the seventh month of that very year, the prophet Hananiah died. {#jeremiah-28-17}
 
 ### Jeremiah 29
+
+[Open Jeremiah 29 on its own page](/bible/versions/bsb/text/jeremiah/29/)
 
 **[1](#jeremiah-29-1)** This is the text of the letter that Jeremiah the prophet sent from Jerusalem to the surviving elders among the exiles and to the priests, the prophets, and all the others Nebuchadnezzar had carried into exile from Jerusalem to Babylon. {#jeremiah-29-1}
 
@@ -40941,6 +42539,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 30
 
+[Open Jeremiah 30 on its own page](/bible/versions/bsb/text/jeremiah/30/)
+
 **[1](#jeremiah-30-1)** This is the word that came to Jeremiah from the LORD: {#jeremiah-30-1}
 
 **[2](#jeremiah-30-2)** "This is what the LORD, the God of Israel, says: 'Write in a book all the words that I have spoken to you. {#jeremiah-30-2}
@@ -40990,6 +42590,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#jeremiah-30-24)** The fierce anger of the LORD will not turn back until He has fully accomplished the purposes of His heart. In the days to come you will understand this. {#jeremiah-30-24}
 
 ### Jeremiah 31
+
+[Open Jeremiah 31 on its own page](/bible/versions/bsb/text/jeremiah/31/)
 
 **[1](#jeremiah-31-1)** "At that time," declares the LORD, "I will be the God of all the families of Israel, and they will be My people." {#jeremiah-31-1}
 
@@ -41072,6 +42674,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[40](#jeremiah-31-40)** The whole valley of the dead bodies and ashes, and all the fields as far as the Kidron Valley, to the corner of the Horse Gate to the east, will be holy to the LORD. It will never again be uprooted or demolished." {#jeremiah-31-40}
 
 ### Jeremiah 32
+
+[Open Jeremiah 32 on its own page](/bible/versions/bsb/text/jeremiah/32/)
 
 **[1](#jeremiah-32-1)** This is the word that came to Jeremiah from the LORD in the tenth year of Zedekiah king of Judah, which was the eighteenth year of Nebuchadnezzar. {#jeremiah-32-1}
 
@@ -41163,6 +42767,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 33
 
+[Open Jeremiah 33 on its own page](/bible/versions/bsb/text/jeremiah/33/)
+
 **[1](#jeremiah-33-1)** While Jeremiah was still confined in the courtyard of the guard, the word of the LORD came to him a second time: {#jeremiah-33-1}
 
 **[2](#jeremiah-33-2)** "Thus says the LORD who made the earth, the LORD who formed it and established it, the LORD is His name: {#jeremiah-33-2}
@@ -41217,6 +42823,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 34
 
+[Open Jeremiah 34 on its own page](/bible/versions/bsb/text/jeremiah/34/)
+
 **[1](#jeremiah-34-1)** This is the word that came to Jeremiah from the LORD when Nebuchadnezzar king of Babylon, all his army, all the earthly kingdoms under his control, and all the other nations were fighting against Jerusalem and all its surrounding cities. {#jeremiah-34-1}
 
 **[2](#jeremiah-34-2)** The LORD, the God of Israel, told Jeremiah to go and speak to Zedekiah king of Judah and tell him that this is what the LORD says: "Behold, I am about to deliver this city into the hand of the king of Babylon, and he will burn it down. {#jeremiah-34-2}
@@ -41263,6 +42871,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 35
 
+[Open Jeremiah 35 on its own page](/bible/versions/bsb/text/jeremiah/35/)
+
 **[1](#jeremiah-35-1)** This is the word that came to Jeremiah from the LORD in the days of Jehoiakim son of Josiah king of Judah: {#jeremiah-35-1}
 
 **[2](#jeremiah-35-2)** "Go to the house of the Rechabites, speak to them, and bring them to one of the chambers of the house of the LORD to offer them a drink of wine." {#jeremiah-35-2}
@@ -41302,6 +42912,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[19](#jeremiah-35-19)** this is what the LORD of Hosts, the God of Israel, says: Jonadab son of Rechab will never fail to have a man to stand before Me.'" {#jeremiah-35-19}
 
 ### Jeremiah 36
+
+[Open Jeremiah 36 on its own page](/bible/versions/bsb/text/jeremiah/36/)
 
 **[1](#jeremiah-36-1)** In the fourth year of Jehoiakim son of Josiah king of Judah, this word came to Jeremiah from the LORD: {#jeremiah-36-1}
 
@@ -41369,6 +42981,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 37
 
+[Open Jeremiah 37 on its own page](/bible/versions/bsb/text/jeremiah/37/)
+
 **[1](#jeremiah-37-1)** Nebuchadnezzar king of Babylon made Zedekiah son of Josiah the king of Judah, and he reigned in place of Coniah son of Jehoiakim. {#jeremiah-37-1}
 
 **[2](#jeremiah-37-2)** But he and his officers and the people of the land refused to obey the words that the LORD had spoken through Jeremiah the prophet. {#jeremiah-37-2}
@@ -41412,6 +43026,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#jeremiah-37-21)** So King Zedekiah gave orders for Jeremiah to be placed in the courtyard of the guard and given a loaf of bread daily from the street of the bakers, until all the bread in the city was gone. So Jeremiah remained in the courtyard of the guard. {#jeremiah-37-21}
 
 ### Jeremiah 38
+
+[Open Jeremiah 38 on its own page](/bible/versions/bsb/text/jeremiah/38/)
 
 **[1](#jeremiah-38-1)** Now Shephatiah son of Mattan, Gedaliah son of Pashhur, Jucal son of Shelemiah, and Pashhur son of Malchijah heard that Jeremiah had been telling all the people: {#jeremiah-38-1}
 
@@ -41471,6 +43087,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 39
 
+[Open Jeremiah 39 on its own page](/bible/versions/bsb/text/jeremiah/39/)
+
 **[1](#jeremiah-39-1)** In the ninth year of Zedekiah king of Judah, in the tenth month, Nebuchadnezzar king of Babylon marched against Jerusalem with his entire army and laid siege to the city. {#jeremiah-39-1}
 
 **[2](#jeremiah-39-2)** And on the ninth day of the fourth month of Zedekiah's eleventh year, the city was breached. {#jeremiah-39-2}
@@ -41509,6 +43127,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 40
 
+[Open Jeremiah 40 on its own page](/bible/versions/bsb/text/jeremiah/40/)
+
 **[1](#jeremiah-40-1)** This is the word that came to Jeremiah from the LORD after Nebuzaradan captain of the guard had released him at Ramah, having found him bound in chains among all the captives of Jerusalem and Judah who were being exiled to Babylon. {#jeremiah-40-1}
 
 **[2](#jeremiah-40-2)** The captain of the guard found Jeremiah and said to him, "The LORD your God decreed this disaster on this place, {#jeremiah-40-2}
@@ -41542,6 +43162,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#jeremiah-40-16)** But Gedaliah son of Ahikam said to Johanan son of Kareah, "Do not do such a thing! What you are saying about Ishmael is a lie." {#jeremiah-40-16}
 
 ### Jeremiah 41
+
+[Open Jeremiah 41 on its own page](/bible/versions/bsb/text/jeremiah/41/)
 
 **[1](#jeremiah-41-1)** In the seventh month, Ishmael son of Nethaniah, the son of Elishama, who was a member of the royal family and one of the king's chief officers, came with ten men to Gedaliah son of Ahikam at Mizpah, and they ate a meal together there. {#jeremiah-41-1}
 
@@ -41580,6 +43202,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#jeremiah-41-18)** to escape the Chaldeans. For they were afraid of the Chaldeans because Ishmael son of Nethaniah had struck down Gedaliah son of Ahikam, whom the king of Babylon had appointed over the land. {#jeremiah-41-18}
 
 ### Jeremiah 42
+
+[Open Jeremiah 42 on its own page](/bible/versions/bsb/text/jeremiah/42/)
 
 **[1](#jeremiah-42-1)** Then all the commanders of the forces, along with Johanan son of Kareah, Jezaniah son of Hoshaiah, and all the people from the least to the greatest, approached {#jeremiah-42-1}
 
@@ -41627,6 +43251,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 43
 
+[Open Jeremiah 43 on its own page](/bible/versions/bsb/text/jeremiah/43/)
+
 **[1](#jeremiah-43-1)** When Jeremiah had finished telling all the people all the words of the LORD their God-everything that the LORD had sent him to say- {#jeremiah-43-1}
 
 **[2](#jeremiah-43-2)** Azariah son of Hoshaiah, Johanan son of Kareah, and all the arrogant men said to Jeremiah, "You are lying! The LORD our God has not sent you to say, 'You must not go to Egypt to reside there.' {#jeremiah-43-2}
@@ -41654,6 +43280,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#jeremiah-43-13)** He will demolish the sacred pillars of the temple of the sun in the land of Egypt, and he will burn down the temples of the gods of Egypt.'" {#jeremiah-43-13}
 
 ### Jeremiah 44
+
+[Open Jeremiah 44 on its own page](/bible/versions/bsb/text/jeremiah/44/)
 
 **[1](#jeremiah-44-1)** This is the word that came to Jeremiah concerning all the Jews living in the land of Egypt-in Migdol, Tahpanhes, and Memphis-and in the land of Pathros: {#jeremiah-44-1}
 
@@ -41717,6 +43345,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 45
 
+[Open Jeremiah 45 on its own page](/bible/versions/bsb/text/jeremiah/45/)
+
 **[1](#jeremiah-45-1)** This is the word that Jeremiah the prophet spoke to Baruch son of Neriah when he wrote these words on a scroll at the dictation of Jeremiah in the fourth year of Jehoiakim son of Josiah, king of Judah: {#jeremiah-45-1}
 
 **[2](#jeremiah-45-2)** "This is what the LORD, the God of Israel, says to you, Baruch: {#jeremiah-45-2}
@@ -41728,6 +43358,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[5](#jeremiah-45-5)** But as for you, do you seek great things for yourself? Stop seeking! For I will bring disaster on every living creature, declares the LORD, but wherever you go, I will grant your life as a spoil of war." {#jeremiah-45-5}
 
 ### Jeremiah 46
+
+[Open Jeremiah 46 on its own page](/bible/versions/bsb/text/jeremiah/46/)
 
 **[1](#jeremiah-46-1)** This is the word of the LORD about the nations-the word that came to Jeremiah the prophet {#jeremiah-46-1}
 
@@ -41787,6 +43419,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 47
 
+[Open Jeremiah 47 on its own page](/bible/versions/bsb/text/jeremiah/47/)
+
 **[1](#jeremiah-47-1)** This is the word of the LORD that came to Jeremiah the prophet about the Philistines before Pharaoh struck down Gaza. {#jeremiah-47-1}
 
 **[2](#jeremiah-47-2)** This is what the LORD says: "See how the waters are rising from the north and becoming an overflowing torrent. They will overflow the land and its fullness, the cities and their inhabitants. The people will cry out, and all who dwell in the land will wail {#jeremiah-47-2}
@@ -41802,6 +43436,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[7](#jeremiah-47-7)** How can it rest when the LORD has commanded it? He has appointed it against Ashkelon and the shore of its coastland." {#jeremiah-47-7}
 
 ### Jeremiah 48
+
+[Open Jeremiah 48 on its own page](/bible/versions/bsb/text/jeremiah/48/)
 
 **[1](#jeremiah-48-1)** Concerning Moab, this is what the LORD of Hosts, the God of Israel, says: "Woe to Nebo, for it will be devastated. Kiriathaim will be captured and disgraced; the fortress will be shattered and dismantled. {#jeremiah-48-1}
 
@@ -41899,6 +43535,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 49
 
+[Open Jeremiah 49 on its own page](/bible/versions/bsb/text/jeremiah/49/)
+
 **[1](#jeremiah-49-1)** Concerning the Ammonites, this is what the LORD says: "Has Israel no sons? Is he without heir? Why then has Milcom taken possession of Gad? Why have his people settled in their cities? {#jeremiah-49-1}
 
 **[2](#jeremiah-49-2)** Therefore, behold, the days are coming, declares the LORD, when I will sound the battle cry against Rabbah of the Ammonites. It will become a heap of ruins, and its villages will be burned. Then Israel will drive out their dispossessors, says the LORD. {#jeremiah-49-2}
@@ -41978,6 +43616,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[39](#jeremiah-49-39)** "Yet in the last days, I will restore Elam from captivity," declares the LORD. {#jeremiah-49-39}
 
 ### Jeremiah 50
+
+[Open Jeremiah 50 on its own page](/bible/versions/bsb/text/jeremiah/50/)
 
 **[1](#jeremiah-50-1)** This is the word that the LORD spoke through Jeremiah the prophet concerning Babylon and the land of the Chaldeans: {#jeremiah-50-1}
 
@@ -42072,6 +43712,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[46](#jeremiah-50-46)** At the sound of Babylon's capture the earth will quake; a cry will be heard among the nations. {#jeremiah-50-46}
 
 ### Jeremiah 51
+
+[Open Jeremiah 51 on its own page](/bible/versions/bsb/text/jeremiah/51/)
 
 **[1](#jeremiah-51-1)** This is what the LORD says: "Behold, I will stir up against Babylon and against the people of Leb-kamai the spirit of a destroyer. {#jeremiah-51-1}
 
@@ -42203,6 +43845,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jeremiah 52
 
+[Open Jeremiah 52 on its own page](/bible/versions/bsb/text/jeremiah/52/)
+
 **[1](#jeremiah-52-1)** Zedekiah was twenty-one years old when he became king, and he reigned in Jerusalem eleven years. His mother's name was Hamutal daughter of Jeremiah; she was from Libnah. {#jeremiah-52-1}
 
 **[2](#jeremiah-52-2)** And Zedekiah did evil in the sight of the LORD, just as Jehoiakim had done. {#jeremiah-52-2}
@@ -42273,7 +43917,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Lamentations
 
+[Open Lamentations on its own page](/bible/versions/bsb/text/lamentations/)
+
 ### Lamentations 1
+
+[Open Lamentations 1 on its own page](/bible/versions/bsb/text/lamentations/1/)
 
 **[1](#lamentations-1-1)** How lonely lies the city, once so full of people! She who was great among the nations has become a widow. The princess of the provinces has become a slave. {#lamentations-1-1}
 
@@ -42321,6 +43969,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Lamentations 2
 
+[Open Lamentations 2 on its own page](/bible/versions/bsb/text/lamentations/2/)
+
 **[1](#lamentations-2-1)** How the Lord has covered the Daughter of Zion with the cloud of His anger! He has cast the glory of Israel from heaven to earth. He has abandoned His footstool in the day of His anger. {#lamentations-2-1}
 
 **[2](#lamentations-2-2)** Without pity the Lord has swallowed up all the dwellings of Jacob. In His wrath He has demolished the fortified cities of the Daughter of Judah. He brought to the ground and defiled her kingdom and its princes. {#lamentations-2-2}
@@ -42366,6 +44016,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#lamentations-2-22)** You summoned my attackers on every side, as for the day of an appointed feast. In the day of the LORD's anger no one escaped or survived; my enemy has destroyed those I nurtured and reared. {#lamentations-2-22}
 
 ### Lamentations 3
+
+[Open Lamentations 3 on its own page](/bible/versions/bsb/text/lamentations/3/)
 
 **[1](#lamentations-3-1)** I am the man who has seen affliction under the rod of God's wrath. {#lamentations-3-1}
 
@@ -42501,6 +44153,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Lamentations 4
 
+[Open Lamentations 4 on its own page](/bible/versions/bsb/text/lamentations/4/)
+
 **[1](#lamentations-4-1)** How the gold has become tarnished, the pure gold has become dull! The gems of the temple lie scattered on every street corner. {#lamentations-4-1}
 
 **[2](#lamentations-4-2)** How the precious sons of Zion, once worth their weight in pure gold, are now esteemed as jars of clay, the work of a potter's hands! {#lamentations-4-2}
@@ -42546,6 +44200,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#lamentations-4-22)** O Daughter of Zion, your punishment is complete; He will not prolong your exile. But He will punish your iniquity, O Daughter of Edom; He will expose your sins. {#lamentations-4-22}
 
 ### Lamentations 5
+
+[Open Lamentations 5 on its own page](/bible/versions/bsb/text/lamentations/5/)
 
 **[1](#lamentations-5-1)** Remember, O LORD, what has happened to us. Look and see our disgrace! {#lamentations-5-1}
 
@@ -42593,7 +44249,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Ezekiel
 
+[Open Ezekiel on its own page](/bible/versions/bsb/text/ezekiel/)
+
 ### Ezekiel 1
+
+[Open Ezekiel 1 on its own page](/bible/versions/bsb/text/ezekiel/1/)
 
 **[1](#ezekiel-1-1)** In the thirtieth year, on the fifth day of the fourth month, while I was among the exiles by the River Kebar, the heavens opened and I saw visions of God. {#ezekiel-1-1}
 
@@ -42653,6 +44313,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 2
 
+[Open Ezekiel 2 on its own page](/bible/versions/bsb/text/ezekiel/2/)
+
 **[1](#ezekiel-2-1)** "Son of man," He said to me, "stand up on your feet and I will speak to you." {#ezekiel-2-1}
 
 **[2](#ezekiel-2-2)** And as He spoke to me, the Spirit entered me and set me on my feet, and I heard Him speaking to me. {#ezekiel-2-2}
@@ -42674,6 +44336,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#ezekiel-2-10)** which He unrolled before me. And written on the front and back of it were words of lamentation, mourning, and woe. {#ezekiel-2-10}
 
 ### Ezekiel 3
+
+[Open Ezekiel 3 on its own page](/bible/versions/bsb/text/ezekiel/3/)
 
 **[1](#ezekiel-3-1)** "Son of man," He said to me, "eat what you find here. Eat this scroll, then go and speak to the house of Israel." {#ezekiel-3-1}
 
@@ -42731,6 +44395,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 4
 
+[Open Ezekiel 4 on its own page](/bible/versions/bsb/text/ezekiel/4/)
+
 **[1](#ezekiel-4-1)** "Now you, son of man, take a brick, place it before you, and draw on it the city of Jerusalem. {#ezekiel-4-1}
 
 **[2](#ezekiel-4-2)** Then lay siege against it: Construct a siege wall, build a ramp to it, set up camps against it, and place battering rams around it on all sides. {#ezekiel-4-2}
@@ -42766,6 +44432,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#ezekiel-4-17)** So they will lack food and water; they will be appalled at the sight of one another wasting away in their iniquity. {#ezekiel-4-17}
 
 ### Ezekiel 5
+
+[Open Ezekiel 5 on its own page](/bible/versions/bsb/text/ezekiel/5/)
 
 **[1](#ezekiel-5-1)** "As for you, son of man, take a sharp sword, use it as a barber's razor, and shave your head and beard. Then take a set of scales and divide the hair. {#ezekiel-5-1}
 
@@ -42803,6 +44471,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 6
 
+[Open Ezekiel 6 on its own page](/bible/versions/bsb/text/ezekiel/6/)
+
 **[1](#ezekiel-6-1)** And the word of the LORD came to me, saying, {#ezekiel-6-1}
 
 **[2](#ezekiel-6-2)** "Son of man, set your face against the mountains of Israel and prophesy against them. {#ezekiel-6-2}
@@ -42832,6 +44502,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#ezekiel-6-14)** I will stretch out My hand against them, and wherever they live I will make the land a desolate waste, from the wilderness to Diblah. Then they will know that I am the LORD.'" {#ezekiel-6-14}
 
 ### Ezekiel 7
+
+[Open Ezekiel 7 on its own page](/bible/versions/bsb/text/ezekiel/7/)
 
 **[1](#ezekiel-7-1)** And the word of the LORD came to me, saying, {#ezekiel-7-1}
 
@@ -42889,6 +44561,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 8
 
+[Open Ezekiel 8 on its own page](/bible/versions/bsb/text/ezekiel/8/)
+
 **[1](#ezekiel-8-1)** In the sixth year, on the fifth day of the sixth month, I was sitting in my house, and the elders of Judah were sitting before me; and there the hand of the Lord GOD fell upon me. {#ezekiel-8-1}
 
 **[2](#ezekiel-8-2)** Then I looked and saw a figure like that of a man. From His waist down His appearance was like fire, and from His waist up He was as bright as the gleam of amber. {#ezekiel-8-2}
@@ -42927,6 +44601,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 9
 
+[Open Ezekiel 9 on its own page](/bible/versions/bsb/text/ezekiel/9/)
+
 **[1](#ezekiel-9-1)** Then I heard Him call out in a loud voice, saying, "Draw near, O executioners of the city, each with a weapon of destruction in hand." {#ezekiel-9-1}
 
 **[2](#ezekiel-9-2)** And I saw six men coming from the direction of the Upper Gate, which faces north, each with a weapon of slaughter in his hand. With them was another man clothed in linen who had a writing kit at his side. And they came in and stood beside the bronze altar. {#ezekiel-9-2}
@@ -42950,6 +44626,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#ezekiel-9-11)** Then the man clothed in linen with the writing kit at his side reported back, "I have done as You commanded." {#ezekiel-9-11}
 
 ### Ezekiel 10
+
+[Open Ezekiel 10 on its own page](/bible/versions/bsb/text/ezekiel/10/)
 
 **[1](#ezekiel-10-1)** And I looked and saw above the expanse, above the heads of the cherubim, the likeness of a throne of sapphire. {#ezekiel-10-1}
 
@@ -42996,6 +44674,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[22](#ezekiel-10-22)** Their faces looked like the faces I had seen by the River Kebar. Each creature went straight ahead. {#ezekiel-10-22}
 
 ### Ezekiel 11
+
+[Open Ezekiel 11 on its own page](/bible/versions/bsb/text/ezekiel/11/)
 
 **[1](#ezekiel-11-1)** Then the Spirit lifted me up and brought me to the gate of the house of the LORD that faces east. And there at the entrance of the gate were twenty-five men. Among them I saw Jaazaniah son of Azzur and Pelatiah son of Benaiah, who were leaders of the people. {#ezekiel-11-1}
 
@@ -43048,6 +44728,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#ezekiel-11-25)** I told the exiles everything the LORD had shown me. {#ezekiel-11-25}
 
 ### Ezekiel 12
+
+[Open Ezekiel 12 on its own page](/bible/versions/bsb/text/ezekiel/12/)
 
 **[1](#ezekiel-12-1)** Then the word of the LORD came to me, saying, {#ezekiel-12-1}
 
@@ -43107,6 +44789,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 13
 
+[Open Ezekiel 13 on its own page](/bible/versions/bsb/text/ezekiel/13/)
+
 **[1](#ezekiel-13-1)** Then the word of the LORD came to me, saying, {#ezekiel-13-1}
 
 **[2](#ezekiel-13-2)** "Son of man, prophesy against the prophets of Israel who are now prophesying. Tell those who prophesy out of their own imagination: Hear the word of the LORD! {#ezekiel-13-2}
@@ -43154,6 +44838,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#ezekiel-13-23)** therefore you will no longer see false visions or practice divination. I will deliver My people from your hands. Then you will know that I am the LORD." {#ezekiel-13-23}
 
 ### Ezekiel 14
+
+[Open Ezekiel 14 on its own page](/bible/versions/bsb/text/ezekiel/14/)
 
 **[1](#ezekiel-14-1)** Then some of the elders of Israel came and sat down before me. {#ezekiel-14-1}
 
@@ -43203,6 +44889,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 15
 
+[Open Ezekiel 15 on its own page](/bible/versions/bsb/text/ezekiel/15/)
+
 **[1](#ezekiel-15-1)** Then the word of the LORD came to me, saying, {#ezekiel-15-1}
 
 **[2](#ezekiel-15-2)** "Son of man, how does the wood of the vine surpass any other branch among the trees in the forest? {#ezekiel-15-2}
@@ -43220,6 +44908,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#ezekiel-15-8)** Thus I will make the land desolate, because they have acted unfaithfully,' declares the Lord GOD." {#ezekiel-15-8}
 
 ### Ezekiel 16
+
+[Open Ezekiel 16 on its own page](/bible/versions/bsb/text/ezekiel/16/)
 
 **[1](#ezekiel-16-1)** Again the word of the LORD came to me, saying, {#ezekiel-16-1}
 
@@ -43349,6 +45039,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 17
 
+[Open Ezekiel 17 on its own page](/bible/versions/bsb/text/ezekiel/17/)
+
 **[1](#ezekiel-17-1)** Now the word of the LORD came to me, saying, {#ezekiel-17-1}
 
 **[2](#ezekiel-17-2)** "Son of man, pose a riddle; speak a parable to the house of Israel {#ezekiel-17-2}
@@ -43398,6 +45090,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[24](#ezekiel-17-24)** Then all the trees of the field will know that I am the LORD. I bring the tall tree down and make the low tree tall. I dry up the green tree and make the withered tree flourish. I, the LORD, have spoken, and I have done it.'" {#ezekiel-17-24}
 
 ### Ezekiel 18
+
+[Open Ezekiel 18 on its own page](/bible/versions/bsb/text/ezekiel/18/)
 
 **[1](#ezekiel-18-1)** Then the word of the LORD came to me, saying, {#ezekiel-18-1}
 
@@ -43465,6 +45159,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 19
 
+[Open Ezekiel 19 on its own page](/bible/versions/bsb/text/ezekiel/19/)
+
 **[1](#ezekiel-19-1)** "As for you, take up a lament for the princes of Israel {#ezekiel-19-1}
 
 **[2](#ezekiel-19-2)** and say: 'What was your mother? A lioness among the lions! She lay down among the young lions; she reared her cubs. {#ezekiel-19-2}
@@ -43494,6 +45190,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#ezekiel-19-14)** Fire has gone out from its main branch and devoured its fruit; on it no strong branch remains fit for a ruler's scepter.' This is a lament and shall be used as a lament." {#ezekiel-19-14}
 
 ### Ezekiel 20
+
+[Open Ezekiel 20 on its own page](/bible/versions/bsb/text/ezekiel/20/)
 
 **[1](#ezekiel-20-1)** In the seventh year, on the tenth day of the fifth month, some of the elders of Israel came to inquire of the LORD, and they sat down before me. {#ezekiel-20-1}
 
@@ -43595,6 +45293,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 21
 
+[Open Ezekiel 21 on its own page](/bible/versions/bsb/text/ezekiel/21/)
+
 **[1](#ezekiel-21-1)** And the word of the LORD came to me, saying, {#ezekiel-21-1}
 
 **[2](#ezekiel-21-2)** "Son of man, set your face against Jerusalem and preach against the sanctuaries. Prophesy against the land of Israel {#ezekiel-21-2}
@@ -43661,6 +45361,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 22
 
+[Open Ezekiel 22 on its own page](/bible/versions/bsb/text/ezekiel/22/)
+
 **[1](#ezekiel-22-1)** Then the word of the LORD came to me, saying, {#ezekiel-22-1}
 
 **[2](#ezekiel-22-2)** "As for you, son of man, will you judge her? Will you pass judgment on the city of bloodshed? Then confront her with all her abominations {#ezekiel-22-2}
@@ -43724,6 +45426,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#ezekiel-22-31)** So I have poured out My indignation upon them and consumed them with the fire of My fury. I have brought their ways down upon their own heads, declares the Lord GOD." {#ezekiel-22-31}
 
 ### Ezekiel 23
+
+[Open Ezekiel 23 on its own page](/bible/versions/bsb/text/ezekiel/23/)
 
 **[1](#ezekiel-23-1)** Again the word of the LORD came to me, saying, {#ezekiel-23-1}
 
@@ -43825,6 +45529,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 24
 
+[Open Ezekiel 24 on its own page](/bible/versions/bsb/text/ezekiel/24/)
+
 **[1](#ezekiel-24-1)** In the ninth year, on the tenth day of the tenth month, the word of the LORD came to me, saying, {#ezekiel-24-1}
 
 **[2](#ezekiel-24-2)** "Son of man, write down today's date, for on this very day the king of Babylon has laid siege to Jerusalem. {#ezekiel-24-2}
@@ -43881,6 +45587,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 25
 
+[Open Ezekiel 25 on its own page](/bible/versions/bsb/text/ezekiel/25/)
+
 **[1](#ezekiel-25-1)** Then the word of the LORD came to me, saying, {#ezekiel-25-1}
 
 **[2](#ezekiel-25-2)** "Son of man, set your face against the Ammonites and prophesy against them. {#ezekiel-25-2}
@@ -43916,6 +45624,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#ezekiel-25-17)** I will execute great vengeance against them with furious reproof. Then they will know that I am the LORD, when I lay My vengeance upon them.'" {#ezekiel-25-17}
 
 ### Ezekiel 26
+
+[Open Ezekiel 26 on its own page](/bible/versions/bsb/text/ezekiel/26/)
 
 **[1](#ezekiel-26-1)** In the eleventh month of the twelfth year, on the first day of the month, the word of the LORD came to me, saying, {#ezekiel-26-1}
 
@@ -43960,6 +45670,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#ezekiel-26-21)** I will make you an object of horror, and you will be no more. You will be sought, but will never be found,' declares the Lord GOD." {#ezekiel-26-21}
 
 ### Ezekiel 27
+
+[Open Ezekiel 27 on its own page](/bible/versions/bsb/text/ezekiel/27/)
 
 **[1](#ezekiel-27-1)** Then the word of the LORD came to me, saying, {#ezekiel-27-1}
 
@@ -44035,6 +45747,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 28
 
+[Open Ezekiel 28 on its own page](/bible/versions/bsb/text/ezekiel/28/)
+
 **[1](#ezekiel-28-1)** And the word of the LORD came to me, saying, {#ezekiel-28-1}
 
 **[2](#ezekiel-28-2)** "Son of man, tell the ruler of Tyre that this is what the Lord GOD says: Your heart is proud, and you have said, 'I am a god; I sit in the seat of gods in the heart of the sea.' Yet you are a man and not a god, though you have regarded your heart as that of a god. {#ezekiel-28-2}
@@ -44089,6 +45803,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 29
 
+[Open Ezekiel 29 on its own page](/bible/versions/bsb/text/ezekiel/29/)
+
 **[1](#ezekiel-29-1)** In the tenth year, on the twelfth day of the tenth month, the word of the LORD came to me, saying, {#ezekiel-29-1}
 
 **[2](#ezekiel-29-2)** "Son of man, set your face against Pharaoh king of Egypt and prophesy against him and against all Egypt. {#ezekiel-29-2}
@@ -44132,6 +45848,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#ezekiel-29-21)** In that day I will cause a horn to sprout for the house of Israel, and I will open your mouth to speak among them. Then they will know that I am the LORD." {#ezekiel-29-21}
 
 ### Ezekiel 30
+
+[Open Ezekiel 30 on its own page](/bible/versions/bsb/text/ezekiel/30/)
 
 **[1](#ezekiel-30-1)** Again the word of the LORD came to me, saying, {#ezekiel-30-1}
 
@@ -44187,6 +45905,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 31
 
+[Open Ezekiel 31 on its own page](/bible/versions/bsb/text/ezekiel/31/)
+
 **[1](#ezekiel-31-1)** In the eleventh year, on the first day of the third month, the word of the LORD came to me, saying, {#ezekiel-31-1}
 
 **[2](#ezekiel-31-2)** "Son of man, say to Pharaoh king of Egypt and to his multitude: 'Who can be compared to your greatness? {#ezekiel-31-2}
@@ -44224,6 +45944,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#ezekiel-31-18)** Who then is like you in glory and greatness among the trees of Eden? You also will be brought down to the depths of the earth to be with the trees of Eden. You will lie among the uncircumcised, with those slain by the sword. This is Pharaoh and all his multitude, declares the Lord GOD.'" {#ezekiel-31-18}
 
 ### Ezekiel 32
+
+[Open Ezekiel 32 on its own page](/bible/versions/bsb/text/ezekiel/32/)
 
 **[1](#ezekiel-32-1)** In the twelfth year, on the first day of the twelfth month, the word of the LORD came to me, saying, {#ezekiel-32-1}
 
@@ -44290,6 +46012,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[32](#ezekiel-32-32)** For I will spread My terror in the land of the living, so that Pharaoh and all his multitude will be laid to rest among the uncircumcised, with those slain by the sword, declares the Lord GOD." {#ezekiel-32-32}
 
 ### Ezekiel 33
+
+[Open Ezekiel 33 on its own page](/bible/versions/bsb/text/ezekiel/33/)
 
 **[1](#ezekiel-33-1)** Again the word of the LORD came to me, saying, {#ezekiel-33-1}
 
@@ -44359,6 +46083,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 34
 
+[Open Ezekiel 34 on its own page](/bible/versions/bsb/text/ezekiel/34/)
+
 **[1](#ezekiel-34-1)** Then the word of the LORD came to me, saying, {#ezekiel-34-1}
 
 **[2](#ezekiel-34-2)** "Son of man, prophesy against the shepherds of Israel. Prophesy and tell them that this is what the Lord GOD says: 'Woe to the shepherds of Israel, who only feed themselves! Should not the shepherds feed their flock? {#ezekiel-34-2}
@@ -44423,6 +46149,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 35
 
+[Open Ezekiel 35 on its own page](/bible/versions/bsb/text/ezekiel/35/)
+
 **[1](#ezekiel-35-1)** Moreover, the word of the LORD came to me, saying, {#ezekiel-35-1}
 
 **[2](#ezekiel-35-2)** "Son of man, set your face against Mount Seir and prophesy against it, {#ezekiel-35-2}
@@ -44454,6 +46182,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#ezekiel-35-15)** As you rejoiced when the inheritance of the house of Israel became desolate, so will I do to you. You will become a desolation, O Mount Seir, and so will all of Edom. Then they will know that I am the LORD. {#ezekiel-35-15}
 
 ### Ezekiel 36
+
+[Open Ezekiel 36 on its own page](/bible/versions/bsb/text/ezekiel/36/)
 
 **[1](#ezekiel-36-1)** "And you, son of man, prophesy to the mountains of Israel and say: O mountains of Israel, hear the word of the LORD. {#ezekiel-36-1}
 
@@ -44533,6 +46263,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 37
 
+[Open Ezekiel 37 on its own page](/bible/versions/bsb/text/ezekiel/37/)
+
 **[1](#ezekiel-37-1)** The hand of the LORD was upon me, and He brought me out by His Spirit and set me down in the middle of the valley, and it was full of bones. {#ezekiel-37-1}
 
 **[2](#ezekiel-37-2)** He led me all around among them, and I saw a great many bones on the floor of the valley, and indeed, they were very dry. {#ezekiel-37-2}
@@ -44591,6 +46323,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 38
 
+[Open Ezekiel 38 on its own page](/bible/versions/bsb/text/ezekiel/38/)
+
 **[1](#ezekiel-38-1)** And the word of the LORD came to me, saying, {#ezekiel-38-1}
 
 **[2](#ezekiel-38-2)** "Son of man, set your face against Gog of the land of Magog, the chief prince of Meshech and Tubal. Prophesy against him {#ezekiel-38-2}
@@ -44638,6 +46372,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#ezekiel-38-23)** I will magnify and sanctify Myself, and will reveal Myself in the sight of many nations. Then they will know that I am the LORD. {#ezekiel-38-23}
 
 ### Ezekiel 39
+
+[Open Ezekiel 39 on its own page](/bible/versions/bsb/text/ezekiel/39/)
 
 **[1](#ezekiel-39-1)** "As for you, O son of man, prophesy against Gog and declare that this is what the Lord GOD says: Behold, I am against you, O Gog, chief prince of Meshech and Tubal. {#ezekiel-39-1}
 
@@ -44698,6 +46434,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#ezekiel-39-29)** And I will no longer hide My face from them, for I will pour out My Spirit on the house of Israel, declares the Lord GOD." {#ezekiel-39-29}
 
 ### Ezekiel 40
+
+[Open Ezekiel 40 on its own page](/bible/versions/bsb/text/ezekiel/40/)
 
 **[1](#ezekiel-40-1)** In the twenty-fifth year of our exile, at the beginning of the year, on the tenth day of the month-in the fourteenth year after Jerusalem had been struck down-on that very day the hand of the LORD was upon me, and He took me there. {#ezekiel-40-1}
 
@@ -44799,6 +46537,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 41
 
+[Open Ezekiel 41 on its own page](/bible/versions/bsb/text/ezekiel/41/)
+
 **[1](#ezekiel-41-1)** Then the man brought me into the outer sanctuary and measured the side pillars to be six cubits wide on each side. {#ezekiel-41-1}
 
 **[2](#ezekiel-41-2)** The width of the entrance was ten cubits, and the sides of the entrance were five cubits on each side. He also measured the length of the outer sanctuary to be forty cubits, and the width to be twenty cubits. {#ezekiel-41-2}
@@ -44853,6 +46593,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 42
 
+[Open Ezekiel 42 on its own page](/bible/versions/bsb/text/ezekiel/42/)
+
 **[1](#ezekiel-42-1)** Then the man led me out northward into the outer court, and he brought me to the group of chambers opposite the temple courtyard and the outer wall on the north side. {#ezekiel-42-1}
 
 **[2](#ezekiel-42-2)** The building with the door facing north was a hundred cubits long and fifty cubits wide. {#ezekiel-42-2}
@@ -44894,6 +46636,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#ezekiel-42-20)** So he measured the area on all four sides. It had a wall all around, five hundred cubits long and five hundred cubits wide, to separate the holy from the common. {#ezekiel-42-20}
 
 ### Ezekiel 43
+
+[Open Ezekiel 43 on its own page](/bible/versions/bsb/text/ezekiel/43/)
 
 **[1](#ezekiel-43-1)** Then the man brought me back to the gate that faces east, {#ezekiel-43-1}
 
@@ -44950,6 +46694,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#ezekiel-43-27)** At the end of these days, from the eighth day on, the priests are to present your burnt offerings and peace offerings on the altar. Then I will accept you, declares the Lord GOD.'" {#ezekiel-43-27}
 
 ### Ezekiel 44
+
+[Open Ezekiel 44 on its own page](/bible/versions/bsb/text/ezekiel/44/)
 
 **[1](#ezekiel-44-1)** The man then brought me back to the outer gate of the sanctuary that faced east, but it was shut. {#ezekiel-44-1}
 
@@ -45015,6 +46761,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 45
 
+[Open Ezekiel 45 on its own page](/bible/versions/bsb/text/ezekiel/45/)
+
 **[1](#ezekiel-45-1)** "When you divide the land by lot as an inheritance, you are to set aside a portion for the LORD, a holy portion of the land 25,000 cubits long and 20,000 cubits wide. This entire tract of land will be holy. {#ezekiel-45-1}
 
 **[2](#ezekiel-45-2)** Within this area there is to be a section for the sanctuary 500 cubits square, with 50 cubits around it for open land. {#ezekiel-45-2}
@@ -45067,6 +46815,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 46
 
+[Open Ezekiel 46 on its own page](/bible/versions/bsb/text/ezekiel/46/)
+
 **[1](#ezekiel-46-1)** "This is what the Lord GOD says: 'The gate of the inner court that faces east must be kept shut during the six days of work, but on the Sabbath day and on the day of the New Moon it shall be opened. {#ezekiel-46-1}
 
 **[2](#ezekiel-46-2)** The prince is to enter from the outside through the portico of the gateway and stand by the gatepost, while the priests sacrifice his burnt offerings and peace offerings. He is to bow in worship at the threshold of the gate and then depart, but the gate must not be shut until evening. {#ezekiel-46-2}
@@ -45117,6 +46867,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ezekiel 47
 
+[Open Ezekiel 47 on its own page](/bible/versions/bsb/text/ezekiel/47/)
+
 **[1](#ezekiel-47-1)** Then the man brought me back to the entrance of the temple, and I saw water flowing from under the threshold of the temple toward the east (for the temple faced east). The water was coming down from under the south side of the temple, south of the altar. {#ezekiel-47-1}
 
 **[2](#ezekiel-47-2)** Next he brought me out through the north gate and led me around the outside to the outer gate facing east, and there I saw the water trickling out from the south side. {#ezekiel-47-2}
@@ -45164,6 +46916,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#ezekiel-47-23)** In whatever tribe a foreigner dwells, you are to assign his inheritance there," declares the Lord GOD. {#ezekiel-47-23}
 
 ### Ezekiel 48
+
+[Open Ezekiel 48 on its own page](/bible/versions/bsb/text/ezekiel/48/)
 
 **[1](#ezekiel-48-1)** "Now these are the names of the tribes: At the northern frontier, Dan will have one portion bordering the road of Hethlon to Lebo-hamath and running on to Hazar-enan on the border of Damascus with Hamath to the north, and extending from the east side to the west side. {#ezekiel-48-1}
 
@@ -45237,7 +46991,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Daniel
 
+[Open Daniel on its own page](/bible/versions/bsb/text/daniel/)
+
 ### Daniel 1
+
+[Open Daniel 1 on its own page](/bible/versions/bsb/text/daniel/1/)
 
 **[1](#daniel-1-1)** In the third year of the reign of Jehoiakim king of Judah, Nebuchadnezzar king of Babylon came to Jerusalem and besieged it. {#daniel-1-1}
 
@@ -45282,6 +47040,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#daniel-1-21)** And Daniel remained there until the first year of King Cyrus. {#daniel-1-21}
 
 ### Daniel 2
+
+[Open Daniel 2 on its own page](/bible/versions/bsb/text/daniel/2/)
 
 **[1](#daniel-2-1)** In the second year of his reign, Nebuchadnezzar had dreams that troubled his spirit, and sleep escaped him. {#daniel-2-1}
 
@@ -45383,6 +47143,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Daniel 3
 
+[Open Daniel 3 on its own page](/bible/versions/bsb/text/daniel/3/)
+
 **[1](#daniel-3-1)** King Nebuchadnezzar made a golden statue sixty cubits high and six cubits wide, and he set it up on the plain of Dura in the province of Babylon. {#daniel-3-1}
 
 **[2](#daniel-3-2)** Then King Nebuchadnezzar sent word to assemble the satraps, prefects, governors, advisers, treasurers, judges, magistrates, and all the other officials of the provinces to attend the dedication of the statue he had set up. {#daniel-3-2}
@@ -45444,6 +47206,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#daniel-3-30)** Then the king promoted Shadrach, Meshach, and Abednego in the province of Babylon. {#daniel-3-30}
 
 ### Daniel 4
+
+[Open Daniel 4 on its own page](/bible/versions/bsb/text/daniel/4/)
 
 **[1](#daniel-4-1)** King Nebuchadnezzar, To the people of every nation and language who dwell in all the earth: May your prosperity be multiplied. {#daniel-4-1}
 
@@ -45521,6 +47285,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Daniel 5
 
+[Open Daniel 5 on its own page](/bible/versions/bsb/text/daniel/5/)
+
 **[1](#daniel-5-1)** Later, King Belshazzar held a great feast for a thousand of his nobles, and he drank wine with them. {#daniel-5-1}
 
 **[2](#daniel-5-2)** Under the influence of the wine, Belshazzar gave orders to bring in the gold and silver vessels that Nebuchadnezzar his father had taken from the temple in Jerusalem, so that the king could drink from them, along with his nobles, his wives, and his concubines. {#daniel-5-2}
@@ -45585,6 +47351,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Daniel 6
 
+[Open Daniel 6 on its own page](/bible/versions/bsb/text/daniel/6/)
+
 **[1](#daniel-6-1)** Now it pleased Darius to appoint 120 satraps to rule throughout the kingdom, {#daniel-6-1}
 
 **[2](#daniel-6-2)** and over them three administrators, including Daniel, to whom these satraps were accountable so that the king would not suffer loss. {#daniel-6-2}
@@ -45642,6 +47410,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#daniel-6-28)** So Daniel prospered during the reign of Darius and the reign of Cyrus the Persian. {#daniel-6-28}
 
 ### Daniel 7
+
+[Open Daniel 7 on its own page](/bible/versions/bsb/text/daniel/7/)
 
 **[1](#daniel-7-1)** In the first year of the reign of Belshazzar over Babylon, Daniel had a dream, and visions passed through his mind as he lay on his bed. He wrote down the dream, and this is the summary of his account. {#daniel-7-1}
 
@@ -45701,6 +47471,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Daniel 8
 
+[Open Daniel 8 on its own page](/bible/versions/bsb/text/daniel/8/)
+
 **[1](#daniel-8-1)** In the third year of the reign of King Belshazzar, a vision appeared to me, Daniel, subsequent to the one that had appeared to me earlier. {#daniel-8-1}
 
 **[2](#daniel-8-2)** And in the vision I saw myself in the citadel of Susa, in the province of Elam. I saw in the vision that I was beside the Ulai Canal. {#daniel-8-2}
@@ -45756,6 +47528,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#daniel-8-27)** I, Daniel, was exhausted and lay ill for days. Then I got up and went about the king's business. I was confounded by the vision; it was beyond understanding. {#daniel-8-27}
 
 ### Daniel 9
+
+[Open Daniel 9 on its own page](/bible/versions/bsb/text/daniel/9/)
 
 **[1](#daniel-9-1)** In the first year of Darius son of Xerxes, a Mede by descent, who was made ruler over the kingdom of the Chaldeans- {#daniel-9-1}
 
@@ -45813,6 +47587,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Daniel 10
 
+[Open Daniel 10 on its own page](/bible/versions/bsb/text/daniel/10/)
+
 **[1](#daniel-10-1)** In the third year of Cyrus king of Persia, a message was revealed to Daniel, who was called Belteshazzar. The message was true, and it concerned a great conflict. And the understanding of the message was given to him in a vision. {#daniel-10-1}
 
 **[2](#daniel-10-2)** In those days I, Daniel, was mourning for three full weeks. {#daniel-10-2}
@@ -45856,6 +47632,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#daniel-10-21)** But first I will tell you what is inscribed in the Book of Truth. Yet no one has the courage to support me against these, except Michael your prince. {#daniel-10-21}
 
 ### Daniel 11
+
+[Open Daniel 11 on its own page](/bible/versions/bsb/text/daniel/11/)
 
 **[1](#daniel-11-1)** "And I, in the first year of Darius the Mede, stood up to strengthen and protect him. {#daniel-11-1}
 
@@ -45949,6 +47727,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Daniel 12
 
+[Open Daniel 12 on its own page](/bible/versions/bsb/text/daniel/12/)
+
 **[1](#daniel-12-1)** "At that time Michael, the great prince who stands watch over your people, will rise up. There will be a time of distress, the likes of which will not have occurred from the beginning of nations until that time. But at that time your people-everyone whose name is found written in the book-will be delivered. {#daniel-12-1}
 
 **[2](#daniel-12-2)** And many who sleep in the dust of the earth will awake, some to everlasting life, but others to shame and everlasting contempt. {#daniel-12-2}
@@ -45977,7 +47757,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Hosea
 
+[Open Hosea on its own page](/bible/versions/bsb/text/hosea/)
+
 ### Hosea 1
+
+[Open Hosea 1 on its own page](/bible/versions/bsb/text/hosea/1/)
 
 **[1](#hosea-1-1)** This is the word of the LORD that came to Hosea son of Beeri in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and of Jeroboam son of Jehoash, king of Israel. {#hosea-1-1}
 
@@ -46002,6 +47786,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#hosea-1-11)** Then the people of Judah and of Israel will be gathered together, and they will appoint for themselves one leader, and will go up out of the land. For great will be the day of Jezreel. {#hosea-1-11}
 
 ### Hosea 2
+
+[Open Hosea 2 on its own page](/bible/versions/bsb/text/hosea/2/)
 
 **[1](#hosea-2-1)** "Say of your brothers, 'My people,' and of your sisters, 'My loved one.' {#hosea-2-1}
 
@@ -46051,6 +47837,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hosea 3
 
+[Open Hosea 3 on its own page](/bible/versions/bsb/text/hosea/3/)
+
 **[1](#hosea-3-1)** Then the LORD said to me, "Go show love to your wife again, though she is loved by another and is an adulteress. Love her as the LORD loves the Israelites, though they turn to other gods and offer raisin cakes to idols." {#hosea-3-1}
 
 **[2](#hosea-3-2)** So I bought her for fifteen shekels of silver and a homer and a lethech of barley. {#hosea-3-2}
@@ -46062,6 +47850,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[5](#hosea-3-5)** Afterward, the people of Israel will return and seek the LORD their God and David their king. They will come trembling to the LORD and to His goodness in the last days. {#hosea-3-5}
 
 ### Hosea 4
+
+[Open Hosea 4 on its own page](/bible/versions/bsb/text/hosea/4/)
 
 **[1](#hosea-4-1)** Hear the word of the LORD, O children of Israel, for the LORD has a case against the people of the land: "There is no truth, no loving devotion, and no knowledge of God in the land! {#hosea-4-1}
 
@@ -46103,6 +47893,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hosea 5
 
+[Open Hosea 5 on its own page](/bible/versions/bsb/text/hosea/5/)
+
 **[1](#hosea-5-1)** "Hear this, O priests! Take heed, O house of Israel! Give ear, O royal house! For this judgment is against you because you have been a snare at Mizpah, a net spread out on Tabor. {#hosea-5-1}
 
 **[2](#hosea-5-2)** The rebels are deep in slaughter; but I will chastise them all. {#hosea-5-2}
@@ -46135,6 +47927,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hosea 6
 
+[Open Hosea 6 on its own page](/bible/versions/bsb/text/hosea/6/)
+
 **[1](#hosea-6-1)** Come, let us return to the LORD. For He has torn us to pieces, but He will heal us; He has wounded us, but He will bind up our wounds. {#hosea-6-1}
 
 **[2](#hosea-6-2)** After two days He will revive us; on the third day He will raise us up, that we may live in His presence. {#hosea-6-2}
@@ -46158,6 +47952,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#hosea-6-11)** Also for you, O Judah, a harvest is appointed, when I restore My people from captivity. {#hosea-6-11}
 
 ### Hosea 7
+
+[Open Hosea 7 on its own page](/bible/versions/bsb/text/hosea/7/)
 
 **[1](#hosea-7-1)** When I heal Israel, the iniquity of Ephraim will be exposed, as well as the crimes of Samaria. For they practice deceit and thieves break in; bandits raid in the streets. {#hosea-7-1}
 
@@ -46193,6 +47989,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hosea 8
 
+[Open Hosea 8 on its own page](/bible/versions/bsb/text/hosea/8/)
+
 **[1](#hosea-8-1)** Put the ram's horn to your lips! An eagle looms over the house of the LORD, because the people have transgressed My covenant and rebelled against My law. {#hosea-8-1}
 
 **[2](#hosea-8-2)** Israel cries out to Me, "O our God, we know You!" {#hosea-8-2}
@@ -46222,6 +48020,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#hosea-8-14)** Israel has forgotten his Maker and built palaces; Judah has multiplied its fortified cities. But I will send fire upon their cities, and it will consume their citadels. {#hosea-8-14}
 
 ### Hosea 9
+
+[Open Hosea 9 on its own page](/bible/versions/bsb/text/hosea/9/)
 
 **[1](#hosea-9-1)** Do not rejoice, O Israel, with exultation like the nations, for you have played the harlot against your God; you have made love for hire on every threshing floor. {#hosea-9-1}
 
@@ -46259,6 +48059,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hosea 10
 
+[Open Hosea 10 on its own page](/bible/versions/bsb/text/hosea/10/)
+
 **[1](#hosea-10-1)** Israel was a luxuriant vine, yielding fruit for himself. The more his fruit increased, the more he increased the altars. The better his land produced, the better he made the sacred pillars. {#hosea-10-1}
 
 **[2](#hosea-10-2)** Their hearts are devious; now they must bear their guilt. The LORD will break down their altars and demolish their sacred pillars. {#hosea-10-2}
@@ -46291,6 +48093,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hosea 11
 
+[Open Hosea 11 on its own page](/bible/versions/bsb/text/hosea/11/)
+
 **[1](#hosea-11-1)** When Israel was a child, I loved him, and out of Egypt I called My son. {#hosea-11-1}
 
 **[2](#hosea-11-2)** But the more I called Israel, the farther they departed from Me. They sacrificed to the Baals and burned incense to carved images. {#hosea-11-2}
@@ -46316,6 +48120,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#hosea-11-12)** Ephraim surrounds Me with lies, the house of Israel with deceit; but Judah still walks with God and is faithful to the Holy One. {#hosea-11-12}
 
 ### Hosea 12
+
+[Open Hosea 12 on its own page](/bible/versions/bsb/text/hosea/12/)
 
 **[1](#hosea-12-1)** Ephraim chases the wind and pursues the east wind all day long; he multiplies lies and violence; he makes a covenant with Assyria and sends olive oil to Egypt. {#hosea-12-1}
 
@@ -46346,6 +48152,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#hosea-12-14)** Ephraim has provoked bitter anger, so his Lord will leave his bloodguilt upon him and repay him for his contempt. {#hosea-12-14}
 
 ### Hosea 13
+
+[Open Hosea 13 on its own page](/bible/versions/bsb/text/hosea/13/)
 
 **[1](#hosea-13-1)** When Ephraim spoke, there was trembling; he was exalted in Israel. But he incurred guilt through Baal, and he died. {#hosea-13-1}
 
@@ -46381,6 +48189,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hosea 14
 
+[Open Hosea 14 on its own page](/bible/versions/bsb/text/hosea/14/)
+
 **[1](#hosea-14-1)** Return, O Israel, to the LORD your God, for you have stumbled by your iniquity. {#hosea-14-1}
 
 **[2](#hosea-14-2)** Bring your confessions and return to the LORD. Say to Him: "Take away all our iniquity and receive us graciously, that we may present the fruit of our lips. {#hosea-14-2}
@@ -46401,7 +48211,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Joel
 
+[Open Joel on its own page](/bible/versions/bsb/text/joel/)
+
 ### Joel 1
+
+[Open Joel 1 on its own page](/bible/versions/bsb/text/joel/1/)
 
 **[1](#joel-1-1)** This is the word of the LORD that came to Joel son of Pethuel: {#joel-1-1}
 
@@ -46444,6 +48258,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#joel-1-20)** Even the beasts of the field pant for You, for the streams of water have dried up, and fire has consumed the open pastures. {#joel-1-20}
 
 ### Joel 2
+
+[Open Joel 2 on its own page](/bible/versions/bsb/text/joel/2/)
 
 **[1](#joel-2-1)** Blow the ram's horn in Zion; sound the alarm on My holy mountain! Let all who dwell in the land tremble, for the Day of the LORD is coming; indeed, it is near- {#joel-2-1}
 
@@ -46511,6 +48327,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Joel 3
 
+[Open Joel 3 on its own page](/bible/versions/bsb/text/joel/3/)
+
 **[1](#joel-3-1)** "Yes, in those days and at that time, when I restore Judah and Jerusalem from captivity, {#joel-3-1}
 
 **[2](#joel-3-2)** I will gather all the nations and bring them down to the Valley of Jehoshaphat. There I will enter into judgment against them concerning My people, My inheritance, Israel, whom they have scattered among the nations as they divided up My land. {#joel-3-2}
@@ -46555,7 +48373,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Amos
 
+[Open Amos on its own page](/bible/versions/bsb/text/amos/)
+
 ### Amos 1
+
+[Open Amos 1 on its own page](/bible/versions/bsb/text/amos/1/)
 
 **[1](#amos-1-1)** These are the words of Amos, who was among the sheepherders of Tekoa-what he saw concerning Israel two years before the earthquake, in the days when Uzziah was king of Judah and Jeroboam son of Jehoash was king of Israel. {#amos-1-1}
 
@@ -46588,6 +48410,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#amos-1-15)** Their king will go into exile-he and his princes together," says the LORD. {#amos-1-15}
 
 ### Amos 2
+
+[Open Amos 2 on its own page](/bible/versions/bsb/text/amos/2/)
 
 **[1](#amos-2-1)** This is what the LORD says: "For three transgressions of Moab, even four, I will not revoke My judgment, because he burned to lime the bones of Edom's king. {#amos-2-1}
 
@@ -46623,6 +48447,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Amos 3
 
+[Open Amos 3 on its own page](/bible/versions/bsb/text/amos/3/)
+
 **[1](#amos-3-1)** Hear this word that the LORD has spoken against you, O children of Israel, against the whole family that I brought up out of the land of Egypt: {#amos-3-1}
 
 **[2](#amos-3-2)** "Only you have I known from all the families of the earth; therefore I will punish you for all your iniquities." {#amos-3-2}
@@ -46655,6 +48481,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Amos 4
 
+[Open Amos 4 on its own page](/bible/versions/bsb/text/amos/4/)
+
 **[1](#amos-4-1)** Hear this word, you cows of Bashan on Mount Samaria, you women who oppress the poor and crush the needy, who say to your husbands, "Bring us more to drink." {#amos-4-1}
 
 **[2](#amos-4-2)** The Lord GOD has sworn by His holiness: "Behold, the days are coming when you will be taken away with hooks, and your posterity with fishhooks. {#amos-4-2}
@@ -46682,6 +48510,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#amos-4-13)** For behold, He who forms the mountains, who creates the wind and reveals His thoughts to man, who turns the dawn to darkness and strides on the heights of the earth-the LORD, the God of Hosts, is His name." {#amos-4-13}
 
 ### Amos 5
+
+[Open Amos 5 on its own page](/bible/versions/bsb/text/amos/5/)
 
 **[1](#amos-5-1)** Hear this word, O house of Israel, this lamentation I take up against you: {#amos-5-1}
 
@@ -46739,6 +48569,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Amos 6
 
+[Open Amos 6 on its own page](/bible/versions/bsb/text/amos/6/)
+
 **[1](#amos-6-1)** Woe to those at ease in Zion and those secure on Mount Samaria, the distinguished ones of the foremost nation, to whom the house of Israel comes. {#amos-6-1}
 
 **[2](#amos-6-2)** Cross over to Calneh and see; go from there to the great Hamath; then go down to Gath of the Philistines. Are you better than these kingdoms? Is their territory larger than yours? {#amos-6-2}
@@ -46768,6 +48600,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#amos-6-14)** For behold, I will raise up a nation against you, O house of Israel," declares the LORD, the God of Hosts, "and they will oppress you from Lebo-hamath to the Brook of the Arabah." {#amos-6-14}
 
 ### Amos 7
+
+[Open Amos 7 on its own page](/bible/versions/bsb/text/amos/7/)
 
 **[1](#amos-7-1)** This is what the Lord GOD showed me: He was preparing swarms of locusts just after the king's harvest, as the late spring crop was coming up. {#amos-7-1}
 
@@ -46805,6 +48639,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Amos 8
 
+[Open Amos 8 on its own page](/bible/versions/bsb/text/amos/8/)
+
 **[1](#amos-8-1)** This is what the Lord GOD showed me: I saw a basket of summer fruit. {#amos-8-1}
 
 **[2](#amos-8-2)** "Amos, what do you see?" He asked. "A basket of summer fruit," I replied. So the LORD said to me, "The end has come for My people Israel; I will no longer spare them." {#amos-8-2}
@@ -46834,6 +48670,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#amos-8-14)** Those who swear by the guilt of Samaria and say, 'As surely as your god lives, O Dan,' or, 'As surely as the way of Beersheba lives'-they will fall, never to rise again." {#amos-8-14}
 
 ### Amos 9
+
+[Open Amos 9 on its own page](/bible/versions/bsb/text/amos/9/)
 
 **[1](#amos-9-1)** I saw the Lord standing beside the altar, and He said: "Strike the tops of the pillars so that the thresholds shake. Topple them on the heads of all the people, and I will kill the rest with the sword. None of those who flee will get away; none of the fugitives will escape. {#amos-9-1}
 
@@ -46867,7 +48705,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Obadiah
 
+[Open Obadiah on its own page](/bible/versions/bsb/text/obadiah/)
+
 ### Obadiah 1
+
+[Open Obadiah 1 on its own page](/bible/versions/bsb/text/obadiah/1/)
 
 **[1](#obadiah-1-1)** This is the vision of Obadiah: This is what the Lord GOD says about Edom-We have heard a message from the LORD; an envoy has been sent among the nations to say, "Rise up, and let us go to battle against her!"- {#obadiah-1-1}
 
@@ -46913,7 +48755,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Jonah
 
+[Open Jonah on its own page](/bible/versions/bsb/text/jonah/)
+
 ### Jonah 1
+
+[Open Jonah 1 on its own page](/bible/versions/bsb/text/jonah/1/)
 
 **[1](#jonah-1-1)** Now the word of the LORD came to Jonah son of Amittai, saying, {#jonah-1-1}
 
@@ -46951,6 +48797,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jonah 2
 
+[Open Jonah 2 on its own page](/bible/versions/bsb/text/jonah/2/)
+
 **[1](#jonah-2-1)** From inside the fish, Jonah prayed to the LORD his God, {#jonah-2-1}
 
 **[2](#jonah-2-2)** saying: "In my distress I called to the LORD, and He answered me. From the belly of Sheol I called for help, and You heard my voice. {#jonah-2-2}
@@ -46973,6 +48821,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Jonah 3
 
+[Open Jonah 3 on its own page](/bible/versions/bsb/text/jonah/3/)
+
 **[1](#jonah-3-1)** Then the word of the LORD came to Jonah a second time: {#jonah-3-1}
 
 **[2](#jonah-3-2)** "Get up! Go to the great city of Nineveh and proclaim to it the message that I give you." {#jonah-3-2}
@@ -46994,6 +48844,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#jonah-3-10)** When God saw their actions-that they had turned from their evil ways-He relented from the disaster He had threatened to bring upon them. {#jonah-3-10}
 
 ### Jonah 4
+
+[Open Jonah 4 on its own page](/bible/versions/bsb/text/jonah/4/)
 
 **[1](#jonah-4-1)** Jonah, however, was greatly displeased, and he became angry. {#jonah-4-1}
 
@@ -47019,7 +48871,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Micah
 
+[Open Micah on its own page](/bible/versions/bsb/text/micah/)
+
 ### Micah 1
+
+[Open Micah 1 on its own page](/bible/versions/bsb/text/micah/1/)
 
 **[1](#micah-1-1)** This is the word of the LORD that came to Micah the Moreshite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah-what he saw regarding Samaria and Jerusalem: {#micah-1-1}
 
@@ -47055,6 +48911,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Micah 2
 
+[Open Micah 2 on its own page](/bible/versions/bsb/text/micah/2/)
+
 **[1](#micah-2-1)** Woe to those who devise iniquity and plot evil on their beds! At morning's light they accomplish it because the power is in their hands. {#micah-2-1}
 
 **[2](#micah-2-2)** They covet fields and seize them; they take away houses. They deprive a man of his home, a fellow man of his inheritance. {#micah-2-2}
@@ -47083,6 +48941,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Micah 3
 
+[Open Micah 3 on its own page](/bible/versions/bsb/text/micah/3/)
+
 **[1](#micah-3-1)** Then I said: "Hear now, O leaders of Jacob, you rulers of the house of Israel. Should you not know justice? {#micah-3-1}
 
 **[2](#micah-3-2)** You hate good and love evil. You tear the skin from my people and strip the flesh from their bones. {#micah-3-2}
@@ -47108,6 +48968,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#micah-3-12)** Therefore, because of you, Zion will be plowed like a field, Jerusalem will become a heap of rubble, and the temple mount a wooded ridge. {#micah-3-12}
 
 ### Micah 4
+
+[Open Micah 4 on its own page](/bible/versions/bsb/text/micah/4/)
 
 **[1](#micah-4-1)** In the last days the mountain of the house of the LORD will be established as the chief of the mountains; it will be raised above the hills, and the peoples will stream to it. {#micah-4-1}
 
@@ -47136,6 +48998,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#micah-4-13)** Rise and thresh, O Daughter of Zion, for I will give you horns of iron and hooves of bronze to break to pieces many peoples. Then you will devote their gain to the LORD, their wealth to the Lord of all the earth. {#micah-4-13}
 
 ### Micah 5
+
+[Open Micah 5 on its own page](/bible/versions/bsb/text/micah/5/)
 
 **[1](#micah-5-1)** Now, O daughter of troops, mobilize your troops; for a siege is laid against us! With a rod they will strike the cheek of the judge of Israel. {#micah-5-1}
 
@@ -47168,6 +49032,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#micah-5-15)** I will take vengeance in anger and wrath upon the nations that have not obeyed Me." {#micah-5-15}
 
 ### Micah 6
+
+[Open Micah 6 on its own page](/bible/versions/bsb/text/micah/6/)
 
 **[1](#micah-6-1)** Hear now what the LORD says: "Arise, plead your case before the mountains, and let the hills hear your voice. {#micah-6-1}
 
@@ -47202,6 +49068,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#micah-6-16)** You have kept the statutes of Omri and all the practices of Ahab's house; you have followed their counsel. Therefore I will make you a desolation, and your inhabitants an object of contempt; you will bear the scorn of the nations." {#micah-6-16}
 
 ### Micah 7
+
+[Open Micah 7 on its own page](/bible/versions/bsb/text/micah/7/)
 
 **[1](#micah-7-1)** Woe is me! For I am like one gathering summer fruit at the gleaning of the vineyard; there is no cluster to eat, no early fig that I crave. {#micah-7-1}
 
@@ -47245,7 +49113,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Nahum
 
+[Open Nahum on its own page](/bible/versions/bsb/text/nahum/)
+
 ### Nahum 1
+
+[Open Nahum 1 on its own page](/bible/versions/bsb/text/nahum/1/)
 
 **[1](#nahum-1-1)** This is the burden against Nineveh, the book of the vision of Nahum the Elkoshite: {#nahum-1-1}
 
@@ -47279,6 +49151,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Nahum 2
 
+[Open Nahum 2 on its own page](/bible/versions/bsb/text/nahum/2/)
+
 **[1](#nahum-2-1)** One who scatters advances against you, O Nineveh. Guard the fortress! Watch the road! Brace yourselves! Summon all your strength! {#nahum-2-1}
 
 **[2](#nahum-2-2)** For the LORD will restore the splendor of Jacob like the splendor of Israel, though destroyers have laid them waste and ruined the branches of their vine. {#nahum-2-2}
@@ -47306,6 +49180,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#nahum-2-13)** "Behold, I am against you," declares the LORD of Hosts. "I will send your chariots up in smoke, and the sword will devour your young lions. I will cut off your prey from the earth, and the voices of your messengers will no longer be heard." {#nahum-2-13}
 
 ### Nahum 3
+
+[Open Nahum 3 on its own page](/bible/versions/bsb/text/nahum/3/)
 
 **[1](#nahum-3-1)** Woe to the city of blood, full of lies, full of plunder, never without prey. {#nahum-3-1}
 
@@ -47347,7 +49223,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Habakkuk
 
+[Open Habakkuk on its own page](/bible/versions/bsb/text/habakkuk/)
+
 ### Habakkuk 1
+
+[Open Habakkuk 1 on its own page](/bible/versions/bsb/text/habakkuk/1/)
 
 **[1](#habakkuk-1-1)** This is the burden that Habakkuk the prophet received in a vision: {#habakkuk-1-1}
 
@@ -47384,6 +49264,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#habakkuk-1-17)** Will he, therefore, empty his net and continue to slay nations without mercy? {#habakkuk-1-17}
 
 ### Habakkuk 2
+
+[Open Habakkuk 2 on its own page](/bible/versions/bsb/text/habakkuk/2/)
 
 **[1](#habakkuk-2-1)** I will stand at my guard post and station myself on the ramparts. I will watch to see what He will say to me, and how I should answer when corrected. {#habakkuk-2-1}
 
@@ -47427,6 +49309,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Habakkuk 3
 
+[Open Habakkuk 3 on its own page](/bible/versions/bsb/text/habakkuk/3/)
+
 **[1](#habakkuk-3-1)** This is a prayer of Habakkuk the prophet, according to Shigionoth: {#habakkuk-3-1}
 
 **[2](#habakkuk-3-2)** O LORD, I have heard the report of You; I stand in awe, O LORD, of Your deeds. Revive them in these years; make them known in these years. In Your wrath, remember mercy! {#habakkuk-3-2}
@@ -47467,7 +49351,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Zephaniah
 
+[Open Zephaniah on its own page](/bible/versions/bsb/text/zephaniah/)
+
 ### Zephaniah 1
+
+[Open Zephaniah 1 on its own page](/bible/versions/bsb/text/zephaniah/1/)
 
 **[1](#zephaniah-1-1)** This is the word of the LORD that came to Zephaniah son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah son of Amon king of Judah: {#zephaniah-1-1}
 
@@ -47507,6 +49395,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Zephaniah 2
 
+[Open Zephaniah 2 on its own page](/bible/versions/bsb/text/zephaniah/2/)
+
 **[1](#zephaniah-2-1)** Gather yourselves, gather together, O shameful nation, {#zephaniah-2-1}
 
 **[2](#zephaniah-2-2)** before the decree takes effect and the day passes like chaff, before the burning anger of the LORD comes upon you, before the Day of the LORD's anger comes upon you. {#zephaniah-2-2}
@@ -47538,6 +49428,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#zephaniah-2-15)** This carefree city that dwells securely, that thinks to herself: "I am it, and there is none besides me," what a ruin she has become, a resting place for beasts. Everyone who passes by her hisses and shakes his fist. {#zephaniah-2-15}
 
 ### Zephaniah 3
+
+[Open Zephaniah 3 on its own page](/bible/versions/bsb/text/zephaniah/3/)
 
 **[1](#zephaniah-3-1)** Woe to the city of oppressors, rebellious and defiled! {#zephaniah-3-1}
 
@@ -47581,7 +49473,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Haggai
 
+[Open Haggai on its own page](/bible/versions/bsb/text/haggai/)
+
 ### Haggai 1
+
+[Open Haggai 1 on its own page](/bible/versions/bsb/text/haggai/1/)
 
 **[1](#haggai-1-1)** In the second year of the reign of Darius, on the first day of the sixth month, the word of the LORD came through Haggai the prophet to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest, stating {#haggai-1-1}
 
@@ -47614,6 +49510,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#haggai-1-15)** on the twenty-fourth day of the sixth month, in the second year of King Darius. {#haggai-1-15}
 
 ### Haggai 2
+
+[Open Haggai 2 on its own page](/bible/versions/bsb/text/haggai/2/)
 
 **[1](#haggai-2-1)** On the twenty-first day of the seventh month, the word of the LORD came through Haggai the prophet, saying: {#haggai-2-1}
 
@@ -47663,7 +49561,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Zechariah
 
+[Open Zechariah on its own page](/bible/versions/bsb/text/zechariah/)
+
 ### Zechariah 1
+
+[Open Zechariah 1 on its own page](/bible/versions/bsb/text/zechariah/1/)
 
 **[1](#zechariah-1-1)** In the eighth month of the second year of Darius, the word of the LORD came to the prophet Zechariah son of Berechiah, the son of Iddo, saying: {#zechariah-1-1}
 
@@ -47709,6 +49611,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Zechariah 2
 
+[Open Zechariah 2 on its own page](/bible/versions/bsb/text/zechariah/2/)
+
 **[1](#zechariah-2-1)** Then I lifted up my eyes and saw a man with a measuring line in his hand. {#zechariah-2-1}
 
 **[2](#zechariah-2-2)** "Where are you going?" I asked. "To measure Jerusalem," he replied, "and to determine its width and length." {#zechariah-2-2}
@@ -47737,6 +49641,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Zechariah 3
 
+[Open Zechariah 3 on its own page](/bible/versions/bsb/text/zechariah/3/)
+
 **[1](#zechariah-3-1)** Then the angel showed me Joshua the high priest standing before the angel of the LORD, with Satan standing at his right hand to accuse him. {#zechariah-3-1}
 
 **[2](#zechariah-3-2)** And the LORD said to Satan: "The LORD rebukes you, Satan! Indeed, the LORD, who has chosen Jerusalem, rebukes you! Is not this man a firebrand snatched from the fire?" {#zechariah-3-2}
@@ -47758,6 +49664,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#zechariah-3-10)** On that day, declares the LORD of Hosts, you will each invite your neighbor to sit under your own vine and fig tree.'" {#zechariah-3-10}
 
 ### Zechariah 4
+
+[Open Zechariah 4 on its own page](/bible/versions/bsb/text/zechariah/4/)
 
 **[1](#zechariah-4-1)** Then the angel who was speaking with me returned and woke me, as a man is awakened from his sleep. {#zechariah-4-1}
 
@@ -47789,6 +49697,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Zechariah 5
 
+[Open Zechariah 5 on its own page](/bible/versions/bsb/text/zechariah/5/)
+
 **[1](#zechariah-5-1)** Again I lifted up my eyes and saw before me a flying scroll. {#zechariah-5-1}
 
 **[2](#zechariah-5-2)** "What do you see?" asked the angel. "I see a flying scroll," I replied, "twenty cubits long and ten cubits wide." {#zechariah-5-2}
@@ -47812,6 +49722,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#zechariah-5-11)** "To build a house for it in the land of Shinar," he told me. "And when it is ready, the basket will be set there on its pedestal." {#zechariah-5-11}
 
 ### Zechariah 6
+
+[Open Zechariah 6 on its own page](/bible/versions/bsb/text/zechariah/6/)
 
 **[1](#zechariah-6-1)** And again I lifted up my eyes and saw four chariots coming out from between two mountains-mountains of bronze. {#zechariah-6-1}
 
@@ -47845,6 +49757,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Zechariah 7
 
+[Open Zechariah 7 on its own page](/bible/versions/bsb/text/zechariah/7/)
+
 **[1](#zechariah-7-1)** In the fourth year of King Darius, the word of the LORD came to Zechariah on the fourth day of the ninth month, the month of Chislev. {#zechariah-7-1}
 
 **[2](#zechariah-7-2)** Now the people of Bethel had sent Sharezer and Regem-melech, along with their men, to plead before the LORD {#zechariah-7-2}
@@ -47874,6 +49788,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#zechariah-7-14)** But I scattered them with a whirlwind among all the nations that they had not known, and the land was left desolate behind them so that no one could come or go. Thus they turned the pleasant land into a desolation." {#zechariah-7-14}
 
 ### Zechariah 8
+
+[Open Zechariah 8 on its own page](/bible/versions/bsb/text/zechariah/8/)
 
 **[1](#zechariah-8-1)** Again the word of the LORD of Hosts came to me, saying: {#zechariah-8-1}
 
@@ -47923,6 +49839,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Zechariah 9
 
+[Open Zechariah 9 on its own page](/bible/versions/bsb/text/zechariah/9/)
+
 **[1](#zechariah-9-1)** This is the burden of the word of the LORD against the land of Hadrach and Damascus its resting place-for the eyes of men and of all the tribes of Israel are upon the LORD- {#zechariah-9-1}
 
 **[2](#zechariah-9-2)** and also against Hamath, which borders it, as well as Tyre and Sidon, though they are very shrewd. {#zechariah-9-2}
@@ -47959,6 +49877,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Zechariah 10
 
+[Open Zechariah 10 on its own page](/bible/versions/bsb/text/zechariah/10/)
+
 **[1](#zechariah-10-1)** Ask the LORD for rain in springtime; the LORD makes the storm clouds, and He will give everyone showers of rain and crops in the field. {#zechariah-10-1}
 
 **[2](#zechariah-10-2)** For idols speak deceit and diviners see illusions; they tell false dreams and offer empty comfort. Therefore the people wander like sheep, oppressed for lack of a shepherd. {#zechariah-10-2}
@@ -47984,6 +49904,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#zechariah-10-12)** I will strengthen them in the LORD, and in His name they will walk," declares the LORD. {#zechariah-10-12}
 
 ### Zechariah 11
+
+[Open Zechariah 11 on its own page](/bible/versions/bsb/text/zechariah/11/)
 
 **[1](#zechariah-11-1)** Open your doors, O Lebanon, that the fire may consume your cedars! {#zechariah-11-1}
 
@@ -48021,6 +49943,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Zechariah 12
 
+[Open Zechariah 12 on its own page](/bible/versions/bsb/text/zechariah/12/)
+
 **[1](#zechariah-12-1)** This is the burden of the word of the LORD concerning Israel. Thus declares the LORD, who stretches out the heavens and lays the foundation of the earth, who forms the spirit of man within him: {#zechariah-12-1}
 
 **[2](#zechariah-12-2)** "Behold, I will make Jerusalem a cup of drunkenness to all the surrounding peoples. Judah will be besieged, as well as Jerusalem. {#zechariah-12-2}
@@ -48051,6 +49975,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Zechariah 13
 
+[Open Zechariah 13 on its own page](/bible/versions/bsb/text/zechariah/13/)
+
 **[1](#zechariah-13-1)** "On that day a fountain will be opened to the house of David and the people of Jerusalem, to cleanse them from sin and impurity. {#zechariah-13-1}
 
 **[2](#zechariah-13-2)** And on that day, declares the LORD of Hosts, I will erase the names of the idols from the land, and they will no longer be remembered. I will also remove the prophets and the spirit of impurity from the land. {#zechariah-13-2}
@@ -48070,6 +49996,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[9](#zechariah-13-9)** This third I will bring through the fire; I will refine them like silver and test them like gold. They will call on My name, and I will answer them. I will say, 'They are My people,' and they will say, 'The LORD is our God.'" {#zechariah-13-9}
 
 ### Zechariah 14
+
+[Open Zechariah 14 on its own page](/bible/versions/bsb/text/zechariah/14/)
 
 **[1](#zechariah-14-1)** Behold, a day of the LORD is coming when your plunder will be divided in your presence. {#zechariah-14-1}
 
@@ -48115,7 +50043,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Malachi
 
+[Open Malachi on its own page](/bible/versions/bsb/text/malachi/)
+
 ### Malachi 1
+
+[Open Malachi 1 on its own page](/bible/versions/bsb/text/malachi/1/)
 
 **[1](#malachi-1-1)** This is the burden of the word of the LORD to Israel through Malachi: {#malachi-1-1}
 
@@ -48146,6 +50078,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#malachi-1-14)** "But cursed is the deceiver who has an acceptable male in his flock and vows to give it, but sacrifices a defective animal to the Lord. For I am a great King," says the LORD of Hosts, "and My name is to be feared among the nations. {#malachi-1-14}
 
 ### Malachi 2
+
+[Open Malachi 2 on its own page](/bible/versions/bsb/text/malachi/2/)
 
 **[1](#malachi-2-1)** "And now this decree is for you, O priests: {#malachi-2-1}
 
@@ -48182,6 +50116,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#malachi-2-17)** You have wearied the LORD with your words; yet you ask, "How have we wearied Him?" By saying, "All who do evil are good in the sight of the LORD, and in them He delights," or, "Where is the God of justice?" {#malachi-2-17}
 
 ### Malachi 3
+
+[Open Malachi 3 on its own page](/bible/versions/bsb/text/malachi/3/)
 
 **[1](#malachi-3-1)** "Behold, I will send My messenger, who will prepare the way before Me. Then the Lord whom you seek will suddenly come to His temple-the Messenger of the covenant, in whom you delight-see, He is coming," says the LORD of Hosts. {#malachi-3-1}
 
@@ -48221,6 +50157,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Malachi 4
 
+[Open Malachi 4 on its own page](/bible/versions/bsb/text/malachi/4/)
+
 **[1](#malachi-4-1)** "For behold, the day is coming, burning like a furnace, when all the arrogant and every evildoer will be stubble; the day is coming when I will set them ablaze," says the LORD of Hosts. "Not a root or branch will be left to them." {#malachi-4-1}
 
 **[2](#malachi-4-2)** "But for you who fear My name, the sun of righteousness will rise with healing in its wings, and you will go out and leap like calves from the stall. {#malachi-4-2}
@@ -48235,7 +50173,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Matthew
 
+[Open Matthew on its own page](/bible/versions/bsb/text/matthew/)
+
 ### Matthew 1
+
+[Open Matthew 1 on its own page](/bible/versions/bsb/text/matthew/1/)
 
 **[1](#matthew-1-1)** This is the record of the genealogy of Jesus Christ, the son of David, the son of Abraham: {#matthew-1-1}
 
@@ -48289,6 +50231,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 2
 
+[Open Matthew 2 on its own page](/bible/versions/bsb/text/matthew/2/)
+
 **[1](#matthew-2-1)** After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem, {#matthew-2-1}
 
 **[2](#matthew-2-2)** asking, "Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him." {#matthew-2-2}
@@ -48337,6 +50281,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 3
 
+[Open Matthew 3 on its own page](/bible/versions/bsb/text/matthew/3/)
+
 **[1](#matthew-3-1)** In those days John the Baptist came, preaching in the wilderness of Judea {#matthew-3-1}
 
 **[2](#matthew-3-2)** and saying, "Repent, for the kingdom of heaven is near." {#matthew-3-2}
@@ -48372,6 +50318,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#matthew-3-17)** And a voice from heaven said, "This is My beloved Son, in whom I am well pleased!" {#matthew-3-17}
 
 ### Matthew 4
+
+[Open Matthew 4 on its own page](/bible/versions/bsb/text/matthew/4/)
 
 **[1](#matthew-4-1)** Then Jesus was led by the Spirit into the wilderness to be tempted by the devil. {#matthew-4-1}
 
@@ -48424,6 +50372,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#matthew-4-25)** The large crowds that followed Him came from Galilee, the Decapolis, Jerusalem, Judea, and beyond the Jordan. {#matthew-4-25}
 
 ### Matthew 5
+
+[Open Matthew 5 on its own page](/bible/versions/bsb/text/matthew/5/)
 
 **[1](#matthew-5-1)** When Jesus saw the crowds, He went up on the mountain and sat down. His disciples came to Him, {#matthew-5-1}
 
@@ -48523,6 +50473,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 6
 
+[Open Matthew 6 on its own page](/bible/versions/bsb/text/matthew/6/)
+
 **[1](#matthew-6-1)** "Be careful not to perform your righteous acts before men to be seen by them. If you do, you will have no reward from your Father in heaven. {#matthew-6-1}
 
 **[2](#matthew-6-2)** So when you give to the needy, do not sound a trumpet before you, as the hypocrites do in the synagogues and on the streets, to be honored by men. Truly I tell you, they already have their full reward. {#matthew-6-2}
@@ -48593,6 +50545,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 7
 
+[Open Matthew 7 on its own page](/bible/versions/bsb/text/matthew/7/)
+
 **[1](#matthew-7-1)** "Do not judge, or you will be judged. {#matthew-7-1}
 
 **[2](#matthew-7-2)** For with the same judgment you pronounce, you will be judged; and with the measure you use, it will be measured to you. {#matthew-7-2}
@@ -48652,6 +50606,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#matthew-7-29)** because He taught as one who had authority, and not as their scribes. {#matthew-7-29}
 
 ### Matthew 8
+
+[Open Matthew 8 on its own page](/bible/versions/bsb/text/matthew/8/)
 
 **[1](#matthew-8-1)** When Jesus came down from the mountain, large crowds followed Him. {#matthew-8-1}
 
@@ -48722,6 +50678,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[34](#matthew-8-34)** Then the whole town went out to meet Jesus. And when they saw Him, they begged Him to leave their region. {#matthew-8-34}
 
 ### Matthew 9
+
+[Open Matthew 9 on its own page](/bible/versions/bsb/text/matthew/9/)
 
 **[1](#matthew-9-1)** Jesus got into a boat, crossed over, and came to His own town. {#matthew-9-1}
 
@@ -48800,6 +50758,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[38](#matthew-9-38)** Ask the Lord of the harvest, therefore, to send out workers into His harvest." {#matthew-9-38}
 
 ### Matthew 10
+
+[Open Matthew 10 on its own page](/bible/versions/bsb/text/matthew/10/)
 
 **[1](#matthew-10-1)** And calling His twelve disciples to Him, Jesus gave them authority over unclean spirits, so that they could drive them out and heal every disease and sickness. {#matthew-10-1}
 
@@ -48887,6 +50847,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 11
 
+[Open Matthew 11 on its own page](/bible/versions/bsb/text/matthew/11/)
+
 **[1](#matthew-11-1)** After Jesus had finished instructing His twelve disciples, He went on from there to teach and preach in their cities. {#matthew-11-1}
 
 **[2](#matthew-11-2)** Meanwhile John heard in prison about the works of Christ, and he sent his disciples {#matthew-11-2}
@@ -48948,6 +50910,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#matthew-11-30)** For My yoke is easy and My burden is light." {#matthew-11-30}
 
 ### Matthew 12
+
+[Open Matthew 12 on its own page](/bible/versions/bsb/text/matthew/12/)
 
 **[1](#matthew-12-1)** At that time Jesus went through the grainfields on the Sabbath. His disciples were hungry and began to pick the heads of grain and eat them. {#matthew-12-1}
 
@@ -49050,6 +51014,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[50](#matthew-12-50)** For whoever does the will of My Father in heaven is My brother and sister and mother." {#matthew-12-50}
 
 ### Matthew 13
+
+[Open Matthew 13 on its own page](/bible/versions/bsb/text/matthew/13/)
 
 **[1](#matthew-13-1)** That same day Jesus went out of the house and sat by the sea. {#matthew-13-1}
 
@@ -49169,6 +51135,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 14
 
+[Open Matthew 14 on its own page](/bible/versions/bsb/text/matthew/14/)
+
 **[1](#matthew-14-1)** At that time Herod the tetrarch heard the reports about Jesus {#matthew-14-1}
 
 **[2](#matthew-14-2)** and said to his servants, "This is John the Baptist; he has risen from the dead! That is why miraculous powers are at work in him." {#matthew-14-2}
@@ -49242,6 +51210,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[36](#matthew-14-36)** and begged Him just to let them touch the fringe of His cloak. And all who touched Him were healed. {#matthew-14-36}
 
 ### Matthew 15
+
+[Open Matthew 15 on its own page](/bible/versions/bsb/text/matthew/15/)
 
 **[1](#matthew-15-1)** Then some Pharisees and scribes came to Jesus from Jerusalem and asked, {#matthew-15-1}
 
@@ -49323,6 +51293,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 16
 
+[Open Matthew 16 on its own page](/bible/versions/bsb/text/matthew/16/)
+
 **[1](#matthew-16-1)** Then the Pharisees and Sadducees came and tested Jesus by asking Him to show them a sign from heaven. {#matthew-16-1}
 
 **[2](#matthew-16-2)** But He replied, "When evening comes, you say, 'The weather will be fair, for the sky is red,' {#matthew-16-2}
@@ -49381,6 +51353,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 17
 
+[Open Matthew 17 on its own page](/bible/versions/bsb/text/matthew/17/)
+
 **[1](#matthew-17-1)** After six days Jesus took with Him Peter, James, and John the brother of James, and led them up a high mountain by themselves. {#matthew-17-1}
 
 **[2](#matthew-17-2)** There He was transfigured before them. His face shone like the sun, and His clothes became as white as the light. {#matthew-17-2}
@@ -49436,6 +51410,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#matthew-17-27)** "But so that we may not offend them, go to the sea, cast a hook, and take the first fish you catch. When you open its mouth, you will find a four-drachma coin. Take it and give it to them for My tax and yours." {#matthew-17-27}
 
 ### Matthew 18
+
+[Open Matthew 18 on its own page](/bible/versions/bsb/text/matthew/18/)
 
 **[1](#matthew-18-1)** At that time the disciples came to Jesus and asked, "Who then is the greatest in the kingdom of heaven?" {#matthew-18-1}
 
@@ -49509,6 +51485,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 19
 
+[Open Matthew 19 on its own page](/bible/versions/bsb/text/matthew/19/)
+
 **[1](#matthew-19-1)** When Jesus had finished saying these things, He left Galilee and went into the region of Judea beyond the Jordan. {#matthew-19-1}
 
 **[2](#matthew-19-2)** Large crowds followed Him, and He healed them there. {#matthew-19-2}
@@ -49570,6 +51548,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#matthew-19-30)** But many who are first will be last, and the last will be first. {#matthew-19-30}
 
 ### Matthew 20
+
+[Open Matthew 20 on its own page](/bible/versions/bsb/text/matthew/20/)
 
 **[1](#matthew-20-1)** "For the kingdom of heaven is like a landowner who went out early in the morning to hire workers for his vineyard. {#matthew-20-1}
 
@@ -49640,6 +51620,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[34](#matthew-20-34)** Moved with compassion, Jesus touched their eyes, and at once they received their sight and followed Him. {#matthew-20-34}
 
 ### Matthew 21
+
+[Open Matthew 21 on its own page](/bible/versions/bsb/text/matthew/21/)
 
 **[1](#matthew-21-1)** As they approached Jerusalem and came to Bethphage on the Mount of Olives, Jesus sent out two disciples, {#matthew-21-1}
 
@@ -49735,6 +51717,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 22
 
+[Open Matthew 22 on its own page](/bible/versions/bsb/text/matthew/22/)
+
 **[1](#matthew-22-1)** Once again, Jesus spoke to them in parables: {#matthew-22-1}
 
 **[2](#matthew-22-2)** "The kingdom of heaven is like a king who prepared a wedding banquet for his son. {#matthew-22-2}
@@ -49829,6 +51813,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 23
 
+[Open Matthew 23 on its own page](/bible/versions/bsb/text/matthew/23/)
+
 **[1](#matthew-23-1)** Then Jesus spoke to the crowds and to His disciples: {#matthew-23-1}
 
 **[2](#matthew-23-2)** "The scribes and Pharisees sit in Moses' seat. {#matthew-23-2}
@@ -49908,6 +51894,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[39](#matthew-23-39)** For I tell you that you will not see Me again until you say, 'Blessed is He who comes in the name of the Lord.'" {#matthew-23-39}
 
 ### Matthew 24
+
+[Open Matthew 24 on its own page](/bible/versions/bsb/text/matthew/24/)
 
 **[1](#matthew-24-1)** As Jesus left the temple and was walking away, His disciples came up to Him to point out its buildings. {#matthew-24-1}
 
@@ -50013,6 +52001,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 25
 
+[Open Matthew 25 on its own page](/bible/versions/bsb/text/matthew/25/)
+
 **[1](#matthew-25-1)** "At that time the kingdom of heaven will be like ten virgins who took their lamps and went out to meet the bridegroom. {#matthew-25-1}
 
 **[2](#matthew-25-2)** Five of them were foolish, and five were wise. {#matthew-25-2}
@@ -50106,6 +52096,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[46](#matthew-25-46)** And they will go away into eternal punishment, but the righteous into eternal life." {#matthew-25-46}
 
 ### Matthew 26
+
+[Open Matthew 26 on its own page](/bible/versions/bsb/text/matthew/26/)
 
 **[1](#matthew-26-1)** When Jesus had finished saying all these things, He told His disciples, {#matthew-26-1}
 
@@ -50259,6 +52251,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 27
 
+[Open Matthew 27 on its own page](/bible/versions/bsb/text/matthew/27/)
+
 **[1](#matthew-27-1)** When morning came, all the chief priests and elders of the people conspired against Jesus to put Him to death. {#matthew-27-1}
 
 **[2](#matthew-27-2)** They bound Him, led Him away, and handed Him over to Pilate the governor. {#matthew-27-2}
@@ -50393,6 +52387,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Matthew 28
 
+[Open Matthew 28 on its own page](/bible/versions/bsb/text/matthew/28/)
+
 **[1](#matthew-28-1)** After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the other Mary went to see the tomb. {#matthew-28-1}
 
 **[2](#matthew-28-2)** Suddenly there was a great earthquake, for an angel of the Lord descended from heaven, rolled away the stone, and sat on it. {#matthew-28-2}
@@ -50435,7 +52431,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Mark
 
+[Open Mark on its own page](/bible/versions/bsb/text/mark/)
+
 ### Mark 1
+
+[Open Mark 1 on its own page](/bible/versions/bsb/text/mark/1/)
 
 **[1](#mark-1-1)** This is the beginning of the gospel of Jesus Christ, the Son of God. {#mark-1-1}
 
@@ -50529,6 +52529,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Mark 2
 
+[Open Mark 2 on its own page](/bible/versions/bsb/text/mark/2/)
+
 **[1](#mark-2-1)** A few days later Jesus went back to Capernaum. And when the people heard that He was home, {#mark-2-1}
 
 **[2](#mark-2-2)** they gathered in such large numbers that there was no more room, not even outside the door, as Jesus spoke the word to them. {#mark-2-2}
@@ -50586,6 +52588,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#mark-2-28)** Therefore, the Son of Man is Lord even of the Sabbath." {#mark-2-28}
 
 ### Mark 3
+
+[Open Mark 3 on its own page](/bible/versions/bsb/text/mark/3/)
 
 **[1](#mark-3-1)** Once again Jesus entered the synagogue, and a man with a withered hand was there. {#mark-3-1}
 
@@ -50658,6 +52662,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[35](#mark-3-35)** For whoever does the will of God is My brother and sister and mother." {#mark-3-35}
 
 ### Mark 4
+
+[Open Mark 4 on its own page](/bible/versions/bsb/text/mark/4/)
 
 **[1](#mark-4-1)** Once again Jesus began to teach beside the sea, and such a large crowd gathered around Him that He got into a boat and sat in it, while all the people crowded along the shore. {#mark-4-1}
 
@@ -50742,6 +52748,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[41](#mark-4-41)** Overwhelmed with fear, they asked one another, "Who is this, that even the wind and the sea obey Him?" {#mark-4-41}
 
 ### Mark 5
+
+[Open Mark 5 on its own page](/bible/versions/bsb/text/mark/5/)
 
 **[1](#mark-5-1)** On the other side of the sea, they arrived in the region of the Gerasenes. {#mark-5-1}
 
@@ -50830,6 +52838,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[43](#mark-5-43)** Then Jesus gave strict orders that no one should know about this, and He told them to give her something to eat. {#mark-5-43}
 
 ### Mark 6
+
+[Open Mark 6 on its own page](/bible/versions/bsb/text/mark/6/)
 
 **[1](#mark-6-1)** Jesus went on from there and came to His hometown, accompanied by His disciples. {#mark-6-1}
 
@@ -50945,6 +52955,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Mark 7
 
+[Open Mark 7 on its own page](/bible/versions/bsb/text/mark/7/)
+
 **[1](#mark-7-1)** Then the Pharisees and some of the scribes who had come from Jerusalem gathered around Jesus, {#mark-7-1}
 
 **[2](#mark-7-2)** and they saw some of His disciples eating with hands that were defiled-that is, unwashed. {#mark-7-2}
@@ -51020,6 +53032,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[37](#mark-7-37)** The people were utterly astonished and said, "He has done all things well! He makes even the deaf hear and the mute speak!" {#mark-7-37}
 
 ### Mark 8
+
+[Open Mark 8 on its own page](/bible/versions/bsb/text/mark/8/)
 
 **[1](#mark-8-1)** In those days the crowd once again became very large, and they had nothing to eat. Jesus called the disciples to Him and said, {#mark-8-1}
 
@@ -51098,6 +53112,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[38](#mark-8-38)** If anyone is ashamed of Me and My words in this adulterous and sinful generation, the Son of Man will also be ashamed of him when He comes in His Father's glory with the holy angels." {#mark-8-38}
 
 ### Mark 9
+
+[Open Mark 9 on its own page](/bible/versions/bsb/text/mark/9/)
 
 **[1](#mark-9-1)** Then Jesus said to them, "Truly I tell you, there are some standing here who will not taste death before they see the kingdom of God arrive with power." {#mark-9-1}
 
@@ -51200,6 +53216,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[50](#mark-9-50)** Salt is good, but if the salt loses its saltiness, with what will you season it? Have salt among yourselves, and be at peace with one another." {#mark-9-50}
 
 ### Mark 10
+
+[Open Mark 10 on its own page](/bible/versions/bsb/text/mark/10/)
 
 **[1](#mark-10-1)** Then Jesus left that place and went into the region of Judea, beyond the Jordan. Again the crowds came to Him and He taught them, as was His custom. {#mark-10-1}
 
@@ -51307,6 +53325,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Mark 11
 
+[Open Mark 11 on its own page](/bible/versions/bsb/text/mark/11/)
+
 **[1](#mark-11-1)** As they approached Jerusalem and came to Bethphage and Bethany at the Mount of Olives, Jesus sent out two of His disciples {#mark-11-1}
 
 **[2](#mark-11-2)** and said to them, "Go into the village ahead of you, and as soon as you enter it, you will find a colt tied there, on which no one has ever sat. Untie it and bring it here. {#mark-11-2}
@@ -51374,6 +53394,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#mark-11-33)** So they answered, "We do not know." And Jesus replied, "Neither will I tell you by what authority I am doing these things." {#mark-11-33}
 
 ### Mark 12
+
+[Open Mark 12 on its own page](/bible/versions/bsb/text/mark/12/)
 
 **[1](#mark-12-1)** Then Jesus began to speak to them in parables: "A man planted a vineyard. He put a wall around it, dug a wine vat, and built a watchtower. Then he rented it out to some tenants and went away on a journey. {#mark-12-1}
 
@@ -51465,6 +53487,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Mark 13
 
+[Open Mark 13 on its own page](/bible/versions/bsb/text/mark/13/)
+
 **[1](#mark-13-1)** As Jesus was leaving the temple, one of His disciples said to Him, "Teacher, look at the magnificent stones and buildings!" {#mark-13-1}
 
 **[2](#mark-13-2)** "Do you see all these great buildings?" Jesus replied. "Not one stone here will be left on another; every one will be thrown down." {#mark-13-2}
@@ -51540,6 +53564,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[37](#mark-13-37)** And what I say to you, I say to everyone: Keep watch!" {#mark-13-37}
 
 ### Mark 14
+
+[Open Mark 14 on its own page](/bible/versions/bsb/text/mark/14/)
 
 **[1](#mark-14-1)** Now the Passover and the Feast of Unleavened Bread were two days away, and the chief priests and scribes were looking for a covert way to arrest Jesus and kill Him. {#mark-14-1}
 
@@ -51687,6 +53713,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Mark 15
 
+[Open Mark 15 on its own page](/bible/versions/bsb/text/mark/15/)
+
 **[1](#mark-15-1)** Early in the morning, the chief priests, elders, scribes, and the whole Sanhedrin devised a plan. They bound Jesus, led Him away, and handed Him over to Pilate. {#mark-15-1}
 
 **[2](#mark-15-2)** So Pilate questioned Him, "Are You the King of the Jews?" "You have said so," Jesus replied. {#mark-15-2}
@@ -51783,6 +53811,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Mark 16
 
+[Open Mark 16 on its own page](/bible/versions/bsb/text/mark/16/)
+
 **[1](#mark-16-1)** When the Sabbath was over, Mary Magdalene, Mary the mother of James, and Salome bought spices so they could go and anoint the body of Jesus. {#mark-16-1}
 
 **[2](#mark-16-2)** Very early on the first day of the week, just after sunrise, they went to the tomb. {#mark-16-2}
@@ -51825,7 +53855,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Luke
 
+[Open Luke on its own page](/bible/versions/bsb/text/luke/)
+
 ### Luke 1
+
+[Open Luke 1 on its own page](/bible/versions/bsb/text/luke/1/)
 
 **[1](#luke-1-1)** Many have undertaken to compose an account of the things that have been fulfilled among us, {#luke-1-1}
 
@@ -51989,6 +54023,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 2
 
+[Open Luke 2 on its own page](/bible/versions/bsb/text/luke/2/)
+
 **[1](#luke-2-1)** Now in those days a decree went out from Caesar Augustus that a census should be taken of the whole empire. {#luke-2-1}
 
 **[2](#luke-2-2)** This was the first census to take place while Quirinius was governor of Syria. {#luke-2-2}
@@ -52095,6 +54131,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 3
 
+[Open Luke 3 on its own page](/bible/versions/bsb/text/luke/3/)
+
 **[1](#luke-3-1)** In the fifteenth year of the reign of Tiberius Caesar, while Pontius Pilate was governor of Judea, Herod tetrarch of Galilee, his brother Philip tetrarch of Ituraea and Trachonitis, and Lysanias tetrarch of Abilene, {#luke-3-1}
 
 **[2](#luke-3-2)** during the high priesthood of Annas and Caiaphas, the word of God came to John son of Zechariah in the wilderness. {#luke-3-2}
@@ -52172,6 +54210,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[38](#luke-3-38)** the son of Enosh, the son of Seth, the son of Adam, the son of God. {#luke-3-38}
 
 ### Luke 4
+
+[Open Luke 4 on its own page](/bible/versions/bsb/text/luke/4/)
 
 **[1](#luke-4-1)** Then Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit into the wilderness, {#luke-4-1}
 
@@ -52263,6 +54303,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 5
 
+[Open Luke 5 on its own page](/bible/versions/bsb/text/luke/5/)
+
 **[1](#luke-5-1)** On one occasion, while Jesus was standing by the Lake of Gennesaret with the crowd pressing in on Him to hear the word of God, {#luke-5-1}
 
 **[2](#luke-5-2)** He saw two boats at the edge of the lake. The fishermen had left them and were washing their nets. {#luke-5-2}
@@ -52342,6 +54384,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[39](#luke-5-39)** And no one after drinking old wine wants new, for he says, 'The old is better.'" {#luke-5-39}
 
 ### Luke 6
+
+[Open Luke 6 on its own page](/bible/versions/bsb/text/luke/6/)
 
 **[1](#luke-6-1)** One Sabbath Jesus was passing through the grainfields, and His disciples began to pick the heads of grain, rub them in their hands, and eat them. {#luke-6-1}
 
@@ -52442,6 +54486,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[49](#luke-6-49)** But the one who hears My words and does not act on them is like a man who built his house on ground without a foundation. The torrent crashed against that house, and immediately it fell-and great was its destruction!" {#luke-6-49}
 
 ### Luke 7
+
+[Open Luke 7 on its own page](/bible/versions/bsb/text/luke/7/)
 
 **[1](#luke-7-1)** When Jesus had concluded His discourse in the hearing of the people, He went to Capernaum. {#luke-7-1}
 
@@ -52544,6 +54590,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[50](#luke-7-50)** And Jesus told the woman, "Your faith has saved you; go in peace." {#luke-7-50}
 
 ### Luke 8
+
+[Open Luke 8 on its own page](/bible/versions/bsb/text/luke/8/)
 
 **[1](#luke-8-1)** Soon afterward, Jesus traveled from one town and village to another, preaching and proclaiming the good news of the kingdom of God. The Twelve were with Him, {#luke-8-1}
 
@@ -52658,6 +54706,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[56](#luke-8-56)** Her parents were astounded, but Jesus ordered them not to tell anyone what had happened. {#luke-8-56}
 
 ### Luke 9
+
+[Open Luke 9 on its own page](/bible/versions/bsb/text/luke/9/)
 
 **[1](#luke-9-1)** Then Jesus called the Twelve together and gave them power and authority over all demons, and power to cure diseases. {#luke-9-1}
 
@@ -52785,6 +54835,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 10
 
+[Open Luke 10 on its own page](/bible/versions/bsb/text/luke/10/)
+
 **[1](#luke-10-1)** After this, the Lord appointed seventy-two others and sent them two by two ahead of Him to every town and place He was about to visit. {#luke-10-1}
 
 **[2](#luke-10-2)** And He told them, "The harvest is plentiful, but the workers are few. Ask the Lord of the harvest, therefore, to send out workers into His harvest. {#luke-10-2}
@@ -52870,6 +54922,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[42](#luke-10-42)** But only one thing is necessary. Mary has chosen the good portion, and it will not be taken away from her." {#luke-10-42}
 
 ### Luke 11
+
+[Open Luke 11 on its own page](/bible/versions/bsb/text/luke/11/)
 
 **[1](#luke-11-1)** One day in a place where Jesus had just finished praying, one of His disciples requested, "Lord, teach us to pray, just as John taught his disciples." {#luke-11-1}
 
@@ -52980,6 +55034,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[54](#luke-11-54)** waiting to catch Him in something He might say. {#luke-11-54}
 
 ### Luke 12
+
+[Open Luke 12 on its own page](/bible/versions/bsb/text/luke/12/)
 
 **[1](#luke-12-1)** In the meantime, a crowd of many thousands had gathered, so that they were trampling one another. Jesus began to speak first to His disciples: "Beware of the leaven of the Pharisees, which is hypocrisy. {#luke-12-1}
 
@@ -53101,6 +55157,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 13
 
+[Open Luke 13 on its own page](/bible/versions/bsb/text/luke/13/)
+
 **[1](#luke-13-1)** At that time some of those present told Jesus about the Galileans whose blood Pilate had mixed with their sacrifices. {#luke-13-1}
 
 **[2](#luke-13-2)** To this He replied, "Do you think that these Galileans were worse sinners than all the other Galileans, because they suffered this fate? {#luke-13-2}
@@ -53172,6 +55230,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[35](#luke-13-35)** Look, your house is left to you desolate. And I tell you that you will not see Me again until you say, 'Blessed is He who comes in the name of the Lord.'" {#luke-13-35}
 
 ### Luke 14
+
+[Open Luke 14 on its own page](/bible/versions/bsb/text/luke/14/)
 
 **[1](#luke-14-1)** One Sabbath, Jesus went to eat in the home of a leading Pharisee, and those in attendance were watching Him closely. {#luke-14-1}
 
@@ -53245,6 +55305,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 15
 
+[Open Luke 15 on its own page](/bible/versions/bsb/text/luke/15/)
+
 **[1](#luke-15-1)** Now all the tax collectors and sinners were gathering around to listen to Jesus. {#luke-15-1}
 
 **[2](#luke-15-2)** So the Pharisees and scribes began to grumble: "This man welcomes sinners and eats with them." {#luke-15-2}
@@ -53311,6 +55373,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 16
 
+[Open Luke 16 on its own page](/bible/versions/bsb/text/luke/16/)
+
 **[1](#luke-16-1)** Jesus also said to His disciples, "There was a rich man whose manager was accused of wasting his possessions. {#luke-16-1}
 
 **[2](#luke-16-2)** So he called him in to ask, 'What is this I hear about you? Turn in an account of your management, for you cannot be manager any longer.' {#luke-16-2}
@@ -53374,6 +55438,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[31](#luke-16-31)** Then Abraham said to him, 'If they do not listen to Moses and the prophets, they will not be persuaded even if someone rises from the dead.'" {#luke-16-31}
 
 ### Luke 17
+
+[Open Luke 17 on its own page](/bible/versions/bsb/text/luke/17/)
 
 **[1](#luke-17-1)** Jesus said to His disciples, "It is inevitable that stumbling blocks will come, but woe to the one through whom they come! {#luke-17-1}
 
@@ -53450,6 +55516,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[37](#luke-17-37)** "Where, Lord?" they asked. Jesus answered, "Wherever there is a carcass, there the vultures will gather." {#luke-17-37}
 
 ### Luke 18
+
+[Open Luke 18 on its own page](/bible/versions/bsb/text/luke/18/)
 
 **[1](#luke-18-1)** Then Jesus told them a parable about their need to pray at all times and not lose heart: {#luke-18-1}
 
@@ -53538,6 +55606,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[43](#luke-18-43)** Immediately he received his sight and followed Jesus, glorifying God. And all the people who saw this gave praise to God. {#luke-18-43}
 
 ### Luke 19
+
+[Open Luke 19 on its own page](/bible/versions/bsb/text/luke/19/)
 
 **[1](#luke-19-1)** Then Jesus entered Jericho and was passing through. {#luke-19-1}
 
@@ -53637,6 +55707,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 20
 
+[Open Luke 20 on its own page](/bible/versions/bsb/text/luke/20/)
+
 **[1](#luke-20-1)** One day as Jesus was teaching the people in the temple courts and proclaiming the gospel, the chief priests and scribes, together with the elders, came up to Him. {#luke-20-1}
 
 **[2](#luke-20-2)** "Tell us," they said, "by what authority are You doing these things, and who gave You this authority?" {#luke-20-2}
@@ -53733,6 +55805,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 21
 
+[Open Luke 21 on its own page](/bible/versions/bsb/text/luke/21/)
+
 **[1](#luke-21-1)** Then Jesus looked up and saw the rich putting their gifts into the treasury, {#luke-21-1}
 
 **[2](#luke-21-2)** and He saw a poor widow put in two small copper coins. {#luke-21-2}
@@ -53810,6 +55884,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[38](#luke-21-38)** And early in the morning all the people would come to hear Him at the temple. {#luke-21-38}
 
 ### Luke 22
+
+[Open Luke 22 on its own page](/bible/versions/bsb/text/luke/22/)
 
 **[1](#luke-22-1)** Now the Feast of Unleavened Bread, called the Passover, was approaching, {#luke-22-1}
 
@@ -53955,6 +56031,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 23
 
+[Open Luke 23 on its own page](/bible/versions/bsb/text/luke/23/)
+
 **[1](#luke-23-1)** Then the whole council rose and led Jesus away to Pilate. {#luke-23-1}
 
 **[2](#luke-23-2)** And they began to accuse Him, saying, "We found this man subverting our nation, forbidding payment of taxes to Caesar, and proclaiming Himself to be Christ, a King." {#luke-23-2}
@@ -54069,6 +56147,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Luke 24
 
+[Open Luke 24 on its own page](/bible/versions/bsb/text/luke/24/)
+
 **[1](#luke-24-1)** On the first day of the week, very early in the morning, the women came to the tomb, bringing the spices they had prepared. {#luke-24-1}
 
 **[2](#luke-24-2)** They found the stone rolled away from the tomb, {#luke-24-2}
@@ -54177,7 +56257,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## John
 
+[Open John on its own page](/bible/versions/bsb/text/john/)
+
 ### John 1
+
+[Open John 1 on its own page](/bible/versions/bsb/text/john/1/)
 
 **[1](#john-1-1)** In the beginning was the Word, and the Word was with God, and the Word was God. {#john-1-1}
 
@@ -54283,6 +56367,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 2
 
+[Open John 2 on its own page](/bible/versions/bsb/text/john/2/)
+
 **[1](#john-2-1)** On the third day a wedding took place at Cana in Galilee. Jesus' mother was there, {#john-2-1}
 
 **[2](#john-2-2)** and Jesus and His disciples had also been invited to the wedding. {#john-2-2}
@@ -54334,6 +56420,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#john-2-25)** He did not need any testimony about man, for He knew what was in a man. {#john-2-25}
 
 ### John 3
+
+[Open John 3 on its own page](/bible/versions/bsb/text/john/3/)
 
 **[1](#john-3-1)** Now there was a man of the Pharisees named Nicodemus, a leader of the Jews. {#john-3-1}
 
@@ -54408,6 +56496,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[36](#john-3-36)** Whoever believes in the Son has eternal life. Whoever rejects the Son will not see life. Instead, the wrath of God remains on him." {#john-3-36}
 
 ### John 4
+
+[Open John 4 on its own page](/bible/versions/bsb/text/john/4/)
 
 **[1](#john-4-1)** When Jesus realized that the Pharisees were aware He was gaining and baptizing more disciples than John {#john-4-1}
 
@@ -54519,6 +56609,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 5
 
+[Open John 5 on its own page](/bible/versions/bsb/text/john/5/)
+
 **[1](#john-5-1)** Some time later there was a feast of the Jews, and Jesus went up to Jerusalem. {#john-5-1}
 
 **[2](#john-5-2)** Now there is in Jerusalem near the Sheep Gate a pool with five covered colonnades, which in Hebrew is called Bethesda. {#john-5-2}
@@ -54614,6 +56706,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[47](#john-5-47)** But since you do not believe what he wrote, how will you believe what I say?" {#john-5-47}
 
 ### John 6
+
+[Open John 6 on its own page](/bible/versions/bsb/text/john/6/)
 
 **[1](#john-6-1)** After this, Jesus crossed to the other side of the Sea of Galilee (that is, the Sea of Tiberias). {#john-6-1}
 
@@ -54759,6 +56853,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 7
 
+[Open John 7 on its own page](/bible/versions/bsb/text/john/7/)
+
 **[1](#john-7-1)** After this, Jesus traveled throughout Galilee. He did not want to travel in Judea, because the Jews there were trying to kill Him. {#john-7-1}
 
 **[2](#john-7-2)** However, the Jewish Feast of Tabernacles was near. {#john-7-2}
@@ -54866,6 +56962,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[53](#john-7-53)** Then each went to his own home. {#john-7-53}
 
 ### John 8
+
+[Open John 8 on its own page](/bible/versions/bsb/text/john/8/)
 
 **[1](#john-8-1)** But Jesus went to the Mount of Olives. {#john-8-1}
 
@@ -54987,6 +57085,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 9
 
+[Open John 9 on its own page](/bible/versions/bsb/text/john/9/)
+
 **[1](#john-9-1)** Now as Jesus was passing by, He saw a man blind from birth, {#john-9-1}
 
 **[2](#john-9-2)** and His disciples asked Him, "Rabbi, who sinned, this man or his parents, that he was born blind?" {#john-9-2}
@@ -55070,6 +57170,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[41](#john-9-41)** "If you were blind," Jesus replied, "you would not be guilty of sin. But since you claim you can see, your guilt remains." {#john-9-41}
 
 ### John 10
+
+[Open John 10 on its own page](/bible/versions/bsb/text/john/10/)
 
 **[1](#john-10-1)** "Truly, truly, I tell you, whoever does not enter the sheepfold by the gate, but climbs in some other way, is a thief and a robber. {#john-10-1}
 
@@ -55156,6 +57258,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[42](#john-10-42)** And many in that place believed in Jesus. {#john-10-42}
 
 ### John 11
+
+[Open John 11 on its own page](/bible/versions/bsb/text/john/11/)
 
 **[1](#john-11-1)** At this time a man named Lazarus was sick. He lived in Bethany, the village of Mary and her sister Martha. {#john-11-1}
 
@@ -55273,6 +57377,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 12
 
+[Open John 12 on its own page](/bible/versions/bsb/text/john/12/)
+
 **[1](#john-12-1)** Six days before the Passover, Jesus came to Bethany, the hometown of Lazarus, whom He had raised from the dead. {#john-12-1}
 
 **[2](#john-12-2)** So they hosted a dinner for Jesus there. Martha served, and Lazarus was among those reclining at the table with Him. {#john-12-2}
@@ -55375,6 +57481,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 13
 
+[Open John 13 on its own page](/bible/versions/bsb/text/john/13/)
+
 **[1](#john-13-1)** It was now just before the Passover Feast, and Jesus knew that His hour had come to leave this world and return to the Father. Having loved His own who were in the world, He loved them to the very end. {#john-13-1}
 
 **[2](#john-13-2)** The evening meal was underway, and the devil had already put into the heart of Judas, the son of Simon Iscariot, to betray Jesus. {#john-13-2}
@@ -55453,6 +57561,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 14
 
+[Open John 14 on its own page](/bible/versions/bsb/text/john/14/)
+
 **[1](#john-14-1)** "Do not let your hearts be troubled. You believe in God; believe in Me as well. {#john-14-1}
 
 **[2](#john-14-2)** In My Father's house are many rooms. If it were not so, would I have told you that I am going there to prepare a place for you? {#john-14-2}
@@ -55517,6 +57627,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 15
 
+[Open John 15 on its own page](/bible/versions/bsb/text/john/15/)
+
 **[1](#john-15-1)** "I am the true vine, and My Father is the keeper of the vineyard. {#john-15-1}
 
 **[2](#john-15-2)** He cuts off every branch in Me that bears no fruit, and every branch that does bear fruit, He prunes to make it even more fruitful. {#john-15-2}
@@ -55572,6 +57684,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#john-15-27)** And you also must testify, because you have been with Me from the beginning. {#john-15-27}
 
 ### John 16
+
+[Open John 16 on its own page](/bible/versions/bsb/text/john/16/)
 
 **[1](#john-16-1)** "I have told you these things so that you will not fall away. {#john-16-1}
 
@@ -55641,6 +57755,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 17
 
+[Open John 17 on its own page](/bible/versions/bsb/text/john/17/)
+
 **[1](#john-17-1)** When Jesus had spoken these things, He lifted up His eyes to heaven and said, "Father, the hour has come. Glorify Your Son, that Your Son may glorify You. {#john-17-1}
 
 **[2](#john-17-2)** For You granted Him authority over all people, so that He may give eternal life to all those You have given Him. {#john-17-2}
@@ -55694,6 +57810,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[26](#john-17-26)** And I have made Your name known to them and will continue to make it known, so that the love You have for Me may be in them, and I in them." {#john-17-26}
 
 ### John 18
+
+[Open John 18 on its own page](/bible/versions/bsb/text/john/18/)
 
 **[1](#john-18-1)** After Jesus had spoken these words, He went out with His disciples across the Kidron Valley, where they entered a garden. {#john-18-1}
 
@@ -55776,6 +57894,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[40](#john-18-40)** "Not this man," they shouted, "but Barabbas!" (Now Barabbas was an insurrectionist.) {#john-18-40}
 
 ### John 19
+
+[Open John 19 on its own page](/bible/versions/bsb/text/john/19/)
 
 **[1](#john-19-1)** Then Pilate took Jesus and had Him flogged. {#john-19-1}
 
@@ -55863,6 +57983,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 20
 
+[Open John 20 on its own page](/bible/versions/bsb/text/john/20/)
+
 **[1](#john-20-1)** Early on the first day of the week, while it was still dark, Mary Magdalene went to the tomb and saw that the stone had been removed from the entrance. {#john-20-1}
 
 **[2](#john-20-2)** So she came running to Simon Peter and the other disciple, the one whom Jesus loved. "They have taken the Lord out of the tomb," she said, "and we do not know where they have put Him!" {#john-20-2}
@@ -55927,6 +58049,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### John 21
 
+[Open John 21 on its own page](/bible/versions/bsb/text/john/21/)
+
 **[1](#john-21-1)** Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He made Himself known in this way: {#john-21-1}
 
 **[2](#john-21-2)** Simon Peter, Thomas called Didymus, Nathanael from Cana in Galilee, the sons of Zebedee, and two other disciples were together. {#john-21-2}
@@ -55979,7 +58103,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Acts
 
+[Open Acts on its own page](/bible/versions/bsb/text/acts/)
+
 ### Acts 1
+
+[Open Acts 1 on its own page](/bible/versions/bsb/text/acts/1/)
 
 **[1](#acts-1-1)** In my first book, O Theophilus, I wrote about all that Jesus began to do and to teach, {#acts-1-1}
 
@@ -56034,6 +58162,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[26](#acts-1-26)** Then they cast lots, and the lot fell to Matthias; so he was added to the eleven apostles. {#acts-1-26}
 
 ### Acts 2
+
+[Open Acts 2 on its own page](/bible/versions/bsb/text/acts/2/)
 
 **[1](#acts-2-1)** When the day of Pentecost came, they were all together in one place. {#acts-2-1}
 
@@ -56131,6 +58261,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 3
 
+[Open Acts 3 on its own page](/bible/versions/bsb/text/acts/3/)
+
 **[1](#acts-3-1)** One afternoon Peter and John were going up to the temple at the hour of prayer, the ninth hour. {#acts-3-1}
 
 **[2](#acts-3-2)** And a man who was lame from birth was being carried to the temple gate called Beautiful, where he was put every day to beg from those entering the temple courts. {#acts-3-2}
@@ -56184,6 +58316,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[26](#acts-3-26)** When God raised up His Servant, He sent Him first to you to bless you by turning each of you from your wicked ways." {#acts-3-26}
 
 ### Acts 4
+
+[Open Acts 4 on its own page](/bible/versions/bsb/text/acts/4/)
 
 **[1](#acts-4-1)** While Peter and John were speaking to the people, the priests and the captain of the temple guard and the Sadducees came up to them, {#acts-4-1}
 
@@ -56260,6 +58394,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[37](#acts-4-37)** sold a field he owned, brought the money, and laid it at the apostles' feet. {#acts-4-37}
 
 ### Acts 5
+
+[Open Acts 5 on its own page](/bible/versions/bsb/text/acts/5/)
 
 **[1](#acts-5-1)** Now a man named Ananias, together with his wife Sapphira, also sold a piece of property. {#acts-5-1}
 
@@ -56347,6 +58483,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 6
 
+[Open Acts 6 on its own page](/bible/versions/bsb/text/acts/6/)
+
 **[1](#acts-6-1)** In those days when the disciples were increasing in number, the Grecian Jews among them began to grumble against the Hebraic Jews because their widows were being overlooked in the daily distribution of food. {#acts-6-1}
 
 **[2](#acts-6-2)** So the Twelve summoned all the disciples and said, "It is unacceptable for us to neglect the word of God in order to wait on tables. {#acts-6-2}
@@ -56378,6 +58516,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#acts-6-15)** All who were sitting in the Sanhedrin looked intently at Stephen, and they saw that his face was like the face of an angel. {#acts-6-15}
 
 ### Acts 7
+
+[Open Acts 7 on its own page](/bible/versions/bsb/text/acts/7/)
 
 **[1](#acts-7-1)** Then the high priest asked Stephen, "Are these charges true?" {#acts-7-1}
 
@@ -56501,6 +58641,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 8
 
+[Open Acts 8 on its own page](/bible/versions/bsb/text/acts/8/)
+
 **[1](#acts-8-1)** And Saul was there, giving approval to Stephen's death. On that day a great persecution broke out against the church in Jerusalem, and all except the apostles were scattered throughout Judea and Samaria. {#acts-8-1}
 
 **[2](#acts-8-2)** God-fearing men buried Stephen and mourned deeply over him. {#acts-8-2}
@@ -56582,6 +58724,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[40](#acts-8-40)** But Philip appeared at Azotus and traveled through that region, preaching the gospel in all the towns until he came to Caesarea. {#acts-8-40}
 
 ### Acts 9
+
+[Open Acts 9 on its own page](/bible/versions/bsb/text/acts/9/)
 
 **[1](#acts-9-1)** Meanwhile, Saul was still breathing out murderous threats against the disciples of the Lord. He approached the high priest {#acts-9-1}
 
@@ -56670,6 +58814,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[43](#acts-9-43)** And Peter stayed for several days in Joppa with a tanner named Simon. {#acts-9-43}
 
 ### Acts 10
+
+[Open Acts 10 on its own page](/bible/versions/bsb/text/acts/10/)
 
 **[1](#acts-10-1)** At Caesarea there was a man named Cornelius, a centurion in what was called the Italian Regiment. {#acts-10-1}
 
@@ -56769,6 +58915,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 11
 
+[Open Acts 11 on its own page](/bible/versions/bsb/text/acts/11/)
+
 **[1](#acts-11-1)** The apostles and brothers throughout Judea soon heard that the Gentiles also had received the word of God. {#acts-11-1}
 
 **[2](#acts-11-2)** So when Peter went up to Jerusalem, the circumcised believers took issue with him {#acts-11-2}
@@ -56831,6 +58979,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 12
 
+[Open Acts 12 on its own page](/bible/versions/bsb/text/acts/12/)
+
 **[1](#acts-12-1)** About that time, King Herod reached out to harm some who belonged to the church. {#acts-12-1}
 
 **[2](#acts-12-2)** He had James, the brother of John, put to death with the sword. {#acts-12-2}
@@ -56882,6 +59032,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#acts-12-25)** When Barnabas and Saul had fulfilled their mission to Jerusalem, they returned, bringing with them John, also called Mark. {#acts-12-25}
 
 ### Acts 13
+
+[Open Acts 13 on its own page](/bible/versions/bsb/text/acts/13/)
 
 **[1](#acts-13-1)** Now in the church at Antioch there were prophets and teachers: Barnabas, Simeon called Niger, Lucius of Cyrene, Manaen (who had been brought up with Herod the tetrarch), and Saul. {#acts-13-1}
 
@@ -56989,6 +59141,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 14
 
+[Open Acts 14 on its own page](/bible/versions/bsb/text/acts/14/)
+
 **[1](#acts-14-1)** At Iconium, Paul and Barnabas went as usual into the Jewish synagogue, where they spoke so well that a great number of Jews and Greeks believed. {#acts-14-1}
 
 **[2](#acts-14-2)** But the unbelieving Jews stirred up the Gentiles and poisoned their minds against the brothers. {#acts-14-2}
@@ -57046,6 +59200,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#acts-14-28)** And they spent a long time there with the disciples. {#acts-14-28}
 
 ### Acts 15
+
+[Open Acts 15 on its own page](/bible/versions/bsb/text/acts/15/)
 
 **[1](#acts-15-1)** Then some men came down from Judea and were teaching the brothers, "Unless you are circumcised according to the custom of Moses, you cannot be saved." {#acts-15-1}
 
@@ -57131,6 +59287,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 16
 
+[Open Acts 16 on its own page](/bible/versions/bsb/text/acts/16/)
+
 **[1](#acts-16-1)** Paul came to Derbe and then to Lystra, where he found a disciple named Timothy, the son of a believing Jewish woman and a Greek father. {#acts-16-1}
 
 **[2](#acts-16-2)** The brothers in Lystra and Iconium spoke well of him. {#acts-16-2}
@@ -57213,6 +59371,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 17
 
+[Open Acts 17 on its own page](/bible/versions/bsb/text/acts/17/)
+
 **[1](#acts-17-1)** When they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a Jewish synagogue. {#acts-17-1}
 
 **[2](#acts-17-2)** As was his custom, Paul went into the synagogue, and on three Sabbaths he reasoned with them from the Scriptures, {#acts-17-2}
@@ -57283,6 +59443,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 18
 
+[Open Acts 18 on its own page](/bible/versions/bsb/text/acts/18/)
+
 **[1](#acts-18-1)** After this, Paul left Athens and went to Corinth. {#acts-18-1}
 
 **[2](#acts-18-2)** There he found a Jew named Aquila, a native of Pontus, who had recently come from Italy with his wife Priscilla because Claudius had ordered all the Jews to leave Rome. Paul went to visit them, {#acts-18-2}
@@ -57340,6 +59502,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#acts-18-28)** For he powerfully refuted the Jews in public debate, proving from the Scriptures that Jesus is the Christ. {#acts-18-28}
 
 ### Acts 19
+
+[Open Acts 19 on its own page](/bible/versions/bsb/text/acts/19/)
 
 **[1](#acts-19-1)** While Apollos was at Corinth, Paul passed through the interior and came to Ephesus. There he found some disciples {#acts-19-1}
 
@@ -57425,6 +59589,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 20
 
+[Open Acts 20 on its own page](/bible/versions/bsb/text/acts/20/)
+
 **[1](#acts-20-1)** When the uproar had ended, Paul sent for the disciples. And after encouraging them, he said goodbye to them and left for Macedonia. {#acts-20-1}
 
 **[2](#acts-20-2)** After traveling through that area and speaking many words of encouragement, he arrived in Greece, {#acts-20-2}
@@ -57502,6 +59668,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[38](#acts-20-38)** They were especially grieved by his statement that they would never see his face again. Then they accompanied him to the ship. {#acts-20-38}
 
 ### Acts 21
+
+[Open Acts 21 on its own page](/bible/versions/bsb/text/acts/21/)
 
 **[1](#acts-21-1)** After we had torn ourselves away from them, we sailed directly to Cos, and the next day on to Rhodes, and from there to Patara. {#acts-21-1}
 
@@ -57585,6 +59753,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 22
 
+[Open Acts 22 on its own page](/bible/versions/bsb/text/acts/22/)
+
 **[1](#acts-22-1)** "Brothers and fathers, listen now to my defense before you." {#acts-22-1}
 
 **[2](#acts-22-2)** When they heard him speak to them in Hebrew, they became even more silent. Then Paul declared, {#acts-22-2}
@@ -57646,6 +59816,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[30](#acts-22-30)** The next day the commander, wanting to learn the real reason Paul was accused by the Jews, released him and ordered the chief priests and the whole Sanhedrin to assemble. Then he brought Paul down and had him stand before them. {#acts-22-30}
 
 ### Acts 23
+
+[Open Acts 23 on its own page](/bible/versions/bsb/text/acts/23/)
 
 **[1](#acts-23-1)** Paul looked directly at the Sanhedrin and said, "Brothers, I have conducted myself before God in all good conscience to this day." {#acts-23-1}
 
@@ -57719,6 +59891,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 24
 
+[Open Acts 24 on its own page](/bible/versions/bsb/text/acts/24/)
+
 **[1](#acts-24-1)** Five days later the high priest Ananias came down with some elders and a lawyer named Tertullus, who presented to the governor their case against Paul. {#acts-24-1}
 
 **[2](#acts-24-2)** When Paul had been called in, Tertullus opened the prosecution: "Because of you, we have enjoyed a lasting peace, and your foresight has brought improvements to this nation. {#acts-24-2}
@@ -57775,6 +59949,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 25
 
+[Open Acts 25 on its own page](/bible/versions/bsb/text/acts/25/)
+
 **[1](#acts-25-1)** Three days after his arrival in the province, Festus went up from Caesarea to Jerusalem, {#acts-25-1}
 
 **[2](#acts-25-2)** where the chief priests and Jewish leaders presented their case against Paul. They urged Festus {#acts-25-2}
@@ -57830,6 +60006,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#acts-25-27)** For it seems unreasonable to me to send on a prisoner without specifying the charges against him." {#acts-25-27}
 
 ### Acts 26
+
+[Open Acts 26 on its own page](/bible/versions/bsb/text/acts/26/)
 
 **[1](#acts-26-1)** Agrippa said to Paul, "You have permission to speak for yourself." Then Paul stretched out his hand and began his defense: {#acts-26-1}
 
@@ -57896,6 +60074,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[32](#acts-26-32)** And Agrippa said to Festus, "This man could have been released if he had not appealed to Caesar." {#acts-26-32}
 
 ### Acts 27
+
+[Open Acts 27 on its own page](/bible/versions/bsb/text/acts/27/)
 
 **[1](#acts-27-1)** When it was decided that we would sail for Italy, Paul and some other prisoners were handed over to a centurion named Julius, who belonged to the Imperial Regiment. {#acts-27-1}
 
@@ -57987,6 +60167,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Acts 28
 
+[Open Acts 28 on its own page](/bible/versions/bsb/text/acts/28/)
+
 **[1](#acts-28-1)** Once we were safely ashore, we learned that the island was called Malta. {#acts-28-1}
 
 **[2](#acts-28-2)** The islanders showed us extraordinary kindness. They kindled a fire and welcomed all of us because it was raining and cold. {#acts-28-2}
@@ -58051,7 +60233,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Romans
 
+[Open Romans on its own page](/bible/versions/bsb/text/romans/)
+
 ### Romans 1
+
+[Open Romans 1 on its own page](/bible/versions/bsb/text/romans/1/)
 
 **[1](#romans-1-1)** Paul, a servant of Christ Jesus, called to be an apostle, and set apart for the gospel of God- {#romans-1-1}
 
@@ -58119,6 +60305,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Romans 2
 
+[Open Romans 2 on its own page](/bible/versions/bsb/text/romans/2/)
+
 **[1](#romans-2-1)** You, therefore, have no excuse, you who pass judgment on another. For on whatever grounds you judge the other, you are condemning yourself, because you who pass judgment do the same things. {#romans-2-1}
 
 **[2](#romans-2-2)** And we know that God's judgment against those who do such things is based on truth. {#romans-2-2}
@@ -58178,6 +60366,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#romans-2-29)** No, a man is a Jew because he is one inwardly, and circumcision is a matter of the heart, by the Spirit, not by the written code. Such a man's praise does not come from men, but from God. {#romans-2-29}
 
 ### Romans 3
+
+[Open Romans 3 on its own page](/bible/versions/bsb/text/romans/3/)
 
 **[1](#romans-3-1)** What, then, is the advantage of being a Jew? Or what is the value of circumcision? {#romans-3-1}
 
@@ -58243,6 +60433,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Romans 4
 
+[Open Romans 4 on its own page](/bible/versions/bsb/text/romans/4/)
+
 **[1](#romans-4-1)** What then shall we say that Abraham, our forefather, has discovered? {#romans-4-1}
 
 **[2](#romans-4-2)** If Abraham was indeed justified by works, he had something to boast about, but not before God. {#romans-4-2}
@@ -58295,6 +60487,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Romans 5
 
+[Open Romans 5 on its own page](/bible/versions/bsb/text/romans/5/)
+
 **[1](#romans-5-1)** Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ, {#romans-5-1}
 
 **[2](#romans-5-2)** through whom we have gained access by faith into this grace in which we stand. And we rejoice in the hope of the glory of God. {#romans-5-2}
@@ -58338,6 +60532,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#romans-5-21)** so that, just as sin reigned in death, so also grace might reign through righteousness to bring eternal life through Jesus Christ our Lord. {#romans-5-21}
 
 ### Romans 6
+
+[Open Romans 6 on its own page](/bible/versions/bsb/text/romans/6/)
 
 **[1](#romans-6-1)** What then shall we say? Shall we continue in sin so that grace may increase? {#romans-6-1}
 
@@ -58386,6 +60582,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#romans-6-23)** For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord. {#romans-6-23}
 
 ### Romans 7
+
+[Open Romans 7 on its own page](/bible/versions/bsb/text/romans/7/)
 
 **[1](#romans-7-1)** Do you not know, brothers (for I am speaking to those who know the law), that the law has authority over a man only as long as he lives? {#romans-7-1}
 
@@ -58438,6 +60636,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[25](#romans-7-25)** Thanks be to God, through Jesus Christ our Lord! So then, with my mind I serve the law of God, but with my flesh I serve the law of sin. {#romans-7-25}
 
 ### Romans 8
+
+[Open Romans 8 on its own page](/bible/versions/bsb/text/romans/8/)
 
 **[1](#romans-8-1)** Therefore, there is now no condemnation for those who are in Christ Jesus. {#romans-8-1}
 
@@ -58519,6 +60719,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Romans 9
 
+[Open Romans 9 on its own page](/bible/versions/bsb/text/romans/9/)
+
 **[1](#romans-9-1)** I speak the truth in Christ; I am not lying, as confirmed by my conscience in the Holy Spirit. {#romans-9-1}
 
 **[2](#romans-9-2)** I have deep sorrow and unceasing anguish in my heart. {#romans-9-2}
@@ -58587,6 +60789,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Romans 10
 
+[Open Romans 10 on its own page](/bible/versions/bsb/text/romans/10/)
+
 **[1](#romans-10-1)** Brothers, my heart's desire and prayer to God for the Israelites is for their salvation. {#romans-10-1}
 
 **[2](#romans-10-2)** For I testify about them that they are zealous for God, but not on the basis of knowledge. {#romans-10-2}
@@ -58630,6 +60834,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#romans-10-21)** But as for Israel he says: "All day long I have held out My hands to a disobedient and obstinate people." {#romans-10-21}
 
 ### Romans 11
+
+[Open Romans 11 on its own page](/bible/versions/bsb/text/romans/11/)
 
 **[1](#romans-11-1)** I ask then, did God reject His people? Certainly not! I am an Israelite myself, a descendant of Abraham, from the tribe of Benjamin. {#romans-11-1}
 
@@ -58705,6 +60911,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Romans 12
 
+[Open Romans 12 on its own page](/bible/versions/bsb/text/romans/12/)
+
 **[1](#romans-12-1)** Therefore I urge you, brothers, on account of God's mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship. {#romans-12-1}
 
 **[2](#romans-12-2)** Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God. {#romans-12-2}
@@ -58749,6 +60957,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Romans 13
 
+[Open Romans 13 on its own page](/bible/versions/bsb/text/romans/13/)
+
 **[1](#romans-13-1)** Everyone must submit himself to the governing authorities, for there is no authority except that which is from God. The authorities that exist have been appointed by God. {#romans-13-1}
 
 **[2](#romans-13-2)** Consequently, whoever resists authority is opposing what God has set in place, and those who do so will bring judgment on themselves. {#romans-13-2}
@@ -58778,6 +60988,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#romans-13-14)** Instead, clothe yourselves with the Lord Jesus Christ, and make no provision for the desires of the flesh. {#romans-13-14}
 
 ### Romans 14
+
+[Open Romans 14 on its own page](/bible/versions/bsb/text/romans/14/)
 
 **[1](#romans-14-1)** Accept him whose faith is weak, without passing judgment on his opinions. {#romans-14-1}
 
@@ -58826,6 +61038,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#romans-14-23)** But the one who has doubts is condemned if he eats, because his eating is not from faith; and everything that is not from faith is sin. {#romans-14-23}
 
 ### Romans 15
+
+[Open Romans 15 on its own page](/bible/versions/bsb/text/romans/15/)
 
 **[1](#romans-15-1)** We who are strong ought to bear with the shortcomings of the weak and not to please ourselves. {#romans-15-1}
 
@@ -58895,6 +61109,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Romans 16
 
+[Open Romans 16 on its own page](/bible/versions/bsb/text/romans/16/)
+
 **[1](#romans-16-1)** I commend to you our sister Phoebe, a servant of the church in Cenchrea. {#romans-16-1}
 
 **[2](#romans-16-2)** Welcome her in the Lord in a manner worthy of the saints, and assist her with anything she may need from you. For she has been a great help to many people, including me. {#romans-16-2}
@@ -58951,7 +61167,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 1 Corinthians
 
+[Open 1 Corinthians on its own page](/bible/versions/bsb/text/1-corinthians/)
+
 ### 1 Corinthians 1
+
+[Open 1 Corinthians 1 on its own page](/bible/versions/bsb/text/1-corinthians/1/)
 
 **[1](#1-corinthians-1-1)** Paul, called to be an apostle of Christ Jesus by the will of God, and our brother Sosthenes, {#1-corinthians-1-1}
 
@@ -59017,6 +61237,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Corinthians 2
 
+[Open 1 Corinthians 2 on its own page](/bible/versions/bsb/text/1-corinthians/2/)
+
 **[1](#1-corinthians-2-1)** When I came to you, brothers, I did not come with eloquence or wisdom as I proclaimed to you the testimony about God. {#1-corinthians-2-1}
 
 **[2](#1-corinthians-2-2)** For I resolved to know nothing while I was with you except Jesus Christ and Him crucified. {#1-corinthians-2-2}
@@ -59050,6 +61272,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#1-corinthians-2-16)** "For who has known the mind of the Lord, so as to instruct Him?" But we have the mind of Christ. {#1-corinthians-2-16}
 
 ### 1 Corinthians 3
+
+[Open 1 Corinthians 3 on its own page](/bible/versions/bsb/text/1-corinthians/3/)
 
 **[1](#1-corinthians-3-1)** Brothers, I could not address you as spiritual, but as worldly-as infants in Christ. {#1-corinthians-3-1}
 
@@ -59099,6 +61323,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Corinthians 4
 
+[Open 1 Corinthians 4 on its own page](/bible/versions/bsb/text/1-corinthians/4/)
+
 **[1](#1-corinthians-4-1)** So then, men ought to regard us as servants of Christ and stewards of the mysteries of God. {#1-corinthians-4-1}
 
 **[2](#1-corinthians-4-2)** Now it is required of stewards that they be found faithful. {#1-corinthians-4-2}
@@ -59143,6 +61369,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Corinthians 5
 
+[Open 1 Corinthians 5 on its own page](/bible/versions/bsb/text/1-corinthians/5/)
+
 **[1](#1-corinthians-5-1)** It is actually reported that there is sexual immorality among you, and of a kind that is intolerable even among pagans: A man has his father's wife. {#1-corinthians-5-1}
 
 **[2](#1-corinthians-5-2)** And you are proud! Shouldn't you rather have been stricken with grief and have removed from your fellowship the man who did this? {#1-corinthians-5-2}
@@ -59170,6 +61398,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#1-corinthians-5-13)** God will judge those outside. "Expel the wicked man from among you." {#1-corinthians-5-13}
 
 ### 1 Corinthians 6
+
+[Open 1 Corinthians 6 on its own page](/bible/versions/bsb/text/1-corinthians/6/)
 
 **[1](#1-corinthians-6-1)** If any of you has a grievance against another, how dare he go to law before the unrighteous instead of before the saints! {#1-corinthians-6-1}
 
@@ -59212,6 +61442,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#1-corinthians-6-20)** you were bought at a price. Therefore glorify God with your body. {#1-corinthians-6-20}
 
 ### 1 Corinthians 7
+
+[Open 1 Corinthians 7 on its own page](/bible/versions/bsb/text/1-corinthians/7/)
 
 **[1](#1-corinthians-7-1)** Now for the matters you wrote about: It is good to abstain from sexual relations. {#1-corinthians-7-1}
 
@@ -59295,6 +61527,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Corinthians 8
 
+[Open 1 Corinthians 8 on its own page](/bible/versions/bsb/text/1-corinthians/8/)
+
 **[1](#1-corinthians-8-1)** Now about food sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up. {#1-corinthians-8-1}
 
 **[2](#1-corinthians-8-2)** The one who thinks he knows something does not yet know as he ought to know. {#1-corinthians-8-2}
@@ -59322,6 +61556,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#1-corinthians-8-13)** Therefore, if what I eat causes my brother to stumble, I will never eat meat again, so that I will not cause him to stumble. {#1-corinthians-8-13}
 
 ### 1 Corinthians 9
+
+[Open 1 Corinthians 9 on its own page](/bible/versions/bsb/text/1-corinthians/9/)
 
 **[1](#1-corinthians-9-1)** Am I not free? Am I not an apostle? Have I not seen Jesus our Lord? Are you yourselves not my workmanship in the Lord? {#1-corinthians-9-1}
 
@@ -59378,6 +61614,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#1-corinthians-9-27)** No, I discipline my body and make it my slave, so that after I have preached to others, I myself will not be disqualified. {#1-corinthians-9-27}
 
 ### 1 Corinthians 10
+
+[Open 1 Corinthians 10 on its own page](/bible/versions/bsb/text/1-corinthians/10/)
 
 **[1](#1-corinthians-10-1)** I do not want you to be unaware, brothers, that our forefathers were all under the cloud, and that they all passed through the sea. {#1-corinthians-10-1}
 
@@ -59446,6 +61684,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[33](#1-corinthians-10-33)** as I also try to please everyone in all I do. For I am not seeking my own good, but the good of many, that they may be saved. {#1-corinthians-10-33}
 
 ### 1 Corinthians 11
+
+[Open 1 Corinthians 11 on its own page](/bible/versions/bsb/text/1-corinthians/11/)
 
 **[1](#1-corinthians-11-1)** You are to imitate me, just as I imitate Christ. {#1-corinthians-11-1}
 
@@ -59517,6 +61757,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Corinthians 12
 
+[Open 1 Corinthians 12 on its own page](/bible/versions/bsb/text/1-corinthians/12/)
+
 **[1](#1-corinthians-12-1)** Now about spiritual gifts, brothers, I do not want you to be uninformed. {#1-corinthians-12-1}
 
 **[2](#1-corinthians-12-2)** You know that when you were pagans, you were influenced and led astray to mute idols. {#1-corinthians-12-2}
@@ -59581,6 +61823,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Corinthians 13
 
+[Open 1 Corinthians 13 on its own page](/bible/versions/bsb/text/1-corinthians/13/)
+
 **[1](#1-corinthians-13-1)** If I speak in the tongues of men and of angels, but have not love, I am only a ringing gong or a clanging cymbal. {#1-corinthians-13-1}
 
 **[2](#1-corinthians-13-2)** If I have the gift of prophecy and can fathom all mysteries and all knowledge, and if I have absolute faith so as to move mountains, but have not love, I am nothing. {#1-corinthians-13-2}
@@ -59608,6 +61852,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#1-corinthians-13-13)** And now these three remain: faith, hope, and love; but the greatest of these is love. {#1-corinthians-13-13}
 
 ### 1 Corinthians 14
+
+[Open 1 Corinthians 14 on its own page](/bible/versions/bsb/text/1-corinthians/14/)
 
 **[1](#1-corinthians-14-1)** Earnestly pursue love and eagerly desire spiritual gifts, especially the gift of prophecy. {#1-corinthians-14-1}
 
@@ -59690,6 +61936,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[40](#1-corinthians-14-40)** But everything must be done in a proper and orderly manner. {#1-corinthians-14-40}
 
 ### 1 Corinthians 15
+
+[Open 1 Corinthians 15 on its own page](/bible/versions/bsb/text/1-corinthians/15/)
 
 **[1](#1-corinthians-15-1)** Now, brothers, I want to remind you of the gospel I preached to you, which you received, and in which you stand firm. {#1-corinthians-15-1}
 
@@ -59809,6 +62057,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Corinthians 16
 
+[Open 1 Corinthians 16 on its own page](/bible/versions/bsb/text/1-corinthians/16/)
+
 **[1](#1-corinthians-16-1)** Now about the collection for the saints, you are to do as I directed the churches of Galatia: {#1-corinthians-16-1}
 
 **[2](#1-corinthians-16-2)** On the first day of every week, each of you should set aside a portion of his income, saving it up, so that when I come no collections will be needed. {#1-corinthians-16-2}
@@ -59859,7 +62109,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 2 Corinthians
 
+[Open 2 Corinthians on its own page](/bible/versions/bsb/text/2-corinthians/)
+
 ### 2 Corinthians 1
+
+[Open 2 Corinthians 1 on its own page](/bible/versions/bsb/text/2-corinthians/1/)
 
 **[1](#2-corinthians-1-1)** Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother, To the church of God in Corinth, together with all the saints throughout Achaia: {#2-corinthians-1-1}
 
@@ -59911,6 +62165,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Corinthians 2
 
+[Open 2 Corinthians 2 on its own page](/bible/versions/bsb/text/2-corinthians/2/)
+
 **[1](#2-corinthians-2-1)** So I made up my mind not to make another painful visit to you. {#2-corinthians-2-1}
 
 **[2](#2-corinthians-2-2)** For if I grieve you, who is left to cheer me but those whom I have grieved? {#2-corinthians-2-2}
@@ -59946,6 +62202,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#2-corinthians-2-17)** For we are not like so many others, who peddle the word of God for profit. On the contrary, in Christ we speak before God with sincerity, as men sent from God. {#2-corinthians-2-17}
 
 ### 2 Corinthians 3
+
+[Open 2 Corinthians 3 on its own page](/bible/versions/bsb/text/2-corinthians/3/)
 
 **[1](#2-corinthians-3-1)** Are we beginning to commend ourselves again? Or do we need, like some people, letters of recommendation to you or from you? {#2-corinthians-3-1}
 
@@ -59985,6 +62243,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Corinthians 4
 
+[Open 2 Corinthians 4 on its own page](/bible/versions/bsb/text/2-corinthians/4/)
+
 **[1](#2-corinthians-4-1)** Therefore, since God in His mercy has given us this ministry, we do not lose heart. {#2-corinthians-4-1}
 
 **[2](#2-corinthians-4-2)** Instead, we have renounced secret and shameful ways. We do not practice deceit, nor do we distort the word of God. On the contrary, by open proclamation of the truth, we commend ourselves to every man's conscience in the sight of God. {#2-corinthians-4-2}
@@ -60022,6 +62282,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#2-corinthians-4-18)** So we fix our eyes not on what is seen, but on what is unseen. For what is seen is temporary, but what is unseen is eternal. {#2-corinthians-4-18}
 
 ### 2 Corinthians 5
+
+[Open 2 Corinthians 5 on its own page](/bible/versions/bsb/text/2-corinthians/5/)
 
 **[1](#2-corinthians-5-1)** Now we know that if the earthly tent we live in is dismantled, we have a building from God, an eternal house in heaven, not built by human hands. {#2-corinthians-5-1}
 
@@ -60067,6 +62329,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Corinthians 6
 
+[Open 2 Corinthians 6 on its own page](/bible/versions/bsb/text/2-corinthians/6/)
+
 **[1](#2-corinthians-6-1)** As God's fellow workers, then, we urge you not to receive God's grace in vain. {#2-corinthians-6-1}
 
 **[2](#2-corinthians-6-2)** For He says: "In the time of favor I heard you, and in the day of salvation I helped you." Behold, now is the time of favor; now is the day of salvation! {#2-corinthians-6-2}
@@ -60105,6 +62369,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Corinthians 7
 
+[Open 2 Corinthians 7 on its own page](/bible/versions/bsb/text/2-corinthians/7/)
+
 **[1](#2-corinthians-7-1)** Therefore, beloved, since we have these promises, let us cleanse ourselves from everything that defiles body and spirit, perfecting holiness in the fear of God. {#2-corinthians-7-1}
 
 **[2](#2-corinthians-7-2)** Make room for us in your hearts. We have wronged no one, we have corrupted no one, we have exploited no one. {#2-corinthians-7-2}
@@ -60138,6 +62404,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#2-corinthians-7-16)** I rejoice that I can have complete confidence in you. {#2-corinthians-7-16}
 
 ### 2 Corinthians 8
+
+[Open 2 Corinthians 8 on its own page](/bible/versions/bsb/text/2-corinthians/8/)
 
 **[1](#2-corinthians-8-1)** Now, brothers, we want you to know about the grace that God has given the churches of Macedonia. {#2-corinthians-8-1}
 
@@ -60189,6 +62457,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Corinthians 9
 
+[Open 2 Corinthians 9 on its own page](/bible/versions/bsb/text/2-corinthians/9/)
+
 **[1](#2-corinthians-9-1)** Now about the service to the saints, there is no need for me to write to you. {#2-corinthians-9-1}
 
 **[2](#2-corinthians-9-2)** For I know your eagerness to help, and I have been boasting to the Macedonians that since last year you in Achaia were prepared to give. And your zeal has stirred most of them to do likewise. {#2-corinthians-9-2}
@@ -60220,6 +62490,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#2-corinthians-9-15)** Thanks be to God for His indescribable gift! {#2-corinthians-9-15}
 
 ### 2 Corinthians 10
+
+[Open 2 Corinthians 10 on its own page](/bible/versions/bsb/text/2-corinthians/10/)
 
 **[1](#2-corinthians-10-1)** Now by the mildness and gentleness of Christ, I appeal to you-I, Paul, who am humble when face to face with you, but bold when away. {#2-corinthians-10-1}
 
@@ -60258,6 +62530,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#2-corinthians-10-18)** For it is not the one who commends himself who is approved, but the one whom the Lord commends. {#2-corinthians-10-18}
 
 ### 2 Corinthians 11
+
+[Open 2 Corinthians 11 on its own page](/bible/versions/bsb/text/2-corinthians/11/)
 
 **[1](#2-corinthians-11-1)** I hope you will bear with a little of my foolishness, but you are already doing that. {#2-corinthians-11-1}
 
@@ -60327,6 +62601,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Corinthians 12
 
+[Open 2 Corinthians 12 on its own page](/bible/versions/bsb/text/2-corinthians/12/)
+
 **[1](#2-corinthians-12-1)** I must go on boasting. Although there is nothing to gain, I will go on to visions and revelations from the Lord. {#2-corinthians-12-1}
 
 **[2](#2-corinthians-12-2)** I know a man in Christ who fourteen years ago was caught up to the third heaven. Whether it was in the body or out of it I do not know, but God knows. {#2-corinthians-12-2}
@@ -60371,6 +62647,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Corinthians 13
 
+[Open 2 Corinthians 13 on its own page](/bible/versions/bsb/text/2-corinthians/13/)
+
 **[1](#2-corinthians-13-1)** This is the third time I am coming to you. "Every matter must be established by the testimony of two or three witnesses." {#2-corinthians-13-1}
 
 **[2](#2-corinthians-13-2)** I already warned you the second time I was with you. So now in my absence I warn those who sinned earlier and everyone else: If I return, I will not spare anyone, {#2-corinthians-13-2}
@@ -60401,7 +62679,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Galatians
 
+[Open Galatians on its own page](/bible/versions/bsb/text/galatians/)
+
 ### Galatians 1
+
+[Open Galatians 1 on its own page](/bible/versions/bsb/text/galatians/1/)
 
 **[1](#galatians-1-1)** Paul, an apostle-sent not from men nor by man, but by Jesus Christ and God the Father, who raised Him from the dead- {#galatians-1-1}
 
@@ -60453,6 +62735,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Galatians 2
 
+[Open Galatians 2 on its own page](/bible/versions/bsb/text/galatians/2/)
+
 **[1](#galatians-2-1)** Fourteen years later I went up again to Jerusalem, accompanied by Barnabas. I took Titus along also. {#galatians-2-1}
 
 **[2](#galatians-2-2)** I went in response to a revelation and set before them the gospel that I preach among the Gentiles. But I spoke privately to those recognized as leaders, for fear that I was running or had already run in vain. {#galatians-2-2}
@@ -60496,6 +62780,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#galatians-2-21)** I do not set aside the grace of God. For if righteousness comes through the law, Christ died for nothing. {#galatians-2-21}
 
 ### Galatians 3
+
+[Open Galatians 3 on its own page](/bible/versions/bsb/text/galatians/3/)
 
 **[1](#galatians-3-1)** O foolish Galatians! Who has bewitched you? Before your very eyes Jesus Christ was clearly portrayed as crucified. {#galatians-3-1}
 
@@ -60556,6 +62842,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[29](#galatians-3-29)** And if you belong to Christ, then you are Abraham's seed and heirs according to the promise. {#galatians-3-29}
 
 ### Galatians 4
+
+[Open Galatians 4 on its own page](/bible/versions/bsb/text/galatians/4/)
 
 **[1](#galatians-4-1)** What I am saying is that as long as the heir is a child, he is no different from a slave, although he is the owner of everything. {#galatians-4-1}
 
@@ -60621,6 +62909,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Galatians 5
 
+[Open Galatians 5 on its own page](/bible/versions/bsb/text/galatians/5/)
+
 **[1](#galatians-5-1)** It is for freedom that Christ has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery. {#galatians-5-1}
 
 **[2](#galatians-5-2)** Take notice: I, Paul, tell you that if you let yourselves be circumcised, Christ will be of no value to you at all. {#galatians-5-2}
@@ -60675,6 +62965,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Galatians 6
 
+[Open Galatians 6 on its own page](/bible/versions/bsb/text/galatians/6/)
+
 **[1](#galatians-6-1)** Brothers, if someone is caught in a trespass, you who are spiritual should restore him with a spirit of gentleness. But watch yourself, or you also may be tempted. {#galatians-6-1}
 
 **[2](#galatians-6-2)** Carry one another's burdens, and in this way you will fulfill the law of Christ. {#galatians-6-2}
@@ -60713,7 +63005,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Ephesians
 
+[Open Ephesians on its own page](/bible/versions/bsb/text/ephesians/)
+
 ### Ephesians 1
+
+[Open Ephesians 1 on its own page](/bible/versions/bsb/text/ephesians/1/)
 
 **[1](#ephesians-1-1)** Paul, an apostle of Christ Jesus by the will of God, To the saints in Ephesus, the faithful in Christ Jesus: {#ephesians-1-1}
 
@@ -60763,6 +63059,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ephesians 2
 
+[Open Ephesians 2 on its own page](/bible/versions/bsb/text/ephesians/2/)
+
 **[1](#ephesians-2-1)** And you were dead in your trespasses and sins, {#ephesians-2-1}
 
 **[2](#ephesians-2-2)** in which you used to walk when you conformed to the ways of this world and of the ruler of the power of the air, the spirit who is now at work in the sons of disobedience. {#ephesians-2-2}
@@ -60809,6 +63107,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ephesians 3
 
+[Open Ephesians 3 on its own page](/bible/versions/bsb/text/ephesians/3/)
+
 **[1](#ephesians-3-1)** For this reason I, Paul, the prisoner of Christ Jesus for the sake of you Gentiles... {#ephesians-3-1}
 
 **[2](#ephesians-3-2)** Surely you have heard about the stewardship of God's grace that was given to me for you, {#ephesians-3-2}
@@ -60852,6 +63152,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#ephesians-3-21)** to Him be the glory in the church and in Christ Jesus throughout all generations, forever and ever. Amen. {#ephesians-3-21}
 
 ### Ephesians 4
+
+[Open Ephesians 4 on its own page](/bible/versions/bsb/text/ephesians/4/)
 
 **[1](#ephesians-4-1)** As a prisoner in the Lord, then, I urge you to walk in a manner worthy of the calling you have received: {#ephesians-4-1}
 
@@ -60918,6 +63220,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[32](#ephesians-4-32)** Be kind and tenderhearted to one another, forgiving each other just as in Christ God forgave you. {#ephesians-4-32}
 
 ### Ephesians 5
+
+[Open Ephesians 5 on its own page](/bible/versions/bsb/text/ephesians/5/)
 
 **[1](#ephesians-5-1)** Be imitators of God, therefore, as beloved children, {#ephesians-5-1}
 
@@ -60987,6 +63291,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Ephesians 6
 
+[Open Ephesians 6 on its own page](/bible/versions/bsb/text/ephesians/6/)
+
 **[1](#ephesians-6-1)** Children, obey your parents in the Lord, for this is right. {#ephesians-6-1}
 
 **[2](#ephesians-6-2)** "Honor your father and mother" (which is the first commandment with a promise), {#ephesians-6-2}
@@ -61037,7 +63343,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Philippians
 
+[Open Philippians on its own page](/bible/versions/bsb/text/philippians/)
+
 ### Philippians 1
+
+[Open Philippians 1 on its own page](/bible/versions/bsb/text/philippians/1/)
 
 **[1](#philippians-1-1)** Paul and Timothy, servants of Christ Jesus, To all the saints in Christ Jesus at Philippi, together with the overseers and deacons: {#philippians-1-1}
 
@@ -61101,6 +63411,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Philippians 2
 
+[Open Philippians 2 on its own page](/bible/versions/bsb/text/philippians/2/)
+
 **[1](#philippians-2-1)** Therefore if you have any encouragement in Christ, if any comfort from His love, if any fellowship with the Spirit, if any affection and compassion, {#philippians-2-1}
 
 **[2](#philippians-2-2)** then make my joy complete by being like-minded, having the same love, being united in spirit and purpose. {#philippians-2-2}
@@ -61163,6 +63475,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Philippians 3
 
+[Open Philippians 3 on its own page](/bible/versions/bsb/text/philippians/3/)
+
 **[1](#philippians-3-1)** Finally, my brothers, rejoice in the Lord. It is no trouble for me to write the same things to you again, and it is a safeguard for you. {#philippians-3-1}
 
 **[2](#philippians-3-2)** Watch out for those dogs, those workers of evil, those mutilators of the flesh! {#philippians-3-2}
@@ -61206,6 +63520,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#philippians-3-21)** who, by the power that enables Him to subject all things to Himself, will transform our lowly bodies to be like His glorious body. {#philippians-3-21}
 
 ### Philippians 4
+
+[Open Philippians 4 on its own page](/bible/versions/bsb/text/philippians/4/)
 
 **[1](#philippians-4-1)** Therefore, my brothers, whom I love and long for, my joy and crown, that is how you must stand firm in the Lord, my beloved. {#philippians-4-1}
 
@@ -61255,7 +63571,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Colossians
 
+[Open Colossians on its own page](/bible/versions/bsb/text/colossians/)
+
 ### Colossians 1
+
+[Open Colossians 1 on its own page](/bible/versions/bsb/text/colossians/1/)
 
 **[1](#colossians-1-1)** Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother, {#colossians-1-1}
 
@@ -61317,6 +63637,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Colossians 2
 
+[Open Colossians 2 on its own page](/bible/versions/bsb/text/colossians/2/)
+
 **[1](#colossians-2-1)** For I want you to know how much I am struggling for you and for those at Laodicea, and for all who have not met me face to face, {#colossians-2-1}
 
 **[2](#colossians-2-2)** that they may be encouraged in heart, knit together in love, and filled with the full riches of complete understanding, so that they may know the mystery of God, namely Christ, {#colossians-2-2}
@@ -61364,6 +63686,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[23](#colossians-2-23)** Such restrictions indeed have an appearance of wisdom, with their self-prescribed worship, their false humility, and their harsh treatment of the body; but they are of no value against the indulgence of the flesh. {#colossians-2-23}
 
 ### Colossians 3
+
+[Open Colossians 3 on its own page](/bible/versions/bsb/text/colossians/3/)
 
 **[1](#colossians-3-1)** Therefore, since you have been raised with Christ, strive for the things above, where Christ is seated at the right hand of God. {#colossians-3-1}
 
@@ -61417,6 +63741,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Colossians 4
 
+[Open Colossians 4 on its own page](/bible/versions/bsb/text/colossians/4/)
+
 **[1](#colossians-4-1)** Masters, supply your slaves with what is right and fair, since you know that you also have a Master in heaven. {#colossians-4-1}
 
 **[2](#colossians-4-2)** Devote yourselves to prayer, being watchful and thankful, {#colossians-4-2}
@@ -61455,7 +63781,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 1 Thessalonians
 
+[Open 1 Thessalonians on its own page](/bible/versions/bsb/text/1-thessalonians/)
+
 ### 1 Thessalonians 1
+
+[Open 1 Thessalonians 1 on its own page](/bible/versions/bsb/text/1-thessalonians/1/)
 
 **[1](#1-thessalonians-1-1)** Paul, Silvanus, and Timothy, To the church of the Thessalonians in God the Father and the Lord Jesus Christ: Grace and peace to you. {#1-thessalonians-1-1}
 
@@ -61478,6 +63808,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#1-thessalonians-1-10)** and to await His Son from heaven, whom He raised from the dead-Jesus our deliverer from the coming wrath. {#1-thessalonians-1-10}
 
 ### 1 Thessalonians 2
+
+[Open 1 Thessalonians 2 on its own page](/bible/versions/bsb/text/1-thessalonians/2/)
 
 **[1](#1-thessalonians-2-1)** You yourselves know, brothers, that our visit to you was not in vain. {#1-thessalonians-2-1}
 
@@ -61521,6 +63853,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Thessalonians 3
 
+[Open 1 Thessalonians 3 on its own page](/bible/versions/bsb/text/1-thessalonians/3/)
+
 **[1](#1-thessalonians-3-1)** So when we could bear it no longer, we were willing to be left on our own in Athens. {#1-thessalonians-3-1}
 
 **[2](#1-thessalonians-3-2)** We sent Timothy, our brother and fellow worker for God in the gospel of Christ, to strengthen and encourage you in your faith, {#1-thessalonians-3-2}
@@ -61548,6 +63882,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#1-thessalonians-3-13)** so that He may establish your hearts in blamelessness and holiness before our God and Father at the coming of our Lord Jesus with all His saints. Amen. {#1-thessalonians-3-13}
 
 ### 1 Thessalonians 4
+
+[Open 1 Thessalonians 4 on its own page](/bible/versions/bsb/text/1-thessalonians/4/)
 
 **[1](#1-thessalonians-4-1)** Finally, brothers, we ask and encourage you in the Lord Jesus to live in a way that is pleasing to God, just as you have received from us. This is how you already live, so you should do so all the more. {#1-thessalonians-4-1}
 
@@ -61586,6 +63922,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#1-thessalonians-4-18)** Therefore encourage one another with these words. {#1-thessalonians-4-18}
 
 ### 1 Thessalonians 5
+
+[Open 1 Thessalonians 5 on its own page](/bible/versions/bsb/text/1-thessalonians/5/)
 
 **[1](#1-thessalonians-5-1)** Now about the times and seasons, brothers, we do not need to write to you. {#1-thessalonians-5-1}
 
@@ -61645,7 +63983,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 2 Thessalonians
 
+[Open 2 Thessalonians on its own page](/bible/versions/bsb/text/2-thessalonians/)
+
 ### 2 Thessalonians 1
+
+[Open 2 Thessalonians 1 on its own page](/bible/versions/bsb/text/2-thessalonians/1/)
 
 **[1](#2-thessalonians-1-1)** Paul, Silvanus, and Timothy, To the church of the Thessalonians in God our Father and the Lord Jesus Christ: {#2-thessalonians-1-1}
 
@@ -61672,6 +64014,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[12](#2-thessalonians-1-12)** so that the name of our Lord Jesus will be glorified in you, and you in Him, according to the grace of our God and of the Lord Jesus Christ. {#2-thessalonians-1-12}
 
 ### 2 Thessalonians 2
+
+[Open 2 Thessalonians 2 on its own page](/bible/versions/bsb/text/2-thessalonians/2/)
 
 **[1](#2-thessalonians-2-1)** Now concerning the coming of our Lord Jesus Christ and our being gathered together to Him, we ask you, brothers, {#2-thessalonians-2-1}
 
@@ -61708,6 +64052,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#2-thessalonians-2-17)** encourage your hearts and strengthen you in every good word and deed. {#2-thessalonians-2-17}
 
 ### 2 Thessalonians 3
+
+[Open 2 Thessalonians 3 on its own page](/bible/versions/bsb/text/2-thessalonians/3/)
 
 **[1](#2-thessalonians-3-1)** Finally, brothers, pray for us, that the word of the Lord may spread quickly and be held in honor, just as it was with you. {#2-thessalonians-3-1}
 
@@ -61747,7 +64093,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 1 Timothy
 
+[Open 1 Timothy on its own page](/bible/versions/bsb/text/1-timothy/)
+
 ### 1 Timothy 1
+
+[Open 1 Timothy 1 on its own page](/bible/versions/bsb/text/1-timothy/1/)
 
 **[1](#1-timothy-1-1)** Paul, an apostle of Christ Jesus by the command of God our Savior and of Christ Jesus our hope, {#1-timothy-1-1}
 
@@ -61791,6 +64141,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Timothy 2
 
+[Open 1 Timothy 2 on its own page](/bible/versions/bsb/text/1-timothy/2/)
+
 **[1](#1-timothy-2-1)** First of all, then, I urge that petitions, prayers, intercessions, and thanksgiving be offered for everyone- {#1-timothy-2-1}
 
 **[2](#1-timothy-2-2)** for kings and all those in authority-so that we may lead tranquil and quiet lives in all godliness and dignity. {#1-timothy-2-2}
@@ -61822,6 +64174,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#1-timothy-2-15)** Women, however, will be saved through childbearing, if they continue in faith, love, and holiness, with self-control. {#1-timothy-2-15}
 
 ### 1 Timothy 3
+
+[Open 1 Timothy 3 on its own page](/bible/versions/bsb/text/1-timothy/3/)
 
 **[1](#1-timothy-3-1)** This is a trustworthy saying: If anyone aspires to be an overseer, he desires a noble task. {#1-timothy-3-1}
 
@@ -61857,6 +64211,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Timothy 4
 
+[Open 1 Timothy 4 on its own page](/bible/versions/bsb/text/1-timothy/4/)
+
 **[1](#1-timothy-4-1)** Now the Spirit expressly states that in later times some will abandon the faith to follow deceitful spirits and the teachings of demons, {#1-timothy-4-1}
 
 **[2](#1-timothy-4-2)** influenced by the hypocrisy of liars, whose consciences are seared with a hot iron. {#1-timothy-4-2}
@@ -61890,6 +64246,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[16](#1-timothy-4-16)** Pay close attention to your life and to your teaching. Persevere in these things, for by so doing you will save both yourself and those who hear you. {#1-timothy-4-16}
 
 ### 1 Timothy 5
+
+[Open 1 Timothy 5 on its own page](/bible/versions/bsb/text/1-timothy/5/)
 
 **[1](#1-timothy-5-1)** Do not rebuke an older man, but appeal to him as to a father. Treat younger men as brothers, {#1-timothy-5-1}
 
@@ -61943,6 +64301,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Timothy 6
 
+[Open 1 Timothy 6 on its own page](/bible/versions/bsb/text/1-timothy/6/)
+
 **[1](#1-timothy-6-1)** All who are under the yoke of slavery should regard their masters as fully worthy of honor, so that God's name and our teaching will not be discredited. {#1-timothy-6-1}
 
 **[2](#1-timothy-6-2)** Those who have believing masters should not show disrespect because they are brothers, but should serve them all the more, since those receiving their good service are beloved believers. Teach and encourage these principles. {#1-timothy-6-2}
@@ -61987,7 +64347,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 2 Timothy
 
+[Open 2 Timothy on its own page](/bible/versions/bsb/text/2-timothy/)
+
 ### 2 Timothy 1
+
+[Open 2 Timothy 1 on its own page](/bible/versions/bsb/text/2-timothy/1/)
 
 **[1](#2-timothy-1-1)** Paul, an apostle of Christ Jesus by the will of God, according to the promise of life in Christ Jesus, {#2-timothy-1-1}
 
@@ -62026,6 +64390,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#2-timothy-1-18)** May the Lord grant Onesiphorus His mercy on that day. You know very well how much he ministered to me in Ephesus. {#2-timothy-1-18}
 
 ### 2 Timothy 2
+
+[Open 2 Timothy 2 on its own page](/bible/versions/bsb/text/2-timothy/2/)
 
 **[1](#2-timothy-2-1)** You therefore, my child, be strong in the grace that is in Christ Jesus. {#2-timothy-2-1}
 
@@ -62081,6 +64447,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Timothy 3
 
+[Open 2 Timothy 3 on its own page](/bible/versions/bsb/text/2-timothy/3/)
+
 **[1](#2-timothy-3-1)** But understand this: In the last days terrible times will come. {#2-timothy-3-1}
 
 **[2](#2-timothy-3-2)** For men will be lovers of themselves, lovers of money, boastful, arrogant, abusive, disobedient to their parents, ungrateful, unholy, {#2-timothy-3-2}
@@ -62116,6 +64484,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#2-timothy-3-17)** so that the man of God may be complete, fully equipped for every good work. {#2-timothy-3-17}
 
 ### 2 Timothy 4
+
+[Open 2 Timothy 4 on its own page](/bible/versions/bsb/text/2-timothy/4/)
 
 **[1](#2-timothy-4-1)** I charge you in the presence of God and of Christ Jesus, who will judge the living and the dead, and in view of His appearing and His kingdom: {#2-timothy-4-1}
 
@@ -62163,7 +64533,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Titus
 
+[Open Titus on its own page](/bible/versions/bsb/text/titus/)
+
 ### Titus 1
+
+[Open Titus 1 on its own page](/bible/versions/bsb/text/titus/1/)
 
 **[1](#titus-1-1)** Paul, a servant of God and an apostle of Jesus Christ for the faith of God's elect and their knowledge of the truth that leads to godliness, {#titus-1-1}
 
@@ -62199,6 +64573,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Titus 2
 
+[Open Titus 2 on its own page](/bible/versions/bsb/text/titus/2/)
+
 **[1](#titus-2-1)** But as for you, speak the things that are consistent with sound doctrine. {#titus-2-1}
 
 **[2](#titus-2-2)** Older men are to be temperate, dignified, self-controlled, and sound in faith, love, and perseverance. {#titus-2-2}
@@ -62230,6 +64606,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#titus-2-15)** Speak these things as you encourage and rebuke with all authority. Let no one despise you. {#titus-2-15}
 
 ### Titus 3
+
+[Open Titus 3 on its own page](/bible/versions/bsb/text/titus/3/)
 
 **[1](#titus-3-1)** Remind the believers to submit to rulers and authorities, to be obedient and ready for every good work, {#titus-3-1}
 
@@ -62263,7 +64641,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Philemon
 
+[Open Philemon on its own page](/bible/versions/bsb/text/philemon/)
+
 ### Philemon 1
+
+[Open Philemon 1 on its own page](/bible/versions/bsb/text/philemon/1/)
 
 **[1](#philemon-1-1)** Paul, a prisoner of Christ Jesus, and Timothy our brother, To Philemon our beloved fellow worker, {#philemon-1-1}
 
@@ -62317,7 +64699,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Hebrews
 
+[Open Hebrews on its own page](/bible/versions/bsb/text/hebrews/)
+
 ### Hebrews 1
+
+[Open Hebrews 1 on its own page](/bible/versions/bsb/text/hebrews/1/)
 
 **[1](#hebrews-1-1)** On many past occasions and in many different ways, God spoke to our fathers through the prophets. {#hebrews-1-1}
 
@@ -62348,6 +64734,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#hebrews-1-14)** Are not the angels ministering spirits sent to serve those who will inherit salvation? {#hebrews-1-14}
 
 ### Hebrews 2
+
+[Open Hebrews 2 on its own page](/bible/versions/bsb/text/hebrews/2/)
 
 **[1](#hebrews-2-1)** We must pay closer attention, therefore, to what we have heard, so that we do not drift away. {#hebrews-2-1}
 
@@ -62386,6 +64774,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#hebrews-2-18)** Because He Himself suffered when He was tempted, He is able to help those who are being tempted. {#hebrews-2-18}
 
 ### Hebrews 3
+
+[Open Hebrews 3 on its own page](/bible/versions/bsb/text/hebrews/3/)
 
 **[1](#hebrews-3-1)** Therefore, holy brothers, who share in the heavenly calling, set your focus on Jesus, the apostle and high priest whom we confess. {#hebrews-3-1}
 
@@ -62427,6 +64817,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hebrews 4
 
+[Open Hebrews 4 on its own page](/bible/versions/bsb/text/hebrews/4/)
+
 **[1](#hebrews-4-1)** Therefore, while the promise of entering His rest still stands, let us be careful that none of you be deemed to have fallen short of it. {#hebrews-4-1}
 
 **[2](#hebrews-4-2)** For we also received the good news just as they did; but the message they heard was of no value to them, since they did not share the faith of those who comprehended it. {#hebrews-4-2}
@@ -62461,6 +64853,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hebrews 5
 
+[Open Hebrews 5 on its own page](/bible/versions/bsb/text/hebrews/5/)
+
 **[1](#hebrews-5-1)** Every high priest is appointed from among men to represent them in matters relating to God, to offer gifts and sacrifices for sins. {#hebrews-5-1}
 
 **[2](#hebrews-5-2)** He is able to deal gently with those who are ignorant and misguided, since he himself is beset by weakness. {#hebrews-5-2}
@@ -62490,6 +64884,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#hebrews-5-14)** But solid food is for the mature, who by constant use have trained their senses to distinguish good from evil. {#hebrews-5-14}
 
 ### Hebrews 6
+
+[Open Hebrews 6 on its own page](/bible/versions/bsb/text/hebrews/6/)
 
 **[1](#hebrews-6-1)** Therefore let us leave the elementary teachings about Christ and go on to maturity, not laying again the foundation of repentance from dead works, and of faith in God, {#hebrews-6-1}
 
@@ -62532,6 +64928,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#hebrews-6-20)** where Jesus our forerunner has entered on our behalf. He has become a high priest forever in the order of Melchizedek. {#hebrews-6-20}
 
 ### Hebrews 7
+
+[Open Hebrews 7 on its own page](/bible/versions/bsb/text/hebrews/7/)
 
 **[1](#hebrews-7-1)** This Melchizedek was king of Salem and priest of God Most High. He met Abraham returning from the slaughter of the kings and blessed him, {#hebrews-7-1}
 
@@ -62591,6 +64989,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hebrews 8
 
+[Open Hebrews 8 on its own page](/bible/versions/bsb/text/hebrews/8/)
+
 **[1](#hebrews-8-1)** The point of what we are saying is this: We do have such a high priest, who sat down at the right hand of the throne of the Majesty in heaven, {#hebrews-8-1}
 
 **[2](#hebrews-8-2)** and who ministers in the sanctuary and true tabernacle set up by the Lord, not by man. {#hebrews-8-2}
@@ -62618,6 +65018,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#hebrews-8-13)** By speaking of a new covenant, He has made the first one obsolete; and what is obsolete and aging will soon disappear. {#hebrews-8-13}
 
 ### Hebrews 9
+
+[Open Hebrews 9 on its own page](/bible/versions/bsb/text/hebrews/9/)
 
 **[1](#hebrews-9-1)** Now the first covenant had regulations for worship and also an earthly sanctuary. {#hebrews-9-1}
 
@@ -62676,6 +65078,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[28](#hebrews-9-28)** so also Christ was offered once to bear the sins of many; and He will appear a second time, not to bear sin, but to bring salvation to those who eagerly await Him. {#hebrews-9-28}
 
 ### Hebrews 10
+
+[Open Hebrews 10 on its own page](/bible/versions/bsb/text/hebrews/10/)
 
 **[1](#hebrews-10-1)** For the law is only a shadow of the good things to come, not the realities themselves. It can never, by the same sacrifices offered year after year, make perfect those who draw near to worship. {#hebrews-10-1}
 
@@ -62756,6 +65160,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[39](#hebrews-10-39)** But we are not of those who shrink back and are destroyed, but of those who have faith and preserve their souls. {#hebrews-10-39}
 
 ### Hebrews 11
+
+[Open Hebrews 11 on its own page](/bible/versions/bsb/text/hebrews/11/)
 
 **[1](#hebrews-11-1)** Now faith is the assurance of what we hope for and the certainty of what we do not see. {#hebrews-11-1}
 
@@ -62839,6 +65245,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hebrews 12
 
+[Open Hebrews 12 on its own page](/bible/versions/bsb/text/hebrews/12/)
+
 **[1](#hebrews-12-1)** Therefore, since we are surrounded by such a great cloud of witnesses, let us throw off every encumbrance and the sin that so easily entangles, and let us run with endurance the race set out for us. {#hebrews-12-1}
 
 **[2](#hebrews-12-2)** Let us fix our eyes on Jesus, the author and perfecter of our faith, who for the joy set before Him endured the cross, scorning its shame, and sat down at the right hand of the throne of God. {#hebrews-12-2}
@@ -62899,6 +65307,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Hebrews 13
 
+[Open Hebrews 13 on its own page](/bible/versions/bsb/text/hebrews/13/)
+
 **[1](#hebrews-13-1)** Continue in brotherly love. {#hebrews-13-1}
 
 **[2](#hebrews-13-2)** Do not neglect to show hospitality to strangers, for by so doing some people have entertained angels without knowing it. {#hebrews-13-2}
@@ -62951,7 +65361,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## James
 
+[Open James on its own page](/bible/versions/bsb/text/james/)
+
 ### James 1
+
+[Open James 1 on its own page](/bible/versions/bsb/text/james/1/)
 
 **[1](#james-1-1)** James, a servant of God and of the Lord Jesus Christ, To the twelve tribes of the Dispersion: Greetings. {#james-1-1}
 
@@ -63009,6 +65423,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### James 2
 
+[Open James 2 on its own page](/bible/versions/bsb/text/james/2/)
+
 **[1](#james-2-1)** My brothers, as you hold out your faith in our glorious Lord Jesus Christ, do not show favoritism. {#james-2-1}
 
 **[2](#james-2-2)** Suppose a man comes into your meeting wearing a gold ring and fine clothes, and a poor man in shabby clothes also comes in. {#james-2-2}
@@ -63063,6 +65479,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### James 3
 
+[Open James 3 on its own page](/bible/versions/bsb/text/james/3/)
+
 **[1](#james-3-1)** Not many of you should become teachers, my brothers, because you know that we who teach will be judged more strictly. {#james-3-1}
 
 **[2](#james-3-2)** We all stumble in many ways. If anyone is never at fault in what he says, he is a perfect man, able to control his whole body. {#james-3-2}
@@ -63101,6 +65519,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### James 4
 
+[Open James 4 on its own page](/bible/versions/bsb/text/james/4/)
+
 **[1](#james-4-1)** What causes conflicts and quarrels among you? Don't they come from the passions at war within you? {#james-4-1}
 
 **[2](#james-4-2)** You crave what you do not have; you kill and covet, but are unable to obtain it. You quarrel and fight. You do not have, because you do not ask. {#james-4-2}
@@ -63136,6 +65556,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#james-4-17)** Anyone, then, who knows the right thing to do, yet fails to do it, is guilty of sin. {#james-4-17}
 
 ### James 5
+
+[Open James 5 on its own page](/bible/versions/bsb/text/james/5/)
 
 **[1](#james-5-1)** Come now, you who are rich, weep and wail over the misery to come upon you. {#james-5-1}
 
@@ -63179,7 +65601,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 1 Peter
 
+[Open 1 Peter on its own page](/bible/versions/bsb/text/1-peter/)
+
 ### 1 Peter 1
+
+[Open 1 Peter 1 on its own page](/bible/versions/bsb/text/1-peter/1/)
 
 **[1](#1-peter-1-1)** Peter, an apostle of Jesus Christ, To the elect who are exiles of the Dispersion throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, chosen {#1-peter-1-1}
 
@@ -63233,6 +65659,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Peter 2
 
+[Open 1 Peter 2 on its own page](/bible/versions/bsb/text/1-peter/2/)
+
 **[1](#1-peter-2-1)** Rid yourselves, therefore, of all malice, deceit, hypocrisy, envy, and slander. {#1-peter-2-1}
 
 **[2](#1-peter-2-2)** Like newborn babies, crave pure spiritual milk, so that by it you may grow up in your salvation, {#1-peter-2-2}
@@ -63285,6 +65713,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Peter 3
 
+[Open 1 Peter 3 on its own page](/bible/versions/bsb/text/1-peter/3/)
+
 **[1](#1-peter-3-1)** Wives, in the same way, submit yourselves to your husbands, so that even if they refuse to believe the word, they will be won over without words by the behavior of their wives {#1-peter-3-1}
 
 **[2](#1-peter-3-2)** when they see your pure and reverent demeanor. {#1-peter-3-2}
@@ -63331,6 +65761,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Peter 4
 
+[Open 1 Peter 4 on its own page](/bible/versions/bsb/text/1-peter/4/)
+
 **[1](#1-peter-4-1)** Therefore, since Christ suffered in His body, arm yourselves with the same resolve, because anyone who has suffered in his body is done with sin. {#1-peter-4-1}
 
 **[2](#1-peter-4-2)** Consequently, he does not live out his remaining time on earth for human passions, but for the will of God. {#1-peter-4-2}
@@ -63371,6 +65803,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 Peter 5
 
+[Open 1 Peter 5 on its own page](/bible/versions/bsb/text/1-peter/5/)
+
 **[1](#1-peter-5-1)** As a fellow elder, a witness of Christ's sufferings, and a partaker of the glory to be revealed, I appeal to the elders among you: {#1-peter-5-1}
 
 **[2](#1-peter-5-2)** Be shepherds of God's flock that is among you, watching over them not out of compulsion, but because it is God's will; not out of greed, but out of eagerness; {#1-peter-5-2}
@@ -63401,7 +65835,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 2 Peter
 
+[Open 2 Peter on its own page](/bible/versions/bsb/text/2-peter/)
+
 ### 2 Peter 1
+
+[Open 2 Peter 1 on its own page](/bible/versions/bsb/text/2-peter/1/)
 
 **[1](#2-peter-1-1)** Simon Peter, a servant and apostle of Jesus Christ, To those who through the righteousness of our God and Savior Jesus Christ have received a faith as precious as ours: {#2-peter-1-1}
 
@@ -63446,6 +65884,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#2-peter-1-21)** For no such prophecy was ever brought forth by the will of man, but men spoke from God as they were carried along by the Holy Spirit. {#2-peter-1-21}
 
 ### 2 Peter 2
+
+[Open 2 Peter 2 on its own page](/bible/versions/bsb/text/2-peter/2/)
 
 **[1](#2-peter-2-1)** Now there were also false prophets among the people, just as there will be false teachers among you. They will secretly introduce destructive heresies, even denying the Master who bought them-bringing swift destruction on themselves. {#2-peter-2-1}
 
@@ -63493,6 +65933,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 2 Peter 3
 
+[Open 2 Peter 3 on its own page](/bible/versions/bsb/text/2-peter/3/)
+
 **[1](#2-peter-3-1)** Beloved, this is now my second letter to you. Both of them are reminders to stir you to wholesome thinking {#2-peter-3-1}
 
 **[2](#2-peter-3-2)** by recalling what was foretold by the holy prophets and commanded by our Lord and Savior through your apostles. {#2-peter-3-2}
@@ -63531,7 +65973,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 1 John
 
+[Open 1 John on its own page](/bible/versions/bsb/text/1-john/)
+
 ### 1 John 1
+
+[Open 1 John 1 on its own page](/bible/versions/bsb/text/1-john/1/)
 
 **[1](#1-john-1-1)** That which was from the beginning, which we have heard, which we have seen with our own eyes, which we have gazed upon and touched with our own hands-this is the Word of life. {#1-john-1-1}
 
@@ -63554,6 +66000,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[10](#1-john-1-10)** If we say we have not sinned, we make Him out to be a liar, and His word is not in us. {#1-john-1-10}
 
 ### 1 John 2
+
+[Open 1 John 2 on its own page](/bible/versions/bsb/text/1-john/2/)
 
 **[1](#1-john-2-1)** My little children, I am writing these things to you so that you will not sin. But if anyone does sin, we have an advocate before the Father-Jesus Christ, the Righteous One. {#1-john-2-1}
 
@@ -63615,6 +66063,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 John 3
 
+[Open 1 John 3 on its own page](/bible/versions/bsb/text/1-john/3/)
+
 **[1](#1-john-3-1)** Behold what manner of love the Father has given to us, that we should be called children of God. And that is what we are! The reason the world does not know us is that it did not know Him. {#1-john-3-1}
 
 **[2](#1-john-3-2)** Beloved, we are now children of God, and what we will be has not yet been revealed. We know that when Christ appears, we will be like Him, for we will see Him as He is. {#1-john-3-2}
@@ -63665,6 +66115,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### 1 John 4
 
+[Open 1 John 4 on its own page](/bible/versions/bsb/text/1-john/4/)
+
 **[1](#1-john-4-1)** Beloved, do not believe every spirit, but test the spirits to see whether they are from God. For many false prophets have gone out into the world. {#1-john-4-1}
 
 **[2](#1-john-4-2)** By this you will know the Spirit of God: Every spirit that confesses that Jesus Christ has come in the flesh is from God, {#1-john-4-2}
@@ -63708,6 +66160,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[21](#1-john-4-21)** And we have this commandment from Him: Whoever loves God must love his brother as well. {#1-john-4-21}
 
 ### 1 John 5
+
+[Open 1 John 5 on its own page](/bible/versions/bsb/text/1-john/5/)
 
 **[1](#1-john-5-1)** Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father also loves those born of Him. {#1-john-5-1}
 
@@ -63753,7 +66207,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 2 John
 
+[Open 2 John on its own page](/bible/versions/bsb/text/2-john/)
+
 ### 2 John 1
+
+[Open 2 John 1 on its own page](/bible/versions/bsb/text/2-john/1/)
 
 **[1](#2-john-1-1)** The elder, To the chosen lady and her children, whom I love in the truth-and not I alone, but also all who know the truth- {#2-john-1-1}
 
@@ -63783,7 +66241,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## 3 John
 
+[Open 3 John on its own page](/bible/versions/bsb/text/3-john/)
+
 ### 3 John 1
+
+[Open 3 John 1 on its own page](/bible/versions/bsb/text/3-john/1/)
 
 **[1](#3-john-1-1)** The elder, To the beloved Gaius, whom I love in the truth: {#3-john-1-1}
 
@@ -63815,7 +66277,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Jude
 
+[Open Jude on its own page](/bible/versions/bsb/text/jude/)
+
 ### Jude 1
+
+[Open Jude 1 on its own page](/bible/versions/bsb/text/jude/1/)
 
 **[1](#jude-1-1)** Jude, a servant of Jesus Christ and a brother of James, To those who are called, loved by God the Father, and kept in Jesus Christ: {#jude-1-1}
 
@@ -63869,7 +66335,11 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ## Revelation
 
+[Open Revelation on its own page](/bible/versions/bsb/text/revelation/)
+
 ### Revelation 1
+
+[Open Revelation 1 on its own page](/bible/versions/bsb/text/revelation/1/)
 
 **[1](#revelation-1-1)** This is the revelation of Jesus Christ, which God gave Him to show His servants what must soon come to pass. He made it known by sending His angel to His servant John, {#revelation-1-1}
 
@@ -63912,6 +66382,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[20](#revelation-1-20)** This is the mystery of the seven stars you saw in My right hand and of the seven golden lampstands: The seven stars are the angels of the seven churches, and the seven lampstands are the seven churches. {#revelation-1-20}
 
 ### Revelation 2
+
+[Open Revelation 2 on its own page](/bible/versions/bsb/text/revelation/2/)
 
 **[1](#revelation-2-1)** "To the angel of the church in Ephesus write: These are the words of Him who holds the seven stars in His right hand and walks among the seven golden lampstands. {#revelation-2-1}
 
@@ -63973,6 +66445,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 3
 
+[Open Revelation 3 on its own page](/bible/versions/bsb/text/revelation/3/)
+
 **[1](#revelation-3-1)** "To the angel of the church in Sardis write: These are the words of the One who holds the seven Spirits of God and the seven stars. I know your deeds; you have a reputation for being alive, yet you are dead. {#revelation-3-1}
 
 **[2](#revelation-3-2)** Wake up and strengthen what remains, which was about to die; for I have found your deeds incomplete in the sight of My God. {#revelation-3-2}
@@ -64019,6 +66493,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 4
 
+[Open Revelation 4 on its own page](/bible/versions/bsb/text/revelation/4/)
+
 **[1](#revelation-4-1)** After this I looked and saw a door standing open in heaven. And the voice I had previously heard speak to me like a trumpet was saying, "Come up here, and I will show you what must happen after these things." {#revelation-4-1}
 
 **[2](#revelation-4-2)** At once I was in the Spirit, and I saw a throne standing in heaven, with someone seated on it. {#revelation-4-2}
@@ -64042,6 +66518,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#revelation-4-11)** "Worthy are You, our Lord and God, to receive glory and honor and power, for You created all things; by Your will they exist and came to be." {#revelation-4-11}
 
 ### Revelation 5
+
+[Open Revelation 5 on its own page](/bible/versions/bsb/text/revelation/5/)
 
 **[1](#revelation-5-1)** Then I saw a scroll in the right hand of the One seated on the throne. It had writing on both sides and was sealed with seven seals. {#revelation-5-1}
 
@@ -64072,6 +66550,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[14](#revelation-5-14)** And the four living creatures said, "Amen," and the elders fell down and worshiped. {#revelation-5-14}
 
 ### Revelation 6
+
+[Open Revelation 6 on its own page](/bible/versions/bsb/text/revelation/6/)
 
 **[1](#revelation-6-1)** Then I watched as the Lamb opened one of the seven seals, and I heard one of the four living creatures say in a thunderous voice, "Come!" {#revelation-6-1}
 
@@ -64109,6 +66589,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 7
 
+[Open Revelation 7 on its own page](/bible/versions/bsb/text/revelation/7/)
+
 **[1](#revelation-7-1)** After this I saw four angels standing at the four corners of the earth, holding back its four winds so that no wind would blow on land or sea or on any tree. {#revelation-7-1}
 
 **[2](#revelation-7-2)** And I saw another angel ascending from the east, with the seal of the living God. And he called out in a loud voice to the four angels who had been given power to harm the land and the sea: {#revelation-7-2}
@@ -64145,6 +66627,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 8
 
+[Open Revelation 8 on its own page](/bible/versions/bsb/text/revelation/8/)
+
 **[1](#revelation-8-1)** When the Lamb opened the seventh seal, there was silence in heaven for about half an hour. {#revelation-8-1}
 
 **[2](#revelation-8-2)** And I saw the seven angels who stand before God, and they were given seven trumpets. {#revelation-8-2}
@@ -64172,6 +66656,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[13](#revelation-8-13)** And as I observed, I heard an eagle flying overhead, calling in a loud voice, "Woe! Woe! Woe to those who dwell on the earth, because of the trumpet blasts about to be sounded by the remaining three angels!" {#revelation-8-13}
 
 ### Revelation 9
+
+[Open Revelation 9 on its own page](/bible/versions/bsb/text/revelation/9/)
 
 **[1](#revelation-9-1)** Then the fifth angel sounded his trumpet, and I saw a star that had fallen from heaven to earth, and it was given the key to the pit of the Abyss. {#revelation-9-1}
 
@@ -64217,6 +66703,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 10
 
+[Open Revelation 10 on its own page](/bible/versions/bsb/text/revelation/10/)
+
 **[1](#revelation-10-1)** Then I saw another mighty angel coming down from heaven, wrapped in a cloud, with a rainbow above his head. His face was like the sun, and his legs were like pillars of fire. {#revelation-10-1}
 
 **[2](#revelation-10-2)** He held in his hand a small scroll, which lay open. He placed his right foot on the sea and his left foot on the land. {#revelation-10-2}
@@ -64240,6 +66728,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[11](#revelation-10-11)** And they told me, "You must prophesy again about many peoples and nations and tongues and kings." {#revelation-10-11}
 
 ### Revelation 11
+
+[Open Revelation 11 on its own page](/bible/versions/bsb/text/revelation/11/)
 
 **[1](#revelation-11-1)** Then I was given a measuring rod like a staff and was told, "Go and measure the temple of God and the altar, and count the number of worshipers there. {#revelation-11-1}
 
@@ -64281,6 +66771,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 12
 
+[Open Revelation 12 on its own page](/bible/versions/bsb/text/revelation/12/)
+
 **[1](#revelation-12-1)** And a great sign appeared in heaven: a woman clothed in the sun, with the moon under her feet and a crown of twelve stars on her head. {#revelation-12-1}
 
 **[2](#revelation-12-2)** She was pregnant and crying out in the pain and agony of giving birth. {#revelation-12-2}
@@ -64316,6 +66808,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[17](#revelation-12-17)** And the dragon was enraged at the woman, and went to make war with the rest of her children, who keep the commandments of God and hold to the testimony of Jesus. And the dragon stood on the shore of the sea. {#revelation-12-17}
 
 ### Revelation 13
+
+[Open Revelation 13 on its own page](/bible/versions/bsb/text/revelation/13/)
 
 **[1](#revelation-13-1)** Then I saw a beast with ten horns and seven heads rising out of the sea. There were ten royal crowns on its horns and blasphemous names on its heads. {#revelation-13-1}
 
@@ -64354,6 +66848,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#revelation-13-18)** Here is a call for wisdom: Let the one who has insight calculate the number of the beast, for it is the number of a man, and that number is 666. {#revelation-13-18}
 
 ### Revelation 14
+
+[Open Revelation 14 on its own page](/bible/versions/bsb/text/revelation/14/)
 
 **[1](#revelation-14-1)** Then I looked and saw the Lamb standing on Mount Zion, and with Him 144,000 who had His name and His Father's name written on their foreheads. {#revelation-14-1}
 
@@ -64397,6 +66893,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 15
 
+[Open Revelation 15 on its own page](/bible/versions/bsb/text/revelation/15/)
+
 **[1](#revelation-15-1)** Then I saw another great and marvelous sign in heaven: seven angels with the seven final plagues, with which the wrath of God is completed. {#revelation-15-1}
 
 **[2](#revelation-15-2)** And I saw something like a sea of glass mixed with fire, beside which stood those who had conquered the beast and its image and the number of its name. They were holding harps from God, {#revelation-15-2}
@@ -64414,6 +66912,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[8](#revelation-15-8)** And the temple was filled with smoke from the glory of God and from His power; and no one could enter the temple until the seven plagues of the seven angels were completed. {#revelation-15-8}
 
 ### Revelation 16
+
+[Open Revelation 16 on its own page](/bible/versions/bsb/text/revelation/16/)
 
 **[1](#revelation-16-1)** Then I heard a loud voice from the temple saying to the seven angels, "Go, pour out on the earth the seven bowls of God's wrath." {#revelation-16-1}
 
@@ -64459,6 +66959,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 17
 
+[Open Revelation 17 on its own page](/bible/versions/bsb/text/revelation/17/)
+
 **[1](#revelation-17-1)** Then one of the seven angels with the seven bowls came and said to me, "Come, I will show you the punishment of the great prostitute, who sits on many waters. {#revelation-17-1}
 
 **[2](#revelation-17-2)** The kings of the earth were immoral with her, and those who dwell on the earth were intoxicated with the wine of her immorality." {#revelation-17-2}
@@ -64496,6 +66998,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[18](#revelation-17-18)** And the woman you saw is the great city that rules over the kings of the earth." {#revelation-17-18}
 
 ### Revelation 18
+
+[Open Revelation 18 on its own page](/bible/versions/bsb/text/revelation/18/)
 
 **[1](#revelation-18-1)** After this I saw another angel descending from heaven with great authority, and the earth was illuminated by his glory. {#revelation-18-1}
 
@@ -64547,6 +67051,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 19
 
+[Open Revelation 19 on its own page](/bible/versions/bsb/text/revelation/19/)
+
 **[1](#revelation-19-1)** After this I heard a sound like the roar of a great multitude in heaven, shouting: "Hallelujah! Salvation and glory and power belong to our God! {#revelation-19-1}
 
 **[2](#revelation-19-2)** For His judgments are true and just. He has judged the great prostitute who corrupted the earth with her immorality. He has avenged the blood of His servants that was poured out by her hand." {#revelation-19-2}
@@ -64591,6 +67097,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 
 ### Revelation 20
 
+[Open Revelation 20 on its own page](/bible/versions/bsb/text/revelation/20/)
+
 **[1](#revelation-20-1)** Then I saw an angel coming down from heaven with the key to the Abyss, holding in his hand a great chain. {#revelation-20-1}
 
 **[2](#revelation-20-2)** He seized the dragon, that ancient serpent who is the devil and Satan, and bound him for a thousand years. {#revelation-20-2}
@@ -64622,6 +67130,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[15](#revelation-20-15)** And if anyone was found whose name was not written in the Book of Life, he was thrown into the lake of fire. {#revelation-20-15}
 
 ### Revelation 21
+
+[Open Revelation 21 on its own page](/bible/versions/bsb/text/revelation/21/)
 
 **[1](#revelation-21-1)** Then I saw a new heaven and a new earth, for the first heaven and earth had passed away, and the sea was no more. {#revelation-21-1}
 
@@ -64678,6 +67188,8 @@ This text of God's Word has been dedicated to the public domain. Free resources 
 **[27](#revelation-21-27)** But nothing unclean will ever enter it, nor anyone who practices an abomination or a lie, but only those whose names are written in the Lamb's Book of Life. {#revelation-21-27}
 
 ### Revelation 22
+
+[Open Revelation 22 on its own page](/bible/versions/bsb/text/revelation/22/)
 
 **[1](#revelation-22-1)** Then the angel showed me a river of the water of life, as clear as crystal, flowing from the throne of God and of the Lamb {#revelation-22-1}
 

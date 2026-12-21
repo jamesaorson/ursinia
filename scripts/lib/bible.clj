@@ -257,6 +257,30 @@ chapter heading and its verses share a consistent anchor namespace."
   (some #(when (= (version-id %) id) %) bible-versions))
 
 ;;; ---------------------------------------------------------------------------
+;;; Page URLs
+;;; ---------------------------------------------------------------------------
+
+(defn text-url
+  "Return the URL of VERSION's full-text page or, given PATH-PARTS (book slug,
+chapter, verse number), of the narrower view they name."
+  [version & path-parts]
+  (str "/bible/versions/" (version-id version) "/text/"
+       (apply str (map #(str % "/") path-parts))))
+
+;; Some sources keep a placeholder row for verses their editors judge to be later
+;; additions -- the reference is present, the text is empty (16 such rows in the
+;; BSB, none in the KJV). Keeping the slot preserves both the surrounding verse
+;; numbering and cross-version anchor parity, so a link to the reference still
+;; resolves on either version's page.
+(defn omitted-verse-note
+  "Return the note shown in place of a verse VERSION has no text for."
+  [version]
+  (case (version-id version)
+    ;; Brenton's LXX places Proverbs 30 inside chapter 24 rather than omitting it.
+    "brenton" "Not placed at this location in the Septuagint; see chapter 24."
+    "Not found in the earliest manuscripts."))
+
+;;; ---------------------------------------------------------------------------
 ;;; Parsing
 ;;; ---------------------------------------------------------------------------
 

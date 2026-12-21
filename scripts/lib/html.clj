@@ -1,5 +1,6 @@
 (ns scripts.lib.html
-  (:require [clojure.string :as str]
+  (:require [clojure.java.io :as io]
+            [clojure.string :as str]
             [hiccup2.core :as h])
   (:import [java.time LocalDate]))
 
@@ -110,3 +111,103 @@ nodes) in the body. PAGENAME picks /<pagename>/styles/main.css unless
                                 [:html {:lang "en"}
                                  (into [:head [:title title]] head)
                                  (into [:body] (structure-page-body body))]))))))
+
+;;; ---------------------------------------------------------------------------
+;;; String-built pages
+;;;
+;;; The renderers that write tens of thousands of small pages (commentaries,
+;;; Bible subroutes) append to a StringBuilder instead of building Hiccup.
+;;; ---------------------------------------------------------------------------
+
+(def nav-js
+  "Arrow-key shortcuts for the #nav-prev and #nav-next links."
+  "<script>document.addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowLeft'){var a=document.getElementById('nav-prev');if(a)a.click();}if(e.key==='ArrowRight'){var a=document.getElementById('nav-next');if(a)a.click();}});</script>")
+
+(def ^:private inline-nav-style
+  "<style>.compact-links{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:0.4rem 0.65rem;margin:0.5rem 0 1rem;}.compact-links li{margin:0;}.verse-text{border-left:3px solid var(--link-color-start);margin:1rem 0;padding:0.25rem 0 0.25rem 1rem;}.verse-links{font-size:0.85em;margin-top:0.25rem;}</style>")
+
+(defn escape-html [^String s]
+  (-> (or s "")
+      (str/replace "&" "&amp;")
+      (str/replace "<" "&lt;")
+      (str/replace ">" "&gt;")
+      (str/replace "\"" "&quot;")
+      (str/replace "'" "&#39;")))
+
+(defn append-page!
+  "Replace the contents of SB with a full HTML page wrapping BODY (an HTML string)."
+  [^StringBuilder sb ^String title ^String body]
+  (.setLength sb 0)
+  (.append sb "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\" />")
+  (.append sb "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />")
+  (.append sb "<link rel=\"icon\" type=\"image/x-icon\" href=\"/shared/favicons/favicon.ico\" />")
+  (.append sb "<link rel=\"stylesheet\" href=\"/shared/styles/openword-theme.css\" />")
+  (.append sb "<link rel=\"stylesheet\" href=\"/bible/styles/main.css\" />")
+  (.append sb inline-nav-style)
+  (.append sb "<title>")
+  (.append sb (escape-html title))
+  (.append sb "</title></head><body>")
+  (.append sb body)
+  (.append sb focus-main-js)
+  (.append sb "</body></html>"))
+
+(defn append-header!
+  "Append the sticky header: a backlink to HREF, TITLE, and an optional subtitle."
+  ([^StringBuilder sb ^String href ^String label ^String title]
+   (append-header! sb href label title nil))
+  ([^StringBuilder sb ^String href ^String label ^String title subtitle]
+   (.append sb "<header><div id=\"header\"><span id=\"header-back\"><a id=\"header-back-link\" href=\"")
+   (.append sb href)
+   (.append sb "\">↤ <code>")
+   (.append sb (escape-html label))
+   (.append sb "</code></a></span><div id=\"header-title\"><h1><a id=\"title\" href=\"#title\" class=\"list-item-internal-link\">")
+   (.append sb (escape-html title))
+   (.append sb "</a></h1>")
+   (when subtitle
+     (.append sb "<h2>")
+     (.append sb (escape-html subtitle))
+     (.append sb "</h2>"))
+   (.append sb "</div></div></header>")))
+
+(defn append-nav!
+  "Append the #page-nav footer. A nil href omits that side."
+  [^StringBuilder sb prev-href prev-label next-href next-label]
+  (when (or prev-href next-href)
+    (.append sb "<nav id=\"page-nav\">")
+    (when prev-href
+      (let [esc (escape-html prev-label)]
+        (.append sb "<a id=\"nav-prev\" href=\"")
+        (.append sb prev-href)
+        (.append sb "\" title=\"")
+        (.append sb esc)
+        (.append sb "\"><span class=\"nav-arrow\" aria-hidden=\"true\">←</span><span class=\"nav-label\">")
+        (.append sb esc)
+        (.append sb "</span></a>")))
+    (when next-href
+      (let [esc (escape-html next-label)]
+        (.append sb "<a id=\"nav-next\" href=\"")
+        (.append sb next-href)
+        (.append sb "\" title=\"")
+        (.append sb esc)
+        (.append sb "\"><span class=\"nav-label\">")
+        (.append sb esc)
+        (.append sb "</span><span class=\"nav-arrow\" aria-hidden=\"true\">→</span></a>")))
+    (.append sb "</nav>")
+    (.append sb nav-js)))
+
+(defn write-file!
+  "Write CONTENT to PATH, creating parent directories."
+  [path ^String content]
+  (let [f (io/file path)]
+    (.mkdirs (.getParentFile f))
+    (spit f content)))
+
+(defn up-to-date?
+  "True if TARGET-PATH exists and is at least as new as every one of INPUT-PATHS."
+  [target-path input-paths]
+  (let [target (io/file target-path)]
+    (and (.exists target)
+         (let [target-mtime (.lastModified target)]
+           (every? #(let [f (io/file %)]
+                      (and (.exists f) (<= (.lastModified f) target-mtime)))
+                   input-paths)))))
