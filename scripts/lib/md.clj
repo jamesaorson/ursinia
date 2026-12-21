@@ -8,6 +8,7 @@
 
 (ns scripts.lib.md
   (:require [clojure.string :as str]
+            [clojure.walk :as walk]
             [hiccup2.core :as h]
             [scripts.lib.bible :as bible]
             [scripts.lib.html :as html]
@@ -96,7 +97,42 @@ and bare punctuation (list markers, dashes) are not counted."
                    count)]
         (concat above [(str/replace line word-count-token (str n))] below)))))
 
+;; Backslash escapes. Every matcher below looks for literal delimiters, so an
+;; escaped character is swapped for a stand-in none of them recognize, and
+;; swapped back once the text is parsed. The stand-ins are the 32 Unicode
+;; noncharacters U+FDD0..U+FDEF (reserved for internal use, never valid in a
+;; document), one per ASCII punctuation character.
+(def ^:private escapable "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~")
+(def ^:private stand-in-base 0xFDD0)
+
+;; A code span, else a run of backticks that opens none, else an escape. Spans
+;; and runs are matched only to step over them: a backslash in code is literal.
+(def ^:private escape-re
+  #"(`++)(?s:.*?)(?<!`)\1(?!`)|`++|\\(\p{Punct})")
+
+(defn- protect-escapes
+  "Replace each backslash escape in TEXT with its stand-in. Idempotent."
+  [text]
+  (str/replace text escape-re
+               (fn [[match _ escaped]]
+                 (if escaped
+                   (str (char (+ stand-in-base (index-of escapable escaped))))
+                   match))))
+
+(defn- restore-escapes
+  "Replace each stand-in in TEXT with the character that was escaped."
+  [text]
+  (str/replace text #"[\uFDD0-\uFDEF]"
+               #(str (char-at escapable (- (int (char-at % 0)) stand-in-base)))))
+
 (declare parse-inline split-trailing-anchor)
+
+(defn- parse-inline-text
+  "Parse a whole block's inline TEXT, honoring backslash escapes. The matchers
+recurse through parse-inline instead, on text that is already protected."
+  [text]
+  (walk/postwalk #(if (string? %) (restore-escapes %) %)
+                 (parse-inline (protect-escapes text))))
 
 (defn- heading-line->node [line]
   (let [i (count (re-find #"^#*" line))]
@@ -108,8 +144,8 @@ and bare punctuation (list markers, dashes) are not counted."
             tag (keyword (str "h" i))
             [body id] (split-trailing-anchor raw)]
         (if id
-          (into [tag {:id id}] (parse-inline body))
-          (into [tag] (parse-inline body)))))))
+          (into [tag {:id id}] (parse-inline-text body))
+          (into [tag] (parse-inline-text body)))))))
 
 ;; A run of N backticks closed by the next run of exactly N.
 (def ^:private code-span-re #"(?<!`)(`+)(?!`)(.+?)(?<!`)\1(?!`)")
@@ -286,7 +322,7 @@ Returns [collected-lines remaining-lines]."
                        (let [[text id] (split-trailing-anchor cur-text)
                              sub-node (when (seq sub-acc)
                                         (parse-list-block sub-acc (apply min (map line-indent sub-acc))))
-                             body (cond-> (vec (parse-inline text)) sub-node (conj sub-node))]
+                             body (cond-> (vec (parse-inline-text text)) sub-node (conj sub-node))]
                          (if id
                            (into [:li {:id id}] body)
                            (into [:li] body)))))]
@@ -327,9 +363,11 @@ Returns [collected-lines remaining-lines]."
   "Split a trailing {#id} anchor marker off the end of TEXT.
 Returns [text-without-marker id], with trailing space trimmed from the text.
 If TEXT does not end in a well-formed marker, returns [TEXT nil], so ordinary
-content containing braces is left alone."
-  [^String text]
-  (let [len (count text)]
+content containing braces is left alone. The returned text has its backslash
+escapes protected, so an escaped brace cannot form a marker."
+  [raw]
+  (let [^String text (protect-escapes raw)
+        len (count text)]
     (if (or (zero? len) (not= \} (char-at text (dec len))))
       [text nil]
       (let [open (.lastIndexOf text "{")]
@@ -352,7 +390,7 @@ content containing braces is left alone."
                  (< (inc label-end) (count line))
                  (= \: (char-at line (inc label-end)))
                  (re-matches footnote-label-re (subs line 2 label-end)))
-        [(subs line 2 label-end)
+        [(restore-escapes (protect-escapes (subs line 2 label-end)))
          (text/trim-left (subs line (+ label-end 2)))]))))
 
 (defn- unescape-table-pipes
@@ -408,7 +446,7 @@ A leading and trailing pipe are optional; \"\\|\" is a literal pipe in a cell."
   (let [cells (split-table-row line)
         width (count alignments)
         sized (take width (concat cells (repeat "")))]
-    (into [:tr] (map (fn [alignment cell] (table-cell tag alignment (parse-inline cell)))
+    (into [:tr] (map (fn [alignment cell] (table-cell tag alignment (parse-inline-text cell)))
                      alignments
                      sized))))
 
@@ -439,10 +477,11 @@ Returns [node remaining-lines]."
 (defn- link-definition-at
   "Parse a \"[key]: url\" or \"[key]: url \\\"title\\\"\" definition into [key url title], or nil.
 A footnote definition ([^label]: ...) is not one of these."
-  [line]
-  (when (and (str/starts-with? line "[")
-             (not (str/starts-with? line "[^")))
-    (let [key-end (index-of line "]" 1)]
+  [raw]
+  (when (and (str/starts-with? raw "[")
+             (not (str/starts-with? raw "[^")))
+    (let [line (protect-escapes raw)
+          key-end (index-of line "]" 1)]
       (when (and key-end
                  (> key-end 1)
                  (< (inc key-end) (count line))
@@ -458,7 +497,8 @@ A footnote definition ([^label]: ...) is not one of these."
                     (subs url-part 1 (dec (count url-part)))
                     url-part)]
           (when-not (= "" url)
-            [(text/downcase (subs line 1 key-end)) url title]))))))
+            (mapv #(some-> % restore-escapes)
+                  [(text/downcase (subs line 1 key-end)) url title])))))))
 
 (defn- collect-footnote-continuation
   "Consume the continuation lines of a footnote definition.
@@ -477,8 +517,8 @@ consecutive lines stay separate. Returns [collected-lines remaining-lines]."
   [text]
   (let [[body id] (split-trailing-anchor text)]
     (if id
-      (into [:p {:id id}] (parse-inline body))
-      (into [:p] (parse-inline body)))))
+      (into [:p {:id id}] (parse-inline-text body))
+      (into [:p] (parse-inline-text body)))))
 
 (defn- parse-markdown [lines]
   (let [flush-paragraph (fn [blocks paragraph-lines]
@@ -519,7 +559,7 @@ consecutive lines stay separate. Returns [collected-lines remaining-lines]."
                     (recur remaining
                            (conj (flush-paragraph blocks paragraph-lines)
                                  (into [:footnote-def label]
-                                       (parse-inline (str/join " " (cons def-text extra)))))
+                                       (parse-inline-text (str/join " " (cons def-text extra)))))
                            [] false code-lines))
                   (cond
                     (and more (table-start? line (first more)))
